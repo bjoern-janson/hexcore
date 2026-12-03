@@ -1,0 +1,11 @@
+{
+  "ident": 240,
+  "slug": "returned-fuel-recurrence",
+  "verdict": "Bounded repeated service coexists with lossless returning inventory and a two-unit internal reservoir in the calibrated h=2 fixture, not the combined hidden reloads.",
+  "bundle_sha256": "ac41c8723e970bdfed844c48d4472b77b6cc9254e33af19411f122e0bb78cedc",
+  "bytes": 56346,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

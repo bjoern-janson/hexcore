@@ -243,6 +243,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 237 · backpressured-physical-fuel | [Frozen assay and full archive](experiments/237-backpressured-physical-fuel/) | Retaining divisible backlog cuts reservoir capacity six to two for service, but transport remains pending; capacity six safely handles arbitrary lossy bursts. | 237 |
 | 238 · local-fuel-return | [Frozen assay and full archive](experiments/238-local-fuel-return/) | A physical quiet-or-receipt return path completes all tested service with only two units of local storage and returns parked surplus. | 238 |
 | 239 · local-return-certificate | [Frozen assay and full archive](experiments/239-local-return-certificate/) | Exact local-state collision defeats receiver-blind stateless fuel return even beyond the 428 tested threshold programs. | 239 |
+| 240 · returned-fuel-recurrence | [Frozen assay and full archive](experiments/240-returned-fuel-recurrence/) | Bounded repeated service coexists with lossless returning inventory and a two-unit internal reservoir in the calibrated h=2 fixture, not the combined hidden reloads. | 240 |
 
 ## Consolidation rule
 
