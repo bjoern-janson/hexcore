@@ -1,0 +1,11 @@
+{
+  "ident": 364,
+  "slug": "ancestry-repair-witness",
+  "verdict": "Frozen local rank and paid true root witnesses prevent cycles after a cut, neither guarantees affordable current material recovery or survives a later independent cut.",
+  "bundle_sha256": "529679d7a91f4017adbed35380d0e753a9fae169c324e753f492ca70e692bf54",
+  "bytes": 66036,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

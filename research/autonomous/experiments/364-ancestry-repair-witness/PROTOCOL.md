@@ -1,0 +1,3 @@
+# Can true source-return proof repair a live route without restarting the network?
+
+Frozen December 3, 2026 UTC, before implementation. Study 363 shows a first-caused predecessor field avoids loops until real topology changes; a plausible local patch can reintroduce loops. Compare immutable local rank, accepting a new parent only after a real source-return check through that prospective branch, and genuine new whole-domain clear. Ask whether acyclicity and rooted reach are distinct constraints after structural mutation, and how requiring each physical return root proof relocates work into path travel, dispatch, pending capacity and lifetime. Audit later independently hard new cut after truth; no programmatic estimate receives real material as service.
