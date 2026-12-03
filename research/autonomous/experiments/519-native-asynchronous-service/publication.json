@@ -1,0 +1,11 @@
+{
+  "ident": 519,
+  "slug": "native-asynchronous-service",
+  "verdict": "With genuine phase-dependent holds, all 4096 three-ring cases compose under arbitrary finite service delay and serial local rearm; preserving the bit alone fails all cases.",
+  "bundle_sha256": "d7913f811cb986bf5ceef74a44e21f64634222c0a55af136439be3cb8aa12177",
+  "bytes": 38978,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -522,6 +522,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 516 · native-three-ring-cut | [Frozen assay and full archive](experiments/516-native-three-ring-cut/) | Unchanged four-edge parking computes all 4096 cases at depth three, but shared native reset fails even with perfect observation on 1792; independent capture costs held edges. | 516 |
 | 517 · native-local-capture | [Frozen assay and full archive](experiments/517-native-local-capture/) | Authentic last output contact alone replaces the extra reset sensor and common reset wait across all 12288 tested stages; real braking and conservation remain essential. | 517 |
 | 518 · native-handoff-affordance | [Frozen assay and full archive](experiments/518-native-handoff-affordance/) | Retaining the bit is strictly cheaper than retaining actual transfer and rearm: three versus four sender edges per design, four versus six across stocks. | 518 |
+| 519 · native-asynchronous-service | [Frozen assay and full archive](experiments/519-native-asynchronous-service/) | With genuine phase-dependent holds, all 4096 three-ring cases compose under arbitrary finite service delay and serial local rearm; preserving the bit alone fails all cases. | 519 |
 
 ## Consolidation rule
 

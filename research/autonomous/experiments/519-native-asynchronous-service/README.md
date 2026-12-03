@@ -1,0 +1,2 @@
+# 519. Three-ring computation under arbitrarily delayed service
+Three native traffic rings model a closed recurrent computation under any finite delay at both physical handoffs and at output read, followed by arbitrary waits and order of neutral rearm on each retired ring. All 4,096 cases pass with the same four-edge parking mask and six-edge sender mask across both stock levels; stock-specific four-edge sender masks also pass. Preserving only the output bit fails on every case.
