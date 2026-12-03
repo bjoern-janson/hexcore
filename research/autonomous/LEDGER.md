@@ -142,6 +142,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 136 · bridge-mailbox | [Frozen assay and full archive](experiments/136-bridge-mailbox/) | Bounded skew limits pending packets; one slot works with backpressure, while a spare phase slot replaces the head pointer. | 136 |
 | 137 · duplex-bridge | [Frozen assay and full archive](experiments/137-duplex-bridge/) | Opposite reflected queues share two physical slots; one-slot alternating custody trades away throughput. | 137 |
 | 138 · bridge-observation-rate | [Frozen assay and full archive](experiments/138-bridge-observation-rate/) | A local phase sample audits source event count but cannot certify payload provenance or distinguish loss from delay. | 138 |
+| 139 · hysteron-repair-scratch | [Frozen assay and full archive](experiments/139-hysteron-repair-scratch/) | Destructive read-and-restore needs an explicit observer cut; one payload bit can be parked physically at the cost of another high pulse. | 139 |
 
 ## Consolidation rule
 

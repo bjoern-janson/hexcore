@@ -1,0 +1,11 @@
+{
+  "ident": 139,
+  "slug": "hysteron-repair-scratch",
+  "verdict": "Destructive read-and-restore needs an explicit observer cut; one payload bit can be parked physically at the cost of another high pulse.",
+  "bundle_sha256": "5e6e40a59761b1f5771ae23adf8583b6d24f4de83647aff1ed91afbf347fcd92",
+  "bytes": 58287,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
