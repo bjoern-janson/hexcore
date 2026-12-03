@@ -517,6 +517,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 511 · native-postread-reset | [Frozen assay and full archive](experiments/511-native-postread-reset/) | Authentic socket validity plus one extra positive contact can certify actual reset after varying local output time in the bounded traffic cascade. | 511 |
 | 512 · native-cascade-recurrence | [Frozen assay and full archive](experiments/512-native-cascade-recurrence/) | The real terminal states close through arbitrary finite sequences of same-stock local perturbations; one tick of reset-service latency defeats every transition. | 512 |
 | 513 · native-reset-hold | [Frozen assay and full archive](experiments/513-native-reset-hold/) | Existing three-edge brakes retain actual reset affordance indefinitely in all four designs, with fewer held edges than exact state retention; instantaneous event capture remains supplied. | 513 |
+| 514 · native-serial-rearm | [Frozen assay and full archive](experiments/514-native-serial-rearm/) | Serial rearming separates preserved socket capacity from preserved installed value; static locks or installation-coupled clamps close all finite wait histories. | 514 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 514,
+  "slug": "native-serial-rearm",
+  "verdict": "Serial rearming separates preserved socket capacity from preserved installed value; static locks or installation-coupled clamps close all finite wait histories.",
+  "bundle_sha256": "0a99ce90be3390c2c8f443271c941f9dfdf5ad385b7bd040efd5057a0b4fdbed",
+  "bytes": 107005,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
