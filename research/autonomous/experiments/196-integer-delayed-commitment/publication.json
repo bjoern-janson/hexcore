@@ -1,0 +1,11 @@
+{
+  "ident": 196,
+  "slug": "integer-delayed-commitment",
+  "verdict": "Physically connecting the receiver during preparation can irreversibly commit the wrong outcome; no tested constant capture law rescues the hidden reloading cases.",
+  "bundle_sha256": "79353be8a69ee4016bb5dd99d0258f3457df6e82507d912e1be7fe5eb2979ec0",
+  "bytes": 20197,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
