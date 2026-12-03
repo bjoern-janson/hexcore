@@ -116,6 +116,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 110 · excitable-slip | [Frozen assay and full archive](experiments/110-excitable-slip/) | A missing-edge phase slip counts exact future winding along the conserved path. | 110 |
 | 111 · excitable-one-hold | [Frozen assay and full archive](experiments/111-excitable-one-hold/) | Holding one endpoint after a slip permits eventual safe closure in the capacity-one five-cycle. | 111 |
 | 112 · excitable-elastic-bond | [Frozen assay and full archive](experiments/112-excitable-elastic-bond/) | Locally openable and healable bonds expose a large state space but no persistent final activity in the declared arm. | 112 |
+| 113 · excitable-weld | [Frozen assay and full archive](experiments/113-excitable-weld/) | A non-reopening material status preserves winding while sacrificing later repair. | 113 |
 
 ## Consolidation rule
 

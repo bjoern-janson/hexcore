@@ -1,0 +1,11 @@
+{
+  "ident": 113,
+  "slug": "excitable-weld",
+  "verdict": "A non-reopening material status preserves winding while sacrificing later repair.",
+  "bundle_sha256": "85f795286c553cb6d579f365deefd961371563a25139d9077a1a32ba73bec937",
+  "bytes": 33111,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

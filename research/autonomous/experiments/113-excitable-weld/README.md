@@ -1,0 +1,17 @@
+# A local irreversible heal can stabilize memory that elastic links keep erasing
+
+The guarded five-ring starts from one undirected pulse. Links may release when local phase strain blocks an attempted advance and close on a phase slip. In the previous fully elastic model almost the complete topology × phase space was reachable, but all terminal states were inactive. This compares one new material status (a closed link may be irrevocably welded) with a purely stateless opening detector.
+
+**A strong two-neighbor static protection test has a hard negative.** Every one of the 14 opening motifs present in a zero winding state also appears at some closed ±1 state. Their complete trit-and-side inputs match, not just a scalar summary. A rule which never disturbs any closed live mode therefore cannot enable any release from a closed zero state using only that footprint. This leaves open narrower supports and different actuator/sensor classes; no general lower bound on local physics is claimed.
+
+**A single preassigned left hinge welded after its first heal restores a persistent mode.** In stable near-field drive it puts .80437 of runs in live terminal closed modes at 128 (.80170 correctly oriented). Under reversal after 64, .80146 remain in the old sign, and just .00269 show the new. Thus this minimal stabilization moves the cost into irreversible local history; it is not robust adaptability. The mirror hinge changes the sign biases substantially. Independent full-field of hinges with welding can also retain moving modes, but only .12953 live terminal at 128 in the near field and mostly the wrong sign. It cannot replace the simple preassignment by this rule.
+
+Concurrent openings expose a concrete failure of counting local events as writes. From one excited site, open its two adjacent links on two blocked attempts, then its first legal advance heals both edges with **opposite** signed contributions, net zero original winding. Welding both there spends two material options for no stored direction. A local variant welding only when that event's net slip is nonzero avoids this witness but does not improve the final retained fraction in the frozen scenarios (.12094 vs .12953 in the near field). The controls measure closed persistent direction and exact terminal support, not number of enabled events.
+
+Physical comparator: [Ueno et al., 2026](https://www.jstage.jst.go.jp/article/nolta/17/4/17_2026ENP0010/_html/-char/en) selected persistent directions in a three-unit optoelectronic ring via a fixed directed missing link or timed local inhibitory input. That supports the relevance of boundary conditions; it did not demonstrate this elastic/weld model or a locally improved reversal response. No physical deployment, irreversibility from first principles, or learned targeting claim here.
+
+Replay in Bash and Python 3 standard library: `sha256sum -c MANIFEST.sha256; bash run.sh; python audit.py; sha256sum -c MANIFEST.sha256`. Complete exact support and terminal mode summaries, alias witnesses, and exact winding/count numerators. partial.json is a rerun checkpoint.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `85f795286c553cb6d579f365deefd961371563a25139d9077a1a32ba73bec937`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
