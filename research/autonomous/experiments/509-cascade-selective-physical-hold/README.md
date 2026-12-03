@@ -1,0 +1,7 @@
+# 509. Three genuine brakes can replace stopping the whole ring
+
+The first recovered module need not keep every cell motionless while the second one catches up. Its verified functional state can survive continued traffic on some edges, as long as a precise fixed subset of genuinely load-bearing edges is held. In the clean eight-cell design, blocking origins 1, 3 and 5 suffices for all 16 paired same-stock disturbances, even though only 10 end in an exact copy of both initially ready snapshots. The actual eight-input cascade and true reset, not snapshot similarity, decide which six are still useful.
+
+Across all four certified designs, exhaustive subsets of actual blocked directed edges find a minimum of three (out of eight) in every case. No single seam stop suffices. The reduced local hold preserves all 64 tested useful startup pairs, versus 44 when old readiness is recorded while both rings freely keep moving. Full halt also reaches 64 but controls eight edges. Those subsets are fixed offline-discovered physical mounting choices, not a local policy inventing its own readiness geometry.
+
+The tested reduction removes whole-body immobilization, not holding or stage-specific scope. It pays three genuine stops and their duration, pre-existing local readiness contacts, actual warmup input material, and remaining downstream read. It does not certify novel background stock or promise that any three arbitrary brakes suffice.
