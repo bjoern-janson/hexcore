@@ -1,0 +1,11 @@
+{
+  "ident": 192,
+  "slug": "integer-live-shared-support",
+  "verdict": "Live nearer shared pressure degrades independent write/read operation; actual distal loading can coexist in the tested fixture.",
+  "bundle_sha256": "3e2118fb54aac3f04201836e245996ebb2fe9771236e0dc3b6c66f4fdd2bc7a2",
+  "bytes": 11327,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
