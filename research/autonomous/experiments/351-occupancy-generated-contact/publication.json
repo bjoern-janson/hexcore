@@ -1,0 +1,11 @@
+{
+  "ident": 351,
+  "slug": "occupancy-generated-contact",
+  "verdict": "Donor-generated interactions cannot witness selected emptiness; actual local queries or physical pilots restore finite support, with paid delay or observation.",
+  "bundle_sha256": "60891a2bd7dc4c64197d5e48491abd1d4c8e057813d02e75702931990b2d14c4",
+  "bytes": 231783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
