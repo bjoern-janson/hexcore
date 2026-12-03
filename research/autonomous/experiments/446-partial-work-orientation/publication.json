@@ -1,0 +1,11 @@
+{
+  "ident": 446,
+  "slug": "partial-work-orientation",
+  "verdict": "Actual partial work can guide ordinary local climbing under convex contact geometry but reset cost and real decoy motion defeat unqualified benefit.",
+  "bundle_sha256": "e5ed81f060d2b390bdc47b71b8596314a8d27655455d11e01f3c02acc02881c0",
+  "bytes": 299711,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

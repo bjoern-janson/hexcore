@@ -1,0 +1,3 @@
+# Can partial real work supply the directional information missing from anonymous recoil?
+
+Freeze before implementation. 445 supplied an externally directional slope. Now the local mechanism sees only how far a true movable object actually travels before physical obstruction on the current face. It compares consecutive real strokes and reverses on non-improvement; no direct target direction. Test whether the usable geometry really yields informative progress after paying measurements, travel and material reset. Include a separate false trough or alluring decoy with a real partial displacement along the wrong outlet. Compare ordinary hill climbing under the same observations, anonymous sweep, random adjacent motion and informed shortest-path reference.

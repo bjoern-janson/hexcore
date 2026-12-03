@@ -449,6 +449,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 443 · orientation-location | [Frozen assay and full archive](experiments/443-orientation-location/) | Reset live orientation can outperform retained settings under short reversals only when the inverse force relation is already physically supplied; novel clearance remains separate. | 443 |
 | 444 · recoil-formed-orientation | [Frozen assay and full archive](experiments/444-recoil-formed-orientation/) | Authentic orientational recoil can set a useful one-bit rotor without an estimator, but aliased relief contact or an ordinary second try erase general claims. | 444 |
 | 445 · multiface-recoil | [Frozen assay and full archive](experiments/445-multiface-recoil/) | Anonymous recoil equals conventional cycle search in higher arity; directional advantage moves into true physical slope observation and does not fix independent blockage. | 445 |
+| 446 · partial-work-orientation | [Frozen assay and full archive](experiments/446-partial-work-orientation/) | Actual partial work can guide ordinary local climbing under convex contact geometry but reset cost and real decoy motion defeat unqualified benefit. | 446 |
 
 ## Consolidation rule
 
