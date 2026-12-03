@@ -1,0 +1,11 @@
+{
+  "ident": 81,
+  "slug": "heterogeneous-energy",
+  "verdict": "Exact piecewise optimization separates passive reserve energy from target prediction.",
+  "bundle_sha256": "1c2781bc8aa3a08f82c52e8f4f80bb5109709592cae1c7215fc0da8f8bf2d68f",
+  "bytes": 9929,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

@@ -1,0 +1,10 @@
+# Heterogeneous passive coupling: what reserve can guarantee without a prior
+A passive hub has an energy break-even condition that doesn't require knowing which target will matter. To support normalized voltage T_i, fix its prepared voltage h and store the least necessary local voltage b_i=min(T_i,max(0,(T_i−α_i h)/(1−α_i))). Energy is proportional to h²+Σb_i²; exact piecewise-quadratic minimization certifies the optimum. The exact declared tests found no strict gain at n=3 (160 combinations including unequal demands), and gains in 7/70 homogeneous-demand n=4 combinations or 10/625 weighted ones. No case of an improving hybrid that isolated a wholly colocated branch in this four-target grid; the count is scoped, not universal.
+
+A useful theorem follows (secondary analytic result). For any hub h>0 and target T_i, the most energy the hub can displace at branch i divided by h² is at most α_i/(2−α_i). Put r=T_i/h; when transfer helps, maximize r²−max(0,(r−α_i)/(1−α_i))² over r≥0 and get that bound at r=1/(2−α_i). Hence if Σα_i/(2−α_i)≤1, optional passive hub sharing cannot improve guaranteed voltage for **any** demands. The bound is tight over demand ratios (choose r_i at their branch optima), not necessarily sufficient for fixed T. For α_i≤1/2, each contributes at most 1/3: no three or fewer possible targets give a strict gain under this energy budget. Homogeneous gains recover the earlier α>2/(n+1) result. This is a fixed physical counterpoint to assuming that transferable inventory gives free option value. No claim for active harvesting of other branches, simultaneously demanded targets or nonlinear valves.
+
+All exact fractions and allocations saved. Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `1c2781bc8aa3a08f82c52e8f4f80bb5109709592cae1c7215fc0da8f8bf2d68f`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

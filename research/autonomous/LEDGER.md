@@ -84,6 +84,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 078 · information-vs-affordance | [Frozen assay and full archive](experiments/078-information-vs-affordance/) | Perfect information can have no benefit if insufficient actuation time remains. | 78 |
 | 079 · passive-staging | [Frozen assay and full archive](experiments/079-passive-staging/) | Local preload approximates oracle staging in much of the declared no-loss family, with explicit exceptions. | 79 |
 | 080 · energetic-options | [Frozen assay and full archive](experiments/080-energetic-options/) | Equal charge and equal energy imply different option guarantees under passive coupling. | 80 |
+| 081 · heterogeneous-energy | [Frozen assay and full archive](experiments/081-heterogeneous-energy/) | Exact piecewise optimization separates passive reserve energy from target prediction. | 81 |
 
 ## Consolidation rule
 
