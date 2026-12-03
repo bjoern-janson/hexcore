@@ -1,0 +1,3 @@
+# Can an actual local rule certify both rings really reset after their self-timed output?
+
+Freeze before implementation. Study 510 produced correct self-timed reads with no common elapsed reset counted from that read. Search whether true post-read material can trigger extraction of both input sockets at a shared actually reusable state, without reinstating a time reference. Compare strongest exact memoryless predicate, simple real co-presence or vacancy conjunction, authentic input socket readiness alone, and conventional fixed exchange-relative timer. A valid output receipt does not arm a falsely ready input.

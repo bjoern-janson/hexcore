@@ -1,0 +1,11 @@
+{
+  "ident": 511,
+  "slug": "native-postread-reset",
+  "verdict": "Authentic socket validity plus one extra positive contact can certify actual reset after varying local output time in the bounded traffic cascade.",
+  "bundle_sha256": "992db0e4002e008dda4bdd65497a01aca9e49899f1af290a442aab55d5c05fe5",
+  "bytes": 11956,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

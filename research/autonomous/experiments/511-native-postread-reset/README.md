@@ -1,0 +1,7 @@
+# 511. One more genuine contact can certify reset without reading the clock
+
+A valid local output event does not certify that both material backgrounds have returned. Starting from that true output event, an exact finite search of observable background cells finds that true readiness of the four physical input extraction sockets **plus one positive occupancy contact** is sufficient in each of the four mounted designs. Merely seeing the sockets occupied correctly is insufficient. None of those tests reads the data values to choose when to reset.
+
+We verify that the same selected physical predicate accepts the first correct fully reusable state across 512 actual paired-background/input trajectories. In one reference design it sees the same authentic reset conditions zero to five native ticks after output, depending on actual material path. This replaces a fixed reset delay with a scoped local material predicate under the tested worlds. No learned detector placement, general asynchronous energy law, or independent time controller is assumed.
+
+The gate certifies physical readiness for input extraction only. It still pays real checked sockets, a genuine additional contact and later physical reinsertion. A delayed extraction cannot borrow that transient correctness without physically preserving or rechecking it. This is a bounded computational closure result, not a proof of indefinite behavior across arbitrary repeated disturbances.
