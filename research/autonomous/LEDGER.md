@@ -80,6 +80,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 074 · storage-credit | [Frozen assay and full archive](experiments/074-storage-credit/) | A local conservation correction measures delivered service without a remote read; it is not a new policy. | 74 |
 | 075 · prepaid-options | [Frozen assay and full archive](experiments/075-prepaid-options/) | Pooling wins only if enough post-reveal dispatch time remains; hybrid stock can dominate under a tighter deadline. | 75 |
 | 076 · late-binding-transit | [Frozen assay and full archive](experiments/076-late-binding-transit/) | An uncommitted common prefix makes a later choice useful at the same end-to-end delay. | 76 |
+| 077 · affordance-order | [Frozen assay and full archive](experiments/077-affordance-order/) | A joint success mask must arise from one nonanticipative policy; individual reachability is too weak. | 77 |
 
 ## Consolidation rule
 
