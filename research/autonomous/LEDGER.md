@@ -30,6 +30,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 024 · constructive-expressive-cut | [Frozen assay and full archive](experiments/024-constructive-expressive-cut/) | A supplied input-conditioned schedule is exactly the missing reversible gate, not acquired expressivity. | 24 |
 | 025 · affordable-reach | [Frozen assay and full archive](experiments/025-affordable-reach/) | Exposed operator tables improve bounded-cost reach while full closure is unchanged. | 25 |
 | 026 · shortcut-custody | [Frozen assay and full archive](experiments/026-shortcut-custody/) | A one-transposition promise makes a targeted witness cheap but fails beyond the declared edit class. | 26 |
+| 027 · shortcut-promise | [Frozen assay and full archive](experiments/027-shortcut-promise/) | A partner probe rejects single 3-cycles while disjoint swaps can impersonate a permitted edit. | 27 |
 
 ## Consolidation rule
 
