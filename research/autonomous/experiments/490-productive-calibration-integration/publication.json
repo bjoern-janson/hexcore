@@ -1,0 +1,11 @@
+{
+  "ident": 490,
+  "slug": "productive-calibration-integration",
+  "verdict": "Real productive revalidation can preserve one operation only if its authentic evidence describes the actual remaining body after work and within live scope.",
+  "bundle_sha256": "d308be3420ccb219d544472b32918ea7b2a0b29055c511b26cd752b8bd992187",
+  "bytes": 35907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

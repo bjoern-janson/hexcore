@@ -1,0 +1,3 @@
+# Does an authentic useful probe preserve the remaining capacity needed to finish?
+
+Freeze before code for integration 036. Compose 481–489: current real calibration, nonbinding shallow first useful stroke, and a genuine later slow route. An initially truthful pass may also wear the same material; test whether the same-act diagnostic and first step still replace a separate probe once actual remaining work capacity and genuine route closure are charged. Compare exact paid separate information, ordinary optional no-probe prep, physically fused prefix with live post-wear report, truthful pre-wear report only, and real safer monitoring of retained body.

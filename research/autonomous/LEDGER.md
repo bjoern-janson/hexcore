@@ -493,6 +493,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 487 · safe-informative-window | [Frozen assay and full archive](experiments/487-safe-informative-window/) | Actual safe test scope can be disjoint from informative measurement; genuine leverage changes the feasible set but loses resolution and cannot be assumed. | 487 |
 | 488 · common-action-versus-proof | [Frozen assay and full archive](experiments/488-common-action-versus-proof/) | A real slower common action can remove unsafe diagnosis within a deadline; richer capability may also expand obligations beyond the old robust policy. | 488 |
 | 489 · useful-shallow-probe | [Frozen assay and full archive](experiments/489-useful-shallow-probe/) | A genuine shallow test can count as actual first work under co-located scope, but later live-route closure cannot be fixed by its earlier receipt. | 489 |
+| 490 · productive-calibration-integration | [Frozen assay and full archive](experiments/490-productive-calibration-integration/) | Real productive revalidation can preserve one operation only if its authentic evidence describes the actual remaining body after work and within live scope. | 490 |
 
 ## Consolidation rule
 
