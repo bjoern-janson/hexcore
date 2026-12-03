@@ -50,6 +50,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 044 · encounter-rewire | [Frozen assay and full archive](experiments/044-encounter-rewire/) | Differently seeded local probes earn valid structural merger offers, not functional equivalence. | 44 |
 | 045 · neutral-route-drift | [Frozen assay and full archive](experiments/045-neutral-route-drift/) | Neutral routes expose later feasible changes but do not predict which new operation will be needed. | 45 |
 | 046 · prefix-neutrality | [Frozen assay and full archive](experiments/046-prefix-neutrality/) | Matching transported group prefixes certify a subset of neutral merges without a full expensive readout. | 46 |
+| 047 · route-deadline | [Frozen assay and full archive](experiments/047-route-deadline/) | Neutral changes buy search options at long deadlines, not when time supports one attempt. | 47 |
 
 ## Consolidation rule
 
