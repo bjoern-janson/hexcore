@@ -1,0 +1,2 @@
+# 523. Existing idle stock does not carry both future operands
+All four allowed stock rearrangements leave the same value and the same complete physical sender offer, conditional on upstream inputs. They can encode at most three symbols using a trusted zero-jitter launch clock, two with one tick of jitter and one with two or more. No tested mode carries the four distinct operand pairs; a separate carrier still buys a real capability.

@@ -1,0 +1,11 @@
+{
+  "ident": 523,
+  "slug": "native-phase-side-channel",
+  "verdict": "Same-stock preparation encodes no extra symbol in the actual outgoing snapshot and at most three via timed arrival, defeated by two ticks of jitter.",
+  "bundle_sha256": "087707080d763cc5da3d1c3892acbbc423d91a252222250965ae7668c6be1e8f",
+  "bytes": 16555,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
