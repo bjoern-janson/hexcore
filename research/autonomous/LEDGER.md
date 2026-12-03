@@ -27,6 +27,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 021 · relay-quiet-hybrid | [Frozen assay and full archive](experiments/021-relay-quiet-hybrid/) | The mixed watchdog budget misses both criteria; reactive scheduling helps only with aligned evidence. | 21 |
 | 022 · relay-quiet-authority | [Frozen assay and full archive](experiments/022-relay-quiet-authority/) | Strict verification prevents corruption but the matched budget fails both repair and informative-cost gates. | 22 |
 | 023 · relay-local-authority | [Frozen assay and full archive](experiments/023-relay-local-authority/) | A local protection bit misses its strict target; frozen authority can harm reversal recovery. | 23 |
+| 024 · constructive-expressive-cut | [Frozen assay and full archive](experiments/024-constructive-expressive-cut/) | A supplied input-conditioned schedule is exactly the missing reversible gate, not acquired expressivity. | 24 |
 
 ## Consolidation rule
 

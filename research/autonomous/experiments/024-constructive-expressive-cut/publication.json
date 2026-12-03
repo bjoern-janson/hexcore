@@ -1,0 +1,13 @@
+{
+  "ident": 24,
+  "slug": "constructive-expressive-cut",
+  "verdict": "A supplied input-conditioned schedule is exactly the missing reversible gate, not acquired expressivity.",
+  "bundle_sha256": "3f743f36c167b4a787ded01db60253b9248ec5f07c4ebc406f8c14917beacac9",
+  "bytes": 8014,
+  "redacted": [
+    "hexcore-constructive-expressive-cut-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a sha256sum -c FREEZE.sha256 SOURCE.sha256 && (if test -f test_model.py; then python -m unittest -q test_model; fi) && tmp=$(mktemp -d) && python run.py \"$tmp/RAW.json\" && cmp RAW.json \"$tmp/RAW.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c FREEZE.sha256 SOURCE.sha256 && (if test -f test_model.py; then python -m unittest -q test_model; fi) && tmp=$(mktemp -d) && python run.py \"$tmp/RAW.json\" && cmp RAW.json \"$tmp/RAW.json\""
+}
