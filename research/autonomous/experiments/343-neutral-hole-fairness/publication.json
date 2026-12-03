@@ -1,0 +1,11 @@
+{
+  "ident": 343,
+  "slug": "neutral-hole-fairness",
+  "verdict": "A neutral physical move opens a valid repair route, but even fixed fair round robin can stall forever and unbiased attempts pay cubic path work.",
+  "bundle_sha256": "b9fe1e29f4dc74ac2d7ce4e6c92e80056ad61d534541567b61ef205f86f5ee00",
+  "bytes": 17996,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

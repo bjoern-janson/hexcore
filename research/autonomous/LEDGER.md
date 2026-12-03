@@ -346,6 +346,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 340 · conserved-envelope-integration | [Frozen assay and full archive](experiments/340-conserved-envelope-integration/) | Real local adaptation composes with a held physical future-role envelope, but equal-stock uniform beats all adaptive arms; post-test mutation defeats the certificate. | 340 |
 | 341 · guaranteed-floor-surplus | [Frozen assay and full archive](experiments/341-guaranteed-floor-surplus/) | A physical floor safeguards its own options, not the larger equal-total uniform set; genuine cut can favor adaptive service while shedding baseline roles. | 341 |
 | 342 · self-formed-provision-floor | [Frozen assay and full archive](experiments/342-self-formed-provision-floor/) | Genuine neutral-hole moves can form a physical floor without placement labels; strict leveling jams, and supplied uniform remains stronger for finite service. | 342 |
+| 343 · neutral-hole-fairness | [Frozen assay and full archive](experiments/343-neutral-hole-fairness/) | A neutral physical move opens a valid repair route, but even fixed fair round robin can stall forever and unbiased attempts pay cubic path work. | 343 |
 
 ## Consolidation rule
 

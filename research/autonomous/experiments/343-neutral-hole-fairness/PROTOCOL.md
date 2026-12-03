@@ -1,0 +1,3 @@
+# Does moving neutral holes guarantee floor formation, or buy only reachability?
+
+Frozen December 3, 2026 UTC, before implementation. Study 342 found that genuine neutral moves can form a floor in schedules where strict leveling jams. Distinguish constructive reachability, almost-sure completion under random independent contact, finite expected work, ordinary edge fairness, and an actual bounded adversarial guarantee. Test whether a neutral motion that spends no local occupancy potential requires additional physical direction/timing. Use exact finite-state reachability, periodic-fair schedule witnesses, and exact rational expected contact/waste counts for simple paths. Include line/branch/ring/cut controls and label any geometry or schedule information supplied.
