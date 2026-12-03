@@ -1,0 +1,2 @@
+# 520. One fixed six-edge brake for all held phases
+A single static mask over six of eight directed edges per ring suffices for the entire three-ring reusable computation, including indefinite service waits and serial rearm, across both idle stocks. The proven per-design minimum is five. No phase-specific mask selection or extra per-port clamp is needed; native computation still alternates between free and truly held phases.

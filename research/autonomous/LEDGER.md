@@ -523,6 +523,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 517 · native-local-capture | [Frozen assay and full archive](experiments/517-native-local-capture/) | Authentic last output contact alone replaces the extra reset sensor and common reset wait across all 12288 tested stages; real braking and conservation remain essential. | 517 |
 | 518 · native-handoff-affordance | [Frozen assay and full archive](experiments/518-native-handoff-affordance/) | Retaining the bit is strictly cheaper than retaining actual transfer and rearm: three versus four sender edges per design, four versus six across stocks. | 518 |
 | 519 · native-asynchronous-service | [Frozen assay and full archive](experiments/519-native-asynchronous-service/) | With genuine phase-dependent holds, all 4096 three-ring cases compose under arbitrary finite service delay and serial local rearm; preserving the bit alone fails all cases. | 519 |
+| 520 · native-one-brake | [Frozen assay and full archive](experiments/520-native-one-brake/) | One fixed six-edge mask across both stocks replaces phase mask selection and per-port rearm clamps; five edges suffice per stock. | 520 |
 
 ## Consolidation rule
 

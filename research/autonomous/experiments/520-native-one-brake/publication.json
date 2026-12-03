@@ -1,0 +1,11 @@
+{
+  "ident": 520,
+  "slug": "native-one-brake",
+  "verdict": "One fixed six-edge mask across both stocks replaces phase mask selection and per-port rearm clamps; five edges suffice per stock, full eight-edge braking is a simpler-operation baseline.",
+  "bundle_sha256": "78b9c869a21fc44adc09474bee0554e60b027b316726cd3554413aa801ce4688",
+  "bytes": 21907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
