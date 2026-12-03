@@ -56,6 +56,8 @@ A [conserved occupancy tag](research/autonomous/integration/physical-occupancy-t
 
 A [conserved service spare](research/autonomous/integration/collision-reserve/) can instead pay for both early contacts without reading deadline order. The real idle tail repays the unit on repeated matched blocks, but return delay, absent startup credit or missing receipt exclusion breaks the guarantee.
 
+[Transporting named work on one side route](research/autonomous/integration/shared-named-bypass/) avoids a duplicate identity channel, but a usable passing bay does not by itself ensure a local rule can coordinate passage. Fixed yields can deadlock physically feasible layouts.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

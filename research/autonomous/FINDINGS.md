@@ -61,3 +61,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **251–260.** Meter real physical work to bound interference. Conditional support, not marginal frequency, governs random fairness. A bounded conserved occupancy tag can combine preparation and local branching without remote wiring or a copied logical bit, in one-shot scope only. [Consolidation 026](consolidations/026.md).
 
 - **261–270.** Passive exploration requires timely physical support, not just positive marginal opportunity. Relative order and timely service can substitute for each other in bounded matched families. A conserved spare with local receipt exclusion can recover its early spend in an actual idle tail. [Consolidation 027](consolidations/027.md).
+
+- **271–280.** A mobile clamp can use actual receipt as its memory, and local mechanical hold plus authorization can remove paid stabilization stock. Physical tags can ride an appropriate shared route without duplicate transport, but an independent passing bay and timing order still matter. [Consolidation 028](consolidations/028.md).

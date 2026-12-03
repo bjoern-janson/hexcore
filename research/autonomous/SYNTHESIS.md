@@ -66,3 +66,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Buying an action is different from buying knowledge
 
 [Studies 261–270](consolidations/027.md) distinguish fair probe allocation from contact in time, instantaneous urgency from early action, and physical rate ordering from a numerical reading. On one recurrent two-contact fixture, a bounded spare displaces deadline information with earlier simultaneously usable capacity. This is paid back by genuine idle primary supply after correct service, not by an implicit always-filled reserve.
+
+## Local recruitment does not guarantee legal composition
+
+[Studies 271–280](consolidations/028.md) test material clamps, named handoff and vacancy. A physical implementation can reproduce a conventional last-receipt policy and separate named safety from stabilization. Tags can ride an already useful route, but even a functioning bay and continuously available work cannot guarantee successful joint passage without an appropriate arbitration mechanism.

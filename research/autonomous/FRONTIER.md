@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–270 are published and verified. Start after the newest completed ledger entry; study 271 is the first planned step after this checkpoint.
-2. The first 270 studies are consolidated. Consolidate at 280 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–280 are published and verified. Start after the newest completed ledger entry; study 281 is the first planned step after this checkpoint.
+2. The first 280 studies are consolidated. Consolidate at 290 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 270](experiments/270-collision-reserve-integration/) admits a deadline-blind recurring spare for two clearable physical contacts. An actual idle tail repays the early unit in the same model; late recharge and duplicate receipt break it. [Consolidation 027](consolidations/027.md) compares plausible alternatives and traces the relocated requirement.
+[Study 280](experiments/280-shared-bypass-named-flow/) lets genuinely named opposing travel share a real passing bay while old work remains live. The supplied local yield deadlocks in 36 of 66 offline-feasible layouts. [Consolidation 028](consolidations/028.md) isolates coordination, physical setting, tag movement and true reachability.
 
-## Study 271: does hidden collision width imply more conserved reserve?
+## Study 281: can a local bay choose its own passing priority?
 
-[Frozen prospective protocol](frontier/271-protocol.md). Test the number of simultaneous acts needed before a hidden earliest close is distinguishable, and physical recovery of that spend over mixed requests, without an assumed known late deadline. Compare the standard ranked policy with supplied deadlines. Preserve failures under stale receipt, loss of a legal contact or later replenishment. After the lower bound, prefer moving to a locally generated option or a qualitatively new interface over repeating the same slot sweep.
+[Frozen prospective protocol](frontier/281-protocol.md). Test symmetric competing contact, timely acquisition and physical tie breaking under hidden relative arrival. Count arbitral state and propagation, not just anonymous motion; retain unsupported arrival/geometry counterexamples. After assaying local arbitration, investigate whether more generally a path can be physically recruited rather than assuming any useful bay already exists.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/027.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/028.md).
