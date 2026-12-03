@@ -1,0 +1,11 @@
+{
+  "ident": 500,
+  "slug": "shared-prefix-reserve-integration",
+  "verdict": "Real local priority can protect both finite duties at equal stock under timely return, but every scoped gain gives up some genuine outside borrowing.",
+  "bundle_sha256": "c55488bf160a2938ab880494c7fb9b5f8a849a0c77f4a62e1751351041682734",
+  "bytes": 26205,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

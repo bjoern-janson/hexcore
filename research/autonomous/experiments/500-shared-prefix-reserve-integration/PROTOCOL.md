@@ -1,0 +1,3 @@
+# Can an actual protected upcoming duty share stock with later recovery?
+
+Freeze before implementation for integration 037. Combine 495's conserved paid duties, 496's genuine return dependence, 497's prefix obligation and 499's refusal to spend scarce early stock on the later job. Test a real local reserve slice tied to an already authorized urgent duty: it changes which pool genuine temporary removal can reach, and is released only by actual completion. Compare unprotected aggregate promise, independently funded bridge, scope-broken protected slice, and a conventional ring-fenced schedule. No role forecaster, no new total material disguised as a reserve.
