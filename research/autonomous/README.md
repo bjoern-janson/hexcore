@@ -123,3 +123,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 050](consolidations/050.md): real retained work, timely reserves and physically enforced dependencies preserve some conditional options without prediction. This checkpoint turns the next experiments toward earned scope on distinct substrates.
 
 [Consolidation 051](consolidations/051.md) documents native cascaded nonlinear motion, selected local timing and genuine recovery. Output does not by itself certify reusable reset.
+
+[Consolidation 052](consolidations/052.md): three native traffic rings form a recurrent Boolean cascade under arbitrary finite port-service delay in the tested same-stock family. A single physical restraint replaces several separate modes. This removes a specific control requirement, not actuators, authored topology, native dynamics or the collective release barrier.

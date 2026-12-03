@@ -85,3 +85,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 511, actual native reset after output
 
 [Consolidation 051](consolidations/051.md) documents a scoped two-stage nonlinear traffic computation, real handoff and timing recovery. [Integration 038](integration/endogenous-cascade/) physically composes same-stock local recovery, selective stopping, material cascade and actual local read. [511 prospective protocol](frontier/511-protocol.md) tests restoring readiness after truly variable output phase.
+
+## Current: 521, replace collective release
+
+[Consolidation 052](consolidations/052.md) separates truth, continued physical use, and authentic durable retirement. [Integration 039](integration/recurrent-held-traffic/) closes three-ring service under arbitrary finite port delays without separately fitted restraint modes. [521 prospective protocol](frontier/521-protocol.md) asks whether authentic local contacts can replace the remaining shared release and permit real overlap.

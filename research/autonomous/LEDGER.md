@@ -616,3 +616,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 041](consolidations/041.md) covers studies 401–410. [Integration 028](integration/unclocked-gated-growth/) combines real work-grown transport with a minimal qualified old receipt test. Resume from [411 frozen protocol](frontier/411-protocol.md).
 
 [Consolidation 042](consolidations/042.md) covers studies 411–420. [Integration 029](integration/use-built-atomic-continuation/) binds genuinely grown old continuation to an early physical exchange. Resume from [421 frozen protocol](frontier/421-protocol.md).
+
+[Consolidation 052](consolidations/052.md) covers studies 511–520. [Integration 039](integration/recurrent-held-traffic/) joins native three-ring computation, held constructive handoff and recurrent rearm with a single fixed brake. Resume from the [521 frozen protocol](frontier/521-protocol.md).
