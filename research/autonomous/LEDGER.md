@@ -304,6 +304,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 298 · interrupted-work-checkpoint | [Frozen assay and full archive](experiments/298-interrupted-work-checkpoint/) | Retained partial work buys timely secondary completion under causal persistence; hidden semantic swaps turn unused saved context into wrong credit. | 298 |
 | 299 · common-work-futures | [Frozen assay and full archive](experiments/299-common-work-futures/) | Common physically prepared work supports both continuations before the reveal; incomparable option sets do not imply a predictive ranking. | 299 |
 | 300 · recurring-common-affordance | [Frozen assay and full archive](experiments/300-recurring-common-affordance/) | A genuinely common returned fixture can support every hidden branch sequence under the exact physical return-plus-mount-and-act bound. | 300 |
+| 301 · return-earned-route-memory | [Frozen assay and full archive](experiments/301-return-earned-route-memory/) | Aligned real return marks substitute for cached path credit; honest returns through wrong-way decoys can instead reinforce useless outward routes. | 301 |
 
 ## Consolidation rule
 

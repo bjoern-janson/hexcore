@@ -1,0 +1,11 @@
+{
+  "ident": 301,
+  "slug": "return-earned-route-memory",
+  "verdict": "Aligned real return marks substitute for cached path credit; honest returns through wrong-way decoys can instead reinforce useless outward routes.",
+  "bundle_sha256": "153549dd7ac642362978b8d5c9bf3c999cda9b8771f3b5d8140ecb5b5956fbe3",
+  "bytes": 748068,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
