@@ -277,6 +277,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 271 · width-scaled-collision | [Frozen assay and full archive](experiments/271-width-scaled-collision/) | Hidden earliest rank can force one ready spare per extra simultaneous contact; mixed recurrence repays that capacity only under timely tail slack. | 271 |
 | 272 · contact-bound-connector | [Frozen assay and full archive](experiments/272-contact-bound-connector/) | A local actual-flow clamp is exactly equivalent to conventional last receipt under matched motions; delayed demand and temporary starvation can still alias. | 272 |
 | 273 · shared-opportunity-connectors | [Frozen assay and full archive](experiments/273-shared-opportunity-connectors/) | Two flux clamps can cooperate under vacancy but make an exact line cut trap; a ring bypass changes reachability. | 273 |
+| 274 · atomic-contact-handoff | [Frozen assay and full archive](experiments/274-atomic-contact-handoff/) | A productive atomic handoff can bridge the vacancy cut without co-location, but anonymous material totals hide incumbent identity loss. | 274 |
 
 ## Consolidation rule
 

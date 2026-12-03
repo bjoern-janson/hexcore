@@ -1,0 +1,11 @@
+{
+  "ident": 274,
+  "slug": "atomic-contact-handoff",
+  "verdict": "A productive atomic handoff can bridge the vacancy cut without co-location, but anonymous material totals hide incumbent identity loss.",
+  "bundle_sha256": "027ac94f3ce656d1e96133f1df2e02757d1abded94e34104f565888dafe0c11d",
+  "bytes": 89237,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

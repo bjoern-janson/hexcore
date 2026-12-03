@@ -1,0 +1,11 @@
+# A local handoff can cross a live cut, by giving up connector identity
+
+Keep station capacity at one. If a free connector arrives at a working joint and the next neighbor in that direction is actually vacant, an atomic advance lets the incoming connector take the joint while its partner moves onward. In the line cut this lifts expected actual material delivery from 24 to 40.25 units; the mirrored orientation is identical. Both contacts receive at least once with probability 0.9578 over 24 ticks, not certainty. The original productive identity, however, remains at the cut throughout with probability only 0.00024. This is safe only when the outlet can accept interchangeable carriers or identity is separately preserved.
+
+The splice does not need a second simultaneous joint at the bottleneck, but it does need one legal further destination, two real adjacent moves, an atomic local directional handoff, and anonymous acceptance of the replacement. It cannot provide any advance through an endpoint lacking the further neighbor; the endpoint control's other path can already work without it. Waiting for quiet cannot unlock a perpetually productive cut; a periodic vacancy clock improves that fixture only modestly and sacrifices other service. Giving a planner clairvoyance does not rescue the exact forced reject rule. With unrestricted independent local motions and their vacancy condition a planner reaches 45; giving it the distinct parallel handoff action reaches 46. These numbers compare action families, not benchmarks that silently allow the same structural primitive.
+
+The result composes actual uptake with continued movement in a finite pressure-free transport analogue; it is not evidence that fixed contact geometry or durable identity has emerged. Exact per-tick probabilities, successful support and movement debit are preserved. Run `bash run.sh`, then `sha256sum -c MANIFEST.sha256`. Standard-library Python only.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `027ac94f3ce656d1e96133f1df2e02757d1abded94e34104f565888dafe0c11d`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
