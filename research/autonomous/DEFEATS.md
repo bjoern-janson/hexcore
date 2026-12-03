@@ -99,3 +99,5 @@ Verified entries will be appended with their backfilled evidence.
 - **451–460.** Storage-free in-flight availability, universal circulation, unconditional retiming, jitter as reliable reserve, scalar width on patchy windows, unsafely long grants, fake self-key authority, and fixed old-path delay all fail their stronger comparisons. [Consolidation 046](consolidations/046.md).
 
 - **461–470.** Latest contact as occupied identity, optimistic vacancy, nominal bypass, one-berth theorem as online guarantee, true-but-costly measurement, role-only phase scope, nominal transforms and universal continuous contact all fail their stated controls. [Consolidation 047](consolidations/047.md).
+
+- **471–480.** Nominal rollback, reversal of consumed stock, early re-forming under old obligations, shared peak as independent drive, stale overload evidence, unconditional venting, presumed counterload and net-only eligibility fail their controls. [Consolidation 048](consolidations/048.md).

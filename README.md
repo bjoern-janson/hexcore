@@ -101,3 +101,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 046](research/autonomous/consolidations/046.md) follows where storage and phase coordination go when physical handoffs replace separate controls.
 
 [Consolidation 047](research/autonomous/consolidations/047.md) distinguishes offline storage sufficiency from online uncertainty, and tests actual neutral work that can be bound later.
+
+[Consolidation 048](research/autonomous/consolidations/048.md) tests whether valid return, simultaneous work and productive local scope can compose rather than merely share an observed success count.

@@ -115,3 +115,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 046](consolidations/046.md): mathematical phase coverage, actual safe authorization and timely useful delivery are separate; local custody and a real scoped grant can compose.
 
 [Consolidation 047](consolidations/047.md) separates one-berth schedule capacity, late choice insulation and actual transformable preparation. A passed one-tick schedule theorem does not prove a causal controller.
+
+[Consolidation 048](consolidations/048.md) separates physically recovered work, genuine concurrent inputs and reliable productive interlocks. Folded operations still require real output support.

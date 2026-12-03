@@ -1,0 +1,5 @@
+# Integration 035: Accept useful overlap, recover when it truly carries
+
+[Study 480](../../experiments/480-productive-coupling-integration/) combines required old output and genuine new work through a productive local interlock. One real simultaneous opposite stroke needs no intermediate held pressure when both sources and work floors are physically available. An authentic old return can instead store a true one-slot relief state for a staggered new job. These are distinct affordances: live-only with no storage has authentic positives, but physically loses carry-only cases. A hybrid must pay for both interfaces.
+
+The exact same-hardware control wins compared to eager local scheduling. A net-only threshold can give unchanged true throughput in a finite slice while initiating real invalid drive; it misses productive-force and authorization prerequisites. A useful current-motion interlock can remove a separate check, not the physical distinction or an independent source of reliable authority.
