@@ -1,0 +1,7 @@
+# 498. Real permission to reorder can substitute for a temporary material bridge
+
+If an early smaller duty genuinely may be served first, it can use the available stock while leaving a later slot and returned stock for a larger job. In the clear same-deadline witness only that physically authorized order works without funding extra initial stock. Choosing the smallest available job regardless of urgency is weaker; when the larger job truly expires first, that order loses physically useful completion.
+
+Across 15,552 one-return scheduling fixtures, fixed old-first completes 5,928. Exact reordering reaches 8,009 and the causal rule choosing the earliest-deadline *affordable* job matches all 8,009 in this bounded two-job/single-return family. Smallest-affordable gives 5,998. A physical bridge up to two units with fixed order supports 8,078 under a different resource allocation. In 3,888 early/late return families the tested exact robust schedule and individual-world bounds coincide at 1,946; no cross-world gap appears in this family. This is not a universal earliest-deadline theorem for multiple deliveries or partial resource promises.
+
+The frozen illustrative order witness initially supplied two returned units where three are physically necessary; the failure and corrected comparison are both retained. Genuine permission to reorder can replace real prefunded material in a scoped case. No action gets to ignore a real precedence, consume future stock early, or treat a receipt as available before arrival.

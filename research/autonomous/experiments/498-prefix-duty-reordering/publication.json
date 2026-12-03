@@ -1,0 +1,11 @@
+{
+  "ident": 498,
+  "slug": "prefix-duty-reordering",
+  "verdict": "Genuine permission to reorder can replace a paid bridge in a one-return scope; urgency and constructive deadlines still pay.",
+  "bundle_sha256": "951985e8c8510a89a77a5db5371869ef71dfbdaf4fcc735fb83bd2b31fec6c5b",
+  "bytes": 23495,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

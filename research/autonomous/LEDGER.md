@@ -501,6 +501,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 495 · consumable-threshold-composition | [Frozen assay and full archive](experiments/495-consumable-threshold-composition/) | Individual current thresholds do not add up to a conserved reservation for both roles; real scope and subsequent material keep joint policy possible. | 495 |
 | 496 · joint-transfer-envelope | [Frozen assay and full archive](experiments/496-joint-transfer-envelope/) | Authentic coupled net return can preserve joint availability without predicting either marginal; same marginals with broken coupling defeat it. | 496 |
 | 497 · coupled-prefix-liquidity | [Frozen assay and full archive](experiments/497-coupled-prefix-liquidity/) | Even authentic eventual net recovery cannot meet a missed earlier deadline; a true prefix guarantee requires real early stock or a paid bridge. | 497 |
+| 498 · prefix-duty-reordering | [Frozen assay and full archive](experiments/498-prefix-duty-reordering/) | Genuine permission to reorder can replace a paid bridge in a one-return scope; urgency and constructive deadlines still pay. | 498 |
 
 ## Consolidation rule
 
