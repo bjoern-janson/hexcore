@@ -1,0 +1,11 @@
+{
+  "ident": 116,
+  "slug": "toom-phase-invariant",
+  "verdict": "Antipodal sampling preserves XOR under unknown rotation with exact extra observation requirements under loss.",
+  "bundle_sha256": "c470f22d380a0886f732de5abb47edb836066d842918d7b51e27bf75216a7f6a",
+  "bytes": 32163,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -119,6 +119,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 113 · excitable-weld | [Frozen assay and full archive](experiments/113-excitable-weld/) | A non-reopening material status preserves winding while sacrificing later repair. | 113 |
 | 114 · excitable-local-permission | [Frozen assay and full archive](experiments/114-excitable-local-permission/) | A renewable local unlock authenticates timing without buying robust reversal. | 114 |
 | 115 · toom-aperture | [Frozen assay and full archive](experiments/115-toom-aperture/) | Toom orientation changes whether a pinned aperture can reverse stored state under matched control. | 115 |
+| 116 · toom-phase-invariant | [Frozen assay and full archive](experiments/116-toom-phase-invariant/) | Antipodal sampling preserves XOR under unknown rotation with exact extra observation requirements under loss. | 116 |
 
 ## Consolidation rule
 
