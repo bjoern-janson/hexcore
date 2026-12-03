@@ -307,6 +307,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 301 · return-earned-route-memory | [Frozen assay and full archive](experiments/301-return-earned-route-memory/) | Aligned real return marks substitute for cached path credit; honest returns through wrong-way decoys can instead reinforce useless outward routes. | 301 |
 | 302 · return-eligibility-marks | [Frozen assay and full archive](experiments/302-return-eligibility-marks/) | Local scratch matches a cached trajectory intersection only with a real clean scope or matching physical provenance. | 302 |
 | 303 · local-undo-route-trace | [Frozen assay and full archive](experiments/303-local-undo-route-trace/) | A rooted tree physically clears its useful trace via local undo, but one supplied chord can leave stale eligibility after a real return. | 303 |
+| 304 · remote-eligibility-clearance | [Frozen assay and full archive](experiments/304-remote-eligibility-clearance/) | Remote stale eligibility needs causal arrival, nonrecycled physical identity, or explicit blocked-reuse timing instead of an assumed free sweep. | 304 |
 
 ## Consolidation rule
 

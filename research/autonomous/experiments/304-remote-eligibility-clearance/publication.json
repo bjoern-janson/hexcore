@@ -1,0 +1,11 @@
+{
+  "ident": 304,
+  "slug": "remote-eligibility-clearance",
+  "verdict": "Remote stale eligibility needs causal arrival, nonrecycled physical identity, or explicit blocked-reuse timing instead of an assumed free sweep.",
+  "bundle_sha256": "f0ffc5419b19aa45516d4d203dfdeb176c0198b28a4ac981bb6982c02fcadecf",
+  "bytes": 9118,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
