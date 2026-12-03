@@ -1,0 +1,11 @@
+{
+  "ident": 251,
+  "slug": "courier-depletion-fairness",
+  "verdict": "Actual local depletion cannot prevent starvation under adversarial refill; refractory storage restrictions move rather than erase the fairness state.",
+  "bundle_sha256": "0e4694b2c756c690b5c120e78869540675722e390d400162bf542d78d18a8de2",
+  "bytes": 5278,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
