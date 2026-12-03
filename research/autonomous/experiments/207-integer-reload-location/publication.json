@@ -1,0 +1,11 @@
+{
+  "ident": 207,
+  "slug": "integer-reload-location",
+  "verdict": "Changing reload placement preserves complete-state distinction in 15 of 16 live-writer pairs but rescues no fixed-valve service; retirement serves six.",
+  "bundle_sha256": "eb4cf52fe44d45bfa131f3baab4d2872f211caf2ef13385f4c004b3aead548f9",
+  "bytes": 36888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

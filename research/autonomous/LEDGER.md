@@ -210,6 +210,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 204 · integer-unbounded-offer-certificate | [Frozen assay and full archive](experiments/204-integer-unbounded-offer-certificate/) | An exact finite quotient proves the scoped valve survives unbounded surplus and arbitrary bursts at capacity four; less storage needs staged arrivals. | 204 |
 | 205 · integer-writing-while-mounted | [Frozen assay and full archive](experiments/205-integer-writing-while-mounted/) | Writer retirement and late receiver mounting are separately necessary for the tested composite; either elimination creates exact aliasing or early commitment. | 205 |
 | 206 · integer-persistent-writer-band | [Frozen assay and full archive](experiments/206-integer-persistent-writer-band/) | All 33 persistent band/static assignments alias exactly at service time in the calibrated task; only the original writer retired after writing passes. | 206 |
+| 207 · integer-reload-location | [Frozen assay and full archive](experiments/207-integer-reload-location/) | Changing reload placement preserves complete-state distinction in 15 of 16 live-writer pairs but rescues no fixed-valve service; retirement serves six. | 207 |
 
 ## Consolidation rule
 
