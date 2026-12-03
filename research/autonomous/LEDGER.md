@@ -208,6 +208,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 202 · integer-fuel-dose-margin | [Frozen assay and full archive](experiments/202-integer-fuel-dose-margin/) | Capacity four does not limit cumulative spend: exact safe dose window 4–5, and later refill can irreversibly misdeliver. | 202 |
 | 203 · integer-local-source-valve | [Frozen assay and full archive](experiments/203-integer-local-source-valve/) | An inlet pressure interlock replaces split fuel and survives arbitrary 4–10 unit supply in one reload; locked transfer remains defeated. | 203 |
 | 204 · integer-unbounded-offer-certificate | [Frozen assay and full archive](experiments/204-integer-unbounded-offer-certificate/) | An exact finite quotient proves the scoped valve survives unbounded surplus and arbitrary bursts at capacity four; less storage needs staged arrivals. | 204 |
+| 205 · integer-writing-while-mounted | [Frozen assay and full archive](experiments/205-integer-writing-while-mounted/) | Writer retirement and late receiver mounting are separately necessary for the tested composite; either elimination creates exact aliasing or early commitment. | 205 |
 
 ## Consolidation rule
 

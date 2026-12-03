@@ -1,0 +1,11 @@
+{
+  "ident": 205,
+  "slug": "integer-writing-while-mounted",
+  "verdict": "Writer retirement and late receiver mounting are separately necessary for the tested composite; either elimination creates exact aliasing or early commitment.",
+  "bundle_sha256": "91f4dd27511085abd61b21a957dfe41d15ab12ad56c645d74bd63333d121fd87",
+  "bytes": 37350,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
