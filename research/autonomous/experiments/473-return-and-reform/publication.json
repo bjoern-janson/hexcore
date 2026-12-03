@@ -1,0 +1,11 @@
+{
+  "ident": 473,
+  "slug": "return-and-reform",
+  "verdict": "Actual return and transformation can share elapsed time only under compatible physical co-location with genuine old release; correct form without return still fails.",
+  "bundle_sha256": "97ecf9b541329e14df696053f536fa1d6157399845c3d68dae0fa1cb7dd97036",
+  "bytes": 76184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

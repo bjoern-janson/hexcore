@@ -1,0 +1,3 @@
+# Can returning stock reform itself in transit without charging the wrong old job?
+
+Freeze before implementation. Study 472 separates actual return time from useful transformation. Test real in-flight overlap: same real body can advance its next physical shape while traveling back, but only after its old recipient has actually finished needing its previous form. Compare conventional separate timing, constrained concurrent transport and transformation, actual incompatible custody change, and strongest ordinary dedicated parallel transport. No future role prediction or claiming transit itself produces desirable form.

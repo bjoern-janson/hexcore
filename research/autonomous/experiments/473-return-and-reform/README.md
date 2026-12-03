@@ -1,0 +1,7 @@
+# 473. Return and reshaping can share a clock, but not a body still needed by the old recipient
+
+A real loaned body can begin its next shape change while traveling back, rather than waiting until its return completes. This helps only where the actual return route supports the operation **after** the old recipient releases its obligation. In the clear case two return ticks can each perform a concurrent genuine shape step, and the same body reaches the later output deadline. A separate serial schedule misses it. A correct-looking changed body lost at the return boundary does not complete service.
+
+Across 8,000 recorded cases, strict serial provides 1,804 correct dual outputs; exact compatible overlap provides 2,141. The simple use-all-available compatible policy matches that same-hardware bound in this monotone assay. The naive earlier-than-release arm violates old shape custody in 6,400 cases. There are also 730 actual in-transit completions of form whose body does not reach the output. A true spare preformed body is a stronger volume control, not equal storage.
+
+Ordinary pipelining with the same co-located actuator supplies the same behavior. The mechanism removes elapsed idle time in a narrow physical scope, not the energy, transport, present body, actuator, or need for genuine old release. Pressure from a previous successful receipt is not a license to reshape material still owed on that role.
