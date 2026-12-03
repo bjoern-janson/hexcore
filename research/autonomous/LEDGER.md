@@ -31,6 +31,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 025 · affordable-reach | [Frozen assay and full archive](experiments/025-affordable-reach/) | Exposed operator tables improve bounded-cost reach while full closure is unchanged. | 25 |
 | 026 · shortcut-custody | [Frozen assay and full archive](experiments/026-shortcut-custody/) | A one-transposition promise makes a targeted witness cheap but fails beyond the declared edit class. | 26 |
 | 027 · shortcut-promise | [Frozen assay and full archive](experiments/027-shortcut-promise/) | A partner probe rejects single 3-cycles while disjoint swaps can impersonate a permitted edit. | 27 |
+| 028 · shortcut-gauge | [Frozen assay and full archive](experiments/028-shortcut-gauge/) | Composition can survive coordinated hidden changes even when neither old component is safe alone. | 28 |
 
 ## Consolidation rule
 
