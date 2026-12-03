@@ -1,0 +1,11 @@
+{
+  "ident": 482,
+  "slug": "dominated-witness-option",
+  "verdict": "A physically stronger specimen redundant under fixed old logic can become the only passing retained retest under stricter demand; unchanged scope still favors low evidence.",
+  "bundle_sha256": "ceb670dd17396df98059b8ea8b3423ec584068731e2bf0ec1f9b90de8fe90f88",
+  "bytes": 84511,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# Can an old dominated success become the more valuable specimen after the work law changes?
+
+Freeze before implementation. Study 481's Pareto-minimum archive is lossless for proving unchanged upward-closed scope, but it deliberately discards stronger actual prepared samples. Probe whether a physically retained stronger sample can be revalidated and become decisive under a real stricter load law. Separate past observation from current physical custody and matched retest cost. Compare ordinary low-frontier compression, retaining upper load, mixed anchors, random fixed budget, full history, and mechanically known threshold. No old certificate automatically transfers across scope.

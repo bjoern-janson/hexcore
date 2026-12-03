@@ -485,6 +485,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 479 · counterload-force-floor | [Frozen assay and full archive](experiments/479-counterload-force-floor/) | Net balance does not certify productive force or provenance; co-presence, actual work floors and opposed scope independently constrain a correct coupled action. | 479 |
 | 480 · productive-coupling-integration | [Frozen assay and full archive](experiments/480-productive-coupling-integration/) | Real productive-force interlock composes live and carried counterload; actual scope and paid timing restrict the simplified reactive policy. | 480 |
 | 481 · joint-force-calibration | [Frozen assay and full archive](experiments/481-joint-force-calibration/) | Separate passing minima can splice an unsafe joint load; genuine Pareto witnesses compress safely only under a verified unchanged monotone work law. | 481 |
+| 482 · dominated-witness-option | [Frozen assay and full archive](experiments/482-dominated-witness-option/) | A physically stronger specimen redundant under fixed old logic can become the only passing retained retest under stricter demand; unchanged scope still favors low evidence. | 482 |
 
 ## Consolidation rule
 
