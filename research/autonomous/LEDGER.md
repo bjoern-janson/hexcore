@@ -102,3 +102,5 @@ Every ten substantive adjudicated experiments, append a dated consolidation in `
 [Consolidation 006: studies 051–060](consolidations/006.md)
 
 [Consolidation 007: studies 061–070](consolidations/007.md)
+
+[Consolidation 008: studies 071–080](consolidations/008.md)

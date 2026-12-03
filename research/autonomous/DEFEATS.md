@@ -19,3 +19,5 @@ Verified entries will be appended with their backfilled evidence.
 - **051–060 · Sixth consolidation.** Admitted traffic does not imply preserved spacing, fixed sink-threshold read and single snapshots miss reusable nonlinear distinctions, and stale corrective returns can oscillate. [Evidence and scope](consolidations/006.md).
 
 - **061–070 · Seventh consolidation.** New charge lacks usable old ports; parity preservation is not stable functional readout, and presence of an invariant does not license skewed sensor samples. [Exact scopes](consolidations/007.md).
+
+- **071–080 · Eighth consolidation.** Pressure alarms miss quiet opportunity, inflow overstates delivered service, and broad stock pooling can lose after loss/energy costs are considered. [Cost accounting](consolidations/008.md).

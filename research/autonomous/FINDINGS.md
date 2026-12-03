@@ -21,3 +21,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **051–060 · Sixth consolidation.** A stable cyclic context can select different functions on a fixed interface, with an explicit temporal-decoding budget and an exact conventional counter explanation. [Controls](consolidations/006.md).
 
 - **061–070 · Seventh consolidation.** Quotient-based compartments compose at settled boundaries; directional drainage removes needless burn, and a twin difference can remove settling under the declared atomic mode. [Evidence versus remaining cost](consolidations/007.md).
+
+- **071–080 · Eighth consolidation.** Delayed binding, common paths and standby capacity can preserve useful options without delivery forecasts, but dependence of failures and actuator deadlines determine the real joint policy set. [Partial order and controls](consolidations/008.md).
