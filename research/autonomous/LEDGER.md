@@ -275,6 +275,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 269 · retained-rate-reuse | [Frozen assay and full archive](experiments/269-retained-rate-reuse/) | Old exact rates suffice under the tested correlated drift, reduce but do not erase fresh evidence under bounded independent change. | 269 |
 | 270 · collision-reserve-integration | [Frozen assay and full archive](experiments/270-collision-reserve-integration/) | One conserved spare closes an deadline-blind recurrent service cycle after funding, but return latency or stale eligible state defeats it. | 270 |
 | 271 · width-scaled-collision | [Frozen assay and full archive](experiments/271-width-scaled-collision/) | Hidden earliest rank can force one ready spare per extra simultaneous contact; mixed recurrence repays that capacity only under timely tail slack. | 271 |
+| 272 · contact-bound-connector | [Frozen assay and full archive](experiments/272-contact-bound-connector/) | A local actual-flow clamp is exactly equivalent to conventional last receipt under matched motions; delayed demand and temporary starvation can still alias. | 272 |
 
 ## Consolidation rule
 

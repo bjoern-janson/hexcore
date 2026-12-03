@@ -1,0 +1,11 @@
+{
+  "ident": 272,
+  "slug": "contact-bound-connector",
+  "verdict": "A local actual-flow clamp is exactly equivalent to conventional last receipt under matched motions; delayed demand and temporary starvation can still alias.",
+  "bundle_sha256": "ffa9c0c020a2448439e981729a8fd1558744a06e80b72fe9c25387df3ec1055e",
+  "bytes": 22053,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
