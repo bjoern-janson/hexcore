@@ -103,6 +103,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 097 · excitable-phase | [Frozen assay and full archive](experiments/097-excitable-phase/) | Prepared phase persistence, formation from rest, and valid readout are separate finite-state facts. | 97 |
 | 098 · excitable-local-handoff | [Frozen assay and full archive](experiments/098-excitable-local-handoff/) | A neighbor-phase guard preserves winding without a synchronized scheduler under declared updates. | 98 |
 | 099 · excitable-write | [Frozen assay and full archive](experiments/099-excitable-write/) | A second appropriately timed excitation can write a winding that one pulse cannot create. | 99 |
+| 100 · excitable-sensor-cut | [Frozen assay and full archive](experiments/100-excitable-sensor-cut/) | A full local phase triple is required for certain bounded guarded writes under this electrode model. | 100 |
 
 ## Consolidation rule
 

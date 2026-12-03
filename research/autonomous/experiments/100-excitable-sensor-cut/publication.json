@@ -1,0 +1,11 @@
+{
+  "ident": 100,
+  "slug": "excitable-sensor-cut",
+  "verdict": "A full local phase triple is required for certain bounded guarded writes under this electrode model.",
+  "bundle_sha256": "573c4734892cafa94f6a9405140fb7ae86dc1712f9b48decbee740382f8e699c",
+  "bytes": 15467,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
