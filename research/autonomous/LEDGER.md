@@ -496,6 +496,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 490 · productive-calibration-integration | [Frozen assay and full archive](experiments/490-productive-calibration-integration/) | Real productive revalidation can preserve one operation only if its authentic evidence describes the actual remaining body after work and within live scope. | 490 |
 | 491 · physical-witness-consumption | [Frozen assay and full archive](experiments/491-physical-witness-consumption/) | A physically co-worn witness can replace a separate inspection within authenticated wear scope only; independent depletion leaves true old evidence stale. | 491 |
 | 492 · breakaway-witness | [Frozen assay and full archive](experiments/492-breakaway-witness/) | A true immediate break can revoke its own stale permission without severity sensing, but missed scope, delay and harmless revocation still cost. | 492 |
+| 493 · breakaway-threshold-family | [Frozen assay and full archive](experiments/493-breakaway-threshold-family/) | One real threshold link replaces capacity diagnosis for a fixed decision; multiple possible discrete demands require actual additional cuts or a verified gap. | 493 |
 
 ## Consolidation rule
 

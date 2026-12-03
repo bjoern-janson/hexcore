@@ -1,0 +1,11 @@
+{
+  "ident": 493,
+  "slug": "breakaway-threshold-family",
+  "verdict": "One real threshold link replaces capacity diagnosis for a fixed decision; multiple possible discrete demands require actual additional cuts or a verified gap.",
+  "bundle_sha256": "d923558563620eab9ff9cdd3e6f32e08bd9bc9086c2553cd0655546e65e0edba",
+  "bytes": 21582,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

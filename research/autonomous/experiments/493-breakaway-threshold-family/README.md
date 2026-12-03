@@ -1,0 +1,7 @@
+# 493. One true breakaway threshold answers one meaningful late question
+
+If only one fixed required load will matter, one genuinely coupled threshold link can safely answer it without estimating the whole current capacity. If several different loads remain possible and every integer capacity is physically possible, a bank with k monotone thresholds can make at most k meaningful division cuts. To answer each selected demand exactly, each distinct nontrivial demand boundary must actually be represented. Where a verified physical gap collapses two nominal thresholds into the same division, one link can legitimately serve both.
+
+In 162 matched demand families with a fully occupied capacity range and one mounted link, exactly eight are completely covered, the single-demand families. The same hardware covers 75 on the narrower range 2–6 and 34 on the gapped range {0,2,7,8}, because several requested labels do not imply different decisions. Across 3,240 exact finite comparisons, a matched best threshold choice outperforms coarse fixed placements, but a real escaped loss of only one unit can still falsely grant service, including where the intact calibrated chosen family was complete.
+
+The trade is between physically stored criteria and a later actual measurement. This is conventional ordered partition reasoning; the retained mark does not reduce future task distinctions unless a verified material invariant makes them equivalent. No universal predictive value or performance of unverified hardware is claimed.
