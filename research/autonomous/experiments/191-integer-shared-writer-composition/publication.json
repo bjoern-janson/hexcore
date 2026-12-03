@@ -1,0 +1,11 @@
+{
+  "ident": 191,
+  "slug": "integer-shared-writer-composition",
+  "verdict": "Two physical write/read tasks coexist when a common distal node is physically inert; that does not establish active pressure composition.",
+  "bundle_sha256": "057618a6ec1f8912750e632511ea43ac2f38c3eb42229ca7aa9a2824c93b661c",
+  "bytes": 7018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
