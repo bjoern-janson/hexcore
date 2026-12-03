@@ -1,0 +1,11 @@
+{
+  "ident": 76,
+  "slug": "late-binding-transit",
+  "verdict": "An uncommitted common prefix makes a later choice useful at the same end-to-end delay.",
+  "bundle_sha256": "db148120b8260851b25e2305e262d1c086d2571821b3478344f6b5730e7a766f",
+  "bytes": 8387,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
