@@ -1,0 +1,11 @@
+{
+  "ident": 287,
+  "slug": "detent-as-work",
+  "verdict": "Streaming one ejected A packet through actual B work removes batch staging without erasing either conserved terminal stock.",
+  "bundle_sha256": "74f4a1eeae1e03b39f698bb28786ad5fcf81c4fdf5ace64c8747428163f092a3",
+  "bytes": 39009,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
