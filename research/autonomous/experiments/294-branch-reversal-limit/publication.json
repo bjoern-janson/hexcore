@@ -1,0 +1,11 @@
+{
+  "ident": 294,
+  "slug": "branch-reversal-limit",
+  "verdict": "The same goal-blind inlet rule can almost forfeit short work or exponentially help a unique timely far route, depending on hidden task identity.",
+  "bundle_sha256": "f11750c450652e52dfe830015d653bec1f8a00ddbae63fa4e6e952aa815fabaa",
+  "bytes": 10155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
