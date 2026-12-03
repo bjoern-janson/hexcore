@@ -1,0 +1,11 @@
+{
+  "ident": 202,
+  "slug": "integer-fuel-dose-margin",
+  "verdict": "Capacity four does not limit cumulative spend: exact safe dose window 4\u20135, and later refill can irreversibly misdeliver.",
+  "bundle_sha256": "1d72e56b421078d6d8582a4e4f6bb8e1541d3deac1a3a9f149eeb89365e336ef",
+  "bytes": 37345,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
