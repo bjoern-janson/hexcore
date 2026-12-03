@@ -270,6 +270,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 264 · contact-seed-causality | [Frozen assay and full archive](experiments/264-contact-seed-causality/) | A physical opening cue and matched receipt replace repeated blind scans, but delayed detection and unobserved closing deadlines defeat feasible tapes. | 264 |
 | 265 · causal-deadline-aperture | [Frozen assay and full archive](experiments/265-causal-deadline-aperture/) | Even globally optimal causal use of immediate urgency misses 12 feasible tapes; an irreducible pair exposes the earlier choice requirement. | 265 |
 | 266 · horizon-independent-urgency | [Frozen assay and full archive](experiments/266-horizon-independent-urgency/) | No fixed absolute urgency aperture removes deadline order; an early extra transfer slot substitutes for the missing comparison, a late one fails. | 266 |
+| 267 · physical-deadline-order | [Frozen assay and full archive](experiments/267-physical-deadline-order/) | Equal pressure can hide opposite urgency under heterogeneous leaks; an adequate mirror supplies matched physical dynamics and prior time. | 267 |
 
 ## Consolidation rule
 

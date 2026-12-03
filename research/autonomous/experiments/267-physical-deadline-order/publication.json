@@ -1,0 +1,11 @@
+{
+  "ident": 267,
+  "slug": "physical-deadline-order",
+  "verdict": "Equal pressure can hide opposite urgency under heterogeneous leaks; an adequate mirror supplies matched physical dynamics and prior time.",
+  "bundle_sha256": "9f02759980f73b46da1bc0f1158f59ee23469eb7b06f4c130b9d4bcea91b5ab9",
+  "bytes": 10382,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
