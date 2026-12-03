@@ -1,0 +1,11 @@
+{
+  "ident": 59,
+  "slug": "context-feedback",
+  "verdict": "Error-return pulses choose an existing context; delay and novelty defeat broader adaptability.",
+  "bundle_sha256": "9ee548872d7ddca56bda075aceec8f911eb9c68661a71209c4bd40667ba3acf6",
+  "bytes": 9275,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

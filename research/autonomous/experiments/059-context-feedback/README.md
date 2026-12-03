@@ -1,0 +1,13 @@
+# Does local feedback select a reusable context?
+In the same 17-site AND/OR medium, an ordinary return grain for a wrong response chooses the useful context without the medium being told which one it is. This only uses a supplied plant error signal; it is exactly standard XOR correction of a single-bit latch and does not invent a function.
+
+Across 1,024 seeded, paired balanced 128-call episodes, immediate returns gave mean errors 0.50 stable, 1.50 single reversal, 7.50 recurring (one corrected error per mode switch), and 25.24 when an interior block asked for XOR. Shuffling the same pulse counts gave 16.11, 23.99, 30.56, 47.52. Reversal with a 4-call delay gave 16.12 errors rather than 1.50 (pulses in flight at finish separately counted). Duplicating the first nonzero correction leaves parity unchanged; a subsequent error can retake it. Noise creates corrections even when the plant does not disagree. XOR remains outside the repertoire: OR alone would give 16 errors within the 64-call new block, while immediate feedback incurs 24.24 by toggling away from OR on disagreements it cannot actually resolve. No all-informed compare treats XOR as a selectable existing mode.
+
+The sharp deterministic counterexample requires no random distribution. Feed an unchanging target and inputs whose needed gate differs by mode. A one-call delay after response creates the repeating error pattern 110 forever after a wrong start. More generally, old toggles form the recurrence over GF(2) where the current mismatch after the previous correction is XORed with the due stale mismatch. A parity write is not idempotent; stale error is not current correction authority. This is a reason to close this feedback design rather than optimize it into stamped acknowledgments.
+
+One query requires nine snapshots (eight repeated two-grain input actions); 162 independent physical-trajectory checks over all start phases, regime/lag examples agree with bit-latch replay. Maximum measured total 4,658 topples for 12 representative calls including return writes. Plant and communication were abstract; feedback arrivals only between queries; no practical circuit, fault-tolerant writing, or novel operation from feedback demonstrated.
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `9ee548872d7ddca56bda075aceec8f911eb9c68661a71209c4bd40667ba3acf6`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

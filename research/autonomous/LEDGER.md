@@ -62,6 +62,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 056 · local-hole-readout | [Frozen assay and full archive](experiments/056-local-hole-readout/) | A temporal hole decoder obtains phase-independent nonlinearity by paying for multiple real query repetitions. | 56 |
 | 057 · hole-context | [Frozen assay and full archive](experiments/057-hole-context/) | An invariant state class can change the function of a fixed path/port/readout interface. | 57 |
 | 058 · hole-two-functions | [Frozen assay and full archive](experiments/058-hole-two-functions/) | Fixed local window supports two reusable nonlinear maps; exact cyclic-counter comparator explains both. | 58 |
+| 059 · context-feedback | [Frozen assay and full archive](experiments/059-context-feedback/) | Error-return pulses choose an existing context; delay and novelty defeat broader adaptability. | 59 |
 
 ## Consolidation rule
 
