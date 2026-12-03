@@ -47,3 +47,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **181–190.** One local connection bit writes some durable charge distinctions; it can be retired to a static boundary before actual later physical delivery. [Consolidation 019](consolidations/019.md).
 
 - **191–200.** Physical preparation can expand what a controller can afford rather than just diagnose the state. A fixed early occupancy bit can replace a fuller local readout; it does not generally replace temporal control. A finite split reserve is one verified exception with explicit, scoped topology and storage costs. [Consolidation 020](consolidations/020.md).
+
+- **201–210.** Local pressure can replace partitioned power and tolerate arbitrary fuel supply in the retired writer scope. Separately, a live writer can recover fixed-rate service using only inlet readiness once reload location preserves prior alternatives. No supplied global observer is needed; serialization still obtains in the observed scope. [Consolidation 021](consolidations/021.md).

@@ -38,3 +38,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Preparation, selective exhaustion, and the bound on eliminating a pulse clock
 
 [Studies 194–200](consolidations/020.md) separate recovering an interpretation from making its corrective operation affordable. In a finite pressure model, a blind unloaded move can generate a common act when a full-state observer has no available one-pulse solution. A real sink cannot undo an early wrong commitment. A finite buffer and early occupancy reading replace a fuller observation in the scoped assay, but time-independent feedback typically fails until depletion becomes part of the controller. [Co-enabled finite-source integration](integration/finite-source-escrow/) checks that this is a physical result of compartment-specific spend, not a secretly imposed between-pulse settling schedule. Its locked transfer defeats remain explicit.
+
+## Thresholds, active composition, and structural effort
+
+[Studies 201–210](consolidations/021.md) prove that a pooled local valve can substitute for split fuel, preloading, external clock and offer cap after the writer is retired. They also show that removing writer retirement and late attachment is a separate physical problem: the live writer cannot simply be left in when its transitions merge states. Alternate reload placement retains relevant alternatives; a narrow service routine then needs only local inlet readiness rather than global waiting, while the actual material test remains serialized.

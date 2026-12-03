@@ -20,6 +20,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded integration: physical depletion replaces a timed controller](research/autonomous/integration/finite-source-escrow/). Two occupancy-selected finite reserves can serve an irreversible receiver without waiting for fixed pulse slots; pooled reserve and jointly hidden reload contexts do not pass.
 
+- [A stricter local service test](research/autonomous/consolidations/021.md). An inlet valve removes split fuel and tolerates arbitrarily large offers after writer retirement. With the writer kept, one local readiness check instead replaces global observation in a narrower fixture.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

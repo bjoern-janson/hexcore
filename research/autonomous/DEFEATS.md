@@ -45,3 +45,5 @@ Verified entries will be appended with their backfilled evidence.
 - **181–190.** Branch topology, fixed defects, and tested memoryless pressure rules do not recover robust one-port order. Reopening erases, cutting blocks use, and reciprocal loading can suppress a valid unloaded signal. [Consolidation 019](consolidations/019.md).
 
 - **191–200.** Inert co-location is not active composition; exact state can fail to make a one-pulse correction feasible; direct or amplitude-gated permanent attachment can commit to the wrong outcome; sink-only feedback misses safe preparation; single-bit stationary control and matched finite pooling do not yield joint reloaded-context generality. [Consolidation 020](consolidations/020.md).
+
+- **201–210.** Rechargeable capacity is not spend control; earlier receiver attachment or continued operation of the writer can merge hidden histories. Static pressure band tuning and unrestricted stationary one-site supply fail their scoped continuity gates; observing only inlet readiness removes a global observation, not the causal boundary. [Consolidation 021](consolidations/021.md).
