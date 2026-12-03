@@ -1,0 +1,11 @@
+{
+  "ident": 516,
+  "slug": "native-three-ring-cut",
+  "verdict": "Unchanged four-edge parking computes all 4096 cases at depth three, but shared native reset fails even with perfect observation on 1792; independent capture suffices at a real hold cost.",
+  "bundle_sha256": "a61b449856155e9fc9a85abc3f875447c89c9d4ba32a624376dfbe6dc4c7f279",
+  "bytes": 44723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

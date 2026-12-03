@@ -1,0 +1,2 @@
+# Truth-table label correction
+The four exact tested designs were, in their fixture order, NAND, AND, NAND and AND. The study 512 README referred to the set collectively as NAND. The source verifier used each archived truth table, so the 512 transition counts, closure, costs and negative controls are unaffected. The original archived text remains intact. [The preserved failed label assertion and amendment are in study 516](../516-native-three-ring-cut/).

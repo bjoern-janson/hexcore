@@ -1,0 +1,2 @@
+# 516. Third ring: logic composes, shared reset does not
+The unchanged four-edge parking policy computes all 4,096 three-ring input/perturbation cases, matching full parking. Yet a single native instant at which all three rings can be rearmed exists in only 2,304. Perfect local captures after each ring's last genuine output can rearm all 4,096 by stopping rings independently at different instants. This is an upper bound with paid held edges, not a discovered local capture law.
