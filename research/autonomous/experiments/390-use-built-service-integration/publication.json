@@ -1,0 +1,11 @@
+{
+  "ident": 390,
+  "slug": "use-built-service-integration",
+  "verdict": "Real user-independent residues can enable sustained new physical service when approaches align and local fuel remains; opposite paths, short shared-link windows and dry stock defeat composition.",
+  "bundle_sha256": "330be7c57cd64bca5287f3873c0f7d8a475dbef52e0d83feff81e20915d88915",
+  "bytes": 34244,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

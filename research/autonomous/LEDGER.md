@@ -393,6 +393,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 387 · admission-commit-atomicity | [Frozen assay and full archive](experiments/387-admission-commit-atomicity/) | Truthful preflight cannot guarantee later binding after physical crossing; same-slot acceptance can eliminate that uncertainty, while physical leases trade foreground wins against occupied alternatives. | 387 |
 | 388 · use-induced-aperture | [Frozen assay and full archive](experiments/388-use-induced-aperture/) | Local physical residues can create novel side routes more often than same-work random deposition; geometry selects better locations and the capability also requires a real future energy source. | 388 |
 | 389 · cross-role-physical-trails | [Frozen assay and full archive](experiments/389-cross-role-physical-trails/) | Two unrelated accepted jobs can physically compose a new path without a role label; reversing one approach or making overlap merely geometric defeats the local rule. | 389 |
+| 390 · use-built-service-integration | [Frozen assay and full archive](experiments/390-use-built-service-integration/) | Real user-independent residues can enable sustained new physical service when approaches align and local fuel remains; opposite paths, short shared-link windows and dry stock defeat composition. | 390 |
 
 ## Consolidation rule
 

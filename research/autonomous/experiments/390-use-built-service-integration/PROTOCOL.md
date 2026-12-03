@@ -1,0 +1,3 @@
+# Does a connection built by old work deliver sustained new work?
+
+Freeze December 3 UTC. Integration: couple accepted old-work-induced construction (studies 388–389) with actual time-consecutive later service (383) and compatible receipt-conditioned control (384–387). New cross-lane paths must be physically made by old-task residues with no later role signal. After the later use is revealed, test whether actual paths carry physically conserved whole runs, including simultaneous opposed requests sharing one seam. Compare short old paths, ordinary placement, compliant exact planning and true extra channel allowances. Do not equate graph reachability, one accepted token, and affordable continued service.
