@@ -1,0 +1,11 @@
+{
+  "ident": 414,
+  "slug": "scoped-clearance-new-service",
+  "verdict": "Genuinely scoped physical exclusion preserves real new work without global clearance, but new paths and already-crossed old material can break the earlier certificate.",
+  "bundle_sha256": "2af381476f1e83a619355b143f030028e7fb77f21c82c75353ef62511ba37b2c",
+  "bytes": 15139,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
