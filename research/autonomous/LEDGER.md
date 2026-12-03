@@ -389,6 +389,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 383 · sustained-conduit-option | [Frozen assay and full archive](experiments/383-sustained-conduit-option/) | Connected destinations and even accepted quantity can overstate real time-consecutive service; genuine lanes or local stock help only when physically paid and causally available. | 383 |
 | 384 · local-power-latch | [Frozen assay and full archive](experiments/384-local-power-latch/) | A fuel-backed latch can remove repeated root messages, not energy or timely evidence about changes; short and long worlds with identical local histories make opposite work mandatory. | 384 |
 | 385 · physical-gate-local-cue | [Frozen assay and full archive](experiments/385-physical-gate-local-cue/) | A true environmental interlock eliminates a decoded stop channel on its enforced domain; independent interventions defeat apparent correlation and restore sensing or control costs. | 385 |
+| 386 · work-conserving-interlock | [Frozen assay and full archive](experiments/386-work-conserving-interlock/) | Physical refusal eliminates invalid service but not wasted attempts or active information; short genuine recycling can replace a separate probe in some stable worlds. | 386 |
 
 ## Consolidation rule
 

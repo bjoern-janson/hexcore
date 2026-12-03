@@ -1,0 +1,3 @@
+# Can the work piece itself enforce the local interlock?
+
+Freeze December 3 UTC. 385 imposed a gate identical to admissibility. Now remove that supplied switch. A real sink can physically accept a unit only while a genuine use slot is open; offer the same carriers to shared sinks and independently wired outlets. Study whether coupling powered operation to actual acceptance removes an observer or only hides attempted work, rejection energy or delayed backpressure. Prove any bound over actual material conservation and worst-case changed roles; no role decoder receives the per-slot schedule for free.

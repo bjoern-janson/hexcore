@@ -1,0 +1,11 @@
+{
+  "ident": 386,
+  "slug": "work-conserving-interlock",
+  "verdict": "Physical refusal eliminates invalid service but not wasted attempts or active information; short genuine recycling can replace a separate probe in some stable worlds.",
+  "bundle_sha256": "890dc6a9da250792c8ce4744c11f86f86db1b48781f12f676f8564629da72e38",
+  "bytes": 16015,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
