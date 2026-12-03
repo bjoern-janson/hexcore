@@ -1,0 +1,11 @@
+{
+  "ident": 286,
+  "slug": "detent-deficit-retention",
+  "verdict": "Spatial vacancy stores partial progress without a numeric counter while conserving the removed packets in a bounded or exterior store.",
+  "bundle_sha256": "2960e748a361239211a5e3f94714cf78121bcfb01cfd325f414d98037a5b6559",
+  "bytes": 100838,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
