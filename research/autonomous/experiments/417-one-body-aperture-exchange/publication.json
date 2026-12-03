@@ -1,0 +1,11 @@
+{
+  "ident": 417,
+  "slug": "one-body-aperture-exchange",
+  "verdict": "One truly coupled physical move can open fresh service and close the old aperture without an exposed intermediate slot, but cannot erase previously admitted matter.",
+  "bundle_sha256": "efb78c689a853cde7ce6c48fb01e301b541bfe39f2db23b4caf18e7db46fe3e2",
+  "bytes": 30069,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -420,6 +420,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 414 · scoped-clearance-new-service | [Frozen assay and full archive](experiments/414-scoped-clearance-new-service/) | Genuinely scoped physical exclusion preserves real new work without global clearance, but new paths and already-crossed old material can break the earlier certificate. | 414 |
 | 415 · shared-scope-certificates | [Frozen assay and full archive](experiments/415-shared-scope-certificates/) | One real guard can compose separate safe roles only if a common physical cut is useful; independently certifiable singleton roles are not a joint capability under shared stock. | 415 |
 | 416 · use-formed-opposing-boundary | [Frozen assay and full archive](experiments/416-use-formed-opposing-boundary/) | The same local reaction can form separate new support and protection under aligned physical roles, but reversed encounter, spent old flow and already-admitted work defeat simple composition. | 416 |
+| 417 · one-body-aperture-exchange | [Frozen assay and full archive](experiments/417-one-body-aperture-exchange/) | One truly coupled physical move can open fresh service and close the old aperture without an exposed intermediate slot, but cannot erase previously admitted matter. | 417 |
 
 ## Consolidation rule
 
