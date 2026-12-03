@@ -1,0 +1,11 @@
+{
+  "ident": 268,
+  "slug": "physical-race-resolution",
+  "verdict": "Accelerating a calibrated race can collapse observable order at fixed readout bandwidth; mismatched dynamics can reverse it.",
+  "bundle_sha256": "f91bdd569af23f8ec2e13b58191b8292508f6a3109b24d024268159a1cf1086e",
+  "bytes": 99864,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
