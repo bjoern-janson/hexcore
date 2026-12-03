@@ -1,0 +1,7 @@
+# The cost of catching a genuinely silent fault
+When an arbitrary single persistent flip changes the correct action with no ordinary trace, even a perfect quiet-time diagnostic must be deliberately scheduled. If no false correction is allowed on the no-flip world, every realization of a controller follows the all-negative schedule until it probes the changed world. With a budget of k probes in H ticks, the k+1 blind gaps contain H−k ticks. The optimal guaranteed wrong ticks are ceil((H−k)/(k+1)), achieved by equalizing gaps. For a uniform flip time, total expected loss is the sum of triangular gap penalties divided by H and the same balance is optimal by convexity. This is pathwise guarantee under the stated no-false-commitment contract, not minimax expected loss with guessed actions, imperfect diagnostics or stochastic environmental clues.
+All schedules through H=12 independently enumerated. On a 96-tick horizon a cap of 4 wrong ticks needs at least 19 spot checks, cap 8 needs 10, cap 16 needs 5, and cap 32 needs 2. Run python run.py fresh.json and compare its bytes to RAW.json after checking both hash manifests.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `33495d8ad61622b94a716bd5aaa6f5e40d66917e0b90d54dc3db0e50d0323e72`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.

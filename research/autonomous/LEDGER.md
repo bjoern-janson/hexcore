@@ -22,6 +22,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 016 · local-probe | [Frozen assay and full archive](experiments/016-local-probe/) | A local trigger beats equal downstream dose only when its alignment and diagnostic content are informative; debounce is identical. | 16 |
 | 017 · relay-closed-probe | [Frozen assay and full archive](experiments/017-relay-closed-probe/) | Precommit diagnostics help in the matched miniature relay; it is ordinary precommit verification. | 17 |
 | 018 · relay-confirmation | [Frozen assay and full archive](experiments/018-relay-confirmation/) | Confirming just the challenger preserves the measured correction while spending roughly half the diagnostic bits. | 18 |
+| 019 · silent-audit-bound | [Frozen assay and full archive](experiments/019-silent-audit-bound/) | Unobservable persistent faults impose an exact spot-check versus worst-case delay bound. | 19 |
 
 ## Consolidation rule
 
