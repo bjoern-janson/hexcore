@@ -1,0 +1,11 @@
+{
+  "ident": 177,
+  "slug": "integer-certified-physical-delivery",
+  "verdict": "A guarded source and completed quiet-dissipation sweep prevent false forwarding, but the guard also changes which histories can report.",
+  "bundle_sha256": "cf745393ab1e8de12288861f8dd4aafc292f5acd514bc61f82a7af0084e180a9",
+  "bytes": 24097,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
