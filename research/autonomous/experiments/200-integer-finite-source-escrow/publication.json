@@ -1,0 +1,11 @@
+{
+  "ident": 200,
+  "slug": "integer-finite-source-escrow",
+  "verdict": "Split finite reserves let a retired writer and reversible sink compose without a pulse clock in one reloaded fixture; locked reload transfer fails.",
+  "bundle_sha256": "8f6c00de400c17f8f4bb63054c13f3cb531119277fb2fad1cf763dae0f88573a",
+  "bytes": 29592,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
