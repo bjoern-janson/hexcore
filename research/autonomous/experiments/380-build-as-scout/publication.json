@@ -1,0 +1,11 @@
+{
+  "ident": 380,
+  "slug": "build-as-scout",
+  "verdict": "One growing body can physically reuse the successful scout path, but the wrong branch locks actual stock or consumes reversal time; the integrated policy never beats both blind and scout comparators on per-cell worst loss.",
+  "bundle_sha256": "f0e12a92bb55c41a13f5ae89954497841145e42a54bc075ad200c6c5e4562f31",
+  "bytes": 186500,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
