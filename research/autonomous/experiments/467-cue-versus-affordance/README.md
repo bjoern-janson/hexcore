@@ -1,0 +1,7 @@
+# 467. An accurate role cue can omit the reason a body cannot serve it
+
+Before reserving material, a perfectly true cue can identify the future role without identifying which stocked body is physically able to serve it. In the clear example there are two bodies for A and one for B. Either one of the two A outlets may truly be cut later. The A cue tells which job will matter but says nothing about which real A body retains an outlet. Both worlds are individually feasible while one safely held body cannot cover them. A true path cue can distinguish which outlet survived; that alone need not also identify the role.
+
+Across 3,956 finite material/scope families, a common affordable reservation without any cue exists in 2,555. Early exact role alone raises this to 3,127; early exact path health alone gives 2,860; both gives 3,412, exactly the independently feasible family count. There are 285 independently feasible cases role knowledge alone misses, and 552 health alone misses. In 272 of those role-only failures, a stronger genuinely interchangeable material interface supplies the missing coverage with no cue. That alternative has different physical capabilities, not a better guessed label.
+
+The certificate is exact conventional subset coverage within each observable world family. A perfect label doesn't create dynamic reach, and new reach does not automatically tell the system which limitation is active. The result isolates missing physical context from late or corrupted measurement.

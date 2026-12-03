@@ -1,0 +1,11 @@
+{
+  "ident": 467,
+  "slug": "cue-versus-affordance",
+  "verdict": "Perfect role knowledge does not necessarily identify which reachable body to retain; separately real route health or genuinely substitutable hardware may be needed.",
+  "bundle_sha256": "5e9f0920a73b4211634ff14348a3a3ff9d7acb8026df5868644ed3c788e8e8a9",
+  "bytes": 14249,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -470,6 +470,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 464 · one-tick-berth-bound | [Frozen assay and full archive](experiments/464-one-tick-berth-bound/) | The one-tick capacity boundary follows from true departure-first and serialized output; longer overlap or independent output throughput breaks equivalence. | 464 |
 | 465 · online-one-tick-berth | [Frozen assay and full archive](experiments/465-online-one-tick-berth/) | One berth can fit every individually known schedule and still miss a common feasible policy before a genuinely late role cue. | 465 |
 | 466 · cue-versus-custody-slot | [Frozen assay and full archive](experiments/466-cue-versus-custody-slot/) | A truthful role cue saves a berth only if capture stays affordable; a genuine fused read removes an extra slot but preserves physical sensing requirements. | 466 |
+| 467 · cue-versus-affordance | [Frozen assay and full archive](experiments/467-cue-versus-affordance/) | Perfect role knowledge does not necessarily identify which reachable body to retain; separately real route health or genuinely substitutable hardware may be needed. | 467 |
 
 ## Consolidation rule
 
