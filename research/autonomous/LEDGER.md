@@ -313,6 +313,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 307 · scoped-physical-reuse | [Frozen assay and full archive](experiments/307-scoped-physical-reuse/) | Physically isolating stale branches allows safe early work in unaffected regions, but shared blocked throats defeat local reuse. | 307 |
 | 308 · quarantine-option-frontiers | [Frozen assay and full archive](experiments/308-quarantine-option-frontiers/) | Safe source-boundary closures dominate needless interior damage; small graphs do not yet force incompatible safe option sets. | 308 |
 | 309 · quarantine-reconfiguration | [Frozen assay and full archive](experiments/309-quarantine-reconfiguration/) | Individually safe future goals can lack both a joint safe setting and an affordable contingent switch without an extra shutter or atomicity. | 309 |
+| 310 · directional-shared-quarantine | [Frozen assay and full archive](experiments/310-directional-shared-quarantine/) | A truly merged one-way boundary preserves both new options while actually draining old atoms; origin, capacity and fair shared admission still matter. | 310 |
 
 ## Consolidation rule
 
