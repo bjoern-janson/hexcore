@@ -197,6 +197,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 191 · integer-shared-writer-composition | [Frozen assay and full archive](experiments/191-integer-shared-writer-composition/) | Two physical write/read tasks coexist when a common distal node is physically inert; that does not establish active pressure composition. | 191 |
 | 192 · integer-live-shared-support | [Frozen assay and full archive](experiments/192-integer-live-shared-support/) | Live nearer shared pressure degrades independent write/read operation; actual distal loading can coexist in the tested fixture. | 192 |
 | 193 · integer-common-suffix-service | [Frozen assay and full archive](experiments/193-integer-common-suffix-service/) | Same-dose histories with identical recent real pulses can demand different material receipt, but additional common loads can reverse or erase the signal. | 193 |
+| 194 · integer-context-action | [Frozen assay and full archive](experiments/194-integer-context-action/) | Current mass can restore interpretation without affording a common correct act, and exact state can still leave a true demand physically inaccessible. | 194 |
 
 ## Consolidation rule
 

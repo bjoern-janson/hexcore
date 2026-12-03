@@ -1,0 +1,11 @@
+{
+  "ident": 194,
+  "slug": "integer-context-action",
+  "verdict": "Current mass can restore interpretation without affording a common correct act, and exact state can still leave a true demand physically inaccessible.",
+  "bundle_sha256": "bea754f1711776b487998afa662a88414437928dcc452b3a451177c668d33948",
+  "bytes": 20529,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
