@@ -381,6 +381,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 375 · rooted-frontier-assembly | [Frozen assay and full archive](experiments/375-rooted-frontier-assembly/) | Actual contiguous body growth finds some new-role options without role labels, but real travel and direction dominate and body size alone does not predict readiness. | 375 |
 | 376 · conserved-growth-flux | [Frozen assay and full archive](experiments/376-conserved-growth-flux/) | Early physical parallel growth buys options only in some layouts and spends more attempts; serialized growth wins once wall time relaxes. | 376 |
 | 377 · frontier-horizon-ambiguity | [Frozen assay and full archive](experiments/377-frontier-horizon-ambiguity/) | Real returned evidence buys limited guaranteed physical options in mirrored worlds, but its clock cost can reverse average benefit; a relay supplies rather than eliminates return capability. | 377 |
+| 378 · conservation-vs-mirror | [Frozen assay and full archive](experiments/378-conservation-vs-mirror/) | One true read can fix a correct branch decision without identifying the other branch or requiring physical coupling when capacities share equal-cost binary endpoints. | 378 |
 
 ## Consolidation rule
 

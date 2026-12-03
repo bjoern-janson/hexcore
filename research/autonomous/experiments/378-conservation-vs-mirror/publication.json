@@ -1,0 +1,11 @@
+{
+  "ident": 378,
+  "slug": "conservation-vs-mirror",
+  "verdict": "One true read can fix a correct branch decision without identifying the other branch or requiring physical coupling when capacities share equal-cost binary endpoints.",
+  "bundle_sha256": "d93a5a4c403e7430889bdce934aa778dc70d01ddb008f4c795454df9e3817d20",
+  "bytes": 15089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

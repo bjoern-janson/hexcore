@@ -1,0 +1,3 @@
+# Does one local read identify a rich alternative under actual physical coupling?
+
+Freeze before implementation, December 3 UTC. Remove study 377's one-rich assumption without replacing it by a trained predictor. Compare a true mutually exclusive shared feeder, disjoint independently stocked feeders, and a policy calibrated on mirrored samples then deployed on independent stock. Is any benefit from one read due to an actual physical invariant rather than selection of the observed environments? Count paid contacts, transport/construction horizon and storage, not merely inference. Aim to defeat the claim that a single local scan organizes a passive growth decision without externally supplied relation between the two outlets.
