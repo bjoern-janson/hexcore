@@ -1,0 +1,11 @@
+{
+  "ident": 90,
+  "slug": "voter-options",
+  "verdict": "Topology changes how opposed boundary activities are retained; conventional FIFO and equal-memory comparators bound interpretation.",
+  "bundle_sha256": "421669f4a6ef43f2bb8d4a693cdc54388f7a067fb6d8e4232414f2624e19d9dd",
+  "bytes": 2230034,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

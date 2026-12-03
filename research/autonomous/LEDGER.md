@@ -93,6 +93,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 087 · bridge-generators | [Frozen assay and full archive](experiments/087-bridge-generators/) | On all declared balanced three-bit law pairs, adaptation did not improve the frozen probe result under the same interface. | 87 |
 | 088 · bridge-agitation | [Frozen assay and full archive](experiments/088-bridge-agitation/) | Environmental flip rates supply information about axes without supplying action labels. | 88 |
 | 089 · bridge-axis-anchor | [Frozen assay and full archive](experiments/089-bridge-axis-anchor/) | Unknown rate alignment reinstates the symmetry; independently calibrated auxiliary evidence is required. | 89 |
+| 090 · voter-options | [Frozen assay and full archive](experiments/090-voter-options/) | Topology changes how opposed boundary activities are retained; conventional FIFO and equal-memory comparators bound interpretation. | 90 |
 
 ## Consolidation rule
 
