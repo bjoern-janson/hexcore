@@ -1,0 +1,13 @@
+# The composed medium works, but the simpler neutral rule assembles faster
+
+A genuine first physical contact seeds a vacancy's incoming reference. Later actual incoming contact can move stock, or a genuine selected empty response can rebase the local turn without moving stock. Nothing is retained as a rotor at occupied sites. Once a full floor exists, a single local current-driven surplus movement can redistribute physical stock without deinstalling any positive slot. That invariant checked across all valid unchanged physical states reached here. No present role is revealed to the pre-query audit, and every named output uses genuine injected current and a separate physically available terminal.
+
+In the 144-attempt stable startup slice, the minimal carried candidate completed a discrete floor in 28/192 setups, the supplied conventional rotor in 28/192, and ordinary neutral diffusion in 112/192. Later it had 1,635 true services, ahead of the rotor's 1,467 and the no-empty-rebase control's 1,327, but below neutral's 2,134 and installed uniform's 2,304. This is a joint finite-time defeat, not a reason to preserve the added memory for its elegance. The carried variant reduces the sampled retained-reference footprint versus the stationary rotor (19,552 vs. 44,544 aggregate bits across later stable fixture-states) but retains more real waits and needs genuine orienting contacts.
+
+After the same startup and the true cut, the scoped carried variant had 807 services, neutral 1,295, and uniformly installed stock 1,536. The independent physical rescope arm added charged reference writes but did not raise observed true service over its stale comparator in this cut fixture. No vanished connection or lodged unit was counted as already recovered. Novel and early fixture failures are preserved. The case uses installed physical line-graph slot relations, fixed port geometry, an externally sampled contact and turn process, and actual conserved stock; no evidence here shows those resources self-assemble. Uniform is a supplied allocation with real provision counted, not a physically learned controller.
+
+Run `bash run.sh` (standard-library Python). Frozen scope, causal startup event records, retained/stranded stock, bit and clock costs, pre-query physical options, later true service, and rejected comparisons are all archived.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `e54e435f8431222b80282c71323364974df0db868e88d0a202ce04bbada86e73`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
