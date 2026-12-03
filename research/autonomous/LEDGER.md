@@ -510,6 +510,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 504 · cascade-local-trigger-search | [Frozen assay and full archive](experiments/504-cascade-local-trigger-search/) | Exact memoryless search defeats immediate neighborhoods, but some larger value-insensitive material contacts replace a fixed exchange phase under verified scope. | 504 |
 | 505 · cascade-minimal-contact | [Frozen assay and full archive](experiments/505-cascade-minimal-contact/) | Three genuine neighboring contacts can replace upstream timing within a narrow verified shape; positive co-presence works twice, same-mass perturbations defeat it. | 505 |
 | 506 · cascade-physical-reconditioning | [Frozen assay and full archive](experiments/506-cascade-physical-reconditioning/) | Actual native warmup restores all sampled same-stock perturbations individually, but no common scheduled delay recovers all indistinguishable phases. | 506 |
+| 507 · native-warmup-completion | [Frozen assay and full archive](experiments/507-native-warmup-completion/) | One local bit plus genuine input socket readiness can choose a reusable same-stock recovery phase, not arbitrary stock changes. | 507 |
 
 ## Consolidation rule
 

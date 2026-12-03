@@ -1,0 +1,11 @@
+{
+  "ident": 507,
+  "slug": "native-warmup-completion",
+  "verdict": "One local bit plus genuine input socket readiness can choose a reusable same-stock recovery phase, not arbitrary stock changes.",
+  "bundle_sha256": "76bdff95c91dc68fa08ca88e7e1a9bdadd206a13f018588e82a7bf9db98fbe5a",
+  "bytes": 9331,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

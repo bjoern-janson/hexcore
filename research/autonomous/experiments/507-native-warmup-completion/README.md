@@ -1,0 +1,7 @@
+# 507. One more physical contact can tell when a disturbed ring is ready again
+
+Study 506 found all tested same-stock disturbances recover along real native trajectories, but at no single common wait. Here a physically ready socket condition, plus one actual idle-cell occupancy observation, selects a useful warmup completion in every one of the four frozen cascade designs. It is the same local rule across each design's known perturbation family. In a retained positive, one true occupied contact selects warmups of 0, 3, 3 and 1 ticks on the unchanged and three disturbed backgrounds, and all later downstream truth tables and common physical reset times still hold.
+
+Two of the four designs can use a single positive contact; two need three positive contacts if absence may not be measured. A one-site change in total material defeats every selected control. The prior same-stock movement is actually recovered using a standard two-socket warmup followed by real extraction and input insertion. The topology of the selected detector and the fixed later module read are not learned by this model.
+
+The result supplies an honest physical way to choose the right recovered phase for this narrower disturbance family, rather than a fixed positive timer. It does not show general material homeostasis or permission to apply the trigger to an arbitrary stock change. The matched conventional prepared-background repair is still a stronger known-topology alternative.

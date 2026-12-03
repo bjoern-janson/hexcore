@@ -1,0 +1,3 @@
+# Can true local recovery contacts choose the right warmup phase without a timer?
+
+Freeze before implementation. Study 506 found all tested same-stock perturbations individually return to a useful native phase, but no fixed common warmup delay. Test exact no-memory first-hit predicates over actual idle site occupancies after a physical socket-readiness gate, seeking a small genuine local conjunction instead of measuring all states. A shared physical exchange can then admit real new inputs, not an external reset. Compare backward exact known state, count-only, fixed timer and paid direct restoration. True readiness means all downstream combinations still pass, not just rail single occupancy.
