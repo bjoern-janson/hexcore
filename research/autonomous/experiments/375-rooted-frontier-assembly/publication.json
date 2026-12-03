@@ -1,0 +1,11 @@
+{
+  "ident": 375,
+  "slug": "rooted-frontier-assembly",
+  "verdict": "Actual contiguous body growth finds some new-role options without role labels, but real travel and direction dominate and body size alone does not predict readiness.",
+  "bundle_sha256": "fa21206915268070bacd307e64504500025714c20343acdfbe876dc102b671d1",
+  "bytes": 63277,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
