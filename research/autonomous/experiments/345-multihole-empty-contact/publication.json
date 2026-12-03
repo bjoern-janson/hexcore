@@ -1,0 +1,11 @@
+{
+  "ident": 345,
+  "slug": "multihole-empty-contact",
+  "verdict": "A selected physical contact that truly reports emptiness breaks multi-hole fair mutual wait; a blind timer does not.",
+  "bundle_sha256": "d52e58476b5bc800b66c2e4017800ee16b212b91555b183c8d739f3b265d7177",
+  "bytes": 125061,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
