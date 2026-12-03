@@ -1,0 +1,2 @@
+# 530. Native parity composes with real later evidence, not with a restored-looking socket
+A physically generated parity bit plus either authentic surviving operand reconstructs both original inputs in every tested case. The same parity plus one of the reusable sender sockets does not. Under true repeated writes to a busy recipient, the previous parity can become unidentifiable even though the hardware continues calculating and rearming correctly.

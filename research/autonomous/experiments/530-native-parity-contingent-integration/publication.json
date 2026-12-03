@@ -1,0 +1,11 @@
+{
+  "ident": 530,
+  "slug": "native-parity-contingent-integration",
+  "verdict": "Native physical parity composes with either authentic later operand but not a reusable socket; correct busy-recipient reuse can destroy recoverable old obligations.",
+  "bundle_sha256": "4786ca3f5c7fd93561b31dfffe81f6bee5147274f2e15a1212ea6572b0faad98",
+  "bytes": 22757,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
