@@ -1,0 +1,11 @@
+{
+  "ident": 407,
+  "slug": "relative-receipt-provenance",
+  "verdict": "A single local transient can replace full clock measurement in a restricted coincidence family, but phase aliases or disconnected useful intervals defeat the general substitution.",
+  "bundle_sha256": "f3c3ebfc3b2b4017a02fc6debfbe338a307beddd7b95bc7798a58de6aa2abbce",
+  "bytes": 18018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

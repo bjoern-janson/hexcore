@@ -1,0 +1,3 @@
+# Can a genuine decaying local marker replace an absolute clock for source provenance?
+
+Freeze December 3 UTC. 406 found some uniquely honest arrival timestamps at the same detector, but changes in permitted waits or bin phase defeat them. Remove the reference to a globally fixed clock. Compare event order and genuine co-presence, a single physical decay window started by an actual contact, exact unlabeled signed lag, and the absolute timestamp oracle. Test whether a small physical marker can support the safe acceptance set under independent genuine scope, or whether absolute phase, multiple timer states, and environment constraints are essential.
