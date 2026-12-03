@@ -239,6 +239,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 233 · ambiguous-epoch-context | [Frozen assay and full archive](experiments/233-ambiguous-epoch-context/) | Identical admitted inputs can require distinct restart semantics; a supplied boundary or paid context bit repairs the missing distinction. | 233 |
 | 234 · contingent-context-budget | [Frozen assay and full archive](experiments/234-contingent-context-budget/) | Keeping both possible first contacts reduces paid context checks by about three quarters, exactly when a common material answer remains possible. | 234 |
 | 235 · physical-context-probe-budget | [Frozen assay and full archive](experiments/235-physical-context-probe-budget/) | Only one physical sensor gains from a context probe and it must ask early; a different fixed local threshold avoids the context purchase. | 235 |
+| 236 · shared-reload-passive-valve | [Frozen assay and full archive](experiments/236-shared-reload-passive-valve/) | A fixed inlet pressure window serves two hidden reloads with six-unit headroom and no probe or pulse clock; no locked transfer. | 236 |
 
 ## Consolidation rule
 

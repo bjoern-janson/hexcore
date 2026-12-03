@@ -1,0 +1,11 @@
+{
+  "ident": 236,
+  "slug": "shared-reload-passive-valve",
+  "verdict": "A fixed inlet pressure window serves two hidden reloads with six-unit headroom and no probe or pulse clock; no locked transfer.",
+  "bundle_sha256": "da5de0898db120cc9106c243d143b122a1d057e3f7b99bb15f384426f8e90586",
+  "bytes": 91231,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
