@@ -1,0 +1,10 @@
+# A fixed closing aperture cannot replace relative deadline order
+For every nonnegative aperture h, make two initially live jobs with exclusive closing times h+1 and h+2, and swap the two deadlines between worlds. Give each tick 1 through h its own job whose only service opportunity is that tick. Every world is feasible by doing the earlier of the original jobs at tick 0, serving the blockers, then doing the later job at tick h+1. An h-aperture sees both initial jobs merely as “later than h.” The first possible choice must already differ: all the intervening slots are committed and the earlier job cannot wait until h+1. Pairwise observational alias plus exclusive first-action sets proves failure for any causal strategy, not just a fixed schedule. Later observations cannot fix a missed irreversible deadline.
+
+Two quite different resources restore the feasible set: one true earlier-versus-later comparison at tick 0, or one extra transfer slot anywhere from tick 0 through h. Adding the same slot after the earlier job has expired fails. Removing any singleton blocker also exposes a live slot that a common script can use. This counts timing capacity as interaction, not information, and relative ordering as a supplied comparator, not a free one-bit representation of arbitrary queues. Earliest-deadline-first is conventional when deadline order is available, so no novelty is claimed for its rule.
+
+The construction and time-slot argument hold for all h. The archive verifies the initial-choice sets, both information resolutions, all early slot placements, one late slot placement and blocker removal for h=0..32. Run `bash run.sh`, then `sha256sum -c MANIFEST.sha256`. Standard-library Python only.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `afb1047498eba2a2e92607bda48507ac19a8fcd5527453c3da6f979dd70f4b9f`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

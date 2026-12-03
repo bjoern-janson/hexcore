@@ -1,0 +1,11 @@
+{
+  "ident": 266,
+  "slug": "horizon-independent-urgency",
+  "verdict": "No fixed absolute urgency aperture removes deadline order; an early extra transfer slot substitutes for the missing comparison, a late one fails.",
+  "bundle_sha256": "afb1047498eba2a2e92607bda48507ac19a8fcd5527453c3da6f979dd70f4b9f",
+  "bytes": 11799,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
