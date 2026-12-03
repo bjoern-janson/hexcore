@@ -73,6 +73,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 067 · directional-insulation | [Frozen assay and full archive](experiments/067-directional-insulation/) | Directed transfer removes avoidable restoration work while keeping the observed trace. | 67 |
 | 068 · local-settling-cut | [Frozen assay and full archive](experiments/068-local-settling-cut/) | Spatial quotient isolation does not supply a local completion proof for an unsettled observation. | 68 |
 | 069 · local-transient-invariant | [Frozen assay and full archive](experiments/069-local-transient-invariant/) | Common neighbor updates cancel in a local difference during legal atomic topplings. | 69 |
+| 070 · twin-flight | [Frozen assay and full archive](experiments/070-twin-flight/) | Disaggregating deliveries moves the invariant into resident plus pending physical obligations. | 70 |
 
 ## Consolidation rule
 

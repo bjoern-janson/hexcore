@@ -1,0 +1,11 @@
+# Does a transient invariant survive asynchronous delivery and readout?
+The difference of **resident** grains is invariant only if twin-directed deliveries are paired at the readout's event granularity. If arrivals are independently scheduled, it is the difference of resident plus pending physical obligations that is conserved. With arbitrary legal vertex firings, queued individual edge packets and no global settling, each strict AND/OR evaluation needed a coherent observation of that full differential.
+
+In 2,304 evaluations per arm, resident-only observation made 321 wrong gate calls. Full-accounting coherent snapshots and physically co-delivered twin packets both had zero errors (also zero for complete drain). Independently skewing the two reads caused **367** errors even with full obligation accounting, and **246** even with paired deliveries. Neither a conserved quantity nor source pairing licenses subtracting readings from different physical times.
+
+Reachable witness: a relay at threshold three can fire, only its U packet arrive, and its V packet remain in flight. All resident heights are then identical to a state with a normal U write and no V obligation. Actual conserved phases are 0 versus 1, so query 10 expects 0 versus 1. This is not a fabricated inconsistent state, and even global read of all resident heights does not resolve it. Monitoring a differential counter or assuming atomic physical co-observation moves, rather than eliminates, the local state/interface requirement. Pairing holds only on observer-bound arrivals, not arbitrary asynchronous atomicity. A standard modular accumulator suffices to realize the same arithmetic without the simulation's physical auxiliaries. End scheduler tuning for this motif.
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `b70a2b6f60f13d58ce8a95d45a9436833f5209f5f8fa35de61f264b099d6bfed`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
