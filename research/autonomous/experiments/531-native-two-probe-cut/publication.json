@@ -1,0 +1,11 @@
+{
+  "ident": 531,
+  "slug": "native-two-probe-cut",
+  "verdict": "No reusable parity opportunity retains even one fixed post-reset original probe at first capture; no clairvoyant later reset preserves both alternatives without source copies.",
+  "bundle_sha256": "dbca03ffdc9e78291d8aa0ded5e20d8bc9a377be1f52a403ab2d918dd46d7d06",
+  "bytes": 22061,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
