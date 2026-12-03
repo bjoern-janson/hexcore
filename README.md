@@ -64,6 +64,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [A shared old-state boundary](research/autonomous/integration/directional-shared-quarantine/) can retain two new options while allowing real old clearance in the other direction. Its common geometry and one-way rule must actually hold.
 
+[Neutral custody with scoped drain](research/autonomous/integration/recurring-scoped-escrow/) preserves healthy work when one physical role channel remains pinned. Genuine feedback, finite independent storage, and full late disposition still matter.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

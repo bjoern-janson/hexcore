@@ -67,3 +67,5 @@ Verified entries will be appended with their backfilled evidence.
 - **291–300.** Unrewarded use can entrench decoys; eliminating immediate reversal can lose urgent corrective work. Correct historical reports and exact past progress cannot establish current authorization after physical or semantic change. Generic stock requiring late handling does not substitute for an actually ready common operation. [Consolidation 030](consolidations/030.md).
 
 - **301–310.** Honest return does not prove outbound necessity, read-cleared bits can borrow truth from the wrong visit, and a tree-local undo is not a general graph cleanup. Finite labels wrap, shortest return can miss a live branch, and individually viable closures can have no safe local switch. [Consolidation 031](consolidations/031.md).
+
+- **311–320.** Reciprocal pressure, stale last-delivery criteria, premature startup and blind shape acquisition cannot universally authorize safe next work. Expiration and discard cannot retire an actual pending cue; global clearing can block independently healthy paths. [Consolidation 032](consolidations/032.md).

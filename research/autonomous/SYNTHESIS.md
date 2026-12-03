@@ -82,3 +82,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Old evidence need not all be cleared before new safe work
 
 [Studies 301–310](consolidations/031.md) identify when separate trace, scanning and shutter machinery can be replaced by real movement and geometry. If stale state is physically inaccessible, unused old marks need not be erased before each legitimate new action. Keeping both alternatives available can nevertheless force additional scope, atomicity or an actual common boundary.
+
+## Keep uncertain work recoverable without stalling unrelated action
+
+[Studies 311–320](consolidations/032.md) distinguish pressure from physically authorized direction, a genuinely acquired pin from supplied bootstrap, and actual value-bearing role confirmation from guessing. Scoped local draining reuses healthy channels while leaving stale paths physically isolated. It costs retained state/route rather than a global all-clear and does not infer future demand.

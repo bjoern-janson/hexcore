@@ -1,0 +1,7 @@
+# Integration 019 · neutral physical custody without global waiting on stale proof
+
+[Study 320](../../experiments/320-recurring-scoped-escrow/) composes actual neutral custody, correctly routed later role cues, independently available berths, and real unresolved return. A timed-out object can leave but its unverified path cannot be treated as empty: the berth only drains after the old cue physically arrives or an independently certified cancellation clears it. Healthy berths can perform both named new delivery and old return through one real output slot without reading the completion ledger of a pinned sibling. These are actual used-role receipts, not an average of numbers assigned to pending objects.
+
+In the finite recurrent quotient, when every healthy cue can arrive within the assigned timeout, one lost cue is tolerable with two independent berths; two permanent pins exhaust the available scope. A globally blocking policy loses valid work with one pinned path, and silently recycling a berth can assign a genuine prior signal to the wrong future object. Time-based cleanup does not recertify occupancy. A supplied actual cancellation can restore a channel that waiting alone would never release.
+
+The result buys locally scoped liveness with real independent capacity and route identity. It does not infer a future role, prove a sensor that discovers compatibility, or eliminate material custody. [Consolidation 032](../../consolidations/032.md).
