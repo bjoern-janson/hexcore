@@ -1,0 +1,11 @@
+{
+  "ident": 428,
+  "slug": "reserve-bundle",
+  "verdict": "A real double payload can save one body-metered departure, but the gain vanishes under mass metering or when physical assembly and separation eat the headway saving.",
+  "bundle_sha256": "582851cf5764ec6a00d0dbc92f04eb70965e578639bcececb4032e383f2757d8",
+  "bytes": 27441,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

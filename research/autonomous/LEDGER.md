@@ -431,6 +431,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 425 · neutral-prefix-equilibrium | [Frozen assay and full archive](experiments/425-neutral-prefix-equilibrium/) | True opposed old material can stage near a useful center in symmetric domains, but charge bias or asymmetric task budgets defeat the same rule and geometry remains stronger. | 425 |
 | 426 · tree-neutral-helly | [Frozen assay and full archive](experiments/426-tree-neutral-helly/) | Pairwise actual deadline overlap certificates are exact for one contingent reserve on trees; loops or fictitious intermediate seats defeat the corresponding shortcuts. | 426 |
 | 427 · reserve-packing | [Frozen assay and full archive](experiments/427-reserve-packing/) | Independent reserve stock equals disjoint physical deadline domains on trees; shared early departures and simultaneous demands defeat treating that stock bound as a schedule. | 427 |
+| 428 · reserve-bundle | [Frozen assay and full archive](experiments/428-reserve-bundle/) | A real double payload can save one body-metered departure, but the gain vanishes under mass metering or when physical assembly and separation eat the headway saving. | 428 |
 
 ## Consolidation rule
 
