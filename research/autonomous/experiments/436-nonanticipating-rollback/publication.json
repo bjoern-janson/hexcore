@@ -1,0 +1,11 @@
+{
+  "ident": 436,
+  "slug": "nonanticipating-rollback",
+  "verdict": "Common-first feasibility overstates real contingent policy reach when later observations alias; actual coupled rollback preserves a larger causal policy set.",
+  "bundle_sha256": "db460703e570d34f5502d20bc638826f365dc11cdb86d9556f69c42643128723",
+  "bytes": 19121,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

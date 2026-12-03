@@ -1,0 +1,3 @@
+# Does a common first decision really have one affordable contingent continuation?
+
+Freeze before implementation. Study 435 distinguished individually feasible worlds from a common first act but its exact first-stage upper bound allowed future-specific continuation. Now require one truly nonanticipating policy for the entire possible family: at every tick, histories with the same actual observable contacts require the same next act. Compare a clairvoyant continuation upper bound, actual online policy search, and the simple local exchange policy from 435. Keep actual source and seat stock, reverse contact and shared one-act constraint. Do not report a policy if it conditions on an unseen future opening.
