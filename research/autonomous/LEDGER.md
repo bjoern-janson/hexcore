@@ -204,6 +204,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 198 · integer-escrow-one-bit | [Frozen assay and full archive](experiments/198-integer-escrow-one-bit/) | A fixed local occupancy threshold matches exact buffer/sink feedback in every feasible tested case; sink-only feedback provides no gain over blind control. | 198 |
 | 199 · integer-stationary-escrow | [Frozen assay and full archive](experiments/199-integer-stationary-escrow/) | The escrow bit rarely replaces a pulse clock; a cutoff or kickoff restores some cases but none of the locked two-context transfers. | 199 |
 | 200 · integer-finite-source-escrow | [Frozen assay and full archive](experiments/200-integer-finite-source-escrow/) | Split finite reserves let a retired writer and reversible sink compose without a pulse clock in one reloaded fixture; locked reload transfer fails. | 200 |
+| 201 · integer-environmental-fuel | [Frozen assay and full archive](experiments/201-integer-environmental-fuel/) | Asynchronous ambient fuel replaces split preloads in one case; passive fill priority matches adaptive ingress at the higher tested draw threshold. | 201 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 201,
+  "slug": "integer-environmental-fuel",
+  "verdict": "Asynchronous ambient fuel replaces split preloads in one case; passive fill priority matches adaptive ingress at the higher tested draw threshold.",
+  "bundle_sha256": "d76ca427afe3cd587c048301b15aed48efe7d10866f06dd176a108dc4ad00861",
+  "bytes": 33700,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
