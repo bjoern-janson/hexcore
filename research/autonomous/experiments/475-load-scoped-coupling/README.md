@@ -1,0 +1,7 @@
+# 475. A true strain gate can remove the check, not the operating envelope
+
+A genuine same-stroke load contact can prevent a high-load coupled movement from jamming the material. It need not predict future load. In the clear witness high load now and low load one slot later make an unguarded attempt fail, while the actual guard waits and uses the one available low-load window. A previous truthful report is not protective if the strain has since changed.
+
+Across 256 finite cases, an unguarded method finishes 128 but jams in the other 128. True live guarding finishes 196 without jam and has 73 successes beyond ordinary serial work. Separate serial completes 144, and an independent two-input option 192 on the stated budget family. Local live guard plus ordinary fallback finishes 200, versus 217 by exact same-resource schedule choice. With the previous real observation one tick stale, 68 cases still jam; a paid separate check can also become stale across its consumed slot (56 jams). These are direct consequences of dynamic load, not broken metadata.
+
+The actual guard dispenses with a separate read only where the physical effort can stop at the current load before irreversible actuation. It does not create a safe high-load fused path, guarantee a useful low-load window or eliminate the need for ordinary fallback. A matched conventional integrated overload guard is the same interface.

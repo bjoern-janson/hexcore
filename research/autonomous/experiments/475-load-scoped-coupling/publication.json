@@ -1,0 +1,11 @@
+{
+  "ident": 475,
+  "slug": "load-scoped-coupling",
+  "verdict": "Live strain guard can gate its own coupled action without a separate probe; old information and real high load defeat it.",
+  "bundle_sha256": "2ba874c5f156ac149cd3ca8d92980f7064ae4e8166bd0fc5f2db7a8707a332e0",
+  "bytes": 8624,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
