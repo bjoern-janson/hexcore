@@ -1,0 +1,11 @@
+{
+  "ident": 86,
+  "slug": "bridge-split",
+  "verdict": "Aliasing can carry the needed bit through a physical branch instead of a separate explicit message.",
+  "bundle_sha256": "2fb4c228304c634a365898e54aa33c292dc4bd8cd5bdefa7284818ba7b9a9626",
+  "bytes": 21744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
