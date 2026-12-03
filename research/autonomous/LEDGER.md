@@ -78,6 +78,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 072 · strain-reserve | [Frozen assay and full archive](experiments/072-strain-reserve/) | Pressure-triggered reserve saves standby cost but does not detect every future opportunity. | 72 |
 | 073 · finite-pressure | [Frozen assay and full archive](experiments/073-finite-pressure/) | Counting accepted input as delivery miscredits pressure temporarily stored inside the network. | 73 |
 | 074 · storage-credit | [Frozen assay and full archive](experiments/074-storage-credit/) | A local conservation correction measures delivered service without a remote read; it is not a new policy. | 74 |
+| 075 · prepaid-options | [Frozen assay and full archive](experiments/075-prepaid-options/) | Pooling wins only if enough post-reveal dispatch time remains; hybrid stock can dominate under a tighter deadline. | 75 |
 
 ## Consolidation rule
 

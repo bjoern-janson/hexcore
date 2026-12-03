@@ -1,0 +1,11 @@
+{
+  "ident": 75,
+  "slug": "prepaid-options",
+  "verdict": "Pooling wins only if enough post-reveal dispatch time remains; hybrid stock can dominate under a tighter deadline.",
+  "bundle_sha256": "687c3c05090ab0dc1591d817e1aed930e8f2802341f03519e17b3a9365df694e",
+  "bytes": 17232,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
