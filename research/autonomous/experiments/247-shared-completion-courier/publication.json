@@ -1,0 +1,11 @@
+{
+  "ident": 247,
+  "slug": "shared-completion-courier",
+  "verdict": "A single address-by-position completion courier serves two independent modules; anonymous merged feedback can prematurely return the other job\u2019s fuel.",
+  "bundle_sha256": "d8f395e98714c575fb92f4143c52a1100b1d9fb37b40bdfd7e635b4057ac4265",
+  "bytes": 31056,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
