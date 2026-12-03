@@ -1,0 +1,7 @@
+# 466. A truthful cue does not replace custody if reading it consumes the capture slot
+
+With two genuinely distinct arriving bodies and one berth, an early true role cue can choose which to keep. But a separate measurement using the same sole preparation act at the capture tick leaves no time to put that body in the berth. This defeats the substitution even though the answer is perfectly accurate and arrives before the later output. Either measuring on an earlier real tick or physically integrating the sensor with the correct capture restores the clear witness. A real spare berth also preserves both without a cue.
+
+Across 12,288 matched two-world assays, no added cue gives 4,032 guaranteed preparations. A distinct paid probe gives 4,272. A true fused read-and-capture gives 4,512, matching the free passive-read ideal in this particular finite family. Each covers 240 beyond the prior comparator on this scale; the paid probe helps when it actually precedes capture and loses when it monopolizes that slot. An aliased or physically absent signal cannot replace a berth merely by appearing before the later event.
+
+The fused point is not a new inference algorithm. It requires a real physical route on which sensing can constrain the same ongoing movement, with no arbitrary further branch. The saved slot shifts requirements into true co-located timing and a correctly typed readout. A matched separate detector that genuinely does not consume movement is equivalent here.

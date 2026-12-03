@@ -1,0 +1,11 @@
+{
+  "ident": 466,
+  "slug": "cue-versus-custody-slot",
+  "verdict": "A truthful role cue saves a berth only if capture stays affordable; a genuine fused read removes an extra slot but preserves physical sensing requirements.",
+  "bundle_sha256": "5eeb36cbb42a6056b30b43549a3505fabbe7ee9734d288842bf95912e30e2c00",
+  "bytes": 22399,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
