@@ -1,0 +1,7 @@
+# 495. Two individually true pass signals are not a joint reservation
+
+With one real stock unit, both *one-unit* demands pass an initial threshold check. Performing the first consumes it; the second is not thereby funded. After the first transfer, a genuine live check prevents overdraft and can deliver safe partial service, but that is not completing the two-job commitment. An actual combined reserve or verified real replenishment, not an earlier receipt, supports the sequence.
+
+In 2,376 cases without hidden loss or forced early first-delivery, separate initial threshold passes give 1,060 full completions and 350 hazardous second attempts. A combined initial reserve gives 870 complete with no unsafe attempts, declining some cases that genuinely could benefit from later returned material. Accounting for actual contained replenishment gives 1,070 without unsafe attempts if scope holds. A real independent loss of one unit produces 196 unsafe attempts under that old forecast; a current live guard arrests them, but cannot restore those incomplete obligations. A separate paid read loses all output when it occupies a mutually exclusive first grant slot.
+
+The first implementation accidentally launched even the live arm before its first true capacity condition; the preserved failure transcript reveals the error and the replay now requires both genuine current guards. This is conservation and scope, not a way to infer later needs from observing sufficient stock twice.

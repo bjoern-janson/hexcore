@@ -1,0 +1,11 @@
+{
+  "ident": 495,
+  "slug": "consumable-threshold-composition",
+  "verdict": "Individual current thresholds do not add up to a conserved reservation for both roles; real scope and subsequent material keep joint policy possible.",
+  "bundle_sha256": "29d2dfcf64cfff183fa4441b57bf7f3132f42b7a03e56a45b153fbdc5ac0015b",
+  "bytes": 42550,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

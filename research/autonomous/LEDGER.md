@@ -498,6 +498,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 492 · breakaway-witness | [Frozen assay and full archive](experiments/492-breakaway-witness/) | A true immediate break can revoke its own stale permission without severity sensing, but missed scope, delay and harmless revocation still cost. | 492 |
 | 493 · breakaway-threshold-family | [Frozen assay and full archive](experiments/493-breakaway-threshold-family/) | One real threshold link replaces capacity diagnosis for a fixed decision; multiple possible discrete demands require actual additional cuts or a verified gap. | 493 |
 | 494 · reconfigurable-threshold-witness | [Frozen assay and full archive](experiments/494-reconfigurable-threshold-witness/) | A genuinely movable comparator can replace stored thresholds only when real travel and authorized test remain inside the late deadline. | 494 |
+| 495 · consumable-threshold-composition | [Frozen assay and full archive](experiments/495-consumable-threshold-composition/) | Individual current thresholds do not add up to a conserved reservation for both roles; real scope and subsequent material keep joint policy possible. | 495 |
 
 ## Consolidation rule
 
