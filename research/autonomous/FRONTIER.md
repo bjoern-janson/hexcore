@@ -14,3 +14,5 @@ The canonical home for this record is GitHub branch `autonomous-research`. No me
 ## Completed forward integration
 
 [Shared vs. split relaxation](integration/shared-vs-split/) tested genuine coexistence. One shared lag preserves and reads two bits but cannot independently rewrite the higher-threshold bit. Split passive lags buy independent correction at the cost of a new fading state, pulse shaping and settling. Do not tune fixed thresholds or call the addressing marks learned. The next unsolved extension is how genuinely useful independent interaction affordances arise without preassigned scales/timing; first check earlier historical work for the same comparison rather than duplicating it.
+
+A separate [timing-to-operator integration](integration/timing-to-operator/) has now tested context arrival and active readout together. There is an exact alias under arbitrary overlap at the original local sensor; do not spend further attempts redesigning only its decoder. A genuinely different physical observable, durable synchronization, or explicit local completion would be a different architecture. Do not equate any of these with learning an operation.

@@ -25,3 +25,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 006](consolidations/006.md) tracks the cost of buffering, phase-independent queries, and reusable context.
 
 [Consolidation 007](consolidations/007.md) pairs successful compartment composition with its actual toppling, visibility and transit costs.
+
+[Integration checkpoint: passive detector → sandpile operator](integration/timing-to-operator/) shows that composition works with aligned, quiescent calls but overlap loses information in the old sensor.
