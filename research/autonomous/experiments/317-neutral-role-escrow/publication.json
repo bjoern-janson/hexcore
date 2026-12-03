@@ -1,0 +1,11 @@
+{
+  "ident": 317,
+  "slug": "neutral-role-escrow",
+  "verdict": "Neutral custody safely defers unknown role at a storage cost; ready-slot choice avoids most independent work blocked behind a lost head.",
+  "bundle_sha256": "49e637d44ceb2a9763a4296b70864e216fd4398b1ccb6c844ba1d698b64be64f",
+  "bytes": 51299,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
