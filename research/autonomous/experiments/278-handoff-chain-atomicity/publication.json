@@ -1,0 +1,11 @@
+{
+  "ident": 278,
+  "slug": "handoff-chain-atomicity",
+  "verdict": "The required simultaneous footprint scales with every continuously occupied cut; serial motion only hides interior loss if sampling omits it.",
+  "bundle_sha256": "2aa39f1bbcf6b3a48e634d48c270511b2e9f46893e44b32417e54a91a8fea4a9",
+  "bytes": 7986,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
