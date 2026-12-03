@@ -83,3 +83,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 031](consolidations/031.md) and [the shared directional old-work boundary](integration/directional-shared-quarantine/) track provenance, real containment, and old/new physical coexistence.
 
 [Consolidation 032](consolidations/032.md) and [recurring scoped escrow](integration/recurring-scoped-escrow/) separate real role uncertainty, safe custody, and continuing access despite an independent pinned route.
+
+[Consolidation 033](consolidations/033.md) and [neutral prework with scoped recycling](integration/neutral-prework-scoped-recycling/) distinguish environmental memory formation, physically compatible preparation, and truly renewable access.

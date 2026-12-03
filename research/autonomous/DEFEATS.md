@@ -69,3 +69,5 @@ Verified entries will be appended with their backfilled evidence.
 - **301–310.** Honest return does not prove outbound necessity, read-cleared bits can borrow truth from the wrong visit, and a tree-local undo is not a general graph cleanup. Finite labels wrap, shortest return can miss a live branch, and individually viable closures can have no safe local switch. [Consolidation 031](consolidations/031.md).
 
 - **311–320.** Reciprocal pressure, stale last-delivery criteria, premature startup and blind shape acquisition cannot universally authorize safe next work. Expiration and discard cannot retire an actual pending cue; global clearing can block independently healthy paths. [Consolidation 032](consolidations/032.md).
+
+- **321–330.** A truthful probe can leave no time to act, a supplied static gradient does not discover relevance, success-only memory can punish first novel demand, and no contact or guess can cross a real cut. Counting initial options, counting output alone, or counting a foreign passage as closure all fail controlled continuation tests. [Consolidation 033](consolidations/033.md).

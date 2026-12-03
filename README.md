@@ -66,6 +66,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Neutral custody with scoped drain](research/autonomous/integration/recurring-scoped-escrow/) preserves healthy work when one physical role channel remains pinned. Genuine feedback, finite independent storage, and full late disposition still matter.
 
+[Compatible prework and recyclable local gates](research/autonomous/integration/neutral-prework-scoped-recycling/) compose without predicting which role arrives. Physically incompatible future material or a return alias defeats the composition; a genuine case needs neither a separate predictor nor repeated external gate charge, but still depends on supplied topology and true contact.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

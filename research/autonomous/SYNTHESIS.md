@@ -1,6 +1,6 @@
 # What Hexcore has established so far
 
-This note summarizes the completed backfilled corpus and its two composed checks. It is not a priority claim or evidence of autonomous operator discovery, reasoning or general intelligence. Every numbered study preserves its prospective scope, conventions, data and independent replay path. The historical ledgers retain failures that the synthesis does not expand.
+This note summarizes the completed backfilled corpus and its bounded composition tests. It is not a priority claim or evidence of autonomous operator discovery, reasoning or general intelligence. Every numbered study preserves its prospective scope, conventions, data and independent replay path. The historical ledgers retain failures that the synthesis does not expand.
 
 ## The strongest cross-lineage result
 
@@ -86,3 +86,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Keep uncertain work recoverable without stalling unrelated action
 
 [Studies 311–320](consolidations/032.md) distinguish pressure from physically authorized direction, a genuinely acquired pin from supplied bootstrap, and actual value-bearing role confirmation from guessing. Scoped local draining reuses healthy channels while leaving stale paths physically isolated. It costs retained state/route rather than a global all-clear and does not infer future demand.
+
+## Passive local memory can change which options remain affordable
+
+[Studies 321–330](consolidations/033.md) demonstrate an interaction-built finite field that redistributes options without enlarging their set. Past genuine service improves stable output but can obstruct first novel work. A physical gradient expended at each step can appear to beat static numeric headroom by spending distributed material. True scoped return recycles that material. The [bounded composition](integration/neutral-prework-scoped-recycling/) improves robust service only when the early transformation is honestly shared and the required return paths remain independent.
