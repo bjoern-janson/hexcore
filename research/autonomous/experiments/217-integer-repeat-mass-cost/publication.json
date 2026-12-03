@@ -1,0 +1,11 @@
+{
+  "ident": 217,
+  "slug": "integer-repeat-mass-cost",
+  "verdict": "Exactly four offered units permits a bounded two-request cycle under pressure cutoff; two superficially reusable alternatives can inflate retained material without bound.",
+  "bundle_sha256": "56d81c22cac127757c3af398c4fdc0aa0e6120d28db2ddc3160ea0e2b469d9f5",
+  "bytes": 52743,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,13 @@
+# Repeated success can hide unbounded material storage, or close into a bounded cycle
+
+Two of the three passing reusable valves send material every time their escrow is in the high band. They meet all 12 tested requests and all tested mixed offers but each exact-four request adds three retained units in the true branch: four were truly injected, one exported. A constructive eight-request cycle translates all four internal charges upward by six, keeping escrow/receipt unchanged. It starts at a reachable state with charges (8,7,6,6) and reaches (14,13,12,12) with the same physical phase. Thus growing material storage is not just a finite numerical trend.
+
+The fixed cutoff guard in the high band (p<=6) avoids this. At four offered units per episode it reaches exact full-support recurrence: after request six the state set reappears after request eight, and all prefixes and the entire period are correct under arbitrary intra-episode schedules. The two retained-mass values in the active branch are 26 and 27; the quiet branch is unchanged. This certifies indefinitely repeated correct service under that bounded constant-offer assumption. Arbitrary mixtures of 4, 5 and 6 from the original start fail by request three. Correctness is not established under a mixed startup. By request twelve, a zero-fuel exchange alone still gives one correct true receipt in all three calibrated cases; this is stored material, not proof it can serve forever in darkness.
+
+For the translated witness, after replacing the sink the schedule releases from full escrow then refills it through backflow, and holds escrow full throughout later source and interior transitions of that request. In that region and at minimum observed medium pressure at least five, the refill always uses the same one unit, negative return is unavailable, the source high arm is constant and interior transitions only depend on pressure differences. This makes the observed upward translation an exact recurrence relation for all nonnegative offsets, not just matching two numerical attempts. The script replays a second translated cycle and checks these conditions.
+
+The raw table includes exact endpoint support, full retained-mass ranges, inject/export/carry/refusal accounting, and witness traces. `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `56d81c22cac127757c3af398c4fdc0aa0e6120d28db2ddc3160ea0e2b469d9f5`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

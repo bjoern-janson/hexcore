@@ -220,6 +220,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 214 · integer-repeat-service | [Frozen assay and full archive](experiments/214-integer-repeat-service/) | All tested live and retired valves give first paid receipt, but none guarantees a second after just swapping the full sink and supplying fresh fuel. | 214 |
 | 215 · integer-second-service-reach | [Frozen assay and full archive](experiments/215-integer-second-service-reach/) | A second receipt remains physically reachable in the retired and 12 live variants, while the other 16 live variants alias exactly after first service. | 215 |
 | 216 · integer-reusable-local-valve | [Frozen assay and full archive](experiments/216-integer-reusable-local-valve/) | A fixed inlet rule with one escrow threshold serves three actual requests of arbitrary tested doses without updating the record; no adjacent transfer. | 216 |
+| 217 · integer-repeat-mass-cost | [Frozen assay and full archive](experiments/217-integer-repeat-mass-cost/) | Exactly four offered units permits a bounded two-request cycle under pressure cutoff; two superficially reusable alternatives can inflate retained material without bound. | 217 |
 
 ## Consolidation rule
 
