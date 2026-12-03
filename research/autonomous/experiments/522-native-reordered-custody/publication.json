@@ -1,0 +1,11 @@
+{
+  "ident": 522,
+  "slug": "native-reordered-custody",
+  "verdict": "Honest arrivals misbind under independent reorder, and most wrong bindings produce correct results; labels alone cannot remove the front, while real berth capacity or prior physical coupling can.",
+  "bundle_sha256": "d9c91404c1250cf4b82b7f8cc49e2d934c7e6517ca6b51383d70e988e805fcef",
+  "bytes": 42821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

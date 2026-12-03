@@ -1,0 +1,2 @@
+# 522. Honest ready signals do not identify the right batch
+Reordering one of two independent operand lanes silently misbinds native jobs. Visible final outputs conceal 2,248 of 3,072 incorrect bindings. A truthful one-bit label detects a blocked front but cannot move it aside. A second reachable berth restores progress; genuine precoupling also works, by retaining scope in a two-compartment carrier.
