@@ -17,3 +17,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Forward integration · Read/write coexistence is not independent mutation.** [Common drive in two hysteresis banks](integration/shared-vs-split/) restores independence only after branch-specific relaxation moves the addressing burden into distinct transient trajectories and shaped edges. Strong conventional dynamic-addressing hardware is cited; no novelty claim for dynamic addressing in general.
 
 - **041–050 · Fifth consolidation.** A neutral path can preserve options without predicting the target; phase-independent nonlinear readout pays for temporal observation. [Controls and resource migration](consolidations/005.md).
+
+- **051–060 · Sixth consolidation.** A stable cyclic context can select different functions on a fixed interface, with an explicit temporal-decoding budget and an exact conventional counter explanation. [Controls](consolidations/006.md).

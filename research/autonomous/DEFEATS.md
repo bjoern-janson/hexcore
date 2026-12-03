@@ -15,3 +15,5 @@ Verified entries will be appended with their backfilled evidence.
 - **031–040 · Fourth consolidation.** Same-cause measurement, universal one-bit routing and unversioned concurrent shadow all fail in their respective declared domains. [Reference and action limits](consolidations/004.md).
 
 - **041–050 · Fifth consolidation.** Same-speed encounters miss feasible repairs, valid structure is not a semantic certificate, and a linear circular-shift baseline explains the retained occupancy ambiguity. [Scoped defeats](consolidations/005.md).
+
+- **051–060 · Sixth consolidation.** Admitted traffic does not imply preserved spacing, fixed sink-threshold read and single snapshots miss reusable nonlinear distinctions, and stale corrective returns can oscillate. [Evidence and scope](consolidations/006.md).

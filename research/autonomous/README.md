@@ -21,3 +21,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Integration checkpoint: shared vs. split relaxation](integration/shared-vs-split/) tests whether writable stored bits can coexist with a shared sensor and still be corrected independently.
 
 [Consolidation 005](consolidations/005.md) separates physically valid route repair from preserving semantics, and measured nonlinearity from a usable operation.
+
+[Consolidation 006](consolidations/006.md) tracks the cost of buffering, phase-independent queries, and reusable context.
