@@ -543,6 +543,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 537 · native-active-probe | [Frozen assay and full archive](experiments/537-native-active-probe/) | A real conservative one-tick pulse with one edge held replaces two observations in the higher-order witness, while exact physical aliases remain unrecoverable. | 537 |
 | 538 · native-asynchronous-probe-order | [Frozen assay and full archive](experiments/538-native-asynchronous-probe-order/) | A complete asynchronous edge sweep needs a second actual brake to rescue the one-contact probe; marker-based alternatives keep one brake but add stored eligibility. | 538 |
 | 539 · native-local-attempt | [Frozen assay and full archive](experiments/539-native-local-attempt/) | An outcome-independent confirmed local attempt replaces collective sweep completion; success-only movement and stale early reads both fail. | 539 |
+| 540 · native-custody-active-integration | [Frozen assay and full archive](experiments/540-native-custody-active-integration/) | One truthful local attempt when needed reduces peak native restraint from six to five under disjoint physical probes, but cold aliases preserve the need for true warm recovery. | 540 |
 
 ## Consolidation rule
 

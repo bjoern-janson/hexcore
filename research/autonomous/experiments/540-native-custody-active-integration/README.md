@@ -1,0 +1,2 @@
+# 540. Local physical probing reduces the restraints needed to preserve two options
+The seven-site parity assembly retains both physical probe alternatives without keeping copies of the original operands. A real local attempt where needed lowers the peak held edges from six to five against the best matched passive one-contact control. It increases the number of workable hold policies from eight to 76 even with disjoint actuator/read footprints. Real cold-stock aliases still require physical reconditioning.

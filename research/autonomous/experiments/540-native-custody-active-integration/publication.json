@@ -1,0 +1,11 @@
+{
+  "ident": 540,
+  "slug": "native-custody-active-integration",
+  "verdict": "One truthful local attempt when needed reduces peak native restraint from six to five under disjoint physical probes, but cold aliases preserve the need for true warm recovery.",
+  "bundle_sha256": "92c4e3517c2f1f66ec0f0e3897bcc099888e1a78ddafe7918e3944f2c493021d",
+  "bytes": 16973,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
