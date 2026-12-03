@@ -1,0 +1,11 @@
+{
+  "ident": 409,
+  "slug": "split-charge-reference",
+  "verdict": "Truly common interference cancels only in unsaturated reference physics; paired same-stock readouts usually lose to uniform decay when actual depletion and nuisance are visible.",
+  "bundle_sha256": "7b6d90e2b2eea10ba0217531e4f315b635c462c28a6a5bfbae2bc6ce29ece6ac",
+  "bytes": 13427,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# Can a small physical reference remove nuisance ambiguity at equal retained charge?
+
+Freeze December 3 UTC. 408's contact-driven single marker fails broadly under real unrelated neighboring motion. Compare one true charged marker against two coupled charged reservoirs whose total stock is identical. Test whether ordinary differential readout of actual common-mode disturbance gives nontrivial safe provenance, and whether the advantage survives phase variation, saturation, mismatched disturbance and true altered physical topology. Seek a verifiable way to remove an active compensation controller, not a more elaborate sensor stack.

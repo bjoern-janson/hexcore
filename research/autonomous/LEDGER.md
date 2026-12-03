@@ -412,6 +412,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 406 · locally-timed-provenance | [Frozen assay and full archive](experiments/406-locally-timed-provenance/) | Real receipt timing can certify a subset of honest two-source results without tags; an added physical hold or coarsened clock can invalidate exactly those classes. | 406 |
 | 407 · relative-receipt-provenance | [Frozen assay and full archive](experiments/407-relative-receipt-provenance/) | A single local transient can replace full clock measurement in a restricted coincidence family, but phase aliases or disconnected useful intervals defeat the general substitution. | 407 |
 | 408 · contact-drained-decay | [Frozen assay and full archive](experiments/408-contact-drained-decay/) | Physical contact-sensitive decay helps one restricted binary marker, but same-stock uniform analog dominates most slices and true nuisance motion defeats the proxy. | 408 |
+| 409 · split-charge-reference | [Frozen assay and full archive](experiments/409-split-charge-reference/) | Truly common interference cancels only in unsaturated reference physics; paired same-stock readouts usually lose to uniform decay when actual depletion and nuisance are visible. | 409 |
 
 ## Consolidation rule
 
