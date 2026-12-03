@@ -1,0 +1,11 @@
+{
+  "ident": 311,
+  "slug": "reciprocal-quarantine-valve",
+  "verdict": "Symmetric pressure either strands the final atom or admits reversal; atomic true drain works only with separately compatible load geometry.",
+  "bundle_sha256": "6af208cd3bd35b32f4a50da34df8d34a4b04a0ca88ebe04d90a53362a7c395b8",
+  "bytes": 55408,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
