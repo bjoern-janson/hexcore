@@ -1,0 +1,11 @@
+{
+  "ident": 218,
+  "slug": "integer-bounded-cycle-fuel-window",
+  "verdict": "One exact startup offer of four, another at least four, and arbitrary later offers at least two give bounded indefinite repeated service.",
+  "bundle_sha256": "5a1b068633d840a8614c0e7452f695bc968337cae0643e3b9f21f13fb199649a",
+  "bytes": 52490,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
