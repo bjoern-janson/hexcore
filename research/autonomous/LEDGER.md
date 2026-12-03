@@ -259,6 +259,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 253 · courier-random-fairness | [Frozen assay and full archive](experiments/253-courier-random-fairness/) | Balanced marginal visits and even nonzero conditional chances do not imply eventual or finite-mean service without stronger hazard structure. | 253 |
 | 254 · physical-random-reset | [Frozen assay and full archive](experiments/254-physical-random-reset/) | Noisy physical transport retains prior-side bias unless location and noise law reset; true symmetric chance consumes actual repositioning work. | 254 |
 | 255 · contingent-correction-theory | [Frozen assay and full archive](experiments/255-contingent-correction-theory/) | Existing imperfect-information control unifies distinct diagnosis and physical-action failures; structural future value needs causal, affordable observation. | 255 |
+| 256 · minimal-correction-conflicts | [Frozen assay and full archive](experiments/256-minimal-correction-conflicts/) | An exact five-world physical obstruction defeats common affordable correction despite the success of all proper subsets. | 256 |
 
 ## Consolidation rule
 

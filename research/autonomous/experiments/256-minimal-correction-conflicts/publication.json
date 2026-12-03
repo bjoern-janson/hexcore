@@ -1,0 +1,11 @@
+{
+  "ident": 256,
+  "slug": "minimal-correction-conflicts",
+  "verdict": "An exact five-world physical obstruction defeats common affordable correction despite the success of all proper subsets.",
+  "bundle_sha256": "a7c08f52562a156db05179aa27837974e4f3e73514c705456188892db47296fd",
+  "bytes": 26155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
