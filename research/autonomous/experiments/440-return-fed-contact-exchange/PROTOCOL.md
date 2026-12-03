@@ -1,0 +1,3 @@
+# Do physical return storage and optional rollback really compose?
+
+Freeze before code for integration 031. Old actual placement at A can use the genuine early B opening. Later incoming real stock must be delivered despite uncertain openings. Test a one-cap neutral interface under two physically different rollback paths: serial staging of B's resident through the neutral pool, versus a true B-to-A displacement driven by the actual new B delivery. A protected incoming route may hold its own real stock until a genuine vacancy before admitting it. No independent speculative reverse in the primary reactive mechanism. No extra timer or future role label. Compare conventional known schedules with the exact same hardware, not just blind ordinary delay.

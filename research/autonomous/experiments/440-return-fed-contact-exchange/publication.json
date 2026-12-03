@@ -1,0 +1,11 @@
+{
+  "ident": 440,
+  "slug": "return-fed-contact-exchange",
+  "verdict": "A true return-fed joint exchange preserves opposing futures without separate staging; optional inlet holding is unused in this composition and old or shadow contact still matters.",
+  "bundle_sha256": "fa0833e8499f3bcc766b6f1dee6bd5ab4e6283fe8eb6ea61b6190362eb79e628",
+  "bytes": 43794,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
