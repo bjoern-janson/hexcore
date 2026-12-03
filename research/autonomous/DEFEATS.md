@@ -29,3 +29,5 @@ Verified entries will be appended with their backfilled evidence.
 - **101–110.** Stable winding does not isolate a shared write; duplicate contacts do not reveal orientation. [Consolidation 011](consolidations/011.md).
 
 - **111–120.** Reachable local reconfiguration does not preserve stable correction, and unrestricted necklace codes beat the constrained clone layout. [Consolidation 012](consolidations/012.md).
+
+- **121–130.** Static reshaping cannot repair the scoped shared port, and sparse vacancies do not rescue fixed-deadline closed transport. [Consolidation 013](consolidations/013.md).

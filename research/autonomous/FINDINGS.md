@@ -31,3 +31,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **101–110.** A local phase slip can certify a write after real topology changes, but a timely closure still costs control. [Consolidation 011](consolidations/011.md).
 
 - **111–120.** Single-hold capacity, unknown-phase parity and the open-then-close transport witness remain scoped, reproducible constructions. [Consolidation 012](consolidations/012.md).
+
+- **121–130.** Passive lag produces a signed release with positive exterior actuation; pooled sensing and finite waits pay part of the cost. [Consolidation 013](consolidations/013.md).
