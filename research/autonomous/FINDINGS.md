@@ -41,3 +41,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **151–160.** Common adequate acts can remove winner identification. In a bounded routed medium, physical quarantine makes stale proof harmless and matches a full-state service comparator without global checking or rear clearing. [Consolidation 016](consolidations/016.md).
 
 - **161–170.** Two physical ports can retain selected order after settling. Some weak reads preserve future ambiguity without physical restoration, and one always-enabled site can report retained order continuously. [Consolidation 017](consolidations/017.md).
+
+- **171–180.** A temporary physical challenge certifies the original reporter cycle without reading charges and gates real paid delivery, with explicit support and mode costs. [Consolidation 018](consolidations/018.md).

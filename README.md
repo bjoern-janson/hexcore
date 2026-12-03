@@ -14,6 +14,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded integration: continuously reporting remembered pulse order](research/autonomous/integration/continuous-order-report/). A two-port path can retain and physically report a narrow order distinction without an active read or reset; its reporter location remains supplied.
 
+- [Bounded integration: certify an original report before delivering charge](research/autonomous/integration/probe-certified-delivery/). A temporary physical challenge replaces full-state measurement, with explicit timing, observation and reserve costs.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.
