@@ -1,0 +1,11 @@
+{
+  "ident": 165,
+  "slug": "two-port-integer-memory",
+  "verdict": "A second physical inlet creates some robust order distinctions without explicit recording, but unrestricted queries and weakly mixed retention do not survive.",
+  "bundle_sha256": "a373090c76cab5ae494ed84c0be6ff9e59f6d6851dae755f0c68bb78349fcacc",
+  "bytes": 11679,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

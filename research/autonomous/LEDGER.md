@@ -168,6 +168,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 162 · exclusion-timed-quarantine | [Frozen assay and full archive](experiments/162-exclusion-timed-quarantine/) | Proof quarantine and clipping match eventual reachability but change deadline rankings with initialization and actual transaction costs. | 162 |
 | 163 · diffusion-history | [Frozen assay and full archive](experiments/163-diffusion-history/) | Exact passive diffusion can distinguish pulse ages, but finite precision and unknown presentation end defeat general named history; conserved count survives. | 163 |
 | 164 · integer-spatial-memory | [Frozen assay and full archive](experiments/164-integer-spatial-memory/) | Coarse conservative relaxation retained no order beyond a count; adjacent drops exactly implement ordinary Abelian sandpile stabilization. | 164 |
+| 165 · two-port-integer-memory | [Frozen assay and full archive](experiments/165-two-port-integer-memory/) | A second physical inlet creates some robust order distinctions without explicit recording, but unrestricted queries and weakly mixed retention do not survive. | 165 |
 
 ## Consolidation rule
 
