@@ -1,0 +1,11 @@
+{
+  "ident": 318,
+  "slug": "escrow-receipt-order",
+  "verdict": "Physical order binds role only while the matching scope is unchanged; timeouts without true cancellation leave later wrong receipt alias.",
+  "bundle_sha256": "797ebe12a8451bb8e5541145742aaae27e0787adbe003e8a6c60dadc3885bd65",
+  "bytes": 147714,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -321,6 +321,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 315 · physical-role-key | [Frozen assay and full archive](experiments/315-physical-role-key/) | A stable role-specific physical key can permit overlapping valid and stale work, but matched calibration cannot repair silent semantic reuse of the same key. | 315 |
 | 316 · shape-recruitment-bootstrap | [Frozen assay and full archive](experiments/316-shape-recruitment-bootstrap/) | Passive shape formation needs an actually valid bootstrap and needed invalidation; first-touch or blind updating fails even on stable contacts. | 316 |
 | 317 · neutral-role-escrow | [Frozen assay and full archive](experiments/317-neutral-role-escrow/) | Neutral custody safely defers unknown role at a storage cost; ready-slot choice avoids most independent work blocked behind a lost head. | 317 |
+| 318 · escrow-receipt-order | [Frozen assay and full archive](experiments/318-escrow-receipt-order/) | Physical order binds role only while the matching scope is unchanged; timeouts without true cancellation leave later wrong receipt alias. | 318 |
 
 ## Consolidation rule
 
