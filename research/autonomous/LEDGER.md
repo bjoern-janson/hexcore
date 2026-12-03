@@ -481,6 +481,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 475 · load-scoped-coupling | [Frozen assay and full archive](experiments/475-load-scoped-coupling/) | Live strain guard can gate its own coupled action without a separate probe; old information and real high load defeat it. | 475 |
 | 476 · local-load-relief | [Frozen assay and full archive](experiments/476-local-load-relief/) | A true relief action can construct a safe useful window, but real refill or premature waste defeats broad local relief. | 476 |
 | 477 · useful-counterload | [Frozen assay and full archive](experiments/477-useful-counterload/) | A genuinely matched old output can construct useful new counterload, replacing a separate vent, but exact ordinary timing and physical persistence remain necessary. | 477 |
+| 478 · concurrent-counterload | [Frozen assay and full archive](experiments/478-concurrent-counterload/) | A true simultaneous opposed stroke can replace persistent relief in its real overlap, while staggered duties still need genuine pressure carry. | 478 |
 
 ## Consolidation rule
 

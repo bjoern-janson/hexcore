@@ -1,0 +1,7 @@
+# 478. Same-slot real counterload can remove a stored relief step, not staggered service
+
+If both truly authorized useful old and new movements are available at the same instant, an actual coupled opposing motion can complete both in one input stroke. The clean witness has only that common slot, so a paid separate old-then-new counterload cannot fit. Conversely, when the two actual source windows are on consecutive distinct ticks, the real retained pressure can be essential and the same-slot design alone has no output.
+
+In 3,600 matched opposed active-old cases, exact simultaneous coupling finishes 2,644, pressure carry 1,734, independent two-input coordination 2,025, and plain serial work 910. True concurrent coupling gains 1,144 cases over pressure carry and loses 234. A genuine hybrid with both physical mechanisms reaches 2,878. Simple eagerly coupled local response only reaches 1,844. If load is not truly opposed or is actually refilled, the declaration of a coupling does not improve the serial 910. If old authorization is absent, pretending it crosses cannot produce a complete two-output episode.
+
+The elimination is one persistent relief state in the verified simultaneous interface. It costs actual co-presence and compatible force paths and fails when the useful duties do not align. Ordinary simultaneous mechanical coupling with those same physical affordances is equivalent.
