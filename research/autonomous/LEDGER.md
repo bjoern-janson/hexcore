@@ -424,6 +424,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 418 · passive-last-return-exchange | [Frozen assay and full archive](experiments/418-passive-last-return-exchange/) | Physically restrained registered stock can eliminate a supplied last-return label across genuine quiet gaps; hidden or lost old work defeats its broader liveness. | 418 |
 | 419 · ongoing-old-continuation-bypass | [Frozen assay and full archive](experiments/419-ongoing-old-continuation-bypass/) | A physically reachable continuation can preserve old work while new service starts before a final return; missing or shared routes and earlier residue restore the need for actual clearance. | 419 |
 | 420 · use-built-atomic-continuation | [Frozen assay and full archive](experiments/420-use-built-atomic-continuation/) | Actual old-work residue can build the bypass supporting earlier atomic exchange, but ordinary stopping, matched random, or waiting often wins after preparation costs are paid. | 420 |
+| 421 · physical-stop-sufficiency | [Frozen assay and full archive](experiments/421-physical-stop-sufficiency/) | Genuine timely physical readiness can permit early useful cessation; a local-full proxy can lie on a shadow and an authentic test can consume the opportunity it verifies. | 421 |
 
 ## Consolidation rule
 

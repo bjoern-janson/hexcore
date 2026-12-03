@@ -1,0 +1,11 @@
+{
+  "ident": 421,
+  "slug": "physical-stop-sufficiency",
+  "verdict": "Genuine timely physical readiness can permit early useful cessation; a local-full proxy can lie on a shadow and an authentic test can consume the opportunity it verifies.",
+  "bundle_sha256": "2ba5976daa2529df2363b963e3d32a79860126075c45f1f5c882e61aa57c46a1",
+  "bytes": 28057,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
