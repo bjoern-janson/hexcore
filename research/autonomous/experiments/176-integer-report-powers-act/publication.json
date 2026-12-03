@@ -1,0 +1,11 @@
+{
+  "ident": 176,
+  "slug": "integer-report-powers-act",
+  "verdict": "A passive report can release one real unit but the direct tap spends its source; prepaid energy does not prevent false forwarding of transient reports.",
+  "bundle_sha256": "debef22e320a168d7fc55b117b9afa173674f98589485a5c893526348ba34e69",
+  "bytes": 21474,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

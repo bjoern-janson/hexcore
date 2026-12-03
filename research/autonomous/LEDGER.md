@@ -179,6 +179,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 173 · integer-transient-boundary | [Frozen assay and full archive](experiments/173-integer-transient-boundary/) | A single recharge/decay state replaces a report boundary only under a real inter-pulse gap promise; longer silence can trigger a false report and erase distinctions. | 173 |
 | 174 · integer-finite-report-bound | [Frozen assay and full archive](experiments/174-integer-finite-report-bound/) | Guarded exchanges admit a finite certificate under complete sweeps; unguarded fixed reporting can emit arbitrarily long before choosing a quiet terminal. | 174 |
 | 175 · integer-settling-observer | [Frozen assay and full archive](experiments/175-integer-settling-observer/) | A pooled one-bit settling flag may require every bond; a separate later read removes false terminal reports even with every strict event sensed. | 175 |
+| 176 · integer-report-powers-act | [Frozen assay and full archive](experiments/176-integer-report-powers-act/) | A passive report can release one real unit but the direct tap spends its source; prepaid energy does not prevent false forwarding of transient reports. | 176 |
 
 ## Consolidation rule
 
