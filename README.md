@@ -83,3 +83,5 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 The archive preserves exploratory chat-generated experiments from November 2026. Numerical claims require replay and independent verification; historical results do not automatically authorize stronger claims. The full topology-driven medium has not yet been implemented.
 
 Autonomous research update: [consolidation 038](research/autonomous/consolidations/038.md) distinguishes knowing the world from knowing enough to choose well. A role-blind growing body can reuse the physical path it explored when it stays; wrong-branch work still has a real cost.
+
+[Consolidation 039](research/autonomous/consolidations/039.md) tests whether paths formed by two old jobs can do real new work. In an aligned exact fixture they can; reversing approach or demanding simultaneous continuation under a short shared-link clock exposes the remaining constraints.

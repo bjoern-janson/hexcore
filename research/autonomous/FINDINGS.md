@@ -85,3 +85,7 @@ For each finding record what was removed, what was already supplied, and where t
 ## 038. Action sufficiency without full inference
 
 [378](experiments/378-conservation-vs-mirror/) separates hidden physical inventory from the best deployable action: with equal-cost common binary endpoints, an actual read of one branch is enough to maximize a single-branch choice on independent stock. [379](experiments/379-branch-action-sufficiency/) shows the exact strict-crossing boundary at the post-read budget and preserves an asymmetric binary failure. An affordable second contact need only act in the ambiguous receipt class. [380](experiments/380-build-as-scout/) reuses a discovered physical path as an output-bearing body where the decision is to stay; correction shifts the cost into inventory or reversal time.
+
+## 039. From old work to usable new service
+
+[389](experiments/389-cross-role-physical-trails/) gives a causal two-sided construction: actual old tasks jointly form a new path neither side can form on its own. [390](experiments/390-use-built-service-integration/) shows that this physical composition can carry real sustained novel work on conserved per-root remainder in the aligned case, not merely alter a connection graph. Opposed old approach, faked common geometry, and short simultaneous service each falsify broader claims about passive composition. The aligned tested rule matches the stronger supplied service-geometry arrangement; the opposed rule loses to random.

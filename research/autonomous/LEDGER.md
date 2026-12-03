@@ -478,3 +478,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 - [Consolidation 037: Studies 361–370](consolidations/037.md)
 
 [Consolidation 038](consolidations/038.md) covers studies 371–380. [Integration 025](integration/build-as-scout/) tests a common physical growth-and-observation path. Resume from the [381 frozen protocol](frontier/381-protocol.md).
+
+[Consolidation 039](consolidations/039.md) covers studies 381–390. [Integration 026](integration/use-built-service/) tests real sustained service on a path built by earlier independent work. Resume from the [391 frozen protocol](frontier/391-protocol.md).

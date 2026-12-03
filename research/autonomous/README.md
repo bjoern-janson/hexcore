@@ -97,3 +97,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 038](consolidations/038.md): under equal binary endpoints, an actual physical sample can select a best action without identifying alternative capacity. Crossing values defeat that shortcut. One integrated body can use the actual path it explored, but wrong-path commitment still costs material or clock.
 
 Use the canonical verifier with `--replay` to validate regenerated results. Study 377 keeps the original runner and its sealed output digest instead of a second large JSON; only its replay regenerates and checks that original output.
+
+[Consolidation 039](consolidations/039.md): accepted old work can compose a new usable path without a future role label. This supports real later service in the aligned case but loses on opposed encounters, tight shared deadlines, and exhausted local fuel. The next test removes the supplied separation between old and new work.
