@@ -93,3 +93,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 531, preserve paid alternatives without source copies
 
 [Consolidation 053](consolidations/053.md) distinguishes task-relative context, recontact and literal physical rearm. [Integration 040](integration/native-parity-real-recontact/) forms real native parity and composes it with whichever authentic contact survives. [531 prospective protocol](frontier/531-protocol.md) asks if the original protected source copies can be removed without losing this contingent option.
+
+## Current: 541, earn a true failure receipt
+
+[Consolidation 054](consolidations/054.md) ties exact contingent storage bounds to a real physical observation restriction. [Integration 041](integration/physical-active-probe/) replaces copied operand stock and global diagnostic clock within a held seven-site medium. [541 prospective protocol](frontier/541-protocol.md) attacks the remaining supplied completion after a real attempt, including negative service.

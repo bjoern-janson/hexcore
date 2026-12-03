@@ -1,0 +1,5 @@
+# Integration 041: One physical act before one contact
+
+A real native parity bit and held present material can preserve both future read routes without protected original operand copies. The stronger case does not require both sources to be reachable, foresight about which one survives, a full snapshot reader, global diagnostic clock or per-particle launch memory. If the surviving branch is not passive, it actually attempts a real local transfer and receives committed completion before a real local read. The retained parity supplies enough context to choose a permitted contact/act.
+
+Peak required stopped edges falls from six to five in the matched seven-site positive, while acknowledged action, routed access, true warm state and busy sender are paid. If no truthful completion arrives or cold history has already aliased, active physics cannot guarantee the option. Unlike source-copy approaches the sender itself remains occupied until correction. This is a model of native material, not a practical hardware claim, learning mechanism, or new theorem about information complexity.
