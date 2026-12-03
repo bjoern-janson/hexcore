@@ -35,3 +35,5 @@ Verified entries will be appended with their backfilled evidence.
 - **131–140.** A shared lag does not independently address both bits; old local observation cannot fix overlap; querying one high-threshold bit can overwrite other options. [Consolidation 014](consolidations/014.md).
 
 - **141–150.** Stale safe requests, proper-subset closure checks and stable-state predictions all fail broader composition guarantees. [Consolidation 015](consolidations/015.md).
+
+- **151–160.** Exact information and current-safe actions can both fail to support correction. Uniform invalidation need not compose; guarding only the join node misses longer cached dependence; excessively wide admission can destroy service. [Consolidation 016](consolidations/016.md).

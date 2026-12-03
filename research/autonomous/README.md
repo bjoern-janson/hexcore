@@ -44,8 +44,10 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–015 cover the first 150; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–016 cover the first 160; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
 [Consolidation 015](consolidations/015.md) Safe independent state changes and correct sensing can still fail when their physical scope or time is shared.
+
+[Consolidation 016](consolidations/016.md) and the [vacancy and intake integration](integration/vacancy-quarantine/) separate stale certificates, actual interaction at a junction, and opportunity to recover motion.

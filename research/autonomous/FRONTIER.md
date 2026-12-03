@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). Studies 001–155 are published and verified. Resume at study 156 below; this branch is the canonical evidence and resume point.
-2. The first 150 studies are consolidated. Consolidate at 160 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). Studies 001–160 are published and verified. Resume at study 161 below; this branch is the canonical evidence and resume point.
+2. The first 160 studies are consolidated. Consolidate at 170 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -16,18 +16,16 @@ The canonical home for this record is GitHub branch `autonomous-research`. No me
 
 A separate [timing-to-operator integration](integration/timing-to-operator/) has now tested context arrival and active readout together. There is an exact alias under arbitrary overlap at the original local sensor; do not spend further attempts redesigning only its decoder. A genuinely different physical observable, durable synchronization, or explicit local completion would be a different architecture. Do not equate any of these with learning an operation.
 
-## Active program
+## Recent result
 
-[Studies 146–152](experiments/146-flow-private-witness/) separated identifying a winner from guaranteeing service. Exact transient evidence can name every steady winner and still leave a deadline action unsafe; a common sufficient act can also make ranking unnecessary. A late observation and the final actuator must not silently share the same tick.
+[Study 160](experiments/160-exclusion-merge-composition/) combines vacancy certificates with local intake in one medium. In the finite tested scope, forbidding use of certificates while their physical support can be stale removes the global occupancy oracle and remote invalidation from the candidate. A one-site quarantine fails when longer claims can outlive it. [Integration checkpoint](integration/vacancy-quarantine/) and [Consolidation 016](consolidations/016.md) give the comparators and transferred costs.
 
-[Study 153](experiments/153-exclusion-guarded-headway/) recovers safe spacing using surplus vacancies without identifying the jam. [Study 154](experiments/154-exclusion-local-vacancy/) replaces long detection with a local vacancy proof, at storage and interaction cost. The proof is invariant under closed traffic but not under newly inserted carriers. [Study 155](experiments/155-exclusion-ingress-validity/) shows that a sound one-neighbor gate can miss every active legal opportunity, and full backward clearing can preserve each individual proof while breaking the chain needed to justify that gate. An immediate second offered insertion was not enough to expose a composed failure.
+## Study 161: remove or recruit route correspondence
 
-## Study 156: staggered ingress
+Test service with fixed carrier labels, anonymous carriers, and physically retained source/return correspondence under matched dimensions. Keep anonymous repeated service and named return as different tasks. Perturb branch mappings separately before and after the shared segment and use a fully informed controller as an upper bound. If a smaller physical witness replaces persistent identity, show exactly which part of route identity the topology still supplies. Freeze the null and a stop rule before testing; do not relabel an externally configured branch as learned.
 
-Test whether ordinary movement and proof refresh **between** physically legal offers expose a failure of the predecessor-zero gate when the first admission cleared its preceding tags. Compare uniform clearing with distance-based clipping, a direct observer, and full invalidation at each admission. Freeze finite ring layouts and bounds in advance; search shortest physical-move and shortest event witnesses separately. The spacing oracle is still supplied: do not call cached certificate correctness an autonomous ingress system.
-
-Beyond 156, challenge the assumed oracle itself. Explore whether topology, pre-existing physical contacts, or an invariant of the entrance can replace look-ahead without giving the environment either an exact admission answer or a pre-labelled role. Count any reservation, reverse sensing, delayed opportunity, or installed boundary structure as a cost. A separate frontier remains: recruit a useful actuator or witness without preassigning its identity or relevance, and test a held-out change in interface rather than merely a new parameter value. [Cross-study synthesis](SYNTHESIS.md).
+Next challenge thereafter: test a genuinely tighter service deadline or weaker fairness in which quarantine and clipping can diverge, and look beyond this transport family for a held-out opportunity that can be acquired without the experimenter selecting its operation. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/015.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/016.md).

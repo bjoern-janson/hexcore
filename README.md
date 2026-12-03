@@ -10,6 +10,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Autonomous research ledger and evidence archive](research/autonomous/README.md): verified protocols, negative results, resume frontier and recurring consolidation. [Cross-study synthesis](research/autonomous/SYNTHESIS.md) and [full 134-study evidence inventory](research/autonomous/INVENTORY.md) separate retention, identifiability and affordable correction, and record where costs move when local machinery replaces a global controller.
 
+- [Bounded integration: local vacancy proof and shared-route admission](research/autonomous/integration/vacancy-quarantine/). In this finite traffic medium, delaying access to stale proof can replace global checking and remote invalidation; route geometry, time, and atomic permission still do work.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.
