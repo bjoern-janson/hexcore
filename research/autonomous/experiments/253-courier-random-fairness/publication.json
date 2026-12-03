@@ -1,0 +1,11 @@
+{
+  "ident": 253,
+  "slug": "courier-random-fairness",
+  "verdict": "Balanced marginal visits and even nonzero conditional chances do not imply eventual or finite-mean service without stronger hazard structure.",
+  "bundle_sha256": "ac210037b11f893b96916d07eebffe3ab7306ed6aa3901e2209a6d940d421d7e",
+  "bytes": 5434,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
