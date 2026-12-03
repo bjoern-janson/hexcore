@@ -1,0 +1,2 @@
+# 525. One retained relation replaces a literal bit only with a real later contact
+If either physical operand will be reachable, but it is not yet known which, the parity of the two is the unique one-bit partition that supports every reversible or unrestricted Boolean query. If either contact might be impossible or too expensive, that one-bit guarantee fails and the full semantic context is needed.

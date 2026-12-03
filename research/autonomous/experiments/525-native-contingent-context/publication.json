@@ -1,0 +1,11 @@
+{
+  "ident": 525,
+  "slug": "native-contingent-context",
+  "verdict": "Parity is the unique one-bit summary robust to either later affordable port, while losing both or pricing the only live route out restores full context.",
+  "bundle_sha256": "896e166098a1e562892ecce3bf128eb1ee532ab23c573a2c580174d3d14e0173",
+  "bytes": 11503,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
