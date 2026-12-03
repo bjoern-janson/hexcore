@@ -1,0 +1,11 @@
+{
+  "ident": 451,
+  "slug": "inflight-regenerative-response",
+  "verdict": "A genuine same-slot moving charge can remove dedicated parking, not conserved work or transport; unknown cue timing preserves the value of real holding.",
+  "bundle_sha256": "782ff2ea6e4ce388472995dd8287856cd2bed9dcedc4a4f2a95e4b16edee1976",
+  "bytes": 170702,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# Can a moving regenerative pulse replace a dedicated neutral reservoir?
+
+Freeze before code. 450 coupled actual withdrawal to later higher-rate motion but retained a neutral store. Remove the parking store, not conserved work: recovered units may move in a real conveyor whose travel time overlaps setup and cue delay. Test direct intercept through actual phase-compatible, directional coupling versus a paid reservoir, protected transport hold, separate winding and uncharged arrival. Do not count in-flight material as storage elimination; test whether the dedicated seat is genuinely dispensable.
