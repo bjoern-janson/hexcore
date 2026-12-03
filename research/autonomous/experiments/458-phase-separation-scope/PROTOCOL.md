@@ -1,0 +1,3 @@
+# Can verified phase separation replace an explicit physical key?
+
+Freeze before implementation. 456–457 show extra aperture scope can admit real old material. Hold the same unkeyed receiver and ask when deliberate phase selection can replace distinct physical authority paths. The old source has an actual phase family, not a known single performance trace. Compare exact static phase selection robust to that family, simple earliest intended grant, keyed receiver, and false inference from one observed quiet phase. Later physical phase drift and independent old arrivals explicitly defeat an originally valid certificate.

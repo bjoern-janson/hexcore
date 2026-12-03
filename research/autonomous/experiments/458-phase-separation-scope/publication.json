@@ -1,0 +1,11 @@
+{
+  "ident": 458,
+  "slug": "phase-separation-scope",
+  "verdict": "Certified physical phase exclusion can replace keys on a closed scope; actual drift, false quiet-scope inference and possible unscoped entrants defeat it.",
+  "bundle_sha256": "fd15703f38900f37f0803a52e0347e6c1bb6728f71c697225e70dec32ff37e68",
+  "bytes": 32746,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
