@@ -183,6 +183,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 177 · integer-certified-physical-delivery | [Frozen assay and full archive](experiments/177-integer-certified-physical-delivery/) | A guarded source and completed quiet-dissipation sweep prevent false forwarding, but the guard also changes which histories can report. | 177 |
 | 178 · integer-probabilistic-permission | [Frozen assay and full archive](experiments/178-integer-probabilistic-permission/) | Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk. | 178 |
 | 179 · integer-invariant-attach | [Frozen assay and full archive](experiments/179-integer-invariant-attach/) | Recognizing a genuine closed reporter cycle preserves the original source law; immediate local conditions alone can miss remote interference. | 179 |
+| 180 · integer-probe-certified-delivery | [Frozen assay and full archive](experiments/180-integer-probe-certified-delivery/) | A two-event physical challenge certifies original reporter activity and safe paid delivery without reading or permanently rewriting source state. | 180 |
 
 ## Consolidation rule
 

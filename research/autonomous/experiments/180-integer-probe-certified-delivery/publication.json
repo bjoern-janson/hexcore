@@ -1,0 +1,11 @@
+{
+  "ident": 180,
+  "slug": "integer-probe-certified-delivery",
+  "verdict": "A two-event physical challenge certifies original reporter activity and safe paid delivery without reading or permanently rewriting source state.",
+  "bundle_sha256": "f548e43a9d2b1ef963ef9e9f0fef3c592c082ee1e14a21334e2ef9d720e08ea5",
+  "bytes": 33783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
