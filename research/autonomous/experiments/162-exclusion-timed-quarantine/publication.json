@@ -1,0 +1,11 @@
+{
+  "ident": 162,
+  "slug": "exclusion-timed-quarantine",
+  "verdict": "Proof quarantine and clipping match eventual reachability but change deadline rankings with initialization and actual transaction costs.",
+  "bundle_sha256": "3111503538cfaae40d9b9ee44eda9daa3bcc7227b713b5cd8497a242ec360280",
+  "bytes": 23898,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
