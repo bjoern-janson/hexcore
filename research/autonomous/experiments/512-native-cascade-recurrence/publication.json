@@ -1,0 +1,11 @@
+{
+  "ident": 512,
+  "slug": "native-cascade-recurrence",
+  "verdict": "The real terminal states close through arbitrary finite sequences of same-stock local perturbations; one tick of reset-service latency defeats every transition.",
+  "bundle_sha256": "df2ac352641c41a08002f7483740dea7d5588fdcdc9625136cb7bbea307c8b95",
+  "bytes": 19400,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
