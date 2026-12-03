@@ -1,0 +1,11 @@
+{
+  "ident": 312,
+  "slug": "clearance-retired-valve",
+  "verdict": "A genuine retirement-cleared temporary valve preserves safe later use; actual last material delivery can still leave live stale eligibility.",
+  "bundle_sha256": "15616c75980c36921587679716aefbf8b57da29329e646c0cb7887201add8c15",
+  "bytes": 138688,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
