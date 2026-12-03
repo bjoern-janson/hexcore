@@ -1,0 +1,11 @@
+{
+  "ident": 184,
+  "slug": "integer-mutable-connections",
+  "verdict": "Local hysteretic links create one-port order and later physical transfer distinctions where ordinary or memoryless pressure rules do not.",
+  "bundle_sha256": "422d91c134992daa2582e87f851b7d36883b72a3b0043581d52bb646b8c3aada",
+  "bytes": 33678,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

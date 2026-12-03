@@ -187,6 +187,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 181 · integer-branch-memory | [Frozen assay and full archive](experiments/181-integer-branch-memory/) | Branching breaks rooted monotonicity but every same-dose word can still share a common plateau under unknown visits; fixed update order can restore some distinctions. | 181 |
 | 182 · integer-branch-likelihood | [Frozen assay and full archive](experiments/182-integer-branch-likelihood/) | Branching retains a small schedule-dependent statistical history trace despite full same-dose support overlap, and decoder transfer can underperform count. | 182 |
 | 183 · integer-static-heterogeneity | [Frozen assay and full archive](experiments/183-integer-static-heterogeneity/) | One installed physical threshold defect does not rescue zero-error one-port chronology; heterogeneous endpoint paths remain Abelian in their gradients. | 183 |
+| 184 · integer-mutable-connections | [Frozen assay and full archive](experiments/184-integer-mutable-connections/) | Local hysteretic links create one-port order and later physical transfer distinctions where ordinary or memoryless pressure rules do not. | 184 |
 
 ## Consolidation rule
 
