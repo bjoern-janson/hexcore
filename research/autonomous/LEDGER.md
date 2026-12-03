@@ -32,6 +32,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 026 · shortcut-custody | [Frozen assay and full archive](experiments/026-shortcut-custody/) | A one-transposition promise makes a targeted witness cheap but fails beyond the declared edit class. | 26 |
 | 027 · shortcut-promise | [Frozen assay and full archive](experiments/027-shortcut-promise/) | A partner probe rejects single 3-cycles while disjoint swaps can impersonate a permitted edit. | 27 |
 | 028 · shortcut-gauge | [Frozen assay and full archive](experiments/028-shortcut-gauge/) | Composition can survive coordinated hidden changes even when neither old component is safe alone. | 28 |
+| 029 · shortcut-epoch | [Frozen assay and full archive](experiments/029-shortcut-epoch/) | Crossing a changing gauge between stages corrupts output without generation custody. | 29 |
 
 ## Consolidation rule
 
