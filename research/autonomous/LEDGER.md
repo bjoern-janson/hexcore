@@ -373,6 +373,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 367 · reversible-shortcut-option | [Frozen assay and full archive](experiments/367-reversible-shortcut-option/) | One real bond can keep both later roles individually affordable through a genuine contingent remount, but deadlines, old holds, novel roles and simultaneity defeat it. | 367 |
 | 368 · detached-old-work-remount | [Frozen assay and full archive](experiments/368-detached-old-work-remount/) | Moving genuine old work to an independent valid berth can free one switch; blind always-detach loses to waiting and false release destroys old service. | 368 |
 | 369 · detach-timing-defeat | [Frozen assay and full archive](experiments/369-detach-timing-defeat/) | Too-short true warning forces actual protective investment in an indistinguishable no-demand world; paid known-demand timing is a different baseline. | 369 |
+| 370 · learned-reversible-bond-integration | [Frozen assay and full archive](experiments/370-learned-reversible-bond-integration/) | Returned physical bonds can support genuine later remounts; reactive pivot outperforms unconditional detachment and no mode predicts missing future cues for free. | 370 |
 
 ## Consolidation rule
 

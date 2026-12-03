@@ -1,0 +1,11 @@
+{
+  "ident": 370,
+  "slug": "learned-reversible-bond-integration",
+  "verdict": "Returned physical bonds can support genuine later remounts; reactive pivot outperforms unconditional detachment and no mode predicts missing future cues for free.",
+  "bundle_sha256": "2d530f10a8483b87f17ceca6f465fbda66b4494d84ea223d1185a2803e355cb9",
+  "bytes": 220219,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
