@@ -1,0 +1,11 @@
+{
+  "ident": 38,
+  "slug": "controller-memory",
+  "verdict": "Bounded controller memory changes which declared feedback resets can be synthesized.",
+  "bundle_sha256": "659f00074d9ad36ddfcb3663dd7b33737ff71765b4d8b75e205139e80e5246c0",
+  "bytes": 5126,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
