@@ -5,3 +5,5 @@ Maintain separate categories for demonstrated finite results, established conven
 For each finding record what was removed, what was already supplied, and where the remaining cost falls: topology, environmental dynamics, interaction, observation, time, storage or control. Require independent comparative evidence before calling a recurring principle a synthesis.
 
 - **001 · Predictable change is not future information value.** The rate signal was accurate in stable traces but lost all ordering under reversal. The simple certificate + LRU arm saved work under the larger budget and lower management price. Cost migrated between lookup scope, retained dependency metadata and management work; neither authoritative access nor the distinction needed for correction was eliminated. [Evidence](experiments/001-retention/).
+
+- **002–010 · First consolidation.** Confirmed marginal retention without global order, reversible repair with supplied labels, a strict contingent-probe gap, and compact noisy competition with shared observations. These do not combine automatically into a learning medium. [Surviving controls and cost migration](consolidations/001.md).

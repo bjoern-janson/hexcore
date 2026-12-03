@@ -5,3 +5,5 @@ Append, do not overwrite. Each entry must ultimately name a reproducible study, 
 Verified entries will be appended with their backfilled evidence.
 
 - **001 · Lane-hazard predictor.** Failed its work gate against its matched no-hazard GDSF arm and the stronger conventional envelope. Stable turnover was predictable in this fixture, but reversal inverted the ordering and extra management dominated the small logic savings. Scope: synthetic fixed cache/accounting model, not general impossibility. [Evidence](experiments/001-retention/).
+
+- **002–010 · First consolidation.** Clocked aging is absorbed by touch-LRU on the tested streams, not silence. Immutable graph writes fail correction; unconditional anchor removal fails. Independent bounded gates miss the noisy route target. [Comparator-by-comparator record](consolidations/001.md).

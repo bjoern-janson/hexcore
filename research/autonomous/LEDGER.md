@@ -18,3 +18,5 @@ The repository backfill begins at the original retention-predictor audit. Number
 ## Consolidation rule
 
 Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines that explain or survive a finding, explicit defeat conditions and triggered defeats, and cross-substrate principles only when evidence is independent. Track resources in topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try a sharply scoped coexistence or composition test periodically; freeze the null and a stop rule before integration. Keep untested combinations in the frontier.
+
+[Consolidation 001: studies 001–010](consolidations/001.md)

@@ -7,3 +7,7 @@ This branch holds an append-only record of the autonomous assays. Start with the
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
 
 Run each study in an isolated copy using its own documented entry point. Do not mix result files between studies. Replays, packaging and formatting are not new scientific experiments. Amendments are dated and appended; retain earlier interpretations, failures and unused mechanisms.
+
+## Backfill and consolidation
+
+[Backfill inventory](INVENTORY.md) · [Consolidation 001](consolidations/001.md). The first ten studies establish scoped contrasts between preserving a record, identifying a relation, and reaching a correction. Contact-local machinery can save state, but it does not supply missing evidence or make later queries free.
