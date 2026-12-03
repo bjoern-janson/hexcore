@@ -1,0 +1,11 @@
+{
+  "ident": 524,
+  "slug": "native-future-operand-quotient",
+  "verdict": "Known future task families require two or three retained context symbols; allowing role reversal restores the full four, even though the actual future has not happened yet.",
+  "bundle_sha256": "fccc95ee44e75584bb87afb7f4780c54830be9fccaefc6445c09f04549a2a14b",
+  "bytes": 13133,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,2 @@
+# 524. Future work, not old input count, sets the minimum context
+The current AND cascade needs two task-relative context classes, the NAND cascade needs three, and permitting operand-role reversal needs four. A reliable zero-jitter timing alphabet can cover the fixed-order three-class family but not reversal. This exploits a verified restriction on possible future work, not knowledge of which future will occur.

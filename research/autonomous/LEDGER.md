@@ -527,6 +527,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 521 · native-local-release | [Frozen assay and full archive](experiments/521-native-local-release/) | Local authentic dock or retained receipt allows genuine overlapping native jobs; bare physical zero aliases an unauthorized neutral placeholder. | 521 |
 | 522 · native-reordered-custody | [Frozen assay and full archive](experiments/522-native-reordered-custody/) | Honest arrivals misbind under independent reorder; labels alone cannot move a blocked front, while real berth capacity or prior physical coupling can. | 522 |
 | 523 · native-phase-side-channel | [Frozen assay and full archive](experiments/523-native-phase-side-channel/) | Same-stock preparation encodes no extra symbol in the actual outgoing snapshot and at most three via timed arrival, defeated by two ticks of jitter. | 523 |
+| 524 · native-future-operand-quotient | [Frozen assay and full archive](experiments/524-native-future-operand-quotient/) | Known future task families require two or three retained context symbols; allowing role reversal restores the full four without needing to predict the actual future. | 524 |
 
 ## Consolidation rule
 
