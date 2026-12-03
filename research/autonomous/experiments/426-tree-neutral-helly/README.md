@@ -1,0 +1,9 @@
+# 426. Pairwise physical overlap certifies one reserve on trees, not on loops
+
+A real reserve has a single seat before the cue. A role can use it only from a seat in that role's backward deadline ball. Include the ball of seats the reserve can actually reach before the cue. The common intersection, not separate pairwise feasibility runs, gives the exact seat set for one later requested role.
+
+On a tree each ball is a subtree. Fix a root, identify each subtree's entry nearest the root, and take the deepest such entry. If all pairs intersect, this entry is physically inside every subtree: for any intersection with its subtree, both entries are ancestors of the shared vertex, and the shallower entry must connect to it through the deeper one. This applies the classical Helly property for subtrees, not a new graph theorem ([Enright and Rudnicki](https://repozytorium.uwb.edu.pl/jspui/handle/11320/21003)).
+
+Across 158,517 frozen unit-tree instances, all 24,569 pairwise-positive cases had a common seat and none of the rest did. In 18,143 of these cases the deepest certificate was not the original source. On a four-vertex cycle, four radius-one balls have every pair overlapping but no common seat. Pairwise failure also occurs with three future balls on larger cycles. On a weighted two-vertex tree with an indivisible edge of length three, radii two from each end pass the numeric distance comparison but have no actual shared seat. Adding a real seat on that edge changes the answer; the tree theorem still holds for actual vertex sets.
+
+The guarantee buys time to learn which *one* role is requested. It neither predicts the cue nor clears several simultaneous demands with a single unit. Known geometry, time allowances, stock, and a rule to find or realize the certified seat retain their costs. This is a structural comparator for emergent placement, not a demonstration that the medium implements it.

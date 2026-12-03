@@ -429,6 +429,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 423 · held-prefix-local-admission | [Frozen assay and full archive](experiments/423-held-prefix-local-admission/) | A real reversible prefix can move before the required observation and bind at the receiver in time; custody, slot ordering and continued compatibility delimit that elimination. | 423 |
 | 424 · reversible-prefix-return | [Frozen assay and full archive](experiments/424-reversible-prefix-return/) | A real staged unit changes which possible roles can be serviced; true reclaim or intermediate placement can preserve options only at actual travel, access and occupied-seat costs. | 424 |
 | 425 · neutral-prefix-equilibrium | [Frozen assay and full archive](experiments/425-neutral-prefix-equilibrium/) | True opposed old material can stage near a useful center in symmetric domains, but charge bias or asymmetric task budgets defeat the same rule and geometry remains stronger. | 425 |
+| 426 · tree-neutral-helly | [Frozen assay and full archive](experiments/426-tree-neutral-helly/) | Pairwise actual deadline overlap certificates are exact for one contingent reserve on trees; loops or fictitious intermediate seats defeat the corresponding shortcuts. | 426 |
 
 ## Consolidation rule
 
