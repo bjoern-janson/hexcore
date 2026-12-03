@@ -1,0 +1,11 @@
+{
+  "ident": 56,
+  "slug": "local-hole-readout",
+  "verdict": "A temporal hole decoder obtains phase-independent nonlinearity by paying for multiple real query repetitions.",
+  "bundle_sha256": "36b96df1d0d5b5d26ec21b64dd86c7683dce15836fe099332e331637e0acfb70",
+  "bytes": 10035,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
