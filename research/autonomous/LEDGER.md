@@ -140,6 +140,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 134 · sandpile-overlap-identifiability | [Frozen assay and full archive](experiments/134-sandpile-overlap-identifiability/) | Indistinguishable traces force different start/end answers even for a decoder that knows the query label. | 134 |
 | 135 · bridge-skew | [Frozen assay and full archive](experiments/135-bridge-skew/) | One guarded bridge bounds relative progress while preserving both modes, but cannot supply an absolute epoch. | 135 |
 | 136 · bridge-mailbox | [Frozen assay and full archive](experiments/136-bridge-mailbox/) | Bounded skew limits pending packets; one slot works with backpressure, while a spare phase slot replaces the head pointer. | 136 |
+| 137 · duplex-bridge | [Frozen assay and full archive](experiments/137-duplex-bridge/) | Opposite reflected queues share two physical slots; one-slot alternating custody trades away throughput. | 137 |
 
 ## Consolidation rule
 

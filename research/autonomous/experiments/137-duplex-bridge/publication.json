@@ -1,0 +1,11 @@
+{
+  "ident": 137,
+  "slug": "duplex-bridge",
+  "verdict": "Opposite reflected queues share two physical slots; one-slot alternating custody trades away throughput.",
+  "bundle_sha256": "27f872207a152fa5edfeffc13a6ec814a42ec7c6a717aba6b207c1b624b715c3",
+  "bytes": 17129,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
