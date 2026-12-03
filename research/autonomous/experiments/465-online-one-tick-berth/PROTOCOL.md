@@ -1,0 +1,3 @@
+# Does one-tick storage equivalence survive when the next grant is unknown?
+
+Freeze before implementation. Study 464 proved serialized one-tick schedules fit one berth when the required schedule is already available. Now two real materials may arrive before the first useful grant is known. Compare exact nonanticipating policies with one versus two true pockets, genuinely interchangeable reserves versus actual distinct typed bodies, and a physically real one-tick cut-through. Determine when information or material substitutability can reduce parked volume and when the dual berth is genuine insurance against a choice learned too late.

@@ -468,6 +468,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 462 · shared-pocket-transfer | [Frozen assay and full archive](experiments/462-shared-pocket-transfer/) | Authentic exit-first reuse enlarges a shared pocket through ordinary elastic timing, not doubled volume; optimistic vacancy displaces real work. | 462 |
 | 463 · shared-pocket-bypass | [Frozen assay and full archive](experiments/463-shared-pocket-bypass/) | Genuine cut-through can replace an extra short-lived pocket at equal throughput; longer concurrent occupancy still requires real volume. | 463 |
 | 464 · one-tick-berth-bound | [Frozen assay and full archive](experiments/464-one-tick-berth-bound/) | The one-tick capacity boundary follows from true departure-first and serialized output; longer overlap or independent output throughput breaks equivalence. | 464 |
+| 465 · online-one-tick-berth | [Frozen assay and full archive](experiments/465-online-one-tick-berth/) | One berth can fit every individually known schedule and still miss a common feasible policy before a genuinely late role cue. | 465 |
 
 ## Consolidation rule
 
