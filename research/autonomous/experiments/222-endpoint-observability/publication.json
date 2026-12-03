@@ -1,0 +1,11 @@
+{
+  "ident": 222,
+  "slug": "endpoint-observability",
+  "verdict": "Distinguishes explicit alphabet state complexity from physical observability: one slot of timestamp jitter makes the calibrated endpoint pair alias.",
+  "bundle_sha256": "b0b568045dd5c26460c825e82398c2ead8461440becf19724e47dc2a5f165d8c",
+  "bytes": 7888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

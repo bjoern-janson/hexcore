@@ -225,6 +225,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 219 · integer-bootstrap-free-valve | [Frozen assay and full archive](experiments/219-integer-bootstrap-free-valve/) | A fixed two-band local valve eliminates the exact startup dose and bounds indefinitely repeated physical service; no held-out context transfers. | 219 |
 | 220 · integer-live-reusable-integration | [Frozen assay and full archive](experiments/220-integer-live-reusable-integration/) | Bounded repeated service transfers across six retired-writer reload routes, but none of the same 44 laws composes with the persistent writer. | 220 |
 | 221 · integer-order-property-transfer | [Frozen assay and full archive](experiments/221-integer-order-property-transfer/) | The proven reusable history pair aliases opposite labels elsewhere in the frozen equal-dose relation; neither locked valve nor exact observer transfers. | 221 |
+| 222 · endpoint-observability | [Frozen assay and full archive](experiments/222-endpoint-observability/) | Distinguishes explicit alphabet state complexity from physical observability: one slot of timestamp jitter makes the calibrated endpoint pair alias. | 222 |
 
 ## Consolidation rule
 
