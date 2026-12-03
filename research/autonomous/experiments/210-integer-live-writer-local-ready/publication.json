@@ -1,0 +1,11 @@
+{
+  "ident": 210,
+  "slug": "integer-live-writer-local-ready",
+  "verdict": "A current inlet-edge readiness check recovers all 28 calibrated live-writer programs without a global observer, but never draws alongside active unobserved events.",
+  "bundle_sha256": "c0a76e0cb936ae707aa4f631c595474cd99608e7a2d45fccf1aef8313cc94b89",
+  "bytes": 48338,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
