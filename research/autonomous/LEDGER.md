@@ -56,6 +56,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 050 · driven-exclusion-context | [Frozen assay and full archive](experiments/050-driven-exclusion-context/) | Ring closure retains phase-invariant traces, but the circular-shift necklace control explains the observed distinctions. | 50 |
 | 051 · exclusion-admission | [Frozen assay and full archive](experiments/051-exclusion-admission/) | Buffers admit traffic but do not automatically preserve timing-coded information. | 51 |
 | 052 · abelian-context | [Frozen assay and full archive](experiments/052-abelian-context/) | Driven context yields distinct truth tables in some paths; a standard modular counter exactly explains the recurrence. | 52 |
+| 053 · avalanches-reuse-bound | [Frozen assay and full archive](experiments/053-avalanches-reuse-bound/) | Fixed-threshold linear sink loss cannot give permanently reusable different answers under repeated additive queries. | 53 |
 
 ## Consolidation rule
 
