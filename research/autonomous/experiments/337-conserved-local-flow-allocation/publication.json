@@ -1,0 +1,11 @@
+{
+  "ident": 337,
+  "slug": "conserved-local-flow-allocation",
+  "verdict": "Conserved local stock follows experienced flow but often loses future options to uniform allocation; cut losses persist without actual stock recovery.",
+  "bundle_sha256": "9127a2030cfcca213f77fcfb8474950ab9f330a578a345901c797dca9bae191f",
+  "bytes": 327834,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
