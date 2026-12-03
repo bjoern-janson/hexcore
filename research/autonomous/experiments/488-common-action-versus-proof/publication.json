@@ -1,0 +1,11 @@
+{
+  "ident": 488,
+  "slug": "common-action-versus-proof",
+  "verdict": "A real slower common action can remove unsafe diagnosis within a deadline; richer capability may also expand obligations beyond the old robust policy.",
+  "bundle_sha256": "7b2af1129ecb7cd4f418de27b1e938b603152604cf5116beae8e11747242be3f",
+  "bytes": 33912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

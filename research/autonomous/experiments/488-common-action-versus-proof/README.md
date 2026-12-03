@@ -1,0 +1,7 @@
+# 488. A genuine slower action can remove the need to diagnose the fast one
+
+A shallow safe probe may determine whether an actual slower route is usable without resolving whether the fast route would also work. In the clear example true capacities from one upward can use the two-tick alternative. A safe one-unit probe identifies that entire useful family, and a three-tick deadline leaves time for actual slower delivery. Without that alternative, meeting the same duty for every individually feasible case requires a deeper unsafe test.
+
+Across 8,640 exact cases, adding true slow access gives 4,578 robust policies versus 4,164 without. It buys 802 new cases, and 1,665 can use the slow action immediately with no probe. In 388 other fixtures, adding physical capability makes a stronger service guarantee harder: it makes more worlds individually serviceable, but now a required probe consumes the time those additional worlds need. This is not a reduction of the original action set. It matters because the target is to serve every actually serviceable world rather than preserve a prior benchmark's easier obligations.
+
+A common alternative removes a distinction only when the actual remaining time and genuine scope permit doing the same authorized job. It is not a reason to count nominal slower progress as complete or to pretend that adding a capability can never invalidate an older sufficiency argument.

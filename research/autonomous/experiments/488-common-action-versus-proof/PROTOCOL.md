@@ -1,0 +1,3 @@
+# Can an actual slower common action remove the need for a risky diagnosis?
+
+Freeze before implementation. Study 487 found no safe informative trial when required test depth lay outside nonbinding scope. Add a genuinely compatible alternative service path with lower required load at higher elapsed time. Determine when acting via that route obviates diagnosing the fast path, or shallow truthful probe only needs to resolve affordance of the slow path. Charge both its physical duration and the test act. Compare no alternative, ordinary known-capacity exact, and an unavailable portrayed slow route.
