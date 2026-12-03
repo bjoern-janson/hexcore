@@ -1,0 +1,11 @@
+{
+  "ident": 413,
+  "slug": "nonreplayable-clearance-count",
+  "verdict": "A scalar can replace per-unit identity only under known closed admissions and one true irreversible discharge per receipt; hidden stock or repeated contact breaks the guarantee.",
+  "bundle_sha256": "f69cffb742cbadca2bdd58c393160a212fd27bc33592c814b5a3d724d94d1f7b",
+  "bytes": 12065,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

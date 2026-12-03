@@ -416,6 +416,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 410 · unclocked-gated-growth-integration | [Frozen assay and full archive](experiments/410-unclocked-gated-growth-integration/) | On an actual use-built body a cheap local co-presence marker preserves some joint new and old function only under an enforced release envelope; relaxed early motion defeats older certificates. | 410 |
 | 411 · physical-witness-envelope | [Frozen assay and full archive](experiments/411-physical-witness-envelope/) | Positive motion cannot certify absent physical alternatives; charged local negative evidence and genuine closed boundaries can help but late guard cannot erase admitted past traffic. | 411 |
 | 412 · temporal-boundary-drain | [Frozen assay and full archive](experiments/412-temporal-boundary-drain/) | A closed guard leaves genuine residual influence; a finite acyclic suffix or authentic final discharge can certify freshness, while real unbounded holding or cycling defeats age. | 412 |
+| 413 · nonreplayable-clearance-count | [Frozen assay and full archive](experiments/413-nonreplayable-clearance-count/) | A scalar can replace per-unit identity only under known closed admissions and one true irreversible discharge per receipt; hidden stock or repeated contact breaks the guarantee. | 413 |
 
 ## Consolidation rule
 
