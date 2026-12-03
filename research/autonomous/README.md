@@ -47,3 +47,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–014 cover the first 140; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
+
+[Consolidation 015](consolidations/015.md) Safe independent state changes and correct sensing can still fail when their physical scope or time is shared.

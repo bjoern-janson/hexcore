@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the chronological ledger and resume the next incomplete publishable study. The original backfill through 134 is complete. Studies 135–140 are also now published; the next consolidation is 015 at 150. Use verify.py and the canonical artifact-linked ledger rather than any private workspace. Record failures and superseding corrections without republishing old outcomes as new discoveries.
-2. Keep the mechanism defeat ledger and findings map synchronized with evidence as it lands. The first 140 are consolidated, with the two forward integrations counted once each in the chronological ledger.
+1. Read the chronological ledger. Studies 001–150 are verified and published. Resume at 151 (late decision under uncertain sensor and actuator alignment), then follow the active frontier, not a private workspace. Record failures and superseding corrections without republishing old outcomes as new discoveries.
+2. Keep the mechanism defeat ledger and findings map synchronized with evidence as it lands. The first 150 are consolidated. Revisit at 160 and then every ten substantive studies.
 3. For live investigation, test whether the same minimal two-element memory and a passive fading state can convert timing of identical positive pulses into a durable, nondestructively readable distinction. Compare a simple one-element detector with direct sensing, and retain the absence of learned timing or a new operation if the linear recurrence explains all behavior.
 4. Integration candidate, not an outcome: combine the simplest robust retention mechanism with evidence-driven read/write selection. Ask first whether keeping state, distinguishing previously aliased circumstances, and reaching a corrective state remain compatible under shared timing, resources and input access. Do not call juxtaposed mechanisms a composition result.
 

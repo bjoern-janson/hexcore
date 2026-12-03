@@ -33,3 +33,5 @@ Verified entries will be appended with their backfilled evidence.
 - **121–130.** Static reshaping cannot repair the scoped shared port, and sparse vacancies do not rescue fixed-deadline closed transport. [Consolidation 013](consolidations/013.md).
 
 - **131–140.** A shared lag does not independently address both bits; old local observation cannot fix overlap; querying one high-threshold bit can overwrite other options. [Consolidation 014](consolidations/014.md).
+
+- **141–150.** Stale safe requests, proper-subset closure checks and stable-state predictions all fail broader composition guarantees. [Consolidation 015](consolidations/015.md).
