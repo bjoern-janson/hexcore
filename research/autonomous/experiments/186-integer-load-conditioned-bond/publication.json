@@ -1,0 +1,11 @@
+{
+  "ident": 186,
+  "slug": "integer-load-conditioned-bond",
+  "verdict": "All tested absolute-load memoryless rules fail to replace the one physical connection state for zero-error intuitive recall and later physical transfer.",
+  "bundle_sha256": "06c1713478bf139a2fe89def41a1923d231d51d914f122286dea7b1fccb00e7d",
+  "bytes": 17101,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
