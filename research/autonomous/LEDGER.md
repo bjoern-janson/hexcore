@@ -502,6 +502,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 496 · joint-transfer-envelope | [Frozen assay and full archive](experiments/496-joint-transfer-envelope/) | Authentic coupled net return can preserve joint availability without predicting either marginal; same marginals with broken coupling defeat it. | 496 |
 | 497 · coupled-prefix-liquidity | [Frozen assay and full archive](experiments/497-coupled-prefix-liquidity/) | Even authentic eventual net recovery cannot meet a missed earlier deadline; a true prefix guarantee requires real early stock or a paid bridge. | 497 |
 | 498 · prefix-duty-reordering | [Frozen assay and full archive](experiments/498-prefix-duty-reordering/) | Genuine permission to reorder can replace a paid bridge in a one-return scope; urgency and constructive deadlines still pay. | 498 |
+| 499 · interleaved-return-obligations | [Frozen assay and full archive](experiments/499-interleaved-return-obligations/) | A second genuine stock return defeats eager affordable priority; actual prefix protection restores the exact set in this bounded family. | 499 |
 
 ## Consolidation rule
 

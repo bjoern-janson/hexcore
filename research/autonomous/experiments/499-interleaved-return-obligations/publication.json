@@ -1,0 +1,11 @@
+{
+  "ident": 499,
+  "slug": "interleaved-return-obligations",
+  "verdict": "A second genuine stock return defeats eager affordable priority; actual prefix protection restores the exact set in this bounded family.",
+  "bundle_sha256": "ca5387594d298624a5f7bc235850c808c2054cd43ea2db6031b174f5fff9cc12",
+  "bytes": 25558,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# Does one-return deadline priority survive interleaved physical replenishment?
+
+Freeze before implementation. Study 498's earliest-deadline affordable rule tied the exact controller with two jobs and one return. Introduce two genuine physical replenishments separated by another service opportunity. A safe small early output can use stock that an urgent larger duty will need before the next return. Compare ordinary earliest-deadline among currently affordable, deliberately holding stock until the earliest due job can actually execute, exact finite planning, and true detached later physical variation. Separate information about timing from actual prefix resources.

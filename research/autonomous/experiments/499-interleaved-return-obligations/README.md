@@ -1,0 +1,7 @@
+# 499. An affordable early job can empty the stock needed before the next return
+
+With enough real total supply, the earliest-deadline job may not yet be affordable. Serving the other available job first can consume the margin that made the earlier job feasible after the first actual return but before a second. For example start with two units, need five by slot two and two by slot three, with three then two actual units returning at slots two and three. Eager action uses the first two too soon. Waiting preserves real stock to satisfy both.
+
+In 50,400 finite known-return cases, exact scheduling completes 22,712, and earliest deadline among currently affordable jobs 22,352. The simple policy that reserves stock for the strictly earlier deadline until it can actually execute matches 22,712 in this two-job family. It is not a general theorem, but is a real improvement over eagerly treating affordability as permission. In 14,175 two-world return families, the 6,724 independently feasible families all admit a true planned contingent policy; this test found no later-return alias requiring extra information.
+
+The actual removed resource is one early spending commitment in the case where waiting is cheaper than an extra reserve. It does not erase the existing stock, urgency, return window or separate deadline. The result refines 498's specifically one-return equality without claiming a stronger policy for future uncontrolled grant structures.
