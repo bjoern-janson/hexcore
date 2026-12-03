@@ -130,6 +130,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 124 · hysteron-access | [Frozen assay and full archive](experiments/124-hysteron-access/) | A standard passive latch can retain history exactly while flip-only access consumes a distinction. | 124 |
 | 125 · hysteron-reuse | [Frozen assay and full archive](experiments/125-hysteron-reuse/) | A designed two-edge chain adds persistent independent readout; signed exterior driving trades for fewer elements. | 125 |
 | 126 · hysteron-order-proof | [Frozen assay and full archive](experiments/126-hysteron-order-proof/) | Exhaustive threshold orders exclude dual write plus nondestructive read in the generic two-element direct positive model. | 126 |
+| 127 · hysteron-pooled-read | [Frozen assay and full archive](experiments/127-hysteron-pooled-read/) | Anonymous pooled reporters require more threshold resolution than labelled sensors for the tested memory. | 127 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 127,
+  "slug": "hysteron-pooled-read",
+  "verdict": "Anonymous pooled reporters require more threshold resolution than labelled sensors for the tested memory.",
+  "bundle_sha256": "2300872d64137f8d2030e36baec05af3b2ed7f57af11e00e65bc98bf35c2db1f",
+  "bytes": 12907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
