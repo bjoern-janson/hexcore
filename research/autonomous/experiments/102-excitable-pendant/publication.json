@@ -1,0 +1,11 @@
+{
+  "ident": 102,
+  "slug": "excitable-pendant",
+  "verdict": "Single-tether growth preserves the five-loop winding capacity and supplies read geometry.",
+  "bundle_sha256": "611faa127b14b54d6f5c13ae438124813f39b61dd25dcbe9d188de99d81730a1",
+  "bytes": 23079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
