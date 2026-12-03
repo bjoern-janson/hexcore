@@ -1,0 +1,11 @@
+{
+  "ident": 454,
+  "slug": "circulation-phase-jitter",
+  "verdict": "Genuine random delay gives full possible phase access but not reliable finite service; exact worst remains 1 in 256 while ordinary planned phase and custody are stronger.",
+  "bundle_sha256": "a7ee3a05774200ca466b5c8b44cf1448fdb2ef075742a81965d4156670c8af4b",
+  "bytes": 72113,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
