@@ -1,0 +1,11 @@
+{
+  "ident": 412,
+  "slug": "temporal-boundary-drain",
+  "verdict": "A closed guard leaves genuine residual influence; a finite acyclic suffix or authentic final discharge can certify freshness, while real unbounded holding or cycling defeats age.",
+  "bundle_sha256": "29d4bbc528fd30722f8f845096061ad2a02bea147eeac9267adcf16d7fa18ad4",
+  "bytes": 14971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

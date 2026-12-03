@@ -415,6 +415,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 409 · split-charge-reference | [Frozen assay and full archive](experiments/409-split-charge-reference/) | Truly common interference cancels only in unsaturated reference physics; paired same-stock readouts usually lose to uniform decay when actual depletion and nuisance are visible. | 409 |
 | 410 · unclocked-gated-growth-integration | [Frozen assay and full archive](experiments/410-unclocked-gated-growth-integration/) | On an actual use-built body a cheap local co-presence marker preserves some joint new and old function only under an enforced release envelope; relaxed early motion defeats older certificates. | 410 |
 | 411 · physical-witness-envelope | [Frozen assay and full archive](experiments/411-physical-witness-envelope/) | Positive motion cannot certify absent physical alternatives; charged local negative evidence and genuine closed boundaries can help but late guard cannot erase admitted past traffic. | 411 |
+| 412 · temporal-boundary-drain | [Frozen assay and full archive](experiments/412-temporal-boundary-drain/) | A closed guard leaves genuine residual influence; a finite acyclic suffix or authentic final discharge can certify freshness, while real unbounded holding or cycling defeats age. | 412 |
 
 ## Consolidation rule
 
