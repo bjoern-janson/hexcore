@@ -1,0 +1,12 @@
+# Prefix neutrality certificate: exact result
+A local encounter certifies that a split can be rejoined, not that the new full-tour calculation does the same thing. A limited shortcut is possible if probe tokens can carry the composition of traversed physical operations. In the exact S3 model, if the two prefixes to the meeting point agree, an already neutral old tour remains neutral after the new merge. This permits skipping 4,560/26,712 full-lap checks (17.07%), with no false certificate. The old-map commitment is identity and held valid; if it is stale this certificate does not apply. Under brute force structural acceptance alone, 864 of these candidates quietly change the endpoint map.
+
+Let directed sequences multiply left to right. At the two meeting sites the old neutral word is A B C D, and the proposed one is A D C B. Set K=A^-1 C and X=B C; from the merger the new word is X K^-1 X^-1 K. It vanishes when K is central or X commutes with it. For noncentral K, unrestricted unknown suffixes compatible with the same old identity and known prefixes have both neutral and nonneutral cases: take X=id or choose a noncommuting operation. The shortcut cannot be safely generalized by learning that ambiguous cases happened to be neutral often. Exhaustive algebra tests 216 prefix/suffix parametrizations independently.
+
+This is conditional evidence reuse, **not** an observed net speedup. Hearing a full elementary permutation is a stronger interface than a token carrying one ordinary task symbol. The witness slot gains a three-bit S3 prefix value, the probes carry and compose those values on every traversed edge, and case counts include candidates in which a token can circulate before a match. To get canonical seed-to-dart prefixes online, reset the cumulative transform on returns to the designated seed dart (needs recognizing that local start) or keep the first value per ingress; we computed canonical fragments directly and did not implement that instrumentation. Not a win against a single full-lap symbol check without matching these costs.
+
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `86df2d2571a4044c52bdf22a97097af1893cfc5acb21756459b3d2102f1b60dc`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

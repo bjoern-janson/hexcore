@@ -49,6 +49,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 043 · local-composition-switch | [Frozen assay and full archive](experiments/043-local-composition-switch/) | Parity prevents one successor swap from preserving a one-orbit tour; coordinated moves can change its semantics. | 43 |
 | 044 · encounter-rewire | [Frozen assay and full archive](experiments/044-encounter-rewire/) | Differently seeded local probes earn valid structural merger offers, not functional equivalence. | 44 |
 | 045 · neutral-route-drift | [Frozen assay and full archive](experiments/045-neutral-route-drift/) | Neutral routes expose later feasible changes but do not predict which new operation will be needed. | 45 |
+| 046 · prefix-neutrality | [Frozen assay and full archive](experiments/046-prefix-neutrality/) | Matching transported group prefixes certify a subset of neutral merges without a full expensive readout. | 46 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 46,
+  "slug": "prefix-neutrality",
+  "verdict": "Matching transported group prefixes certify a subset of neutral merges without a full expensive readout.",
+  "bundle_sha256": "86df2d2571a4044c52bdf22a97097af1893cfc5acb21756459b3d2102f1b60dc",
+  "bytes": 9324,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
