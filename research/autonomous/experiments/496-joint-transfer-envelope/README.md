@@ -1,0 +1,7 @@
+# 496. A verified dependency can make two unknown transfers safe without predicting either
+
+After first service, the future acts on usable net stock, not separately listed loss and return limits. With true coupled events (L,R)=(0,0),(1,1),(2,2),(3,3) and timely physical return, three remaining units support a one-unit second service for every event. The exact same marginal ranges under independent channels allow loss three with return zero, and remove that guarantee. An observed matching history does not prove which of these physical supports is real.
+
+For each of 1,584 families in the exact assay, equal actual loss/return and the no-negative-net coupling each yield 348 guaranteed joint completions, versus 182 using the safe product of separate marginal ranges. Both gain 166. A matched fixed-sum opposite relation does not help, despite strong dependence. Genuinely late return and independent extra loss still charge current reachable stock. The first dispatch always consumes its real stock, and an attempted loss never removes more than actually remains.
+
+The eliminated need is to identify exactly which paired event happened, not to verify the physical coupling or conservation. A current shared material invariant gives genuine pre-circumstance option value without predicting a future displacement. Treating observational covariance as a structural guarantee is explicitly defeated by the same-marginal independent foil.

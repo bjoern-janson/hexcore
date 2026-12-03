@@ -1,0 +1,11 @@
+{
+  "ident": 496,
+  "slug": "joint-transfer-envelope",
+  "verdict": "Authentic coupled net return can preserve joint availability without predicting either marginal; same marginals with broken coupling defeat it.",
+  "bundle_sha256": "86a9e8f7327f2319d2b3db73b9a386f2d6a6075194890831750c7db14626e30d",
+  "bytes": 29670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
