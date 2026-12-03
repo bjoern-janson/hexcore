@@ -1,0 +1,11 @@
+{
+  "ident": 122,
+  "slug": "exclusion-completion",
+  "verdict": "Simultaneous adjacent markers certify distinct packets while repeat sightings can be the same packet.",
+  "bundle_sha256": "ddad7e38ec13c7c10e09d50fad6da87c5dcd2f4326310bd74628683887d09b62",
+  "bytes": 44417,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
