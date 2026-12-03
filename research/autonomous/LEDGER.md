@@ -489,6 +489,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 483 · adjustable-witness | [Frozen assay and full archive](experiments/483-adjustable-witness/) | One adjustable actual witness can substitute for stored alternatives only when physical transformation and retesting remain affordable. | 483 |
 | 484 · live-sweep-revalidation | [Frozen assay and full archive](experiments/484-live-sweep-revalidation/) | An actual productive measurement carried through movement can remove a test slot; patchy contact and stale scope defeat the simple rule. | 484 |
 | 485 · productive-retest-wear | [Frozen assay and full archive](experiments/485-productive-retest-wear/) | An honest prior test can consume the margin it reports; current productive contact removes the extra test only under true physical scope. | 485 |
+| 486 · safe-prefix-revalidation | [Frozen assay and full archive](experiments/486-safe-prefix-revalidation/) | Same-act test needs a genuine abort boundary; nominal prefix and nearby proxy can preserve success counts while destroying old stock. | 486 |
 
 ## Consolidation rule
 

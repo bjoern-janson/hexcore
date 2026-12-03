@@ -1,0 +1,11 @@
+{
+  "ident": 486,
+  "slug": "safe-prefix-revalidation",
+  "verdict": "Same-act test needs a genuine abort boundary; nominal prefix and nearby proxy can preserve success counts while destroying old stock.",
+  "bundle_sha256": "95014c1fa4700b60c60351c518d9c27920ba5f259a38e26cfd84593de8c40267",
+  "bytes": 10581,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
