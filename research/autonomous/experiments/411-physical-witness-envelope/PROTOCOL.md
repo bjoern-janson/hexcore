@@ -1,0 +1,3 @@
+# 411. Can an actual local witness certify a physical timing envelope?
+
+Freeze before implementation. 410's positive integrated rule depends on reliably knowing which waits and routes are physically impossible in its claimed domain. Compare positive past receipt traces, actual negative contact or genuine local boundary witness, exact known closed geometry and a same-stock physical guard. Test matched finite worlds with an unseen short edge/wait alternative that never appeared on earlier successful traffic. Ask whether no-alias validity can be retained without closing the whole evolving substrate, and defeat if success depends on supplied topology, reading absence as certified blockage, or interpreting a local witness outside its actual scope.

@@ -1,0 +1,11 @@
+{
+  "ident": 411,
+  "slug": "physical-witness-envelope",
+  "verdict": "Positive motion cannot certify absent physical alternatives; charged local negative evidence and genuine closed boundaries can help but late guard cannot erase admitted past traffic.",
+  "bundle_sha256": "ec0521f5ef9950f03fbc81854b2af9eaabd031f3f079db969fd8c33110ca42ac",
+  "bytes": 13590,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
