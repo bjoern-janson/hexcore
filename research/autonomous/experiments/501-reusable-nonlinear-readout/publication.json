@@ -1,0 +1,11 @@
+{
+  "ident": 501,
+  "slug": "reusable-nonlinear-readout",
+  "verdict": "A genuine exclusion-flow transient can produce repeatable nonlinear readout after physical background reset; strict input restoration and robustness mostly fail.",
+  "bundle_sha256": "194e44e833fae3104ee065822ad3d9aea0a2efcb70ecbaba0cf22a447f79c3f3",
+  "bytes": 8454,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
