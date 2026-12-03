@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–430 are published. Start after the newest completed ledger entry; study 431 is the first planned step after this checkpoint.
-2. The first 430 studies are consolidated. Consolidate at 440 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–440 are published. Start after the newest completed ledger entry; study 441 is the first planned step after this checkpoint.
+2. The first 440 studies are consolidated. Consolidate at 450 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -28,7 +28,7 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/043.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/044.md).
 
 ## Current: 381, walkability must be produced
 
@@ -53,3 +53,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 431, repair physically lost staging
 
 [Consolidation 043](consolidations/043.md) separates independent seat geometry, shared feeder capacity and actual durable release. [Integration 030](integration/earned-split-contingency/) composes all three but loses authentic custody under physical removal. [431 prospective protocol](frontier/431-protocol.md) asks whether real returning stock can restore that capability without a supplied loss label.
+
+## Current: 441, physically form the scope of a joint exchange
+
+[Consolidation 044](consolidations/044.md) distinguishes physically preserving correction options from learning which alternative is relevant. [Integration 031](integration/return-fed-contact-exchange/) removes optional parking in the scope where the physical exchange avoids the pool. [441 prospective protocol](frontier/441-protocol.md) next attacks the supplied joint-mode/contact geometry.

@@ -93,3 +93,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 042](research/autonomous/consolidations/042.md) verifies that accepted old work can build the bypass enabling a single early physical exchange. In the pooled tests, simpler budgeting beats unconditional growth.
 
 [Consolidation 043](research/autonomous/consolidations/043.md) verifies the gap between available material, physically feasible staging, and durable custody. In a bounded composition test, actual local releases replace simultaneous splitting, but not the need to keep both options intact.
+
+[Consolidation 044](research/autonomous/consolidations/044.md) distinguishes individually feasible outcomes from one real contingent policy. A physically coupled return-fed exchange enlarges the latter under a verified local interface, without unnecessary parking.

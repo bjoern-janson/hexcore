@@ -107,3 +107,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 042](consolidations/042.md): a single physical exchange and an actually built old continuation can preserve new service without globally waiting. Building it often costs too much; the best fixed-budget control builds less.
 
 [Consolidation 043](consolidations/043.md): physically satisfying a future choice may require a seat, a joint dispatch and maintained custody. A formed feeder and local split compose in a durable finite setting; same-hardware ordinary controls bound the result.
+
+[Consolidation 044](consolidations/044.md): time, storage and evidence can trade places. True contact exchange preserves a larger set of affordable corrections without predicting their use; extra parking and speculative motion are unnecessary in the tested joint medium.
