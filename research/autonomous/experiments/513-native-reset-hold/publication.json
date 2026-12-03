@@ -1,0 +1,11 @@
+{
+  "ident": 513,
+  "slug": "native-reset-hold",
+  "verdict": "Existing three-edge brakes retain actual reset affordance indefinitely in all four designs, with fewer held edges than exact state retention; instantaneous event capture remains supplied.",
+  "bundle_sha256": "a49a15621148e97109336eb46a5aed2543e0e99a7fd6065be6967810590115e6",
+  "bytes": 16221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
