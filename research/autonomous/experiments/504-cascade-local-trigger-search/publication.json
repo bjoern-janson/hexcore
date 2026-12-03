@@ -1,0 +1,11 @@
+{
+  "ident": 504,
+  "slug": "cascade-local-trigger-search",
+  "verdict": "Exact memoryless search defeats immediate neighborhoods, but some larger value-insensitive material contacts replace a fixed exchange phase under verified scope.",
+  "bundle_sha256": "707b6c49a7e2deb6bb3d95ae02751c6c47f9bf1707d21097ab12faa628ac50b5",
+  "bytes": 8188,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

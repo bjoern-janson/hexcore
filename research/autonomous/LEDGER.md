@@ -507,6 +507,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 501 · reusable-nonlinear-readout | [Frozen assay and full archive](experiments/501-reusable-nonlinear-readout/) | A genuine exclusion-flow transient can produce repeatable nonlinear readout after physical background reset; strict input restoration and robustness mostly fail. | 501 |
 | 502 · native-dualrail-cascade | [Frozen assay and full archive](experiments/502-native-dualrail-cascade/) | Actual adjoining rails can physically cascade two nonlinear traffic modules without rewriting values; real reset survives few cases and a background perturbation defeats them. | 502 |
 | 503 · cascade-self-timing | [Frozen assay and full archive](experiments/503-cascade-self-timing/) | Actual two-rail local validity and clearance do not establish computation epoch; fixed reusable cascade succeeds where tested self-timing indicators fail. | 503 |
+| 504 · cascade-local-trigger-search | [Frozen assay and full archive](experiments/504-cascade-local-trigger-search/) | Exact memoryless search defeats immediate neighborhoods, but some larger value-insensitive material contacts replace a fixed exchange phase under verified scope. | 504 |
 
 ## Consolidation rule
 

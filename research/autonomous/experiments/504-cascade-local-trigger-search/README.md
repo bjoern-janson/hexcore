@@ -1,0 +1,7 @@
+# 504. Immediate local readiness is impossible here, but a broader physical contact can replace the clock
+
+Study 503's hand-picked self-timing rules failed. Here an exact search considers **every** memoryless first-accept rule over a declared current material neighborhood. If a valid candidate signature has previously appeared in a wrong epoch in any input path, accepting it would transfer too early; the exact solver enforces this across all streams and requires a shared physical reset.
+
+Among the 26 physically reusable cascades, neither the outgoing two rails nor their radius-one neighbors support any correct memoryless trigger, even when allowed literal rail values. Radius two admits six designs, four even after replacing the two rail values with the same single-unit count. A stronger full-ring memoryless observer adds none in this finite family. In a retained positive, a single local pattern triggers different real times (3,8,3,8) on the four inputs without explicitly reading which rail carries the bit. The same mounted transfer yields correct downstream output and both backgrounds genuinely reset at a common relative eight ticks.
+
+The work removes a fixed upstream time in those defined cases, not the physical distinction. It relocates timing evidence into extra nearby material states, a chosen Boolean predicate over those states, and a still-fixed downstream read delay. The predicate was discovered by exact finite offline enumeration; the rings do not automatically learn it. No universal self-timing or transfer to disturbed background is proved.
