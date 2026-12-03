@@ -159,6 +159,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 153 · exclusion-guarded-headway | [Frozen assay and full archive](experiments/153-exclusion-guarded-headway/) | A local headway guard repairs spacing without identifying the jam or using parallel updates; mobility needs spare vacancies. | 153 |
 | 154 · exclusion-local-vacancy | [Frozen assay and full archive](experiments/154-exclusion-local-vacancy/) | An adjacent vacancy bit replaces longer sensing under closed traffic; safe new entry can invalidate it and cause unsafe motion. | 154 |
 | 155 · exclusion-ingress-validity | [Frozen assay and full archive](experiments/155-exclusion-ingress-validity/) | A sound one-neighbor stale-proof gate can miss every actual safe opening; bounded nonuniform clipping preserves a stronger proof-chain invariant. | 155 |
+| 156 · exclusion-staggered-ingress | [Frozen assay and full archive](experiments/156-exclusion-staggered-ingress/) | A sound uniform reset can enable a future unsafe hop after two ordinary moves; clipping preserves the whole proof chain at the same reach. | 156 |
 
 ## Consolidation rule
 

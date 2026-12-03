@@ -1,0 +1,11 @@
+{
+  "ident": 156,
+  "slug": "exclusion-staggered-ingress",
+  "verdict": "A sound uniform reset can enable a future unsafe hop after two ordinary moves; clipping preserves the whole proof chain at the same reach.",
+  "bundle_sha256": "3ad70ac829954b20b5d5d81a97b3ad7d1dcf116907bf71dc3395bbd3ae47a012",
+  "bytes": 8083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
