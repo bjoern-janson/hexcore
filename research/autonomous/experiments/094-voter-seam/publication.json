@@ -1,0 +1,11 @@
+{
+  "ident": 94,
+  "slug": "voter-seam",
+  "verdict": "Local copying preserves order around the seam, not an unrestricted identity label.",
+  "bundle_sha256": "060c03c7282d6cf1d106536d694cc19b63351d7fe5a45e203dd499ca6eb0eaa8",
+  "bytes": 2823861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
