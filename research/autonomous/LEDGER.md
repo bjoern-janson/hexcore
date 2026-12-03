@@ -447,6 +447,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 441 · tension-formed-exchange | [Frozen assay and full archive](experiments/441-tension-formed-exchange/) | Two real bonds do not make a motion transformer; appropriately timed opposing loading can set declared compliance, but stronger fixed prewiring dominates this domain. | 441 |
 | 442 · live-strain-exchange | [Frozen assay and full archive](experiments/442-live-strain-exchange/) | Actual incoming work can load a coupling without a separate retained setting, but structural anchor, relief timing and strong conventional fixed hardware retain their costs. | 442 |
 | 443 · orientation-location | [Frozen assay and full archive](experiments/443-orientation-location/) | Reset live orientation can outperform retained settings under short reversals only when the inverse force relation is already physically supplied; novel clearance remains separate. | 443 |
+| 444 · recoil-formed-orientation | [Frozen assay and full archive](experiments/444-recoil-formed-orientation/) | Authentic orientational recoil can set a useful one-bit rotor without an estimator, but aliased relief contact or an ordinary second try erase general claims. | 444 |
 
 ## Consolidation rule
 
