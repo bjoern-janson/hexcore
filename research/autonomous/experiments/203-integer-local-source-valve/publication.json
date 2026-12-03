@@ -1,0 +1,11 @@
+{
+  "ident": 203,
+  "slug": "integer-local-source-valve",
+  "verdict": "An inlet pressure interlock replaces split fuel and survives arbitrary 4\u201310 unit supply in one reload; locked transfer remains defeated.",
+  "bundle_sha256": "40a03f14bc51b846edd98cefa602da912a5deed52714ed935c46f2ce16b85128",
+  "bytes": 34604,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
