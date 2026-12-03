@@ -1,0 +1,13 @@
+{
+  "ident": 33,
+  "slug": "physical-witness",
+  "verdict": "Shared persistent sensor polarity defeats repetition despite equal single-read error.",
+  "bundle_sha256": "3a483a4422ec006d05408781f7a603f295a4bcc0d284323ca55061232820b56b",
+  "bytes": 14992,
+  "redacted": [
+    "hexcore-physical-witness-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

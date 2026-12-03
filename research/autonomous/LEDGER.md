@@ -36,6 +36,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 030 · inflight-support | [Frozen assay and full archive](experiments/030-inflight-support/) | Exact occupied-code guards match the conventional footprint guard; multiplicity is essential. | 30 |
 | 031 · inflight-provenance | [Frozen assay and full archive](experiments/031-inflight-provenance/) | Lifetimes and version overlap expose the cost of retaining packet identity. | 31 |
 | 032 · inflight-exclusion | [Frozen assay and full archive](experiments/032-inflight-exclusion/) | Occupancy bits replace counters only by refusing duplicate in-flight work. | 32 |
+| 033 · physical-witness | [Frozen assay and full archive](experiments/033-physical-witness/) | Shared persistent sensor polarity defeats repetition despite equal single-read error. | 33 |
 
 ## Consolidation rule
 

@@ -1,0 +1,6 @@
+# Accurate-looking repeated observations can share one blind spot
+Single-read marginals are exactly 5% wrong in all models. Three notions diverge: iid noise, independent location-persistent error, and shared persistent polarity error. Four reads suffice for the declared operating point (≥80% accept truly empty, ≤0.01% accept occupied) in iid and independent-site cases, with different allocations. Shared polarity error never meets it. Shared 2% flip implies false/true acceptance ratio ≥1/49 for any policy under this model by exchangeability of the two blurred truth-conditioned distributions. At 80% true that leaves false admission ≥1.63265%. One-location traces are exactly the same in site-independent and shared models; time-repeat by itself cannot certify independence. These are exact likelihood envelopes, not real safety estimates, and no policy that commits under noisy overlapping support can be strictly zero-error.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `3a483a4422ec006d05408781f7a603f295a4bcc0d284323ca55061232820b56b`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.
