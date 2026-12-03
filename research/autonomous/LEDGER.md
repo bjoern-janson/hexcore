@@ -360,6 +360,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 354 · monotone-source-tour-retirement | [Frozen assay and full archive](experiments/354-monotone-source-tour-retirement/) | A true complete tour composes monotone depletion checks without a global snapshot; a partial face or fresh excess makes truthful old contacts insufficient. | 354 |
 | 355 · moving-excess-audit-boundary | [Frozen assay and full archive](experiments/355-moving-excess-audit-boundary/) | Nonincreasing global surplus allows migrating counterexamples to clean repeated visits; true boundary holds or timely authenticated receipts restore the finite invariant. | 355 |
 | 356 · structural-audit-frontier | [Frozen assay and full archive](experiments/356-structural-audit-frontier/) | A true oriented audit frontier can replace per-site records; its topology-dependent width and transient overlapping guards remain real costs. | 356 |
+| 357 · online-audit-frontier | [Frozen assay and full archive](experiments/357-online-audit-frontier/) | Individually affordable known graph orders can require opposite unseen first acts; a real nonbinding adjacent probe restores contingent safe choice in the tested families. | 357 |
 
 ## Consolidation rule
 

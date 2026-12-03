@@ -1,0 +1,11 @@
+{
+  "ident": 357,
+  "slug": "online-audit-frontier",
+  "verdict": "Individually affordable known graph orders can require opposite unseen first acts; a real nonbinding adjacent probe restores contingent safe choice in the tested families.",
+  "bundle_sha256": "7bb2baae2913081e2624e3d6935dbd0502d95fe41df63cfed2fa5c7a08508865",
+  "bytes": 15657,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
