@@ -1,0 +1,11 @@
+{
+  "ident": 387,
+  "slug": "admission-commit-atomicity",
+  "verdict": "Truthful preflight cannot guarantee later binding after physical crossing; same-slot acceptance can eliminate that uncertainty, while physical leases trade foreground wins against occupied alternatives.",
+  "bundle_sha256": "622880ee5b4825cb8193940802ae3967a0cee5c4e41a7b475c72d975b60785e8",
+  "bytes": 13830,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

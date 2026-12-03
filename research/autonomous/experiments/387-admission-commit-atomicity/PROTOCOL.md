@@ -1,0 +1,3 @@
+# When can real acceptance replace both observation and a separate commit?
+
+Freeze December 3 UTC. 386 denied invalid service physically but paid actual failed offers. Test whether a staged physical handoff can reuse a tentative contact as a real paid service when the environment stays compatible, without freezing that environment by fiat. Compare physically simultaneous offer-and-accept, genuine preflight followed by stale or changed availability, no-risk local held material, and actual reserved compatible capacity that must exclude competing actors. Detect where an observer/commit step really disappears versus moving into physical coupling, exclusive leases, material escrow, or missed opportunities.
