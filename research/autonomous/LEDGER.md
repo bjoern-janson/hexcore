@@ -227,6 +227,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 221 · integer-order-property-transfer | [Frozen assay and full archive](experiments/221-integer-order-property-transfer/) | The proven reusable history pair aliases opposite labels elsewhere in the frozen equal-dose relation; neither locked valve nor exact observer transfers. | 221 |
 | 222 · endpoint-observability | [Frozen assay and full archive](experiments/222-endpoint-observability/) | Distinguishes explicit alphabet state complexity from physical observability: one slot of timestamp jitter makes the calibrated endpoint pair alias. | 222 |
 | 223 · integer-explicit-token-coupling | [Frozen assay and full archive](experiments/223-integer-explicit-token-coupling/) | Equal-mass explicit tokens and one incident update still fail the full endpoint predicate; full sweeps improve partial separation but do not finish it. | 223 |
+| 224 · integer-postwrite-repertoire | [Frozen assay and full archive](experiments/224-integer-postwrite-repertoire/) | Enumerating all paid post-write predicates finds no multi-operation repertoire; only one supplied-sweep setup yields one nonconstant physical query. | 224 |
 
 ## Consolidation rule
 

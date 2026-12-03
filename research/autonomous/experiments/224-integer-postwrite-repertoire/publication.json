@@ -1,0 +1,11 @@
+{
+  "ident": 224,
+  "slug": "integer-postwrite-repertoire",
+  "verdict": "Enumerating all paid post-write predicates finds no multi-operation repertoire; only one supplied-sweep setup yields one nonconstant physical query.",
+  "bundle_sha256": "6d9d28fb880a8daf1727a04c0baf2386a5fe744211a08cd1640f0e079edbfa2d",
+  "bytes": 59495,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
