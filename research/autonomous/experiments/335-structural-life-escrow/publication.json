@@ -1,0 +1,11 @@
+{
+  "ident": 335,
+  "slug": "structural-life-escrow",
+  "verdict": "Physical holds replace distributed revocation only by preventing cooperative change during the real act; hard external breaks and lost return defeat the transfer.",
+  "bundle_sha256": "139fc4fbcf987cb540dbc18ec0bcbe84dc59ed9ff70e9a3b5c0b7cbbae4d2969",
+  "bytes": 1184759,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
