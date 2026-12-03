@@ -42,6 +42,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 036 · action-calibration | [Frozen assay and full archive](experiments/036-action-calibration/) | Action/observation equivalence distinguishes geometric identifiability from mere state reachability. | 36 |
 | 037 · feedback-reset | [Frozen assay and full archive](experiments/037-feedback-reset/) | Exact policy enumeration distinguishes supplied sensing and affordable contingent reset. | 37 |
 | 038 · controller-memory | [Frozen assay and full archive](experiments/038-controller-memory/) | Bounded controller memory changes which declared feedback resets can be synthesized. | 38 |
+| 039 · local-routing-cut | [Frozen assay and full archive](experiments/039-local-routing-cut/) | Exact local routing search checks transfer rather than scoring only on training shapes. | 39 |
 
 ## Consolidation rule
 

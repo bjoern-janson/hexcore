@@ -1,0 +1,11 @@
+{
+  "ident": 39,
+  "slug": "local-routing-cut",
+  "verdict": "Exact local routing search checks transfer rather than scoring only on training shapes.",
+  "bundle_sha256": "85924c04166f6d57b93bd79748eaa620e0fd0f4dbd1c50dfad2362ab3ec54937",
+  "bytes": 236451,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
