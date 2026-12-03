@@ -1,0 +1,13 @@
+# A real coupler can move its bound, but old reports survive a real cut
+
+The independently enumerated physical slack assignments agree with weighted shortest-path lower envelopes in every finite graph fixture. The same real neighboring link can carry a source margin report while its actual coupling bounds the permissible decrement. Thus an unchanged physical constraint network can replace a separate global connectivity map for this local computation. Honest charge transport, one-hop time, true source contact, stored report state, and the known attenuation law remain necessary. Overoptimistic attenuation is not an allowed optimization.
+
+A closed historical report is not current physical authority. Among the 378 post-cut conditions, persistent reports and a physically separate mirror leave 94 erroneous site assurances after six rounds; physical weights underestimated by one create 752 false assurances. Paid globally reset fresh sweeps produce zero miscertifications at each time, initially miss 274 usable sites, and reach all checked live sites by round four. A real cut-induced local cancellation signal still has 16 false assurances after one round and none after two in these fixtures, with 100 clearing writes rather than the paid global reset's 1,890. It supplies dependency links and an observed local physical break; it does not instantly cancel remote copies.
+
+TTL 1 clears the stale false set by round two but then still misses 21 truly supportable sites with transport delay; TTL 3 eventually achieves all checked live support in this small bounded harness. These are counts of erroneous certifications and missing guaranteed sites over fixture/vertex pairs, not forecasts or universal runtime. Interval ages and software timer expiry still have costs even where the comparison table's explicit clearing-write counter only measures explicit resets or cancellation. The scope is a single removal and finite local rounds; no universal concurrent multi-cut safety, remote immediate withdrawal, or true output without a late physically executable act is claimed.
+
+Run `bash run.sh` (standard-library Python). Frozen exact scenarios, observed physical schedules, all retained report states, cost counters, and stale counterexamples are archived.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `f81fba1f7f8a0eb10c996acfcaa2e8f91ee80299bce5b55a89a2c4b06bbb6299`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

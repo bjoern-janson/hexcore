@@ -337,6 +337,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 331 · actual-paired-compatibility | [Frozen assay and full archive](experiments/331-actual-paired-compatibility/) | Actual contact conjunction can establish compatibility for two exposed roles, but costs both contacts and has an exact unseen-role alias. | 331 |
 | 332 · convex-contact-envelope | [Frozen assay and full archive](experiments/332-convex-contact-envelope/) | Genuine extreme-interface compatibility transfers to unseen interpolated roles conditional on a verified constraint envelope; hidden geometry defeats the same endpoint evidence. | 332 |
 | 333 · guarded-contact-cover | [Frozen assay and full archive](experiments/333-guarded-contact-cover/) | A true one-bit margin guard certifies nearby unseen options when physical variation is bounded; exact measurement transfers farther and identical samples can hide a discontinuity. | 333 |
+| 334 · causal-constraint-transducer | [Frozen assay and full archive](experiments/334-causal-constraint-transducer/) | The actual coupler can report its own margin without a separate topology map, but retained messages go stale after a physical cut; local cancellation pays propagation time. | 334 |
 
 ## Consolidation rule
 

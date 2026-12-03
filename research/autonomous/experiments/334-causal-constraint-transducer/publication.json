@@ -1,0 +1,11 @@
+{
+  "ident": 334,
+  "slug": "causal-constraint-transducer",
+  "verdict": "The actual coupler can report its own margin without a separate topology map, but retained messages go stale after a physical cut; local cancellation pays propagation time.",
+  "bundle_sha256": "f81fba1f7f8a0eb10c996acfcaa2e8f91ee80299bce5b55a89a2c4b06bbb6299",
+  "bytes": 56063,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
