@@ -1,0 +1,11 @@
+{
+  "ident": 89,
+  "slug": "bridge-axis-anchor",
+  "verdict": "Unknown rate alignment reinstates the symmetry; independently calibrated auxiliary evidence is required.",
+  "bundle_sha256": "333b12480c2ae033f16c69999453d37f7f26f15c3f9f87712aa5f13133d57c43",
+  "bytes": 12970,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

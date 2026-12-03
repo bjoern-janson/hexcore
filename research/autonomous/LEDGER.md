@@ -92,6 +92,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 086 · bridge-split | [Frozen assay and full archive](experiments/086-bridge-split/) | Aliasing can carry the needed bit through a physical branch instead of a separate explicit message. | 86 |
 | 087 · bridge-generators | [Frozen assay and full archive](experiments/087-bridge-generators/) | On all declared balanced three-bit law pairs, adaptation did not improve the frozen probe result under the same interface. | 87 |
 | 088 · bridge-agitation | [Frozen assay and full archive](experiments/088-bridge-agitation/) | Environmental flip rates supply information about axes without supplying action labels. | 88 |
+| 089 · bridge-axis-anchor | [Frozen assay and full archive](experiments/089-bridge-axis-anchor/) | Unknown rate alignment reinstates the symmetry; independently calibrated auxiliary evidence is required. | 89 |
 
 ## Consolidation rule
 
