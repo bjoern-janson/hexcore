@@ -6,6 +6,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 |---|---|---|---:|
 | 001 · Retention-value predictor | [Frozen assay and full archive](experiments/001-retention/) | Hazard ranking lost to matched no-hazard and conventional baselines; preserve the negative | 1 |
 | 002 · passive-adaptability | [Frozen assay and full archive](experiments/002-passive-adaptability/) | One-bit passive retention drops clocks and global order, but does not support novel relations. | 2 |
+| 003 · relations-v1 | [Frozen assay and full archive](experiments/003-relations-v1/) | Temporal connectivity explains stable signed transport; immutable writes accumulate wrong commitments after change. | 3 |
 
 ## Consolidation rule
 
