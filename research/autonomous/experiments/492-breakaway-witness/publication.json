@@ -1,0 +1,11 @@
+{
+  "ident": 492,
+  "slug": "breakaway-witness",
+  "verdict": "A true immediate break can revoke its own stale permission without severity sensing, but missed scope, delay and harmless revocation still cost.",
+  "bundle_sha256": "0512663e5ec45acfaa12aa47f949e28abe79e55db9643c40d9c2f4089a1eb557",
+  "bytes": 55364,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
