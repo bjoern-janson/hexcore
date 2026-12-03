@@ -9,6 +9,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 003 · relations-v1 | [Frozen assay and full archive](experiments/003-relations-v1/) | Temporal connectivity explains stable signed transport; immutable writes accumulate wrong commitments after change. | 3 |
 | 004 · relations-v2 | [Frozen assay and full archive](experiments/004-relations-v2/) | Reversible writes reduce errors in this shifted graph; the anchor contrast is confounded. | 4 |
 | 005 · relations-v3 | [Frozen assay and full archive](experiments/005-relations-v3/) | Controlled always-on ablation preserves the reversibility benefit, defeats a universal argument against anchoring. | 5 |
+| 006 · binding | [Frozen assay and full archive](experiments/006-binding/) | Local observations support equality closure, while fixed bijectivity explains the stronger oracle. | 6 |
 
 ## Consolidation rule
 

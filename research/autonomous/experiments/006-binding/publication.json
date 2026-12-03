@@ -1,0 +1,12 @@
+{
+  "ident": 6,
+  "slug": "binding",
+  "verdict": "Local observations support equality closure, while fixed bijectivity explains the stronger oracle.",
+  "bundle_sha256": "d15dca793d87dcd94e515ed731f01bc1ee48d28e8d1028e2ff0e435af4c26d37",
+  "bytes": 54388,
+  "redacted": [
+    "hexcore-binding-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0"
+}
