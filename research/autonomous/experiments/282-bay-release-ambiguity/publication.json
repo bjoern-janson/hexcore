@@ -1,0 +1,11 @@
+{
+  "ident": 282,
+  "slug": "bay-release-ambiguity",
+  "verdict": "Occupancy-fall substitutes for direction only under no-return physics; even exact current state cannot resolve near-future retreat.",
+  "bundle_sha256": "3f8e2aed87259f3fbc7f487ae101b29941e100978b01043d4c5927d87750b6f4",
+  "bytes": 6655,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
