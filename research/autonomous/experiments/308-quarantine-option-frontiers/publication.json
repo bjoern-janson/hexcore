@@ -1,0 +1,11 @@
+{
+  "ident": 308,
+  "slug": "quarantine-option-frontiers",
+  "verdict": "Safe source-boundary closures dominate needless interior damage; small graphs do not yet force incompatible safe option sets.",
+  "bundle_sha256": "c5cc83239e143e0586d33b2024b5a1aeaedde6499a0541391e34af348d822120",
+  "bytes": 191149,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
