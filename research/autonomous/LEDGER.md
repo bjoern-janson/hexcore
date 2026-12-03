@@ -39,6 +39,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 033 · physical-witness | [Frozen assay and full archive](experiments/033-physical-witness/) | Shared persistent sensor polarity defeats repetition despite equal single-read error. | 33 |
 | 034 · shared-reference | [Frozen assay and full archive](experiments/034-shared-reference/) | Known blank reference rescues shared polarity only when it observes the same failure mode. | 34 |
 | 035 · made-reference | [Frozen assay and full archive](experiments/035-made-reference/) | Prepared blank ports are only witnesses if their own errors are independent enough. | 35 |
+| 036 · action-calibration | [Frozen assay and full archive](experiments/036-action-calibration/) | Action/observation equivalence distinguishes geometric identifiability from mere state reachability. | 36 |
 
 ## Consolidation rule
 
