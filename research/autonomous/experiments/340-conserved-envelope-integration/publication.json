@@ -1,0 +1,11 @@
+{
+  "ident": 340,
+  "slug": "conserved-envelope-integration",
+  "verdict": "Real local adaptation composes with a held physical future-role envelope, but equal-stock uniform beats all adaptive arms; post-test mutation defeats the certificate.",
+  "bundle_sha256": "5c701bacebfa467f10cb2437c892077135b5f9c7ce5aded64d3e3e65fede6780",
+  "bytes": 338473,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

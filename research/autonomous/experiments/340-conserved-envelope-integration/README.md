@@ -1,0 +1,15 @@
+# Adaptive stock, held geometry and future compatibility can compose, but simple uniform stock wins the coverage test
+
+An actual conductive token moves between local slots in response to true current. After training, two physical endpoint contacts certify an operational energy envelope. For unchanged linear conducting geometry with connected active ports, resistance energy is a convex quadratic of the actual injection, so the two accepted endpoints suffice for every tested unseen interior mixture. The experiments separately launch actual test roles and count physical terminal actions only when available. They do not predict which mixture arrives.
+
+In 288 steady fixtures per training arm, fixed placement certifies 56 four-demand histories, separately trained pair and physically orthogonal pair each certify 85, and one-phase simultaneous training certifies 95 (using one phase per update, so not an equal-energy-per-training-budget dominance claim). Supplied equal-stock uniform placement certifies **144**, ahead of all adaptive arms. Thus this minimal composition works, but the adaptive mechanism has not beaten the strongest simple ideal allocation. A paid fresh true role check acts in some genuinely compatible cases where old endpoint coverage was conservative, while never fabricating an unsupported act.
+
+In the adaptive orthogonal arm an actual cooperative opening would make 181 cached-certification actions false; a real adequate hold prevents those changes and preserves all 340 honest acts in the held set. A hard independent cut defeats the same hold and yields 181 unsafe commitments again. Swapping one actual stock unit after certification causes four false actions even without new topology. A wholly novel independent port is not part of the proof: extrapolating produces 48 unsafe orthogonal-arm commitments. With no late actuator, no regime produces a real terminal outcome. Both-role training phases and exact arithmetic do not rescue any of these missing physical conditions.
+
+Removing forecast and repeated global test is conditional. Mounted endpoints, transfer geometry, two conserved charges/stock states as applicable, actual wave slots, precisely authorized mutation scope, material hold/release, and the final actuator remain. The hold assumes a supplied atomic installation phase, and the uniform control uses a global allocator not available to the local substrate. The result is a reproducible finite-model composition and several sharper defeats, not a naturally grown material or a universal advantage.
+
+Run `bash run.sh` (standard-library Python). Frozen scope, true phase and held-out injection records, allocation traces, stale witnesses and full counterfactual costs included.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `5c701bacebfa467f10cb2437c892077135b5f9c7ce5aded64d3e3e65fede6780`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
