@@ -1,0 +1,11 @@
+{
+  "ident": 246,
+  "slug": "clearance-unbounded-composition",
+  "verdict": "Local clearance composes with arbitrary finite offered fuel and any finite signal path across the prepared hidden-reload union.",
+  "bundle_sha256": "dbb2d494630e924e450a2013481ac31b01cf014718b65fd131c504fd8748152b",
+  "bytes": 63305,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
