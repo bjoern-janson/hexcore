@@ -1,6 +1,6 @@
 # Historical backfill inventory
 
-Recovered evidence archive names, matched one-to-one to local study directories. Ordering follows surviving protocol timestamp metadata, not necessarily execution chronology when a clock field is missing. This is a candidate inventory: separate audits may need splitting or may not count as standalone experiments. Public evidence status belongs in the chronological ledger. The first ten have a canonical archived copy; entries after that remain to be verified and backfilled.
+Recovered evidence archive names, matched one-to-one to local study directories. Ordering follows surviving protocol timestamp metadata, not necessarily execution chronology when a clock field is missing. This is a candidate inventory: separate audits may need splitting or may not count as standalone experiments. Public evidence status belongs in the chronological ledger. The first twenty have a canonical archived copy as of this inventory update. For current progress, see the chronological ledger.
 
 | Candidate | Study | Original archive |
 |---:|---|---|
