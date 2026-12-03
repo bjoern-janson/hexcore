@@ -1,0 +1,10 @@
+{
+  "ident": 5,
+  "slug": "relations-v3",
+  "verdict": "Controlled always-on ablation preserves the reversibility benefit, defeats a universal argument against anchoring.",
+  "bundle_sha256": "cbbdf1923554065391c66c2a06cc62bea76bc6005bc93aa991a105099598cd3e",
+  "bytes": 65624,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0"
+}
