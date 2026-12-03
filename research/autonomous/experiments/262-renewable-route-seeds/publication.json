@@ -1,0 +1,11 @@
+{
+  "ident": 262,
+  "slug": "renewable-route-seeds",
+  "verdict": "A direction-blind rotating seed revives absent routing options in the parallel model; movement and cursor state constitute the price.",
+  "bundle_sha256": "e88aeeea2abaf1cef76346c1cc9d3914ead610737cae08bb481e1a929a73d980",
+  "bytes": 276096,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
