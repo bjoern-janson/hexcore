@@ -1,0 +1,11 @@
+{
+  "ident": 295,
+  "slug": "causal-pressure-witness",
+  "verdict": "Passive pressure carries real distal evidence but causal onset, finite resolution and stale-gradient sign have sharply different deadlines.",
+  "bundle_sha256": "a98d5667e7ef83e649c25e57d1c582b0d63111ff9f95cdcea93f1c5cc7d36c0a",
+  "bytes": 841586,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

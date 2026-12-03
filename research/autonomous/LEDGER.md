@@ -298,6 +298,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 292 · local-wear-transport | [Frozen assay and full archive](experiments/292-local-wear-transport/) | Reinforcing local use loses to zero persistent trail in reversal and novelty; terminal-linked credit helps stable work but can specialize away alternatives. | 292 |
 | 293 · local-backtracking-control | [Frozen assay and full archive](experiments/293-local-backtracking-control/) | Exact deadline cases require retaining the immediate return option despite the matched successful no-return transport baseline. | 293 |
 | 294 · branch-reversal-limit | [Frozen assay and full archive](experiments/294-branch-reversal-limit/) | The same goal-blind inlet rule can almost forfeit short work or exponentially help a unique timely far route, depending on hidden task identity. | 294 |
+| 295 · causal-pressure-witness | [Frozen assay and full archive](experiments/295-causal-pressure-witness/) | Passive pressure carries real distal evidence but causal onset, finite resolution and stale-gradient sign have sharply different deadlines. | 295 |
 
 ## Consolidation rule
 
