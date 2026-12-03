@@ -105,3 +105,5 @@ Verified entries will be appended with their backfilled evidence.
 - **481–490.** Spliced component minima, transfer of unchanged-law compression across real scope change, free adjustable range, stale moving signal, pre-wear proof, nominal abort, unsafe informative exposure, and proposed slow routes without actual time fail their controls. [Consolidation 049](consolidations/049.md).
 
 - **491–500.** Universal co-wear, immunity to delayed break, one bit for arbitrary later thresholds, free adjustable access, independent pass composition, marginal correlation inference, eventual totals as a deadline, eager affordability, and priority without outside cost all fail their stated controls. [Consolidation 050](consolidations/050.md).
+
+- **501–510.** Projected nonlinear transients as reusable gates, reading a physical port as completed semantics, fixed common warmup after arbitrary equal-stock rearrangement, stale readiness as actual preserved state, harmless mass change, and fixed reset relative to a varying output all fail explicit controls. [Consolidation 051](consolidations/051.md).

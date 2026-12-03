@@ -1,0 +1,3 @@
+# 511 prospective question: does actual completed work make its own reusable reset visible?
+
+Study 510 physically preserves nonlinear output and removes separate exchange/read timing in the verified small experiment, but it does not supply a local post-use reset. Test a genuine local return/contact boundary after an independent output action, across all eight input triples and both originally disturbed rings, without simply reinstating a measured timer. Compare ordinary fixed period, exact current full background reset, local phase events, and physically stopped state waiting. A true output word or nominal ready receipt is not a ready input socket. Decompose the expense of input extraction, resetting hidden material and installing fresh stock.

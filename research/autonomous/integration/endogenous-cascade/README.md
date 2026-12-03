@@ -1,0 +1,5 @@
+# Integration 038: native cascade with actual local timing, not yet native reset
+
+[Study 510](../../experiments/510-endogenous-cascade-integration/) composes four verified mounted traffic configurations: real warmup on each disturbed ring; selective local brakes for whichever is ready earlier; actual native dual-rail transfer; and actual live exchange and downstream read predicates insensitive to the ordering of the two rail values. Every one of all eight input triples is correct for 64 same-stock paired disturbances. The clock is removed from the two read/transfer decisions on that support; it is not removed from native ticks, cleanup and reinsertion.
+
+Both modules can genuinely reset at a common time since exchange, yet not at one fixed delay after read (result time varies with actual history). Unsupported mass disturbances, source/port shape assurance and physical absence gates remain costs. This is a fixed finite computational witness with exact controls, not evidence that the hardware invents the phase trigger, arbitrary physically clean chaining, or unlimited scalability.
