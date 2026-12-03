@@ -303,6 +303,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 297 · reclaimable-slot-borrow | [Frozen assay and full archive](experiments/297-reclaimable-slot-borrow/) | A reserved slot can support real interim work if actual reclaim fits reliable warning time; merely requesting withdrawal cannot restore capacity. | 297 |
 | 298 · interrupted-work-checkpoint | [Frozen assay and full archive](experiments/298-interrupted-work-checkpoint/) | Retained partial work buys timely secondary completion under causal persistence; hidden semantic swaps turn unused saved context into wrong credit. | 298 |
 | 299 · common-work-futures | [Frozen assay and full archive](experiments/299-common-work-futures/) | Common physically prepared work supports both continuations before the reveal; incomparable option sets do not imply a predictive ranking. | 299 |
+| 300 · recurring-common-affordance | [Frozen assay and full archive](experiments/300-recurring-common-affordance/) | A genuinely common returned fixture can support every hidden branch sequence under the exact physical return-plus-mount-and-act bound. | 300 |
 
 ## Consolidation rule
 

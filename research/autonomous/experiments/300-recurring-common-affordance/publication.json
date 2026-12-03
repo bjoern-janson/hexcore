@@ -1,0 +1,11 @@
+{
+  "ident": 300,
+  "slug": "recurring-common-affordance",
+  "verdict": "A genuinely common returned fixture can support every hidden branch sequence under the exact physical return-plus-mount-and-act bound.",
+  "bundle_sha256": "68c1c735ae4205fda079a4f0a9fc9541651cd7ecfd5c79bd196854865879bb39",
+  "bytes": 96140,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
