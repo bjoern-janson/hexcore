@@ -1,0 +1,11 @@
+{
+  "ident": 226,
+  "slug": "inband-completion",
+  "verdict": "One physically backpressured token cell carries terminal demand in-band and removes a separate completion observation; same-cost unordered concurrency fails.",
+  "bundle_sha256": "0983c919aa179ed9cd9677475e208258892407dc692b260d66bf59b0bf22580d",
+  "bytes": 92346,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

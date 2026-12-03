@@ -229,6 +229,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 223 · integer-explicit-token-coupling | [Frozen assay and full archive](experiments/223-integer-explicit-token-coupling/) | Equal-mass explicit tokens and one incident update still fail the full endpoint predicate; full sweeps improve partial separation but do not finish it. | 223 |
 | 224 · integer-postwrite-repertoire | [Frozen assay and full archive](experiments/224-integer-postwrite-repertoire/) | Enumerating all paid post-write predicates finds no multi-operation repertoire; only one supplied-sweep setup yields one nonconstant physical query. | 224 |
 | 225 · first-last-contact-medium | [Frozen assay and full archive](experiments/225-first-last-contact-medium/) | Independent packet-contact baseline executes the paid endpoint relation if atomic or FIFO with a completion interlock, not with unordered same-cost lanes. | 225 |
+| 226 · inband-completion | [Frozen assay and full archive](experiments/226-inband-completion/) | One physically backpressured token cell carries terminal demand in-band and removes a separate completion observation; same-cost unordered concurrency fails. | 226 |
 
 ## Consolidation rule
 
