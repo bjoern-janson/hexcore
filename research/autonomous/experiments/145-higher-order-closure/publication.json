@@ -1,0 +1,11 @@
+{
+  "ident": 145,
+  "slug": "higher-order-closure",
+  "verdict": "Every proper subset of k local changes can be safe while their full joint closure freezes all modes.",
+  "bundle_sha256": "dbdce2cc64f5bd2bdd696df6773739a7ed27dd76acb3e1a8b2c2e77933f7815e",
+  "bytes": 49142,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -148,6 +148,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 142 · bridge-stale-closure | [Frozen assay and full archive](experiments/142-bridge-stale-closure/) | An equal-phase request can go stale into a deadlock; actual recheck or monitored virtual wraps can certify safe closure. | 142 |
 | 143 · bridge-observer-cut | [Frozen assay and full archive](experiments/143-bridge-observer-cut/) | Two better-placed fresh sensors accept more safe closures without history, while full safety classification needs wider support. | 143 |
 | 144 · bridge-joint-closure | [Frozen assay and full archive](experiments/144-bridge-joint-closure/) | Two independently safe current closures can create a joint saturated cycle, even with no staleness. | 144 |
+| 145 · higher-order-closure | [Frozen assay and full archive](experiments/145-higher-order-closure/) | Every proper subset of k local changes can be safe while their full joint closure freezes all modes. | 145 |
 
 ## Consolidation rule
 
