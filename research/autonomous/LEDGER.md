@@ -144,6 +144,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 138 · bridge-observation-rate | [Frozen assay and full archive](experiments/138-bridge-observation-rate/) | A local phase sample audits source event count but cannot certify payload provenance or distinguish loss from delay. | 138 |
 | 139 · hysteron-repair-scratch | [Frozen assay and full archive](experiments/139-hysteron-repair-scratch/) | Destructive read-and-restore needs an explicit observer cut; one payload bit can be parked physically at the cost of another high pulse. | 139 |
 | 140 · hysteron-decision-scratch | [Frozen assay and full archive](experiments/140-hysteron-decision-scratch/) | Even the highest stored bit alone requires near-whole backup to restore all options after an informing pulse. | 140 |
+| 141 · bridge-formation | [Frozen assay and full archive](experiments/141-bridge-formation/) | Equal-phase local contact formation prevents new saturated-cycle deadlocks but cannot guarantee that a fair scheduler ever forms a link. | 141 |
 
 ## Consolidation rule
 

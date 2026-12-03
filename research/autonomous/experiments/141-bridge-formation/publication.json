@@ -1,0 +1,11 @@
+{
+  "ident": 141,
+  "slug": "bridge-formation",
+  "verdict": "Equal-phase local contact formation prevents new saturated-cycle deadlocks but cannot guarantee that a fair scheduler ever forms a link.",
+  "bundle_sha256": "00b2b7bb9428a239832a235c37f92a525a850e310b95cc4a486dc40d5138d4a3",
+  "bytes": 403756,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
