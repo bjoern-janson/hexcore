@@ -1,0 +1,13 @@
+# Compatible prework and true local recycling compose, conditionally
+
+One serial actuator prepared a real neutral workpiece, waited for the true role cue, performed the separate branch act and delivered actual output. The installed/stored status of one gate charge per route was retained and restored only by a real scoped return that also cost one tick. With both routes physically available and compatible common prework, the composed local arm supported every one of the 16 four-demand possibilities in 111/180 timing cells. Ordinary wait-until-disclosure supported 78/180, last-success prediction 56/180, and the merged custody/workpiece domain 86/180. These are exact timing-grid outcomes, not population estimates.
+
+If old A stayed pinned, the same local arm still completed all four true B jobs in 111/180 timing cells, against 78/180 for waiting, 84/180 for last-success prediction, and 0/180 when readiness and custody were merged. This is safe service for the physically independent role, not an unrestricted two-role solution: no policy supported every A/B history while A was pinned. A genuine fresh material incompatibility reduced full contingent success to 51/180 versus 78/180 for waiting; raw local output volume could still rise and conceal that defeat. A real shared return alias could release old charge prematurely in every tested aliased cell; none passed the safety gate. No cue or both gates pinned meant no service from the scoped arm.
+
+The integration does not invent the common transform, the independent return routes, or new stock. It counts every restoration slot and neutral, late, undo, branch and committed-service action; a fresh actual workpiece is supplied per episode and discarded if unfinished. Two conserved gate charge tokens, separate local custody and real observation/cue topology remain. Protecting both adaptable action and safe return in one finite state machine does not prove a self-assembling physical implementation. The recorded rejected fixture expected output without allowing the final service tick; the corrected deadline tests the originally frozen rule.
+
+Run `bash run.sh` (standard-library Python). Four behavior tests, full exact physical timing traces, both-role continuation, raw digest, and costs are included.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `9a01fbddf47c8bd16a96117d991d61812498f6dca0ee922b6d278e7b742681e3`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

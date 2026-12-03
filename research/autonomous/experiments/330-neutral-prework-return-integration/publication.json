@@ -1,0 +1,11 @@
+{
+  "ident": 330,
+  "slug": "neutral-prework-return-integration",
+  "verdict": "Real common preparation and local return recycling improve contingent service together, but incompatibility, pinned required roles or real return aliases defeat them.",
+  "bundle_sha256": "9a01fbddf47c8bd16a96117d991d61812498f6dca0ee922b6d278e7b742681e3",
+  "bytes": 619650,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
