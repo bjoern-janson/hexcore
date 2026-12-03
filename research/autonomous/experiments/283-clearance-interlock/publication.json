@@ -1,0 +1,11 @@
+{
+  "ident": 283,
+  "slug": "clearance-interlock",
+  "verdict": "Completion-cleared physical exclusion preserves safe passage and later return, but indefinite nonclearance can freeze the seam.",
+  "bundle_sha256": "a261d79f0b9df337b8848f57f488c1d595bc7787c98a3620f20132fb64e7b682",
+  "bytes": 16499,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

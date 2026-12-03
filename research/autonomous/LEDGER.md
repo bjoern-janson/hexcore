@@ -286,6 +286,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 280 · shared-bypass-named-flow | [Frozen assay and full archive](experiments/280-shared-bypass-named-flow/) | A shared physical bay supports tagged two-way reachability, but a preassigned local yield can deadlock on feasible layouts. | 280 |
 | 281 · local-bay-priority | [Frozen assay and full archive](experiments/281-local-bay-priority/) | Actual entry can acquire yield priority locally; symmetric simultaneous refusal deadlocks, and independent retries offer no finite guarantee. | 281 |
 | 282 · bay-release-ambiguity | [Frozen assay and full archive](experiments/282-bay-release-ambiguity/) | Occupancy-fall substitutes for direction only under no-return physics; even exact current state cannot resolve near-future retreat. | 282 |
+| 283 · clearance-interlock | [Frozen assay and full archive](experiments/283-clearance-interlock/) | Completion-cleared physical exclusion preserves safe passage and later return, but indefinite nonclearance can freeze the seam. | 283 |
 
 ## Consolidation rule
 
