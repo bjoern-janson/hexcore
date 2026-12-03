@@ -1,0 +1,11 @@
+# A conserved spare pays for early work instead of deadline information
+
+One parked service unit, a source that supplies one fresh unit per tick, and actual local completion exclusion compose without seeing either job's deadline. At the ambiguous initial contact the spare delivers to the second of two simultaneously live routes. Because it uses real units to finish both tasks early, the episode's final primary unit would otherwise go unused. With zero extra park transit, that same unit replenishes the holder before the next episode, even with no quiet gap. One initially funded unit plus proper receipt closure clears every four-episode word (104,976) and gives an exact closed boundary-state proof for indefinite words over the specified physical blocks. The controller does not need to be told their hidden role or internal horizon.
+
+Resources remain visible. With no spare startup or warm idle gap, some first episodes fail. If parking adds one or two extra ticks, respectively one or two actual quiet ticks between blocks are required for an indefinite universal guarantee in this law. With one-tick transit and no gap, a two-episode witness fails; an already parked-but-still-in-transit unit cannot be duplicated by nominal refill. Erasing completion exclusion admits repeated spends and defeats the matched recurrence. The conventional correct-deadline baseline does not need a spare; an extra separate supplied unit per block also works, but is not closed internal recharge.
+
+The conclusion relies on exactly two initially live opportunities, isolated supplied blocks and their natural tail slack, timely local control, and one external primary unit each tick. No general fair scheduler, unlimited simultaneous demand or acquired relevance estimator has been shown. Every transition records source, park, pending time, useful service, saturation return and duplicate count; the checks assert conservation. Run `bash run.sh`, then `sha256sum -c MANIFEST.sha256`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `b3885b9596c95a08f15dbc50845460a0d9dd327ef8910468050137920aa20166`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

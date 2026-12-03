@@ -1,0 +1,11 @@
+{
+  "ident": 270,
+  "slug": "collision-reserve-integration",
+  "verdict": "One conserved spare closes an deadline-blind recurrent service cycle after funding, but return latency or stale eligible state defeats it.",
+  "bundle_sha256": "b3885b9596c95a08f15dbc50845460a0d9dd327ef8910468050137920aa20166",
+  "bytes": 16440,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
