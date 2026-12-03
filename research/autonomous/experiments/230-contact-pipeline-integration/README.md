@@ -1,0 +1,11 @@
+# A fixed local contact can start the next history before the old unit discharges
+
+Three route-before-reset designs pass every tested one of 2,089 two- or three-frame cases: one pending unit using either ordinary output lane arrangement, and a two-unit output buffer that preserves route order. All advance the next receiver on a physical waste completion as well as a delivery. With one slot and these completion semantics, previous discharge and effective new input contact are truly co-enabled in every tested case; an eligible old paid discharge coexists with new contact in 633. The two-slot FIFO permits two pending terminal units in every case. The physically matched direct serial benchmark passes too, but never allows a new contact at the same time as old discharge.
+
+Resetting before a direct read without retaining the route succeeds in only 616 cases. Two unordered pending routes correctly pair outcomes in just 1,209 even though the old decision itself was captured. A silent discarded negative degrades even the matched ordered route. Queue capacity and actual route position are resources, not free overlap. No per-request address tag is stored in winning designs.
+
+The concrete invariants compose for arbitrary finite streams of this grammar: each terminal contact atomically (i) routes one real demand unit according to the pre-reset contact, and (ii) returns input contact to virgin. That material outcome is then independent of subsequent input, and one-place or FIFO output service preserves its ordinal assignment, including quiet outcomes sent to waste. With finite physical queues, backpressure stalls the relevant entrance rather than changing the completed route order. The receiver ordering and terminal markers are supplied by the interaction. This is a finite designed packet architecture, not evidence that pressure alone discovered it. `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `d2c02cd0d398471a6c40d23c385708b4a6111b20090604443f83e9439856c894`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

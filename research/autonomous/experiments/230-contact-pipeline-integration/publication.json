@@ -1,0 +1,11 @@
+{
+  "ident": 230,
+  "slug": "contact-pipeline-integration",
+  "verdict": "Local route-before-reset pipelines actual old receipts with new contact, provided positional route state and ordered completions survive.",
+  "bundle_sha256": "d2c02cd0d398471a6c40d23c385708b4a6111b20090604443f83e9439856c894",
+  "bytes": 158191,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
