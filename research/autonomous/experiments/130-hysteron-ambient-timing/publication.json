@@ -1,0 +1,11 @@
+{
+  "ident": 130,
+  "slug": "hysteron-ambient-timing",
+  "verdict": "Identical ambient pulses set a persistent state through leaky spacing dependence; this is a rate detector, not learning.",
+  "bundle_sha256": "e34049cdad0623226238d90ad143699a971791c0a4d14134b6c0c9718251d617",
+  "bytes": 16540,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
