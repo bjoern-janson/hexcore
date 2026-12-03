@@ -1,0 +1,3 @@
+# Which currently unusable contact actually carries indispensable future evidence?
+
+Freeze before implementation. Study 436 found a gap between observing currently executable acts and seeing all present apertures. Determine which single real aperture observation could close that gap, and whether an ordinary paid probe can still do useful work on time. No future contact bits may be directly read. Compare physical current A/B/reverse exposure separately, matched pair subsets, full current observation and same affordable actions with the implicit contact-only readout. A paid probe consumes the current act and reveals one current aperture before the next tick. Do not count samples that arrive too late as restored adaptability.
