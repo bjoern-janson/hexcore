@@ -184,6 +184,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 178 · integer-probabilistic-permission | [Frozen assay and full archive](experiments/178-integer-probabilistic-permission/) | Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk. | 178 |
 | 179 · integer-invariant-attach | [Frozen assay and full archive](experiments/179-integer-invariant-attach/) | Recognizing a genuine closed reporter cycle preserves the original source law; immediate local conditions alone can miss remote interference. | 179 |
 | 180 · integer-probe-certified-delivery | [Frozen assay and full archive](experiments/180-integer-probe-certified-delivery/) | A two-event physical challenge certifies original reporter activity and safe paid delivery without reading or permanently rewriting source state. | 180 |
+| 181 · integer-branch-memory | [Frozen assay and full archive](experiments/181-integer-branch-memory/) | Branching breaks rooted monotonicity but every same-dose word can still share a common plateau under unknown visits; fixed update order can restore some distinctions. | 181 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 181,
+  "slug": "integer-branch-memory",
+  "verdict": "Branching breaks rooted monotonicity but every same-dose word can still share a common plateau under unknown visits; fixed update order can restore some distinctions.",
+  "bundle_sha256": "ca05094e678a8458c1dfcaa60cd3eba180a81520bad91496441bd0110ce74c0f",
+  "bytes": 17567,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
