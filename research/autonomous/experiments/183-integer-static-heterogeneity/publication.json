@@ -1,0 +1,11 @@
+{
+  "ident": 183,
+  "slug": "integer-static-heterogeneity",
+  "verdict": "One installed physical threshold defect does not rescue zero-error one-port chronology; heterogeneous endpoint paths remain Abelian in their gradients.",
+  "bundle_sha256": "afaf6fe36415137af7e2b23a51b1df91d97a78a51b68d63385c41fd4d4684bac",
+  "bytes": 19952,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
