@@ -1,0 +1,6 @@
+# Untagged shadows move the stall from mutation to work
+With variable delay, footprint lock accepted 71.85% of updates without rejecting work. Two version slots accepted 79.48% with all work; three accepted all updates/work in the declared finite schedules. Code-only shadow accepted all mutations but only 95.90% (fixed update scope) or 90.82% (rotating) of work. Allowing every conflicting issue with that same shadow produced wrong outputs. If old and new work have the same encoded value and need different logical results, code alone cannot pick the right meaning. Storage of extra versions, rejecting incompatible issuance, or protecting the scopes are distinct choices, not a free data compression. Formal connection to retained version/pointer lifetimes, e.g. [Linux RCU concepts](https://www.kernel.org/doc/html/latest/RCU/rcu.html); this is not a Linux benchmark.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `9522dd66d19ce3511ff811d9dc5e3a96da6387788e5c37be209a8bf03a364ab3`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.

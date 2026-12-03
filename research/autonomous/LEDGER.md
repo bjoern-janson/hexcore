@@ -34,6 +34,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 028 · shortcut-gauge | [Frozen assay and full archive](experiments/028-shortcut-gauge/) | Composition can survive coordinated hidden changes even when neither old component is safe alone. | 28 |
 | 029 · shortcut-epoch | [Frozen assay and full archive](experiments/029-shortcut-epoch/) | Crossing a changing gauge between stages corrupts output without generation custody. | 29 |
 | 030 · inflight-support | [Frozen assay and full archive](experiments/030-inflight-support/) | Exact occupied-code guards match the conventional footprint guard; multiplicity is essential. | 30 |
+| 031 · inflight-provenance | [Frozen assay and full archive](experiments/031-inflight-provenance/) | Lifetimes and version overlap expose the cost of retaining packet identity. | 31 |
 
 ## Consolidation rule
 
