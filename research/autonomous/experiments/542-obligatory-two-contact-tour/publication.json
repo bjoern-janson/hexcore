@@ -1,0 +1,11 @@
+{
+  "ident": 542,
+  "slug": "obligatory-two-contact-tour",
+  "verdict": "One obligatory physical pilot tour certifies two real contacts with one return, trading early availability for serial occupation; a bypass defeats it.",
+  "bundle_sha256": "39ebb6fed7ac1ebd0a38e3b8838d366c747f6158c77f072f21063267ef54586c",
+  "bytes": 15615,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
