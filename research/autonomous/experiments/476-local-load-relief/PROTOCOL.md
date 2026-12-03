@@ -1,0 +1,3 @@
+# Can an actual local relief action create, rather than merely detect, a useful coupled window?
+
+Freeze before implementation. Study 475 waits for a legitimate safe strain. Test a genuine local unloading path which can release one real stored pressure unit under a closed output, creating one paid upcoming low-load slot. Compare waiting for favorable load, strong conventional exactly scheduled relief, serial work at actual output availability, and a relief channel that is physically refilled before use. Count real venting/work and safety; no inferred future access from a past successful release.

@@ -1,0 +1,11 @@
+{
+  "ident": 476,
+  "slug": "local-load-relief",
+  "verdict": "A true relief action can construct a safe useful window, but real refill or premature waste defeats broad local relief.",
+  "bundle_sha256": "d911cd5800f0fbfe785574c6ec18ffb041b0117e50478f1ae422e77c6d731f76",
+  "bytes": 33626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
