@@ -1,0 +1,11 @@
+{
+  "ident": 40,
+  "slug": "local-tour-growth",
+  "verdict": "Tour growth reaches new geometry only if local successor surgery preserves the traversal invariant.",
+  "bundle_sha256": "5eee1fec2c4342caea0ffdf8f5f76439c00e9d6a3f9948f393863ed6a9b2bdeb",
+  "bytes": 7648,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

@@ -1,0 +1,15 @@
+# Local tour growth: results
+One asymmetry removes an entire rerouting mechanism for additions. When connecting u and v, splice u→v→u as a detour in u's traversal and reflect immediately at v. The two new oriented traversals appear consecutively in the old cycle, replacing one old transition by a three-step path; all old traversal order stays intact. Only one pre-existing table entry changes, versus two for symmetric splice. No route feedback, moving controller state, or global planner is needed after the invariant is established. Two new mapping slots are still added, and the endpoints need to coordinate their distinct roles once. This is ordinary local cycle surgery, not a new graph theorem.
+
+- **Single chord:** detour kept a single route in 474/474 cases; symmetric splice split it in 474/474. Symmetric still let some two-orbit graphs find every vertex: 2/474 passed the weaker all-start vertex guarantee. 
+- **Two chords in sequence:** 31,568/31,568 detours kept one route; symmetric splicing failed all-start vertex coverage in 16,496/31,568. Responses on the same pair and insertion slots are used; role mirrors produce deliberate repetitions of the symmetric baseline. These are counts of declared action configurations, not probabilities for arbitrary networks.
+- **New vertex:** all 82 leaf additions were incorporated.
+- **Withdrawal:** deleting the detour restored the exact prior mapping in 474/474. However 1,022/1,692 deletions leaving a connected graph split the tour and lost vertex coverage. Connectivity is not a sufficient invariant for this controller. Global recompile restored one route in all 1,692 connected cases.
+- If the removed directed traversals were adjacent in the tour, the intervening segment is empty and the local deletion simply contracts the detour. If they were separated, reconnecting at the two affected local tables separately closes the two nonempty segments. This explains why undo is cheap but exchanging out a backbone edge for the new connection does not follow.
+
+Initialization used a single tree contour. The action is atomic, post-change costs start after edit, one token per probe, no claim of safe mixed-epoch trajectories. The proof of insertion applies to arbitrary connected initial tables **already having one orbit**, and arbitrary addition sequences without concurrent changes. Domain remains bounded if remaining local storage is bounded. Jeff Erickson on rotation/face permutations: https://jeffe.cs.illinois.edu/teaching/comptop/2023/notes/09-planar-graphs.html .
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json. JSON preserves per-shape exact counts and first connected split witness.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `5eee1fec2c4342caea0ffdf8f5f76439c00e9d6a3f9948f393863ed6a9b2bdeb`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
