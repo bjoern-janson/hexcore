@@ -1,0 +1,11 @@
+{
+  "ident": 169,
+  "slug": "integer-wider-contingency",
+  "verdict": "Physical diagnostic branching saves one probe in 131 five-site same-dose pair cases, but supplies no improvement in the matched terminal-act task.",
+  "bundle_sha256": "7e90a2fba3def2b8996fb4ef56c9f8b9eb903d0a2b5af1326b09cf67301928b2",
+  "bytes": 36429,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

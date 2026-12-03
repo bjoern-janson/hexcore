@@ -1,0 +1,11 @@
+# 169 · Physical contingency can be worth a diagnostic step, without buying a new action
+
+The exact null from study 168 does not transfer to longer paths. On the declared five- and six-site paths, there are **131** known-pair cases where real physical diagnostics need two probes when the second gate can depend on the first observation, and three when the gates must be preselected. All of these cases occur on five sites. They change minimum cost, not which pairs are solvable under the three-probe budget. There are no cases where selecting the next diagnostic contingently saves a step or enables service in the **separate physical terminal exchange task**. A fixed sequence already allowed early stopping and a transcript-dependent terminal action.
+
+For example, with five sites, eight pulses of size four, one balanced four-per-port history is coded as 23, the other as 216 (codes are supplied in the raw rows; zero means left). The first probe uses bond 0. If it does not fire, probe bond 1; if it fires, probe bond 0 again. The second answer branches differently. Every preselected two-probe sequence fails under the admitted physical states and settlements; some three-probe sequence succeeds. The ideal nonmoving one-bit gates cannot diagnose this pair at all in the allowed horizon. The preserved policy tree was replayed against every hidden plateau and every permitted successor.
+
+Across 4,000 disjoint same-dose prior pairs, 3,999 support diagnosis and terminal service within the budget; 3,247 do with the nondestructive local observer. None of the 456 unrestricted named/parity tasks or the 2,856 corresponding known-dose tasks is guaranteed. The gain belongs to choosing a future interaction for an exactly matched prior pair, not recovering arbitrary history. The supplied abstract multiplexer gives a separate positive control for the compiler; it is not counted as physical emergence. Run `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `7e90a2fba3def2b8996fb4ef56c9f8b9eb903d0a2b5af1326b09cf67301928b2`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
