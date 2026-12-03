@@ -1,0 +1,11 @@
+{
+  "ident": 170,
+  "slug": "integer-self-reporting",
+  "verdict": "One permanently enabled passive readout bond distinguishes some equal-dose histories by recurring real exchange without a query or restoration.",
+  "bundle_sha256": "46fa6c8addeef7df4f7d947ac5a4016dbf8151b05de5ef8d4fe4f766e1a86c16",
+  "bytes": 22089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

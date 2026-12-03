@@ -173,6 +173,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 167 · integer-probe-options | [Frozen assay and full archive](experiments/167-integer-probe-options/) | Physical reads can inform now and preserve the entire future Boolean query envelope without restoring the previous state, even in some dissipative cases. | 167 |
 | 168 · integer-contingent-service | [Frozen assay and full archive](experiments/168-integer-contingent-service/) | A physical gate can answer without diagnosis, diagnosis cannot supply a missing terminal action, and a strong fixed sequence matches full diagnostic contingency in the frozen scope. | 168 |
 | 169 · integer-wider-contingency | [Frozen assay and full archive](experiments/169-integer-wider-contingency/) | Physical diagnostic branching saves one probe in 131 five-site same-dose pair cases, but supplies no improvement in the matched terminal-act task. | 169 |
+| 170 · integer-self-reporting | [Frozen assay and full archive](experiments/170-integer-self-reporting/) | One permanently enabled passive readout bond distinguishes some equal-dose histories by recurring real exchange without a query or restoration. | 170 |
 
 ## Consolidation rule
 
