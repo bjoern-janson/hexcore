@@ -1,0 +1,3 @@
+# Can local contact split one carried reserve pair without a controller?
+
+Freeze before code. Distinguish one simultaneous atomic split from two real local releases into persistent seats. In the latter case, each output's actual accepting contact can physically pull one unit, without a prediction, a controller or both outputs open together. Ask whether deadlines and loss make actual past acceptance inadequate: test grounded fill, stale once-accepted flags, deliberate clocked split, and exact finite schedule. An output that accepted once is not considered ready if its real unit disappeared. No tokens may be created.

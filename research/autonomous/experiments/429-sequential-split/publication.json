@@ -1,0 +1,11 @@
+{
+  "ident": 429,
+  "slug": "sequential-split",
+  "verdict": "Two real independent acceptances replace a synchronized split with durable custody; loss makes early release and historical receipts insufficient.",
+  "bundle_sha256": "1385c6dc964a01aa598d109661613883e6a214cad28fc5da9e95cb15c1673768",
+  "bytes": 27802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -432,6 +432,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 426 · tree-neutral-helly | [Frozen assay and full archive](experiments/426-tree-neutral-helly/) | Pairwise actual deadline overlap certificates are exact for one contingent reserve on trees; loops or fictitious intermediate seats defeat the corresponding shortcuts. | 426 |
 | 427 · reserve-packing | [Frozen assay and full archive](experiments/427-reserve-packing/) | Independent reserve stock equals disjoint physical deadline domains on trees; shared early departures and simultaneous demands defeat treating that stock bound as a schedule. | 427 |
 | 428 · reserve-bundle | [Frozen assay and full archive](experiments/428-reserve-bundle/) | A real double payload can save one body-metered departure, but the gain vanishes under mass metering or when physical assembly and separation eat the headway saving. | 428 |
+| 429 · sequential-split | [Frozen assay and full archive](experiments/429-sequential-split/) | Two real independent acceptances replace a synchronized split with durable custody; loss makes early release and historical receipts insufficient. | 429 |
 
 ## Consolidation rule
 
