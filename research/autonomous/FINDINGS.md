@@ -59,3 +59,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **241–250.** A common two-unit preparation lets two hidden contexts share a bounded recurring source at a lower floor. Physical receipt feedback needs only local clearance to admit next work. Sharing one routed token can be safe and fair if position retains the correct recipient and visit priority. [Consolidation 025](consolidations/025.md).
 
 - **251–260.** Meter real physical work to bound interference. Conditional support, not marginal frequency, governs random fairness. A bounded conserved occupancy tag can combine preparation and local branching without remote wiring or a copied logical bit, in one-shot scope only. [Consolidation 026](consolidations/026.md).
+
+- **261–270.** Passive exploration requires timely physical support, not just positive marginal opportunity. Relative order and timely service can substitute for each other in bounded matched families. A conserved spare with local receipt exclusion can recover its early spend in an actual idle tail. [Consolidation 027](consolidations/027.md).

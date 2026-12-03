@@ -57,3 +57,5 @@ Verified entries will be appended with their backfilled evidence.
 - **241–250.** Anonymous common acknowledgment can return the wrong fuel; passing finite local jobs does not imply continued-workload fairness. Losing or retaining stale completion can defeat service, and free shared visits can starve authentic recurrent material workloads. [Consolidation 025](consolidations/025.md).
 
 - **251–260.** Local depletion does not imply fairness; marginal chance does not imply a conditional bound; pair-wise correction can miss physical conflicts on larger subsets. Repeated local live reads and one extra charged pulse cannot repair six declared five-world conflicts. Returning the occupancy tag on use does not transfer across the full union. [Consolidation 026](consolidations/026.md).
+
+- **261–270.** Returning a conserved tag locally can create false service; a bounded spent buffer fails continued occupancy. Visiting on schedule does not ensure physical contact, an immediate urgency flag can be unavoidably late, and racing faster can erase visible order. Delayed or stale replenishment defeats a recurrent deadline-blind spare. [Consolidation 027](consolidations/027.md).

@@ -62,3 +62,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Timing matters for evidence and for physical correction
 
 [Studies 251–260](consolidations/026.md) connect robust future options to imperfect-information control, test higher-order ambiguity, and distinguish observing an occupancy bit from moving the material that stores it. A replayed finite integration uses the same unit to alter the reachable physical set and choose a later local action. The isolated material tag, source pulse sequence, and reset obligation are real costs; the architecture does not learn them.
+
+## Buying an action is different from buying knowledge
+
+[Studies 261–270](consolidations/027.md) distinguish fair probe allocation from contact in time, instantaneous urgency from early action, and physical rate ordering from a numerical reading. On one recurrent two-contact fixture, a bounded spare displaces deadline information with earlier simultaneously usable capacity. This is paid back by genuine idle primary supply after correct service, not by an implicit always-filled reserve.

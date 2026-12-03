@@ -54,6 +54,8 @@ The project draws inspiration from non-equilibrium dynamics, improvisational jaz
 
 A [conserved occupancy tag](research/autonomous/integration/physical-occupancy-tag/) can both change the medium's physical starting state and guide one later pulse, without copying a logical bit or adding remote wiring. This is one-shot and fixture-specific; the stored unit, mounting and reset still count.
 
+A [conserved service spare](research/autonomous/integration/collision-reserve/) can instead pay for both early contacts without reading deadline order. The real idle tail repays the unit on repeated matched blocks, but return delay, absent startup credit or missing receipt exclusion breaks the guarantee.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.
