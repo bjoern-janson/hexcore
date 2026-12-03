@@ -89,3 +89,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 521, replace collective release
 
 [Consolidation 052](consolidations/052.md) separates truth, continued physical use, and authentic durable retirement. [Integration 039](integration/recurrent-held-traffic/) closes three-ring service under arbitrary finite port delays without separately fitted restraint modes. [521 prospective protocol](frontier/521-protocol.md) asks whether authentic local contacts can replace the remaining shared release and permit real overlap.
+
+## Current: 531, preserve paid alternatives without source copies
+
+[Consolidation 053](consolidations/053.md) distinguishes task-relative context, recontact and literal physical rearm. [Integration 040](integration/native-parity-real-recontact/) forms real native parity and composes it with whichever authentic contact survives. [531 prospective protocol](frontier/531-protocol.md) asks if the original protected source copies can be removed without losing this contingent option.
