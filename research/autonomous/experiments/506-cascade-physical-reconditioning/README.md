@@ -1,0 +1,7 @@
+# 506. Native warmup can restore the disturbed material, but not at one common time
+
+In the four value-insensitive locally triggered traffic cascades, moving one real idle background unit spoiled operation at the previously chosen phase. Now insert the same actual neutral pair of inputs and let the substrate run. Every one of the 12 tested same-stock perturbations genuinely revisits a reusable physical phase within 24 ticks. At that time the exact old background is back, each input socket holds one extractable unit, and all eight new triples pass the frozen subsequent cascade with a common real reset.
+
+But no single fixed warmup delay works over the entire indistinguishable perturbation family at any of the four designs. This is not a failure of eventual reach: it is a failure of one phase choice across worlds. An oracle that chooses the genuinely restored time individually succeeds, or ordinary explicit repositioning can restore the reference with one paid physical swap if the disturbance is known. Exact old background restoration and functional-only recovery are measured separately; neither supplied a common wait here.
+
+The tested native process gives real recoverability without a general detector of when recovery occurred. One must still find an affordable physically grounded trigger, or pay for known correction. The warmup has actual input material and clock, not a free reset or proof of arbitrary disturbance tolerance.

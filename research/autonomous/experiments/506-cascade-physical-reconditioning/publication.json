@@ -1,0 +1,11 @@
+{
+  "ident": 506,
+  "slug": "cascade-physical-reconditioning",
+  "verdict": "Actual native warmup restores all sampled same-stock perturbations individually, but no common scheduled delay recovers all indistinguishable phases.",
+  "bundle_sha256": "97c5411eb9e5fe8d814ee2f0ba3672a8dafce86c64fdb7e2c41c0a583a89fbb3",
+  "bytes": 8751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
