@@ -351,6 +351,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 345 · multihole-empty-contact | [Frozen assay and full archive](experiments/345-multihole-empty-contact/) | A selected physical contact that truly reports emptiness breaks multi-hole fair mutual wait; a blind timer does not. | 345 |
 | 346 · carried-turn-face | [Frozen assay and full archive](experiments/346-carried-turn-face/) | One carried incoming port and static turn geometry replace distributed mutable rotors on trees; a connected loop can hide useful supply on a different face. | 346 |
 | 347 · actual-lap-turn-switch | [Frozen assay and full archive](experiments/347-actual-lap-turn-switch/) | One truthful anchored lap can change physical handedness, but it exposes only two anchored faces and misses connected ladder supply. | 347 |
+| 348 · carried-random-turn-support | [Frozen assay and full archive](experiments/348-carried-random-turn-support/) | A genuine latched random left/right turn removes stationary rotors while preserving all vertex reach on fixed connected port geometry; deterministic alternation can miss a donor. | 348 |
 
 ## Consolidation rule
 

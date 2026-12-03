@@ -1,0 +1,11 @@
+{
+  "ident": 348,
+  "slug": "carried-random-turn-support",
+  "verdict": "A genuine latched random left/right turn removes stationary rotors while preserving all vertex reach on fixed connected port geometry; deterministic alternation can miss a donor.",
+  "bundle_sha256": "45fffbbabb3dde54783c754a3fe765083c5534699410143b7946e4f7eacb5e72",
+  "bytes": 23372,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
