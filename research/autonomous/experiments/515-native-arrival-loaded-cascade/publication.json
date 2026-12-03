@@ -1,0 +1,11 @@
+{
+  "ident": 515,
+  "slug": "native-arrival-loaded-cascade",
+  "verdict": "No downstream parking is needed in one genuine design; a common four-edge mask preserves all cases, while late C fails both high-stock designs.",
+  "bundle_sha256": "55967615e6b79aea287fb9cc16c7b26559f5647f15ca7cde242ca88fe68dcba5",
+  "bytes": 18769,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

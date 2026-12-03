@@ -1,0 +1,2 @@
+# 515. Downstream computation without full parking
+The downstream traffic ring does not have to be frozen while upstream computes. With early, physical input installation, one common mask of four parked edges is sufficient across all four designs, and the tested minimum for one design is no parked edges. Delaying installation of C instead preserves all trajectories for both low-idle-stock designs, but no fixed mask rescues either high-idle-stock design in that mode.

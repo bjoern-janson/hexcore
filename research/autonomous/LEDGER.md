@@ -518,6 +518,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 512 · native-cascade-recurrence | [Frozen assay and full archive](experiments/512-native-cascade-recurrence/) | The real terminal states close through arbitrary finite sequences of same-stock local perturbations; one tick of reset-service latency defeats every transition. | 512 |
 | 513 · native-reset-hold | [Frozen assay and full archive](experiments/513-native-reset-hold/) | Existing three-edge brakes retain actual reset affordance indefinitely in all four designs, with fewer held edges than exact state retention; instantaneous event capture remains supplied. | 513 |
 | 514 · native-serial-rearm | [Frozen assay and full archive](experiments/514-native-serial-rearm/) | Serial rearming separates preserved socket capacity from preserved installed value; static locks or installation-coupled clamps close all finite wait histories. | 514 |
+| 515 · native-arrival-loaded-cascade | [Frozen assay and full archive](experiments/515-native-arrival-loaded-cascade/) | No downstream parking is needed in one genuine design; a common four-edge mask preserves all cases, while late C fails both high-stock designs. | 515 |
 
 ## Consolidation rule
 
