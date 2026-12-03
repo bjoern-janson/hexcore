@@ -1,0 +1,11 @@
+{
+  "ident": 221,
+  "slug": "integer-order-property-transfer",
+  "verdict": "The proven reusable history pair aliases opposite labels elsewhere in the frozen equal-dose relation; neither locked valve nor exact observer transfers.",
+  "bundle_sha256": "4caed826b3bb595c87f6ab884841324c09f7ee0d1a55b908a9f382c274f71f70",
+  "bytes": 195754,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
