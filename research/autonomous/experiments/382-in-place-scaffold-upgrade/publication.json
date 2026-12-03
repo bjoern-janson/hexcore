@@ -1,0 +1,11 @@
+{
+  "ident": 382,
+  "slug": "in-place-scaffold-upgrade",
+  "verdict": "A physical support edge can retain its atom while acquiring a second role via paid hardening; placement first saves a trip under one ordering but never defeats all strongest controls for robust choice.",
+  "bundle_sha256": "a697b6be58d038ee6ee0e96abe3a4abd04a5b0b9ae5792a2e52f0faec356d25a",
+  "bytes": 67600,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
