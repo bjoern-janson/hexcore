@@ -78,3 +78,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## The value of preparation is an affordance, not necessarily a forecast
 
 [Studies 291–300](consolidations/030.md) contrast passive use reinforcement, causal sensing, real future commitments and durable common work. The bounded recurring fixture covers either hidden label by preparing what they physically share and proving its lifecycle. Incomparable late option frontiers are not a prediction of which label happens next. Behavioral novelty that lacks shared compatible physics remains unresolved.
+
+## Old evidence need not all be cleared before new safe work
+
+[Studies 301–310](consolidations/031.md) identify when separate trace, scanning and shutter machinery can be replaced by real movement and geometry. If stale state is physically inaccessible, unused old marks need not be erased before each legitimate new action. Keeping both alternatives available can nevertheless force additional scope, atomicity or an actual common boundary.

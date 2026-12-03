@@ -1,0 +1,7 @@
+# Integration 018 · shared directional quarantine preserves future options during old clearance
+
+[Study 310](../../experiments/310-directional-shared-quarantine/) actively combines old material return, guarded reuse, and two independent productive future branches in one finite material staging model. When the old-bound ports genuinely converge at a common physical throat, a single installed directional guard blocks both new paths into stale territory while allowing actual old transport in the other direction. Both new tasks and all old packets can finish under every tested effective finite interleaving, provided the old spent store has the needed actual capacity. At the shared root, one physical slot must accommodate both directions over time; nothing is counted as concurrent free capacity.
+
+This is not just masking old state in a score. A shared bidirectional shutter preserves new accessibility but physically prevents old clearance. An independent leak restores forbidden reachability, and erasing physical ingress role permits wrong credit. Under repeated new demand, a valid local old packet can remain queued even while a real rival performs new work; fixed cyclic admission removes that explicit starvation cycle.
+
+The merger, directed guard, retained identity/role, spent storage and local movement rules are supplied. The positive result replaces independent guard structure with compatible geometry; it does not infer a future goal or spontaneously produce the geometry. [Consolidation 031](../../consolidations/031.md).

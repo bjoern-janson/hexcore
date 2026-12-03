@@ -44,7 +44,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–030 cover the first 300; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–031 cover the first 310; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
@@ -79,3 +79,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 029](consolidations/029.md) and [the shared returned-material courier](integration/shared-material-courier/) distinguish physically preserved work, material reuse, local remount and scheduling.
 
 [Consolidation 030](consolidations/030.md) and [recurring common preparation](integration/recurring-common-affordance/) show option preservation without forecasting under explicit material compatibility and lifecycle costs.
+
+[Consolidation 031](consolidations/031.md) and [the shared directional old-work boundary](integration/directional-shared-quarantine/) track provenance, real containment, and old/new physical coexistence.

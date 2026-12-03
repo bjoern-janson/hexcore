@@ -65,3 +65,5 @@ Verified entries will be appended with their backfilled evidence.
 - **281–290.** Symmetric collision refusal, stale reservations, unknown reversible return, timeout without clearance, erased work or blocked retreat, early/crossing-less remount and anonymous shared return all defeat their respective scopes. True material concurrency at a free neutral dock can still starve live service. [Consolidation 029](consolidations/029.md).
 
 - **291–300.** Unrewarded use can entrench decoys; eliminating immediate reversal can lose urgent corrective work. Correct historical reports and exact past progress cannot establish current authorization after physical or semantic change. Generic stock requiring late handling does not substitute for an actually ready common operation. [Consolidation 030](consolidations/030.md).
+
+- **301–310.** Honest return does not prove outbound necessity, read-cleared bits can borrow truth from the wrong visit, and a tree-local undo is not a general graph cleanup. Finite labels wrap, shortest return can miss a live branch, and individually viable closures can have no safe local switch. [Consolidation 031](consolidations/031.md).

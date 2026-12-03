@@ -67,3 +67,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **281–290.** Actual entry acquires local role; actual clearance can preserve future return; durable physical work survives bounded retries; real packet reuse and independent remount compose recurring roles. One courier suffices with correctly routed cyclic acquisition in the matched product. [Consolidation 029](consolidations/029.md).
 
 - **291–300.** A directed physical path holds fair order, a genuinely reclaimable slot can support interim work, and shared preparation can preserve multiple affordable futures without predicting which occurs. To recur, the ready state must really return and remount in time. [Consolidation 030](consolidations/030.md).
+
+- **301–310.** True tree return can clear its distributed trace; a physically scoped isolation lets unaffected work proceed. A genuine merged one-way old outlet protects both new options while actually draining previous stock. [Consolidation 031](consolidations/031.md).

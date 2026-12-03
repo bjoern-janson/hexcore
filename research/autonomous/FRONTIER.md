@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–300 are published and verified. Start after the newest completed ledger entry; study 301 is the first planned step after this checkpoint.
-2. The first 300 studies are consolidated. Consolidate at 310 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–310 are published and verified. Start after the newest completed ledger entry; study 311 is the first planned step after this checkpoint.
+2. The first 310 studies are consolidated. Consolidate at 320 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 300](experiments/300-recurring-common-affordance/) preserves both future branches with a physically common fixture when actual return, remount and one later branch act fit the combined time budget. Mechanically recoding an uncommitted object or trusting the previous label needs more decision-time access. [Consolidation 030](consolidations/030.md) records the costs and held-out failures.
+[Study 310](experiments/310-directional-shared-quarantine/) co-enables two fresh options and genuine old material clearance through a supplied common directed boundary. Closure without direction blocks clearance; shared root provenance and fair acquisition still matter. [Consolidation 031](consolidations/031.md) records the verified scope and costs.
 
-## Study 301: can actual productive return recruit a common useful route?
+## Study 311: can reciprocal physical pressure replace the supplied directional gate?
 
-[Frozen prospective protocol](frontier/301-protocol.md). Test durable local trail marks from real returned flow without preserving a global outbound path, and compare with independent recorded success credit. Attack loop/trap, changed purpose and supplied return geometry. A matching conventional local comparator is sufficient to retire any stronger emergence claim. Do not let documentation alone substitute for this exploratory branch.
+[Frozen prospective protocol](frontier/311-protocol.md). Test the final old atom, mixed ambient pressure, and true local output capture. Be explicit whether sign-safety comes from a nonreciprocal primitive, atomic true output, or physical separation of otherwise indistinguishable states.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/030.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/031.md).
