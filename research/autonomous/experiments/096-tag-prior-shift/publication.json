@@ -1,0 +1,11 @@
+{
+  "ident": 96,
+  "slug": "tag-prior-shift",
+  "verdict": "Prior and future regime affect value even when physical retained evidence is fixed.",
+  "bundle_sha256": "08706c0d167a30c5e845c3f0565fc1c869b930cb70f935983be5533cc8642103",
+  "bytes": 664842,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
