@@ -1,0 +1,11 @@
+{
+  "ident": 441,
+  "slug": "tension-formed-exchange",
+  "verdict": "Two real bonds do not make a motion transformer; appropriately timed opposing loading can set declared compliance, but stronger fixed prewiring dominates this domain.",
+  "bundle_sha256": "d9ce700d036076e0099f15814af6b851603de9e90c3695948a0ffaa1d25201b0",
+  "bytes": 78452,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

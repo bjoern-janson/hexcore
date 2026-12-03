@@ -1,0 +1,3 @@
+# Can old work form the mechanical coupling rather than just its two attachments?
+
+Freeze before implementation. 440 inherited an authentic motion transformer: incoming B work displaces an occupied B body into A. Old flows building two separate paths (416–420) do not establish that cross-port motion is physically coupled. Here the two early old carriers can attach real endpoint bonds to one deformable link, but transfer of motion requires a compatible opposing tension at actual setting. Compare permanent bonds alone, authentic concurrent tension, and a physical temporary pin which retains one earlier load. Do not count two attachment marks as a learned operator. Test actual later two-body displacement, separate old deliveries and contested timing.
