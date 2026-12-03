@@ -1,0 +1,11 @@
+{
+  "ident": 477,
+  "slug": "useful-counterload",
+  "verdict": "A genuinely matched old output can construct useful new counterload, replacing a separate vent, but exact ordinary timing and physical persistence remain necessary.",
+  "bundle_sha256": "5d0ac018c84eb8e28b5f0d264daa67fdf67122578516aa3e9e84cbb82877f5b4",
+  "bytes": 20546,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -480,6 +480,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 474 · shared-drive-return | [Frozen assay and full archive](experiments/474-shared-drive-return/) | Real co-location does not raise unit peak; physical coupled actuation alone can remove one act under its declared interface. | 474 |
 | 475 · load-scoped-coupling | [Frozen assay and full archive](experiments/475-load-scoped-coupling/) | Live strain guard can gate its own coupled action without a separate probe; old information and real high load defeat it. | 475 |
 | 476 · local-load-relief | [Frozen assay and full archive](experiments/476-local-load-relief/) | A true relief action can construct a safe useful window, but real refill or premature waste defeats broad local relief. | 476 |
+| 477 · useful-counterload | [Frozen assay and full archive](experiments/477-useful-counterload/) | A genuinely matched old output can construct useful new counterload, replacing a separate vent, but exact ordinary timing and physical persistence remain necessary. | 477 |
 
 ## Consolidation rule
 
