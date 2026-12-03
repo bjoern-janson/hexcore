@@ -1,0 +1,11 @@
+{
+  "ident": 410,
+  "slug": "unclocked-gated-growth-integration",
+  "verdict": "On an actual use-built body a cheap local co-presence marker preserves some joint new and old function only under an enforced release envelope; relaxed early motion defeats older certificates.",
+  "bundle_sha256": "a7437e3704da2ad862a84af9709d990d50d8e1a68c29eabbd6f8e3ec8a3d675d",
+  "bytes": 92769,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

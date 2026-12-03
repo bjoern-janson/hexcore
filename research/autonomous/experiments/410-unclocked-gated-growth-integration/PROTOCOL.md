@@ -1,0 +1,3 @@
+# Can a simple passive timing marker preserve old meaning while material growth adds new service?
+
+Freeze December 3 UTC. Integrate actual use-built paths, whole physically constrained later work, and selective unlabeled receipt proof. Compare no provenance readout, unconditional two-pocket acceptance, real simultaneous-contact or signed short expiry, exact timestamp support, and genuine origin tags. Challenge the hoped-for integration against an actual newly usable route, a physically allowed extra wait, shifted input phase and novel motion that changes contention. State exactly what old guarantee survives and where reducing the measurement mechanism is actually possible.
