@@ -1,0 +1,11 @@
+{
+  "ident": 52,
+  "slug": "abelian-context",
+  "verdict": "Driven context yields distinct truth tables in some paths; a standard modular counter exactly explains the recurrence.",
+  "bundle_sha256": "b754e6e73e0b687e7ae216c05d9d823e4695ae1628cac6bd7349592cc39bc70c",
+  "bytes": 7444,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
