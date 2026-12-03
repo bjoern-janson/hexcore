@@ -324,6 +324,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 318 · escrow-receipt-order | [Frozen assay and full archive](experiments/318-escrow-receipt-order/) | Physical order binds role only while the matching scope is unchanged; timeouts without true cancellation leave later wrong receipt alias. | 318 |
 | 319 · physical-escrow-drain | [Frozen assay and full archive](experiments/319-physical-escrow-drain/) | A real drain phase protects local berth reuse without explicit request IDs; permanent absence ties up bounded physical capacity. | 319 |
 | 320 · recurring-scoped-escrow | [Frozen assay and full archive](experiments/320-recurring-scoped-escrow/) | An actual separately draining berth can be pinned without blocking unrelated true role service; loss tolerance ends when all independent routes are pinned. | 320 |
+| 321 · shared-prework-while-waiting | [Frozen assay and full archive](experiments/321-shared-prework-while-waiting/) | Verified common work can overlap the real waiting window, while incompatible speculative work creates physically charged undo. | 321 |
 
 ## Consolidation rule
 

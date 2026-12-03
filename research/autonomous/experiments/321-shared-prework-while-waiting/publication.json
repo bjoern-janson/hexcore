@@ -1,0 +1,11 @@
+{
+  "ident": 321,
+  "slug": "shared-prework-while-waiting",
+  "verdict": "Verified common work can overlap the real waiting window, while incompatible speculative work creates physically charged undo.",
+  "bundle_sha256": "16fe7c1bdeebb04baa8b4a3334e0ebc414c2345b4220e0105e40eeb065759673",
+  "bytes": 182601,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
