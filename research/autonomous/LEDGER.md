@@ -202,6 +202,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 196 · integer-delayed-commitment | [Frozen assay and full archive](experiments/196-integer-delayed-commitment/) | Physically connecting the receiver during preparation can irreversibly commit the wrong outcome; no tested constant capture law rescues the hidden reloading cases. | 196 |
 | 197 · integer-passive-escrow | [Frozen assay and full archive](experiments/197-integer-passive-escrow/) | A finite real escrow and observed feedback can replace explicit late attachment in scoped cases; no matched blind escrow recovers them. | 197 |
 | 198 · integer-escrow-one-bit | [Frozen assay and full archive](experiments/198-integer-escrow-one-bit/) | A fixed local occupancy threshold matches exact buffer/sink feedback in every feasible tested case; sink-only feedback provides no gain over blind control. | 198 |
+| 199 · integer-stationary-escrow | [Frozen assay and full archive](experiments/199-integer-stationary-escrow/) | The escrow bit rarely replaces a pulse clock; a cutoff or kickoff restores some cases but none of the locked two-context transfers. | 199 |
 
 ## Consolidation rule
 

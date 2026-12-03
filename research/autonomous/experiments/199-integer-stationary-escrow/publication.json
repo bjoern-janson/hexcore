@@ -1,0 +1,11 @@
+{
+  "ident": 199,
+  "slug": "integer-stationary-escrow",
+  "verdict": "The escrow bit rarely replaces a pulse clock; a cutoff or kickoff restores some cases but none of the locked two-context transfers.",
+  "bundle_sha256": "746537b96632c0f08bf4d06d7afb2e04f124348b432f2b115b9dab692880b1b5",
+  "bytes": 28162,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
