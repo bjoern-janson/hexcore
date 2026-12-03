@@ -64,6 +64,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 058 · hole-two-functions | [Frozen assay and full archive](experiments/058-hole-two-functions/) | Fixed local window supports two reusable nonlinear maps; exact cyclic-counter comparator explains both. | 58 |
 | 059 · context-feedback | [Frozen assay and full archive](experiments/059-context-feedback/) | Error-return pulses choose an existing context; delay and novelty defeat broader adaptability. | 59 |
 | 060 · parity-topology | [Frozen assay and full archive](experiments/060-parity-topology/) | Cross-weight edits destroy the old parity invariant; topology changes what persistent information survives. | 60 |
+| 061 · context-interface | [Frozen assay and full archive](experiments/061-context-interface/) | New conserved charges do not become usable under the old compatible query and write ports. | 61 |
 
 ## Consolidation rule
 
