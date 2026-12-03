@@ -1,0 +1,11 @@
+{
+  "ident": 379,
+  "slug": "branch-action-sufficiency",
+  "verdict": "Action sufficiency has an exact crossing boundary on independent effective branch yields; interleaved two-level supports already force a second read if it can arrive in time.",
+  "bundle_sha256": "0fb098d85af467655a5ba1a11449ff91cc69150c3b8955baf27b1e41d64c3ade",
+  "bytes": 155016,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
