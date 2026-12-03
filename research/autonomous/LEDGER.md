@@ -384,6 +384,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 378 · conservation-vs-mirror | [Frozen assay and full archive](experiments/378-conservation-vs-mirror/) | One true read can fix a correct branch decision without identifying the other branch or requiring physical coupling when capacities share equal-cost binary endpoints. | 378 |
 | 379 · branch-action-sufficiency | [Frozen assay and full archive](experiments/379-branch-action-sufficiency/) | Action sufficiency has an exact crossing boundary on independent effective branch yields; interleaved two-level supports already force a second read if it can arrive in time. | 379 |
 | 380 · build-as-scout | [Frozen assay and full archive](experiments/380-build-as-scout/) | One growing body can physically reuse the successful scout path, but the wrong branch locks actual stock or consumes reversal time; the integrated policy never beats both blind and scout comparators on per-cell worst loss. | 380 |
+| 381 · produced-walkability | [Frozen assay and full archive](experiments/381-produced-walkability/) | When only physically produced support is walkable, unassisted scouting reads nothing; conducting material buys real evidence but dedicated temporary structure must pay inventory and conversion to compete. | 381 |
 
 ## Consolidation rule
 

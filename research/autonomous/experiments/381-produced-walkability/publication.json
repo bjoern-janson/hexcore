@@ -1,0 +1,11 @@
+{
+  "ident": 381,
+  "slug": "produced-walkability",
+  "verdict": "When only physically produced support is walkable, unassisted scouting reads nothing; conducting material buys real evidence but dedicated temporary structure must pay inventory and conversion to compete.",
+  "bundle_sha256": "910b85b1988195559a4a6d5fcfa1541fd3d36756591c223a37865c93670e5a8e",
+  "bytes": 83625,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
