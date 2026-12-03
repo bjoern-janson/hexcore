@@ -1,0 +1,11 @@
+{
+  "ident": 358,
+  "slug": "aperture-held-probe",
+  "verdict": "A true probe-held aperture prevents actual deferred link births where positive link pins cannot; shared guard reuse needs real joint geometry and fails under hard breach.",
+  "bundle_sha256": "aa3edd5bc2029215f2b24884ac7669d222829b2c9a255308e345ce588214f453",
+  "bytes": 31389,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
