@@ -1,0 +1,6 @@
+# Protect the support, not all updates
+The exact occupied-code guard admits 66.67% of proposals versus 33.33% for an all-stop barrier, with zero decoding errors in both exhaustive fixed-latency workloads. A conventional footprint guard exactly matches. The naive per-code bit improves apparent acceptance to 72% but makes 5,000 wrong outputs per family after duplicate occupancy. Two tagged versions accept all changes here because the fixed short lifetime allows reuse in time. Hot conflict still starves the footprint guard after its initially clear tick. Counting k versus l live occupants cannot be compressed to one busy bit by erasing the bit after any release; direct level visibility or restricted issues is different and must be charged. Exactly-once truthful completion is part of the proof. Primary results are synthetic event counts, not implementation progress guarantees.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `7f0b30cdfa7120d9103e0d1b515a0b2dc0cc66ebe9d74ca3786dd2f2109d7053`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.
