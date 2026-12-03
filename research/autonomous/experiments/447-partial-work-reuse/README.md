@@ -1,0 +1,7 @@
+# 447. Partial motion is reusable only along a real shared guide
+
+If the current insertion is depth p and the new face requires depth g, genuine overlap at depth c allows retaining min(p,g,c). Withdraw the rest, pay the real lateral move, then complete the remaining stroke. Compared with resetting to zero, each retained depth unit saves one withdrawal and one new insertion. An ordinary shortest-path search over actual seat and depth states matches this finite calculation. Nominal overlap cannot support a physically inserted body; guessing can cross the wrong boundary.
+
+In the 6,400 matched adjacent-role cells, the fully paid reset is feasible in 1,210 and the exact real incremental scheduler in 1,606. The latter strictly adds 396 cases. A nominal reuse rule finishes safely in 1,282 but launches 840 unsupported crossings within its claimed budget. The 3,200 no-request cells require no speculative binding. In the 25,000 ring cases, a real three-hop route sometimes preserves more depth than the one-hop route even after charging more lateral movement: 1,576 cases prefer the longer route, 22,400 the direct route, and 1,024 tie.
+
+This is true preservation of paid physical work under a contact constraint, not free progress from a diagnostic reading. A local rule with certified real overlap can match ordinary incremental physics; no superior estimator or pattern selection is demonstrated. The reduction transfers cost into sustained depth custody, genuine shared guide clearance, and the travel needed to keep it.

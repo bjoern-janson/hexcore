@@ -1,0 +1,3 @@
+# When can partial physical displacement become reusable work rather than a paid reset?
+
+Freeze before implementation. 446 exposed the true reset cost for measured partial strokes. Allow the same real partially displaced workpiece to move to one adjacent latch without returning through the whole original stroke, only where an actual shared neutral guide preserves its physical depth. Test whether this removes genuine repeated motion or transfers the cost into lateral clearance, in-transit storage and wrong-latch exposure. Compare ordinary fully paid reset, correctly matched incremental reuse, conservative local continuation, and a naive optimistic rebind. No future latch label or imaginary progress.

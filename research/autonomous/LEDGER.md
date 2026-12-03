@@ -450,6 +450,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 444 · recoil-formed-orientation | [Frozen assay and full archive](experiments/444-recoil-formed-orientation/) | Authentic orientational recoil can set a useful one-bit rotor without an estimator, but aliased relief contact or an ordinary second try erase general claims. | 444 |
 | 445 · multiface-recoil | [Frozen assay and full archive](experiments/445-multiface-recoil/) | Anonymous recoil equals conventional cycle search in higher arity; directional advantage moves into true physical slope observation and does not fix independent blockage. | 445 |
 | 446 · partial-work-orientation | [Frozen assay and full archive](experiments/446-partial-work-orientation/) | Actual partial work can guide ordinary local climbing under convex contact geometry but reset cost and real decoy motion defeat unqualified benefit. | 446 |
+| 447 · partial-work-reuse | [Frozen assay and full archive](experiments/447-partial-work-reuse/) | Actual compatible guide depth preserves incremental paid motion; false overlap causes unsafe transfer and a longer real route sometimes conserves more work. | 447 |
 
 ## Consolidation rule
 

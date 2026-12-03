@@ -1,0 +1,11 @@
+{
+  "ident": 447,
+  "slug": "partial-work-reuse",
+  "verdict": "Actual compatible guide depth preserves incremental paid motion; false overlap causes unsafe transfer and a longer real route sometimes conserves more work.",
+  "bundle_sha256": "3da0048a6ef5a508f9a0b621b192f25c17ffc2251a719aa7959d8158b11fc97b",
+  "bytes": 20463,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
