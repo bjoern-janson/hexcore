@@ -1,0 +1,11 @@
+{
+  "ident": 289,
+  "slug": "shared-roundtrip-coupler",
+  "verdict": "One exclusive round-trip material slot closes both balanced local remounts with n minus one reservoir cells and explicit direct return.",
+  "bundle_sha256": "0b0e65baabef3f55623f645ab4bf9a48a69806f61666a18e64a014a6777e87d0",
+  "bytes": 27954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
