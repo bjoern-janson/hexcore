@@ -1,0 +1,10 @@
+# A first-contact occupancy bit repairs the hardest tested obstruction
+Of 139 minimal physical correction conflicts of arity at least three, an extra pulse slot at the same six-unit budget repairs 104; adding one charge to the enlarged slot budget repairs 110. Extra charge alone cannot help: each of the original three pulses already admits at most two units. Results count each observation-mode/fixture/world-set combination, not independent samples.
+
+A switched result occurs in all six distinct five-world cores (12 combinations of core and original observation mode). Neither four pulses at the original six units nor four pulses and seven units repairs any. A single initial bit, "is the buffer nonempty?", repairs all six with the original three pulse slots, at most four charged units, and one sensor read. The similarly sized threshold-two bit misses the distinction. This removes neither observation nor action selection: the observed occupancy selects a physical pulse recipe. The repair is a fixture-level finding, not a sensor discovery rule. An adaptive local read repairs 44 of 139 combinations; an early read repairs 37. The chosen upstream read (any writer fuel) is constant or unhelpful in all of them. The full-current-state oracle repairs 139 of 139, showing these specific obstructions are not singleton physical unreachability.
+
+We retain all replayable policy trees and the actual joint pulse, charge and read bounds directly from expanding every physical settling branch. The printed dataset is the set of frozen physical subset witnesses, not a random sample. Run `bash run.sh` and compare against `MANIFEST.sha256`. Standard-library Python only.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `20d10c0f03c9614b9370a9ee553b53eea29b52b184822b9fe0a7fe5c8abcfa19`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

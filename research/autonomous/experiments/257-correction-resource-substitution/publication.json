@@ -1,0 +1,11 @@
+{
+  "ident": 257,
+  "slug": "correction-resource-substitution",
+  "verdict": "One initial nonempty-buffer bit repairs all six distinct five-world cores; one extra charged pulse cannot.",
+  "bundle_sha256": "20d10c0f03c9614b9370a9ee553b53eea29b52b184822b9fe0a7fe5c8abcfa19",
+  "bytes": 31035,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
