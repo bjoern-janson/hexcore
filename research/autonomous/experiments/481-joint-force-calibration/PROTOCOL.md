@@ -1,0 +1,3 @@
+# Can true successful loads calibrate minimal work without retaining their joint history?
+
+Freeze before implementation. Study 480 used genuine productive interlocks. Suppose actual successful old transfers provide evidence about force floors while real residual/role scope remains interlocked. Compare holding independent weakest passing magnitudes, one true whole successful sample, and the nondominated frontier of real joint samples. Distinguish independently monotone per-port work floors from a genuinely coupled load requirement. Cheap summary must not splice together two useful old states into a physically untested weak combination.

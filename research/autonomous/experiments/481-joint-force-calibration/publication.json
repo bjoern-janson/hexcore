@@ -1,0 +1,11 @@
+{
+  "ident": 481,
+  "slug": "joint-force-calibration",
+  "verdict": "Separate passing minima can splice an unsafe joint load; genuine Pareto witnesses compress safely only under a verified unchanged monotone work law.",
+  "bundle_sha256": "24d9664d0787340e2577b22882c163e427b40ca959bb8c499610aa04968ddacd",
+  "bytes": 41202,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
