@@ -1,0 +1,11 @@
+{
+  "ident": 291,
+  "slug": "physical-fair-tour",
+  "verdict": "A real directed empty path carries fair priority without a separate register, while skipping unready contacts defeats strong effective-path recurrence.",
+  "bundle_sha256": "019a03dbdb1c0125b25c59f56b4ae4fce8d0c87af957ceedcf9ae455083a1936",
+  "bytes": 37482,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
