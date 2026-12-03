@@ -331,6 +331,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 325 · sterile-contact-escape | [Frozen assay and full archive](experiments/325-sterile-contact-escape/) | Authentic destination contact cannot cross an inhibitory intermediate leg without a paid escape; no mark or override crosses a true cut. | 325 |
 | 326 · capacity-trapped-relaxation | [Frozen assay and full archive](experiments/326-capacity-trapped-relaxation/) | An anchored saturated maximum blocks passive strict departure, but real mark consumption after each crossing can exceed static gradient headroom. | 326 |
 | 327 · consumable-branch-options | [Frozen assay and full archive](experiments/327-consumable-branch-options/) | A first-choice gradient can exhaust shared substance; exact contingent viability depends on affordable role-scoped replenishment after real returns. | 327 |
+| 328 · recaptured-gate-stock | [Frozen assay and full archive](experiments/328-recaptured-gate-stock/) | True return can recycle actual spent gate stock; no extra reserve is needed when carrier, placement windows, and return scope all suffice. | 328 |
 
 ## Consolidation rule
 

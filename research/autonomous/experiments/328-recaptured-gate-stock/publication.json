@@ -1,0 +1,11 @@
+{
+  "ident": 328,
+  "slug": "recaptured-gate-stock",
+  "verdict": "True return can recycle actual spent gate stock; no extra reserve is needed when carrier, placement windows, and return scope all suffice.",
+  "bundle_sha256": "234d91bd925c11248e42291bb08e789cd2879b51d849b2188ae5054e0c7e2ec5",
+  "bytes": 454808,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
