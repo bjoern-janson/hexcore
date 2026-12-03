@@ -219,6 +219,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 213 · integer-live-net-receipt | [Frozen assay and full archive](experiments/213-integer-live-net-receipt/) | Removing the side receiver reveals 24 jointly correct cases of useful net distal delivery, all explained by side geometry and preexisting material. | 213 |
 | 214 · integer-repeat-service | [Frozen assay and full archive](experiments/214-integer-repeat-service/) | All tested live and retired valves give first paid receipt, but none guarantees a second after just swapping the full sink and supplying fresh fuel. | 214 |
 | 215 · integer-second-service-reach | [Frozen assay and full archive](experiments/215-integer-second-service-reach/) | A second receipt remains physically reachable in the retired and 12 live variants, while the other 16 live variants alias exactly after first service. | 215 |
+| 216 · integer-reusable-local-valve | [Frozen assay and full archive](experiments/216-integer-reusable-local-valve/) | A fixed inlet rule with one escrow threshold serves three actual requests of arbitrary tested doses without updating the record; no adjacent transfer. | 216 |
 
 ## Consolidation rule
 

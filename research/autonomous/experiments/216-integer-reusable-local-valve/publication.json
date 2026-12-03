@@ -1,0 +1,11 @@
+{
+  "ident": 216,
+  "slug": "integer-reusable-local-valve",
+  "verdict": "A fixed inlet rule with one escrow threshold serves three actual requests of arbitrary tested doses without updating the record; no adjacent transfer.",
+  "bundle_sha256": "8702b0e377c11c91de9dfc93ac83369b3d992d1b91d26ea3155065bce07581e4",
+  "bytes": 66509,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
