@@ -1,0 +1,11 @@
+{
+  "ident": 403,
+  "slug": "reusable-physical-custody",
+  "verdict": "True discharged captive channels reuse safely; time-expired ownership can admit stale work, while real loss or old-first shared service can stall useful continuation.",
+  "bundle_sha256": "c4df37276c36b5eebb36e9bfcc819c7fa184a10b25c2d54fc3fa67747a1661c9",
+  "bytes": 11081,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
