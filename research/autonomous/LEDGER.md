@@ -198,6 +198,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 192 · integer-live-shared-support | [Frozen assay and full archive](experiments/192-integer-live-shared-support/) | Live nearer shared pressure degrades independent write/read operation; actual distal loading can coexist in the tested fixture. | 192 |
 | 193 · integer-common-suffix-service | [Frozen assay and full archive](experiments/193-integer-common-suffix-service/) | Same-dose histories with identical recent real pulses can demand different material receipt, but additional common loads can reverse or erase the signal. | 193 |
 | 194 · integer-context-action | [Frozen assay and full archive](experiments/194-integer-context-action/) | Current mass can restore interpretation without affording a common correct act, and exact state can still leave a true demand physically inaccessible. | 194 |
+| 195 · integer-contingent-correction | [Frozen assay and full archive](experiments/195-integer-contingent-correction/) | A blind unloaded preparation restores a common physical final act, including one case with no originally feasible terminal action even under exact observation. | 195 |
 
 ## Consolidation rule
 

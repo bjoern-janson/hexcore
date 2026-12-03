@@ -1,0 +1,11 @@
+{
+  "ident": 195,
+  "slug": "integer-contingent-correction",
+  "verdict": "A blind unloaded preparation restores a common physical final act, including one case with no originally feasible terminal action even under exact observation.",
+  "bundle_sha256": "6d5ee84ad5641bfaee5efb9097434e83fea1996718ff2823cc2a89bcf5febf44",
+  "bytes": 18310,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
