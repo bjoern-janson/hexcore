@@ -1,0 +1,11 @@
+{
+  "ident": 237,
+  "slug": "backpressured-physical-fuel",
+  "verdict": "Retaining divisible backlog cuts reservoir capacity six to two for service, but transport remains pending; capacity six safely handles arbitrary lossy bursts.",
+  "bundle_sha256": "cd6c5cf581e398ba35a4ec4d510803a1315151c43f35d7dfdd593f3e8927da6f",
+  "bytes": 28946,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
