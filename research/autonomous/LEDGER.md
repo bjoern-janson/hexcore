@@ -322,6 +322,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 316 · shape-recruitment-bootstrap | [Frozen assay and full archive](experiments/316-shape-recruitment-bootstrap/) | Passive shape formation needs an actually valid bootstrap and needed invalidation; first-touch or blind updating fails even on stable contacts. | 316 |
 | 317 · neutral-role-escrow | [Frozen assay and full archive](experiments/317-neutral-role-escrow/) | Neutral custody safely defers unknown role at a storage cost; ready-slot choice avoids most independent work blocked behind a lost head. | 317 |
 | 318 · escrow-receipt-order | [Frozen assay and full archive](experiments/318-escrow-receipt-order/) | Physical order binds role only while the matching scope is unchanged; timeouts without true cancellation leave later wrong receipt alias. | 318 |
+| 319 · physical-escrow-drain | [Frozen assay and full archive](experiments/319-physical-escrow-drain/) | A real drain phase protects local berth reuse without explicit request IDs; permanent absence ties up bounded physical capacity. | 319 |
 
 ## Consolidation rule
 

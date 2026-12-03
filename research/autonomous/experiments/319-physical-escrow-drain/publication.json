@@ -1,0 +1,11 @@
+{
+  "ident": 319,
+  "slug": "physical-escrow-drain",
+  "verdict": "A real drain phase protects local berth reuse without explicit request IDs; permanent absence ties up bounded physical capacity.",
+  "bundle_sha256": "feec4e6117b87335133e25623c20d3cfb2cfddcc7031ed8042f2ec8eab2f58de",
+  "bytes": 37198,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
