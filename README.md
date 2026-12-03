@@ -16,6 +16,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded integration: certify an original report before delivering charge](research/autonomous/integration/probe-certified-delivery/). A temporary physical challenge replaces full-state measurement, with explicit timing, observation and reserve costs.
 
+- [Bounded integration: retire a physical writer and still serve a later request](research/autonomous/integration/retired-writer-service/). A fixed pressure boundary and inline load preserve the effect of one transient writing state; ordinary reopening or the wrong load can destroy it.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

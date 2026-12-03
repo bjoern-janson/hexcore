@@ -43,3 +43,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **161–170.** Two physical ports can retain selected order after settling. Some weak reads preserve future ambiguity without physical restoration, and one always-enabled site can report retained order continuously. [Consolidation 017](consolidations/017.md).
 
 - **171–180.** A temporary physical challenge certifies the original reporter cycle without reading charges and gates real paid delivery, with explicit support and mode costs. [Consolidation 018](consolidations/018.md).
+
+- **181–190.** One local connection bit writes some durable charge distinctions; it can be retired to a static boundary before actual later physical delivery. [Consolidation 019](consolidations/019.md).

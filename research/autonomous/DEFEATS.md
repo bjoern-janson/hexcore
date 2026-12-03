@@ -41,3 +41,5 @@ Verified entries will be appended with their backfilled evidence.
 - **161–170.** Anonymous flow need not preserve named return. Exact passive history loses accessibility under finite precision or unknown time; one-sided coarse settling, all-bond mixing, and general named recall are defeated. [Consolidation 017](consolidations/017.md).
 
 - **171–180.** Always-on shape-only reporting, silence as unconditional boundary evidence, noninvasive reports as free power, and IID-like marginals as certification all fail. [Consolidation 018](consolidations/018.md).
+
+- **181–190.** Branch topology, fixed defects, and tested memoryless pressure rules do not recover robust one-port order. Reopening erases, cutting blocks use, and reciprocal loading can suppress a valid unloaded signal. [Consolidation 019](consolidations/019.md).

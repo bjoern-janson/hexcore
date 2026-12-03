@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). Studies 001–180 are published and verified. Resume at study 181 below; this branch is the canonical evidence and resume point.
-2. The first 180 studies are consolidated. Consolidate at 190 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–190 are published and verified. Start after the newest completed ledger entry; study 191 below is the first planned step after this checkpoint.
+2. The first 190 studies are consolidated. Consolidate at 200 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,16 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 180](experiments/180-integer-probe-certified-delivery/) certifies the original reporter by an actual temporary challenge before it powers a receiver. A permanent source guard could change which histories signal; a short unguarded trace can look active long before a chosen quiet outcome. The successful candidate uses pooled heat on the entire path, a separate weak-event bit, a supplied input boundary, and a known-paid reservoir. [Integration checkpoint](integration/probe-certified-delivery/) and [Consolidation 018](consolidations/018.md) preserve costs and exact outcomes.
+[Study 190](experiments/190-integer-retired-writer-service/) combines one-bit writing, state-bit retirement and actual later charge delivery. A fixed pressure boundary and an inline recipient coexist; physically tapping with a reciprocal side reservoir can erase the desired effect. [Integration checkpoint](integration/retired-writer-service/) and [Consolidation 019](consolidations/019.md) record the required placement, timing, power and negative results.
 
-## Study 181: one physical inlet on a branched path
+## Study 191: can two independently written records coexist under a shared load?
 
-Keep the same local integer floor-average rule and a single source. At matched sites and bonds, test rooted paths, stars and shallow trees under unknown visit orders. Does topology alone defeat count-only settling? Measure both loss of the monotone gradient invariant and actual preserved chronology, separately. Quotient output by symmetries preserving the inlet to distinguish supplied coordinate labels from real structural access. Competing conventional baselines are an ordinary counter, a gated shift register, and the known Abelian path-gradient normal form. Do not rescue a defeat by switching on the already-tested second inlet.
+[Frozen protocol for the next study](frontier/191-protocol.md).
 
-After this re-opened topology test, challenge whether a valid retained distinction can be operationally acquired under held-out source placement or gap conditions without the experimenter selecting its operation. [Cross-study synthesis](SYNTHESIS.md).
+Test two matched one-port writers attached to separate versus shared downstream support. Keep the two original write histories independently varied and choose the later requested side without observing either history. Audit both accessible output and **whether servicing one destroys the option on the other**. No second decision memory or relevance estimator is granted. Count spatial support, synchronized retirement, source charge, and backaction. A failure from shared downstream state is a defeat to preserve, not a reason to add an arbitrary gate.
+
+When continuing after this consolidation, check the last completed row of the ledger before resuming; later experiments may already supersede this prospective entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/018.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/019.md).
