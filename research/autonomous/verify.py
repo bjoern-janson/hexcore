@@ -19,7 +19,7 @@ DIGEST = re.compile(r'^([0-9a-f]{64})\s+[ *]?(\S.*)$')
 def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
-def verify_zip(zip_path: Path, expected: str) -> list[str]:
+def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tuple[list[str], list[str]]:
     if not re.fullmatch(r'[0-9a-f]{64}', expected):
         raise ValueError(f'Invalid external checksum for {zip_path.name}')
     if sha(zip_path.read_bytes()) != expected:
@@ -28,6 +28,7 @@ def verify_zip(zip_path: Path, expected: str) -> list[str]:
         names = set()
         total = 0
         seals = []
+        replay_seals = []
         for obj in z.infolist():
             q = PurePosixPath(obj.filename)
             if q.is_absolute() or '..' in q.parts or '\\' in obj.filename or stat.S_ISLNK(obj.external_attr >> 16):
@@ -57,10 +58,20 @@ def verify_zip(zip_path: Path, expected: str) -> list[str]:
                 if target.is_absolute() or '..' in target.parts:
                     raise ValueError(f'Unsafe sealed target: {target}')
                 if target.as_posix() not in names:
+                    # Study 377 embeds a sealed original script and checksum,
+                    # not a second large result. Its archived replay regenerates
+                    # the original into a temp directory and checks this seal.
+                    if (study == 377 and m == 'original/RESULTS.sha256'
+                        and target.as_posix() == 'original/results.json'):
+                        manifest = z.read('MANIFEST.sha256').decode('utf-8')
+                        if f"{sha(z.read(m))}  {m}" not in manifest.splitlines():
+                            raise ValueError(f'Unsealed replay-only digest: {m}')
+                        replay_seals.append(target.as_posix())
+                        continue
                     raise ValueError(f'Archive seal references absent {target}')
                 if sha(z.read(target.as_posix())) != mt.group(1):
                     raise ValueError(f'Scientific seal mismatch: {target}')
-        return seals
+        return seals, replay_seals
 
 def main() -> None:
     cli = argparse.ArgumentParser(description=__doc__)
@@ -79,7 +90,7 @@ def main() -> None:
         found.add(n)
         metadata = json.loads((study / 'publication.json').read_text())
         archive = study/'evidence.zip'
-        seals = verify_zip(archive, metadata['bundle_sha256'])
+        seals, replay_seals = verify_zip(archive, metadata['bundle_sha256'], study=n)
         if op.replay:
             command = metadata.get('entrypoint', 'bash replay.sh')
             with tempfile.TemporaryDirectory(prefix='hexcore-evidence-') as name:
@@ -91,7 +102,8 @@ def main() -> None:
                     raise ValueError(f'{n}: ambiguous protocol root in archive')
                 subprocess.run(['bash','-ec',command], cwd=paths[0].parent, check=True, timeout=op.timeout)
         replay = ' and replay passed' if op.replay else ''
-        print(f'{study.name}: archive + {len(seals)} internal seals{replay}')
+        deferred = f'; {len(replay_seals)} regenerated result seal(s) ' + ('passed' if op.replay else 'not checked without --replay') if replay_seals else ''
+        print(f'{study.name}: archive + {len(seals)} internal seals{replay}{deferred}')
     missing = set(op.studies)-found
     if missing:
         raise SystemExit(f'Studies not present on this branch: {sorted(missing)}')

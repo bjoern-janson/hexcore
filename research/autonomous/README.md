@@ -95,3 +95,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 037](consolidations/037.md) and [the learned reversible bond](integration/learned-reversible-bond/) test how genuinely formed architecture limits future reconfiguration.
 
 [Consolidation 038](consolidations/038.md): under equal binary endpoints, an actual physical sample can select a best action without identifying alternative capacity. Crossing values defeat that shortcut. One integrated body can use the actual path it explored, but wrong-path commitment still costs material or clock.
+
+Use the canonical verifier with `--replay` to validate regenerated results. Study 377 keeps the original runner and its sealed output digest instead of a second large JSON; only its replay regenerates and checks that original output.
