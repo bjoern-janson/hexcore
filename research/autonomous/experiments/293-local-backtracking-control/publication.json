@@ -1,0 +1,11 @@
+{
+  "ident": 293,
+  "slug": "local-backtracking-control",
+  "verdict": "Exact deadline cases require retaining the immediate return option despite the matched successful no-return transport baseline.",
+  "bundle_sha256": "914ccd4f2c21b318cad4dd5730fffa262ec098d78ad9e964d4d1c051e98f7fb4",
+  "bytes": 42975,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
