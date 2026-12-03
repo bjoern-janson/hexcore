@@ -15,6 +15,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 009 · relay-state-bound | [Frozen assay and full archive](experiments/009-relay-state-bound/) | Stationary independent two-bit gates fail the frozen noisy end-to-end target. | 9 |
 | 010 · relay-competition | [Frozen assay and full archive](experiments/010-relay-competition/) | Lateral observation recovers a compact relay; conventional row counts still win exact coverage. | 10 |
 | 011 · relay-observation | [Frozen assay and full archive](experiments/011-relay-observation/) | A single observed rival does nearly all the work of full simultaneous row observation in the exact noisy model. | 11 |
+| 012 · relay-topology | [Frozen assay and full archive](experiments/012-relay-topology/) | Fixed nearest-neighbor cycles fail the finite noisy target despite eventual connectivity. | 12 |
 
 ## Consolidation rule
 

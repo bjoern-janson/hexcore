@@ -1,0 +1,6 @@
+# Removing the rival sampler exposes a routing-time tradeoff
+At 32 private pulses the uniform rival reference had 93.07% exact three-stage routes from fresh state and 93.00% for each fixed route displacement; a fixed directed cycle gave 69.40% fresh and 51.0–77.7% across displacements. The directed cycle's exact stationary rate was only 77.93% despite all states communicating. Alternating both clocked directions improved its stationary rate to 93.25%, but its 32-pulse worst shift was 79.32%, below the predeclared 90%. The disconnected pairs control had two closed classes and a 12.14% route rate even in the limit. The differences are exact probabilities under the same coherent teacher and private bit-error law (no added timing jitter), not measurement of real devices. A schedule or physical next-neighbor topology supplies access, and each variant was tested with the same retained owner+alarm state.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `a2356cc8f019582d71845c8da1e61d91a8680a38928a1828e76b6575e3d72fa7`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.

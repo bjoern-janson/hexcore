@@ -1,0 +1,13 @@
+{
+  "ident": 12,
+  "slug": "relay-topology",
+  "verdict": "Fixed nearest-neighbor cycles fail the finite noisy target despite eventual connectivity.",
+  "bundle_sha256": "a2356cc8f019582d71845c8da1e61d91a8680a38928a1828e76b6575e3d72fa7",
+  "bytes": 14444,
+  "redacted": [
+    "hexcore-relay-topology-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
