@@ -329,6 +329,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 323 · unlabeled-contact-ready | [Frozen assay and full archive](experiments/323-unlabeled-contact-ready/) | Unlabeled contact improves later options only when the supplied physical potential aligns with the interfaces; it loses outside that alignment. | 323 |
 | 324 · formed-contact-field | [Frozen assay and full archive](experiments/324-formed-contact-field/) | Real service builds predictive local drift without a controller but biases a fixed-size option set; first novel requests and reversals expose feedback lock-in. | 324 |
 | 325 · sterile-contact-escape | [Frozen assay and full archive](experiments/325-sterile-contact-escape/) | Authentic destination contact cannot cross an inhibitory intermediate leg without a paid escape; no mark or override crosses a true cut. | 325 |
+| 326 · capacity-trapped-relaxation | [Frozen assay and full archive](experiments/326-capacity-trapped-relaxation/) | An anchored saturated maximum blocks passive strict departure, but real mark consumption after each crossing can exceed static gradient headroom. | 326 |
 
 ## Consolidation rule
 

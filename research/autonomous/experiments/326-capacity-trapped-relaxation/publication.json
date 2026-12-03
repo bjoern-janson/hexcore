@@ -1,0 +1,11 @@
+{
+  "ident": 326,
+  "slug": "capacity-trapped-relaxation",
+  "verdict": "An anchored saturated maximum blocks passive strict departure, but real mark consumption after each crossing can exceed static gradient headroom.",
+  "bundle_sha256": "5af69ebf11e23851d5467f524dc59e6bf7300c10db56dfd104b73e6bc12ae44e",
+  "bytes": 369587,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
