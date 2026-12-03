@@ -1,0 +1,3 @@
+# Can the same physical coupling power a role and make it stop, without a separate observer?
+
+Freeze December 3 UTC. Remove 384's externally supplied persistent stop gate. Bind work to an intervenable environmental conduit whose real connection can both permit work and cut it off. Compare a true causal coupling to a correlated but independently alterable supply marker, active metered observation, and exact causal safe policy. Test whether a physically local effect can replace a sensor/controller pair without replacing the question by an oracle. Track lost service when the environment couples too broadly, mismatched and delayed changes, and cost of power that remains after the active role stops.

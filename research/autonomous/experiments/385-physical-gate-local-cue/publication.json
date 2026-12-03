@@ -1,0 +1,11 @@
+{
+  "ident": 385,
+  "slug": "physical-gate-local-cue",
+  "verdict": "A true environmental interlock eliminates a decoded stop channel on its enforced domain; independent interventions defeat apparent correlation and restore sensing or control costs.",
+  "bundle_sha256": "c21d811f49016f260a5b283fcb14c7ae333935e950864dcc953410deb26efd6b",
+  "bytes": 20143,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -388,6 +388,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 382 · in-place-scaffold-upgrade | [Frozen assay and full archive](experiments/382-in-place-scaffold-upgrade/) | A physical support edge can retain its atom while acquiring a second role via paid hardening; placement first saves a trip under one ordering but never defeats all strongest controls for robust choice. | 382 |
 | 383 · sustained-conduit-option | [Frozen assay and full archive](experiments/383-sustained-conduit-option/) | Connected destinations and even accepted quantity can overstate real time-consecutive service; genuine lanes or local stock help only when physically paid and causally available. | 383 |
 | 384 · local-power-latch | [Frozen assay and full archive](experiments/384-local-power-latch/) | A fuel-backed latch can remove repeated root messages, not energy or timely evidence about changes; short and long worlds with identical local histories make opposite work mandatory. | 384 |
+| 385 · physical-gate-local-cue | [Frozen assay and full archive](experiments/385-physical-gate-local-cue/) | A true environmental interlock eliminates a decoded stop channel on its enforced domain; independent interventions defeat apparent correlation and restore sensing or control costs. | 385 |
 
 ## Consolidation rule
 
