@@ -97,3 +97,7 @@ For each finding record what was removed, what was already supplied, and where t
 ## 041. Conditional sufficiency of physical time and standard flow
 
 [404](experiments/404-two-mouth-latency-bound/) proves the exact first alias clock for the homogeneous two-mouth, unit-link family. [405](experiments/405-multimouth-temporal-flow/) connects larger homogeneous allocation to standard dynamic flow, explicitly separating origin-specific matches. [410](experiments/410-unclocked-gated-growth-integration/) jointly verifies useful new service and old co-presence inference in a synchronized physically enforced envelope. It does not survive flexible launch. Pure later clock extension may invalidate lag interpretations while leaving earlier fully specified absolute receipt classes valid when prior physics is unchanged; new earlier motion can defeat those classes too.
+
+## 042. Physical continuation is a valid alternative to waiting
+
+[416–420](consolidations/042.md) integrate real receipt-induced growth and a genuine one-body exchange. A useful old bypass can let a pending old task finish while new work runs, without waiting for a final old return. [420](experiments/420-use-built-atomic-continuation/) verifies that composition on original local stock, alongside strong negative evidence for growing unconditionally: simple matched random ties, no growth can finish sooner, and budget-aware stop decisively wins the adopted scope. This refines the old question from “can the body build it?” to “what can make the body stop once building will no longer pay?”

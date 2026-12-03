@@ -103,3 +103,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 040](consolidations/040.md) shows growth that really adds service while changing what an unchanged detector can safely infer. Increasing time makes a prior two-source guarantee fail in one exact replay.
 
 [Consolidation 041](consolidations/041.md) bounds the clock at which a two-source test may lose its meaning, tests conventional dynamic flow and verifies a bounded co-presence readout on the same physical body as genuine new useful work.
+
+[Consolidation 042](consolidations/042.md): a single physical exchange and an actually built old continuation can preserve new service without globally waiting. Building it often costs too much; the best fixed-budget control builds less.

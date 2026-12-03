@@ -89,3 +89,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 040](research/autonomous/consolidations/040.md) tests semantic stability under growing capabilities: an unchanged detector can become wrong as the very same medium gains a real route or time to use it.
 
 [Consolidation 041](research/autonomous/consolidations/041.md) separates the ordinary flow problem from provenance. A simple local marker can preserve meaning in one real built medium, but only while the physical range of alternative histories remains verified.
+
+[Consolidation 042](research/autonomous/consolidations/042.md) verifies that accepted old work can build the bypass enabling a single early physical exchange. In the pooled tests, simpler budgeting beats unconditional growth.

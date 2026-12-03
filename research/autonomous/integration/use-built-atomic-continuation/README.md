@@ -1,0 +1,5 @@
+# Integration 029: Build a continuation, then stop
+
+[Study 420](../../experiments/420-use-built-atomic-continuation/) composes actual old useful work, physically formed bypass, one-body exchange and later real concurrent old/new completion. A matched aligned case with two accepted old deliveries and two true residues completes a dependent old job after the exchange and supplies two real new units before a five-slot cutoff. Waiting for verified old completion, with that exact same preparation, misses the new time. Actual per-source preallocated stock is preserved; no fuel is inferred from a new path.
+
+The overall result does not favor unconditional construction. The local and random arms tie at 33 fully correct late episodes per 108 aligned own-stock cells. Even zero construction gives 39 and conventional budget-aware stopping 108. The time and stock spent building the useful possibility remain real. Earlier genuine contamination or shared inaccessible roles still defeat it. The positive is one new option, not a globally superior strategy or a condition learned ahead of the later request.
