@@ -37,6 +37,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 031 · inflight-provenance | [Frozen assay and full archive](experiments/031-inflight-provenance/) | Lifetimes and version overlap expose the cost of retaining packet identity. | 31 |
 | 032 · inflight-exclusion | [Frozen assay and full archive](experiments/032-inflight-exclusion/) | Occupancy bits replace counters only by refusing duplicate in-flight work. | 32 |
 | 033 · physical-witness | [Frozen assay and full archive](experiments/033-physical-witness/) | Shared persistent sensor polarity defeats repetition despite equal single-read error. | 33 |
+| 034 · shared-reference | [Frozen assay and full archive](experiments/034-shared-reference/) | Known blank reference rescues shared polarity only when it observes the same failure mode. | 34 |
 
 ## Consolidation rule
 

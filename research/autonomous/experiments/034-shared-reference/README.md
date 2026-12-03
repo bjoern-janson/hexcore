@@ -1,0 +1,6 @@
+# A reference can cancel the error it actually shares
+With a known-empty reference in the same persistent sign-failure domain, three target and two reference reads reach 80% true admission with 0.004384% false admission under the optimal randomized finite rule. No fixed repeat budget passes under independent reference error: that nearby reference does not observe the target's hidden polarity. Worse, the rule calibrated for truly shared failure gives 1.6027% false admission when physically applied to an independent reference. The reference relationship, not observation count, bought the extra epistemic authority. A fresh matched XOR pair cancels common sign but pays two private errors. Reusing the same noisy reference imports a new persistent error into all differences. Models are synthetic; known reference state, shared nuisance and calibrated probabilities are supplied, not inferred or assumed physically guaranteed.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `287e5f7bd1440866f7434209c4ae7a58ce0cf97200aee36023ccfdce9e1c9a50`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.

@@ -1,0 +1,13 @@
+{
+  "ident": 34,
+  "slug": "shared-reference",
+  "verdict": "Known blank reference rescues shared polarity only when it observes the same failure mode.",
+  "bundle_sha256": "287e5f7bd1440866f7434209c4ae7a58ce0cf97200aee36023ccfdce9e1c9a50",
+  "bytes": 19604,
+  "redacted": [
+    "hexcore-shared-reference-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
