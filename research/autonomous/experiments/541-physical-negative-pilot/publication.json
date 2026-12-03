@@ -1,0 +1,11 @@
+{
+  "ident": 541,
+  "slug": "physical-negative-pilot",
+  "verdict": "The same genuinely coupled reserved pilot returns after blocked as well as successful contact; positive-only movement, bypass and timeout are defeated.",
+  "bundle_sha256": "aa6f0f4e4cecfe38d8f29d6dc30a0f7bcb7328a5d0fbb24b1621b9ba2fbd40a1",
+  "bytes": 13829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

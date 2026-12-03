@@ -544,6 +544,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 538 · native-asynchronous-probe-order | [Frozen assay and full archive](experiments/538-native-asynchronous-probe-order/) | A complete asynchronous edge sweep needs a second actual brake to rescue the one-contact probe; marker-based alternatives keep one brake but add stored eligibility. | 538 |
 | 539 · native-local-attempt | [Frozen assay and full archive](experiments/539-native-local-attempt/) | An outcome-independent confirmed local attempt replaces collective sweep completion; success-only movement and stale early reads both fail. | 539 |
 | 540 · native-custody-active-integration | [Frozen assay and full archive](experiments/540-native-custody-active-integration/) | One truthful local attempt when needed reduces peak native restraint from six to five under disjoint physical probes, but cold aliases preserve the need for true warm recovery. | 540 |
+| 541 · physical-negative-pilot | [Frozen assay and full archive](experiments/541-physical-negative-pilot/) | The same genuinely coupled reserved pilot returns after blocked as well as successful contact; positive-only movement, bypass and timeout are defeated. | 541 |
 
 ## Consolidation rule
 
