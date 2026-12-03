@@ -1,0 +1,11 @@
+{
+  "ident": 431,
+  "slug": "returned-seat-repair",
+  "verdict": "Genuine return can repair early placement without an explicit loss decision; late stock, nonspendable returns and matched receipts do not preserve role coverage.",
+  "bundle_sha256": "0d07c3025ccf3e8b9a93ac862d5895638358241ccad569d86aec8e10e75a812f",
+  "bytes": 87053,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

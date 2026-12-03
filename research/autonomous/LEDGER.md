@@ -434,6 +434,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 428 · reserve-bundle | [Frozen assay and full archive](experiments/428-reserve-bundle/) | A real double payload can save one body-metered departure, but the gain vanishes under mass metering or when physical assembly and separation eat the headway saving. | 428 |
 | 429 · sequential-split | [Frozen assay and full archive](experiments/429-sequential-split/) | Two real independent acceptances replace a synchronized split with durable custody; loss makes early release and historical receipts insufficient. | 429 |
 | 430 · earned-split-contingency | [Frozen assay and full archive](experiments/430-earned-split-contingency/) | A genuinely installed feeder and body-metered double payload compose with durable serial physical acceptance; wrong geometry, mass metering or seat loss defeat the same composition. | 430 |
+| 431 · returned-seat-repair | [Frozen assay and full archive](experiments/431-returned-seat-repair/) | Genuine return can repair early placement without an explicit loss decision; late stock, nonspendable returns and matched receipts do not preserve role coverage. | 431 |
 
 ## Consolidation rule
 

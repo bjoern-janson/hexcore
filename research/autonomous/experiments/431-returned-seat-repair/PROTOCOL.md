@@ -1,0 +1,3 @@
+# Can physically returning displaced stock repair a formerly occupied reserve?
+
+Freeze before implementation; prospective program public 431 protocol supplies scope. One possible seat removes its actual staged unit at tick 1. Compare an authentic one-way return to the neutral fork, a receipt with identical timing and absent stock, real return with no re-admission, and irrevocable loss. Hold initial stock, release windows, loss event and clock fixed. A truthful late cue is unspecified until both real seats must be ready. Evaluate greedy physical release, physically realized ordinary reuse, strongest across fixed hold schedules, and fully informed loss/return scheduler. Do not credit return when it only restores source inventory after the last relevant opening.
