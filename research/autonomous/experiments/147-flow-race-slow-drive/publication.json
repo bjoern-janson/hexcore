@@ -1,0 +1,11 @@
+{
+  "ident": 147,
+  "slug": "flow-race-slow-drive",
+  "verdict": "A slow supplied ramp replaces estimating relative gains for separated scales but buys correctness with latency and margin.",
+  "bundle_sha256": "cc3e5d0bdbcd2b5e3c5099bd52306fc6b55edc06407a091309d1862f948f719d",
+  "bytes": 15723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
