@@ -402,6 +402,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 396 · spatial-saturation-provenance | [Frozen assay and full archive](experiments/396-spatial-saturation-provenance/) | Two real filled input compartments can substitute for origin tags exactly when no same-root pair is affordably able to fill both; a bridge or higher capacity can break that assurance. | 396 |
 | 397 · local-drain-provenance | [Frozen assay and full archive](experiments/397-local-drain-provenance/) | Actual locally observed drainage can eliminate generation labels in its enforced domain; silent renewal produces opposite prior material decisions before real arrivals resolve any ambiguity. | 397 |
 | 398 · reversible-freshness-pocket | [Frozen assay and full archive](experiments/398-reversible-freshness-pocket/) | Physical reversible custody can delay an otherwise irreversible pre-evidence choice, but real retrieval latency and identical later evidence still defeat it. | 398 |
+| 399 · acceptance-reads-provenance | [Frozen assay and full archive](experiments/399-acceptance-reads-provenance/) | True compatible test-and-commit eliminates a separate know-first decision under real time and repeatability; false fits and spoiled or late partners defeat the shortcut. | 399 |
 
 ## Consolidation rule
 

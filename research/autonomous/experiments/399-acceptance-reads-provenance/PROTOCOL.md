@@ -1,0 +1,3 @@
+# Can an authentic compatibility test commit the right held candidate without identifying it first?
+
+Freeze December 3 UTC. 398 made both candidates physically available but an identical local history still could not say which to use. Model the genuine fresh receiving interface as an intervenable physical test at the point of action. Compare test-and-commit against explicit tagging, actual prior observation, authentic rejection with recoverable or spoiled partner, and plausible wrong-fit counterexamples. Test whether the need for an internal identity decision truly disappears or is moved into real shape, observations, elapsed tests and loaned matter.

@@ -1,0 +1,11 @@
+{
+  "ident": 399,
+  "slug": "acceptance-reads-provenance",
+  "verdict": "True compatible test-and-commit eliminates a separate know-first decision under real time and repeatability; false fits and spoiled or late partners defeat the shortcut.",
+  "bundle_sha256": "427988d6379db48b746eb98ca3b10f4c4c8e831f5bb7f2de6ebf8c6ac7f7634a",
+  "bytes": 14196,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
