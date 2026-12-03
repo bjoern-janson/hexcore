@@ -341,6 +341,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 335 · structural-life-escrow | [Frozen assay and full archive](experiments/335-structural-life-escrow/) | Physical holds replace distributed revocation only by preventing cooperative change during the real act; hard external breaks and lost return defeat the transfer. | 335 |
 | 336 · minimal-flow-retention | [Frozen assay and full archive](experiments/336-minimal-flow-retention/) | One-bit flow feedback helps experienced paths after a cut under equal stock, but uniform retains more stable and genuinely novel options; preserve the rejected training mismatch. | 336 |
 | 337 · conserved-local-flow-allocation | [Frozen assay and full archive](experiments/337-conserved-local-flow-allocation/) | Conserved local stock follows experienced flow but often loses future options to uniform allocation; cut losses persist without actual stock recovery. | 337 |
+| 338 · intensive-flow-allocation | [Frozen assay and full archive](experiments/338-intensive-flow-allocation/) | Local voltage estimates marginal resistance improvement, not robust finite moves or future options; diagnostics reverse ranking across stock quanta. | 338 |
 
 ## Consolidation rule
 

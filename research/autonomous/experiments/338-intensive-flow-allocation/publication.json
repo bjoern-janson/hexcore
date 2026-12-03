@@ -1,0 +1,11 @@
+{
+  "ident": 338,
+  "slug": "intensive-flow-allocation",
+  "verdict": "Local voltage estimates marginal resistance improvement, not robust finite moves or future options; diagnostics reverse ranking across stock quanta.",
+  "bundle_sha256": "282268a2edcc2d93450f3e4186aa5157ee5200ada79ac4a2e3131436fd6b8d9c",
+  "bytes": 978787,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
