@@ -1,0 +1,2 @@
+# 538. Dropping synchronous order costs one extra edge brake
+The one-contact native probe works under every order of a complete serial edge sweep, but the original single-edge brake fails. Holding the two physical edges bounding the diagnostic dimer restores exactness without per-particle metadata. A supplied one-hop marker or saved launch eligibility can instead retain the original one-edge brake.

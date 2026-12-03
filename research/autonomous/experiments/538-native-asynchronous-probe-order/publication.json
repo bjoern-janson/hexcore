@@ -1,0 +1,11 @@
+{
+  "ident": 538,
+  "slug": "native-asynchronous-probe-order",
+  "verdict": "A complete asynchronous edge sweep needs a second actual brake to rescue the one-contact probe; marker-based alternatives keep one brake but add stored eligibility.",
+  "bundle_sha256": "7cc6d49df6e3917a7b428c256f42e2c5104718a9643cd9a7f7d0154a5db2dc3b",
+  "bytes": 13374,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
