@@ -1,0 +1,3 @@
+# Can shallow genuine diagnosis start the compatible work in the same slot?
+
+Freeze before implementation. Study 488's safe shallow test can consume exactly the tick needed for the real slow route. Test an authentic shallow contact that both shows current minimum capacity and completes the first nonbinding step of that slower service. Compare separate probe, same-stroke real progress, already-complete useful output, and a merely nominal shared prefix whose partial work cannot be reused when the actual route closes. Evaluate timely safe service, not percentage of load levels correctly predicted.

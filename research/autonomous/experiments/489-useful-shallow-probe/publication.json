@@ -1,0 +1,11 @@
+{
+  "ident": 489,
+  "slug": "useful-shallow-probe",
+  "verdict": "A genuine shallow test can count as actual first work under co-located scope, but later live-route closure cannot be fixed by its earlier receipt.",
+  "bundle_sha256": "f275bb44533a5ec207224feff99404960659e8badf8e23eecf2acb31de433e0b",
+  "bytes": 12274,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

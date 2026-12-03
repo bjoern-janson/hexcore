@@ -492,6 +492,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 486 · safe-prefix-revalidation | [Frozen assay and full archive](experiments/486-safe-prefix-revalidation/) | Same-act test needs a genuine abort boundary; nominal prefix and nearby proxy can preserve success counts while destroying old stock. | 486 |
 | 487 · safe-informative-window | [Frozen assay and full archive](experiments/487-safe-informative-window/) | Actual safe test scope can be disjoint from informative measurement; genuine leverage changes the feasible set but loses resolution and cannot be assumed. | 487 |
 | 488 · common-action-versus-proof | [Frozen assay and full archive](experiments/488-common-action-versus-proof/) | A real slower common action can remove unsafe diagnosis within a deadline; richer capability may also expand obligations beyond the old robust policy. | 488 |
+| 489 · useful-shallow-probe | [Frozen assay and full archive](experiments/489-useful-shallow-probe/) | A genuine shallow test can count as actual first work under co-located scope, but later live-route closure cannot be fixed by its earlier receipt. | 489 |
 
 ## Consolidation rule
 
