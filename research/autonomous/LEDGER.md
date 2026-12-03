@@ -276,6 +276,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 270 · collision-reserve-integration | [Frozen assay and full archive](experiments/270-collision-reserve-integration/) | One conserved spare closes an deadline-blind recurrent service cycle after funding, but return latency or stale eligible state defeats it. | 270 |
 | 271 · width-scaled-collision | [Frozen assay and full archive](experiments/271-width-scaled-collision/) | Hidden earliest rank can force one ready spare per extra simultaneous contact; mixed recurrence repays that capacity only under timely tail slack. | 271 |
 | 272 · contact-bound-connector | [Frozen assay and full archive](experiments/272-contact-bound-connector/) | A local actual-flow clamp is exactly equivalent to conventional last receipt under matched motions; delayed demand and temporary starvation can still alias. | 272 |
+| 273 · shared-opportunity-connectors | [Frozen assay and full archive](experiments/273-shared-opportunity-connectors/) | Two flux clamps can cooperate under vacancy but make an exact line cut trap; a ring bypass changes reachability. | 273 |
 
 ## Consolidation rule
 
