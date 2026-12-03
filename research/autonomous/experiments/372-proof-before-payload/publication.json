@@ -1,0 +1,11 @@
+{
+  "ident": 372,
+  "slug": "proof-before-payload",
+  "verdict": "Actual no-load receipts permit efficient subsequent material deployment for trained roles; they cost another journey and do not preserve every novel option.",
+  "bundle_sha256": "0d33e99aadfa0c830c54d17c81c1db49bff80d41d1c29dc34505625ee4f3cc09",
+  "bytes": 231429,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

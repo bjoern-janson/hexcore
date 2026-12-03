@@ -375,6 +375,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 369 · detach-timing-defeat | [Frozen assay and full archive](experiments/369-detach-timing-defeat/) | Too-short true warning forces actual protective investment in an indistinguishable no-demand world; paid known-demand timing is a different baseline. | 369 |
 | 370 · learned-reversible-bond-integration | [Frozen assay and full archive](experiments/370-learned-reversible-bond-integration/) | Returned physical bonds can support genuine later remounts; reactive pivot outperforms unconditional detachment and no mode predicts missing future cues for free. | 370 |
 | 371 · conserved-carrier-cohort | [Frozen assay and full archive](experiments/371-conserved-carrier-cohort/) | Parallel exploration buys true elapsed response but not necessarily physical option coverage under shared conserved stock; sequential reuse wins the generous tested window. | 371 |
+| 372 · proof-before-payload | [Frozen assay and full archive](experiments/372-proof-before-payload/) | Actual no-load receipts permit efficient subsequent material deployment for trained roles; they cost another journey and do not preserve every novel option. | 372 |
 
 ## Consolidation rule
 
