@@ -1,0 +1,3 @@
+# Can an actual reciprocal move repair an early reserve assignment with no controller?
+
+Freeze before code. An old obligation physically left one unit in seat A. A second homogeneous unit is still in return transit. Can a genuine accepting contact at empty B pull old resident stock across while the transit unit later replenishes A? This is not relabeling a fixed body. Compare no cross path, immediate real cross contact, an exact same-hardware controller, and a held-until-actual-release variant. Charge the old occupation requirement. One action moves one real unit and seats cannot be overfilled.
