@@ -20,6 +20,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 014 · relay-timebound | [Frozen assay and full archive](experiments/014-relay-timebound/) | Overlapping timing windows make some source-response assignments unidentifiable even with exact timestamps. | 14 |
 | 015 · relay-ack | [Frozen assay and full archive](experiments/015-relay-ack/) | Pair completion replaces global interval timing, not transient identity, observation or confirmation state. | 15 |
 | 016 · local-probe | [Frozen assay and full archive](experiments/016-local-probe/) | A local trigger beats equal downstream dose only when its alignment and diagnostic content are informative; debounce is identical. | 16 |
+| 017 · relay-closed-probe | [Frozen assay and full archive](experiments/017-relay-closed-probe/) | Precommit diagnostics help in the matched miniature relay; it is ordinary precommit verification. | 17 |
 
 ## Consolidation rule
 

@@ -1,0 +1,6 @@
+# Selective diagnostic contact in a miniature adaptive relay
+At equal diagnostic counts from the donor timing replay, the local update paid 21.49 action-cost units versus 44.83 for the transferred schedule, 42.60 with no probes, and 38.26 with donor diagnostic answers on the original schedule. Source arm: ask for a clean reading of the same competing pair immediately before a transfer would be committed. Receiver has at most four diagnostics per row. Strong ordinary pre-commit verification is exactly the same mechanism, not a discovery of a new inference principle. Paths count all intermediate responses, not accidental final cancellation. In stale faults the relay still averaged 251.76 wrong path-round ticks; its apparent aggregate advantage mostly prevented gratuitous changes in no-fault worlds rather than restoring silently shifted routes. Data are a synthetic resource accounting, not deployment performance.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `fa1df847e16eb129105a79e8162fe309b97c1e1a01b83de1e1ebd8deaa0c27d5`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.
