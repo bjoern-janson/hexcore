@@ -245,6 +245,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 239 · local-return-certificate | [Frozen assay and full archive](experiments/239-local-return-certificate/) | Exact local-state collision defeats receiver-blind stateless fuel return even beyond the 428 tested threshold programs. | 239 |
 | 240 · returned-fuel-recurrence | [Frozen assay and full archive](experiments/240-returned-fuel-recurrence/) | Bounded repeated service coexists with lossless returning inventory and a two-unit internal reservoir in the calibrated h=2 fixture, not the combined hidden reloads. | 240 |
 | 241 · unbounded-returned-fuel | [Frozen assay and full archive](experiments/241-unbounded-returned-fuel/) | Finite abstract closure certifies lossless repeated service with a two-unit pool under arbitrary finite offers; upstream material may remain unbounded in amount. | 241 |
+| 242 · shared-recurrence-minimum-fuel | [Frozen assay and full archive](experiments/242-shared-recurrence-minimum-fuel/) | Two hidden reload contexts share a bounded recurring two-unit upper valve at offered minimum eight; smaller tested laws still miss. | 242 |
 
 ## Consolidation rule
 

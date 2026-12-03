@@ -1,0 +1,11 @@
+{
+  "ident": 242,
+  "slug": "shared-recurrence-minimum-fuel",
+  "verdict": "Two hidden reload contexts share a bounded recurring two-unit upper valve at offered minimum eight; smaller tested laws still miss.",
+  "bundle_sha256": "4fbbd34e88c5a4cde9f6179f1d7249c9885c9b2aea59adc4ee9815e72c4d2e9f",
+  "bytes": 59846,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
