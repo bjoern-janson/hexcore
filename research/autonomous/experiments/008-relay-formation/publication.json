@@ -1,0 +1,12 @@
+{
+  "ident": 8,
+  "slug": "relay-formation",
+  "verdict": "Noiseless local gate formation is possible with a teacher; conventional matching wins the noisy test.",
+  "bundle_sha256": "febae7eb67cc8af82dbf162d6918d29c052c5aef42d0a22d81cb903364a70eaa",
+  "bytes": 438293,
+  "redacted": [
+    "hexcore-relay-formation-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0"
+}
