@@ -1,0 +1,13 @@
+{
+  "ident": 23,
+  "slug": "relay-local-authority",
+  "verdict": "A local protection bit misses its strict target; frozen authority can harm reversal recovery.",
+  "bundle_sha256": "48dbd928e6516b2b96d26aa74d28c2790a2e4d6734282fab6272fff6a6a4cbdb",
+  "bytes": 41913,
+  "redacted": [
+    "hexcore-relay-local-authority-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -26,6 +26,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 020 · silent-challenger | [Frozen assay and full archive](experiments/020-silent-challenger/) | When quiet-time responses do not reveal which rival changed, guaranteed detection must cover each rival in each deadline window. | 20 |
 | 021 · relay-quiet-hybrid | [Frozen assay and full archive](experiments/021-relay-quiet-hybrid/) | The mixed watchdog budget misses both criteria; reactive scheduling helps only with aligned evidence. | 21 |
 | 022 · relay-quiet-authority | [Frozen assay and full archive](experiments/022-relay-quiet-authority/) | Strict verification prevents corruption but the matched budget fails both repair and informative-cost gates. | 22 |
+| 023 · relay-local-authority | [Frozen assay and full archive](experiments/023-relay-local-authority/) | A local protection bit misses its strict target; frozen authority can harm reversal recovery. | 23 |
 
 ## Consolidation rule
 
