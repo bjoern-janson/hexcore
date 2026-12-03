@@ -1,0 +1,11 @@
+{
+  "ident": 107,
+  "slug": "excitable-affordable-write",
+  "verdict": "Decoding donor sign does not make a correct persistent recipient write physically affordable.",
+  "bundle_sha256": "2763ce66e2b3260371d9b1b705e1d0e278e062f1de577849d7b98e4cae74d477",
+  "bytes": 39017,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
