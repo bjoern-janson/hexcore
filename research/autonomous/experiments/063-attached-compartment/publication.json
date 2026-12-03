@@ -1,0 +1,11 @@
+{
+  "ident": 63,
+  "slug": "attached-compartment",
+  "verdict": "A completed pendant region can preserve the projected interaction, with root and sensor conditions.",
+  "bundle_sha256": "e18a459ea184e0e02acb6fe5c9b44d954daf891ea804842d7fe3dc1b6dbf8739",
+  "bytes": 9844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
