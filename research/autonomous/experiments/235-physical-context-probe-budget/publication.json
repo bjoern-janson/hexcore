@@ -1,0 +1,11 @@
+{
+  "ident": 235,
+  "slug": "physical-context-probe-budget",
+  "verdict": "Only one physical sensor gains from a context probe and it must ask early; a different fixed local threshold avoids the context purchase.",
+  "bundle_sha256": "e267eac7bf95a8d46d878baea4a51397ba13e0c13e4b1a792c85feb32c7c7758",
+  "bytes": 27224,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
