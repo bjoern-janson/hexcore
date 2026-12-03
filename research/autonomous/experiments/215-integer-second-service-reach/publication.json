@@ -1,0 +1,11 @@
+{
+  "ident": 215,
+  "slug": "integer-second-service-reach",
+  "verdict": "A second receipt remains physically reachable in the retired and 12 live variants, while the other 16 live variants alias exactly after first service.",
+  "bundle_sha256": "af03d419436cbcce24d6bf7930ac5146add67ba59bd5e7866b653a01c98278ca",
+  "bytes": 46329,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
