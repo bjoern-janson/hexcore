@@ -1,0 +1,11 @@
+{
+  "ident": 185,
+  "slug": "integer-single-mutable-bond",
+  "verdict": "One mutable bond at a leaf inlet can write robust order into charges and close again; later real transfer need not read a stored link label.",
+  "bundle_sha256": "d80b3c2412888f362f174af2cfa383f9121c962b38947f886307752603d00360",
+  "bytes": 37322,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
