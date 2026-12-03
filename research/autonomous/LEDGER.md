@@ -44,6 +44,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 038 · controller-memory | [Frozen assay and full archive](experiments/038-controller-memory/) | Bounded controller memory changes which declared feedback resets can be synthesized. | 38 |
 | 039 · local-routing-cut | [Frozen assay and full archive](experiments/039-local-routing-cut/) | Exact local routing search checks transfer rather than scoring only on training shapes. | 39 |
 | 040 · local-tour-growth | [Frozen assay and full archive](experiments/040-local-tour-growth/) | Tour growth reaches new geometry only if local successor surgery preserves the traversal invariant. | 40 |
+| 041 · local-tour-repair | [Frozen assay and full archive](experiments/041-local-tour-repair/) | Perfect geometric crossover is useless if equal-speed phases never expose it; actual local meetings certify splices. | 41 |
 
 ## Consolidation rule
 
