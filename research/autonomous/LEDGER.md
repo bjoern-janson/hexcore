@@ -548,6 +548,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 542 · obligatory-two-contact-tour | [Frozen assay and full archive](experiments/542-obligatory-two-contact-tour/) | One obligatory physical pilot tour certifies two real contacts with one return, trading early availability for serial occupation; a bypass defeats it. | 542 |
 | 543 · native-brake-receipt | [Frozen assay and full archive](experiments/543-native-brake-receipt/) | Relocating one existing brake during true contact gives a durable local receipt without added stock; counterfeit motion and stale completed posture fail. | 543 |
 | 544 · native-nonatomic-brace | [Frozen assay and full archive](experiments/544-native-nonatomic-brace/) | Attempt and receipt need not be atomic, but material boundary gap breaks the correct read; overlap or actual pilot guarding restores safe reach. | 544 |
+| 545 · native-gap-travel-bound | [Frozen assay and full archive](experiments/545-native-gap-travel-bound/) | A physical one-hop bound suffices without overlap; two true eligible hops defeat every zero-output state, even choosing when to lift the old brake. | 545 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 545,
+  "slug": "native-gap-travel-bound",
+  "verdict": "A physical one-hop bound suffices without overlap; two true eligible hops defeat every zero-output state, even choosing when to lift the old brake.",
+  "bundle_sha256": "6ed1b871bd887a73fe0f3fc7981a3ffcae946e0899db90a35eb7c351ae73d75f",
+  "bytes": 11810,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
