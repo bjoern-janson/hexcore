@@ -419,6 +419,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 413 · nonreplayable-clearance-count | [Frozen assay and full archive](experiments/413-nonreplayable-clearance-count/) | A scalar can replace per-unit identity only under known closed admissions and one true irreversible discharge per receipt; hidden stock or repeated contact breaks the guarantee. | 413 |
 | 414 · scoped-clearance-new-service | [Frozen assay and full archive](experiments/414-scoped-clearance-new-service/) | Genuinely scoped physical exclusion preserves real new work without global clearance, but new paths and already-crossed old material can break the earlier certificate. | 414 |
 | 415 · shared-scope-certificates | [Frozen assay and full archive](experiments/415-shared-scope-certificates/) | One real guard can compose separate safe roles only if a common physical cut is useful; independently certifiable singleton roles are not a joint capability under shared stock. | 415 |
+| 416 · use-formed-opposing-boundary | [Frozen assay and full archive](experiments/416-use-formed-opposing-boundary/) | The same local reaction can form separate new support and protection under aligned physical roles, but reversed encounter, spent old flow and already-admitted work defeat simple composition. | 416 |
 
 ## Consolidation rule
 
