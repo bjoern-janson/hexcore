@@ -38,6 +38,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 032 · inflight-exclusion | [Frozen assay and full archive](experiments/032-inflight-exclusion/) | Occupancy bits replace counters only by refusing duplicate in-flight work. | 32 |
 | 033 · physical-witness | [Frozen assay and full archive](experiments/033-physical-witness/) | Shared persistent sensor polarity defeats repetition despite equal single-read error. | 33 |
 | 034 · shared-reference | [Frozen assay and full archive](experiments/034-shared-reference/) | Known blank reference rescues shared polarity only when it observes the same failure mode. | 34 |
+| 035 · made-reference | [Frozen assay and full archive](experiments/035-made-reference/) | Prepared blank ports are only witnesses if their own errors are independent enough. | 35 |
 
 ## Consolidation rule
 
