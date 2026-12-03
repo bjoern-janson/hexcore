@@ -31,3 +31,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 008](consolidations/008.md) distinguishes preserving options from forecasting value and gives a prior-free dominance criterion for finite contingent policies.
 
 [Consolidation 009](consolidations/009.md) distinguishes predictive control from external rate information, sensor alignment and source provenance.
+
+[Consolidation 010](consolidations/010.md) separates recognizable ancestry, target-specific tag value and affordable local phase writes.

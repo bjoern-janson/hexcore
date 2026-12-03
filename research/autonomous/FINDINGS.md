@@ -25,3 +25,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **071–080 · Eighth consolidation.** Delayed binding, common paths and standby capacity can preserve useful options without delivery forecasts, but dependence of failures and actuator deadlines determine the real joint policy set. [Partial order and controls](consolidations/008.md).
 
 - **081–090 · Ninth consolidation.** Generic probes and physically uneven rates remove selected control steps only when the necessary action support and alignment survive. Storage, orientation and observable access remain independent burdens. [Comparison](consolidations/009.md).
+
+- **091–100 · Tenth consolidation.** Local phase guards can replace synchronized updates, where supplied ordering, neighbors and observability leave a controlled write path. Retained ancestry and recognized ancestry are different resources. [Matched cases](consolidations/010.md).

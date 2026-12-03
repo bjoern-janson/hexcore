@@ -23,3 +23,5 @@ Verified entries will be appended with their backfilled evidence.
 - **071–080 · Eighth consolidation.** Pressure alarms miss quiet opportunity, inflow overstates delivered service, and broad stock pooling can lose after loss/energy costs are considered. [Cost accounting](consolidations/008.md).
 
 - **081–090 · Ninth consolidation.** Echo stability can amputate causal contact. Unanchored unequal excitation does not identify absolute axes, and uniform mixing did not pass the novel retention gate. [Controlled results](consolidations/009.md).
+
+- **091–100 · Tenth consolidation.** A compact tag does not universally preserve late queries; missing orientation cannot be repaired by storing an excitable mode or by looking only at its own phase. [Evidence bounds](consolidations/010.md).
