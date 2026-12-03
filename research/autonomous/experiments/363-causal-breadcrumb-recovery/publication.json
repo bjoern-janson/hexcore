@@ -1,0 +1,11 @@
+{
+  "ident": 363,
+  "slug": "causal-breadcrumb-recovery",
+  "verdict": "Real first-arrival ports provide acyclic fixed-graph return without whole paths; independent cuts and local repair can reintroduce physical root-scope failure.",
+  "bundle_sha256": "b91ee9b0bdbf9f124cca54abfffcf8d3e70683a5502e9a3a62c8ebbc7257ef3d",
+  "bytes": 173308,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
