@@ -1,0 +1,11 @@
+{
+  "ident": 225,
+  "slug": "first-last-contact-medium",
+  "verdict": "Independent packet-contact baseline executes the paid endpoint relation if atomic or FIFO with a completion interlock, not with unordered same-cost lanes.",
+  "bundle_sha256": "138025b809fca3728330a26ad477b7c14eadad55014808de5f272f3d17b94a0d",
+  "bytes": 20385,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
