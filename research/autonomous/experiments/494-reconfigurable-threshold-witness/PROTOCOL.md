@@ -1,0 +1,3 @@
+# Can an adjustable physical threshold replace a bank when the later demand is not yet known?
+
+Freeze before implementation. Study 493 priced monotonically ordered physical thresholds as genuine support. Now retain one actual adjustable witness mount and configure it only after the actual demand is announced. Compare fixed banks, one movable link with real paid traverse and measurement, ordinary direct setting with faster hardware, and per-cue true scope. Test whether motion and output budget permit service without a dedicated threshold for every candidate. A role label alone is not measured current capacity.

@@ -1,0 +1,11 @@
+{
+  "ident": 494,
+  "slug": "reconfigurable-threshold-witness",
+  "verdict": "A genuinely movable comparator can replace stored thresholds only when real travel and authorized test remain inside the late deadline.",
+  "bundle_sha256": "071763792d763a669e07fa07e60a174aba359728ede81cd064ea3e9bcaf59b76",
+  "bytes": 20890,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
