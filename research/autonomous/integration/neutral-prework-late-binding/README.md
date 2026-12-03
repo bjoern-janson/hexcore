@@ -1,0 +1,5 @@
+# Integration 034: Earn neutral work, bind only under a true later contact
+
+[Study 470](../../experiments/470-neutral-prework-late-binding/) composes one actual parked blank, genuine old output and physically retained neutral preparation. In the clean witness old output completes on the last useful setup tick, so separate winding cannot fit. A true brief late contact can make either desired form in one paid step and leave time for actual dispatch. No early role prediction or guess is made. The fixed ordinary same-interface policy oracle supports a larger reversal set; direct end state, actual signed motion and honest limited cue scope are still paid.
+
+No wider material claim is made. Dual stock and genuinely dual-compatible hardware are stronger in many fixtures. The result is a delimited removal of a distinct setup operation where prior valid work physically contributes, not evidence that the medium learns its own actuator shape or that nominal old completion creates typical neutral work.

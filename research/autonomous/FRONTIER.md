@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–460 are published. Start after the newest completed ledger entry; study 461 is the first planned step after this checkpoint.
-2. The first 460 studies are consolidated. Consolidate at 470 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–470 are published. Start after the newest completed ledger entry; study 471 is the first planned step after this checkpoint.
+2. The first 470 studies are consolidated. Consolidate at 480 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -28,7 +28,7 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/046.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/047.md).
 
 ## Current: 381, walkability must be produced
 
@@ -65,3 +65,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 461, merge scopes without hidden identity
 
 [Consolidation 046](consolidations/046.md) separates phase overlap, actual old/new scope and usable custody. [Integration 033](integration/contact-retiming/) composes a true local holding mechanism with already distinct source authority. [461 prospective protocol](frontier/461-protocol.md) tests whether that distinction can be grounded in the occupant's actual effect on a common pocket rather than duplicated hardware.
+
+## Current: 471, physically reclaim an obsolete binding
+
+[Consolidation 047](consolidations/047.md) separates schedule volume bounds from online insurance, and distinguishes role cues from actual physical route health. [Integration 034](integration/neutral-prework-late-binding/) has a real neutral preparation saving but loses under reversal. [471 prospective protocol](frontier/471-protocol.md) tests reclaiming already invested work without a future classifier.

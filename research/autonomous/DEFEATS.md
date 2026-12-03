@@ -97,3 +97,5 @@ Verified entries will be appended with their backfilled evidence.
 - **441–450.** Two bonds as direction proof, assumed identity-free inverse, anonymous rebound beyond binary, diagnostic progress without paid reset, false positioning overlap, keeping maximal depth under every deadline, charge as a substitute for any future action, and regeneration as universal control all fail their stronger tests. [Consolidation 045](consolidations/045.md).
 
 - **451–460.** Storage-free in-flight availability, universal circulation, unconditional retiming, jitter as reliable reserve, scalar width on patchy windows, unsafely long grants, fake self-key authority, and fixed old-path delay all fail their stronger comparisons. [Consolidation 046](consolidations/046.md).
+
+- **461–470.** Latest contact as occupied identity, optimistic vacancy, nominal bypass, one-berth theorem as online guarantee, true-but-costly measurement, role-only phase scope, nominal transforms and universal continuous contact all fail their stated controls. [Consolidation 047](consolidations/047.md).

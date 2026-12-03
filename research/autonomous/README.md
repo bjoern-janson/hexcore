@@ -113,3 +113,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 045](consolidations/045.md): real neutral work can preserve future depth options; phase limits and actual regenerative rate determine whether released work can replace a separate winding act.
 
 [Consolidation 046](consolidations/046.md): mathematical phase coverage, actual safe authorization and timely useful delivery are separate; local custody and a real scoped grant can compose.
+
+[Consolidation 047](consolidations/047.md) separates one-berth schedule capacity, late choice insulation and actual transformable preparation. A passed one-tick schedule theorem does not prove a causal controller.

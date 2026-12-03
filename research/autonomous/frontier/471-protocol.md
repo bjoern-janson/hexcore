@@ -1,0 +1,3 @@
+# 471 prospective question: can premature binding unwind without a role classifier?
+
+Study 470's material preserves a common neutral stage, but blind early useful binding can destroy its value under a genuine later change. Before adding mechanisms, test whether real reversible first binding can safely return neutral work by actual reversal or cancellation contact. Compare ordinary explicit reacquisition, disassembly, waiting and two independently prepared states; charge restoration, old authorized output and movement to actual position. Use a negative alias where an early true contact only appears reversible. Check recent return-hold and exchange studies to avoid redoing earlier scope results without a new material condition.
