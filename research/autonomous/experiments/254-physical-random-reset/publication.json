@@ -1,0 +1,11 @@
+{
+  "ident": 254,
+  "slug": "physical-random-reset",
+  "verdict": "Noisy physical transport retains prior-side bias unless location and noise law reset; true symmetric chance consumes actual repositioning work.",
+  "bundle_sha256": "2d238ae5ed8bc313410b79ddd15115f8d32a2929ded0b9a15aae605bd51461d8",
+  "bytes": 5666,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

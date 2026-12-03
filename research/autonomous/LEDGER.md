@@ -257,6 +257,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 251 · courier-depletion-fairness | [Frozen assay and full archive](experiments/251-courier-depletion-fairness/) | Actual local depletion cannot prevent starvation under adversarial refill; refractory storage restrictions move rather than erase the fairness state. | 251 |
 | 252 · courier-metered-delay | [Frozen assay and full archive](experiments/252-courier-metered-delay/) | Cyclic visit fairness does not bound actual returned units; a finite mechanical quantum adds a real work bound while increasing visits. | 252 |
 | 253 · courier-random-fairness | [Frozen assay and full archive](experiments/253-courier-random-fairness/) | Balanced marginal visits and even nonzero conditional chances do not imply eventual or finite-mean service without stronger hazard structure. | 253 |
+| 254 · physical-random-reset | [Frozen assay and full archive](experiments/254-physical-random-reset/) | Noisy physical transport retains prior-side bias unless location and noise law reset; true symmetric chance consumes actual repositioning work. | 254 |
 
 ## Consolidation rule
 
