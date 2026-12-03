@@ -1,0 +1,11 @@
+{
+  "ident": 126,
+  "slug": "hysteron-order-proof",
+  "verdict": "Exhaustive threshold orders exclude dual write plus nondestructive read in the generic two-element direct positive model.",
+  "bundle_sha256": "f601c51dee374b75871cc48fa1318dc56e0e522c7368955b19a2ab80bfe9cf08",
+  "bytes": 10362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
