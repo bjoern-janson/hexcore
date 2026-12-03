@@ -1,0 +1,11 @@
+{
+  "ident": 480,
+  "slug": "productive-coupling-integration",
+  "verdict": "Real productive-force interlock composes live and carried counterload; actual scope and paid timing restrict the simplified reactive policy.",
+  "bundle_sha256": "db599293faf926a510f11053a6ca18a01f887c6ab2f43662443cd92af6add0b2",
+  "bytes": 67680,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

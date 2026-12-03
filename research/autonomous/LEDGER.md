@@ -483,6 +483,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 477 · useful-counterload | [Frozen assay and full archive](experiments/477-useful-counterload/) | A genuinely matched old output can construct useful new counterload, replacing a separate vent, but exact ordinary timing and physical persistence remain necessary. | 477 |
 | 478 · concurrent-counterload | [Frozen assay and full archive](experiments/478-concurrent-counterload/) | A true simultaneous opposed stroke can replace persistent relief in its real overlap, while staggered duties still need genuine pressure carry. | 478 |
 | 479 · counterload-force-floor | [Frozen assay and full archive](experiments/479-counterload-force-floor/) | Net balance does not certify productive force or provenance; co-presence, actual work floors and opposed scope independently constrain a correct coupled action. | 479 |
+| 480 · productive-coupling-integration | [Frozen assay and full archive](experiments/480-productive-coupling-integration/) | Real productive-force interlock composes live and carried counterload; actual scope and paid timing restrict the simplified reactive policy. | 480 |
 
 ## Consolidation rule
 

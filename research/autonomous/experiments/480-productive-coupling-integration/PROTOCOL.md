@@ -1,0 +1,3 @@
+# Does an authentic two-stroke interlock compose live and carried counterload safely?
+
+Freeze before code for integration 035. Studies 477–479 isolate real overlap, real pressure carry and false residual balance. Combine actual required old work, a physically productive same-slot opposite stroke, and optional genuine surviving carry into one body. Compare no relief/plain serial, real old-followed carry, genuine coupled interlock, and net-only alias across varying force, absent phases and work budget. Test which physical ingredients remain when a separate pressure classifier, vent and interval store are removed selectively.
