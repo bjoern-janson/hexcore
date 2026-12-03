@@ -1,0 +1,11 @@
+{
+  "ident": 60,
+  "slug": "parity-topology",
+  "verdict": "Cross-weight edits destroy the old parity invariant; topology changes what persistent information survives.",
+  "bundle_sha256": "cc0344c39948f151e96f011103d5fe7934f16852834e9d81e9a280cd9b94587d",
+  "bytes": 7454,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
