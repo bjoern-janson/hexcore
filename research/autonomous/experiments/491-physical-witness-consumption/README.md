@@ -1,0 +1,7 @@
+# 491. A witness can age with its body instead of with a clock
+
+A genuinely bonded witness loses the same physical capacity units when the body is worn by their shared work. Under that verified same-wear scope it indicates the current usable capacity without a new inspection. A conventional worst-rate timer preserves safety but discards live capability under light work. In 13,068 matched-scope fixtures, authentic co-wear admits 3,282 valid cases with zero false assurances; fixed conservative age admits 534 valid and the old mark makes 4,704 false assurances. Separate actual retest is also safe in this matched case but uses the extra slot.
+
+A genuinely detached loss invalidates it. With one independent body-only depletion and no later wear, the co-wear arm makes 1,044 false guarantees, while a true current separate retest remains safe in its available time. Real depletion occurring after even that truthful retest creates 522 stale assurances in the matched late-depletion foil. A stronger ordinary hard upper bound across all declared loss scopes is safe but provides much less coverage. These are exact physical scope comparisons, not a practical wear law.
+
+The saved observer is paid by a real dependency between specimen and witness. A calibration mark that can survive independent loss was never physically coupled to that part of capability. Current valid output, actual stored counterpart and conservative absence are separate evidence.

@@ -1,0 +1,11 @@
+{
+  "ident": 491,
+  "slug": "physical-witness-consumption",
+  "verdict": "A physically co-worn witness can replace a separate inspection within authenticated wear scope only; independent depletion leaves true old evidence stale.",
+  "bundle_sha256": "eefe7a7f09909c4d7c9c390a4bd463c01e74055888992e3ab50415be111af7e7",
+  "bytes": 135543,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
