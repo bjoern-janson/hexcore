@@ -3,3 +3,5 @@
 Append, do not overwrite. Each entry must ultimately name a reproducible study, the mechanism and its predicted benefit, the comparator or evidence that defeated it, and the domain in which that defeat holds. A mechanism may be reconsidered only under a new discriminating hypothesis rather than by reclassifying the same negative run.
 
 Verified entries will be appended with their backfilled evidence.
+
+- **001 · Lane-hazard predictor.** Failed its work gate against its matched no-hazard GDSF arm and the stronger conventional envelope. Stable turnover was predictable in this fixture, but reversal inverted the ordering and extra management dominated the small logic savings. Scope: synthetic fixed cache/accounting model, not general impossibility. [Evidence](experiments/001-retention/).

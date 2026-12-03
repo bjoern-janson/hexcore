@@ -4,7 +4,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 
 | Study | Evidence | Bounded verdict | Count |
 |---|---|---|---:|
-| Backfill initialized | This branch | Registration; no empirical credit | 0 |
+| 001 · Retention-value predictor | [Frozen assay and full archive](experiments/001-retention/) | Hazard ranking lost to matched no-hazard and conventional baselines; preserve the negative | 1 |
 
 ## Consolidation rule
 

@@ -2,7 +2,7 @@
 
 ## Resume
 
-1. Read the chronological ledger and resume the next incomplete publishable study. Backfill the original retention-predictor audit first, then the original passive memory study and relational follow-ons. Recover verified bundles and compare original protocol and result seals; do not reconstruct missing results as if they were observed.
+1. Read the chronological ledger and resume the next incomplete publishable study. Study 001 (retention-predictor audit) has landed. Resume chronological backfill at the original passive memory study, then the relational follow-ons. Recover verified bundles and compare original protocol and result seals; do not reconstruct missing results as if they were observed.
 2. Keep the mechanism defeat ledger and findings map synchronized with evidence as it lands. Begin retrospective consolidation at the first ten substantive studies.
 3. For live investigation, test whether the same minimal two-element memory and a passive fading state can convert timing of identical positive pulses into a durable, nondestructively readable distinction. Compare a simple one-element detector with direct sensing, and retain the absence of learned timing or a new operation if the linear recurrence explains all behavior.
 4. Integration candidate, not an outcome: combine the simplest robust retention mechanism with evidence-driven read/write selection. Ask first whether keeping state, distinguishing previously aliased circumstances, and reaching a corrective state remain compatible under shared timing, resources and input access. Do not call juxtaposed mechanisms a composition result.
