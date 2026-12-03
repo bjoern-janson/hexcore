@@ -1,0 +1,3 @@
+# Can actual old use build a new input transformation, not only a route?
+
+Freeze December 3 UTC. 390–394 focused on physically accessible service. Return to computation: two old work streams may build one coupled junction; can the resulting matter classify fresh two-source inputs without role history or a symbolic controller? Compare physical coincidence, ordinary accumulation, and conventional two-port counting. Attack input duplication, timing and an experimenter-provided threshold. Distinguish a new functional effect arising from the same physical work from a gate whose answer was already wired by the fixture.
