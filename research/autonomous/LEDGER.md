@@ -248,6 +248,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 242 · shared-recurrence-minimum-fuel | [Frozen assay and full archive](experiments/242-shared-recurrence-minimum-fuel/) | Two hidden reload contexts share a bounded recurring two-unit upper valve at offered minimum eight; smaller tested laws still miss. | 242 |
 | 243 · recurrent-common-preparation | [Frozen assay and full archive](experiments/243-recurrent-common-preparation/) | One common two-unit pre-mount pulse creates a recurring cheap basin across two hidden reloads, bounding retained mass without learning h. | 243 |
 | 244 · delayed-completion-path | [Frozen assay and full archive](experiments/244-delayed-completion-path/) | A separate receipt-driven mechanical token replaces instantaneous return sensing under all tested delays; losing it strands material. | 244 |
+| 245 · recurrent-completion-handshake | [Frozen assay and full archive](experiments/245-recurrent-completion-handshake/) | Local clearing of the previous completion contact permits new fuel while the physical signal still retracts; stale ungated return defeats the second job. | 245 |
 
 ## Consolidation rule
 

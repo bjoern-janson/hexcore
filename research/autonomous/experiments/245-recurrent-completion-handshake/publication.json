@@ -1,0 +1,11 @@
+{
+  "ident": 245,
+  "slug": "recurrent-completion-handshake",
+  "verdict": "Local clearing of the previous completion contact permits new fuel while the physical signal still retracts; stale ungated return defeats the second job.",
+  "bundle_sha256": "79eee473d29325552c33a527d85e4ebfc5d6ceff04c73de8943526012fed3c74",
+  "bytes": 62025,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
