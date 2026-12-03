@@ -1,0 +1,11 @@
+{
+  "ident": 389,
+  "slug": "cross-role-physical-trails",
+  "verdict": "Two unrelated accepted jobs can physically compose a new path without a role label; reversing one approach or making overlap merely geometric defeats the local rule.",
+  "bundle_sha256": "a01d9054a0264f40572e5355750afde8f865043dc4fe8af601cf3f44f94f805a",
+  "bytes": 149227,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

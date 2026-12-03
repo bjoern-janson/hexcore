@@ -1,0 +1,3 @@
+# Can two independently useful jobs build a third without selecting it?
+
+Freeze December 3 UTC. 388 used a single source-to-task path whose wear can form incident pores. Now require a genuinely new useful source-to-sink path not already in either original route. Test whether local material residues from two actual unrelated accepted jobs can compose automatically. Compare identical stock in one job, random same-contact deposition, stronger geometric placement, explicit per-role trail labels versus no labels, and physical missing-overlap controls. No future role or reinforcement threshold learned from delivered test outcomes.
