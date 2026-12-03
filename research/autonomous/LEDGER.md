@@ -482,6 +482,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 476 · local-load-relief | [Frozen assay and full archive](experiments/476-local-load-relief/) | A true relief action can construct a safe useful window, but real refill or premature waste defeats broad local relief. | 476 |
 | 477 · useful-counterload | [Frozen assay and full archive](experiments/477-useful-counterload/) | A genuinely matched old output can construct useful new counterload, replacing a separate vent, but exact ordinary timing and physical persistence remain necessary. | 477 |
 | 478 · concurrent-counterload | [Frozen assay and full archive](experiments/478-concurrent-counterload/) | A true simultaneous opposed stroke can replace persistent relief in its real overlap, while staggered duties still need genuine pressure carry. | 478 |
+| 479 · counterload-force-floor | [Frozen assay and full archive](experiments/479-counterload-force-floor/) | Net balance does not certify productive force or provenance; co-presence, actual work floors and opposed scope independently constrain a correct coupled action. | 479 |
 
 ## Consolidation rule
 

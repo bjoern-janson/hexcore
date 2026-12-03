@@ -1,0 +1,3 @@
+# Does balanced counterload certify that enough useful motion exists?
+
+Freeze before implementation. Study 478's real opposed coupling was supplied. Test whether a physically measured small residual pressure can replace separate proof that both productive motions actually exist. Distinguish balance, actual held role co-presence and sufficient absolute stroke force. Compare naive low-net threshold, authentic co-presence, phase-local minimum-force interlock, and a genuine conventional fully observed load reference. Include unrelated compensating old pressure and same-coordinate false cancellation.

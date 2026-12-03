@@ -1,0 +1,11 @@
+{
+  "ident": 479,
+  "slug": "counterload-force-floor",
+  "verdict": "Net balance does not certify productive force or provenance; co-presence, actual work floors and opposed scope independently constrain a correct coupled action.",
+  "bundle_sha256": "49a91c55d9159b7a1ee2f34ac36ce00976a3afa64f226a3799758dd9d50a616c",
+  "bytes": 88911,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
