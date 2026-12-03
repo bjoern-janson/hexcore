@@ -100,6 +100,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 094 · voter-seam | [Frozen assay and full archive](experiments/094-voter-seam/) | Local copying preserves order around the seam, not an unrestricted identity label. | 94 |
 | 095 · tag-query-envelope | [Frozen assay and full archive](experiments/095-tag-query-envelope/) | Tag regimes favor different future parity queries; no single retained tag dominates unconditionally. | 95 |
 | 096 · tag-prior-shift | [Frozen assay and full archive](experiments/096-tag-prior-shift/) | Prior and future regime affect value even when physical retained evidence is fixed. | 96 |
+| 097 · excitable-phase | [Frozen assay and full archive](experiments/097-excitable-phase/) | Prepared phase persistence, formation from rest, and valid readout are separate finite-state facts. | 97 |
 
 ## Consolidation rule
 

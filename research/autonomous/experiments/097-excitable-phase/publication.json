@@ -1,0 +1,11 @@
+{
+  "ident": 97,
+  "slug": "excitable-phase",
+  "verdict": "Prepared phase persistence, formation from rest, and valid readout are separate finite-state facts.",
+  "bundle_sha256": "59089823af5fbd5e4f632a11b26637fcd9c10dd1bd93f45b1d4bfddcbe732efc",
+  "bytes": 2846891,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
