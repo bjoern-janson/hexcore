@@ -237,6 +237,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 231 · late-query-option-states | [Frozen assay and full archive](experiments/231-late-query-option-states/) | Retaining all independently selected late endpoint queries provably needs more states than a known query; one-slot contact delivers each without prediction. | 231 |
 | 232 · option-budget-regret | [Frozen assay and full archive](experiments/232-option-budget-regret/) | Perfect present accuracy hides a range of future query errors; exact state budgets and independently selected asks separate retention from forecasting. | 232 |
 | 233 · ambiguous-epoch-context | [Frozen assay and full archive](experiments/233-ambiguous-epoch-context/) | Identical admitted inputs can require distinct restart semantics; a supplied boundary or paid context bit repairs the missing distinction. | 233 |
+| 234 · contingent-context-budget | [Frozen assay and full archive](experiments/234-contingent-context-budget/) | Keeping both possible first contacts reduces paid context checks by about three quarters, exactly when a common material answer remains possible. | 234 |
 
 ## Consolidation rule
 

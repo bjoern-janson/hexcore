@@ -1,0 +1,11 @@
+{
+  "ident": 234,
+  "slug": "contingent-context-budget",
+  "verdict": "Keeping both possible first contacts reduces paid context checks by about three quarters, exactly when a common material answer remains possible.",
+  "bundle_sha256": "92bfa5b2882dfdcf2267e3e2c773de5023ca8abb2b2d69339161da0377a9cde6",
+  "bytes": 8727,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
