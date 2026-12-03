@@ -44,7 +44,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–028 cover the first 280; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–029 cover the first 290; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
@@ -75,3 +75,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 027](consolidations/027.md) and [the recurrent one-spare integration](integration/collision-reserve/) distinguish fair searching, physically timely contact, deadline evidence and extra early action.
 
 [Consolidation 028](consolidations/028.md) and [shared named passage](integration/shared-named-bypass/) account for physical recruitment, maintained contact, conserved identity and locally failed joint passage.
+
+[Consolidation 029](consolidations/029.md) and [the shared returned-material courier](integration/shared-material-courier/) distinguish physically preserved work, material reuse, local remount and scheduling.

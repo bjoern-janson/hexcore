@@ -1,0 +1,7 @@
+# Integration 016 · real round-trip material sharing under cyclic acquisition
+
+[Study 290](../../experiments/290-shared-material-courier/) combines each 289 module's independently observed crossings, actual pressure-free detent work, returned conserved atoms and full physical remount with one exclusive courier shared across two modules. The courier carries the same atom out and back and keeps the selected source role until it is genuinely unloaded or directly remounted. Each module has sizes one through three and path length one or two. Across the 36 pairs, the cyclic control proves no incomplete effective terminal state and no cycle that lacks either actual crossing at either source.
+
+Free access at a neutral point defeats the combined promise in every matched pair. An actual repeatedly productive module can take every courier, while its rival is only enabled during the recurring neutral instants. These are explicit weak-fair starvation witnesses, not missed continuously enabled actions. Another deliberately anonymous return alternative reaches wrong-source delivery. With correctly routed cycling one shared carrier suffices in place of two, but the prior physical turn, route identity, waiting and actual trajectory remain. No bound on wall time or claim about unrelated source layouts follows.
+
+This integration avoids a global joint remount barrier; it does not avoid acquisition coordination. [Consolidation 029](../../consolidations/029.md).

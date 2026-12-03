@@ -58,6 +58,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Transporting named work on one side route](research/autonomous/integration/shared-named-bypass/) avoids a duplicate identity channel, but a usable passing bay does not by itself ensure a local rule can coordinate passage. Fixed yields can deadlock physically feasible layouts.
 
+[Durable partial work and shared material return](research/autonomous/consolidations/029.md) let short safe attempts accumulate and two independently remounted routes use one carrier. The correct physical release, conserved stock and cyclic acquisition still matter.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

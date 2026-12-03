@@ -70,3 +70,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Local recruitment does not guarantee legal composition
 
 [Studies 271–280](consolidations/028.md) test material clamps, named handoff and vacancy. A physical implementation can reproduce a conventional last-receipt policy and separate named safety from stabilization. Tags can ride an already useful route, but even a functioning bay and continuously available work cannot guarantee successful joint passage without an appropriate arbitration mechanism.
+
+## Durable work without predicting a future opening
+
+[Studies 281–290](consolidations/029.md) move selected requirements from diagnosis into causal guarantees: a protected local clearance sets the action boundary; actual deposited work can survive safe abort; independently remounted chemical-free material roles really reuse the same packets. Sharing a real carrier closes recurring service only with identity and local ordering accounted. None of these proofs substitutes a favorable aggregate for effective pathwise work.

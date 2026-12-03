@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–280 are published and verified. Start after the newest completed ledger entry; study 281 is the first planned step after this checkpoint.
-2. The first 280 studies are consolidated. Consolidate at 290 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–290 are published and verified. Start after the newest completed ledger entry; study 291 is the first planned step after this checkpoint.
+2. The first 290 studies are consolidated. Consolidate at 300 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 280](experiments/280-shared-bypass-named-flow/) lets genuinely named opposing travel share a real passing bay while old work remains live. The supplied local yield deadlocks in 36 of 66 offline-feasible layouts. [Consolidation 028](consolidations/028.md) isolates coordination, physical setting, tag movement and true reachability.
+[Study 290](experiments/290-shared-material-courier/) closes two balanced material recurrences using a single conserved round-trip courier and cyclic acquisition. Restoring free selection admits a real infinitely productive competitor that starves its rival. [Consolidation 029](consolidations/029.md) separates transport, storage, local phase, and scheduling.
 
-## Study 281: can a local bay choose its own passing priority?
+## Study 291: can the empty physical tour replace a separate fair-turn register?
 
-[Frozen prospective protocol](frontier/281-protocol.md). Test symmetric competing contact, timely acquisition and physical tie breaking under hidden relative arrival. Count arbitral state and propagation, not just anonymous motion; retain unsupported arrival/geometry counterexamples. After assaying local arbitration, investigate whether more generally a path can be physically recruited rather than assuming any useful bay already exists.
+[Frozen prospective protocol](frontier/291-protocol.md). Test physical empty routing versus a neutral dock and cursor, count actual idle motion, and distinguish persistent readiness from repeated short exposure. Do not count a supplied directed route as learned arbitration. Look next at whether local environment can provide continued exploration without precertifying which route matters.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/028.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/029.md).

@@ -63,3 +63,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **261–270.** Passive exploration requires timely physical support, not just positive marginal opportunity. Relative order and timely service can substitute for each other in bounded matched families. A conserved spare with local receipt exclusion can recover its early spend in an actual idle tail. [Consolidation 027](consolidations/027.md).
 
 - **271–280.** A mobile clamp can use actual receipt as its memory, and local mechanical hold plus authorization can remove paid stabilization stock. Physical tags can ride an appropriate shared route without duplicate transport, but an independent passing bay and timing order still matter. [Consolidation 028](consolidations/028.md).
+
+- **281–290.** Actual entry acquires local role; actual clearance can preserve future return; durable physical work survives bounded retries; real packet reuse and independent remount compose recurring roles. One courier suffices with correctly routed cyclic acquisition in the matched product. [Consolidation 029](consolidations/029.md).
