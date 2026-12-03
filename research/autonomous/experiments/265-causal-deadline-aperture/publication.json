@@ -1,0 +1,11 @@
+{
+  "ident": 265,
+  "slug": "causal-deadline-aperture",
+  "verdict": "Even globally optimal causal use of immediate urgency misses 12 feasible tapes; an irreducible pair exposes the earlier choice requirement.",
+  "bundle_sha256": "c068d094a87cfd626a265a4cee477da86d6f6ac3158335f8483f1cee4819d593",
+  "bytes": 45177,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
