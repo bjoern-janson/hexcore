@@ -60,6 +60,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 054 · avalanches-readout-cut | [Frozen assay and full archive](experiments/054-avalanches-readout-cut/) | Changing the observation channel exposes indefinitely distinguishable responses for some repeated single queries. | 54 |
 | 055 · reuse-readout-memory | [Frozen assay and full archive](experiments/055-reuse-readout-memory/) | One local settled bit, even before and after the query, does not support a reusable nonlinear table in these recurrent components. | 55 |
 | 056 · local-hole-readout | [Frozen assay and full archive](experiments/056-local-hole-readout/) | A temporal hole decoder obtains phase-independent nonlinearity by paying for multiple real query repetitions. | 56 |
+| 057 · hole-context | [Frozen assay and full archive](experiments/057-hole-context/) | An invariant state class can change the function of a fixed path/port/readout interface. | 57 |
 
 ## Consolidation rule
 
