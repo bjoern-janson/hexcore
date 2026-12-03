@@ -58,6 +58,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 052 · abelian-context | [Frozen assay and full archive](experiments/052-abelian-context/) | Driven context yields distinct truth tables in some paths; a standard modular counter exactly explains the recurrence. | 52 |
 | 053 · avalanches-reuse-bound | [Frozen assay and full archive](experiments/053-avalanches-reuse-bound/) | Fixed-threshold linear sink loss cannot give permanently reusable different answers under repeated additive queries. | 53 |
 | 054 · avalanches-readout-cut | [Frozen assay and full archive](experiments/054-avalanches-readout-cut/) | Changing the observation channel exposes indefinitely distinguishable responses for some repeated single queries. | 54 |
+| 055 · reuse-readout-memory | [Frozen assay and full archive](experiments/055-reuse-readout-memory/) | One local settled bit, even before and after the query, does not support a reusable nonlinear table in these recurrent components. | 55 |
 
 ## Consolidation rule
 
