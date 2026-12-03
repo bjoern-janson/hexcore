@@ -1,0 +1,11 @@
+{
+  "ident": 339,
+  "slug": "multirole-flow-interference",
+  "verdict": "A single simultaneous physical wave can cancel genuine role effects; two orthogonal same-energy waves preserve independent scores but not without a second phase.",
+  "bundle_sha256": "00a3394bac3a866953414d914b823cd4daa05a62b3b7081b74238d6eb294f21c",
+  "bytes": 220366,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
