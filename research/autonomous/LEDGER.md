@@ -312,6 +312,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 306 · clearance-by-return-tour | [Frozen assay and full archive](experiments/306-clearance-by-return-tour/) | A real returning chip replaces separate clearance records only for actually covered branch scope; shortest return can falsely release. | 306 |
 | 307 · scoped-physical-reuse | [Frozen assay and full archive](experiments/307-scoped-physical-reuse/) | Physically isolating stale branches allows safe early work in unaffected regions, but shared blocked throats defeat local reuse. | 307 |
 | 308 · quarantine-option-frontiers | [Frozen assay and full archive](experiments/308-quarantine-option-frontiers/) | Safe source-boundary closures dominate needless interior damage; small graphs do not yet force incompatible safe option sets. | 308 |
+| 309 · quarantine-reconfiguration | [Frozen assay and full archive](experiments/309-quarantine-reconfiguration/) | Individually safe future goals can lack both a joint safe setting and an affordable contingent switch without an extra shutter or atomicity. | 309 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 309,
+  "slug": "quarantine-reconfiguration",
+  "verdict": "Individually safe future goals can lack both a joint safe setting and an affordable contingent switch without an extra shutter or atomicity.",
+  "bundle_sha256": "b8c3910239ee47dabfc20c1eb0ec79a48d6a427e50dc69ad5955e158a5ede767",
+  "bytes": 15859,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
