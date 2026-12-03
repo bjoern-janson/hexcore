@@ -1,0 +1,11 @@
+{
+  "ident": 307,
+  "slug": "scoped-physical-reuse",
+  "verdict": "Physically isolating stale branches allows safe early work in unaffected regions, but shared blocked throats defeat local reuse.",
+  "bundle_sha256": "a8361abda025a12123b736b9e415e5508554ca71e1021cfd101199cca9eb7d09",
+  "bytes": 184983,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -310,6 +310,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 304 · remote-eligibility-clearance | [Frozen assay and full archive](experiments/304-remote-eligibility-clearance/) | Remote stale eligibility needs causal arrival, nonrecycled physical identity, or explicit blocked-reuse timing instead of an assumed free sweep. | 304 |
 | 305 · physical-epoch-reclamation | [Frozen assay and full archive](experiments/305-physical-epoch-reclamation/) | Finite identity reuse needs actual retirement proof; safe waiting can exhaust capacity where modulo recycling only appears to keep serving. | 305 |
 | 306 · clearance-by-return-tour | [Frozen assay and full archive](experiments/306-clearance-by-return-tour/) | A real returning chip replaces separate clearance records only for actually covered branch scope; shortest return can falsely release. | 306 |
+| 307 · scoped-physical-reuse | [Frozen assay and full archive](experiments/307-scoped-physical-reuse/) | Physically isolating stale branches allows safe early work in unaffected regions, but shared blocked throats defeat local reuse. | 307 |
 
 ## Consolidation rule
 
