@@ -1,0 +1,11 @@
+{
+  "ident": 178,
+  "slug": "integer-probabilistic-permission",
+  "verdict": "Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk.",
+  "bundle_sha256": "670f9f30b593d38f68cf60f52820308b43c1e76d636ac17ea6ad0c5021aa35c3",
+  "bytes": 31628,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

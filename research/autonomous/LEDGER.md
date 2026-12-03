@@ -181,6 +181,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 175 · integer-settling-observer | [Frozen assay and full archive](experiments/175-integer-settling-observer/) | A pooled one-bit settling flag may require every bond; a separate later read removes false terminal reports even with every strict event sensed. | 175 |
 | 176 · integer-report-powers-act | [Frozen assay and full archive](experiments/176-integer-report-powers-act/) | A passive report can release one real unit but the direct tap spends its source; prepaid energy does not prevent false forwarding of transient reports. | 176 |
 | 177 · integer-certified-physical-delivery | [Frozen assay and full archive](experiments/177-integer-certified-physical-delivery/) | A guarded source and completed quiet-dissipation sweep prevent false forwarding, but the guard also changes which histories can report. | 177 |
+| 178 · integer-probabilistic-permission | [Frozen assay and full archive](experiments/178-integer-probabilistic-permission/) | Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk. | 178 |
 
 ## Consolidation rule
 
