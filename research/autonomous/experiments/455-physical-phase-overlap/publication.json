@@ -1,0 +1,11 @@
+{
+  "ident": 455,
+  "slug": "physical-phase-overlap",
+  "verdict": "Real contiguous occupancy and aperture width close phase aliases by modular coverage; patchy contact sets and finite deadlines defeat the scalar shortcut.",
+  "bundle_sha256": "9f7fac3c9ab29efcc247ec85c201b5b896cf2b312e45b7e518e8d5d546d72088",
+  "bytes": 73861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# How much real contact overlap removes a periodic alias without jitter?
+
+Freeze before implementation. 454 distinguished mathematical eventual support from useful deadline guarantees. Here true returning occupancy and port receptivity are each consecutive physical windows of independently recurring clocks. Compare widening actual packet availability versus widening actual port aperture at equal total extra window width, against ordinary stationary hold. Test phase coverage condition based on their actual residue masks, then defeat the width shortcut with nonconsecutive wear or unavailable aperture slots. No more than one conserved unit may be spent.

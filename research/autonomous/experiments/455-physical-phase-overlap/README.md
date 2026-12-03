@@ -1,0 +1,7 @@
+# 455. Two live physical windows can close a phase gap without jitter
+
+If the carrier period is p and the receiver period is q, compatible recurrence depends on residue differences modulo gcd(p,q). A consecutive carrier window of size u and a consecutive gate window of size v cover every relative phase exactly when u+v−1 reaches that gcd. Elongating packet availability or receptivity therefore has the same *eventual residue budget* in this model, even though prolonging transport custody and holding a physical gate open are different mechanisms.
+
+In 1,225 contiguous-window allocations, the threshold correctly identifies the 1,113 with eventual all-phase transfer. Only 867 allocations finish inside the first 12 ticks for all phases. Mathematical compatibility does not pay warmup or elapsed motion. Across 41,209 contiguous physical phase cases, 39,465 eventually rendezvous, 38,855 within 24 ticks and 36,949 within 12 ticks.
+
+Use the same number of real available slots with a decimated window, and 52 allocations satisfy the numerical threshold but still have missing phases. With packet period two and only one live slot, receiver period four and live offsets {0,2}, both receiver openings are on the same parity. Their count is two, their usable relative coverage one. The exact difference of actual available residue sets still works. This is modular geometry applied to real window custody, not elimination of time or of a reliable physical grant.

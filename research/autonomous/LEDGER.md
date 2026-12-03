@@ -458,6 +458,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 452 · circulating-work | [Frozen assay and full archive](experiments/452-circulating-work/) | A true traversing reserve can preserve a physical option without parking, but periodic phase gaps, real wear and response time defeat ordinary holding equivalence. | 452 |
 | 453 · circulation-phase-alias | [Frozen assay and full archive](experiments/453-circulation-phase-alias/) | Both real processes may recur without a rendezvous; a genuine retiming stall changes which alias occurs rather than eliminating phase and custody costs. | 453 |
 | 454 · circulation-phase-jitter | [Frozen assay and full archive](experiments/454-circulation-phase-jitter/) | Genuine random delay gives full possible phase access but not reliable finite service; exact worst remains 1 in 256 while ordinary planned phase and custody are stronger. | 454 |
+| 455 · physical-phase-overlap | [Frozen assay and full archive](experiments/455-physical-phase-overlap/) | Real contiguous occupancy and aperture width close phase aliases by modular coverage; patchy contact sets and finite deadlines defeat the scalar shortcut. | 455 |
 
 ## Consolidation rule
 
