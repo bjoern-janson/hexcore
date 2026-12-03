@@ -161,6 +161,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 155 · exclusion-ingress-validity | [Frozen assay and full archive](experiments/155-exclusion-ingress-validity/) | A sound one-neighbor stale-proof gate can miss every actual safe opening; bounded nonuniform clipping preserves a stronger proof-chain invariant. | 155 |
 | 156 · exclusion-staggered-ingress | [Frozen assay and full archive](experiments/156-exclusion-staggered-ingress/) | A sound uniform reset can enable a future unsafe hop after two ordinary moves; clipping preserves the whole proof chain at the same reach. | 156 |
 | 157 · exclusion-reconvergent-routes | [Frozen assay and full archive](experiments/157-exclusion-reconvergent-routes/) | Joined routes have both stale-proof failures and real rear interference; restoring every certificate does not guarantee safe motion. | 157 |
+| 158 · exclusion-merge-recoverability | [Frozen assay and full archive](experiments/158-exclusion-merge-recoverability/) | Perfect sensing cannot recover many roomy merge states; simultaneous motion and temporary reversal restore distinct subsets. | 158 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 158,
+  "slug": "exclusion-merge-recoverability",
+  "verdict": "Perfect sensing cannot recover many roomy merge states; simultaneous motion and temporary reversal restore distinct subsets.",
+  "bundle_sha256": "31c6430e890d811da5bd705b89887db8ae8e575c329184e3dcdbb344ad5d5638",
+  "bytes": 14309,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
