@@ -1,0 +1,11 @@
+{
+  "ident": 371,
+  "slug": "conserved-carrier-cohort",
+  "verdict": "Parallel exploration buys true elapsed response but not necessarily physical option coverage under shared conserved stock; sequential reuse wins the generous tested window.",
+  "bundle_sha256": "09a151edca11dacc799495fe67127c43fb7ad9f0ffd5b3d6e47330f25476c66d",
+  "bytes": 227634,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
