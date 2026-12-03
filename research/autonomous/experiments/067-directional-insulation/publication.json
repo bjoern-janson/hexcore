@@ -1,0 +1,11 @@
+{
+  "ident": 67,
+  "slug": "directional-insulation",
+  "verdict": "Directed transfer removes avoidable restoration work while keeping the observed trace.",
+  "bundle_sha256": "8ff84ef71c2ade4401ef15bf5d3dfb1daebfca7e1f25871c370c04d11f9f9992",
+  "bytes": 13026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

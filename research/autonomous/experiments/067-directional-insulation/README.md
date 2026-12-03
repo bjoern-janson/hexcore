@@ -1,0 +1,9 @@
+# Remove computation-neutral reciprocal activity
+Replacing each two-way articulation by a directed child-to-parent drain preserves the entire projected trace and settled operation. Parent no longer burns descendants just to restore them. The real physical comparison supplied directed connections and different root thresholds, but no new adaptive mechanism, buffer, clock or message. Direct signed conservation and toppling counts agree across 360 directed/undirected checked transitions. This does not preserve any unmodeled downlink service; the original reciprocal activity did no useful work in the declared interface.
+
+At 8 modules and 1,536 simultaneous responses, topples: chain **25,357,928→2,590,057** (89.79% reduction, still 7.05× detached); binary **11,662,593→1,398,337** (88.01%, still 3.81×); star **8,726,656→923,147** (89.42%, still 2.51×). Detached requires 367,267 in the same trace. No errors for compatible root in all tested streams; an incompatible weight-8 link gives precisely the old observable failures because the projected trajectory is unchanged. Upward drainage still physically propagates; bypassing reciprocal burning does not remove its cost. Counts are idealized operations, not wall power. Settled observations and a fixed externally supplied directional interface are required.
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `8ff84ef71c2ade4401ef15bf5d3dfb1daebfca7e1f25871c370c04d11f9f9992`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

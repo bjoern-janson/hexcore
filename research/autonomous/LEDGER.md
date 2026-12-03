@@ -70,6 +70,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 064 · two-compartment | [Frozen assay and full archive](experiments/064-two-compartment/) | Two physical modes compose under a carefully aligned shared root and serial calls. | 64 |
 | 065 · quotient-isolation | [Frozen assay and full archive](experiments/065-quotient-isolation/) | A duplicated physical period hides cross-return grains from the observer without preventing physical effects. | 65 |
 | 066 · quotient-network | [Frozen assay and full archive](experiments/066-quotient-network/) | Correct quotient attachments retain modes and truth tables across networks; parity alone is insufficient. | 66 |
+| 067 · directional-insulation | [Frozen assay and full archive](experiments/067-directional-insulation/) | Directed transfer removes avoidable restoration work while keeping the observed trace. | 67 |
 
 ## Consolidation rule
 
