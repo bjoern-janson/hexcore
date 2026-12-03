@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–360 are published and verified. Start after the newest completed ledger entry; study 361 is the first planned step after this checkpoint.
-2. The first 360 studies are consolidated. Consolidate at 370 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–370 are published and verified. Start after the newest completed ledger entry; study 371 is the first planned step after this checkpoint.
+2. The first 370 studies are consolidated. Consolidate at 380 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 360](experiments/360-carried-frontier-integration/) confirms that genuine nonbinding probes, a physically coupled scope and a real final reuse of the same material can tolerate some physical change. Matched count-only and out-of-scope change remain failures. [Consolidation 036](consolidations/036.md) prices the differences.
+[Study 370](experiments/370-learned-reversible-bond-integration/) composes real returned structure and a future conditional remount. In the finite fixture ordinary reaction outperforms always undertaking a genuine proactive detachment; there is no free forecasting in quiet pre-cue time. [Consolidation 037](consolidations/037.md) retains the distinctions.
 
-## Study 361: can persistent route structure actually form?
+## Study 371: can multiple actual exploratory carriers preserve more options under one shared stock?
 
-[Prospective protocol](frontier/361-protocol.md). Return to structural exploration. Let true interactions create a sparse conducting route, on a supplied physical scaffold with no route result supplied, and compare equal material and true future options to conventional geometry.
+[Prospective protocol](frontier/371-protocol.md). Compare precise equal travel/material, genuine return interference, phase scope and independent established controls.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/036.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/037.md).

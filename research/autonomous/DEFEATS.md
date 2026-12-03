@@ -77,3 +77,5 @@ Verified entries will be appended with their backfilled evidence.
 - **341–350.** Enough stock and a fair clock do not imply affordable repair; strict leveling, blind timers, fixed turn parity, authentic single-anchor laps, and random resampling with stale reference each fail a genuine reachable task. Less stationary memory is not a finite-speed advantage. [Consolidation 035](consolidations/035.md).
 
 - **351–360.** Silence, stale source depletion, partial faces, two clean tours, presupposed safe first choice, positive-link pins and historical count all fail genuine changed physical roles. Hard scope stays hard after a truthful query. [Consolidation 036](consolidations/036.md).
+
+- **361–370.** Freeing stock without reaching it, imprinting latest ancestry, tail-first reverse, symbolic shortcut, global rooted progress, unconditional transfer and pre-cue costless guarantee each fail specific physical comparators. [Consolidation 037](consolidations/037.md).

@@ -1,0 +1,7 @@
+# Integration 024: earned structure with a physically reversible bond
+
+[Full study 370 evidence](../../experiments/370-learned-reversible-bond-integration/) · [Consolidation 037](../../consolidations/037.md).
+
+A sparse actual scaffold can acquire a retained mobile link through real current training and a returned material step. The same link can be paid into the other route after a true later cue. In the compact triangle, even blind first physical installation gives the same learned orientation as the returned mechanism, defeating a route-learning advantage in that fixture. The real continued work is more informative: 5,440 reversible true reversal cases meet both obligations versus 5,120 sticky. Early honest transfer rescues 104 cases lost by reacting but loses 240 that wait-and-pivot would solve. A physically motivated guard measures real warning time but costs some no-cue prework and achieves 5,388, not a universal advantage.
+
+The composed model literally needs both old work and the new physical act to succeed. Neither an archived record nor a logical flag may declare old custody gone. Same stock can keep more than one eventual choice affordable when actual remount fits the remaining clock and true link is installed; simultaneous required service, outside roles, real cut or short cue remain limitations. The stronger alternative second mount adds material and real route access. No hardware thesis, general intelligence or optimal foresight is claimed.

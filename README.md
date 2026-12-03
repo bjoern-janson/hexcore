@@ -74,6 +74,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [A retiring physical pilot and an expanding guarded frontier](research/autonomous/integration/retiring-pilot-guarded-frontier/) allow some structural change while preserving bounded correctability. Genuine pre-action observation, current physical capacity and actually reachable final action remain separate.
 
+[Genuinely learned bonds and a reversible future-role attachment](research/autonomous/integration/learned-reversible-bond/) compose with paid old-work constraints. Structural learning can entrench familiar paths; honest reactive flexibility helps more than unconditional anticipation in this bounded test.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

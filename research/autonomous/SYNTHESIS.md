@@ -102,3 +102,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Physical permission can survive change without preserving every detail
 
 [Studies 351–360](consolidations/036.md) distinguish no event, actual negative event, and truth that survives physical evolution. Real stock can do both inquiry and later provision when return and retirement truly occur. A physically grounded capacity-plus-affordance condition can preserve valid action while letting other topology change. Cheaper fixed-template targets still do not imply genuinely novel extensions, and the [bounded guarded-pilot composition](integration/retiring-pilot-guarded-frontier/) fails outside its retained scope.
+
+## Physical learning can create or consume future options
+
+[Studies 361–370](consolidations/037.md) form conditioned conducting structure through actual return and conserve material when it expires or moves. A local improvement in current service can lengthen real future pair routes. [Reversible material](integration/learned-reversible-bond/) can support contingent choices without prediction only where actual remount, old duties and warning time are affordable. Genuine minimal learning is not demonstrated solely by optimizing for the currently active role.
