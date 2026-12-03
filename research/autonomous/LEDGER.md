@@ -255,6 +255,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 249 · courier-arbitrary-finite-supply | [Frozen assay and full archive](experiments/249-courier-arbitrary-finite-supply/) | Persistent receipt and local work allow one completion courier to finish two arbitrary finite jobs; one-shot feedback strands later surplus. | 249 |
 | 250 · shared-recurrent-courier | [Frozen assay and full archive](experiments/250-shared-recurrent-courier/) | A recurrent physical workload can starve a shared courier under weak fairness; preserving cyclic route position bounds intervening visits. | 250 |
 | 251 · courier-depletion-fairness | [Frozen assay and full archive](experiments/251-courier-depletion-fairness/) | Actual local depletion cannot prevent starvation under adversarial refill; refractory storage restrictions move rather than erase the fairness state. | 251 |
+| 252 · courier-metered-delay | [Frozen assay and full archive](experiments/252-courier-metered-delay/) | Cyclic visit fairness does not bound actual returned units; a finite mechanical quantum adds a real work bound while increasing visits. | 252 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 252,
+  "slug": "courier-metered-delay",
+  "verdict": "Cyclic visit fairness does not bound actual returned units; a finite mechanical quantum adds a real work bound while increasing visits.",
+  "bundle_sha256": "e724fdc4a02b6a947a314bec226aec7aa159122668a7b02a660da521a77ccbdd",
+  "bytes": 34751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
