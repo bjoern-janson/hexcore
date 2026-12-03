@@ -1,0 +1,11 @@
+{
+  "ident": 423,
+  "slug": "held-prefix-local-admission",
+  "verdict": "A real reversible prefix can move before the required observation and bind at the receiver in time; custody, slot ordering and continued compatibility delimit that elimination.",
+  "bundle_sha256": "e743a87e42098ba2feb77d996abb4af409b765e720dc9d697b7be1533a673e29",
+  "bytes": 57890,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
