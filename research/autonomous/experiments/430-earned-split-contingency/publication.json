@@ -1,0 +1,11 @@
+{
+  "ident": 430,
+  "slug": "earned-split-contingency",
+  "verdict": "A genuinely installed feeder and body-metered double payload compose with durable serial physical acceptance; wrong geometry, mass metering or seat loss defeat the same composition.",
+  "bundle_sha256": "90261827309faa7e04cbefd7d4d204c1c074245f4148c2b61e7322a2f6bfd3cf",
+  "bytes": 59421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
