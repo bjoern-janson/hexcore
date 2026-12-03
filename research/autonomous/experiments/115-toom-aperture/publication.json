@@ -1,0 +1,11 @@
+{
+  "ident": 115,
+  "slug": "toom-aperture",
+  "verdict": "Toom orientation changes whether a pinned aperture can reverse stored state under matched control.",
+  "bundle_sha256": "6d7494c33006ec2b7891bc5dc07436e8b5f3280337dfdd08103d314e19409910",
+  "bytes": 191078,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

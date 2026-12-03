@@ -118,6 +118,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 112 · excitable-elastic-bond | [Frozen assay and full archive](experiments/112-excitable-elastic-bond/) | Locally openable and healable bonds expose a large state space but no persistent final activity in the declared arm. | 112 |
 | 113 · excitable-weld | [Frozen assay and full archive](experiments/113-excitable-weld/) | A non-reopening material status preserves winding while sacrificing later repair. | 113 |
 | 114 · excitable-local-permission | [Frozen assay and full archive](experiments/114-excitable-local-permission/) | A renewable local unlock authenticates timing without buying robust reversal. | 114 |
+| 115 · toom-aperture | [Frozen assay and full archive](experiments/115-toom-aperture/) | Toom orientation changes whether a pinned aperture can reverse stored state under matched control. | 115 |
 
 ## Consolidation rule
 
