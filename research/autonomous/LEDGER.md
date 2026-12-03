@@ -94,6 +94,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 088 · bridge-agitation | [Frozen assay and full archive](experiments/088-bridge-agitation/) | Environmental flip rates supply information about axes without supplying action labels. | 88 |
 | 089 · bridge-axis-anchor | [Frozen assay and full archive](experiments/089-bridge-axis-anchor/) | Unknown rate alignment reinstates the symmetry; independently calibrated auxiliary evidence is required. | 89 |
 | 090 · voter-options | [Frozen assay and full archive](experiments/090-voter-options/) | Topology changes how opposed boundary activities are retained; conventional FIFO and equal-memory comparators bound interpretation. | 90 |
+| 091 · voter-ancestry | [Frozen assay and full archive](experiments/091-voter-ancestry/) | Source ancestry separates real record survival from accessible readout in the two-boundary voter model. | 91 |
 
 ## Consolidation rule
 

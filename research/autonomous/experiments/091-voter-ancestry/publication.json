@@ -1,0 +1,11 @@
+{
+  "ident": 91,
+  "slug": "voter-ancestry",
+  "verdict": "Source ancestry separates real record survival from accessible readout in the two-boundary voter model.",
+  "bundle_sha256": "a81d0e9431e95594dd34ef7b0527cfc763b4bfa41637e8bd4f781bd92a1d7c7e",
+  "bytes": 3336523,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
