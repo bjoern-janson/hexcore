@@ -11,3 +11,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **011–020 · Second consolidation.** Preserve event correspondence, narrow what a diagnostic needs to observe, and separate genuine silence from late observable evidence. Model savings move into topology, transient identity, coverage or observation budget. [Costs and surviving controls](consolidations/002.md).
 
 - **021–030 · Third consolidation.** Bounded-cost reach can grow without new closure, and safe reuse demands match to the continuation and in-flight generation. [Scoped conclusions](consolidations/003.md).
+
+- **031–040 · Fourth consolidation.** An independent witness, a behaviorally sufficient actuator interface and a preserved route invariant do different work. [Durable comparisons](consolidations/004.md).

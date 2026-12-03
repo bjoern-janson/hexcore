@@ -15,3 +15,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 002](consolidations/002.md) tests reply correspondence, diagnostic timing, and the exact cost of a silent fault. It documents what remains when a clock, observer, or sampler is removed.
 
 [Consolidation 003](consolidations/003.md) records defeats of fixed authority, transfer outside a validated promise, and controller savings that actually came from supplied event logic.
+
+[Consolidation 004](consolidations/004.md) separates witness correctness, controller memory, and local routing reach.

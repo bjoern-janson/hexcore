@@ -11,3 +11,5 @@ Verified entries will be appended with their backfilled evidence.
 - **011–020 · Second consolidation.** Fixed rival direction misses finite target; first-reply-only drops required pairing evidence; countdown-free cueing fails silent faults and is impaired by misalignment. [Exact and empirical limits](consolidations/002.md).
 
 - **021–030 · Third consolidation.** Strict authority, supplied event expressivity and underspecified shortcut validation all failed broader interpretations under independent controls. [Defeat and resource accounting](consolidations/003.md).
+
+- **031–040 · Fourth consolidation.** Same-cause measurement, universal one-bit routing and unversioned concurrent shadow all fail in their respective declared domains. [Reference and action limits](consolidations/004.md).
