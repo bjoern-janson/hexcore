@@ -1,0 +1,11 @@
+{
+  "ident": 134,
+  "slug": "sandpile-overlap-identifiability",
+  "verdict": "Indistinguishable traces force different start/end answers even for a decoder that knows the query label.",
+  "bundle_sha256": "b7d6781a51b09ba91a057a16e9577501d98b38193c57c50435deea1ee09cc60d",
+  "bytes": 8958,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
