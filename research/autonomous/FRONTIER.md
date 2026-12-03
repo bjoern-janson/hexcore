@@ -28,7 +28,7 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/040.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/041.md).
 
 ## Current: 381, walkability must be produced
 
@@ -41,3 +41,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 401, preserve existing meaning while adding routes
 
 [Consolidation 040](consolidations/040.md) adds a critical negative form of adaptability: authentic new work can invalidate the interpretation of already viable old work. [401 frozen protocol](frontier/401-protocol.md) tests simple actual directional geometry and resource scope against an added physically independent channel, not a new assumed identity decoder.
+
+## Current: 411, physically certify the timing envelope
+
+[Consolidation 041](consolidations/041.md) tests the minimal integrated readout without claiming the body knows its own support. [411 frozen protocol](frontier/411-protocol.md) asks which true locally accessible evidence could establish the omitted impossibility assumptions in an evolving body.

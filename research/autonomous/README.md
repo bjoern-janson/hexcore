@@ -101,3 +101,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 039](consolidations/039.md): accepted old work can compose a new usable path without a future role label. This supports real later service in the aligned case but loses on opposed encounters, tight shared deadlines, and exhausted local fuel. The next test removes the supplied separation between old and new work.
 
 [Consolidation 040](consolidations/040.md) shows growth that really adds service while changing what an unchanged detector can safely infer. Increasing time makes a prior two-source guarantee fail in one exact replay.
+
+[Consolidation 041](consolidations/041.md) bounds the clock at which a two-source test may lose its meaning, tests conventional dynamic flow and verifies a bounded co-presence readout on the same physical body as genuine new useful work.

@@ -93,3 +93,7 @@ For each finding record what was removed, what was already supplied, and where t
 ## 040. More physical ability can weaken an unchanged inference
 
 [400](experiments/400-growth-provenance-integration/) shows a true new path that supports an existing label-free test and later useful work at one physical budget. Widen the clock on the same geometry and one source can now reach both supposed independent pockets. The rule's correctness, not its achievable output, was conditional on what was physically impossible. Freezing a previously viable graph or retesting after physical changes solves different problems. Use genuine extra origin observation or maintain physical separation only when the evidence supports that cost.
+
+## 041. Conditional sufficiency of physical time and standard flow
+
+[404](experiments/404-two-mouth-latency-bound/) proves the exact first alias clock for the homogeneous two-mouth, unit-link family. [405](experiments/405-multimouth-temporal-flow/) connects larger homogeneous allocation to standard dynamic flow, explicitly separating origin-specific matches. [410](experiments/410-unclocked-gated-growth-integration/) jointly verifies useful new service and old co-presence inference in a synchronized physically enforced envelope. It does not survive flexible launch. Pure later clock extension may invalidate lag interpretations while leaving earlier fully specified absolute receipt classes valid when prior physics is unchanged; new earlier motion can defeat those classes too.

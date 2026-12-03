@@ -1,0 +1,5 @@
+# Integration 028: Cheap physical clocks, expensive proof
+
+[Study 410](../../experiments/410-unclocked-gated-growth-integration/) combines actual earlier work growth, conserved later useful transport and local co-presence for a still-valid old two-source detector. A matched narrow physically synchronized fixture matches the true-tagged and exact-time bounds on the worked joint service. With flexible launches in the aligned old-stock case family, 86 constructible joint receipt pairs reduce to 46 under exact timestamps, ten under an exact lag catalogue, and zero under one physical monotone window or co-presence. The passive elimination therefore survives the enforced release envelope only.
+
+Pure longer horizon can expose new aliases of the same lag without changing any earlier exact full timestamp. A permitted earlier hold defeats the latter too. The experiment preserves a rejected shadow-coordinate model and the corrected replay, so a reused verifier does not mistake a shared name for physical adjacency.

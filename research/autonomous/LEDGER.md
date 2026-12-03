@@ -502,3 +502,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 039](consolidations/039.md) covers studies 381–390. [Integration 026](integration/use-built-service/) tests real sustained service on a path built by earlier independent work. Resume from the [391 frozen protocol](frontier/391-protocol.md).
 
 [Consolidation 040](consolidations/040.md) covers studies 391–400. [Integration 027](integration/growth-provenance/) combines true grown service with a tested old physical proof. Resume from [401 frozen protocol](frontier/401-protocol.md).
+
+[Consolidation 041](consolidations/041.md) covers studies 401–410. [Integration 028](integration/unclocked-gated-growth/) combines real work-grown transport with a minimal qualified old receipt test. Resume from [411 frozen protocol](frontier/411-protocol.md).
