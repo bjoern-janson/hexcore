@@ -27,3 +27,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **081–090 · Ninth consolidation.** Generic probes and physically uneven rates remove selected control steps only when the necessary action support and alignment survive. Storage, orientation and observable access remain independent burdens. [Comparison](consolidations/009.md).
 
 - **091–100 · Tenth consolidation.** Local phase guards can replace synchronized updates, where supplied ordering, neighbors and observability leave a controlled write path. Retained ancestry and recognized ancestry are different resources. [Matched cases](consolidations/010.md).
+
+- **101–110.** A local phase slip can certify a write after real topology changes, but a timely closure still costs control. [Consolidation 011](consolidations/011.md).

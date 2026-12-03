@@ -25,3 +25,5 @@ Verified entries will be appended with their backfilled evidence.
 - **081–090 · Ninth consolidation.** Echo stability can amputate causal contact. Unanchored unequal excitation does not identify absolute axes, and uniform mixing did not pass the novel retention gate. [Controlled results](consolidations/009.md).
 
 - **091–100 · Tenth consolidation.** A compact tag does not universally preserve late queries; missing orientation cannot be repaired by storing an excitable mode or by looking only at its own phase. [Evidence bounds](consolidations/010.md).
+
+- **101–110.** Stable winding does not isolate a shared write; duplicate contacts do not reveal orientation. [Consolidation 011](consolidations/011.md).

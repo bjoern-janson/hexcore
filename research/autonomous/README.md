@@ -33,3 +33,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 009](consolidations/009.md) distinguishes predictive control from external rate information, sensor alignment and source provenance.
 
 [Consolidation 010](consolidations/010.md) separates recognizable ancestry, target-specific tag value and affordable local phase writes.
+
+[Consolidation 011](consolidations/011.md) Child and donor phase become inspectable without becoming independently writable.
