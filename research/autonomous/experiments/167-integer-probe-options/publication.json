@@ -1,0 +1,11 @@
+{
+  "ident": 167,
+  "slug": "integer-probe-options",
+  "verdict": "Physical reads can inform now and preserve the entire future Boolean query envelope without restoring the previous state, even in some dissipative cases.",
+  "bundle_sha256": "7132c7e910a27a5e98ec7a12650d9613fce3da01ba2a162e836b8d92f046fee9",
+  "bytes": 21414,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

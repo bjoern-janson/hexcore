@@ -170,6 +170,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 164 · integer-spatial-memory | [Frozen assay and full archive](experiments/164-integer-spatial-memory/) | Coarse conservative relaxation retained no order beyond a count; adjacent drops exactly implement ordinary Abelian sandpile stabilization. | 164 |
 | 165 · two-port-integer-memory | [Frozen assay and full archive](experiments/165-two-port-integer-memory/) | A second physical inlet creates some robust order distinctions without explicit recording, but unrestricted queries and weakly mixed retention do not survive. | 165 |
 | 166 · integer-probe-restoration | [Frozen assay and full archive](experiments/166-integer-probe-restoration/) | A local swap can read a retained order distinction reversibly, but an enabled neighboring relaxation defeats exact restoration unless contained. | 166 |
+| 167 · integer-probe-options | [Frozen assay and full archive](experiments/167-integer-probe-options/) | Physical reads can inform now and preserve the entire future Boolean query envelope without restoring the previous state, even in some dissipative cases. | 167 |
 
 ## Consolidation rule
 
