@@ -1,0 +1,11 @@
+{
+  "ident": 313,
+  "slug": "output-grown-interlock",
+  "verdict": "The first honest outward receipt can physically seat its own pin without a spare, but only with protected bootstrap and actual atomic output.",
+  "bundle_sha256": "37d4d355496b526f6bec5fd9d72faf45c2e8a2f5367848dd970b29558db2e41c",
+  "bytes": 24536,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -316,6 +316,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 310 · directional-shared-quarantine | [Frozen assay and full archive](experiments/310-directional-shared-quarantine/) | A truly merged one-way boundary preserves both new options while actually draining old atoms; origin, capacity and fair shared admission still matter. | 310 |
 | 311 · reciprocal-quarantine-valve | [Frozen assay and full archive](experiments/311-reciprocal-quarantine-valve/) | Symmetric pressure either strands the final atom or admits reversal; atomic true drain works only with separately compatible load geometry. | 311 |
 | 312 · clearance-retired-valve | [Frozen assay and full archive](experiments/312-clearance-retired-valve/) | A genuine retirement-cleared temporary valve preserves safe later use; actual last material delivery can still leave live stale eligibility. | 312 |
+| 313 · output-grown-interlock | [Frozen assay and full archive](experiments/313-output-grown-interlock/) | The first honest outward receipt can physically seat its own pin without a spare, but only with protected bootstrap and actual atomic output. | 313 |
 
 ## Consolidation rule
 
