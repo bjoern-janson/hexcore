@@ -52,6 +52,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 046 · prefix-neutrality | [Frozen assay and full archive](experiments/046-prefix-neutrality/) | Matching transported group prefixes certify a subset of neutral merges without a full expensive readout. | 46 |
 | 047 · route-deadline | [Frozen assay and full archive](experiments/047-route-deadline/) | Neutral changes buy search options at long deadlines, not when time supports one attempt. | 47 |
 | 048 · exclusion-computation | [Frozen assay and full archive](experiments/048-exclusion-computation/) | Timed inputs and observations make a local traffic law nonlinear; they do not establish independently callable computation. | 48 |
+| 049 · exclusion-phase-cut | [Frozen assay and full archive](experiments/049-exclusion-phase-cut/) | Unknown phase destroys snapshot computation; time-window readouts perform the missing work. | 49 |
 
 ## Consolidation rule
 
