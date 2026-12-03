@@ -1,0 +1,11 @@
+{
+  "ident": 341,
+  "slug": "guaranteed-floor-surplus",
+  "verdict": "A physical floor safeguards its own options, not the larger equal-total uniform set; genuine cut can favor adaptive service while shedding baseline roles.",
+  "bundle_sha256": "81b349b30a478e45243c3bbf95dd251466afb37ef6a0f1fe0c23e7df2b4ad044",
+  "bytes": 2081261,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

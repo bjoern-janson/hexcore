@@ -344,6 +344,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 338 · intensive-flow-allocation | [Frozen assay and full archive](experiments/338-intensive-flow-allocation/) | Local voltage estimates marginal resistance improvement, not robust finite moves or future options; diagnostics reverse ranking across stock quanta. | 338 |
 | 339 · multirole-flow-interference | [Frozen assay and full archive](experiments/339-multirole-flow-interference/) | A single simultaneous physical wave can cancel genuine role effects; two orthogonal same-energy waves preserve independent scores but not without a second phase. | 339 |
 | 340 · conserved-envelope-integration | [Frozen assay and full archive](experiments/340-conserved-envelope-integration/) | Real local adaptation composes with a held physical future-role envelope, but equal-stock uniform beats all adaptive arms; post-test mutation defeats the certificate. | 340 |
+| 341 · guaranteed-floor-surplus | [Frozen assay and full archive](experiments/341-guaranteed-floor-surplus/) | A physical floor safeguards its own options, not the larger equal-total uniform set; genuine cut can favor adaptive service while shedding baseline roles. | 341 |
 
 ## Consolidation rule
 
