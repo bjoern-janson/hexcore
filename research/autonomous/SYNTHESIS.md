@@ -54,3 +54,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Future options and the obligation to finish the external interaction
 
 [Studies 231–240](consolidations/024.md) show that a fixed present correct score leaves an interval of future losses under restricted capacity. Retention can support nearly costless common actions until truly conflicting context requires evidence, but if the act is irreversible an admission deadline can defeat that policy. Physical backpressure can replace interior space only if temporary outside storage is accounted. A real sink completion path can return material and give full bounded recurrence where a stateless local view cannot distinguish whether the customer has already received the unit.
+
+## Local recurrence does not imply fair composition
+
+[Studies 241–250](consolidations/025.md) show that finite per-job guarantees are weaker than continued-workload guarantees. Actual material cycles can continually capture one shared courier. A fixed cyclic position separates the contingent options and bounds intervening visits without predicting which demand matters. It still stores local precedence information and supplies no bound on elapsed time without a bound on the physical service of each visit.

@@ -28,6 +28,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded recurrent service with returned fuel](research/autonomous/integration/returned-fuel-recurrence/). A small internal reservoir and physical source return compose within a calibrated fixture; external holding, actual completion feedback and request boundaries still do work.
 
+- [A shared feedback resource and the cost of fairness](research/autonomous/integration/shared-recurrent-courier/). A routed courier can serve independent bounded recurrent modules, but repeated demand can starve them unless its physical allocation preserves fair order.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

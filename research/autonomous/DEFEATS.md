@@ -53,3 +53,5 @@ Verified entries will be appended with their backfilled evidence.
 - **221–230.** The calibrated pressure pair does not generalize to a semantic order predicate. Explicit tokens, one incidental update and complete sweeps do not rescue the exact pressure relation. Atomic reset without retaining prior eligibility, silent quiet output, and unordered multi-unit pending lanes defeat correct physical service or identity. [Consolidation 023](consolidations/023.md).
 
 - **231–240.** Perfect current accuracy does not fix a future loss frontier. No late probe helps one scope of irreversible preparation. Exact inlet/well/escrow aliases defeat every memoryless stateless guard for strict unused-fuel return within the tested interface. [Consolidation 024](consolidations/024.md).
+
+- **241–250.** Anonymous common acknowledgment can return the wrong fuel; passing finite local jobs does not imply continued-workload fairness. Losing or retaining stale completion can defeat service, and free shared visits can starve authentic recurrent material workloads. [Consolidation 025](consolidations/025.md).

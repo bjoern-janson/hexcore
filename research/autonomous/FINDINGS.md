@@ -55,3 +55,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **221–230.** A separately specified contact can deliver the whole endpoint relation and overlap old discharge with new writing through a real persistent route and ordered completions. Backpressure and in-band demand can replace global completion sensing in that architecture. [Consolidation 023](consolidations/023.md).
 
 - **231–240.** Retaining competing hypotheses can reduce paid context queries without predicting task choice when late action remains feasible. In a separate pressure scope, a small reservoir, upstream waiting and receipt-coupled return coexist with bounded repeated physical service. [Consolidation 024](consolidations/024.md).
+
+- **241–250.** A common two-unit preparation lets two hidden contexts share a bounded recurring source at a lower floor. Physical receipt feedback needs only local clearance to admit next work. Sharing one routed token can be safe and fair if position retains the correct recipient and visit priority. [Consolidation 025](consolidations/025.md).
