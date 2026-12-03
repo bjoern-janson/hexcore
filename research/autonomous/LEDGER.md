@@ -124,6 +124,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 118 · toom-realized-code | [Frozen assay and full archive](experiments/118-toom-realized-code/) | Physical serial noisy transport weakens the ideal geometric decoding condition. | 118 |
 | 119 · necklace-baseline | [Frozen assay and full archive](experiments/119-necklace-baseline/) | Unrestricted necklace codes beat the constrained clone-block footprint; fixed writing is not clock-free writing. | 119 |
 | 120 · exclusion-clockfree-write | [Frozen assay and full archive](experiments/120-exclusion-clockfree-write/) | Existing particles not overtaking does not enforce chronological insertion; open-line loading repairs it. | 120 |
+| 121 · exclusion-tail | [Frozen assay and full archive](experiments/121-exclusion-tail/) | A single moving tail tag enforces insertion order in a closed ring but greatly slows admission. | 121 |
 
 ## Consolidation rule
 

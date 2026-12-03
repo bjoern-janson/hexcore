@@ -1,0 +1,11 @@
+{
+  "ident": 121,
+  "slug": "exclusion-tail",
+  "verdict": "A single moving tail tag enforces insertion order in a closed ring but greatly slows admission.",
+  "bundle_sha256": "7590816d6d554448a8b7282dbcffa5db1a526e1a98dd13cd8a51d28b980206ee",
+  "bytes": 71741,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
