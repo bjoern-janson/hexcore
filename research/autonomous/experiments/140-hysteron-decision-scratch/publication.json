@@ -1,0 +1,11 @@
+{
+  "ident": 140,
+  "slug": "hysteron-decision-scratch",
+  "verdict": "Even the highest stored bit alone requires near-whole backup to restore all options after an informing pulse.",
+  "bundle_sha256": "d51966143adb034d8278c3f6537bbe29ba6a2a9663d4d80cbbe851ade3ee9846",
+  "bytes": 82109,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
