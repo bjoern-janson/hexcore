@@ -371,6 +371,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 365 · actual-spine-reroot | [Frozen assay and full archive](experiments/365-actual-spine-reroot/) | On a true tree, reroot only the physical spine; ordered local writes avoid transient loops, while real chords or a lost ingress change the bound. | 365 |
 | 366 · physical-shortcut-exchange | [Frozen assay and full archive](experiments/366-physical-shortcut-exchange/) | Actual local two-hop compression needs a real spare pore and physical handoff; rooted gains can lengthen valid future port-pair paths. | 366 |
 | 367 · reversible-shortcut-option | [Frozen assay and full archive](experiments/367-reversible-shortcut-option/) | One real bond can keep both later roles individually affordable through a genuine contingent remount, but deadlines, old holds, novel roles and simultaneity defeat it. | 367 |
+| 368 · detached-old-work-remount | [Frozen assay and full archive](experiments/368-detached-old-work-remount/) | Moving genuine old work to an independent valid berth can free one switch; blind always-detach loses to waiting and false release destroys old service. | 368 |
 
 ## Consolidation rule
 

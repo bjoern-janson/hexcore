@@ -1,0 +1,11 @@
+{
+  "ident": 368,
+  "slug": "detached-old-work-remount",
+  "verdict": "Moving genuine old work to an independent valid berth can free one switch; blind always-detach loses to waiting and false release destroys old service.",
+  "bundle_sha256": "faf3ee4a36d08bd42dfcc9566bb9dbfc13cbba19d22b89eca8b502b8a3046995",
+  "bytes": 541725,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
