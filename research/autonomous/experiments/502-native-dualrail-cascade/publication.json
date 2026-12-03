@@ -1,0 +1,11 @@
+{
+  "ident": 502,
+  "slug": "native-dualrail-cascade",
+  "verdict": "Actual adjoining rails can physically cascade two nonlinear traffic modules without rewriting values; real reset survives few cases and a background perturbation defeats them.",
+  "bundle_sha256": "418f882abbf150707af4d0c08ca196942881638ffd313e8c65a7ec21aaa71998",
+  "bytes": 8245,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -505,6 +505,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 499 · interleaved-return-obligations | [Frozen assay and full archive](experiments/499-interleaved-return-obligations/) | A second genuine stock return defeats eager affordable priority; actual prefix protection restores the exact set in this bounded family. | 499 |
 | 500 · shared-prefix-reserve-integration | [Frozen assay and full archive](experiments/500-shared-prefix-reserve-integration/) | Real local priority can protect both finite duties at equal stock under timely return, but every scoped gain gives up some genuine outside borrowing. | 500 |
 | 501 · reusable-nonlinear-readout | [Frozen assay and full archive](experiments/501-reusable-nonlinear-readout/) | A genuine exclusion-flow transient can produce repeatable nonlinear readout after physical background reset; strict input restoration and robustness mostly fail. | 501 |
+| 502 · native-dualrail-cascade | [Frozen assay and full archive](experiments/502-native-dualrail-cascade/) | Actual adjoining rails can physically cascade two nonlinear traffic modules without rewriting values; real reset survives few cases and a background perturbation defeats them. | 502 |
 
 ## Consolidation rule
 

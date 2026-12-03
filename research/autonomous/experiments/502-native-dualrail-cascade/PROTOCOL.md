@@ -1,0 +1,3 @@
+# Can the nonlinear traffic readout feed another copy without a computing interpreter?
+
+Freeze before implementation. Study 501 found real nonlinear output and physical reset in directional exclusion flow. Test whether any of these outputs are already encoded in a real adjacent dual-rail pair capable of direct transport into another module, so external observation and re-writing the logical value can be removed. This is a fixed physical two-module cascade; compare native guarded swap, external read-and-reencode, and apparent projected readout with no matching physical output rail. Verify both logical effect and physical reset, not just truth labels.
