@@ -1,0 +1,11 @@
+{
+  "ident": 172,
+  "slug": "integer-local-rule-envelope",
+  "verdict": "All 32,768 stationary reflection-symmetric shape-only gates fail a scoped reporting distinction that succeeds with a supplied hold boundary.",
+  "bundle_sha256": "f4f13418d2cba5894a91534f30ad8e10eb89abd3156bed240b04b0beef67f816",
+  "bytes": 18928,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
