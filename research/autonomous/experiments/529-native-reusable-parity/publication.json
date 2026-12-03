@@ -1,0 +1,11 @@
+{
+  "ident": 529,
+  "slug": "native-reusable-parity",
+  "verdict": "Seven-site physical XOR repeats through real material export, one positive local reset contact and a minimal three-edge held offer, including all same-stock single idle relocations.",
+  "bundle_sha256": "827f8a05207948532f9405a1fe01649edce93125a9e4d2257ff795e311b7068d",
+  "bytes": 21133,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

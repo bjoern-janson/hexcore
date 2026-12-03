@@ -1,0 +1,2 @@
+# 529. Seven sites recurrently produce a genuine portable parity bit
+The seven-site native ring transfers actual complementary XOR rails and returns to a reusable state without a common reset timer. Three real held edges protect the pending offer for arbitrary finite wait. One genuine occupied idle cell plus true input socket validity identifies reset. Every single same-stock idle relocation passes; changed total stock defeats all tested cases.
