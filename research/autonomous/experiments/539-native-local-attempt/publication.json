@@ -1,0 +1,11 @@
+{
+  "ident": 539,
+  "slug": "native-local-attempt",
+  "verdict": "An outcome-independent confirmed local attempt replaces collective sweep completion; success-only movement and stale early reads both fail.",
+  "bundle_sha256": "0d59cac1db5d03cd6575fc9a3d4d99a5f1c079ecab7b10d7c96ea0370387dfdf",
+  "bytes": 10756,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

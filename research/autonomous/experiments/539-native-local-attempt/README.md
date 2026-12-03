@@ -1,0 +1,2 @@
+# 539. One truthful local attempt replaces collective sweep completion
+On the native diagnostic witness, restraining edges 2 and 4, confirming one real attempt across edge 3, and reading cell 4 works despite arbitrary finite motion everywhere else. A signal that only reports actual movement does not work: some correct worlds require a real empty/refused completion rather than waiting for movement forever.
