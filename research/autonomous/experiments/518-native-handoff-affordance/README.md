@@ -1,0 +1,2 @@
+# 518. Keeping the bit is cheaper than keeping a workable handoff
+The same frozen output bit can remain perfectly intact while a one-tick late physical transfer ruins the sending ring's ability to rearm. Under actual two-cell swaps, downstream computation and both physical retirements, each design needs at least four sender-side protected edges for arbitrary wait. Preserving the abstract bit alone needs three. A stock-blind mask needs six for transfer versus four for retention.

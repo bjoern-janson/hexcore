@@ -1,0 +1,11 @@
+{
+  "ident": 518,
+  "slug": "native-handoff-affordance",
+  "verdict": "Retaining the bit is strictly cheaper than retaining actual transfer and rearm: three versus four sender edges per design, four versus six across stocks.",
+  "bundle_sha256": "b6e7a06ea58857ed0855974a32e85acb5c7a79ee4e7b258d6e7d2641275db214",
+  "bytes": 16634,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
