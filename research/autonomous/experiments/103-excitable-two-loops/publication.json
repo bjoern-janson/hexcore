@@ -1,0 +1,11 @@
+{
+  "ident": 103,
+  "slug": "excitable-two-loops",
+  "verdict": "Cycle independence under ordinary evolution does not isolate active writes across shared interfaces.",
+  "bundle_sha256": "4f2ee875bf910f72e69aa06bd23976ab831f16f0882b37ca2bef0b96492735b7",
+  "bytes": 16698,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

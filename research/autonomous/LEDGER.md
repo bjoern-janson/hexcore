@@ -106,6 +106,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 100 · excitable-sensor-cut | [Frozen assay and full archive](experiments/100-excitable-sensor-cut/) | A full local phase triple is required for certain bounded guarded writes under this electrode model. | 100 |
 | 101 · excitable-saturation | [Frozen assay and full archive](experiments/101-excitable-saturation/) | Finite loop capacity and pulse budget jointly constrain stored winding. | 101 |
 | 102 · excitable-pendant | [Frozen assay and full archive](experiments/102-excitable-pendant/) | Single-tether growth preserves the five-loop winding capacity and supplies read geometry. | 102 |
+| 103 · excitable-two-loops | [Frozen assay and full archive](experiments/103-excitable-two-loops/) | Cycle independence under ordinary evolution does not isolate active writes across shared interfaces. | 103 |
 
 ## Consolidation rule
 

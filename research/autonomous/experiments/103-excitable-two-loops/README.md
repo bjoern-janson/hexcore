@@ -1,0 +1,15 @@
+# Two conserved modes are not necessarily two independently writable modes
+
+Two five-cycles A and B have bounded winding, and ordinary guarded updates conserve both labels independently. All layouts compared use ten sites and the same number of uniform serial opportunities. Only A receives the initial pulse. Compare disjoint loops, loops connected by one bridge edge, and a figure-eight sharing one site (plus an inert spare). Direction labels are imposed by the local electrode contact orientation. The goal is to select positive A while leaving B at zero, not just to create local motion.
+
+- **Bridge edge with both sets of electrodes always enabled:** the initial seed can propagate into B and its own pulse writes B. At 96 calls, (W_A,W_B)=(1,1) occurs .59398 and (0,1) .15579. With A electrodes only enabled, all B windings remain zero, but among the .78655 of all runs that wrote A, .78610 of all runs already excited the B tap at least once. The B tap remains active in the recurring A-positive class. Causal coupling and a second stored bit are different outcomes.
+- **Shared vertex:** simply disabling B electrodes does not isolate a write. The A pulse at their common vertex can directly change both loop winds. With A-only triggering, .01919 of all runs set B positive and .01919 set B negative by 96; both signed outcomes have concrete traces. Guarded internal transitions do not cause the crosstalk. The write bypass does.
+- **Local veto at the shared site:** consider the two B cycle neighbors as well, and suppress the A pulse if its local B winding change would be nonzero. This restores B isolation on the entire reachable support, no extra stored bit; .76745 selective A success by 96, versus .69434 if all use of the shared electrode is removed. This is a real additional local detector, not free disjointness. A selective write still requires selective enabling and stipulated contact orientation. With both sides permanently armed, merely separating actuators by a bridge is not enough.
+
+There is no global write count, but local permission determines which protected quantity the stimulus can alter. The result is a replayable model example of why conservation, communication, and independent addressability must be tested separately. The initialization and graph were supplied; no spontaneous architectural assembly or real-time experiment was claimed.
+
+Replay with Bash and Python 3 standard library: `sha256sum -c MANIFEST.sha256; bash run.sh; python audit.py; sha256sum -c MANIFEST.sha256`. summary.json includes all ten complete support sizes, terminal classes, exact three-horizon count distributions and shortest topology-dependent write paths. 
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `4f2ee875bf910f72e69aa06bd23976ab831f16f0882b37ca2bef0b96492735b7`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
