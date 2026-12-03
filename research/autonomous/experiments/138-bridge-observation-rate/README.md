@@ -1,0 +1,15 @@
+# A linked tap can audit how many source events occurred, not what arrived
+
+Two guarded excitable rings, ordinary updates only, share one edge. The distance between their centered phases is bounded by the local guard; just after each successful B tap advance the difference d = phase B minus phase A is 0 or +1. Between two such boundaries exactly one B advance occurred, so the number of A advances is 1 + d_old − d_new, i.e. 0, 1 or 2. Hence one previous A trit and a coherent A sample at the next B advance recover the exact event count modulo three. The first interval after connection also admits only 0..2. Exhaustive reachable traces and 512 random tapes verify it. This shifts synchronization and where auditing occurs: it does not lower raw observation count in the paired tapes (7,583 receiver samples plus 512 attachment samples versus 7,548 source advances). No independent absolute clock or per-packet origin label is supplied.
+
+A missed observation is not automatically fatal if its existence is known: after exactly two B steps, there were 1, 2 or 3 A steps, distinct modulo three. With one *unknown* skipped observation, the retained source trit alone can alias zero and three source advances even while both windings are +1; the archive has real microscopic histories. Retaining the initial relative phase of that interval resolves this one-unknown-skip case by fixing which three consecutive counts are feasible. With no bound on missed receiver advances, complete current phase records can still alias a three-cycle. A fixed number of attempted updates is not enough: explicit 30-attempt trajectories (a full coupled cycle versus allowed inactive repeats) return the same whole state with different event counts. Each finite witness can be continued by a fair scheduler.
+
+With prompt passage, an independent interval count immediately flags a sole dropped or duplicated arrival, even when payload bits repeat. It does not reconstruct the missing payload or guarantee a feasible repair. A cancelling deletion and duplication of two equal-valued payloads shows identical untagged bit sequence and count; a single delayed packet can be mistaken for a loss unless an independent drain/lifetime assumption is supplied. The receiver interval count itself requires coherent arrival observation and transient storage; it is not supplied for free by the physical trit.
+
+The result is conventional modular event accounting under a stronger, locally bound physical observation schedule. Leave this bridge at the information/custody boundary; don't spend more experiments improving a downstream estimator unless it obtains independent evidence. No simulation of transport energy, empirical hardware or physically acquired sensor timing is implied.
+
+Run bash run.sh. Python 3 standard library.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `2332a2d4e294ca5e284218ea3ea668d4d0f6357c12bcea68e8fa25c721c707bc`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

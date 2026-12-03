@@ -1,0 +1,11 @@
+{
+  "ident": 138,
+  "slug": "bridge-observation-rate",
+  "verdict": "A local phase sample audits source event count but cannot certify payload provenance or distinguish loss from delay.",
+  "bundle_sha256": "2332a2d4e294ca5e284218ea3ea668d4d0f6357c12bcea68e8fa25c721c707bc",
+  "bytes": 11742,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
