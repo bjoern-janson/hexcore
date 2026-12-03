@@ -1,0 +1,11 @@
+{
+  "ident": 314,
+  "slug": "recurring-material-starter",
+  "verdict": "A real received pin can be parked and reused to bootstrap subsequent guarded episodes only after genuine intervening clearance.",
+  "bundle_sha256": "bd19b71100f737305351c9c9b9fa31725d59476688e807561ee24f656973e565",
+  "bytes": 15892,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

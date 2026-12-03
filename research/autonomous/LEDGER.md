@@ -317,6 +317,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 311 · reciprocal-quarantine-valve | [Frozen assay and full archive](experiments/311-reciprocal-quarantine-valve/) | Symmetric pressure either strands the final atom or admits reversal; atomic true drain works only with separately compatible load geometry. | 311 |
 | 312 · clearance-retired-valve | [Frozen assay and full archive](experiments/312-clearance-retired-valve/) | A genuine retirement-cleared temporary valve preserves safe later use; actual last material delivery can still leave live stale eligibility. | 312 |
 | 313 · output-grown-interlock | [Frozen assay and full archive](experiments/313-output-grown-interlock/) | The first honest outward receipt can physically seat its own pin without a spare, but only with protected bootstrap and actual atomic output. | 313 |
+| 314 · recurring-material-starter | [Frozen assay and full archive](experiments/314-recurring-material-starter/) | A real received pin can be parked and reused to bootstrap subsequent guarded episodes only after genuine intervening clearance. | 314 |
 
 ## Consolidation rule
 
