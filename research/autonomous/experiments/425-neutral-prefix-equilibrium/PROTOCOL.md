@@ -1,0 +1,3 @@
+# Can a genuinely neutral position form from physically opposed work rather than a centrally chosen midpoint?
+
+Freeze December 3 UTC. 424 showed a real in-between position can preserve opposite feasible roles. Allow actual earlier flows to build a local pressure or resistance shape, but do not tell the carrier where to stage for future labels. Compare root, random, ordinary bidirectional diffusion, role-blind physically opposed reactions, and exact budget-aware feasible location. Test both equal physical deadlines and asymmetric timing, where a symmetric equilibrium may misplace real material.

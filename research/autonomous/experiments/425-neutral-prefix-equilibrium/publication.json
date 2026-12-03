@@ -1,0 +1,11 @@
+{
+  "ident": 425,
+  "slug": "neutral-prefix-equilibrium",
+  "verdict": "True opposed old material can stage near a useful center in symmetric domains, but charge bias or asymmetric task budgets defeat the same rule and geometry remains stronger.",
+  "bundle_sha256": "3baa9a9a2967bbb876139d72c4d41422f9c16d958b79a7972076c8c558a35c69",
+  "bytes": 61650,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
