@@ -39,3 +39,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **141–150.** Local engagement can prevent bad new cycles; passive drive and common-prefix travel can buy separately measured decision affordance. [Consolidation 015](consolidations/015.md).
 
 - **151–160.** Common adequate acts can remove winner identification. In a bounded routed medium, physical quarantine makes stale proof harmless and matches a full-state service comparator without global checking or rear clearing. [Consolidation 016](consolidations/016.md).
+
+- **161–170.** Two physical ports can retain selected order after settling. Some weak reads preserve future ambiguity without physical restoration, and one always-enabled site can report retained order continuously. [Consolidation 017](consolidations/017.md).

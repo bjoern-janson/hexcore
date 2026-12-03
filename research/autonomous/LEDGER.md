@@ -207,10 +207,12 @@ Every ten substantive adjudicated experiments, append a dated consolidation in `
 
 ## Backfill boundary
 
-All 134 recovered studies are present and linked above. Forward integration pages duplicate navigation to the same frozen work, not the scientific count. Consolidations continue at ten substantive studies each. The active interval is 161–170, following completed consolidation of 151–160. Use the [current frontier](FRONTIER.md) to resume. The [inventory](INVENTORY.md) indexes original bundles and the [synthesis](SYNTHESIS.md) indexes what survived. No archived failures were dropped to make the synthesis cleaner.
+All 134 recovered studies are present and linked above. Forward integration pages duplicate navigation to the same frozen work, not the scientific count. Consolidations continue at ten substantive studies each. The active interval is 171–180, following completed consolidation of 161–170. Use the [current frontier](FRONTIER.md) to resume. The [inventory](INVENTORY.md) indexes original bundles and the [synthesis](SYNTHESIS.md) indexes what survived. No archived failures were dropped to make the synthesis cleaner.
 
 [Consolidation 014: studies 131–140](consolidations/014.md)
 
 [Consolidation 015: studies 141–150](consolidations/015.md)
 
 [Consolidation 016: studies 151–160](consolidations/016.md)
+
+[Consolidation 017: studies 161–170](consolidations/017.md)

@@ -12,6 +12,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded integration: local vacancy proof and shared-route admission](research/autonomous/integration/vacancy-quarantine/). In this finite traffic medium, delaying access to stale proof can replace global checking and remote invalidation; route geometry, time, and atomic permission still do work.
 
+- [Bounded integration: continuously reporting remembered pulse order](research/autonomous/integration/continuous-order-report/). A two-port path can retain and physically report a narrow order distinction without an active read or reset; its reporter location remains supplied.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

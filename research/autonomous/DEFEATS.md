@@ -37,3 +37,5 @@ Verified entries will be appended with their backfilled evidence.
 - **141–150.** Stale safe requests, proper-subset closure checks and stable-state predictions all fail broader composition guarantees. [Consolidation 015](consolidations/015.md).
 
 - **151–160.** Exact information and current-safe actions can both fail to support correction. Uniform invalidation need not compose; guarding only the join node misses longer cached dependence; excessively wide admission can destroy service. [Consolidation 016](consolidations/016.md).
+
+- **161–170.** Anonymous flow need not preserve named return. Exact passive history loses accessibility under finite precision or unknown time; one-sided coarse settling, all-bond mixing, and general named recall are defeated. [Consolidation 017](consolidations/017.md).
