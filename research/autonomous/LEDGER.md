@@ -231,6 +231,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 225 · first-last-contact-medium | [Frozen assay and full archive](experiments/225-first-last-contact-medium/) | Independent packet-contact baseline executes the paid endpoint relation if atomic or FIFO with a completion interlock, not with unordered same-cost lanes. | 225 |
 | 226 · inband-completion | [Frozen assay and full archive](experiments/226-inband-completion/) | One physically backpressured token cell carries terminal demand in-band and removes a separate completion observation; same-cost unordered concurrency fails. | 226 |
 | 227 · contact-repeat-reset | [Frozen assay and full archive](experiments/227-contact-repeat-reset/) | Reset on every routed terminal supports unrestricted concatenation in the contact model; reward-only reset and unsnapshotted split completion fail. | 227 |
+| 228 · reset-avoidable-wait | [Frozen assay and full archive](experiments/228-reset-avoidable-wait/) | Routing the paid unit before reset allows later writing to proceed before discharge; spatial position pays the same information cost as a captured bit. | 228 |
 
 ## Consolidation rule
 

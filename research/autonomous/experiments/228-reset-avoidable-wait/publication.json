@@ -1,0 +1,11 @@
+{
+  "ident": 228,
+  "slug": "reset-avoidable-wait",
+  "verdict": "Routing the paid unit before reset allows later writing to proceed before discharge; spatial position pays the same information cost as a captured bit.",
+  "bundle_sha256": "becadd455737cac6785e73ae58eb60df736e2ab09cea9ff80a7744b6c8eccef7",
+  "bytes": 8593,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
