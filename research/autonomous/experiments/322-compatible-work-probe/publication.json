@@ -1,0 +1,11 @@
+{
+  "ident": 322,
+  "slug": "compatible-work-probe",
+  "verdict": "A truthful contact test can discover existing compatibility too late to act; a genuinely common pulse preserves both roles without identifying the setup.",
+  "bundle_sha256": "16b3e34d10e77d8549aa2c72ab0b801458db520af63d0d1a81edb82a842159bc",
+  "bytes": 85368,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
