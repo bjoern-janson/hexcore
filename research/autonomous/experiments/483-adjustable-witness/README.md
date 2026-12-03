@@ -1,0 +1,7 @@
+# 483. An adjustable specimen preserves range, not free access to that range
+
+A single real adjustable specimen can replace two fixed test bodies if it can physically reach a useful test level before the deadline. The exact policy learns only from actual current pass/fail trials. A simple ascending or descending local rule costs genuine material movement and can be trapped behind a real broken edge. Two fixed bodies avoid such movement but cannot test arbitrary intermediate levels.
+
+Across 432 finite equipment and horizon cases, exact adjustable testing has 11,370 summed valid certifications over the nine possible true floors, versus 11,709 for the best allowed two prepositioned specimens and 10,253 for local trial. Adjustable wins in 154 cases, fixed storage in 217. Worst-case objectives also favor the stored alternative in the aggregate: 158 versus 405. A stronger ordinary instantly programmable mechanism with a one-slot reconfiguration raises summed coverage to 13,665 but is not the same physical custody. Worst and sum figures optimize distinct objectives, not a simultaneous promise.
+
+The original freeze confused guaranteed worst coverage with summed coverage in a short travel test; both are preserved separately and the prospective failed assertion is included in evidence. A genuine local transform changes what can be revalidated without keeping two specimens, not what is already known about future load. Its operation time can cost more than the retained volume it saves.

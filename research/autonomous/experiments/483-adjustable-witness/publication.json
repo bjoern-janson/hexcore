@@ -1,0 +1,11 @@
+{
+  "ident": 483,
+  "slug": "adjustable-witness",
+  "verdict": "One adjustable actual witness can substitute for stored alternatives only when physical transformation and retesting remain affordable.",
+  "bundle_sha256": "005ec675b185526801ce61e48c9e43dba8f964bc07a3516ccb922c90ac9edbc4",
+  "bytes": 8991,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
