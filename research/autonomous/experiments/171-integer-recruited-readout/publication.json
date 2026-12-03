@@ -1,0 +1,11 @@
+{
+  "ident": 171,
+  "slug": "integer-recruited-readout",
+  "verdict": "A uniform harmless-swap guard preserves some historical state distinctions but loses every always-on observable same-dose report in the frozen families.",
+  "bundle_sha256": "82d4048b82142b07d37e68b30731bbd10527a0e3424879d4083500cdf3625ba1",
+  "bytes": 22380,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
