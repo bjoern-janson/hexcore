@@ -1,0 +1,11 @@
+{
+  "ident": 73,
+  "slug": "finite-pressure",
+  "verdict": "Counting accepted input as delivery miscredits pressure temporarily stored inside the network.",
+  "bundle_sha256": "e5b018ed026eeb0a7f95a873fdd57de49f09f1cc6834c01ac266536e37c5452c",
+  "bytes": 11852,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

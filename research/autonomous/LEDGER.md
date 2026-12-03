@@ -76,6 +76,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 070 · twin-flight | [Frozen assay and full archive](experiments/070-twin-flight/) | Disaggregating deliveries moves the invariant into resident plus pending physical obligations. | 70 |
 | 071 · flow-reserve | [Frozen assay and full archive](experiments/071-flow-reserve/) | A conductance floor preserves options and speeds reversal at a measured stable-service cost. | 71 |
 | 072 · strain-reserve | [Frozen assay and full archive](experiments/072-strain-reserve/) | Pressure-triggered reserve saves standby cost but does not detect every future opportunity. | 72 |
+| 073 · finite-pressure | [Frozen assay and full archive](experiments/073-finite-pressure/) | Counting accepted input as delivery miscredits pressure temporarily stored inside the network. | 73 |
 
 ## Consolidation rule
 
