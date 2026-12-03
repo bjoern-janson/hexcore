@@ -1,0 +1,11 @@
+{
+  "ident": 223,
+  "slug": "integer-explicit-token-coupling",
+  "verdict": "Equal-mass explicit tokens and one incident update still fail the full endpoint predicate; full sweeps improve partial separation but do not finish it.",
+  "bundle_sha256": "d1ee64c78c9d85c65d6f4fce5ac718d663c06fa92aba3f419a10314c08b791f1",
+  "bytes": 620392,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
