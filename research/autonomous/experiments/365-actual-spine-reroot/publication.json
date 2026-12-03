@@ -1,0 +1,11 @@
+{
+  "ident": 365,
+  "slug": "actual-spine-reroot",
+  "verdict": "On a true tree, reroot only the physical spine; ordered local writes avoid transient loops, while real chords or a lost ingress change the bound.",
+  "bundle_sha256": "f97c2fdef959d4974904b1dce921d7983ab612c326692907105dfeae0b4aaa69",
+  "bytes": 71926,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

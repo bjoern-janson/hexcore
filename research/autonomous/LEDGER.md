@@ -368,6 +368,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 362 · local-bond-recovery | [Frozen assay and full archive](experiments/362-local-bond-recovery/) | Real expiry and physical stock relocation are separate requirements; locally freed material can help first novel roles while portable recovery helps later adaptation. | 362 |
 | 363 · causal-breadcrumb-recovery | [Frozen assay and full archive](experiments/363-causal-breadcrumb-recovery/) | Real first-arrival ports provide acyclic fixed-graph return without whole paths; independent cuts and local repair can reintroduce physical root-scope failure. | 363 |
 | 364 · ancestry-repair-witness | [Frozen assay and full archive](experiments/364-ancestry-repair-witness/) | Frozen local rank and paid true root witnesses prevent cycles after a cut, neither guarantees affordable current material recovery or survives a later independent cut. | 364 |
+| 365 · actual-spine-reroot | [Frozen assay and full archive](experiments/365-actual-spine-reroot/) | On a true tree, reroot only the physical spine; ordered local writes avoid transient loops, while real chords or a lost ingress change the bound. | 365 |
 
 ## Consolidation rule
 
