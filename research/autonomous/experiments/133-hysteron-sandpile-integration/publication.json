@@ -1,0 +1,11 @@
+{
+  "ident": 133,
+  "slug": "hysteron-sandpile-integration",
+  "verdict": "Passive timing selects a reusable operator if initialized and quiescent; missing edge pulses or overlap break the bridge.",
+  "bundle_sha256": "a9631c1a9d9b18d59b7d7d7e1220dc4382f0f8ad184c6e1e9c45f7b8aa0cd783",
+  "bytes": 10138,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

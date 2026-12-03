@@ -136,6 +136,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 130 · hysteron-ambient-timing | [Frozen assay and full archive](experiments/130-hysteron-ambient-timing/) | Identical ambient pulses set a persistent state through leaky spacing dependence; this is a rate detector, not learning. | 130 |
 | 131 · hysteron-shared-medium | [Frozen assay and full archive](experiments/131-hysteron-shared-medium/) | Shared lag supports coexistence and readout but not independent correction of the higher-threshold bit. | 131 |
 | 132 · hysteron-split-relaxation | [Frozen assay and full archive](experiments/132-hysteron-split-relaxation/) | Branch-specific relaxation restores independent addressing with shaped pulse edges and explicit settling. | 132 |
+| 133 · hysteron-sandpile-integration | [Frozen assay and full archive](experiments/133-hysteron-sandpile-integration/) | Passive timing selects a reusable operator if initialized and quiescent; missing edge pulses or overlap break the bridge. | 133 |
 
 ## Consolidation rule
 
