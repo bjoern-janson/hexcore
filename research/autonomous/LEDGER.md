@@ -127,6 +127,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 121 · exclusion-tail | [Frozen assay and full archive](experiments/121-exclusion-tail/) | A single moving tail tag enforces insertion order in a closed ring but greatly slows admission. | 121 |
 | 122 · exclusion-completion | [Frozen assay and full archive](experiments/122-exclusion-completion/) | Simultaneous adjacent markers certify distinct packets while repeat sightings can be the same packet. | 122 |
 | 123 · exclusion-vacancy | [Frozen assay and full archive](experiments/123-exclusion-vacancy/) | Extra space did not consistently rescue fixed-deadline loading and completion in the transport model. | 123 |
+| 124 · hysteron-access | [Frozen assay and full archive](experiments/124-hysteron-access/) | A standard passive latch can retain history exactly while flip-only access consumes a distinction. | 124 |
 
 ## Consolidation rule
 

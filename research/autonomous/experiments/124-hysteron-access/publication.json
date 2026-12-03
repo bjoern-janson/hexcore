@@ -1,0 +1,11 @@
+{
+  "ident": 124,
+  "slug": "hysteron-access",
+  "verdict": "A standard passive latch can retain history exactly while flip-only access consumes a distinction.",
+  "bundle_sha256": "1e6b3678ff2c2e57e41c1dde008df2cf9d6f94a3d1ca9b7c2d36978e7cd2ddcd",
+  "bytes": 13242,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
