@@ -1,0 +1,11 @@
+{
+  "ident": 297,
+  "slug": "reclaimable-slot-borrow",
+  "verdict": "A reserved slot can support real interim work if actual reclaim fits reliable warning time; merely requesting withdrawal cannot restore capacity.",
+  "bundle_sha256": "5c2c6904d9cd9049440ec0c229cca33228a31ffedf87ff9538184560c28fcf30",
+  "bytes": 62971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

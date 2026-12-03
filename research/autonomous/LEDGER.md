@@ -300,6 +300,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 294 · branch-reversal-limit | [Frozen assay and full archive](experiments/294-branch-reversal-limit/) | The same goal-blind inlet rule can almost forfeit short work or exponentially help a unique timely far route, depending on hidden task identity. | 294 |
 | 295 · causal-pressure-witness | [Frozen assay and full archive](experiments/295-causal-pressure-witness/) | Passive pressure carries real distal evidence but causal onset, finite resolution and stale-gradient sign have sharply different deadlines. | 295 |
 | 296 · grant-versus-commitment | [Frozen assay and full archive](experiments/296-grant-versus-commitment/) | Knowing a slot was open is distinct from reserving its physical availability through the full signal and payload trip. | 296 |
+| 297 · reclaimable-slot-borrow | [Frozen assay and full archive](experiments/297-reclaimable-slot-borrow/) | A reserved slot can support real interim work if actual reclaim fits reliable warning time; merely requesting withdrawal cannot restore capacity. | 297 |
 
 ## Consolidation rule
 
