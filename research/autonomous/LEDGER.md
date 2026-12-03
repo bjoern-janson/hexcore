@@ -352,6 +352,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 346 · carried-turn-face | [Frozen assay and full archive](experiments/346-carried-turn-face/) | One carried incoming port and static turn geometry replace distributed mutable rotors on trees; a connected loop can hide useful supply on a different face. | 346 |
 | 347 · actual-lap-turn-switch | [Frozen assay and full archive](experiments/347-actual-lap-turn-switch/) | One truthful anchored lap can change physical handedness, but it exposes only two anchored faces and misses connected ladder supply. | 347 |
 | 348 · carried-random-turn-support | [Frozen assay and full archive](experiments/348-carried-random-turn-support/) | A genuine latched random left/right turn removes stationary rotors while preserving all vertex reach on fixed connected port geometry; deterministic alternation can miss a donor. | 348 |
+| 349 · carried-turn-multihole | [Frozen assay and full archive](experiments/349-carried-turn-multihole/) | Rebasing a carried turn at an actual empty contacted port removes all exact finite stranded states without stationary rotors; resampling the old reference does not. | 349 |
 
 ## Consolidation rule
 
