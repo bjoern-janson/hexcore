@@ -1,0 +1,11 @@
+{
+  "ident": 433,
+  "slug": "physical-return-backpressure",
+  "verdict": "Authentic after-acceptance backpressure replaces a release timer under matched reserve availability; competing or perishable openings, return delay and loss defeat the general rule.",
+  "bundle_sha256": "e725058fd553bffaadc5c50e52d02423cd6ecdf0d902fc3d0c1c48f867699718",
+  "bytes": 104451,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

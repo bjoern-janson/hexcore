@@ -436,6 +436,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 430 · earned-split-contingency | [Frozen assay and full archive](experiments/430-earned-split-contingency/) | A genuinely installed feeder and body-metered double payload compose with durable serial physical acceptance; wrong geometry, mass metering or seat loss defeat the same composition. | 430 |
 | 431 · returned-seat-repair | [Frozen assay and full archive](experiments/431-returned-seat-repair/) | Genuine return can repair early placement without an explicit loss decision; late stock, nonspendable returns and matched receipts do not preserve role coverage. | 431 |
 | 432 · expiring-neutral-hold | [Frozen assay and full archive](experiments/432-expiring-neutral-hold/) | A return path enlarges the informed feasible set when neutral storage expires; early physical return can overflow a real limited ingress and lose to a slower one. | 432 |
+| 433 · physical-return-backpressure | [Frozen assay and full archive](experiments/433-physical-return-backpressure/) | Authentic after-acceptance backpressure replaces a release timer under matched reserve availability; competing or perishable openings, return delay and loss defeat the general rule. | 433 |
 
 ## Consolidation rule
 
