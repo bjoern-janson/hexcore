@@ -1,0 +1,11 @@
+{
+  "ident": 212,
+  "slug": "integer-live-double-receipt",
+  "verdict": "Two independent irreversible receipts coexist with real shared distal flow; no distal success requires the connection itself.",
+  "bundle_sha256": "b37a40c70af740ad60f7dbf99523134b1d2e551b6ec90bb500ee46286f22cf82",
+  "bytes": 263135,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
