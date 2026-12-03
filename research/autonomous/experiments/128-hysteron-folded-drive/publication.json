@@ -1,0 +1,11 @@
+{
+  "ident": 128,
+  "slug": "hysteron-folded-drive",
+  "verdict": "An arbitrary static retraced transducer cannot make two threshold elements both writable and reusable in this model.",
+  "bundle_sha256": "2c5e36805a43db01b95571952e23f9fa6abffd7ad9a3b8422f7b8a1d91ea847a",
+  "bytes": 10377,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

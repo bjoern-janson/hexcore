@@ -131,6 +131,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 125 · hysteron-reuse | [Frozen assay and full archive](experiments/125-hysteron-reuse/) | A designed two-edge chain adds persistent independent readout; signed exterior driving trades for fewer elements. | 125 |
 | 126 · hysteron-order-proof | [Frozen assay and full archive](experiments/126-hysteron-order-proof/) | Exhaustive threshold orders exclude dual write plus nondestructive read in the generic two-element direct positive model. | 126 |
 | 127 · hysteron-pooled-read | [Frozen assay and full archive](experiments/127-hysteron-pooled-read/) | Anonymous pooled reporters require more threshold resolution than labelled sensors for the tested memory. | 127 |
+| 128 · hysteron-folded-drive | [Frozen assay and full archive](experiments/128-hysteron-folded-drive/) | An arbitrary static retraced transducer cannot make two threshold elements both writable and reusable in this model. | 128 |
 
 ## Consolidation rule
 
