@@ -1,0 +1,11 @@
+{
+  "ident": 125,
+  "slug": "hysteron-reuse",
+  "verdict": "A designed two-edge chain adds persistent independent readout; signed exterior driving trades for fewer elements.",
+  "bundle_sha256": "586fba80c15c15a3025d7173a1e9390a6f70268ea789bdd51219539034744e4b",
+  "bytes": 9886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

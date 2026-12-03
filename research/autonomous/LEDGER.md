@@ -128,6 +128,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 122 · exclusion-completion | [Frozen assay and full archive](experiments/122-exclusion-completion/) | Simultaneous adjacent markers certify distinct packets while repeat sightings can be the same packet. | 122 |
 | 123 · exclusion-vacancy | [Frozen assay and full archive](experiments/123-exclusion-vacancy/) | Extra space did not consistently rescue fixed-deadline loading and completion in the transport model. | 123 |
 | 124 · hysteron-access | [Frozen assay and full archive](experiments/124-hysteron-access/) | A standard passive latch can retain history exactly while flip-only access consumes a distinction. | 124 |
+| 125 · hysteron-reuse | [Frozen assay and full archive](experiments/125-hysteron-reuse/) | A designed two-edge chain adds persistent independent readout; signed exterior driving trades for fewer elements. | 125 |
 
 ## Consolidation rule
 
