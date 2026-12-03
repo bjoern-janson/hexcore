@@ -1,0 +1,11 @@
+{
+  "ident": 510,
+  "slug": "endogenous-cascade-integration",
+  "verdict": "Native cascade composes genuine local warmup, selective holding and local exchange/read under same-stock perturbation; common reset is still not local to the output event.",
+  "bundle_sha256": "01cd9215b4ac89bf79626de4c74c577bfc5585f005c5d35b631e0a018c3b3e9f",
+  "bytes": 11582,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

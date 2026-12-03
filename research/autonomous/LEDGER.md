@@ -513,6 +513,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 507 · native-warmup-completion | [Frozen assay and full archive](experiments/507-native-warmup-completion/) | One local bit plus genuine input socket readiness can choose a reusable same-stock recovery phase, not arbitrary stock changes. | 507 |
 | 508 · joint-native-readiness | [Frozen assay and full archive](experiments/508-joint-native-readiness/) | Actual stopped-state custody lets independent live gate readiness compose; stale flags or independently good phases are not a shared startup. | 508 |
 | 509 · cascade-selective-physical-hold | [Frozen assay and full archive](experiments/509-cascade-selective-physical-hold/) | Three true edge brakes can replace global eight-edge pause for tested paired circuit recovery; unrestrained motion with stale readiness fails some real startup pairs. | 509 |
+| 510 · endogenous-cascade-integration | [Frozen assay and full archive](experiments/510-endogenous-cascade-integration/) | Native cascade composes genuine local warmup, selective holding and local exchange/read under same-stock perturbation; common reset is still not local to the output event. | 510 |
 
 ## Consolidation rule
 

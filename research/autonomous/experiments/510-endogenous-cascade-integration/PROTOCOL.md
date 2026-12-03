@@ -1,0 +1,3 @@
+# Do native computation, selective recovery and both local phase triggers actually compose?
+
+Freeze before implementation for integration 038. Combine verified same-stock local recovery (507), real selective three-edge wait (509), native physical dual-rail exchange (502), and local contact triggers (505). Test whether reusing the same current material predicate at the downstream output can remove the remaining *read* clock, and separately whether actual reusable post-read reset remains possible. Distinguish an output received correctly from a pair of physical rings ready for another independent task.
