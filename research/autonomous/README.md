@@ -23,3 +23,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 005](consolidations/005.md) separates physically valid route repair from preserving semantics, and measured nonlinearity from a usable operation.
 
 [Consolidation 006](consolidations/006.md) tracks the cost of buffering, phase-independent queries, and reusable context.
+
+[Consolidation 007](consolidations/007.md) pairs successful compartment composition with its actual toppling, visibility and transit costs.

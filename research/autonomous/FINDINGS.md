@@ -19,3 +19,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **041–050 · Fifth consolidation.** A neutral path can preserve options without predicting the target; phase-independent nonlinear readout pays for temporal observation. [Controls and resource migration](consolidations/005.md).
 
 - **051–060 · Sixth consolidation.** A stable cyclic context can select different functions on a fixed interface, with an explicit temporal-decoding budget and an exact conventional counter explanation. [Controls](consolidations/006.md).
+
+- **061–070 · Seventh consolidation.** Quotient-based compartments compose at settled boundaries; directional drainage removes needless burn, and a twin difference can remove settling under the declared atomic mode. [Evidence versus remaining cost](consolidations/007.md).

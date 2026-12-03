@@ -17,3 +17,5 @@ Verified entries will be appended with their backfilled evidence.
 - **041–050 · Fifth consolidation.** Same-speed encounters miss feasible repairs, valid structure is not a semantic certificate, and a linear circular-shift baseline explains the retained occupancy ambiguity. [Scoped defeats](consolidations/005.md).
 
 - **051–060 · Sixth consolidation.** Admitted traffic does not imply preserved spacing, fixed sink-threshold read and single snapshots miss reusable nonlinear distinctions, and stale corrective returns can oscillate. [Evidence and scope](consolidations/006.md).
+
+- **061–070 · Seventh consolidation.** New charge lacks usable old ports; parity preservation is not stable functional readout, and presence of an invariant does not license skewed sensor samples. [Exact scopes](consolidations/007.md).
