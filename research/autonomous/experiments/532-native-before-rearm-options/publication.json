@@ -1,0 +1,11 @@
+{
+  "ident": 532,
+  "slug": "native-before-rearm-options",
+  "verdict": "The full physical post-use state retains all distinctions, but no earlier stable phase makes either of two prescribed one-rail probes enough; timing alone cannot repair access.",
+  "bundle_sha256": "534a5eedb70a04b723a99fe616084869bbf68c2ca3c09bacbdec670d5b5e4011",
+  "bytes": 21801,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
