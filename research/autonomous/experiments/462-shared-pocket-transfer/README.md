@@ -1,0 +1,7 @@
+# 462. A real departure can free a slot early enough for same-slot reuse
+
+With a one-place pocket, genuinely discharging the old occupant before admitting the next body can save useful time without pretending that both bodies fit. In an exact witness, the old body discharges on its own actual face and the other physically enters the now empty pocket in the same slot. A strict queue-first interface admits too late, despite identical volume. This is the ordinary elastic pop/push distinction realized as material timing, not a new inference.
+
+Across 10,976 one-tick cases, exact queue-first one-pocket placement succeeds 5,967, exact confirmed exit-first succeeds 6,161, and genuine exact dual custody 6,390. At two ticks the counts are 7,906, 8,200 and 8,659. Physical same-slot handoff helps in 194/294 cases beyond exact queue first, while 229/459 still need real extra parallel custody or a different interface. Fixed old-first exit-first is not universally dominant: 56 two-tick cases work only under fixed queue-first among the two fixed policies, though the stronger exit-first hardware can choose.
+
+An optimistic vacancy acts as if a real body had left before it has. That arm actually displaces stock in 2,464/2,652 cases across the respective groups. A denied encounter must neither rename the held body nor create space. The eliminated delay relies on an authentic physical slot order; preserving scope, real ownership, and extra volume when demands overlap are separate requirements.

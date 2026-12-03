@@ -1,0 +1,11 @@
+{
+  "ident": 462,
+  "slug": "shared-pocket-transfer",
+  "verdict": "Authentic exit-first reuse enlarges a shared pocket through ordinary elastic timing, not doubled volume; optimistic vacancy displaces real work.",
+  "bundle_sha256": "42436777f0e3a74a716486e2ae8571dfb08074878b9d3b8ab7d955c0fe8dece2",
+  "bytes": 52302,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

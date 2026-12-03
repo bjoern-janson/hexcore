@@ -1,0 +1,3 @@
+# Can one pocket accept the next body in the same slot it actually releases the first?
+
+Freeze before implementation. Study 461 merged storage volume but not physical scope or simultaneous capacity. Test a genuine elastic same-slot transfer: if current occupant verifiably finishes in its authorized outlet, it frees the physical seat before a new body is admitted and that new arrival may install its own pin. Compare queue-first ordinary shared pocket, exit-first classic flow interface, a late/stale apparent vacancy and exact dual custody. Require genuine completed work before reuse; no second parked volume assumed. 
