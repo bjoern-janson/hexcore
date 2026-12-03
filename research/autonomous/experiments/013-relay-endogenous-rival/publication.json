@@ -1,0 +1,13 @@
+{
+  "ident": 13,
+  "slug": "relay-endogenous-rival",
+  "verdict": "Turning on failed contact removes the sampler but costs a third alarm state and misses the finite-time gate.",
+  "bundle_sha256": "cd6d059c0a6f6e0d735afe8687e6df4d468689d78e1555d1ada744801b7949e2",
+  "bytes": 10315,
+  "redacted": [
+    "hexcore-relay-endogenous-rival-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -16,6 +16,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 010 · relay-competition | [Frozen assay and full archive](experiments/010-relay-competition/) | Lateral observation recovers a compact relay; conventional row counts still win exact coverage. | 10 |
 | 011 · relay-observation | [Frozen assay and full archive](experiments/011-relay-observation/) | A single observed rival does nearly all the work of full simultaneous row observation in the exact noisy model. | 11 |
 | 012 · relay-topology | [Frozen assay and full archive](experiments/012-relay-topology/) | Fixed nearest-neighbor cycles fail the finite noisy target despite eventual connectivity. | 12 |
+| 013 · relay-endogenous-rival | [Frozen assay and full archive](experiments/013-relay-endogenous-rival/) | Turning on failed contact removes the sampler but costs a third alarm state and misses the finite-time gate. | 13 |
 
 ## Consolidation rule
 
