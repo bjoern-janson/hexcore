@@ -1,0 +1,11 @@
+{
+  "ident": 526,
+  "slug": "native-parity-cut",
+  "verdict": "Zero direct fixed single-cell parity reads across all checked 6\u201312 site native rings; ordinary controlled swap provides reusable parity but supplies the control.",
+  "bundle_sha256": "952645ec879d068122bc42bf4e3c2b1e5052a5a3a72a173a69c41cba80db4752",
+  "bytes": 8665,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

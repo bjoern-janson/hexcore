@@ -529,6 +529,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 523 · native-phase-side-channel | [Frozen assay and full archive](experiments/523-native-phase-side-channel/) | Same-stock preparation encodes no extra symbol in the actual outgoing snapshot and at most three via timed arrival, defeated by two ticks of jitter. | 523 |
 | 524 · native-future-operand-quotient | [Frozen assay and full archive](experiments/524-native-future-operand-quotient/) | Known future task families require two or three retained context symbols; allowing role reversal restores the full four without needing to predict the actual future. | 524 |
 | 525 · native-contingent-context | [Frozen assay and full archive](experiments/525-native-contingent-context/) | Parity is the unique one-bit summary robust to either later affordable port, while losing both or pricing the only live route out restores full context. | 525 |
+| 526 · native-parity-cut | [Frozen assay and full archive](experiments/526-native-parity-cut/) | Zero direct fixed single-cell parity reads across all checked 6–12 site native rings; ordinary controlled swap provides reusable parity but supplies the control. | 526 |
 
 ## Consolidation rule
 
