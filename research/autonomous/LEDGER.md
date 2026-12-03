@@ -397,6 +397,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 391 · overlapping-old-new-service | [Frozen assay and full archive](experiments/391-overlapping-old-new-service/) | Some use-built paths sustain both ongoing old and new work without a phase switch, but realized fuel, deadline and completed prior departures determine the actual frontier. | 391 |
 | 392 · live-residue-path | [Frozen assay and full archive](experiments/392-live-residue-path/) | Accepted old work can physically finish a half-formed seam and launch new work while old service still runs; payload capacity, actual return, local fuel and supplied reservation information remain. | 392 |
 | 393 · local-seam-arbitration | [Frozen assay and full archive](experiments/393-local-seam-arbitration/) | Fixed local rules and fair arbitration do not guarantee consecutive service; actual receiver storage can repair bunching without sharing a transport calendar, not genuine gaps. | 393 |
+| 394 · cadence-from-local-stock | [Frozen assay and full archive](experiments/394-cadence-from-local-stock/) | Storage can smooth physically affordable arrival gaps but identical first receipts can require opposite start decisions; a true timely cue or changed contract is essential in that pair. | 394 |
 
 ## Consolidation rule
 
