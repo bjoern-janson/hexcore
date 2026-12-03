@@ -1,0 +1,11 @@
+{
+  "ident": 415,
+  "slug": "shared-scope-certificates",
+  "verdict": "One real guard can compose separate safe roles only if a common physical cut is useful; independently certifiable singleton roles are not a joint capability under shared stock.",
+  "bundle_sha256": "6d79ea2a86e5b7cf4e76ec3259631ce9c0806b599145ec269fd82d65a9e89d01",
+  "bytes": 21394,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
