@@ -1,0 +1,11 @@
+{
+  "ident": 99,
+  "slug": "excitable-write",
+  "verdict": "A second appropriately timed excitation can write a winding that one pulse cannot create.",
+  "bundle_sha256": "1e91f26a5ce2eddaabafc525e2105e3b2ac8f4b0798ba864b59502b2221bd2be",
+  "bytes": 42625,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
