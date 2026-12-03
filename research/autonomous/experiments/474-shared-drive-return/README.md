@@ -1,0 +1,7 @@
+# 474. Compatible parallel motion still needs real peak drive
+
+Return and reshaping can occupy the same interval yet compete for the same actuator. In the exact model a unit-peak shared drive gives precisely the serial result, even if travel and transformation are physically co-located. Independent simultaneous drive regains 537 cases, but pays both actual work units. A genuinely coupled stroke advances both in one input unit only where the physical constitutive interface is declared to do so. The same-looking uncoupled arm cannot.
+
+Among 28,800 finite cases, serial or shared unit rate completes 6,372, independent parallel drive 6,909, and genuine one-input coupled output 7,758. Fixed precharging of the shared drive helps 281 cases beyond no precharge but loses 769 others when preallocating that amount is compulsory, including 697 where the initial payment itself fits. Allowing an ordinary exact choice to precharge below capacity raises shared-drive coverage to 6,670. These counts include explicit limits on elapsed time, total committed actuation, usable peak and physically compatible travel steps. They are schedule feasibility under stipulated mechanisms, not empirical energy measurements.
+
+Physical coupling can eliminate a second input act in the positive witness. Ordinary concurrency only eliminates idle time by demanding more instantaneous work. Neither creates material that failed to return, and neither follows from descriptive claims of co-location.

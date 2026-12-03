@@ -477,6 +477,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 471 · reclaim-obsolete-binding | [Frozen assay and full archive](experiments/471-reclaim-obsolete-binding/) | True reversible unlatching can restore neutral invested work without separate winding, but actual timing and optional policy choice dominate naive recovery. | 471 |
 | 472 · consumed-work-rollback | [Frozen assay and full archive](experiments/472-consumed-work-rollback/) | Actual capture removes the material and defeats reversible-state reuse; a true loan restores it only within physical time and transformation budget. | 472 |
 | 473 · return-and-reform | [Frozen assay and full archive](experiments/473-return-and-reform/) | Actual return and transformation can share elapsed time only under compatible physical co-location with genuine old release; correct form without return still fails. | 473 |
+| 474 · shared-drive-return | [Frozen assay and full archive](experiments/474-shared-drive-return/) | Real co-location does not raise unit peak; physical coupled actuation alone can remove one act under its declared interface. | 474 |
 
 ## Consolidation rule
 

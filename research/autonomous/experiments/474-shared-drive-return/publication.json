@@ -1,0 +1,11 @@
+{
+  "ident": 474,
+  "slug": "shared-drive-return",
+  "verdict": "Real co-location does not raise unit peak; physical coupled actuation alone can remove one act under its declared interface.",
+  "bundle_sha256": "ae30c0db3c52d2b1bcd6cd00c6cc0a3106f5e6617218ab06d98d090f791fea24",
+  "bytes": 37986,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
