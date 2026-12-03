@@ -291,6 +291,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 285 · retained-work-abort | [Frozen assay and full archive](experiments/285-retained-work-abort/) | A conserved retained work stock permits bounded safe aborts and eventual crossover under matched fair retries; erasure or large leak defeats recurrence. | 285 |
 | 286 · detent-deficit-retention | [Frozen assay and full archive](experiments/286-detent-deficit-retention/) | Spatial vacancy stores partial progress without a numeric counter while conserving the removed packets in a bounded or exterior store. | 286 |
 | 287 · detent-as-work | [Frozen assay and full archive](experiments/287-detent-as-work/) | Streaming one ejected A packet through actual B work removes batch staging without erasing either conserved terminal stock. | 287 |
+| 288 · local-remount-recurrence | [Frozen assay and full archive](experiments/288-local-remount-recurrence/) | Independent actual crossing and full local remount compose recurring material reuse without a globally visible completed-epoch bit. | 288 |
 
 ## Consolidation rule
 

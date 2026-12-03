@@ -1,0 +1,11 @@
+{
+  "ident": 288,
+  "slug": "local-remount-recurrence",
+  "verdict": "Independent actual crossing and full local remount compose recurring material reuse without a globally visible completed-epoch bit.",
+  "bundle_sha256": "3298a151f4c7b1e273d2d3fecf4b58159b87a5beb96df0c2ec300d450e529dff",
+  "bytes": 11471,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
