@@ -377,6 +377,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 371 · conserved-carrier-cohort | [Frozen assay and full archive](experiments/371-conserved-carrier-cohort/) | Parallel exploration buys true elapsed response but not necessarily physical option coverage under shared conserved stock; sequential reuse wins the generous tested window. | 371 |
 | 372 · proof-before-payload | [Frozen assay and full archive](experiments/372-proof-before-payload/) | Actual no-load receipts permit efficient subsequent material deployment for trained roles; they cost another journey and do not preserve every novel option. | 372 |
 | 373 · authentic-common-trail | [Frozen assay and full archive](experiments/373-authentic-common-trail/) | Truthful physical overlap does not guarantee efficient deployment; shared-first can lose to genuinely completing a route under matched finite travel. | 373 |
+| 374 · structural-option-complementarity | [Frozen assay and full archive](experiments/374-structural-option-complementarity/) | Unique-path true bond-cost progress is additive, but ready outcomes and cyclic alternate routes exhibit genuine increasing marginal effects. | 374 |
 
 ## Consolidation rule
 

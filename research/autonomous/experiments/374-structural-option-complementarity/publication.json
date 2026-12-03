@@ -1,0 +1,11 @@
+{
+  "ident": 374,
+  "slug": "structural-option-complementarity",
+  "verdict": "Unique-path true bond-cost progress is additive, but ready outcomes and cyclic alternate routes exhibit genuine increasing marginal effects.",
+  "bundle_sha256": "4c412ff3523f5df17362aeb1ba3d13644ec7fd41e1489e13a7bebf5730bcc20f",
+  "bytes": 17560,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
