@@ -549,6 +549,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 543 · native-brake-receipt | [Frozen assay and full archive](experiments/543-native-brake-receipt/) | Relocating one existing brake during true contact gives a durable local receipt without added stock; counterfeit motion and stale completed posture fail. | 543 |
 | 544 · native-nonatomic-brace | [Frozen assay and full archive](experiments/544-native-nonatomic-brace/) | Attempt and receipt need not be atomic, but material boundary gap breaks the correct read; overlap or actual pilot guarding restores safe reach. | 544 |
 | 545 · native-gap-travel-bound | [Frozen assay and full archive](experiments/545-native-gap-travel-bound/) | A physical one-hop bound suffices without overlap; two true eligible hops defeat every zero-output state, even choosing when to lift the old brake. | 545 |
+| 546 · native-threat-seats-brace | [Frozen assay and full archive](experiments/546-native-threat-seats-brace/) | The actual first incoming hop can seat its own blocking brace; delayed catch and distant travel fail, while the tested scope needs no separate seating action. | 546 |
 
 ## Consolidation rule
 

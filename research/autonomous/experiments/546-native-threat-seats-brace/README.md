@@ -1,0 +1,2 @@
+# 546. The threatening cargo can seat the brake before its second hop
+A real local encounter lets the first entering particle physically seat the same traveling brace, preventing the second harmful move. It needs no overlapping two-seat brace in the tested states. The near-contact rule is live in all nine states even without a separate routine seating act; reacting later or leaving the brace outside actual reach fails.

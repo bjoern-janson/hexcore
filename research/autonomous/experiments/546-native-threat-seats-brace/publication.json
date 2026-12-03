@@ -1,0 +1,11 @@
+{
+  "ident": 546,
+  "slug": "native-threat-seats-brace",
+  "verdict": "The actual first incoming hop can seat its own blocking brace; delayed catch and distant travel fail, while the tested scope needs no separate seating action.",
+  "bundle_sha256": "e22e49197cdc9a2a5fa1e966e9cdbddd80c9b590e81b199399e9becf22782326",
+  "bytes": 14395,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
