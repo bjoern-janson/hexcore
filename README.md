@@ -91,3 +91,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 041](research/autonomous/consolidations/041.md) separates the ordinary flow problem from provenance. A simple local marker can preserve meaning in one real built medium, but only while the physical range of alternative histories remains verified.
 
 [Consolidation 042](research/autonomous/consolidations/042.md) verifies that accepted old work can build the bypass enabling a single early physical exchange. In the pooled tests, simpler budgeting beats unconditional growth.
+
+[Consolidation 043](research/autonomous/consolidations/043.md) verifies the gap between available material, physically feasible staging, and durable custody. In a bounded composition test, actual local releases replace simultaneous splitting, but not the need to keep both options intact.
