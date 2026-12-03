@@ -135,6 +135,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 129 · hysteron-passive-lag | [Frozen assay and full archive](experiments/129-hysteron-passive-lag/) | A passive monostable lag creates a bipolar internal transient and replaces a third bistable element. | 129 |
 | 130 · hysteron-ambient-timing | [Frozen assay and full archive](experiments/130-hysteron-ambient-timing/) | Identical ambient pulses set a persistent state through leaky spacing dependence; this is a rate detector, not learning. | 130 |
 | 131 · hysteron-shared-medium | [Frozen assay and full archive](experiments/131-hysteron-shared-medium/) | Shared lag supports coexistence and readout but not independent correction of the higher-threshold bit. | 131 |
+| 132 · hysteron-split-relaxation | [Frozen assay and full archive](experiments/132-hysteron-split-relaxation/) | Branch-specific relaxation restores independent addressing with shaped pulse edges and explicit settling. | 132 |
 
 ## Consolidation rule
 

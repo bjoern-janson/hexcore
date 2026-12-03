@@ -1,0 +1,11 @@
+{
+  "ident": 132,
+  "slug": "hysteron-split-relaxation",
+  "verdict": "Branch-specific relaxation restores independent addressing with shaped pulse edges and explicit settling.",
+  "bundle_sha256": "12d78c968f5af52049d6ed8869fc770dee439897c62dfab0bac32b6f323f9647",
+  "bytes": 10086,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
