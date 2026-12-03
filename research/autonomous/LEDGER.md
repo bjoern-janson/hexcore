@@ -318,6 +318,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 312 · clearance-retired-valve | [Frozen assay and full archive](experiments/312-clearance-retired-valve/) | A genuine retirement-cleared temporary valve preserves safe later use; actual last material delivery can still leave live stale eligibility. | 312 |
 | 313 · output-grown-interlock | [Frozen assay and full archive](experiments/313-output-grown-interlock/) | The first honest outward receipt can physically seat its own pin without a spare, but only with protected bootstrap and actual atomic output. | 313 |
 | 314 · recurring-material-starter | [Frozen assay and full archive](experiments/314-recurring-material-starter/) | A real received pin can be parked and reused to bootstrap subsequent guarded episodes only after genuine intervening clearance. | 314 |
+| 315 · physical-role-key | [Frozen assay and full archive](experiments/315-physical-role-key/) | A stable role-specific physical key can permit overlapping valid and stale work, but matched calibration cannot repair silent semantic reuse of the same key. | 315 |
 
 ## Consolidation rule
 

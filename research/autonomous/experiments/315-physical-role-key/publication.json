@@ -1,0 +1,11 @@
+{
+  "ident": 315,
+  "slug": "physical-role-key",
+  "verdict": "A stable role-specific physical key can permit overlapping valid and stale work, but matched calibration cannot repair silent semantic reuse of the same key.",
+  "bundle_sha256": "3987d7c60079f95880938c30ef0e925b6fd94443235450af11bfbca209bcd17f",
+  "bytes": 66009,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
