@@ -1,0 +1,3 @@
+# Can one storage pocket preserve the role of whichever real body occupies it?
+
+Freeze before implementation. Study 460 used two separate local custody pockets with exposed role-correct faces. Merge the parked volume while letting the real occupant's entry motion install the appropriate physical outlet scope; distinguish that from an unverified most-recent contact reassigning the occupied pocket. Compare physically pinned owner, scoped last-contact alias, cross-role unsafe merge, dual slots, and ordinary exact queue choice on the same single pocket. Test actual overlap, finite expiry and role handoff without a free global identifier.

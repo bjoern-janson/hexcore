@@ -1,0 +1,11 @@
+{
+  "ident": 461,
+  "slug": "shared-custody-scope",
+  "verdict": "Actual occupancy can pin a shared outlet without a tag; contested physical volume and wrong last-contact reassignment remain separate costs.",
+  "bundle_sha256": "8e0496e53135fbdbef40de6ecc711ef136d3512c82c96ba549e2d2250788d08d",
+  "bytes": 58939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
