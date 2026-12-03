@@ -1,0 +1,11 @@
+{
+  "ident": 537,
+  "slug": "native-active-probe",
+  "verdict": "A real conservative one-tick pulse with one edge held replaces two observations in the higher-order witness, while exact physical aliases remain unrecoverable.",
+  "bundle_sha256": "47bcd1dc4922d1319eebfee70cc56cf3e95ac81cba0b8ed49e29531d21bda2e9",
+  "bytes": 14163,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
