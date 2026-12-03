@@ -1,0 +1,11 @@
+{
+  "ident": 209,
+  "slug": "integer-live-writer-valves",
+  "verdict": "No stationary single-site pressure valve survives full concurrency with the live writer; settled service reappears only at exactly five offered units.",
+  "bundle_sha256": "c241f6168a2bd2da133c7f61ed68405cfd344d38b48ef15f8a2a7d57ab4ba56e",
+  "bytes": 51178,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

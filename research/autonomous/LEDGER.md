@@ -212,6 +212,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 206 · integer-persistent-writer-band | [Frozen assay and full archive](experiments/206-integer-persistent-writer-band/) | All 33 persistent band/static assignments alias exactly at service time in the calibrated task; only the original writer retired after writing passes. | 206 |
 | 207 · integer-reload-location | [Frozen assay and full archive](experiments/207-integer-reload-location/) | Changing reload placement preserves complete-state distinction in 15 of 16 live-writer pairs but rescues no fixed-valve service; retirement serves six. | 207 |
 | 208 · integer-live-writer-reach | [Frozen assay and full archive](experiments/208-integer-live-writer-reach/) | A live writer still permits settled three-pulse service in 15 of 16 reload placements; six are blind, and the original inlet reload remains exactly aliased. | 208 |
+| 209 · integer-live-writer-valves | [Frozen assay and full archive](experiments/209-integer-live-writer-valves/) | No stationary single-site pressure valve survives full concurrency with the live writer; settled service reappears only at exactly five offered units. | 209 |
 
 ## Consolidation rule
 
