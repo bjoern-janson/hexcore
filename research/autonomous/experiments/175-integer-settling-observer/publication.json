@@ -1,0 +1,11 @@
+{
+  "ident": 175,
+  "slug": "integer-settling-observer",
+  "verdict": "A pooled one-bit settling flag may require every bond; a separate later read removes false terminal reports even with every strict event sensed.",
+  "bundle_sha256": "ce0e94070690092fe7ff097aa71b80133888c9f0c5dc6c39c7ed8f59ba527428",
+  "bytes": 26885,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
