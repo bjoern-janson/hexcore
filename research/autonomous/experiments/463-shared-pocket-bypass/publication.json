@@ -1,0 +1,11 @@
+{
+  "ident": 463,
+  "slug": "shared-pocket-bypass",
+  "verdict": "Genuine cut-through can replace an extra short-lived pocket at equal throughput; longer concurrent occupancy still requires real volume.",
+  "bundle_sha256": "f0d81b730b22c19e6c8be9c9519cc22b18372d04ddc839b0b470666a63e9c5c0",
+  "bytes": 46759,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

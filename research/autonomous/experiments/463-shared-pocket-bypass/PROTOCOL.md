@@ -1,0 +1,3 @@
+# Can an actual current useful transfer bypass a shared custody bottleneck?
+
+Freeze before implementation. 461–462 trade physical storage volume against contention and real same-slot reuse. Allow an arriving unit whose own true output is already available to complete directly through a separate physical bypass, rather than consuming the parked pocket. Compare one pocket with and without bypass, two genuine pockets, equal-rate exact controllers, and a false bypass that shares the parked route. Count real no-park completion, continued held stock and conditional earliest-authority checks. No extra parked slot in the genuine bypass.
