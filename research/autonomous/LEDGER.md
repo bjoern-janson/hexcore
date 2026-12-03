@@ -247,6 +247,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 241 · unbounded-returned-fuel | [Frozen assay and full archive](experiments/241-unbounded-returned-fuel/) | Finite abstract closure certifies lossless repeated service with a two-unit pool under arbitrary finite offers; upstream material may remain unbounded in amount. | 241 |
 | 242 · shared-recurrence-minimum-fuel | [Frozen assay and full archive](experiments/242-shared-recurrence-minimum-fuel/) | Two hidden reload contexts share a bounded recurring two-unit upper valve at offered minimum eight; smaller tested laws still miss. | 242 |
 | 243 · recurrent-common-preparation | [Frozen assay and full archive](experiments/243-recurrent-common-preparation/) | One common two-unit pre-mount pulse creates a recurring cheap basin across two hidden reloads, bounding retained mass without learning h. | 243 |
+| 244 · delayed-completion-path | [Frozen assay and full archive](experiments/244-delayed-completion-path/) | A separate receipt-driven mechanical token replaces instantaneous return sensing under all tested delays; losing it strands material. | 244 |
 
 ## Consolidation rule
 
