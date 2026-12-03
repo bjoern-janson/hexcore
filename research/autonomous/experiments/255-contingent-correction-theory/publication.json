@@ -1,0 +1,11 @@
+{
+  "ident": 255,
+  "slug": "contingent-correction-theory",
+  "verdict": "Existing imperfect-information control unifies distinct diagnosis and physical-action failures; structural future value needs causal, affordable observation.",
+  "bundle_sha256": "9276645f717ca964c5fd60a751249b3790450e3041248cdfa546f3261125c1ea",
+  "bytes": 7447,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
