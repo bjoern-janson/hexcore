@@ -1,0 +1,11 @@
+{
+  "ident": 418,
+  "slug": "passive-last-return-exchange",
+  "verdict": "Physically restrained registered stock can eliminate a supplied last-return label across genuine quiet gaps; hidden or lost old work defeats its broader liveness.",
+  "bundle_sha256": "5f73d1476b3903b8324cd2be25515160121ee685aaf54e9a9b523ec358f6885f",
+  "bytes": 17877,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
