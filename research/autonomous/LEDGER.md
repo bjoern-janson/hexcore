@@ -200,6 +200,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 194 · integer-context-action | [Frozen assay and full archive](experiments/194-integer-context-action/) | Current mass can restore interpretation without affording a common correct act, and exact state can still leave a true demand physically inaccessible. | 194 |
 | 195 · integer-contingent-correction | [Frozen assay and full archive](experiments/195-integer-contingent-correction/) | A blind unloaded preparation restores a common physical final act, including one case with no originally feasible terminal action even under exact observation. | 195 |
 | 196 · integer-delayed-commitment | [Frozen assay and full archive](experiments/196-integer-delayed-commitment/) | Physically connecting the receiver during preparation can irreversibly commit the wrong outcome; no tested constant capture law rescues the hidden reloading cases. | 196 |
+| 197 · integer-passive-escrow | [Frozen assay and full archive](experiments/197-integer-passive-escrow/) | A finite real escrow and observed feedback can replace explicit late attachment in scoped cases; no matched blind escrow recovers them. | 197 |
 
 ## Consolidation rule
 

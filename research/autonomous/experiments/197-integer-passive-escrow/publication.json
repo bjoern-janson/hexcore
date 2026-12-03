@@ -1,0 +1,11 @@
+{
+  "ident": 197,
+  "slug": "integer-passive-escrow",
+  "verdict": "A finite real escrow and observed feedback can replace explicit late attachment in scoped cases; no matched blind escrow recovers them.",
+  "bundle_sha256": "c004d54e51da49232a6bd60f1538fc4490edf48e015363aded25d99d62e84214",
+  "bytes": 23616,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
