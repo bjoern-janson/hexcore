@@ -1,0 +1,11 @@
+{
+  "ident": 320,
+  "slug": "recurring-scoped-escrow",
+  "verdict": "An actual separately draining berth can be pinned without blocking unrelated true role service; loss tolerance ends when all independent routes are pinned.",
+  "bundle_sha256": "2cd7b553707c8cb800147d2e25bab1cb8f6b0386835a45554c57d750eeed0a82",
+  "bytes": 15075,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 20032)
+Total output lines: 395
+
 # Chronological research ledger
 
 The repository backfill begins at the original retention-predictor audit. Number results in original experimental order, not upload order; record forks, bench-only runs, terminal negatives and theory, with a scope note for each. A countable item asks a genuinely distinct scientific question, freezes a discriminating test, and has an adjudicated result. Implementation trials, checksum replays, reformatting and administrative commits do not count. A preregistered compound study may contain several arms and still count once. Preserve uncompleted and abandoned attempts as such.
@@ -183,7 +186,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 177 · integer-certified-physical-delivery | [Frozen assay and full archive](experiments/177-integer-certified-physical-delivery/) | A guarded source and completed quiet-dissipation sweep prevent false forwarding, but the guard also changes which histories can report. | 177 |
 | 178 · integer-probabilistic-permission | [Frozen assay and full archive](experiments/178-integer-probabilistic-permission/) | Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk. | 178 |
 | 179 · integer-invariant-attach | [Frozen assay and full archive](experiments/179-integer-invariant-attach/) | Recognizing a genuine closed reporter cycle preserves the original source law; immediate local conditions alone can miss remote interference. | 179 |
-| 180 · integer-probe-certified-delivery | [Frozen assay and full archive](experiments/180-integer-probe-certified-delivery/) | A two-event physical challenge certifies original reporter activity and safe paid delivery without reading or permanently rewriting source state. | 180 |
+| 180 · integer-probe-certified-delivery | [Frozen assay and f…32 tokens truncated…activity and safe paid delivery without reading or permanently rewriting source state. | 180 |
 | 181 · integer-branch-memory | [Frozen assay and full archive](experiments/181-integer-branch-memory/) | Branching breaks rooted monotonicity but every same-dose word can still share a common plateau under unknown visits; fixed update order can restore some distinctions. | 181 |
 | 182 · integer-branch-likelihood | [Frozen assay and full archive](experiments/182-integer-branch-likelihood/) | Branching retains a small schedule-dependent statistical history trace despite full same-dose support overlap, and decoder transfer can underperform count. | 182 |
 | 183 · integer-static-heterogeneity | [Frozen assay and full archive](experiments/183-integer-static-heterogeneity/) | One installed physical threshold defect does not rescue zero-error one-port chronology; heterogeneous endpoint paths remain Abelian in their gradients. | 183 |
@@ -323,6 +326,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 317 · neutral-role-escrow | [Frozen assay and full archive](experiments/317-neutral-role-escrow/) | Neutral custody safely defers unknown role at a storage cost; ready-slot choice avoids most independent work blocked behind a lost head. | 317 |
 | 318 · escrow-receipt-order | [Frozen assay and full archive](experiments/318-escrow-receipt-order/) | Physical order binds role only while the matching scope is unchanged; timeouts without true cancellation leave later wrong receipt alias. | 318 |
 | 319 · physical-escrow-drain | [Frozen assay and full archive](experiments/319-physical-escrow-drain/) | A real drain phase protects local berth reuse without explicit request IDs; permanent absence ties up bounded physical capacity. | 319 |
+| 320 · recurring-scoped-escrow | [Frozen assay and full archive](experiments/320-recurring-scoped-escrow/) | An actual separately draining berth can be pinned without blocking unrelated true role service; loss tolerance ends when all independent routes are pinned. | 320 |
 
 ## Consolidation rule
 
