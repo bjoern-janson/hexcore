@@ -1,0 +1,11 @@
+{
+  "ident": 243,
+  "slug": "recurrent-common-preparation",
+  "verdict": "One common two-unit pre-mount pulse creates a recurring cheap basin across two hidden reloads, bounding retained mass without learning h.",
+  "bundle_sha256": "8b680a6fb78db5b1facc969c9431f72e798e1c19ecc3118a49c9f3f18bdd18c2",
+  "bytes": 67819,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
