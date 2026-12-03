@@ -1,0 +1,11 @@
+{
+  "ident": 393,
+  "slug": "local-seam-arbitration",
+  "verdict": "Fixed local rules and fair arbitration do not guarantee consecutive service; actual receiver storage can repair bunching without sharing a transport calendar, not genuine gaps.",
+  "bundle_sha256": "5bede49dab629970d0cc3754ec2b75568948352b85df1df5b5ddf21ea49d49e6",
+  "bytes": 25083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

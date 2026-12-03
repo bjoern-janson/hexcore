@@ -1,0 +1,3 @@
+# Can live seam service proceed without a shared reservation schedule?
+
+Freeze December 3 UTC. 392 combined ongoing old delivery and new live service but its response choices knew the future reservations on a routed graph. Remove that hidden machinery. Serve competing fueled flows on locally available physical edges using true arrival and queues, local priority or one carried alternating marker. Compare exact time-edge schedules, explicit source waiting and real supplied lane separation. Does a local policy match good exact outcomes while the seam is curing, or does it merely defer conflicts into time, occupancy, sensing, or requested output gaps?
