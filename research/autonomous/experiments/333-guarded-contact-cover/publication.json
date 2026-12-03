@@ -1,0 +1,11 @@
+{
+  "ident": 333,
+  "slug": "guarded-contact-cover",
+  "verdict": "A true one-bit margin guard certifies nearby unseen options when physical variation is bounded; exact measurement transfers farther and identical samples can hide a discontinuity.",
+  "bundle_sha256": "05bcc4f6e2d2fcd7d5ab722db9d08dd46328cabf1977ba69b7808da9db61c8f9",
+  "bytes": 182669,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
