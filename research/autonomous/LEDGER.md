@@ -48,6 +48,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 042 · tour-composition | [Frozen assay and full archive](experiments/042-tour-composition/) | Reordering the same reversible edge operators changes the result only where the composition is noncommutative. | 42 |
 | 043 · local-composition-switch | [Frozen assay and full archive](experiments/043-local-composition-switch/) | Parity prevents one successor swap from preserving a one-orbit tour; coordinated moves can change its semantics. | 43 |
 | 044 · encounter-rewire | [Frozen assay and full archive](experiments/044-encounter-rewire/) | Differently seeded local probes earn valid structural merger offers, not functional equivalence. | 44 |
+| 045 · neutral-route-drift | [Frozen assay and full archive](experiments/045-neutral-route-drift/) | Neutral routes expose later feasible changes but do not predict which new operation will be needed. | 45 |
 
 ## Consolidation rule
 
