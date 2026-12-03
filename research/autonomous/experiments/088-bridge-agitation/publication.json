@@ -1,0 +1,11 @@
+{
+  "ident": 88,
+  "slug": "bridge-agitation",
+  "verdict": "Environmental flip rates supply information about axes without supplying action labels.",
+  "bundle_sha256": "a61759370abd0fde8b3be8df0e0c82372a1226a1bf55774d333968b36b0b7e30",
+  "bytes": 36768,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
