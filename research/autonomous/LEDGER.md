@@ -51,6 +51,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 045 · neutral-route-drift | [Frozen assay and full archive](experiments/045-neutral-route-drift/) | Neutral routes expose later feasible changes but do not predict which new operation will be needed. | 45 |
 | 046 · prefix-neutrality | [Frozen assay and full archive](experiments/046-prefix-neutrality/) | Matching transported group prefixes certify a subset of neutral merges without a full expensive readout. | 46 |
 | 047 · route-deadline | [Frozen assay and full archive](experiments/047-route-deadline/) | Neutral changes buy search options at long deadlines, not when time supports one attempt. | 47 |
+| 048 · exclusion-computation | [Frozen assay and full archive](experiments/048-exclusion-computation/) | Timed inputs and observations make a local traffic law nonlinear; they do not establish independently callable computation. | 48 |
 
 ## Consolidation rule
 
