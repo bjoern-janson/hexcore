@@ -1,0 +1,12 @@
+{
+  "ident": 10,
+  "slug": "relay-competition",
+  "verdict": "Lateral observation recovers a compact relay; conventional row counts still win exact coverage.",
+  "bundle_sha256": "b112f6b5c4cb92376e1ad14ca8b3d31e001c2e21a1f73149186b6edd145c915c",
+  "bytes": 35033,
+  "redacted": [
+    "hexcore-relay-competition-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0"
+}

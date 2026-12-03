@@ -13,6 +13,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 007 · contingent-binding | [Frozen assay and full archive](experiments/007-contingent-binding/) | Exact probe costs favor contingent over fixed plans; the relay supplies the branching interface. | 7 |
 | 008 · relay-formation | [Frozen assay and full archive](experiments/008-relay-formation/) | Noiseless local gate formation is possible with a teacher; conventional matching wins the noisy test. | 8 |
 | 009 · relay-state-bound | [Frozen assay and full archive](experiments/009-relay-state-bound/) | Stationary independent two-bit gates fail the frozen noisy end-to-end target. | 9 |
+| 010 · relay-competition | [Frozen assay and full archive](experiments/010-relay-competition/) | Lateral observation recovers a compact relay; conventional row counts still win exact coverage. | 10 |
 
 ## Consolidation rule
 
