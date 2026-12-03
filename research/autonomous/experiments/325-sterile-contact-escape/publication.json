@@ -1,0 +1,11 @@
+{
+  "ident": 325,
+  "slug": "sterile-contact-escape",
+  "verdict": "Authentic destination contact cannot cross an inhibitory intermediate leg without a paid escape; no mark or override crosses a true cut.",
+  "bundle_sha256": "10ad153cf3efd2be084c57e6fcfaf264190082a9cf690df8986874d505d175ad",
+  "bytes": 408253,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

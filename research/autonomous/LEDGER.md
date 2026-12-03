@@ -328,6 +328,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 322 · compatible-work-probe | [Frozen assay and full archive](experiments/322-compatible-work-probe/) | A truthful contact test can discover existing compatibility too late to act; a genuinely common pulse preserves both roles without identifying the setup. | 322 |
 | 323 · unlabeled-contact-ready | [Frozen assay and full archive](experiments/323-unlabeled-contact-ready/) | Unlabeled contact improves later options only when the supplied physical potential aligns with the interfaces; it loses outside that alignment. | 323 |
 | 324 · formed-contact-field | [Frozen assay and full archive](experiments/324-formed-contact-field/) | Real service builds predictive local drift without a controller but biases a fixed-size option set; first novel requests and reversals expose feedback lock-in. | 324 |
+| 325 · sterile-contact-escape | [Frozen assay and full archive](experiments/325-sterile-contact-escape/) | Authentic destination contact cannot cross an inhibitory intermediate leg without a paid escape; no mark or override crosses a true cut. | 325 |
 
 ## Consolidation rule
 
