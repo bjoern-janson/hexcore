@@ -121,6 +121,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 115 · toom-aperture | [Frozen assay and full archive](experiments/115-toom-aperture/) | Toom orientation changes whether a pinned aperture can reverse stored state under matched control. | 115 |
 | 116 · toom-phase-invariant | [Frozen assay and full archive](experiments/116-toom-phase-invariant/) | Antipodal sampling preserves XOR under unknown rotation with exact extra observation requirements under loss. | 116 |
 | 117 · cyclic-geometry-code | [Frozen assay and full archive](experiments/117-cyclic-geometry-code/) | Consecutive clone blocks trade geometric span for named-bit identifiability under arbitrary rotation. | 117 |
+| 118 · toom-realized-code | [Frozen assay and full archive](experiments/118-toom-realized-code/) | Physical serial noisy transport weakens the ideal geometric decoding condition. | 118 |
 
 ## Consolidation rule
 

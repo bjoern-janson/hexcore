@@ -1,0 +1,11 @@
+{
+  "ident": 118,
+  "slug": "toom-realized-code",
+  "verdict": "Physical serial noisy transport weakens the ideal geometric decoding condition.",
+  "bundle_sha256": "3ff52c6abbfb3fb945904d3c1321a52de2eee147e6d238975ce0330b9a6c2fe6",
+  "bytes": 75825,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
