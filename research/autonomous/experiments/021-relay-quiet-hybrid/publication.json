@@ -1,0 +1,13 @@
+{
+  "ident": 21,
+  "slug": "relay-quiet-hybrid",
+  "verdict": "The mixed watchdog budget misses both criteria; reactive scheduling helps only with aligned evidence.",
+  "bundle_sha256": "2d6d1755e0f0176617e67f975a70c9bf6a31d66d7f5c05fd6673aa3db88ce51a",
+  "bytes": 53507,
+  "redacted": [
+    "hexcore-relay-quiet-hybrid-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

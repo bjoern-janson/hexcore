@@ -24,6 +24,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 018 · relay-confirmation | [Frozen assay and full archive](experiments/018-relay-confirmation/) | Confirming just the challenger preserves the measured correction while spending roughly half the diagnostic bits. | 18 |
 | 019 · silent-audit-bound | [Frozen assay and full archive](experiments/019-silent-audit-bound/) | Unobservable persistent faults impose an exact spot-check versus worst-case delay bound. | 19 |
 | 020 · silent-challenger | [Frozen assay and full archive](experiments/020-silent-challenger/) | When quiet-time responses do not reveal which rival changed, guaranteed detection must cover each rival in each deadline window. | 20 |
+| 021 · relay-quiet-hybrid | [Frozen assay and full archive](experiments/021-relay-quiet-hybrid/) | The mixed watchdog budget misses both criteria; reactive scheduling helps only with aligned evidence. | 21 |
 
 ## Consolidation rule
 
