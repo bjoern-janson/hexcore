@@ -85,3 +85,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 032](consolidations/032.md) and [recurring scoped escrow](integration/recurring-scoped-escrow/) separate real role uncertainty, safe custody, and continuing access despite an independent pinned route.
 
 [Consolidation 033](consolidations/033.md) and [neutral prework with scoped recycling](integration/neutral-prework-scoped-recycling/) distinguish environmental memory formation, physically compatible preparation, and truly renewable access.
+
+[Consolidation 034](consolidations/034.md) and [conserved flow with a held envelope](integration/conserved-flow-envelope/) test what a genuine finite family lets you infer before observing its eventual role.

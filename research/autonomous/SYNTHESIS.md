@@ -90,3 +90,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Passive local memory can change which options remain affordable
 
 [Studies 321–330](consolidations/033.md) demonstrate an interaction-built finite field that redistributes options without enlarging their set. Past genuine service improves stable output but can obstruct first novel work. A physical gradient expended at each step can appear to beat static numeric headroom by spending distributed material. True scoped return recycles that material. The [bounded composition](integration/neutral-prework-scoped-recycling/) improves robust service only when the early transformation is honestly shared and the required return paths remain independent.
+
+## Conditional envelope knowledge is not future relevance
+
+[Studies 331–340](consolidations/034.md) distinguish certifying transfer inside a verified physical law from expecting a new future need or carrying an old guarantee across a real structural change. In the [conserved-flow integration](integration/conserved-flow-envelope/), real local adaptation and physically held validation compose, but an equal-stock uniform placement certifies more possible-role histories. Preserving options under absence of distributional evidence is therefore not the same objective as moving current/stock toward past demand.

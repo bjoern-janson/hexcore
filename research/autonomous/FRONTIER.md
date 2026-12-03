@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–330 are published and verified. Start after the newest completed ledger entry; study 331 is the first planned step after this checkpoint.
-2. The first 330 studies are consolidated. Consolidate at 340 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–340 are published and verified. Start after the newest completed ledger entry; study 341 is the first planned step after this checkpoint.
+2. The first 340 studies are consolidated. Consolidate at 350 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 330](experiments/330-neutral-prework-return-integration/) composes actual prework and genuine independently routed return. It does better than matched conventional wait and prediction when prep and route scope hold, and loses when real novel morphology invalidates the shared preparation. [Consolidation 033](consolidations/033.md) prices storage, topology, interactions and control.
+[Study 340](experiments/340-conserved-envelope-integration/) combines actual local adaptation with physically witnessed support of unseen interpolating demands and a true operating lifetime. The same-stock uniform apparatus still preserves more robust certified roles; that result defeats the universal adaptive advantage. [Consolidation 034](consolidations/034.md) explains what moved into the supplied physical law, timing, stock, and hold.
 
-## Study 331: how can a piece physically evidence shared compatibility?
+## Study 341: preserve a floor, move only actual surplus
 
-[Prospective protocol](frontier/331-protocol.md). Test genuine reversible contact before the role cue against direct waiting, a matched random probe, and a conditional upper bound. Do not give the medium an affinity table or claim later roles in an unseen family can be inferred from absent physical evidence.
+[Prospective protocol](frontier/341-protocol.md). Independently verify how much guaranteed physical provision is left after nondestructive real local action. Do not smuggle in future demand, stock, or a global path planner while measuring local adaptation.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/033.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/034.md).

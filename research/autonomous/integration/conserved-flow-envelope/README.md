@@ -1,0 +1,9 @@
+# Integration 021: conserved-flow adaptation and a held physical compatibility envelope
+
+[Full study 340 evidence](../../experiments/340-conserved-envelope-integration/) and [consolidation 034](../../consolidations/034.md).
+
+One finite electrical medium can receive real training, move conserved hosted material locally, physically test both extreme injections, and then use that evidence for genuine later roles in the operational convex hull. With unchanged conducting geometry, the completed mechanism supports 85/288 certified four-act histories after independent or orthogonal two-phase training; the two trajectories agree. In-phase training reaches 95 in the tested slot budget, with different energy/time allocation. Fixed initial state reaches 56; same-stock uniform provisioning reaches 144. The planned composition works but does not establish a general adaptive advantage or eliminate the need for architecture.
+
+If a cooperative mutation is physically prevented by genuine holds, the original observation can be reused safely on the still-unchanged state. Orthogonal training with such hold completed 340 authorized, true later acts and no false commitments; without cooperation there were 181 false acts despite the same held proof. Intentional conductive relocation can also shift the envelope, and novel C cannot be inferred. No actual later actuator gives zero output even with an accepted certificate.
+
+Promising deletion: no forecast, repeated full-regime evaluation or numerical relevance estimator is needed in the physically certified and maintained scope. Remaining costs: actual mounted contacts; custody over state/edge lifetime; local comparator, real focus, energy and phase timings; physical retained material; authentic final actor; explicit uniform allocator or reachable physical substrate. No autonomous engineering of those constraints was demonstrated.

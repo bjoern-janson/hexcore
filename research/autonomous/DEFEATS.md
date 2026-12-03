@@ -71,3 +71,5 @@ Verified entries will be appended with their backfilled evidence.
 - **311–320.** Reciprocal pressure, stale last-delivery criteria, premature startup and blind shape acquisition cannot universally authorize safe next work. Expiration and discard cannot retire an actual pending cue; global clearing can block independently healthy paths. [Consolidation 032](consolidations/032.md).
 
 - **321–330.** A truthful probe can leave no time to act, a supplied static gradient does not discover relevance, success-only memory can punish first novel demand, and no contact or guess can cross a real cut. Counting initial options, counting output alone, or counting a foreign passage as closure all fail controlled continuation tests. [Consolidation 033](consolidations/033.md).
+
+- **331–340.** True extreme contact cannot excuse unknown geometry, a truthful past certificate cannot survive an independent physical break, and local current or voltage can steer charged material without making robust new options. Single-wave superposition is not independent evidence. [Consolidation 034](consolidations/034.md).

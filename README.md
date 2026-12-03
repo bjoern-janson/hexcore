@@ -68,6 +68,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Compatible prework and recyclable local gates](research/autonomous/integration/neutral-prework-scoped-recycling/) compose without predicting which role arrives. Physically incompatible future material or a return alias defeats the composition; a genuine case needs neither a separate predictor nor repeated external gate charge, but still depends on supplied topology and true contact.
 
+[Conserved adaptive flow and a held future-role envelope](research/autonomous/integration/conserved-flow-envelope/) compose under a verified electrical family and unchanged physical scope. Same-stock uniform remains the stronger coverage baseline; local adaptation and a truthful old certificate alone do not secure a physically altered future.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

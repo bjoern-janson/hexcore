@@ -73,3 +73,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **311–320.** Real accepted material can seat a pin, and genuine retirement permits later use and reuse without another startup charge. Physically isolated custody and local draining can keep both real roles accessible despite one pinned route. [Consolidation 032](consolidations/032.md).
 
 - **321–330.** Physical service can organize biased memory without increasing the option count. A destructive contact can exceed static gradient depth by spending spatial marks. Genuine return recycles actual stock, and scoped pockets substitute for carrying it. Neutral prework and this return mechanism compose in compatible timing cells, not universally. [Consolidation 033](consolidations/033.md).
+
+- **331–340.** Verified convex or bounded-variation envelopes allow limited transfer to an unseen role. An authentic local coupler can also report its current bound, but old records do not survive a cut. Flow can reorganize equally conserved stock; genuine coverage can still favor uniform allocation. [Consolidation 034](consolidations/034.md).
