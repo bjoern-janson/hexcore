@@ -138,6 +138,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 132 · hysteron-split-relaxation | [Frozen assay and full archive](experiments/132-hysteron-split-relaxation/) | Branch-specific relaxation restores independent addressing with shaped pulse edges and explicit settling. | 132 |
 | 133 · hysteron-sandpile-integration | [Frozen assay and full archive](experiments/133-hysteron-sandpile-integration/) | Passive timing selects a reusable operator if initialized and quiescent; missing edge pulses or overlap break the bridge. | 133 |
 | 134 · sandpile-overlap-identifiability | [Frozen assay and full archive](experiments/134-sandpile-overlap-identifiability/) | Indistinguishable traces force different start/end answers even for a decoder that knows the query label. | 134 |
+| 135 · bridge-skew | [Frozen assay and full archive](experiments/135-bridge-skew/) | One guarded bridge bounds relative progress while preserving both modes, but cannot supply an absolute epoch. | 135 |
 
 ## Consolidation rule
 

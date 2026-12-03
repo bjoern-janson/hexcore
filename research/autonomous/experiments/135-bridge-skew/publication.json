@@ -1,0 +1,11 @@
+{
+  "ident": 135,
+  "slug": "bridge-skew",
+  "verdict": "One guarded bridge bounds relative progress while preserving both modes, but cannot supply an absolute epoch.",
+  "bundle_sha256": "b5fdab5038fb91f94af4b800d0c8dac53613129d005445833cdb26ed918c41f0",
+  "bytes": 20606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
