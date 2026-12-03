@@ -267,6 +267,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 261 · tag-reset-interface | [Frozen assay and full archive](experiments/261-tag-reset-interface/) | A spent store can clear a material routing tag safely, but the clean boundary moves repeat-use storage offstage; local returns defeat matched pairs. | 261 |
 | 262 · renewable-route-seeds | [Frozen assay and full archive](experiments/262-renewable-route-seeds/) | A direction-blind rotating seed revives absent routing options in the parallel model; movement and cursor state constitute the price. | 262 |
 | 263 · intermittent-route-contact | [Frozen assay and full archive](experiments/263-intermittent-route-contact/) | A fair moving seed can phase-lock out of every physical opening; positive contact and majority traffic are distinct guarantees. | 263 |
+| 264 · contact-seed-causality | [Frozen assay and full archive](experiments/264-contact-seed-causality/) | A physical opening cue and matched receipt replace repeated blind scans, but delayed detection and unobserved closing deadlines defeat feasible tapes. | 264 |
 
 ## Consolidation rule
 

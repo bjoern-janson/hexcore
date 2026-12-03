@@ -1,0 +1,11 @@
+# Opening itself can replace blind scanning, but not deadlines
+
+Of 2,196 finite opening tapes, exact offline one-seed service finds 1,959 feasible. A fixed cyclic seed succeeds on 566 of those. An immediate physical onset cue raises success to 1,128 without any learned relevance estimate; immediate live state at fixed priority succeeds on 1,025, because it can repeatedly spend on the same live address. Supplying the actual per-route receipt after one tick, plus continuity at the instant of spending, improves immediate persistent contact to 1,680 with no stale grants. It still fails on feasible tapes (for example one long opening can get selected just before a simultaneous one-tick opening expires).
+
+Signal transit matters without adversarial control: delaying onset by one tick cuts complete service to 249; at two ticks, 33. Immediate explicit deadlines plus receipt match all 1,959 offline-feasible tapes, as does a conventional three-slot fixed reservation, at its higher parallel capacity. Neither is evidence for one-signal label-free emergence; the first supplies timing information and the second supplies simultaneous contact. The iid random one-seed baseline is exactly evaluated over all 243 paths per tape; no tested nonempty feasible tape is guaranteed. These counts do not estimate the population distribution of real contact patterns.
+
+Receipt feedback prevents spending on the wrong physical session but neither recovers a closed opportunity nor knows which pending opening is urgent. Movement returns and delayed signals have bounded horizon costs and pending output at the endpoint in the raw traces; see the priced in-flight case in `VERIFICATION-NOTE.md`. This is a new bounded contact model, not an asserted general theorem about all local policies. Run `bash run.sh`, then `sha256sum -c MANIFEST.sha256`. Standard-library Python only.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `8d478fbb808ac947d9133e111a7353983870273687b540a3f5ca052464476a40`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

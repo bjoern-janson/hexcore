@@ -1,0 +1,11 @@
+{
+  "ident": 264,
+  "slug": "contact-seed-causality",
+  "verdict": "A physical opening cue and matched receipt replace repeated blind scans, but delayed detection and unobserved closing deadlines defeat feasible tapes.",
+  "bundle_sha256": "8d478fbb808ac947d9133e111a7353983870273687b540a3f5ca052464476a40",
+  "bytes": 170162,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
