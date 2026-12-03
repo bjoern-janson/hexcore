@@ -86,6 +86,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 080 · energetic-options | [Frozen assay and full archive](experiments/080-energetic-options/) | Equal charge and equal energy imply different option guarantees under passive coupling. | 80 |
 | 081 · heterogeneous-energy | [Frozen assay and full archive](experiments/081-heterogeneous-energy/) | Exact piecewise optimization separates passive reserve energy from target prediction. | 81 |
 | 082 · topology-echo | [Frozen assay and full archive](experiments/082-topology-echo/) | A finite local copy-and-relink law is checked against paired environmental arrival, not a supplied performance score. | 82 |
+| 083 · echo-trap-cut | [Frozen assay and full archive](experiments/083-echo-trap-cut/) | Stable internally echoed latches can lose all external timing; excluding self-links does not prevent closed cycles. | 83 |
 
 ## Consolidation rule
 
