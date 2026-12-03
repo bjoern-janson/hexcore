@@ -1,0 +1,11 @@
+{
+  "ident": 163,
+  "slug": "diffusion-history",
+  "verdict": "Exact passive diffusion can distinguish pulse ages, but finite precision and unknown presentation end defeat general named history; conserved count survives.",
+  "bundle_sha256": "f0a0e806aca2b8510356f2326252f192cf9639b9dfad2d0795f297061b9a38d2",
+  "bytes": 38282,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
