@@ -1,0 +1,11 @@
+{
+  "ident": 157,
+  "slug": "exclusion-reconvergent-routes",
+  "verdict": "Joined routes have both stale-proof failures and real rear interference; restoring every certificate does not guarantee safe motion.",
+  "bundle_sha256": "16756476acef242e3a9a922ef3bb1fe51865f387181f8bdd444740a3dd08cc11",
+  "bytes": 14352,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
