@@ -1,0 +1,11 @@
+{
+  "ident": 131,
+  "slug": "hysteron-shared-medium",
+  "verdict": "Shared lag supports coexistence and readout but not independent correction of the higher-threshold bit.",
+  "bundle_sha256": "9917e8c3e836da967d2af079c71e7cb55cc647bc6709e1e2e9d7a83d10ff0308",
+  "bytes": 9819,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
