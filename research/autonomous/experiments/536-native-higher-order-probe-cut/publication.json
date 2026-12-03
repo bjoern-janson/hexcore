@@ -1,0 +1,11 @@
+{
+  "ident": 536,
+  "slug": "native-higher-order-probe-cut",
+  "verdict": "Actual native uncertain physical states exhibit higher-order one-probe obstruction despite pairwise distinguishability; a second contingent affordable contact restores exactness.",
+  "bundle_sha256": "683cccff041ae8006638d87a66170e7b6751ba1e97c82495641ebc227b91833d",
+  "bytes": 9653,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

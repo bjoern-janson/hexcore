@@ -1,0 +1,2 @@
+# 536. Higher-order observation failure actually occurs in the traffic medium
+Even a completely retained native sender state can require more than one physically available probe. Five equal-parity physically reached worlds are pairwise distinguishable wherever they differ in the wanted input, but no one of the five real permitted single-cell reads works for the whole uncertainty class. A true second contingent read repairs it.
