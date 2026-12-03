@@ -1,0 +1,11 @@
+{
+  "ident": 101,
+  "slug": "excitable-saturation",
+  "verdict": "Finite loop capacity and pulse budget jointly constrain stored winding.",
+  "bundle_sha256": "693e68742239ecba476d547b65dd0b14f5a73a98b774de3998a5ea7f48f03334",
+  "bytes": 21269,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
