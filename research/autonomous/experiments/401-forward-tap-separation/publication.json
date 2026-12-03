@@ -1,0 +1,11 @@
+{
+  "ident": 401,
+  "slug": "forward-tap-separation",
+  "verdict": "Paid true direction can preserve detector meaning with downstream novelty, but blocks older returns; an honest reverse rail may restore the alias as well.",
+  "bundle_sha256": "e0a66be054d79e54ea75a6445747d97a0b7cb4e3e31aaa47395460f2841114a2",
+  "bytes": 16806,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
