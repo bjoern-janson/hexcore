@@ -261,6 +261,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 255 · contingent-correction-theory | [Frozen assay and full archive](experiments/255-contingent-correction-theory/) | Existing imperfect-information control unifies distinct diagnosis and physical-action failures; structural future value needs causal, affordable observation. | 255 |
 | 256 · minimal-correction-conflicts | [Frozen assay and full archive](experiments/256-minimal-correction-conflicts/) | An exact five-world physical obstruction defeats common affordable correction despite the success of all proper subsets. | 256 |
 | 257 · correction-resource-substitution | [Frozen assay and full archive](experiments/257-correction-resource-substitution/) | One initial nonempty-buffer bit repairs all six distinct five-world cores; one extra charged pulse cannot. | 257 |
+| 258 · local-routing-debit | [Frozen assay and full archive](experiments/258-local-routing-debit/) | Existing mouth needs one retained occupancy bit; remote wiring substitutes for storage but is not native physical gating. | 258 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 258,
+  "slug": "local-routing-debit",
+  "verdict": "Existing mouth needs one retained occupancy bit; remote wiring substitutes for storage but is not native physical gating.",
+  "bundle_sha256": "e8491929389b7b27138031132a7a0dad2860051c73edb637218028f2019f1742",
+  "bytes": 31910,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
