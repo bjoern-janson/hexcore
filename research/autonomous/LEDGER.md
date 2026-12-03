@@ -524,6 +524,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 518 · native-handoff-affordance | [Frozen assay and full archive](experiments/518-native-handoff-affordance/) | Retaining the bit is strictly cheaper than retaining actual transfer and rearm: three versus four sender edges per design, four versus six across stocks. | 518 |
 | 519 · native-asynchronous-service | [Frozen assay and full archive](experiments/519-native-asynchronous-service/) | With genuine phase-dependent holds, all 4096 three-ring cases compose under arbitrary finite service delay and serial local rearm; preserving the bit alone fails all cases. | 519 |
 | 520 · native-one-brake | [Frozen assay and full archive](experiments/520-native-one-brake/) | One fixed six-edge mask across both stocks replaces phase mask selection and per-port rearm clamps; five edges suffice per stock. | 520 |
+| 521 · native-local-release | [Frozen assay and full archive](experiments/521-native-local-release/) | Local authentic dock or retained receipt allows genuine overlapping native jobs; bare physical zero aliases an unauthorized neutral placeholder. | 521 |
 
 ## Consolidation rule
 

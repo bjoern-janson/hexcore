@@ -1,0 +1,2 @@
+# 521. Local receipt enables real overlap; the bare ring cannot certify new work
+With authentic current operand acceptance and ordered stock, local handoff allows job two to start computing before job one is done in all 1,024 two-job cases. The model's earliest schedules save 7–17 ticks over an ordinary global barrier. Ring occupancy alone cannot admit a new zero safely: the freshly installed zero and the old neutral placeholder are exactly the same physical ring snapshot.

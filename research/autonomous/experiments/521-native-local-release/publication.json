@@ -1,0 +1,11 @@
+{
+  "ident": 521,
+  "slug": "native-local-release",
+  "verdict": "Local authentic dock or retained receipt allows genuine overlapping native jobs; bare physical zero aliases an unauthorized neutral placeholder.",
+  "bundle_sha256": "27144d43ba786eee7b8a197948a7aece3758a0ef6ae9fa0a9672db98371fa64f",
+  "bytes": 21233,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
