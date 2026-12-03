@@ -1,0 +1,11 @@
+{
+  "ident": 92,
+  "slug": "copy-age-limit",
+  "verdict": "Unlabelled old copies set an exact identification boundary for balanced historical questions.",
+  "bundle_sha256": "f8c7743505e794f2693c4f19d1e932b2bff493b4dd64d49e3ef675ea0d507f64",
+  "bytes": 91165,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
