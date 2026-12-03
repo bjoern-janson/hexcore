@@ -474,6 +474,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 468 · transformable-neutral-reserve | [Frozen assay and full archive](experiments/468-transformable-neutral-reserve/) | One actual blank preserves both future roles only where true late transforms and dispatch are affordable; knowledge cannot recover cut operations. | 468 |
 | 469 · physical-role-duration | [Frozen assay and full archive](experiments/469-physical-role-duration/) | Continuous truthful pressure can replace a separate role latch while present, but short contact or real reversal still costs constructive travel. | 469 |
 | 470 · neutral-prework-late-binding | [Frozen assay and full archive](experiments/470-neutral-prework-late-binding/) | Actual old work can supply a neutral common stage and save a separate prep operation without forecasting future role, but late scope, reversal and constructive cost remain. | 470 |
+| 471 · reclaim-obsolete-binding | [Frozen assay and full archive](experiments/471-reclaim-obsolete-binding/) | True reversible unlatching can restore neutral invested work without separate winding, but actual timing and optional policy choice dominate naive recovery. | 471 |
 
 ## Consolidation rule
 

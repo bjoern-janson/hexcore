@@ -1,0 +1,7 @@
+# 471. Genuine rollback can recover a spent neutral stage without an extra winding step
+
+A true initially useful binding can later be wrong. Where a real contrary contact reaches a reversible release face, the stage snaps into neutral custody and restores one already invested work unit. The next true contact can bind the same body in the new direction. This is not retroactive correction: the body has no valid old or new form during the paid rollback slot. Ordinary slow reverse and a separate unwind/wind cycle miss the clear short witness.
+
+Across 1,152 revised-contact assays, immediate genuine recovery completes 342, ordinary slow movement 176, and quick physical release followed by separate winding 194. The 166 genuine gains over slow movement do not make an optimal policy: informed action selection on the same recovery interface completes 1,088, and waiting until a fixed final contact alone completes 576. In matched stable cases that very waiting rule completes zero, compared with 1,104 for immediate genuine movement. The nominal release arm can occasionally benefit from accidentally doing less work; it cannot reclaim a physically stuck unit. Matching results are not good evidence of a valid release path.
+
+The removed step is separate winding in delimited reversible hardware. It pays with a real release face and a temporary neutral pocket storing one already invested unit. No predictor of reversal, automatic validation of release, or geometry-free reconfiguration is demonstrated.

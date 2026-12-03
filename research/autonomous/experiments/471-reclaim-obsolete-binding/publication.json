@@ -1,0 +1,11 @@
+{
+  "ident": 471,
+  "slug": "reclaim-obsolete-binding",
+  "verdict": "True reversible unlatching can restore neutral invested work without separate winding, but actual timing and optional policy choice dominate naive recovery.",
+  "bundle_sha256": "c5fb1f1e8aebc9beb1888b908283e83b6fd3c908a95e9efa15f7175aa5c6b7dc",
+  "bytes": 21622,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

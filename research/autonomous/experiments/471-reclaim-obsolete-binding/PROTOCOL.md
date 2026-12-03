@@ -1,0 +1,3 @@
+# Can actual release recover the neutral work spent on a now-obsolete binding?
+
+Freeze before implementation. Study 470 prepares a common neutral state but early genuine binding may consume its stock before the role initially assigned reverses. Test physically reclaiming some stored work when a real reversible held attachment unlatches under actual contrary contact. Compare no regeneration, a true one-act rollback into real neutral load, a fixed paid re-wind, standby neutral blank and independent retained dual forms. This is reclamation of an assigned body's actual prior configuration, not recovery of a sensor log or manufacturing a replacement.
