@@ -1,0 +1,11 @@
+{
+  "ident": 469,
+  "slug": "physical-role-duration",
+  "verdict": "Continuous truthful pressure can replace a separate role latch while present, but short contact or real reversal still costs constructive travel.",
+  "bundle_sha256": "7ad39362c2881e7bea47af3b7e44d5dfcdc1a32a42b4c945f9a2ea4258a7aeed",
+  "bytes": 17833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

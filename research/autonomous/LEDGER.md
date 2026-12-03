@@ -472,6 +472,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 466 · cue-versus-custody-slot | [Frozen assay and full archive](experiments/466-cue-versus-custody-slot/) | A truthful role cue saves a berth only if capture stays affordable; a genuine fused read removes an extra slot but preserves physical sensing requirements. | 466 |
 | 467 · cue-versus-affordance | [Frozen assay and full archive](experiments/467-cue-versus-affordance/) | Perfect role knowledge does not necessarily identify which reachable body to retain; separately real route health or genuinely substitutable hardware may be needed. | 467 |
 | 468 · transformable-neutral-reserve | [Frozen assay and full archive](experiments/468-transformable-neutral-reserve/) | One actual blank preserves both future roles only where true late transforms and dispatch are affordable; knowledge cannot recover cut operations. | 468 |
+| 469 · physical-role-duration | [Frozen assay and full archive](experiments/469-physical-role-duration/) | Continuous truthful pressure can replace a separate role latch while present, but short contact or real reversal still costs constructive travel. | 469 |
 
 ## Consolidation rule
 
