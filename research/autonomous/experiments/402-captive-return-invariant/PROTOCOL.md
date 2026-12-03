@@ -1,0 +1,3 @@
+# Can a real captive return preserve old circulation without reopening arbitrary fresh ingress?
+
+Freeze December 3 UTC. 401's forward contact protects an older two-source interpretation but blocks useful return. Try a physically captive matched return, not a freely usable reverse rail or a decoded label on every packet. Compare actual returning work, mere same-shape decoys, mechanically distinguishable attached states, and exact gate/provenance controls. Determine when binding an old operation to a real occupied channel lets the medium expand service without breaking the former negative reachability invariant.

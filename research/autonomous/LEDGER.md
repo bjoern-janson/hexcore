@@ -405,6 +405,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 399 · acceptance-reads-provenance | [Frozen assay and full archive](experiments/399-acceptance-reads-provenance/) | True compatible test-and-commit eliminates a separate know-first decision under real time and repeatability; false fits and spoiled or late partners defeat the shortcut. | 399 |
 | 400 · growth-provenance-integration | [Frozen assay and full archive](experiments/400-growth-provenance-integration/) | Real growth can preserve existing label-free meaning while serving a new role under one budget; widening the same physical possibility set can invalidate the old computation. | 400 |
 | 401 · forward-tap-separation | [Frozen assay and full archive](experiments/401-forward-tap-separation/) | Paid true direction can preserve detector meaning with downstream novelty, but blocks older returns; an honest reverse rail may restore the alias as well. | 401 |
+| 402 · captive-return-invariant | [Frozen assay and full archive](experiments/402-captive-return-invariant/) | Actual physically captive return can coexist with safe novel service, unlike transferable shape or early release; the custody relation and operated boundary are real costs. | 402 |
 
 ## Consolidation rule
 

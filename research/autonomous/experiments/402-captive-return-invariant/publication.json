@@ -1,0 +1,11 @@
+{
+  "ident": 402,
+  "slug": "captive-return-invariant",
+  "verdict": "Actual physically captive return can coexist with safe novel service, unlike transferable shape or early release; the custody relation and operated boundary are real costs.",
+  "bundle_sha256": "959d882f180ea535f82519fe96808bd27ef119c742aed9e2d1429883cfae3bd1",
+  "bytes": 13408,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
