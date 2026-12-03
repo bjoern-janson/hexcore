@@ -1,0 +1,11 @@
+{
+  "ident": 487,
+  "slug": "safe-informative-window",
+  "verdict": "Actual safe test scope can be disjoint from informative measurement; genuine leverage changes the feasible set but loses resolution and cannot be assumed.",
+  "bundle_sha256": "84fa6ce3047cd91fd3170db4b62053ff0117af174f07d1a0ee4aa58bfc0a9dab",
+  "bytes": 8006,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,7 @@
+# 487. A safe test and an informative test can be disjoint
+
+A plain depth probe reports whether actual work capacity reaches that depth. When candidates include every integer, only a probe at the requested load separates all failures from all successes. If a failed probe would cross the genuine nonbinding boundary at that depth, there is no universally safe and informative test with this interface. Testing more shallowly is physically safer but cannot distinguish some real usable and unusable bodies. No inference algorithm resolves that lack of support.
+
+Physical leverage can expose a higher load threshold at a shallower approach, creating genuine feasible cases. But doubling at integer detents misses odd decision thresholds unless the actual prior omits the ambiguous middle state. Across 324 matched families, ordinary and genuinely leveraged probes are adequate in 228 and 229 respectively (including 99 with no distinction needed). Lever buys 33 cases plain misses and loses 32. Treating an ordinary probe as the nominal lever falsely grants unsafe action in 114. True measurement reach and usable resolution are independent.
+
+The frozen red test for the sparse odd case incorrectly named depth two rather than the actually necessary depth three; the failed assertion is preserved, and corrected tests preserve the declared sweep. The result is a conventional exact finite distinction about experimentation: the apparatus may be what is missing, rather than a better policy or more observations of the same kind.

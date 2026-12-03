@@ -490,6 +490,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 484 · live-sweep-revalidation | [Frozen assay and full archive](experiments/484-live-sweep-revalidation/) | An actual productive measurement carried through movement can remove a test slot; patchy contact and stale scope defeat the simple rule. | 484 |
 | 485 · productive-retest-wear | [Frozen assay and full archive](experiments/485-productive-retest-wear/) | An honest prior test can consume the margin it reports; current productive contact removes the extra test only under true physical scope. | 485 |
 | 486 · safe-prefix-revalidation | [Frozen assay and full archive](experiments/486-safe-prefix-revalidation/) | Same-act test needs a genuine abort boundary; nominal prefix and nearby proxy can preserve success counts while destroying old stock. | 486 |
+| 487 · safe-informative-window | [Frozen assay and full archive](experiments/487-safe-informative-window/) | Actual safe test scope can be disjoint from informative measurement; genuine leverage changes the feasible set but loses resolution and cannot be assumed. | 487 |
 
 ## Consolidation rule
 
