@@ -1,0 +1,7 @@
+# An acquired shortcut is only safe on its evidenced scope
+Under the promise that the stored five-row permutation either remained intact or suffered one transposition, one changed witness identifies the entire edit. For a requested r-row subset, exact adaptive search finds worst-case min(r,4), and mean full-map audit cost 24/11 under uniform promised worlds. One-row demand needs one observation; a full audit is not automatically needed to serve a pointwise query. But the promised edit class is doing work. All 20 held-out 3-cycle worlds cause a fully confident wrong full-map certificate from the transposition-only policy, not an honest abstention. Pointwise direct inspection stays exact.
+These zero-error guarantees presume a stable witnessed epoch. If an edit may land between checking and use without a state-change signal, the same observation trace admits two worlds requiring distinct output; a current read/atomic use is needed for worst-case safety. A citation for a past state is not a proof of current validity. No claim to general validation or autonomous discovery of edit law.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `87647006d62e7368b8c0fcdccf88113fc81e33a7a0b88a186014545083a2b1c5`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Only private workstation paths in unsealed transcripts were replaced; see PUBLICATION.md in the archive.
