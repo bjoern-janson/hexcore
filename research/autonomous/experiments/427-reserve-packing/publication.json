@@ -1,0 +1,11 @@
+{
+  "ident": 427,
+  "slug": "reserve-packing",
+  "verdict": "Independent reserve stock equals disjoint physical deadline domains on trees; shared early departures and simultaneous demands defeat treating that stock bound as a schedule.",
+  "bundle_sha256": "1a5f5ca744c86a48f3cc4809c4026a17058b3a19a9d24a2bdaaa249e3ef98555",
+  "bytes": 22709,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

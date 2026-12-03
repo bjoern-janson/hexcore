@@ -1,0 +1,3 @@
+# Do disjoint deadline domains exactly price an uncertain future?
+
+Freeze December 3 UTC before implementation. All homogeneous reserve units start at one real source; their positions before a truthful selection are physical. Test the conventional rooted-subtree transversal against exhaustive placement and maximal disjoint witnesses. Extend only the setup phase with a unit-capacity departure per edge per tick, each unit otherwise moves outward at most one edge each tick or can stay. Ask whether actual joint reachability changes the physical reserve pricing. Selection consumes at most one unit, except the named simultaneous-demand foil. Preserve both mismatches and conservative passes.
