@@ -1,0 +1,11 @@
+{
+  "ident": 129,
+  "slug": "hysteron-passive-lag",
+  "verdict": "A passive monostable lag creates a bipolar internal transient and replaces a third bistable element.",
+  "bundle_sha256": "8049d44f5170142541ea8e0251c9f9dece4c8dd65cbe413172319b6c5f6f50b1",
+  "bytes": 10531,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
