@@ -1,0 +1,3 @@
+# Does a larger physical-origin detector reduce to ordinary quickest transshipment?
+
+Freeze December 3 UTC. Generalize 404 from two mouths to multiple physical roles. For homogeneous conserved units and genuine mouth capacities, test whether a time-expanded ordinary integral flow exactly evaluates the existence of good service and false same-origin fills, without explicit carried identity. Compare brute force, static disjoint-path references and min-cost physical unit-time flow. Then remove the homogeneous assignment assumption and preserve an actual counterexample where commodity identity reappears.

@@ -1,0 +1,11 @@
+{
+  "ident": 405,
+  "slug": "multimouth-temporal-flow",
+  "verdict": "Ordinary integral dynamic flow exactly audits homogeneous physical availability and alias reach; it cannot certify specified identity pairings or erase real time/work tradeoffs.",
+  "bundle_sha256": "ff7defaa8940f1e03549046a701090f699851a2e6a140df55c27a6b3cf495a0f",
+  "bytes": 19416,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
