@@ -1,0 +1,11 @@
+{
+  "ident": 166,
+  "slug": "integer-probe-restoration",
+  "verdict": "A local swap can read a retained order distinction reversibly, but an enabled neighboring relaxation defeats exact restoration unless contained.",
+  "bundle_sha256": "bd93ac6005c8844b44c8a7d5aede4b4b13ae1f46d6f795add09d3bb8d94ab14a",
+  "bytes": 18712,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
