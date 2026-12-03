@@ -1,0 +1,11 @@
+{
+  "ident": 302,
+  "slug": "return-eligibility-marks",
+  "verdict": "Local scratch matches a cached trajectory intersection only with a real clean scope or matching physical provenance.",
+  "bundle_sha256": "2a1f35a0c6b28b222d6018fd3e4fcc11870cbec5f19525a1171cb3662ae1f23f",
+  "bytes": 146704,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
