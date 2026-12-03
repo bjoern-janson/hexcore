@@ -1,0 +1,11 @@
+{
+  "ident": 369,
+  "slug": "detach-timing-defeat",
+  "verdict": "Too-short true warning forces actual protective investment in an indistinguishable no-demand world; paid known-demand timing is a different baseline.",
+  "bundle_sha256": "bd3b0133955620e9338ea8cb49b98b9b9aae5665a10aa41825ba837a6ab01b98",
+  "bytes": 43855,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

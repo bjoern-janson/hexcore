@@ -372,6 +372,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 366 · physical-shortcut-exchange | [Frozen assay and full archive](experiments/366-physical-shortcut-exchange/) | Actual local two-hop compression needs a real spare pore and physical handoff; rooted gains can lengthen valid future port-pair paths. | 366 |
 | 367 · reversible-shortcut-option | [Frozen assay and full archive](experiments/367-reversible-shortcut-option/) | One real bond can keep both later roles individually affordable through a genuine contingent remount, but deadlines, old holds, novel roles and simultaneity defeat it. | 367 |
 | 368 · detached-old-work-remount | [Frozen assay and full archive](experiments/368-detached-old-work-remount/) | Moving genuine old work to an independent valid berth can free one switch; blind always-detach loses to waiting and false release destroys old service. | 368 |
+| 369 · detach-timing-defeat | [Frozen assay and full archive](experiments/369-detach-timing-defeat/) | Too-short true warning forces actual protective investment in an indistinguishable no-demand world; paid known-demand timing is a different baseline. | 369 |
 
 ## Consolidation rule
 
