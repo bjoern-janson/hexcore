@@ -283,6 +283,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 277 · hold-only-stabilizer | [Frozen assay and full archive](experiments/277-hold-only-stabilizer/) | A joint hold and authorization replaces non-task stabilizing units pathwise; a hold without authorization can trap other service permanently. | 277 |
 | 278 · handoff-chain-atomicity | [Frozen assay and full archive](experiments/278-handoff-chain-atomicity/) | The required simultaneous footprint scales with every continuously occupied cut; serial motion only hides interior loss if sampling omits it. | 278 |
 | 279 · handoff-label-channel | [Frozen assay and full archive](experiments/279-handoff-label-channel/) | Anonymous occupancy can hide every named failure; retaining true identity needs independent slots, route geometry, or paid hidden-time shuffling. | 279 |
+| 280 · shared-bypass-named-flow | [Frozen assay and full archive](experiments/280-shared-bypass-named-flow/) | A shared physical bay supports tagged two-way reachability, but a preassigned local yield can deadlock on feasible layouts. | 280 |
 
 ## Consolidation rule
 

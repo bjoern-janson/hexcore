@@ -1,0 +1,11 @@
+{
+  "ident": 280,
+  "slug": "shared-bypass-named-flow",
+  "verdict": "A shared physical bay supports tagged two-way reachability, but a preassigned local yield can deadlock on feasible layouts.",
+  "bundle_sha256": "00ff80757a4d0877c51ce22facf63107a04c17d331281a855b92085779e502fa",
+  "bytes": 10097,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
