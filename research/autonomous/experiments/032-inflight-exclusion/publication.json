@@ -1,0 +1,13 @@
+{
+  "ident": 32,
+  "slug": "inflight-exclusion",
+  "verdict": "Occupancy bits replace counters only by refusing duplicate in-flight work.",
+  "bundle_sha256": "8fc00604f252188302cda085597db14a70bf40aded10c0825c040a5c07aa9163",
+  "bytes": 6933,
+  "redacted": [
+    "hexcore-inflight-exclusion-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
