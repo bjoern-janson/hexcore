@@ -1,0 +1,11 @@
+{
+  "ident": 104,
+  "slug": "excitable-ambient",
+  "verdict": "Sign-neutral capture can inherit a contextual drive bias without an explicit sign selector.",
+  "bundle_sha256": "8bda56c44e890445731ac5a9b1cf421e662c95f63a288486b9e6fc35c7da6c6d",
+  "bytes": 213317,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

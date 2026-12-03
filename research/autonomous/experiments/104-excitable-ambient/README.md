@@ -1,0 +1,15 @@
+# The ambient tilt weakly selects direction; the internal response is not a robust adaptation
+
+An exact five-cell ring with the local predecessor guard. The sign-neutral local capture rule only checks for a refractory asymmetry, not which side is refractory. It can write either direction and can also erase a prior direction. Exogenous update rates supply one mirrored contextual signal. Inputs and output below are from frozen 32-event epochs, not tuned drive placements. All modes share the same scheduled external input in each arm.
+
+- With stable near-field bias and recurring excitation, always-on sign-neutral capture gives .1210 matching direction versus .1118 opposite at the final probe (about 52% among directional runs). **Removing the internal capture gate** produces .3905 matching and .0067 opposite in this same stable input. Matched recurring stimulus can itself set winding; it is not neutral in the presence of the supplied rate geometry. A single initial impulse without further capture cannot do that, and the negative control stays at zero winding.
+- Reversal exposes a tradeoff: with no internal capture, .2445 remain in the old sign and only .1083 reach the new sign by the final probe. Always-on neutral capture weakly tracks reversal (.1209 desired versus .1115 old), but active direction is rare. The first-write shared-credit baseline does not generally overcome reversal (under recurring external inputs .2817 new versus .3444 old). This comparison does not hide that later external pulses can bypass the same winding guard even when internal capture is spent.
+- The held-out far-field environment defeats reuse of the sign prediction. Under both mirrored new epochs, the always-on controller-free reaction is slightly more likely to produce the **opposite** of the predeclared desired sign. The result is not repaired by relabeling the far field after seeing data. Exact reflected trajectories and symmetric drives confirm a physical-rate effect rather than an accidental numerical orientation.
+
+Thus a minimal response can give back reversibility while losing stable state, and externally driven asymmetry can do more useful stable work than an added capture rule. There is no robust estimator-free alignment in this experiment. Distinct states can remain moving without retaining a useful sign. Neither stimulus schedule nor the rate field originated autonomously in the medium; no physical apparatus or novel learning law is demonstrated.
+
+Replay in Bash and Python 3 standard library: `sha256sum -c MANIFEST.sha256; bash run.sh; python audit.py; sha256sum -c MANIFEST.sha256`. summary.json includes exact winding and activity counts at before/after stimulus events, every fixed intermediate deadline, and counts of internal creates/erases and effective external pulses.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `8bda56c44e890445731ac5a9b1cf421e662c95f63a288486b9e6fc35c7da6c6d`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
