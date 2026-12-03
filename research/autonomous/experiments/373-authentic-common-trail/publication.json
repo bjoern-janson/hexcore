@@ -1,0 +1,11 @@
+{
+  "ident": 373,
+  "slug": "authentic-common-trail",
+  "verdict": "Truthful physical overlap does not guarantee efficient deployment; shared-first can lose to genuinely completing a route under matched finite travel.",
+  "bundle_sha256": "cf7f781ba7b5d489782247f85c21010d6d0f8a8e8b53ee0009384eb00cc0cf09",
+  "bytes": 150078,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
