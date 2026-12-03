@@ -1,0 +1,11 @@
+{
+  "ident": 98,
+  "slug": "excitable-local-handoff",
+  "verdict": "A neighbor-phase guard preserves winding without a synchronized scheduler under declared updates.",
+  "bundle_sha256": "e8268d252d3c7389169aee2d3ce86dff514059bdc23c297b24812080077a033f",
+  "bytes": 495898,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
