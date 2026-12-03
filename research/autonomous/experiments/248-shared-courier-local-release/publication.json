@@ -1,0 +1,11 @@
+{
+  "ident": 248,
+  "slug": "shared-courier-local-release",
+  "verdict": "Local actual progress or stock-empty gates release the shared token without supplier end knowledge; unconstrained release permits physical livelock.",
+  "bundle_sha256": "9840a8c3d1c03ce36d38c782afc01c8035a5f70c79c551a63b62f35092b12938",
+  "bytes": 43885,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
