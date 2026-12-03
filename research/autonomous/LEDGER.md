@@ -339,6 +339,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 333 · guarded-contact-cover | [Frozen assay and full archive](experiments/333-guarded-contact-cover/) | A true one-bit margin guard certifies nearby unseen options when physical variation is bounded; exact measurement transfers farther and identical samples can hide a discontinuity. | 333 |
 | 334 · causal-constraint-transducer | [Frozen assay and full archive](experiments/334-causal-constraint-transducer/) | The actual coupler can report its own margin without a separate topology map, but retained messages go stale after a physical cut; local cancellation pays propagation time. | 334 |
 | 335 · structural-life-escrow | [Frozen assay and full archive](experiments/335-structural-life-escrow/) | Physical holds replace distributed revocation only by preventing cooperative change during the real act; hard external breaks and lost return defeat the transfer. | 335 |
+| 336 · minimal-flow-retention | [Frozen assay and full archive](experiments/336-minimal-flow-retention/) | One-bit flow feedback helps experienced paths after a cut under equal stock, but uniform retains more stable and genuinely novel options; preserve the rejected training mismatch. | 336 |
 
 ## Consolidation rule
 

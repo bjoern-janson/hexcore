@@ -1,0 +1,11 @@
+{
+  "ident": 336,
+  "slug": "minimal-flow-retention",
+  "verdict": "One-bit flow feedback helps experienced paths after a cut under equal stock, but uniform retains more stable and genuinely novel options; preserve the rejected training mismatch.",
+  "bundle_sha256": "098c5667c5f83febec4e52fa2bc111e873ce8071cc83bb4d26fb7b1b9590d9ad",
+  "bytes": 3612761,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
