@@ -1,0 +1,11 @@
+{
+  "ident": 377,
+  "slug": "frontier-horizon-ambiguity",
+  "verdict": "Real returned evidence buys limited guaranteed physical options in mirrored worlds, but its clock cost can reverse average benefit; a relay supplies rather than eliminates return capability.",
+  "bundle_sha256": "b6901d2d4bd867732906c8f80e193633fb6b6cddfb7d4d66a9b622808ba0a3f3",
+  "bytes": 298209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
