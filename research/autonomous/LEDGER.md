@@ -456,6 +456,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 450 · regenerative-prefix-integration | [Frozen assay and full archive](experiments/450-regenerative-prefix-integration/) | Actual withdrawal can replace a separate winding act and preserve opposite late goals, but rate, storage and conservative ordinary controls bound the gain. | 450 |
 | 451 · inflight-regenerative-response | [Frozen assay and full archive](experiments/451-inflight-regenerative-response/) | A genuine same-slot moving charge can remove dedicated parking, not conserved work or transport; unknown cue timing preserves the value of real holding. | 451 |
 | 452 · circulating-work | [Frozen assay and full archive](experiments/452-circulating-work/) | A true traversing reserve can preserve a physical option without parking, but periodic phase gaps, real wear and response time defeat ordinary holding equivalence. | 452 |
+| 453 · circulation-phase-alias | [Frozen assay and full archive](experiments/453-circulation-phase-alias/) | Both real processes may recur without a rendezvous; a genuine retiming stall changes which alias occurs rather than eliminating phase and custody costs. | 453 |
 
 ## Consolidation rule
 

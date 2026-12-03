@@ -1,0 +1,3 @@
+# Can real circulation still miss a real periodic receiver forever?
+
+Freeze before implementation. Study 452 charged circulation as transport storage. Now both a protected moving reserve and the physical accepting port may recur on their own periods. Determine when there is no actual rendezvous despite each mechanism recurring independently. Compare conventional gcd/congruence reasoning, many real repeated visits, matched single-phase shift, true failed-contact-triggered delay of one tick and ordinary durable buffer. Require enough runtime and compatible direction; no claim that local delay predicts use.
