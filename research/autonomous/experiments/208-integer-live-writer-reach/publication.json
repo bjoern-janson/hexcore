@@ -1,0 +1,11 @@
+{
+  "ident": 208,
+  "slug": "integer-live-writer-reach",
+  "verdict": "A live writer still permits settled three-pulse service in 15 of 16 reload placements; six are blind, and the original inlet reload remains exactly aliased.",
+  "bundle_sha256": "ef7fe10096415ae38b3177b7f3aaf02c277a804fd6b9b2048b731e7191be0468",
+  "bytes": 39096,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
