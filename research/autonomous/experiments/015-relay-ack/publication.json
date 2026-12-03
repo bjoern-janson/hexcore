@@ -1,0 +1,13 @@
+{
+  "ident": 15,
+  "slug": "relay-ack",
+  "verdict": "Pair completion replaces global interval timing, not transient identity, observation or confirmation state.",
+  "bundle_sha256": "234fef716f27692c8e2ecf8a4e8672695fa044126fd1e7a523e483fa2b218434",
+  "bytes": 8734,
+  "redacted": [
+    "hexcore-relay-ack-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
