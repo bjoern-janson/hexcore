@@ -1,0 +1,11 @@
+{
+  "ident": 231,
+  "slug": "late-query-option-states",
+  "verdict": "Retaining all independently selected late endpoint queries provably needs more states than a known query; one-slot contact delivers each without prediction.",
+  "bundle_sha256": "f5db1ecd6557e66ac28907f7c4b63da1349328c37757ffef6a15f993ebd236f1",
+  "bytes": 10427,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

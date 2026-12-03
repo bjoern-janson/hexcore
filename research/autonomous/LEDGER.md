@@ -234,6 +234,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 228 · reset-avoidable-wait | [Frozen assay and full archive](experiments/228-reset-avoidable-wait/) | Routing the paid unit before reset allows later writing to proceed before discharge; spatial position pays the same information cost as a captured bit. | 228 |
 | 229 · output-pairing-resource | [Frozen assay and full archive](experiments/229-output-pairing-resource/) | Perfect paid totals do not guarantee recipient alignment; ordered real completion or supplied sending identity separates reuse from aggregation. | 229 |
 | 230 · contact-pipeline-integration | [Frozen assay and full archive](experiments/230-contact-pipeline-integration/) | Local route-before-reset pipelines actual old receipts with new contact, provided positional route state and ordered completions survive. | 230 |
+| 231 · late-query-option-states | [Frozen assay and full archive](experiments/231-late-query-option-states/) | Retaining all independently selected late endpoint queries provably needs more states than a known query; one-slot contact delivers each without prediction. | 231 |
 
 ## Consolidation rule
 
