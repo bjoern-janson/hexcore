@@ -252,6 +252,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 246 · clearance-unbounded-composition | [Frozen assay and full archive](experiments/246-clearance-unbounded-composition/) | Local clearance composes with arbitrary finite offered fuel and any finite signal path across the prepared hidden-reload union. | 246 |
 | 247 · shared-completion-courier | [Frozen assay and full archive](experiments/247-shared-completion-courier/) | A single address-by-position completion courier serves two independent modules; anonymous merged feedback can prematurely return the other job’s fuel. | 247 |
 | 248 · shared-courier-local-release | [Frozen assay and full archive](experiments/248-shared-courier-local-release/) | Local actual progress or stock-empty gates release the shared token without supplier end knowledge; unconstrained release permits physical livelock. | 248 |
+| 249 · courier-arbitrary-finite-supply | [Frozen assay and full archive](experiments/249-courier-arbitrary-finite-supply/) | Persistent receipt and local work allow one completion courier to finish two arbitrary finite jobs; one-shot feedback strands later surplus. | 249 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 249,
+  "slug": "courier-arbitrary-finite-supply",
+  "verdict": "Persistent receipt and local work allow one completion courier to finish two arbitrary finite jobs; one-shot feedback strands later surplus.",
+  "bundle_sha256": "0df6e63a60fa175fccdc8e05dd3689f006756f2101b8576cf6d5f8423b0e209b",
+  "bytes": 36878,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
