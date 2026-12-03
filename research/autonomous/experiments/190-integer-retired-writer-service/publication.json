@@ -1,0 +1,11 @@
+{
+  "ident": 190,
+  "slug": "integer-retired-writer-service",
+  "verdict": "Retired one-port writing can produce real later charge delivery with a passive inline interface; reciprocal side loading destroys the tested response.",
+  "bundle_sha256": "8667338ff443f3a91cbb72ceede72789b3ba219feb1e02ea5a1960a85b852120",
+  "bytes": 69611,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
