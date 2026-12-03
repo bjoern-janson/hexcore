@@ -1,0 +1,11 @@
+{
+  "ident": 80,
+  "slug": "energetic-options",
+  "verdict": "Equal charge and equal energy imply different option guarantees under passive coupling.",
+  "bundle_sha256": "18a2af3ab06f58b6335ec959647c4239fcb919843dfcc95abc996e077f7b6ed5",
+  "bytes": 14992,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
