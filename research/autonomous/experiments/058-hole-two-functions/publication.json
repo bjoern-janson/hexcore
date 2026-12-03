@@ -1,0 +1,11 @@
+{
+  "ident": 58,
+  "slug": "hole-two-functions",
+  "verdict": "Fixed local window supports two reusable nonlinear maps; exact cyclic-counter comparator explains both.",
+  "bundle_sha256": "6a7117fdbdc0fdf0f167c08a7c2ce5b07abef6489d7989bac868c545e203b9c6",
+  "bytes": 14799,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_physical.py \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_physical.py"
+}
