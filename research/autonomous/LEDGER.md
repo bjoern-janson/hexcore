@@ -293,6 +293,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 287 · detent-as-work | [Frozen assay and full archive](experiments/287-detent-as-work/) | Streaming one ejected A packet through actual B work removes batch staging without erasing either conserved terminal stock. | 287 |
 | 288 · local-remount-recurrence | [Frozen assay and full archive](experiments/288-local-remount-recurrence/) | Independent actual crossing and full local remount compose recurring material reuse without a globally visible completed-epoch bit. | 288 |
 | 289 · shared-roundtrip-coupler | [Frozen assay and full archive](experiments/289-shared-roundtrip-coupler/) | One exclusive round-trip material slot closes both balanced local remounts with n minus one reservoir cells and explicit direct return. | 289 |
+| 290 · shared-material-courier | [Frozen assay and full archive](experiments/290-shared-material-courier/) | One real two-way courier composes two material recurrences with exact cyclic acquisition; arbitrary neutral selection can starve actual continuing work. | 290 |
 
 ## Consolidation rule
 
