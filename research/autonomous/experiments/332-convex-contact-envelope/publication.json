@@ -1,0 +1,11 @@
+{
+  "ident": 332,
+  "slug": "convex-contact-envelope",
+  "verdict": "Genuine extreme-interface compatibility transfers to unseen interpolated roles conditional on a verified constraint envelope; hidden geometry defeats the same endpoint evidence.",
+  "bundle_sha256": "577ea8f9edf04404d90e006768eda1914d2d2304995119aa48a45bb3b0c4b4a6",
+  "bytes": 421910,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

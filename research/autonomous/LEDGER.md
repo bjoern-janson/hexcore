@@ -335,6 +335,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 329 · port-local-charge-escrow | [Frozen assay and full archive](experiments/329-port-local-charge-escrow/) | Port-local conserved charge removes carrier slots only when actual return contact is authentically scoped; a physical alias restores unsafe reuse. | 329 |
 | 330 · neutral-prework-return-integration | [Frozen assay and full archive](experiments/330-neutral-prework-return-integration/) | Real common preparation and local return recycling improve contingent service together, but incompatibility, pinned required roles or real return aliases defeat them. | 330 |
 | 331 · actual-paired-compatibility | [Frozen assay and full archive](experiments/331-actual-paired-compatibility/) | Actual contact conjunction can establish compatibility for two exposed roles, but costs both contacts and has an exact unseen-role alias. | 331 |
+| 332 · convex-contact-envelope | [Frozen assay and full archive](experiments/332-convex-contact-envelope/) | Genuine extreme-interface compatibility transfers to unseen interpolated roles conditional on a verified constraint envelope; hidden geometry defeats the same endpoint evidence. | 332 |
 
 ## Consolidation rule
 
