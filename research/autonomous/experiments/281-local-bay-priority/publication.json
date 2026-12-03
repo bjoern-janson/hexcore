@@ -1,0 +1,11 @@
+{
+  "ident": 281,
+  "slug": "local-bay-priority",
+  "verdict": "Actual entry can acquire yield priority locally; symmetric simultaneous refusal deadlocks, and independent retries offer no finite guarantee.",
+  "bundle_sha256": "4f60f703f9ee0924d5b552321799b0a8f2d5efe32cd0e415605f70d14cbba654",
+  "bytes": 99657,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
