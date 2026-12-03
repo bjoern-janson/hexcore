@@ -119,3 +119,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 048](consolidations/048.md) separates physically recovered work, genuine concurrent inputs and reliable productive interlocks. Folded operations still require real output support.
 
 [Consolidation 049](consolidations/049.md): lossless old evidence summaries need not preserve future retesting; authentic useful motion can replace a separate check only with real current scope.
+
+[Consolidation 050](consolidations/050.md): real retained work, timely reserves and physically enforced dependencies preserve some conditional options without prediction. This checkpoint turns the next experiments toward earned scope on distinct substrates.

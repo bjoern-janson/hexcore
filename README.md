@@ -105,3 +105,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 048](research/autonomous/consolidations/048.md) tests whether valid return, simultaneous work and productive local scope can compose rather than merely share an observed success count.
 
 [Consolidation 049](research/autonomous/consolidations/049.md) distinguishes past evidence compression, continued physical retest access, and genuine still-usable work after a measuring stroke.
+
+[Consolidation 050](research/autonomous/consolidations/050.md) reviews the first 500 finite studies and the remaining task of earning reliable scope without supplying it in the apparatus.

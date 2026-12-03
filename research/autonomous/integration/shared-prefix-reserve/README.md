@@ -1,0 +1,5 @@
+# Integration 037: Protect early duties without pretending total capacity increased
+
+[Study 500](../../experiments/500-shared-prefix-reserve-integration/) composes actual first-due work, a real protected reservoir, genuine later return and a complete later service. In the clean witness two real units are available, the borrowing path could otherwise remove both through the first deadline, and a physically inaccessible reserved first unit keeps the actual prefix payable. The other unit returns in time for the second output. No future branch or removal quantity is predicted.
+
+Of 8,640 genuinely scoped and coupled-return fixtures, exact conventional allocation completes 2,520, actual simple protected priority 2,340, and unprotected same-stock 2,160. Every one of the 180 simple new successes denies some previously possible outside borrow, so the apparent saved stock has a measured scope/opportunity cost. A real separate material bridge succeeds more broadly. If depletion can reach the reserve or the returned body is absent, a nominal priority tag is useless.
