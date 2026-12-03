@@ -1,0 +1,3 @@
+# Can material feedback choose the reverse stroke without a supplied decision table?
+
+Freeze before code. 438 found a no-extra-slot advantage when genuine B contact is available during the movement, but still supplied a causal policy externally. Test the simplest physically fixed laws: reverse gated by open B, reverse gated by closed B, always and never. Then enumerate every stationary deterministic truth table with only present true B contact and current spendable source stock, no retained bit, future cue, global objective, learned preference or per-world fitting. Compare real same-stroke invalidation to an uninformative face and exact policy existence.

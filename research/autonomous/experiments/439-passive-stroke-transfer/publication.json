@@ -1,0 +1,11 @@
+{
+  "ident": 439,
+  "slug": "passive-stroke-transfer",
+  "verdict": "Stationary contact gating cannot realize the full exact stroke policy; on joint hardware the best fixed law dispenses with speculative independent reversal.",
+  "bundle_sha256": "2d9bd0151c677d15973bdf1a17393f2fdca23384dfbddca99d47529fed3e2bc8",
+  "bytes": 20912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
