@@ -1,0 +1,11 @@
+{
+  "ident": 151,
+  "slug": "flow-actuator-alignment",
+  "verdict": "Matched sensor and action frames cancel an unknown name; independently stale matching defeats late exact knowledge.",
+  "bundle_sha256": "f90969dea421b796dc5b7763861171e29fad81da41c9336668e8006e340ebc94",
+  "bytes": 5857,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
