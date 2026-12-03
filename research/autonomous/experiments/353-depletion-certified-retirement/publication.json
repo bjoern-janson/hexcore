@@ -1,0 +1,11 @@
+{
+  "ident": 353,
+  "slug": "depletion-certified-retirement",
+  "verdict": "True original-source depletion certifies final same-stock deposit under unique conserved excess; split physical sources beat the same local report.",
+  "bundle_sha256": "c66ebe1af56ac1d41e442bc5210a9335081091fcb85c5385b5566b90b8aaf71c",
+  "bytes": 599726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

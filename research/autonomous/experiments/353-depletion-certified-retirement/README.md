@@ -1,0 +1,13 @@
+# A true source can certify pilot retirement without counting every hole
+
+With n fixed sites and q borrowed mobile units, let H count actually empty sites and E be the number of stationary material units in excess of one per site. The real stationary sum is n−H+E=n−q, so H=E+q. Actual stock transport from a positive donor into a vacancy never creates excess at the receiving site. If all stationary excess was initially at one authentic source and q=1, checking that source's true occupancy is now ≤1 establishes that exactly one vacancy remains. The mobile pilot can greenlight its actual deposit whenever it reaches that last genuine vacancy, without a whole-state read or specified retirement time.
+
+On the 216 fixed unique-source cells the local check brought all provision home in 193, each with a healthy immediate physical deposit and no premature release. A whole-state last-vacancy comparator made 195; blind local-lap retirement was often premature (160). A phase read incorrectly including the pilot itself makes this criterion more conservative and slower. The same genuine source read is not enough with distributed surplus: it retired prematurely in 162 of 216 split-source cells even though many later finished via genuine donor transport. A second pilot changes q, not just independent timing. A real cut can prevent physical reinspection or final deposition. An external one-unit move into an occupied neighbor is a separately priced scope violation; it can move the otherwise localized excess and is not ordinary neutral transport. Borrow-source-specific perturbation does not fire in no-borrow arms.
+
+This removes the need to know the current number of holes **conditional on unique real surplus structure and one held unit**. Cost moves to enforcing source topology, actual return route, binding to the authentic origin, separating stationary from mobile phase, and later genuinely depositing. No purely observational choice is licensed after independent stock reassignment. The count identity was independently checked across 2,194 finite integer states, beyond the actual-path trial.
+
+Run `bash run.sh` (standard-library Python). Frozen scope, matched true event draws, genuine source reads, physical deposit and former-scope failures are archived.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `c66ebe1af56ac1d41e442bc5210a9335081091fcb85c5385b5566b90b8aaf71c`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
