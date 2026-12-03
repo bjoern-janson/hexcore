@@ -1,0 +1,2 @@
+# 517. Retire each ring at its true last contact
+No extra idle-cell detector is required. On all 12,288 stage trajectories, the real end of useful work (material passed onward, or final output read) already coincides with that ring's true reusable state. Engaging the original three-edge brake at that event keeps the state usable indefinitely in the model. Across three rings, physical completion replaces a shared reset timer and a separate diagnosis, not the brake or the causal guard.

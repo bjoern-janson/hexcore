@@ -520,6 +520,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 514 · native-serial-rearm | [Frozen assay and full archive](experiments/514-native-serial-rearm/) | Serial rearming separates preserved socket capacity from preserved installed value; static locks or installation-coupled clamps close all finite wait histories. | 514 |
 | 515 · native-arrival-loaded-cascade | [Frozen assay and full archive](experiments/515-native-arrival-loaded-cascade/) | No downstream parking is needed in one genuine design; a common four-edge mask preserves all cases, while late C fails both high-stock designs. | 515 |
 | 516 · native-three-ring-cut | [Frozen assay and full archive](experiments/516-native-three-ring-cut/) | Unchanged four-edge parking computes all 4096 cases at depth three, but shared native reset fails even with perfect observation on 1792; independent capture costs held edges. | 516 |
+| 517 · native-local-capture | [Frozen assay and full archive](experiments/517-native-local-capture/) | Authentic last output contact alone replaces the extra reset sensor and common reset wait across all 12288 tested stages; real braking and conservation remain essential. | 517 |
 
 ## Consolidation rule
 
