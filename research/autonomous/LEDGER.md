@@ -334,6 +334,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 328 · recaptured-gate-stock | [Frozen assay and full archive](experiments/328-recaptured-gate-stock/) | True return can recycle actual spent gate stock; no extra reserve is needed when carrier, placement windows, and return scope all suffice. | 328 |
 | 329 · port-local-charge-escrow | [Frozen assay and full archive](experiments/329-port-local-charge-escrow/) | Port-local conserved charge removes carrier slots only when actual return contact is authentically scoped; a physical alias restores unsafe reuse. | 329 |
 | 330 · neutral-prework-return-integration | [Frozen assay and full archive](experiments/330-neutral-prework-return-integration/) | Real common preparation and local return recycling improve contingent service together, but incompatibility, pinned required roles or real return aliases defeat them. | 330 |
+| 331 · actual-paired-compatibility | [Frozen assay and full archive](experiments/331-actual-paired-compatibility/) | Actual contact conjunction can establish compatibility for two exposed roles, but costs both contacts and has an exact unseen-role alias. | 331 |
 
 ## Consolidation rule
 

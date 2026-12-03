@@ -1,0 +1,11 @@
+{
+  "ident": 331,
+  "slug": "actual-paired-compatibility",
+  "verdict": "Actual contact conjunction can establish compatibility for two exposed roles, but costs both contacts and has an exact unseen-role alias.",
+  "bundle_sha256": "f7a1bb11ebaa341fe99223b0dc0ea61bbe49447c929902971cca60de242a3458",
+  "bytes": 68404,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
