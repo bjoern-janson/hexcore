@@ -1,0 +1,11 @@
+{
+  "ident": 366,
+  "slug": "physical-shortcut-exchange",
+  "verdict": "Actual local two-hop compression needs a real spare pore and physical handoff; rooted gains can lengthen valid future port-pair paths.",
+  "bundle_sha256": "9e07dd2d5000f28d603ec68a53a78d4fe7b63e1e79e15af25c97087138912959",
+  "bytes": 87542,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
