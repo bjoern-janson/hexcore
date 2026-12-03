@@ -1,0 +1,11 @@
+{
+  "ident": 214,
+  "slug": "integer-repeat-service",
+  "verdict": "All tested live and retired valves give first paid receipt, but none guarantees a second after just swapping the full sink and supplying fresh fuel.",
+  "bundle_sha256": "1b364d50629da3c9ae26b5559e3ae7620f1ac6e59cbb1f6b5ed8e2374e053e2d",
+  "bytes": 46544,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
