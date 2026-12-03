@@ -1,0 +1,11 @@
+{
+  "ident": 460,
+  "slug": "contact-retiming-integration",
+  "verdict": "Real local source custody and same-slot grant preserve useful old and new work without a phase oracle, matching exact same-hardware policy; stale or crossed scope defeat safety.",
+  "bundle_sha256": "46ba4e630d5d37b2d3b5e32c67427950a2e0ec3ae464b2ae79567091585891ad",
+  "bytes": 154886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

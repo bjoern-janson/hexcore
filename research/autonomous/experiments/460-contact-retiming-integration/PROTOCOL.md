@@ -1,0 +1,3 @@
+# Does a local physical hold realize safe old/new retiming without a phase oracle?
+
+Freeze before code for integration 033. 455 measured residue support, 457 genuine same-slot scope, and 459 exact known-phase retiming potential. Compose actual local pending custody and a real mechanically coupled same-slot grant. A held unit can wait for its own genuine receiver face instead of timing a departure against a prediction. Compare no hold, either/both local custody ports, one late view of the same truthful grant and strong ordinary known-phase scheduling on same custody. No identity transmits to unkeyed receiver; actual source confinement and accessible grant face remain necessary. Include compromised hold and real old intake contamination.

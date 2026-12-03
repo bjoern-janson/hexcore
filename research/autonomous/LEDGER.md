@@ -463,6 +463,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 457 · self-keyed-phase-grant | [Frozen assay and full archive](experiments/457-self-keyed-phase-grant/) | An actual same-slot self-grant helps only under exclusive physical scope; shared trigger, original grant and adequate custody remain distinct. | 457 |
 | 458 · phase-separation-scope | [Frozen assay and full archive](experiments/458-phase-separation-scope/) | Certified physical phase exclusion can replace keys on a closed scope; actual drift, false quiet-scope inference and possible unscoped entrants defeat it. | 458 |
 | 459 · compatible-service-retiming | [Frozen assay and full archive](experiments/459-compatible-service-retiming/) | Actual retiming can preserve both old and new useful service without a separate key, but fixed delay and the old deadline defeat naive relocation. | 459 |
+| 460 · contact-retiming-integration | [Frozen assay and full archive](experiments/460-contact-retiming-integration/) | Real local source custody and same-slot grant preserve useful old and new work without a phase oracle, matching exact same-hardware policy; stale or crossed scope defeat safety. | 460 |
 
 ## Consolidation rule
 
