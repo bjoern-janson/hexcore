@@ -1,0 +1,7 @@
+# 468. A blank reserve preserves future roles only through actual affordable operations
+
+A neutral blank can occupy one parked space before the cue and become either concrete form through a real late operation. In the clear witness each orientation can be set within one actual tick, with one tick left to dispatch. Starting from either specialized state would need two transformations for the opposite role, which is too slow. No future role prediction or symbolic renaming is needed. The stored blank underwrites real productive options only because an actuator and actual clock remain available.
+
+In 1,152 intact finite timing cases, the neutral body supports both candidate roles in 76; in 40 of these neither individually preformed material does. Two dedicated stocked forms or genuinely operable dual-port hardware succeed in 1,008. Keeping one blank does not simulate two stocked forms. In each physically cut transform family the neutral loses its all-world guarantee entirely. An authentic cue reveals the absent operation but cannot recreate it. The relabel-only control never enables a real terminal transfer.
+
+Under these constraints the operation moves the choice into future genuine controllability and elapsed motion. It removes one preformed material place in a verified subset, not the need to power and time either later transformation. The oracle is ordinary finite reachable-state search and no autonomous discovery of an actuator is implied.

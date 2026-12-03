@@ -1,0 +1,11 @@
+{
+  "ident": 468,
+  "slug": "transformable-neutral-reserve",
+  "verdict": "One actual blank preserves both future roles only where true late transforms and dispatch are affordable; knowledge cannot recover cut operations.",
+  "bundle_sha256": "654a8db6bdf5b0583d8b23cbb6d07989556c444f75af7036589b0a8487382652",
+  "bytes": 14966,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

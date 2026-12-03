@@ -1,0 +1,3 @@
+# Can retaining one genuinely transformable body replace two fixed readiness states?
+
+Freeze before implementation. Study 467 separated authentic role knowledge from actual reach. Compare a neutral stored body that can be transformed through real available operations after a truthful cue, versus two preformed specialized bodies, ordinary static universally compatible body and an inappropriate relabel-only control. Track what the neutral body buys before the selected circumstance exists, and where the ability to transform relocates cost. Defeat any universality by phase order or actual transition loss.
