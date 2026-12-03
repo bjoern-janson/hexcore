@@ -1,0 +1,11 @@
+{
+  "ident": 292,
+  "slug": "local-wear-transport",
+  "verdict": "Reinforcing local use loses to zero persistent trail in reversal and novelty; terminal-linked credit helps stable work but can specialize away alternatives.",
+  "bundle_sha256": "f17f6b7e5ef59f98d81fe6e6c9d8a5a79a6bda3fe5f26ae9af8106c460deea30",
+  "bytes": 671912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
