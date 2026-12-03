@@ -1,0 +1,11 @@
+{
+  "ident": 285,
+  "slug": "retained-work-abort",
+  "verdict": "A conserved retained work stock permits bounded safe aborts and eventual crossover under matched fair retries; erasure or large leak defeats recurrence.",
+  "bundle_sha256": "4ede6e63279b9b8dad5ed7781164fc850e1c66ae3517ac6981a831cf80d3a321",
+  "bytes": 50811,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
