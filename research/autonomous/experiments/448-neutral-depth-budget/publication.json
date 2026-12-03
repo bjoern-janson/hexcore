@@ -1,0 +1,11 @@
+{
+  "ident": 448,
+  "slug": "neutral-depth-budget",
+  "verdict": "Maximum compatible depth dominates across goals only with reversible correction and a shared clock; separate post-cue budgets or irreversible depth defeat it.",
+  "bundle_sha256": "8a0f2845d1730f39534a31a1a551032068930f805231414549f0d5d9226d1db7",
+  "bytes": 16895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

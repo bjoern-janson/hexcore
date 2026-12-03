@@ -1,0 +1,3 @@
+# When is preserving the most partial work safe before knowing which goal will matter?
+
+Freeze before implementation. Study 447 allowed real lateral preservation if the new interface shares physical depth. Here choose how much depth to keep before a truthful cue chooses one of several goal depths. Test whether maximum compatible retention is an unsupervised preparation that never hurts under distinct total, split pre/post, and post-only forward movement. Compare exact physical contingent policy, strongest conventional interval intersection, fixed resets and max-work retention. Charge actual withdrawal and elapsed readiness separately; no role classifier.
