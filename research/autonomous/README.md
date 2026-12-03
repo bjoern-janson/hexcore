@@ -19,3 +19,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 004](consolidations/004.md) separates witness correctness, controller memory, and local routing reach.
 
 [Integration checkpoint: shared vs. split relaxation](integration/shared-vs-split/) tests whether writable stored bits can coexist with a shared sensor and still be corrected independently.
+
+[Consolidation 005](consolidations/005.md) separates physically valid route repair from preserving semantics, and measured nonlinearity from a usable operation.

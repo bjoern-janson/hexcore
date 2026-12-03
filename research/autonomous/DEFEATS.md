@@ -13,3 +13,5 @@ Verified entries will be appended with their backfilled evidence.
 - **021–030 · Third consolidation.** Strict authority, supplied event expressivity and underspecified shortcut validation all failed broader interpretations under independent controls. [Defeat and resource accounting](consolidations/003.md).
 
 - **031–040 · Fourth consolidation.** Same-cause measurement, universal one-bit routing and unversioned concurrent shadow all fail in their respective declared domains. [Reference and action limits](consolidations/004.md).
+
+- **041–050 · Fifth consolidation.** Same-speed encounters miss feasible repairs, valid structure is not a semantic certificate, and a linear circular-shift baseline explains the retained occupancy ambiguity. [Scoped defeats](consolidations/005.md).
