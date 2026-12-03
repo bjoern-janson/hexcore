@@ -1,0 +1,11 @@
+{
+  "ident": 182,
+  "slug": "integer-branch-likelihood",
+  "verdict": "Branching retains a small schedule-dependent statistical history trace despite full same-dose support overlap, and decoder transfer can underperform count.",
+  "bundle_sha256": "f5852823cef1eb37b8fcfdfca96fdae350d7054c0a8173192d62a0e83afd45be",
+  "bytes": 16384,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
