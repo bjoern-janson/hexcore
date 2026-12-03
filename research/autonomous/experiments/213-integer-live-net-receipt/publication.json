@@ -1,0 +1,11 @@
+{
+  "ident": 213,
+  "slug": "integer-live-net-receipt",
+  "verdict": "Removing the side receiver reveals 24 jointly correct cases of useful net distal delivery, all explained by side geometry and preexisting material.",
+  "bundle_sha256": "efe947d873705578fc51ba047f040c2c893d2f7bbb6d347852b008e5dfae2ea8",
+  "bytes": 116807,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

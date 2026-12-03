@@ -216,6 +216,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 210 · integer-live-writer-local-ready | [Frozen assay and full archive](experiments/210-integer-live-writer-local-ready/) | A current inlet-edge readiness check recovers all 28 calibrated live-writer programs without a global observer, but never draws alongside active unobserved events. | 210 |
 | 211 · integer-live-distal-ready | [Frozen assay and full archive](experiments/211-integer-live-distal-ready/) | A one-edge inlet gate tolerates actual co-enabled distal coupling in 304 of 700 exact assignments; nearer coupling frequently fails. | 211 |
 | 212 · integer-live-double-receipt | [Frozen assay and full archive](experiments/212-integer-live-double-receipt/) | Two independent irreversible receipts coexist with real shared distal flow; no distal success requires the connection itself. | 212 |
+| 213 · integer-live-net-receipt | [Frozen assay and full archive](experiments/213-integer-live-net-receipt/) | Removing the side receiver reveals 24 jointly correct cases of useful net distal delivery, all explained by side geometry and preexisting material. | 213 |
 
 ## Consolidation rule
 
