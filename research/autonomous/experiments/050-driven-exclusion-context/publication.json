@@ -1,0 +1,11 @@
+{
+  "ident": 50,
+  "slug": "driven-exclusion-context",
+  "verdict": "Ring closure retains phase-invariant traces, but the circular-shift necklace control explains the observed distinctions.",
+  "bundle_sha256": "4971a8a166cf3381a64d6ce1aba9f7c40515785183a3f8ba57d986708e998320",
+  "bytes": 9993,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

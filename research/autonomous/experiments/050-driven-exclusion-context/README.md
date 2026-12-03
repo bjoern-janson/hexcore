@@ -1,0 +1,11 @@
+# Driven exclusion context: results
+Driven from blank by equally dosed port pulses, the closed ring retains a nonblank phase-invariant occupancy signature without any programmed memory. The open lane completely drains. However traffic exclusion did not distinguish a single history pair whose exact linear circular-shift necklace was already identical (0/20 matching histories). The signature is therefore not evidence of interaction-built additional capability in this setup.
+
+The fixed two-particle challenge failed the reuse gate. Across all fully trained circulating traffic rings, no history supports the whole four-entry query at all possible phases, and no observed phase yields a nonlinear fixed-detector truth table. At n=12, only 615/1,632 attempted query pairs got both particles in; at n=8 this was 64/256. Open (where the previous state dissipates) admits every query but gives a constant detector result. Circular shift exhibits phase-specific nonlinear readout in a handful of full-phase subsets, but also fails universal admission. This is a property of supplied history, clock, and decoder, not a local reusable gate.
+
+Important limitation identified after the outcome: filling six sites at n≤12 is at/above half occupancy. The long-time exclusion traffic in this regime has no adjacent holes, so the declared three-zero readout is structurally uninformative after successful admission. This means the negative cannot decide the broader interaction question. A wider low-density assay with calibrated admission is warranted, not fitting new features to these results. Unsuccessful writes were rejected, not overwritten, and exact per-history records include dropped challenges; baseline uses identical port and schedule, with an open drain separately removing circulation.
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `4971a8a166cf3381a64d6ce1aba9f7c40515785183a3f8ba57d986708e998320`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
