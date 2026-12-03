@@ -1,0 +1,11 @@
+{
+  "ident": 464,
+  "slug": "one-tick-berth-bound",
+  "verdict": "The one-tick capacity boundary follows from true departure-first and serialized output; longer overlap or independent output throughput breaks equivalence.",
+  "bundle_sha256": "128f99506a00ba8122bd55ab234f096cd5dfe69e76e5d404a4ac3da3c61aa1ad",
+  "bytes": 49466,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

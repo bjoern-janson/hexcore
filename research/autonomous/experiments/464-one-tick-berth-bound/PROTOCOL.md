@@ -1,0 +1,3 @@
+# Is one tick of true custody a precise boundary for one shared berth?
+
+Freeze before implementation. Study 463 found observed one-tick equivalence between a real shared pocket plus actual cut-through and separate pockets. Test a stronger but explicit statement: if each pending interval is either zero duration with a physically available bypass or one full tick, and a feasible dedicated schedule uses distinct output ticks, the same schedule never needs more than one holding berth when real release-and-recapture are supported. Defeat any unconditional extension with two-tick intervals that overlap despite distinct output ticks, or coarse simultaneous outputs. Separate actual interval packing from finding the online schedule.

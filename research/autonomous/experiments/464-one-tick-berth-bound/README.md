@@ -1,0 +1,7 @@
+# 464. One tick of holding is a real boundary, under serialized output
+
+Suppose a legal schedule already specifies actual capture a and sole output s for each body. A genuine direct path handles a=s without parking. Otherwise, when departure really precedes re-capture, the body occupies its berth on [a,s). With s−a≤1, two bodies can overlap only if both depart in the same next slot. A shared receiver serving at most one body per tick forbids that. Therefore at most one parked berth suffices for any such schedule, provided actual cut-through, correct scope and same-tick reuse are available. This proves volume feasibility, not how to discover the schedule or serve two parallel outlets.
+
+Of 2,048 one-tick fixtures, all 1,714 with a legal serialized schedule fit one berth. Without genuine departure-first reuse, 122 fixtures need more than one under the same serialized output. With a two-tick dwell length, 143 of 1,687 serialized feasible cases need more than one even with exact handoff, and with three ticks 263 of 1,683 do. There are also 334 one-tick fixtures feasible only under separate output throughput, not under serial output at any volume.
+
+Every checked available interval assignment is evaluated independently by its occupancy and by actual discrete arrival/departure ordering. This extends the finite 463 observation to a stated structural condition, not to unconditional online autonomy. The result removes one parked volume by paying real scope, cut-through access and shared output limits, not by dropping the correlation or time constraints.
