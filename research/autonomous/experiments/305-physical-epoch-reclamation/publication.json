@@ -1,0 +1,11 @@
+{
+  "ident": 305,
+  "slug": "physical-epoch-reclamation",
+  "verdict": "Finite identity reuse needs actual retirement proof; safe waiting can exhaust capacity where modulo recycling only appears to keep serving.",
+  "bundle_sha256": "0ec1d3cfdea327ceabd268232bd09bd79aef430f63bd78c3f9a42d45770ddbfe",
+  "bytes": 254029,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

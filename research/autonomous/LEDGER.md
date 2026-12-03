@@ -308,6 +308,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 302 · return-eligibility-marks | [Frozen assay and full archive](experiments/302-return-eligibility-marks/) | Local scratch matches a cached trajectory intersection only with a real clean scope or matching physical provenance. | 302 |
 | 303 · local-undo-route-trace | [Frozen assay and full archive](experiments/303-local-undo-route-trace/) | A rooted tree physically clears its useful trace via local undo, but one supplied chord can leave stale eligibility after a real return. | 303 |
 | 304 · remote-eligibility-clearance | [Frozen assay and full archive](experiments/304-remote-eligibility-clearance/) | Remote stale eligibility needs causal arrival, nonrecycled physical identity, or explicit blocked-reuse timing instead of an assumed free sweep. | 304 |
+| 305 · physical-epoch-reclamation | [Frozen assay and full archive](experiments/305-physical-epoch-reclamation/) | Finite identity reuse needs actual retirement proof; safe waiting can exhaust capacity where modulo recycling only appears to keep serving. | 305 |
 
 ## Consolidation rule
 
