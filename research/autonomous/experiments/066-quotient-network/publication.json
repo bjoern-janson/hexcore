@@ -1,0 +1,11 @@
+{
+  "ident": 66,
+  "slug": "quotient-network",
+  "verdict": "Correct quotient attachments retain modes and truth tables across networks; parity alone is insufficient.",
+  "bundle_sha256": "02a4f1773034be7fb328e422349d997516c4055bb0ecf9b9359e4471dbf0ffe5",
+  "bytes": 12221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
