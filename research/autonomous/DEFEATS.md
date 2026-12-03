@@ -21,3 +21,5 @@ Verified entries will be appended with their backfilled evidence.
 - **061–070 · Seventh consolidation.** New charge lacks usable old ports; parity preservation is not stable functional readout, and presence of an invariant does not license skewed sensor samples. [Exact scopes](consolidations/007.md).
 
 - **071–080 · Eighth consolidation.** Pressure alarms miss quiet opportunity, inflow overstates delivered service, and broad stock pooling can lose after loss/energy costs are considered. [Cost accounting](consolidations/008.md).
+
+- **081–090 · Ninth consolidation.** Echo stability can amputate causal contact. Unanchored unequal excitation does not identify absolute axes, and uniform mixing did not pass the novel retention gate. [Controlled results](consolidations/009.md).

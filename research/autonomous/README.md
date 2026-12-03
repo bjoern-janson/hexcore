@@ -29,3 +29,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Integration checkpoint: passive detector → sandpile operator](integration/timing-to-operator/) shows that composition works with aligned, quiescent calls but overlap loses information in the old sensor.
 
 [Consolidation 008](consolidations/008.md) distinguishes preserving options from forecasting value and gives a prior-free dominance criterion for finite contingent policies.
+
+[Consolidation 009](consolidations/009.md) distinguishes predictive control from external rate information, sensor alignment and source provenance.
