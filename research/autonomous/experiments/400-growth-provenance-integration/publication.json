@@ -1,0 +1,11 @@
+{
+  "ident": 400,
+  "slug": "growth-provenance-integration",
+  "verdict": "Real growth can preserve existing label-free meaning while serving a new role under one budget; widening the same physical possibility set can invalidate the old computation.",
+  "bundle_sha256": "5be68fea3b9ad40679f0a75aca89f6bc7242dc7b1b8c7c31e65eefa585bb71ef",
+  "bytes": 69314,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# Does growing a real new role destroy another role's physical meaning?
+
+Freeze December 3 UTC. Integrate actual accepted old work forming a new path, genuine source-to-destination service, and the physical two-compartment provenance criterion. Can the same mutable medium enable novel cross-roles while its existing label-free two-source detector remains correct? Attack phase-invariant semantics: a genuinely useful new physical seam may also let one true origin fill both previously distinct mouths. Test mitigation through actual separate corridors or resource/time limits rather than extra tags, and preserve any unavoidable coupling tradeoff.
