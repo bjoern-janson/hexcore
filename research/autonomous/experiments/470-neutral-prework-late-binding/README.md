@@ -1,0 +1,7 @@
+# 470. Real neutral prework can leave one useful move without storing the role
+
+A real old stroke can complete its own job and leave one unit of neutral work on a compatible stored body. A genuine late A or B contact then selects the final signed physical movement. In the clean witness old output uses the last available setup tick, leaving no extra tick to wind the body separately. The actual late role lasts one tick. With the coupled common stage it completes in time; a blank needs two movements. This preserves one real reserve and never commits its sign before contact.
+
+In 5,184 stable cases, common old-work coupling completes 2,160, separately paid winding 1,776, blank live drive 1,008, scoped last-role latch without neutral work 1,728, and two actually stocked forms 3,888. Of the coupling successes, 384 would miss separate preparation. Under true role reversal, coupling completes 180, ordinary winding 120 and the informed schedule on exact same coupled hardware 504 by sometimes declining premature movement. Two physically parked choices still complete 3,888. False neutral geometry, short actual contact, and early binding therefore retain separate costs.
+
+The old act removes an independent preparation step only by depositing real usable neutral work in the structure. It does not create an unknown operator or infer future value. Stored neutral preparation, late role observation, actual transformation and the paid terminal dispatch each remain distinct. The exact scheduler shares the same hardware; the local model is not a general choice optimizer.

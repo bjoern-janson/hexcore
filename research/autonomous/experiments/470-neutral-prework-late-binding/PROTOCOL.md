@@ -1,0 +1,3 @@
+# Can old valid work build a one-move transformer without preselecting a future role?
+
+Freeze before code for integration 034. Compose 465's late role uncertainty, 468's transformable genuine reserve and 469's role contact duration. A prior ordinary old stroke may physically pre-load a neutral common stage with conserved work. Compare holding one blank, matched independent neutral preparation, old-work-coupled neutral stage, two stocked specific ends and conventional genuine dual-port stock. Use only a later real role-bearing contact to bind and dispatch. Test whether removing separate setting/role memory/prep slot is genuine or paid by timing, neutrality and actual retained prework.

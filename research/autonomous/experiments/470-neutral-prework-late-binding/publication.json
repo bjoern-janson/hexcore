@@ -1,0 +1,11 @@
+{
+  "ident": 470,
+  "slug": "neutral-prework-late-binding",
+  "verdict": "Actual old work can supply a neutral common stage and save a separate prep operation without forecasting future role, but late scope, reversal and constructive cost remain.",
+  "bundle_sha256": "63a9ba8d6701fc6f832bde91518bd19ab668c1d83739b4a880cedd33cebfe727",
+  "bytes": 66279,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

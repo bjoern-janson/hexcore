@@ -473,6 +473,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 467 · cue-versus-affordance | [Frozen assay and full archive](experiments/467-cue-versus-affordance/) | Perfect role knowledge does not necessarily identify which reachable body to retain; separately real route health or genuinely substitutable hardware may be needed. | 467 |
 | 468 · transformable-neutral-reserve | [Frozen assay and full archive](experiments/468-transformable-neutral-reserve/) | One actual blank preserves both future roles only where true late transforms and dispatch are affordable; knowledge cannot recover cut operations. | 468 |
 | 469 · physical-role-duration | [Frozen assay and full archive](experiments/469-physical-role-duration/) | Continuous truthful pressure can replace a separate role latch while present, but short contact or real reversal still costs constructive travel. | 469 |
+| 470 · neutral-prework-late-binding | [Frozen assay and full archive](experiments/470-neutral-prework-late-binding/) | Actual old work can supply a neutral common stage and save a separate prep operation without forecasting future role, but late scope, reversal and constructive cost remain. | 470 |
 
 ## Consolidation rule
 
