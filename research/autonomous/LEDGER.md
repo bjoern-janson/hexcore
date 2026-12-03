@@ -379,6 +379,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 373 · authentic-common-trail | [Frozen assay and full archive](experiments/373-authentic-common-trail/) | Truthful physical overlap does not guarantee efficient deployment; shared-first can lose to genuinely completing a route under matched finite travel. | 373 |
 | 374 · structural-option-complementarity | [Frozen assay and full archive](experiments/374-structural-option-complementarity/) | Unique-path true bond-cost progress is additive, but ready outcomes and cyclic alternate routes exhibit genuine increasing marginal effects. | 374 |
 | 375 · rooted-frontier-assembly | [Frozen assay and full archive](experiments/375-rooted-frontier-assembly/) | Actual contiguous body growth finds some new-role options without role labels, but real travel and direction dominate and body size alone does not predict readiness. | 375 |
+| 376 · conserved-growth-flux | [Frozen assay and full archive](experiments/376-conserved-growth-flux/) | Early physical parallel growth buys options only in some layouts and spends more attempts; serialized growth wins once wall time relaxes. | 376 |
 
 ## Consolidation rule
 

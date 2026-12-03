@@ -1,0 +1,11 @@
+{
+  "ident": 376,
+  "slug": "conserved-growth-flux",
+  "verdict": "Early physical parallel growth buys options only in some layouts and spends more attempts; serialized growth wins once wall time relaxes.",
+  "bundle_sha256": "c6b69dbc7d1a8ad75329a56ed96af2b3fbf69511a60e1bef00aacd0bb3458087",
+  "bytes": 89723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
