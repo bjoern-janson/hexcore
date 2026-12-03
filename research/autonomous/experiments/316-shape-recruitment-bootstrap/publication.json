@@ -1,0 +1,11 @@
+{
+  "ident": 316,
+  "slug": "shape-recruitment-bootstrap",
+  "verdict": "Passive shape formation needs an actually valid bootstrap and needed invalidation; first-touch or blind updating fails even on stable contacts.",
+  "bundle_sha256": "7e1f896a8e27111b5d3eb83befe66dc02bc10cb8bbd6590259de97f0b7a9fa0f",
+  "bytes": 6528,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
