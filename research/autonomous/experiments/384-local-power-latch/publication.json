@@ -1,0 +1,11 @@
+{
+  "ident": 384,
+  "slug": "local-power-latch",
+  "verdict": "A fuel-backed latch can remove repeated root messages, not energy or timely evidence about changes; short and long worlds with identical local histories make opposite work mandatory.",
+  "bundle_sha256": "0608c4a6b3027bd5a8a53f6d6d9934ff35b9dba1b9e5bbca37ca4ebd58b4b127",
+  "bytes": 154073,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

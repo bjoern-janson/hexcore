@@ -1,0 +1,3 @@
+# Can one truthful activation replace continuous source service without predicting when to stop?
+
+Freeze December 3 UTC. Treat 383's required continued work seriously, then test when the *repeated communication* can be eliminated without eliminating energy consumption. Compare actual root pulses, start/stop messages plus local fuel and a one-bit latch, a finite open-loop timer, and a physically local stop cue. Remove methods that only win because fuel, timing decoder, or distal observation is supplied free. Include environment persistence, reversal, and two worlds identical at the actuator until the last time safe control can act.
