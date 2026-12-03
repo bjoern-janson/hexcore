@@ -1,0 +1,11 @@
+{
+  "ident": 324,
+  "slug": "formed-contact-field",
+  "verdict": "Real service builds predictive local drift without a controller but biases a fixed-size option set; first novel requests and reversals expose feedback lock-in.",
+  "bundle_sha256": "430525e9b45ea0172b164dfe4cb75e62ea322208e61dbd0fad3d8b6e087bc8f8",
+  "bytes": 4912389,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

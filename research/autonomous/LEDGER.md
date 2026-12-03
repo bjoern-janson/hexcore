@@ -327,6 +327,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 321 · shared-prework-while-waiting | [Frozen assay and full archive](experiments/321-shared-prework-while-waiting/) | Verified common work can overlap the real waiting window, while incompatible speculative work creates physically charged undo. | 321 |
 | 322 · compatible-work-probe | [Frozen assay and full archive](experiments/322-compatible-work-probe/) | A truthful contact test can discover existing compatibility too late to act; a genuinely common pulse preserves both roles without identifying the setup. | 322 |
 | 323 · unlabeled-contact-ready | [Frozen assay and full archive](experiments/323-unlabeled-contact-ready/) | Unlabeled contact improves later options only when the supplied physical potential aligns with the interfaces; it loses outside that alignment. | 323 |
+| 324 · formed-contact-field | [Frozen assay and full archive](experiments/324-formed-contact-field/) | Real service builds predictive local drift without a controller but biases a fixed-size option set; first novel requests and reversals expose feedback lock-in. | 324 |
 
 ## Consolidation rule
 
