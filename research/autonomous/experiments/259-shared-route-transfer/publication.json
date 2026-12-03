@@ -1,0 +1,11 @@
+{
+  "ident": 259,
+  "slug": "shared-route-transfer",
+  "verdict": "A shared remote gate transfers over eight worlds; a local latch pays one extra slot, and all nearby additions fail even with a state oracle.",
+  "bundle_sha256": "0c4603d0687cd8d7eb22efa957ac4d7440878d1555fb094bb365ed8442bb436f",
+  "bytes": 32581,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
