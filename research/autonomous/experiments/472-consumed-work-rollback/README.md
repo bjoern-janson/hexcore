@@ -1,0 +1,7 @@
+# 472. A reversible form is useless once the real body has been consumed
+
+Old useful service can mean sensing a body, permanently accepting it, or genuinely borrowing and returning it. They may yield indistinguishable success at that first role but very different future raw material. With one physically reversible body, a permanent transfer leaves nothing to re-form. Even two requests for the *same* form cannot both be fulfilled. A real loan restores constructive reach only after custody actually returns, before any remaining transformation and output deadline.
+
+In each 108-case matched known-schedule group, one body supports 108 same-role pairs after a nondestructive encounter, 81 after actual loans, and zero after permanent capture. For opposite-role service the corresponding counts are 81, 30 and zero. A stocked preformed opposite-role spare serves all 108 with permanent old capture. A second blank supports 105 by paying real prep in the known second-role schedule. These are individually planned cases, not a demonstration of how to infer uncertain future role.
+
+The cost that matters here is ongoing physical custody, not accuracy of prior receipt or reversibility of the abstract state. Borrowing can preserve the option at the price of an actual return interface and time, while consumption genuinely requires new material or another scope. No throughput gain is claimed over ordinary scheduling with matching hardware.

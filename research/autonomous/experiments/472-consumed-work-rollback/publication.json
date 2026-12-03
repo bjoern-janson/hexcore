@@ -1,0 +1,11 @@
+{
+  "ident": 472,
+  "slug": "consumed-work-rollback",
+  "verdict": "Actual capture removes the material and defeats reversible-state reuse; a true loan restores it only within physical time and transformation budget.",
+  "bundle_sha256": "c2f62d827a1103dc1d895aca7b4a5128b36132f448d4f05a5682c1618e566b79",
+  "bytes": 10495,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
