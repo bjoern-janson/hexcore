@@ -1,0 +1,11 @@
+{
+  "ident": 279,
+  "slug": "handoff-label-channel",
+  "verdict": "Anonymous occupancy can hide every named failure; retaining true identity needs independent slots, route geometry, or paid hidden-time shuffling.",
+  "bundle_sha256": "3f479416c12ef87c0b888469a7e2da2979daddd3b8b6ee9ab46f09c5937ac40b",
+  "bytes": 8117,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
