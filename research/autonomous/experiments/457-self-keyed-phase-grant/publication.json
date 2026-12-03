@@ -1,0 +1,11 @@
+{
+  "ident": 457,
+  "slug": "self-keyed-phase-grant",
+  "verdict": "An actual same-slot self-grant helps only under exclusive physical scope; shared trigger, original grant and adequate custody remain distinct.",
+  "bundle_sha256": "5a5df473976fd9aca0e7bb6da07a2c1c44aaad375d637d307933c10680efebc6",
+  "bytes": 101619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

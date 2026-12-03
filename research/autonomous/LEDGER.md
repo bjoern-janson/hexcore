@@ -460,6 +460,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 454 · circulation-phase-jitter | [Frozen assay and full archive](experiments/454-circulation-phase-jitter/) | Genuine random delay gives full possible phase access but not reliable finite service; exact worst remains 1 in 256 while ordinary planned phase and custody are stronger. | 454 |
 | 455 · physical-phase-overlap | [Frozen assay and full archive](experiments/455-physical-phase-overlap/) | Real contiguous occupancy and aperture width close phase aliases by modular coverage; patchy contact sets and finite deadlines defeat the scalar shortcut. | 455 |
 | 456 · phase-width-provenance | [Frozen assay and full archive](experiments/456-phase-width-provenance/) | Equal overlap over intended contact need not preserve safety: receiver widening may grant real old admission when participant-specific custody does not. | 456 |
+| 457 · self-keyed-phase-grant | [Frozen assay and full archive](experiments/457-self-keyed-phase-grant/) | An actual same-slot self-grant helps only under exclusive physical scope; shared trigger, original grant and adequate custody remain distinct. | 457 |
 
 ## Consolidation rule
 

@@ -1,0 +1,7 @@
+# 457. A physical self-grant protects only the authorized trigger path
+
+An intended unit actually touching the right interface can use a coupled grant and crossing in the same slot instead of issuing a grant for later. In the clear witness this captures the intended body at tick two; separating the operations leaves an open gate at tick three when an accessible old body crosses first. No identity calculation happens. The protection comes from actual exclusivity of the activated route.
+
+In the 7,800 inlet-only old-matter cases without extra custody, atomic self-grant yields 5,057 valid and 2,161 wrong admissions, versus 2,901 valid/3,656 wrong for sequential triggering and 3,819 valid/3,622 wrong for public widening. It does not repair old material entering the original open window. If old matter can physically use the local trigger, the atomic arm and public widening coincide: 3,819 valid and 3,622 wrong. Giving the intended pulse a real extra hold even makes sequential triggering preferable in one shared-access aggregate. A genuinely keyed receiver is stronger within all 46,800 fixtures: it has no wrong admissions because its authority path is physically separate.
+
+The coupled unit eliminates one independent timing command where the contact really grants just that unit's own move. It does not eliminate the need for physical scope, a safe original port, or continued custody. Calling a piece of hardware self-keyed is not evidence that the undesired piece cannot reach the key.

@@ -1,0 +1,3 @@
+# Can the actual waiting pulse grant only its own useful admission?
+
+Freeze before implementation. Study 456 separated widening participant custody from widening the receiver. Test a contact-driven gate that need not receive a phase label or inspect identity: the intended unit's own actual contact can open and cross simultaneously while retaining exclusive physical access. Compare sequential self-triggered grant, open-port widening, bounded participant hold, and ordinary keyed reference. Isolate a waiting old unit that can occupy the same input neighborhood when opening and taking the slot are separate acts, or when the supposed key is accessible from both tracks.
