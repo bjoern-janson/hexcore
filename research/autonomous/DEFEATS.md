@@ -9,3 +9,5 @@ Verified entries will be appended with their backfilled evidence.
 - **002–010 · First consolidation.** Clocked aging is absorbed by touch-LRU on the tested streams, not silence. Immutable graph writes fail correction; unconditional anchor removal fails. Independent bounded gates miss the noisy route target. [Comparator-by-comparator record](consolidations/001.md).
 
 - **011–020 · Second consolidation.** Fixed rival direction misses finite target; first-reply-only drops required pairing evidence; countdown-free cueing fails silent faults and is impaired by misalignment. [Exact and empirical limits](consolidations/002.md).
+
+- **021–030 · Third consolidation.** Strict authority, supplied event expressivity and underspecified shortcut validation all failed broader interpretations under independent controls. [Defeat and resource accounting](consolidations/003.md).

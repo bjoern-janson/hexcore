@@ -13,3 +13,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Backfill inventory](INVENTORY.md) · [Consolidation 001](consolidations/001.md). The first ten studies establish scoped contrasts between preserving a record, identifying a relation, and reaching a correction. Contact-local machinery can save state, but it does not supply missing evidence or make later queries free.
 
 [Consolidation 002](consolidations/002.md) tests reply correspondence, diagnostic timing, and the exact cost of a silent fault. It documents what remains when a clock, observer, or sampler is removed.
+
+[Consolidation 003](consolidations/003.md) records defeats of fixed authority, transfer outside a validated promise, and controller savings that actually came from supplied event logic.

@@ -9,3 +9,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **002–010 · First consolidation.** Confirmed marginal retention without global order, reversible repair with supplied labels, a strict contingent-probe gap, and compact noisy competition with shared observations. These do not combine automatically into a learning medium. [Surviving controls and cost migration](consolidations/001.md).
 
 - **011–020 · Second consolidation.** Preserve event correspondence, narrow what a diagnostic needs to observe, and separate genuine silence from late observable evidence. Model savings move into topology, transient identity, coverage or observation budget. [Costs and surviving controls](consolidations/002.md).
+
+- **021–030 · Third consolidation.** Bounded-cost reach can grow without new closure, and safe reuse demands match to the continuation and in-flight generation. [Scoped conclusions](consolidations/003.md).
