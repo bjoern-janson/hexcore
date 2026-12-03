@@ -1,0 +1,11 @@
+{
+  "ident": 152,
+  "slug": "flow-adequate-action",
+  "verdict": "A certified service floor can remove the need to identify the winner; exact steady gains still do not certify deadline service.",
+  "bundle_sha256": "437b4a9b1c3980a62e49411da3985f62d9b62da8534b73ec1d9d0067be11a626",
+  "bytes": 12828,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
