@@ -1,0 +1,3 @@
+# Can two actual saturating ports replace origin labels?
+
+Freeze December 3 UTC. 395 shows an unlabeled mass threshold cannot distinguish one unit from each true source from a same-source double. Keep the detector label-free but give it two actual separate one-unit receiving compartments. Determine what cue is genuinely eliminated and exactly when one source can fill both. Compare physically separate mouths, authentic cross-route mixing, duplicate rejection versus time-only or rooted topology controls, and explicit origin marks. Avoid asserting a port's source identity from a picture of separate apertures.

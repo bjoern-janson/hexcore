@@ -1,0 +1,11 @@
+{
+  "ident": 396,
+  "slug": "spatial-saturation-provenance",
+  "verdict": "Two real filled input compartments can substitute for origin tags exactly when no same-root pair is affordably able to fill both; a bridge or higher capacity can break that assurance.",
+  "bundle_sha256": "c3b04a5490f8956c9ac4a99945f170f8c43e861f9b56ff1cabc0389252b0213d",
+  "bytes": 10070,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
