@@ -1,0 +1,11 @@
+{
+  "ident": 346,
+  "slug": "carried-turn-face",
+  "verdict": "One carried incoming port and static turn geometry replace distributed mutable rotors on trees; a connected loop can hide useful supply on a different face.",
+  "bundle_sha256": "bb049d21e8f5e578b159abf633ff6f8ffe41804b432e40870bd20842ed36d905",
+  "bytes": 56103,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
