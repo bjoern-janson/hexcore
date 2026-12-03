@@ -33,3 +33,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **111–120.** Single-hold capacity, unknown-phase parity and the open-then-close transport witness remain scoped, reproducible constructions. [Consolidation 012](consolidations/012.md).
 
 - **121–130.** Passive lag produces a signed release with positive exterior actuation; pooled sensing and finite waits pay part of the cost. [Consolidation 013](consolidations/013.md).
+
+- **131–140.** A real physical state may replace explicit memory only through a measured exchange of actuation, topology, or observation. [Consolidation 014](consolidations/014.md).

@@ -44,4 +44,6 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–013 cover the first 130; studies 131–134 count once toward the next group.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–014 cover the first 140; the historical backfill boundary remains study 134.
+
+[Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
