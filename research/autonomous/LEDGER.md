@@ -363,6 +363,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 357 · online-audit-frontier | [Frozen assay and full archive](experiments/357-online-audit-frontier/) | Individually affordable known graph orders can require opposite unseen first acts; a real nonbinding adjacent probe restores contingent safe choice in the tested families. | 357 |
 | 358 · aperture-held-probe | [Frozen assay and full archive](experiments/358-aperture-held-probe/) | A true probe-held aperture prevents actual deferred link births where positive link pins cannot; shared guard reuse needs real joint geometry and fails under hard breach. | 358 |
 | 359 · capacity-collar-affordance | [Frozen assay and full archive](experiments/359-capacity-collar-affordance/) | A real count collar plus required ingress anchor preserves affordable service without freezing cooperative topology; independent outside growth defeats its local scope. | 359 |
+| 360 · carried-frontier-integration | [Frozen assay and full archive](experiments/360-carried-frontier-integration/) | One real retiring pilot can physically learn and extend a coupled guarded boundary without freezing cooperative topology; count-only and out-of-scope change still defeat the composition. | 360 |
 
 ## Consolidation rule
 

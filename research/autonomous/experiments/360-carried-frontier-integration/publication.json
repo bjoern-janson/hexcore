@@ -1,0 +1,11 @@
+{
+  "ident": 360,
+  "slug": "carried-frontier-integration",
+  "verdict": "One real retiring pilot can physically learn and extend a coupled guarded boundary without freezing cooperative topology; count-only and out-of-scope change still defeat the composition.",
+  "bundle_sha256": "384e7b178e53b4a56569fd4074de995d38cebf23ff3516f8cc553c69bbecc90e",
+  "bytes": 749890,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
