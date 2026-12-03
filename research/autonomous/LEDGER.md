@@ -546,6 +546,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 540 · native-custody-active-integration | [Frozen assay and full archive](experiments/540-native-custody-active-integration/) | One truthful local attempt when needed reduces peak native restraint from six to five under disjoint physical probes, but cold aliases preserve the need for true warm recovery. | 540 |
 | 541 · physical-negative-pilot | [Frozen assay and full archive](experiments/541-physical-negative-pilot/) | The same genuinely coupled reserved pilot returns after blocked as well as successful contact; positive-only movement, bypass and timeout are defeated. | 541 |
 | 542 · obligatory-two-contact-tour | [Frozen assay and full archive](experiments/542-obligatory-two-contact-tour/) | One obligatory physical pilot tour certifies two real contacts with one return, trading early availability for serial occupation; a bypass defeats it. | 542 |
+| 543 · native-brake-receipt | [Frozen assay and full archive](experiments/543-native-brake-receipt/) | Relocating one existing brake during true contact gives a durable local receipt without added stock; counterfeit motion and stale completed posture fail. | 543 |
 
 ## Consolidation rule
 

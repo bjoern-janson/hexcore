@@ -1,0 +1,11 @@
+{
+  "ident": 543,
+  "slug": "native-brake-receipt",
+  "verdict": "Relocating one existing brake during true contact gives a durable local receipt without added stock; counterfeit motion and stale completed posture fail.",
+  "bundle_sha256": "37a12ceb0cef9fda7ed9ffb3ae58240f9070fee9f9dddca055b54f2203f52a54",
+  "bytes": 13416,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
