@@ -1,0 +1,3 @@
+# Can performing one task leave a genuinely new usable aperture for another task?
+
+Freeze December 3 UTC. Resume exploratory construction rather than add another correctness controller. Couple an actual accepted load to an irreversible, local material deformation. Does non-directed work make another useful action physically reachable, or just entrench the original route and spend stock a different way? Charge the deformation material from the same real unit by splitting what is retained from delivered work. Compare absolute throughput and paired subsequent novel readiness. Do not equate history-correlated heat or a stored role tag with a usable path.

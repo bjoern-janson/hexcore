@@ -1,0 +1,11 @@
+{
+  "ident": 388,
+  "slug": "use-induced-aperture",
+  "verdict": "Local physical residues can create novel side routes more often than same-work random deposition; geometry selects better locations and the capability also requires a real future energy source.",
+  "bundle_sha256": "2f86cc5a9fac6b856bdf6ae5b07e5e34a4ad42e94a856b64394589811ca1292f",
+  "bytes": 73718,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
