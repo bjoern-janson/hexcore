@@ -400,6 +400,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 394 · cadence-from-local-stock | [Frozen assay and full archive](experiments/394-cadence-from-local-stock/) | Storage can smooth physically affordable arrival gaps but identical first receipts can require opposite start decisions; a true timely cue or changed contract is essential in that pair. | 394 |
 | 395 · use-built-coincidence | [Frozen assay and full archive](experiments/395-use-built-coincidence/) | Old useful work can physically enable a fresh coincidence truth table, but identical mass traces alias independent sources with duplicates and ordinary placement matches the scoped positive. | 395 |
 | 396 · spatial-saturation-provenance | [Frozen assay and full archive](experiments/396-spatial-saturation-provenance/) | Two real filled input compartments can substitute for origin tags exactly when no same-root pair is affordably able to fill both; a bridge or higher capacity can break that assurance. | 396 |
+| 397 · local-drain-provenance | [Frozen assay and full archive](experiments/397-local-drain-provenance/) | Actual locally observed drainage can eliminate generation labels in its enforced domain; silent renewal produces opposite prior material decisions before real arrivals resolve any ambiguity. | 397 |
 
 ## Consolidation rule
 

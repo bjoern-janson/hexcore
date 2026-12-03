@@ -1,0 +1,11 @@
+{
+  "ident": 397,
+  "slug": "local-drain-provenance",
+  "verdict": "Actual locally observed drainage can eliminate generation labels in its enforced domain; silent renewal produces opposite prior material decisions before real arrivals resolve any ambiguity.",
+  "bundle_sha256": "0bc8d2a0c690c462fa3e2e21f3fd31749c8d7e192847995c2d5df289f596401c",
+  "bytes": 10476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

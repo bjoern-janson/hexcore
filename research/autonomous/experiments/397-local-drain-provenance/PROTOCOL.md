@@ -1,0 +1,3 @@
+# Can physical provenance survive a silent upstream change or reused contact?
+
+Freeze December 3 UTC. 396 replaced explicit source tags with actual limited paths into two pockets. Break its favorable assumption that empty pockets and membership are fresh. Let a retained real unit enter under an old graph or a previous request, then allow actual upstream renewal, bridge changes and physical boundary reuse. Test whether real local drainage on observed change can preserve a fresh two-origin result without an explicit generation record. Compare timeout, confirmed actual emptying, ordinary two-origin/epoch tags and exact causal gating.
