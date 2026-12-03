@@ -1,0 +1,11 @@
+{
+  "ident": 404,
+  "slug": "two-mouth-latency-bound",
+  "verdict": "For two homologous origin packets, the exact first provenance alias is the larger shortest path length, plus one only for equal lengths without edge-disjoint shortest paths.",
+  "bundle_sha256": "7fe6d8ffe015f59c163814fe96c8c2fa38d933b56e07830eb4f68d1ae27060ae",
+  "bytes": 69112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

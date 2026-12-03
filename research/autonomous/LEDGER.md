@@ -407,6 +407,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 401 · forward-tap-separation | [Frozen assay and full archive](experiments/401-forward-tap-separation/) | Paid true direction can preserve detector meaning with downstream novelty, but blocks older returns; an honest reverse rail may restore the alias as well. | 401 |
 | 402 · captive-return-invariant | [Frozen assay and full archive](experiments/402-captive-return-invariant/) | Actual physically captive return can coexist with safe novel service, unlike transferable shape or early release; the custody relation and operated boundary are real costs. | 402 |
 | 403 · reusable-physical-custody | [Frozen assay and full archive](experiments/403-reusable-physical-custody/) | True discharged captive channels reuse safely; time-expired ownership can admit stale work, while real loss or old-first shared service can stall useful continuation. | 403 |
+| 404 · two-mouth-latency-bound | [Frozen assay and full archive](experiments/404-two-mouth-latency-bound/) | For two homologous origin packets, the exact first provenance alias is the larger shortest path length, plus one only for equal lengths without edge-disjoint shortest paths. | 404 |
 
 ## Consolidation rule
 

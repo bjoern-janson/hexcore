@@ -1,0 +1,3 @@
+# Exact latency of a two-mouth same-origin alias in a homogeneous medium
+
+Freeze December 3 UTC. Replace another hand-built controller with an exact certificate. In a fixed unit-link-capacity graph, give one root two homogeneous physical copies and ask when they can reach the distinct mouths. For shortest distances d1,d2, predict a move floor d1+d2 and an exact clock D or D+1, D=max(d1,d2): the extra slot is needed only when both distances tie and no pair of edge-disjoint shortest routes exists. Test exhaustive small physical graphs and counterexamples under altered transit/storage assumptions. Relate this bound back to invalidated source provenance after otherwise useful cross-route formation.
