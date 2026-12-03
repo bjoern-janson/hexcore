@@ -1,0 +1,11 @@
+{
+  "ident": 144,
+  "slug": "bridge-joint-closure",
+  "verdict": "Two independently safe current closures can create a joint saturated cycle, even with no staleness.",
+  "bundle_sha256": "9eae6091a3fb36037a77b3ba2c3b41014c8c847be5ddf35e1bbde03c9eb7c2d6",
+  "bytes": 9187,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
