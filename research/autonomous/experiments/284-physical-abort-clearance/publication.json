@@ -1,0 +1,11 @@
+{
+  "ident": 284,
+  "slug": "physical-abort-clearance",
+  "verdict": "Timeout may trigger actual retreat but cannot replace clearance; two permanently blocked exits can hold safe progress forever.",
+  "bundle_sha256": "b7400a25bdd4599b29e4e3d275bc5e2f0a5b09345482819b53859356dfe70785",
+  "bytes": 174535,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
