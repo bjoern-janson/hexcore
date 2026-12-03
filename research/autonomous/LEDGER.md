@@ -171,6 +171,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 165 · two-port-integer-memory | [Frozen assay and full archive](experiments/165-two-port-integer-memory/) | A second physical inlet creates some robust order distinctions without explicit recording, but unrestricted queries and weakly mixed retention do not survive. | 165 |
 | 166 · integer-probe-restoration | [Frozen assay and full archive](experiments/166-integer-probe-restoration/) | A local swap can read a retained order distinction reversibly, but an enabled neighboring relaxation defeats exact restoration unless contained. | 166 |
 | 167 · integer-probe-options | [Frozen assay and full archive](experiments/167-integer-probe-options/) | Physical reads can inform now and preserve the entire future Boolean query envelope without restoring the previous state, even in some dissipative cases. | 167 |
+| 168 · integer-contingent-service | [Frozen assay and full archive](experiments/168-integer-contingent-service/) | A physical gate can answer without diagnosis, diagnosis cannot supply a missing terminal action, and a strong fixed sequence matches full diagnostic contingency in the frozen scope. | 168 |
 
 ## Consolidation rule
 

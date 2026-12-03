@@ -1,0 +1,11 @@
+{
+  "ident": 168,
+  "slug": "integer-contingent-service",
+  "verdict": "A physical gate can answer without diagnosis, diagnosis cannot supply a missing terminal action, and a strong fixed sequence matches full diagnostic contingency in the frozen scope.",
+  "bundle_sha256": "e821012b03e6798ff63b0313fb42db7b0ceb85d0a50b35cb835fa5d1cc016d3f",
+  "bytes": 22515,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
