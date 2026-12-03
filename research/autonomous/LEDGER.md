@@ -411,6 +411,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 405 · multimouth-temporal-flow | [Frozen assay and full archive](experiments/405-multimouth-temporal-flow/) | Ordinary integral dynamic flow exactly audits homogeneous physical availability and alias reach; it cannot certify specified identity pairings or erase real time/work tradeoffs. | 405 |
 | 406 · locally-timed-provenance | [Frozen assay and full archive](experiments/406-locally-timed-provenance/) | Real receipt timing can certify a subset of honest two-source results without tags; an added physical hold or coarsened clock can invalidate exactly those classes. | 406 |
 | 407 · relative-receipt-provenance | [Frozen assay and full archive](experiments/407-relative-receipt-provenance/) | A single local transient can replace full clock measurement in a restricted coincidence family, but phase aliases or disconnected useful intervals defeat the general substitution. | 407 |
+| 408 · contact-drained-decay | [Frozen assay and full archive](experiments/408-contact-drained-decay/) | Physical contact-sensitive decay helps one restricted binary marker, but same-stock uniform analog dominates most slices and true nuisance motion defeats the proxy. | 408 |
 
 ## Consolidation rule
 

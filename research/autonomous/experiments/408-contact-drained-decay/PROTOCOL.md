@@ -1,0 +1,3 @@
+# Can physical contact itself tune a transient receiver without a clock or origin decoder?
+
+Freeze December 3 UTC. 407 found conditional usefulness of a local expiration window but no lifetime that works for every physically allowed history. Make its state a real charged physical marker, drained by ambient leak and genuine nearby link motion. Does a physically shared event leave diagnostic information inaccessible to pure elapsed time, or is any gain just an additional coupled observation and fragile geometry? Compare actual same-budget uniform decay, neutral randomized local coupling, calibrated true contact, and exact simultaneous geometry/roles.

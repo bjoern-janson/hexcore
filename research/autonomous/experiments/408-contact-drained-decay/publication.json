@@ -1,0 +1,11 @@
+{
+  "ident": 408,
+  "slug": "contact-drained-decay",
+  "verdict": "Physical contact-sensitive decay helps one restricted binary marker, but same-stock uniform analog dominates most slices and true nuisance motion defeats the proxy.",
+  "bundle_sha256": "bb6cf33d05ed7d87d0d404673566b23eaac815931fc30332620838b37ea2cb86",
+  "bytes": 28368,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
