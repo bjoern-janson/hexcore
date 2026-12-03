@@ -1,0 +1,3 @@
+# Can earlier work buy post-cue time without disguising a storage or rate requirement?
+
+Freeze before implementation. Keep actual depth and split budgets of 448. Each unused setup tick may wind one real unit of portable charged motion into a bounded reservoir. After the truthful goal cue, a compatible actual body can spend one such unit to do a second adjacent-depth step in a post tick. Compare uncharged motion, neutral bidirectional stored work, orientation-fixed charged work, ordinary separate two-step rate, and whole-time bound. This is where the lost phase budget may migrate, not a claim about energy from nowhere.

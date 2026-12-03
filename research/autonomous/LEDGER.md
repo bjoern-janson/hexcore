@@ -452,6 +452,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 446 · partial-work-orientation | [Frozen assay and full archive](experiments/446-partial-work-orientation/) | Actual partial work can guide ordinary local climbing under convex contact geometry but reset cost and real decoy motion defeat unqualified benefit. | 446 |
 | 447 · partial-work-reuse | [Frozen assay and full archive](experiments/447-partial-work-reuse/) | Actual compatible guide depth preserves incremental paid motion; false overlap causes unsafe transfer and a longer real route sometimes conserves more work. | 447 |
 | 448 · neutral-depth-budget | [Frozen assay and full archive](experiments/448-neutral-depth-budget/) | Maximum compatible depth dominates across goals only with reversible correction and a shared clock; separate post-cue budgets or irreversible depth defeat it. | 448 |
+| 449 · precharged-depth-response | [Frozen assay and full archive](experiments/449-precharged-depth-response/) | Prepaid reserve motion restores some split-clock options only through real instantaneous rate and true directional compatibility. | 449 |
 
 ## Consolidation rule
 
