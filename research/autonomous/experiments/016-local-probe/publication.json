@@ -1,0 +1,13 @@
+{
+  "ident": 16,
+  "slug": "local-probe",
+  "verdict": "A local trigger beats equal downstream dose only when its alignment and diagnostic content are informative; debounce is identical.",
+  "bundle_sha256": "cac05719e8357a7e997a70e3923bb00a08f9a3ef4ea2c96a039db6f0d0952885",
+  "bytes": 360291,
+  "redacted": [
+    "hexcore-local-probe-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -19,6 +19,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 013 · relay-endogenous-rival | [Frozen assay and full archive](experiments/013-relay-endogenous-rival/) | Turning on failed contact removes the sampler but costs a third alarm state and misses the finite-time gate. | 13 |
 | 014 · relay-timebound | [Frozen assay and full archive](experiments/014-relay-timebound/) | Overlapping timing windows make some source-response assignments unidentifiable even with exact timestamps. | 14 |
 | 015 · relay-ack | [Frozen assay and full archive](experiments/015-relay-ack/) | Pair completion replaces global interval timing, not transient identity, observation or confirmation state. | 15 |
+| 016 · local-probe | [Frozen assay and full archive](experiments/016-local-probe/) | A local trigger beats equal downstream dose only when its alignment and diagnostic content are informative; debounce is identical. | 16 |
 
 ## Consolidation rule
 
