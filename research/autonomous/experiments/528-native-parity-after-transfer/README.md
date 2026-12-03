@@ -1,0 +1,2 @@
+# 528. Parity can be rearmed individually, never by one shared reset
+Some physically exported parity circuits eventually regain their true reusable state on every input, just not at a common instant. Unconsumed read reaches 7,392 distinct reusable opportunities; a true two-cell exchange gives 7,728. Neither version has even one common reset across the four inputs. The direct six-site witness remains non-reusable.

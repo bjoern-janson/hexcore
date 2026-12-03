@@ -1,0 +1,11 @@
+{
+  "ident": 528,
+  "slug": "native-parity-after-transfer",
+  "verdict": "Exact post-transfer orbits establish individual parity reuse in 7728 opportunities but common reset in none; real export creates some otherwise absent continuations.",
+  "bundle_sha256": "ef20e6a985b77633d1053deb55bba1d3381a1944e63d6c1b9dc1adcb9a418a8b",
+  "bytes": 17517,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
