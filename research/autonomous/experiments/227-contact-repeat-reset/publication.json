@@ -1,0 +1,11 @@
+{
+  "ident": 227,
+  "slug": "contact-repeat-reset",
+  "verdict": "Reset on every routed terminal supports unrestricted concatenation in the contact model; reward-only reset and unsnapshotted split completion fail.",
+  "bundle_sha256": "7f37a9a3b0e9e456bc5ac90e50c7830bf57966abdcd772975e3ec3a7f9a72385",
+  "bytes": 8154,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
