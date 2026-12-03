@@ -1,0 +1,11 @@
+{
+  "ident": 306,
+  "slug": "clearance-by-return-tour",
+  "verdict": "A real returning chip replaces separate clearance records only for actually covered branch scope; shortest return can falsely release.",
+  "bundle_sha256": "7dad09abbf61db64210d32e60fd593eef9b6b756e681ec384e9e96a0fa766208",
+  "bytes": 144521,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
