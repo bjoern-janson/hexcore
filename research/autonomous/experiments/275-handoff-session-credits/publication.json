@@ -1,0 +1,11 @@
+{
+  "ident": 275,
+  "slug": "handoff-session-credits",
+  "verdict": "Reciprocal conserved tag exchange preserves fixed session credit; anonymous flow cannot expose a swap of expected labels.",
+  "bundle_sha256": "24815cb04c263d21c815c8aef99c731042196287caa68af9fb96a837037fa2dd",
+  "bytes": 17756,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
