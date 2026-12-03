@@ -1,0 +1,11 @@
+{
+  "ident": 154,
+  "slug": "exclusion-local-vacancy",
+  "verdict": "An adjacent vacancy bit replaces longer sensing under closed traffic; safe new entry can invalidate it and cause unsafe motion.",
+  "bundle_sha256": "eebfbcc9bb00a7dc6f45d3e28e5b6d138aff9bb8b282504cf12a44354a5e4ac9",
+  "bytes": 13181,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
