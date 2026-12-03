@@ -279,6 +279,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 273 · shared-opportunity-connectors | [Frozen assay and full archive](experiments/273-shared-opportunity-connectors/) | Two flux clamps can cooperate under vacancy but make an exact line cut trap; a ring bypass changes reachability. | 273 |
 | 274 · atomic-contact-handoff | [Frozen assay and full archive](experiments/274-atomic-contact-handoff/) | A productive atomic handoff can bridge the vacancy cut without co-location, but anonymous material totals hide incumbent identity loss. | 274 |
 | 275 · handoff-session-credits | [Frozen assay and full archive](experiments/275-handoff-session-credits/) | Reciprocal conserved tag exchange preserves fixed session credit; anonymous flow cannot expose a swap of expected labels. | 275 |
+| 276 · validity-stabilization | [Frozen assay and full archive](experiments/276-validity-stabilization/) | Gating stale identity protects service but removes its physical clamp; paid non-task flow holds the route without giving wrong credit. | 276 |
 
 ## Consolidation rule
 

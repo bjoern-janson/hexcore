@@ -1,0 +1,11 @@
+{
+  "ident": 276,
+  "slug": "validity-stabilization",
+  "verdict": "Gating stale identity protects service but removes its physical clamp; paid non-task flow holds the route without giving wrong credit.",
+  "bundle_sha256": "a2a64ab50a1811647944a11d7e91da135e9e5019c89dbe2164bd4e76a8fa2ce2",
+  "bytes": 113938,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
