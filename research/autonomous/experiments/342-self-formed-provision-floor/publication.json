@@ -1,0 +1,11 @@
+{
+  "ident": 342,
+  "slug": "self-formed-provision-floor",
+  "verdict": "Genuine neutral-hole moves can form a physical floor without placement labels; strict leveling jams, and supplied uniform remains stronger for finite service.",
+  "bundle_sha256": "01452151719fb61011aadc9774c08749a6b40cae78bac6d2071560ca9b0f1855",
+  "bytes": 1244587,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

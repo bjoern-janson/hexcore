@@ -1,0 +1,13 @@
+# A neutral move can assemble a distributed floor; it does not make it the best way to serve
+
+The exact three-slot witness is [2,1,0]. A strict gap-two local move cannot act on either edge. A real neutral movement of the middle unit yields [2,0,1] without changing the number of unprovisioned slots, then the pile can fill the gap, giving [1,1,1]. For equally stocked paths, neutral-hole motion installed the full floor in 284/400 finite schedules, versus 46 for strict leveling and 246 for unstructured random transport. On equally stocked trees it reached 306 vs. 38 strict and 266 random. An exact finite path exists in all of those intact cases; none of those local stochastic outcomes proves completion under every fair order. A cable removal subject to its genuine time and material constraints defeats some histories; exact feasibility and local attainment are recorded separately.
+
+Once a complete floor is physically installed, the combination rule reallocates surplus using only actual incident current without taking the last unit from a provisioned slot. It therefore preserves that full floor while topology is unchanged. Before installation, neutral moves can circulate holes rather than find a constructive use rapidly. In the numerical conductive-role fixture, the remaining finite attempts, spent material and topology still matter: for the exactly stocked stable slice the combined medium could serve 669 requests and support 1,963 total role/fixture incidences, versus 1,152 and 3,264 for supplied same-stock uniform. More accessible local rearrangement is not yet a substitute for good architecture or a positive guarantee of novelty handling.
+
+The standalone pure bridge-deletion supplement enacts the planned cut halfway and keeps its output distinct from the intact and initially separated runs. Per-move conservation, real installed state, finite path existence, later physical positive conductance and named output commits are kept separate. No central completion message, future-role label, fitted objective or biological implementation is claimed.
+
+Run `bash run.sh` (standard-library Python). Frozen scope, two raw assays, actual schedules, every material move, electrical control traces and the exact shortest-path counterexamples included.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `01452151719fb61011aadc9774c08749a6b40cae78bac6d2071560ca9b0f1855`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
