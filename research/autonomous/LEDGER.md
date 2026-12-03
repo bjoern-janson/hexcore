@@ -355,6 +355,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 349 · carried-turn-multihole | [Frozen assay and full archive](experiments/349-carried-turn-multihole/) | Rebasing a carried turn at an actual empty contacted port removes all exact finite stranded states without stationary rotors; resampling the old reference does not. | 349 |
 | 350 · carried-floor-integration | [Frozen assay and full archive](experiments/350-carried-floor-integration/) | Real local carried contact and protected surplus growth compose, but ordinary neutral diffusion builds a useful floor much faster in the tested bounded regime. | 350 |
 | 351 · occupancy-generated-contact | [Frozen assay and full archive](experiments/351-occupancy-generated-contact/) | Donor-generated interactions cannot witness selected emptiness; actual local queries or physical pilots restore finite support, with paid delay or observation. | 351 |
+| 352 · conserved-pilot-retirement | [Frozen assay and full archive](experiments/352-conserved-pilot-retirement/) | A genuinely phase-distinct borrowed unit can probe and become provision; premature, indefinite or aliased retirement loses the real continuation guarantee. | 352 |
 
 ## Consolidation rule
 

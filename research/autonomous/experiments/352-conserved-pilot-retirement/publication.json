@@ -1,0 +1,11 @@
+{
+  "ident": 352,
+  "slug": "conserved-pilot-retirement",
+  "verdict": "A genuinely phase-distinct borrowed unit can probe and become provision; premature, indefinite or aliased retirement loses the real continuation guarantee.",
+  "bundle_sha256": "5b8670655eab6c02ad26297a36d536417b5dc03020448c2546021641886c3d2a",
+  "bytes": 950981,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
