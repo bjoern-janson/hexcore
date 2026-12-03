@@ -1,0 +1,11 @@
+{
+  "ident": 362,
+  "slug": "local-bond-recovery",
+  "verdict": "Real expiry and physical stock relocation are separate requirements; locally freed material can help first novel roles while portable recovery helps later adaptation.",
+  "bundle_sha256": "7b090a3c707df19f21f7d59af594d9b8abe083074661a88f99370865aa51c3b3",
+  "bytes": 1310165,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

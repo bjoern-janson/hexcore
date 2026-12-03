@@ -365,6 +365,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 359 · capacity-collar-affordance | [Frozen assay and full archive](experiments/359-capacity-collar-affordance/) | A real count collar plus required ingress anchor preserves affordable service without freezing cooperative topology; independent outside growth defeats its local scope. | 359 |
 | 360 · carried-frontier-integration | [Frozen assay and full archive](experiments/360-carried-frontier-integration/) | One real retiring pilot can physically learn and extend a coupled guarded boundary without freezing cooperative topology; count-only and out-of-scope change still defeat the composition. | 360 |
 | 361 · conserved-bond-formation | [Frozen assay and full archive](experiments/361-conserved-bond-formation/) | True returns can form sparse useful route structure from a pore scaffold; earned deposition entrenches familiar physical routes and loses first novel options. | 361 |
+| 362 · local-bond-recovery | [Frozen assay and full archive](experiments/362-local-bond-recovery/) | Real expiry and physical stock relocation are separate requirements; locally freed material can help first novel roles while portable recovery helps later adaptation. | 362 |
 
 ## Consolidation rule
 

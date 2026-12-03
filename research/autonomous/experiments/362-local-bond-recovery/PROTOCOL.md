@@ -1,0 +1,3 @@
+# Does removing a stale bond make its stock genuinely reusable?
+
+Frozen December 3, 2026 UTC, before implementation. Continue actual bond formation of 361. Test whether local decay frees usable options, or merely relocates material from a persistent path to an inaccessible physical pool. Compare sticky stock, identical real expiry with released units stranded or deposited locally, same-stock transported recovery using genuine scout/return paths, and an explicitly idealized instant source refund. Match true age and scout budgets, quantify time and observation route, and preserve first novel and repeated reversal failures. No freed bond may count as ready somewhere else until actual material arrives.
