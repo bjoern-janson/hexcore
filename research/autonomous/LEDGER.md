@@ -57,6 +57,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 051 · exclusion-admission | [Frozen assay and full archive](experiments/051-exclusion-admission/) | Buffers admit traffic but do not automatically preserve timing-coded information. | 51 |
 | 052 · abelian-context | [Frozen assay and full archive](experiments/052-abelian-context/) | Driven context yields distinct truth tables in some paths; a standard modular counter exactly explains the recurrence. | 52 |
 | 053 · avalanches-reuse-bound | [Frozen assay and full archive](experiments/053-avalanches-reuse-bound/) | Fixed-threshold linear sink loss cannot give permanently reusable different answers under repeated additive queries. | 53 |
+| 054 · avalanches-readout-cut | [Frozen assay and full archive](experiments/054-avalanches-readout-cut/) | Changing the observation channel exposes indefinitely distinguishable responses for some repeated single queries. | 54 |
 
 ## Consolidation rule
 
