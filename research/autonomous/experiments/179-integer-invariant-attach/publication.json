@@ -1,0 +1,11 @@
+{
+  "ident": 179,
+  "slug": "integer-invariant-attach",
+  "verdict": "Recognizing a genuine closed reporter cycle preserves the original source law; immediate local conditions alone can miss remote interference.",
+  "bundle_sha256": "f143273015daf4e24bf0b8541bbaa1e78bc3b552b85ea0312dc2abcd3aa91f6d",
+  "bytes": 22705,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

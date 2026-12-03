@@ -182,6 +182,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 176 · integer-report-powers-act | [Frozen assay and full archive](experiments/176-integer-report-powers-act/) | A passive report can release one real unit but the direct tap spends its source; prepaid energy does not prevent false forwarding of transient reports. | 176 |
 | 177 · integer-certified-physical-delivery | [Frozen assay and full archive](experiments/177-integer-certified-physical-delivery/) | A guarded source and completed quiet-dissipation sweep prevent false forwarding, but the guard also changes which histories can report. | 177 |
 | 178 · integer-probabilistic-permission | [Frozen assay and full archive](experiments/178-integer-probabilistic-permission/) | Independent sweep orders buy exact geometric risk decay, but schedules with the same per-sweep marginals can retain a one-half false-release risk. | 178 |
+| 179 · integer-invariant-attach | [Frozen assay and full archive](experiments/179-integer-invariant-attach/) | Recognizing a genuine closed reporter cycle preserves the original source law; immediate local conditions alone can miss remote interference. | 179 |
 
 ## Consolidation rule
 
