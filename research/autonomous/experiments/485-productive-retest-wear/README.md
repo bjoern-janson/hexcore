@@ -1,0 +1,7 @@
+# 485. An honest test can consume exactly the margin it reports
+
+A body with true capacity three passes a required load of three. If the test wears one capacity unit, the following useful act now fails. Neither the reading nor the role label is wrong. The condition changed because the same workpiece was used to find out. A real true same-act productive contact can perform the intended act before the declared after-contact wear, and a stronger separate guard can certify the extra margin at the original measurement.
+
+Across 864 stated-wear cases, simple separate proof and stronger-margin proof each deliver 288 actual outputs; simple proof gives 108 false readiness grants, margin proof gives none. A true productive contact delivers 528 with no false-ready claims under the assumed safe same-contact interface, and a non-abrading separate gauge delivers 396 because it still consumes its own slot. Fixed repetition stays weaker. When an extra unit of real wear is unannounced, the stronger separate margin gives 69 false readiness claims and actually delivers only 219. A genuinely conservative guarantee needs the real wear envelope.
+
+The reduced operation is separate prior testing only where its own actual contact can perform the useful output before changing the specimen. This is not a license to make a hazardous unvalidated attempt: the blind comparator has identical successful counts but 336 inadequate attempts in each group. Pay measurement damage and later scope separately.

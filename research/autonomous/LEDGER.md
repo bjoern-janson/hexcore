@@ -488,6 +488,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 482 · dominated-witness-option | [Frozen assay and full archive](experiments/482-dominated-witness-option/) | A physically stronger specimen redundant under fixed old logic can become the only passing retained retest under stricter demand; unchanged scope still favors low evidence. | 482 |
 | 483 · adjustable-witness | [Frozen assay and full archive](experiments/483-adjustable-witness/) | One adjustable actual witness can substitute for stored alternatives only when physical transformation and retesting remain affordable. | 483 |
 | 484 · live-sweep-revalidation | [Frozen assay and full archive](experiments/484-live-sweep-revalidation/) | An actual productive measurement carried through movement can remove a test slot; patchy contact and stale scope defeat the simple rule. | 484 |
+| 485 · productive-retest-wear | [Frozen assay and full archive](experiments/485-productive-retest-wear/) | An honest prior test can consume the margin it reports; current productive contact removes the extra test only under true physical scope. | 485 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 485,
+  "slug": "productive-retest-wear",
+  "verdict": "An honest prior test can consume the margin it reports; current productive contact removes the extra test only under true physical scope.",
+  "bundle_sha256": "6c733e6e4ce9664b73f594df42f4c6de1d5bedb90f267a62b9ddfa1ffa4b0bc4",
+  "bytes": 18596,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
