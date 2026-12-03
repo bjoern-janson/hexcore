@@ -28,4 +28,8 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/037.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/038.md).
+
+## Current: 381, walkability must be produced
+
+Through [consolidation 038](consolidations/038.md), common effective action can genuinely remove full identification, but constructively attaining that action still depends on time and material. Integrated build-as-scout can reuse a body on a successful exploration branch but did not become a robust default. [381 frozen protocol](frontier/381-protocol.md) charges all parties for real permeability before treating a scout path as available. Conditional next: compare a physically equal disposable foothold against lightweight informational scaffolding in a genuinely combined mutable medium.

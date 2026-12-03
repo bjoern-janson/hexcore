@@ -79,3 +79,5 @@ Verified entries will be appended with their backfilled evidence.
 - **351–360.** Silence, stale source depletion, partial faces, two clean tours, presupposed safe first choice, positive-link pins and historical count all fail genuine changed physical roles. Hard scope stays hard after a truthful query. [Consolidation 036](consolidations/036.md).
 
 - **361–370.** Freeing stock without reaching it, imprinting latest ancestry, tail-first reverse, symbolic shortcut, global rooted progress, unconditional transfer and pre-cue costless guarantee each fail specific physical comparators. [Consolidation 037](consolidations/037.md).
+
+- **376–380.** More carriers do not imply more options at equal budgets; local degree fails in the tested flux rule; a one-read policy loses when action values cross, and embodied scouting fails to dominate separate evidence or blind construction.. Track real collision attempts, physical channels, conditional common actions, deadline-relative coverage, idle stock and genuine resale/removal work. [Consolidation 038](consolidations/038.md).

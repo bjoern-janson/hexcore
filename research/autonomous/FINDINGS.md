@@ -81,3 +81,7 @@ For each finding record what was removed, what was already supplied, and where t
 - **351–360.** A truthful portable response and genuine return can reuse the same material as provision. Asynchronous absence composes under real monotonicity or a physically guarded cut, not under conservation alone. A capacity law and genuine ingress can allow changes without preserving exact old topology. [Consolidation 036](consolidations/036.md).
 
 - **361–370.** Authentic selected returns can add structure and usable reactive options, but conditioning on past success consumes real capacity for the novel role. Actual remount can reclaim alternatives; short honest warning may require real insurance before any evidence of use. [Consolidation 037](consolidations/037.md).
+
+## 038. Action sufficiency without full inference
+
+[378](experiments/378-conservation-vs-mirror/) separates hidden physical inventory from the best deployable action: with equal-cost common binary endpoints, an actual read of one branch is enough to maximize a single-branch choice on independent stock. [379](experiments/379-branch-action-sufficiency/) shows the exact strict-crossing boundary at the post-read budget and preserves an asymmetric binary failure. An affordable second contact need only act in the ambiguous receipt class. [380](experiments/380-build-as-scout/) reuses a discovered physical path as an output-bearing body where the decision is to stay; correction shifts the cost into inventory or reversal time.

@@ -1,0 +1,7 @@
+# Integration 025: A growing body that also scouts
+
+The [complete executable assay](../../experiments/380-build-as-scout/) integrates role-blind rooted stock transport, actual terminal contact, a local stay/switch decision and genuine optional mechanical recovery. Known geometry and both blind and proper separate-scout arms remain matched references. The no-refund branch does not claim idle stock as reusable; the reclaim branch pays reverse motion and actual removal.
+
+On a traversable stem of length r, embodied contact and staying avoid 2r separate scout moves; switching incurs r additional slots with stock stranded or 2r with full recovery, compared with scouting before use. The operational path savings are real; a general exploration requirement has not disappeared. A genuine simple decision at the tip achieves every available outlet in one short four-world fixture, but fails when supplied stock and clock are tighter. Across 3,960 cells no coupled arm beats both conventional controls on worst-world loss per cell. The recovered-stock arm does improve total ready output in a symmetric slice, without becoming an all-purpose robust default.
+
+An experimenter-supplied walkable pore path is still an advantage. The next integration pressure should make a route walkable only where real physical permanent or sacrificial material has already altered it, then use truthful no-permeability controls and report which savings survive.

@@ -81,3 +81,5 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.
 
 The archive preserves exploratory chat-generated experiments from November 2026. Numerical claims require replay and independent verification; historical results do not automatically authorize stronger claims. The full topology-driven medium has not yet been implemented.
+
+Autonomous research update: [consolidation 038](research/autonomous/consolidations/038.md) distinguishes knowing the world from knowing enough to choose well. A role-blind growing body can reuse the physical path it explored when it stays; wrong-branch work still has a real cost.
