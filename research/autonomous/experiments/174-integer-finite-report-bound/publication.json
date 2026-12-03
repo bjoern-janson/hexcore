@@ -1,0 +1,11 @@
+{
+  "ident": 174,
+  "slug": "integer-finite-report-bound",
+  "verdict": "Guarded exchanges admit a finite certificate under complete sweeps; unguarded fixed reporting can emit arbitrarily long before choosing a quiet terminal.",
+  "bundle_sha256": "544915db44aeef91d80447267ae4ff3587aa2bfa859b41f92a0a419cc4185bed",
+  "bytes": 29824,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
