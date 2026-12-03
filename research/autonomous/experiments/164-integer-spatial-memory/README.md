@@ -1,0 +1,15 @@
+# 164 · The arrested diffusion path is an Abelian sandpile in disguise
+
+Moving only whole units preserves charge and leaves many microscopic plateaus. That still did not buy a record of order. In **all 24 declared families**, every same-count input word reached the very same full plateau, even allowing different physical orders of bond visits during presentation and settling. At eight input positions there were nine distinct plateaus and only 16 of 2,048 named-bit/world queries guaranteed: the trivial all-zero and all-one words. One conventional count was sufficient.
+
+## Why this defeat is exact, not a sampling failure
+
+Left-only injection preserves nonincreasing physical charge from left to right. A productive local step transfers from the higher left site to its right neighbor and preserves that monotonicity. Write (g_i=x_i-x_{i+1}) for the adjacent drops. One unit transferred across a drop of at least two subtracts two units from that drop and adds one to each adjacent drop. Missing boundary drops are sinks. This is the ordinary threshold-two Abelian sandpile on the path of drops. Batch transfer is just repeated legal toppling; a left pulse adds only at the first drop. Since stabilization does not depend on toppling order, interleaving injection and movement has the same stable result as depositing all pulse charge before the first toppling. The conserved total charge then fixes the additive offset of (x) from its drops. The independent single-topple comparator reproduces every case. See [Dhar's survey of the Abelian sandpile](https://arxiv.org/abs/cond-mat/9808047) and [Bond and Levine's least-action formulation](https://arxiv.org/abs/1309.3445).
+
+The alternative weak conservative interaction swaps adjacent values differing by one. This can move a low endpoint through a corridor of intermediate values until a strict productive step is enabled. Choose a closest pair of sites whose values differ by at least two: if not adjacent, all intervening values must be exactly the common intermediate level. Strict averaging decreases integer energy; balanced states are mutually reachable by adjacent unit swaps. Hence under the declared fairness the only terminal component per total is the globally balanced family. Exact checks for 34 small load graphs agree. It adds possible snapshots but does not restore any historical query. Because the left-driven baseline already lost order, this is not evidence that the extra agitation destroyed baseline historical information.
+
+**What moved:** ending the process at a coarse plateau grants stable storage, but the Abelian structure determines which distinctions it stores. For these one-sided experiments that structure reduces to a count, not to emergent chronological memory. Run `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `fc48c8fd99e909e32e9377a8d467abc5308a0a2e7638997ba732a760b9989cd9`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

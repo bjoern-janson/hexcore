@@ -1,0 +1,11 @@
+{
+  "ident": 164,
+  "slug": "integer-spatial-memory",
+  "verdict": "Coarse conservative relaxation retained no order beyond a count; adjacent drops exactly implement ordinary Abelian sandpile stabilization.",
+  "bundle_sha256": "fc48c8fd99e909e32e9377a8d467abc5308a0a2e7638997ba732a760b9989cd9",
+  "bytes": 9108,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
