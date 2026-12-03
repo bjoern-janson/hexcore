@@ -1,0 +1,11 @@
+{
+  "ident": 424,
+  "slug": "reversible-prefix-return",
+  "verdict": "A real staged unit changes which possible roles can be serviced; true reclaim or intermediate placement can preserve options only at actual travel, access and occupied-seat costs.",
+  "bundle_sha256": "fa6388cf66dc55135d96bda35d7b80bc889b87ac769418103cce4e3abd02ce81",
+  "bytes": 9784,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

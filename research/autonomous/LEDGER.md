@@ -427,6 +427,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 421 · physical-stop-sufficiency | [Frozen assay and full archive](experiments/421-physical-stop-sufficiency/) | Genuine timely physical readiness can permit early useful cessation; a local-full proxy can lie on a shadow and an authentic test can consume the opportunity it verifies. | 421 |
 | 422 · useful-probe-stop | [Frozen assay and full archive](experiments/422-useful-probe-stop/) | A useful first pulse can replace the diagnostic operation on short genuine paths; a later authentic acknowledgement cannot authorize the previous launch needed for unbuffered cadence. | 422 |
 | 423 · held-prefix-local-admission | [Frozen assay and full archive](experiments/423-held-prefix-local-admission/) | A real reversible prefix can move before the required observation and bind at the receiver in time; custody, slot ordering and continued compatibility delimit that elimination. | 423 |
+| 424 · reversible-prefix-return | [Frozen assay and full archive](experiments/424-reversible-prefix-return/) | A real staged unit changes which possible roles can be serviced; true reclaim or intermediate placement can preserve options only at actual travel, access and occupied-seat costs. | 424 |
 
 ## Consolidation rule
 
