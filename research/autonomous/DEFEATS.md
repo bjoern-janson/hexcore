@@ -51,3 +51,5 @@ Verified entries will be appended with their backfilled evidence.
 - **211–220.** After service exact aliases defeat control in some live cases. Fresh ambient fuel and receiver swap do not generally restore service. An unthrottled successful valve can hide unbounded material accumulation. Moving ordinary reload cannot make the calibrated recurrent valve family work with the same writer still live. [Consolidation 022](consolidations/022.md).
 
 - **221–230.** The calibrated pressure pair does not generalize to a semantic order predicate. Explicit tokens, one incidental update and complete sweeps do not rescue the exact pressure relation. Atomic reset without retaining prior eligibility, silent quiet output, and unordered multi-unit pending lanes defeat correct physical service or identity. [Consolidation 023](consolidations/023.md).
+
+- **231–240.** Perfect current accuracy does not fix a future loss frontier. No late probe helps one scope of irreversible preparation. Exact inlet/well/escrow aliases defeat every memoryless stateless guard for strict unused-fuel return within the tested interface. [Consolidation 024](consolidations/024.md).

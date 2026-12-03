@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–230 are published and verified. Start after the newest completed ledger entry; study 231 below is the first planned step after this checkpoint.
-2. The first 230 studies are consolidated. Consolidate at 240 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–240 are published and verified. Start after the newest completed ledger entry; study 241 below is the first planned step after this checkpoint.
+2. The first 240 studies are consolidated. Consolidate at 250 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 230](experiments/230-contact-pipeline-integration/) integrates a designed independent packet contact with in-band completion, unconditional local reset, and actual output overlap. This is separate from the pressure pair, which did not recognize the whole semantic relation when held out. [Consolidation 023](consolidations/023.md) accounts for FIFO/backpressure, terminal encoding and positional storage.
+[Study 240](experiments/240-returned-fuel-recurrence/) combines bounded recurrence with actual return of all spare fuel and a capacity-two local stock under the tested packet range. [Study 239](experiments/239-local-return-certificate/) shows why a stateless inlet-only observer cannot perform the same strict return by guessing whether a physical receipt occurred. [Consolidation 024](consolidations/024.md) separates future option value from evidence/frame selection and storage from external obligation.
 
-## Study 231: can the same write preserve options for an unannounced later query?
+## Study 241: how far does the small-buffer recurrence tolerate arbitrary offers?
 
-[Frozen prospective protocol](frontier/231-protocol.md). Hold the independent contact input physical and compare specialized known queries against a passive state that must support several independent future paid demands. Quantify causal preservation, minimum retained states, and what the terminal selection already supplies.
+[Frozen prospective protocol](frontier/241-protocol.md). Keep the same physical return path and replace fixed packet sizes/totals by a finite sound abstraction of arbitrary upstream residue. Score actual service, completed offer, and empty local source separately.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/023.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/024.md).

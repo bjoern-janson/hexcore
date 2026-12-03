@@ -53,3 +53,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **211–220.** Active distal coupling can coexist with a second material receipt, and ordinary dark transport can itself do useful net work. First service can consume options even with fresh fuel. A fixed physically limited valve achieves bounded boot-free recurrence in one retired-writer scope and transfers across six spatial reload routes. [Consolidation 022](consolidations/022.md).
 
 - **221–230.** A separately specified contact can deliver the whole endpoint relation and overlap old discharge with new writing through a real persistent route and ordered completions. Backpressure and in-band demand can replace global completion sensing in that architecture. [Consolidation 023](consolidations/023.md).
+
+- **231–240.** Retaining competing hypotheses can reduce paid context queries without predicting task choice when late action remains feasible. In a separate pressure scope, a small reservoir, upstream waiting and receipt-coupled return coexist with bounded repeated physical service. [Consolidation 024](consolidations/024.md).

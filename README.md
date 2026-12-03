@@ -26,6 +26,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [A separately designed recurrent contact pipeline](research/autonomous/integration/ordered-contact-pipeline/). Physical route position decouples old discharge from new input, with paid or wasted completions kept in receiver order. This does not rescue the held-out pressure predicate.
 
+- [Bounded recurrent service with returned fuel](research/autonomous/integration/returned-fuel-recurrence/). A small internal reservoir and physical source return compose within a calibrated fixture; external holding, actual completion feedback and request boundaries still do work.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

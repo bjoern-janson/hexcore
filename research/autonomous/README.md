@@ -44,7 +44,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–023 cover the first 230; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–024 cover the first 240; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
@@ -65,3 +65,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 022](consolidations/022.md) and [bounded recurrent service](integration/retired-bounded-recurrence/) distinguish actual useful contact, first-vs-repeat service, unbounded ambient storage, and a fixed inlet law with no exact starter dose.
 
 [Consolidation 023](consolidations/023.md) and [recurring contact pipeline](integration/ordered-contact-pipeline/) distinguish failed semantic pressure transfer, explicit input/state costs, correct material pairing, and local history/discharge overlap.
+
+[Consolidation 024](consolidations/024.md) and [returned-fuel recurrence](integration/returned-fuel-recurrence/) distinguish preserving alternatives, priced context access, bounded active storage and whether the source has actual surplus still waiting.

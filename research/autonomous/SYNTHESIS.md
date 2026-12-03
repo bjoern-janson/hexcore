@@ -50,3 +50,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Paired receipt and causal overlap across an independent substrate
 
 [Studies 221–230](consolidations/023.md) defeat a semantic generalization of the tuned pressure pair. In an independent token/contact reference, explicitly ordered admission and a terminal demand can carry completion without a global observer, and physical route position can carry an old decision while a new state resets. Correct receipt totals with the wrong identity are still failures, so quietly sent-to-waste terminal outcomes must advance the same physical receiver order.
+
+## Future options and the obligation to finish the external interaction
+
+[Studies 231–240](consolidations/024.md) show that a fixed present correct score leaves an interval of future losses under restricted capacity. Retention can support nearly costless common actions until truly conflicting context requires evidence, but if the act is irreversible an admission deadline can defeat that policy. Physical backpressure can replace interior space only if temporary outside storage is accounted. A real sink completion path can return material and give full bounded recurrence where a stateless local view cannot distinguish whether the customer has already received the unit.
