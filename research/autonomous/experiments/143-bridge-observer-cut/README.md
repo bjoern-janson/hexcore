@@ -1,0 +1,13 @@
+# Where two sensors look can matter more than how many they are
+
+This is a fixed ten-site geometry experiment on a candidate extra edge after the first real bridge. Soundness means *no future freeze* under legal advances after the commit, not simply having a legal move right now. Backward reachability from freezes and independent saturated-cycle classification agree on every signed state in every layout. For example, one layout has 161 unsafe currently reachable states; only 14 are already frozen, while 147 still move. Their apparently live state is not evidence that the earlier closure was safe.
+
+For each layout we exhaust all 1,024 current raw-trit sensor subsets. A sensor mask certifies exactly those observation classes containing no unsafe state. On 12 problematic layouts (the other four are safe without any observation), two sensors looking at the offered endpoints recover only the equality-gate coverage: about 2,500 of 7,500 possible open states. Relocating those same two sensors to a pair along the potentially saturated cycles safely admits 5,010 or 6,060 of the 7,500 in the two geometry families. It does not need stored wrap history. Full safe acceptance (7,320 or 7,339 states) needs at least six or five raw-trit sensors, respectively. A named four-tap pattern can also beat a poorly placed six-tap pattern. Every count is exact support, not a population assumption or online learning result.
+
+The simpler explanation was derived after the frozen readout search and checked independently: the best two sites lie on every potentially saturating circuit at a separation divisible by three, so any saturated circuit would force their phases equal. Reading different three-state values on that pair certifies no saturated cycle. This design genuinely replaces some temporal history for the stated decision, but presupposes eligible circuit topology and coherent current observation, and leaves false-negative rejections rather than permitting every safe closure. It gives no help if reads are stale or the topology changes before commit. Capture-liveness under fair offers is still separate from safety; no hardware claim.
+
+Run bash run.sh. Python 3 standard library with C++17 compiler. A Python tuple projection independently verifies every reported best mask and named control. The archive includes every mask's exact yield, example aliases and expandable active-to-frozen walks.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `7999ab67cbdeb36b2819e1529053c7df07a7b34ca82f1778a2337441e825924d`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

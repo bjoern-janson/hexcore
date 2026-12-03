@@ -1,0 +1,11 @@
+{
+  "ident": 143,
+  "slug": "bridge-observer-cut",
+  "verdict": "Two better-placed fresh sensors accept more safe closures without history, while full safety classification needs wider support.",
+  "bundle_sha256": "7999ab67cbdeb36b2819e1529053c7df07a7b34ca82f1778a2337441e825924d",
+  "bytes": 26541,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
