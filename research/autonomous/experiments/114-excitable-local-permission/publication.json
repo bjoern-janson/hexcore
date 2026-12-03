@@ -1,0 +1,11 @@
+{
+  "ident": 114,
+  "slug": "excitable-local-permission",
+  "verdict": "A renewable local unlock authenticates timing without buying robust reversal.",
+  "bundle_sha256": "9478211597298102bd807e49312bfb3ff07eef4ab52e7958fcb4671bc1c0fc6a",
+  "bytes": 41321,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
