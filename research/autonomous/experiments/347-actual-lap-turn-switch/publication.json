@@ -1,0 +1,11 @@
+{
+  "ident": 347,
+  "slug": "actual-lap-turn-switch",
+  "verdict": "One truthful anchored lap can change physical handedness, but it exposes only two anchored faces and misses connected ladder supply.",
+  "bundle_sha256": "3c32ee28bdbffef0e55aab0585dc358e3e9b9f17457bdd68a1cd32623ff5bebd",
+  "bytes": 103608,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
