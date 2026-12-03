@@ -1,0 +1,11 @@
+{
+  "ident": 406,
+  "slug": "locally-timed-provenance",
+  "verdict": "Real receipt timing can certify a subset of honest two-source results without tags; an added physical hold or coarsened clock can invalidate exactly those classes.",
+  "bundle_sha256": "7186f966bb0d9e8141463c2a1ba745875d414a8036dca9901c5121d35959fa6a",
+  "bytes": 21460,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

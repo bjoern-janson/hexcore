@@ -409,6 +409,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 403 · reusable-physical-custody | [Frozen assay and full archive](experiments/403-reusable-physical-custody/) | True discharged captive channels reuse safely; time-expired ownership can admit stale work, while real loss or old-first shared service can stall useful continuation. | 403 |
 | 404 · two-mouth-latency-bound | [Frozen assay and full archive](experiments/404-two-mouth-latency-bound/) | For two homologous origin packets, the exact first provenance alias is the larger shortest path length, plus one only for equal lengths without edge-disjoint shortest paths. | 404 |
 | 405 · multimouth-temporal-flow | [Frozen assay and full archive](experiments/405-multimouth-temporal-flow/) | Ordinary integral dynamic flow exactly audits homogeneous physical availability and alias reach; it cannot certify specified identity pairings or erase real time/work tradeoffs. | 405 |
+| 406 · locally-timed-provenance | [Frozen assay and full archive](experiments/406-locally-timed-provenance/) | Real receipt timing can certify a subset of honest two-source results without tags; an added physical hold or coarsened clock can invalidate exactly those classes. | 406 |
 
 ## Consolidation rule
 
