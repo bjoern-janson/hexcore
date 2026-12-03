@@ -1,0 +1,11 @@
+{
+  "ident": 327,
+  "slug": "consumable-branch-options",
+  "verdict": "A first-choice gradient can exhaust shared substance; exact contingent viability depends on affordable role-scoped replenishment after real returns.",
+  "bundle_sha256": "fa734964eff854d7cdcf460045f8112b001c8114ef3dfe8d1c29ddb62264a59e",
+  "bytes": 33710,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
