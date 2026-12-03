@@ -425,6 +425,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 419 · ongoing-old-continuation-bypass | [Frozen assay and full archive](experiments/419-ongoing-old-continuation-bypass/) | A physically reachable continuation can preserve old work while new service starts before a final return; missing or shared routes and earlier residue restore the need for actual clearance. | 419 |
 | 420 · use-built-atomic-continuation | [Frozen assay and full archive](experiments/420-use-built-atomic-continuation/) | Actual old-work residue can build the bypass supporting earlier atomic exchange, but ordinary stopping, matched random, or waiting often wins after preparation costs are paid. | 420 |
 | 421 · physical-stop-sufficiency | [Frozen assay and full archive](experiments/421-physical-stop-sufficiency/) | Genuine timely physical readiness can permit early useful cessation; a local-full proxy can lie on a shadow and an authentic test can consume the opportunity it verifies. | 421 |
+| 422 · useful-probe-stop | [Frozen assay and full archive](experiments/422-useful-probe-stop/) | A useful first pulse can replace the diagnostic operation on short genuine paths; a later authentic acknowledgement cannot authorize the previous launch needed for unbuffered cadence. | 422 |
 
 ## Consolidation rule
 

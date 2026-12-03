@@ -1,0 +1,11 @@
+{
+  "ident": 422,
+  "slug": "useful-probe-stop",
+  "verdict": "A useful first pulse can replace the diagnostic operation on short genuine paths; a later authentic acknowledgement cannot authorize the previous launch needed for unbuffered cadence.",
+  "bundle_sha256": "492020ea6b00bef99504f05c52967a72e8dd3da69bc0a251b6adc92b3bc301d1",
+  "bytes": 16830,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
