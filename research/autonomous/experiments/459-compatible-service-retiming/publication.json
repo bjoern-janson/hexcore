@@ -1,0 +1,11 @@
+{
+  "ident": 459,
+  "slug": "compatible-service-retiming",
+  "verdict": "Actual retiming can preserve both old and new useful service without a separate key, but fixed delay and the old deadline defeat naive relocation.",
+  "bundle_sha256": "d75899bc66afbf75db1dd460ecfea3c3cde4ecbc7f23e85f43cb0cee57d00cdb",
+  "bytes": 41115,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

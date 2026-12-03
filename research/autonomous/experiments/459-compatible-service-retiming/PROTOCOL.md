@@ -1,0 +1,3 @@
+# Can physically delaying old work create safe phase separation without dropping it?
+
+Freeze before implementation. Study 458 excludes old matter using a real phase family, but exclusion is not useful if old work still has a destination and deadline. Compose deliberate bounded physical old-route retiming with real serving of both streams, no identity tag. Compare offset two-window receiver timing, source-local delay with actual pending custody, optional true dedicated routes, and an exact budget-aware phase oracle. Must deliver one useful unit in both lanes by deadlines and never admit old matter to the new outlet.

@@ -462,6 +462,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 456 · phase-width-provenance | [Frozen assay and full archive](experiments/456-phase-width-provenance/) | Equal overlap over intended contact need not preserve safety: receiver widening may grant real old admission when participant-specific custody does not. | 456 |
 | 457 · self-keyed-phase-grant | [Frozen assay and full archive](experiments/457-self-keyed-phase-grant/) | An actual same-slot self-grant helps only under exclusive physical scope; shared trigger, original grant and adequate custody remain distinct. | 457 |
 | 458 · phase-separation-scope | [Frozen assay and full archive](experiments/458-phase-separation-scope/) | Certified physical phase exclusion can replace keys on a closed scope; actual drift, false quiet-scope inference and possible unscoped entrants defeat it. | 458 |
+| 459 · compatible-service-retiming | [Frozen assay and full archive](experiments/459-compatible-service-retiming/) | Actual retiming can preserve both old and new useful service without a separate key, but fixed delay and the old deadline defeat naive relocation. | 459 |
 
 ## Consolidation rule
 

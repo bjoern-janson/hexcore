@@ -1,0 +1,7 @@
+# 459. Real phase separation can keep old work useful instead of discarding it
+
+If two actual streams approach the same unkeyed receiver with opposite output roles, a genuine source-local delay can make the old stock reach its own next grant instead of the new one. The clean witness takes a real new unit in slot zero and the real delayed old unit in slot one. On unretimed motion both attempt slot zero and the old body enters the wrong port. Simply suppressing the old body does not meet the two obligations.
+
+Across 8,000 finite cases, an exact choice of phase and no old delay completes 4,025 correctly. An exact choice including zero, one or two physically paid old delay ticks completes 7,163. The ordinary genuinely keyed interface with the same delay options completes 7,224; keyed without those options only 4,708. A fixed one-tick delay completes 3,813 even when phase can be chosen exactly, and yields no solution in 2,569 cases which have a good unretimed schedule. A physical capability expands choices; using it unconditionally is not an adequate policy. Earlier useful completion and actual old deadline still count.
+
+The controls know the declared periods/phases. This is potential constructive reach, not evidence a medium can infer or implement the right timing without an oracle. In the clean witness topology plus time can remove a material key, but it does not eliminate scheduling or waive the time and actual custody spent delaying. If old and new processes do not safely retire where assumed, the guarantee must be rechecked.
