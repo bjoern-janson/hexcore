@@ -301,6 +301,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 295 · causal-pressure-witness | [Frozen assay and full archive](experiments/295-causal-pressure-witness/) | Passive pressure carries real distal evidence but causal onset, finite resolution and stale-gradient sign have sharply different deadlines. | 295 |
 | 296 · grant-versus-commitment | [Frozen assay and full archive](experiments/296-grant-versus-commitment/) | Knowing a slot was open is distinct from reserving its physical availability through the full signal and payload trip. | 296 |
 | 297 · reclaimable-slot-borrow | [Frozen assay and full archive](experiments/297-reclaimable-slot-borrow/) | A reserved slot can support real interim work if actual reclaim fits reliable warning time; merely requesting withdrawal cannot restore capacity. | 297 |
+| 298 · interrupted-work-checkpoint | [Frozen assay and full archive](experiments/298-interrupted-work-checkpoint/) | Retained partial work buys timely secondary completion under causal persistence; hidden semantic swaps turn unused saved context into wrong credit. | 298 |
 
 ## Consolidation rule
 

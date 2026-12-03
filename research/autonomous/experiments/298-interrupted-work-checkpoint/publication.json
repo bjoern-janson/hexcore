@@ -1,0 +1,11 @@
+{
+  "ident": 298,
+  "slug": "interrupted-work-checkpoint",
+  "verdict": "Retained partial work buys timely secondary completion under causal persistence; hidden semantic swaps turn unused saved context into wrong credit.",
+  "bundle_sha256": "29ebe9844c4d31f67dded2ca0464d45d72fc6d7d8756bdd88bd802c0ace8be59",
+  "bytes": 171380,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
