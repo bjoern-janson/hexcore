@@ -438,6 +438,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 432 · expiring-neutral-hold | [Frozen assay and full archive](experiments/432-expiring-neutral-hold/) | A return path enlarges the informed feasible set when neutral storage expires; early physical return can overflow a real limited ingress and lose to a slower one. | 432 |
 | 433 · physical-return-backpressure | [Frozen assay and full archive](experiments/433-physical-return-backpressure/) | Authentic after-acceptance backpressure replaces a release timer under matched reserve availability; competing or perishable openings, return delay and loss defeat the general rule. | 433 |
 | 434 · reserve-reciprocal-rebinding | [Frozen assay and full archive](experiments/434-reserve-reciprocal-rebinding/) | Genuine authorized stock crossing adds real feasible futures; the simple local policy replaces rather than grows the full success set and delayed capture or old obligation defeats it. | 434 |
+| 435 · contact-exchange-rollback | [Frozen assay and full archive](experiments/435-contact-exchange-rollback/) | Actual coupled undo permits one contingent first decision across some indistinguishable futures, without expanding the individually feasible world set. | 435 |
 
 ## Consolidation rule
 

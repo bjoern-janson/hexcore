@@ -1,0 +1,11 @@
+{
+  "ident": 435,
+  "slug": "contact-exchange-rollback",
+  "verdict": "Actual coupled undo permits one contingent first decision across some indistinguishable futures, without expanding the individually feasible world set.",
+  "bundle_sha256": "b0e0724265fdc7e28ccc537144c993ed5f2c4aefe635b8ce6ad1b4af43329c34",
+  "bytes": 14949,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
