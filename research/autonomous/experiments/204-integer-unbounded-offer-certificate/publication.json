@@ -1,0 +1,11 @@
+{
+  "ident": 204,
+  "slug": "integer-unbounded-offer-certificate",
+  "verdict": "An exact finite quotient proves the scoped valve survives unbounded surplus and arbitrary bursts at capacity four; less storage needs staged arrivals.",
+  "bundle_sha256": "8ed3bdfe398238b7fc30402133157387e5ab4360b234261608264225aa100a2d",
+  "bytes": 33377,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

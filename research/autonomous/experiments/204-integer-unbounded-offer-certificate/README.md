@@ -1,0 +1,11 @@
+# An unlimited fuel offer need not compromise this fixed local valve
+
+Study 203's pooled inlet valve (draw two units only at inlet pressure at most four) has an exact finite quotient under arbitrary positive integer packets, arbitrary total offered fuel, and all interleavings. Capacities four and five pass for the calibrated P4 five-step h=2 pair: the quiet history cannot produce a false receipt, and provided at least four units arrive in total the true history must produce a correct receipt. No bound on packet count or total supply is needed. Under never-ending offers, weak fairness suffices: after removing no-effect overflow, the pre-decision quotient is acyclic. Only first receipt is audited; the true sink once filled is absorbing.
+
+At capacity four, the quiet and true quotients have respectively 10 and 40 reachable states, with no numerical-boundary escape. In capacities two and three a burst of four can overflow before the second draw becomes possible, leaving zero or one unit after the first draw. Both can work with the same four units if they are staged as two packets separated by complete settling. Capacity one cannot pay for a two-unit draw. Thus four is the minimum tested buffer for arbitrary arrival timing, not an unavoidable storage requirement with an external phase schedule. Conditional liveness uses the amount *offered*, not what actually fits; storage four is what makes that sufficient in the tested task.
+
+The finite verifier tracks fuel ever offered only up to the liveness premise (four); that variable never changes the valve. It maps arbitrarily large arrivals to a saturated representative, enumerates arbitrary continuation from reachable states and distinguishes false receipt, accepting receipt, starvation, cycle, and search escape. This does not show generalization to any other write history or recurring reset of the sink. Run `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `8ed3bdfe398238b7fc30402133157387e5ab4360b234261608264225aa100a2d`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
