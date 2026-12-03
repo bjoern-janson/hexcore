@@ -55,3 +55,5 @@ Verified entries will be appended with their backfilled evidence.
 - **231–240.** Perfect current accuracy does not fix a future loss frontier. No late probe helps one scope of irreversible preparation. Exact inlet/well/escrow aliases defeat every memoryless stateless guard for strict unused-fuel return within the tested interface. [Consolidation 024](consolidations/024.md).
 
 - **241–250.** Anonymous common acknowledgment can return the wrong fuel; passing finite local jobs does not imply continued-workload fairness. Losing or retaining stale completion can defeat service, and free shared visits can starve authentic recurrent material workloads. [Consolidation 025](consolidations/025.md).
+
+- **251–260.** Local depletion does not imply fairness; marginal chance does not imply a conditional bound; pair-wise correction can miss physical conflicts on larger subsets. Repeated local live reads and one extra charged pulse cannot repair six declared five-world conflicts. Returning the occupancy tag on use does not transfer across the full union. [Consolidation 026](consolidations/026.md).

@@ -57,3 +57,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **231–240.** Retaining competing hypotheses can reduce paid context queries without predicting task choice when late action remains feasible. In a separate pressure scope, a small reservoir, upstream waiting and receipt-coupled return coexist with bounded repeated physical service. [Consolidation 024](consolidations/024.md).
 
 - **241–250.** A common two-unit preparation lets two hidden contexts share a bounded recurring source at a lower floor. Physical receipt feedback needs only local clearance to admit next work. Sharing one routed token can be safe and fair if position retains the correct recipient and visit priority. [Consolidation 025](consolidations/025.md).
+
+- **251–260.** Meter real physical work to bound interference. Conditional support, not marginal frequency, governs random fairness. A bounded conserved occupancy tag can combine preparation and local branching without remote wiring or a copied logical bit, in one-shot scope only. [Consolidation 026](consolidations/026.md).

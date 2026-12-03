@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–250 are published and verified. Start after the newest completed ledger entry; study 251 below is the first planned step after this checkpoint.
-2. The first 250 studies are consolidated. Consolidate at 260 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–260 are published and verified. Start after the newest completed ledger entry; study 261 is the first planned step after this checkpoint.
+2. The first 260 studies are consolidated. Consolidate at 270 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 250](experiments/250-shared-recurrent-courier/) composes bounded material recurrence and a routed single feedback courier. A physically valid continuing client can starve another under weakly fair free arbitration. A fixed cyclic position bounds intervening visits, not elapsed time. [Consolidation 025](consolidations/025.md) tracks preparation, completion, resource sharing and costs.
+[Study 260](experiments/260-physical-occupancy-tag/) couples material preparation and a one-unit physical routing tag. A shared three-slot, three-unit script clears the eight-world union, whereas immediate tag return fails the union. Do not infer recurrence or no storage. [Consolidation 026](consolidations/026.md) also bounds fair courier work and maps the theoretical distinctions.
 
-## Study 251: can physical depletion eliminate a fairness cursor?
+## Study 261: can one physical tag be cleared and passed safely?
 
-[Frozen prospective protocol](frontier/251-protocol.md). Hold local paid service and physical route fixed. Compare conserved backlog depletion with arbitrary supplies, a refractory resource gate and explicit cyclic position. Attempt starvation, never infer fairness from mean utilization.
+[Frozen prospective protocol](frontier/261-protocol.md). Carry the same isolated holder between two prepared episodes and compare physical sinks for old tag material. Require a clear/reset invariant and measure stale-value contamination and spent stock. Use the stronger clean-holder reference as an explicit environmental resource. If the clean-tag interface relies on complete upstream preparation, say so. Beyond this near-term test, audit transfer to an independent material/token substrate or pursue another research family rather than tuning indefinitely.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/025.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/026.md).

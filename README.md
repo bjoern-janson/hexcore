@@ -50,6 +50,10 @@ The project draws inspiration from non-equilibrium dynamics, improvisational jaz
 
 **Let the architecture improvise. Don't let the evidence improvise.**
 
+## Latest research result
+
+A [conserved occupancy tag](research/autonomous/integration/physical-occupancy-tag/) can both change the medium's physical starting state and guide one later pulse, without copying a logical bit or adding remote wiring. This is one-shot and fixture-specific; the stored unit, mounting and reset still count.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

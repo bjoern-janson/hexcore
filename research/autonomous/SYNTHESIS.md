@@ -58,3 +58,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Local recurrence does not imply fair composition
 
 [Studies 241–250](consolidations/025.md) show that finite per-job guarantees are weaker than continued-workload guarantees. Actual material cycles can continually capture one shared courier. A fixed cyclic position separates the contingent options and bounds intervening visits without predicting which demand matters. It still stores local precedence information and supplies no bound on elapsed time without a bound on the physical service of each visit.
+
+## Timing matters for evidence and for physical correction
+
+[Studies 251–260](consolidations/026.md) connect robust future options to imperfect-information control, test higher-order ambiguity, and distinguish observing an occupancy bit from moving the material that stores it. A replayed finite integration uses the same unit to alter the reachable physical set and choose a later local action. The isolated material tag, source pulse sequence, and reset obligation are real costs; the architecture does not learn them.
