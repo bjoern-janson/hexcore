@@ -1,0 +1,11 @@
+{
+  "ident": 277,
+  "slug": "hold-only-stabilizer",
+  "verdict": "A joint hold and authorization replaces non-task stabilizing units pathwise; a hold without authorization can trap other service permanently.",
+  "bundle_sha256": "c8725278e42bfb07e66c18e3531ffbba4035bb5c69cf594e2dbc6003bc9076fc",
+  "bytes": 147401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -280,6 +280,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 274 · atomic-contact-handoff | [Frozen assay and full archive](experiments/274-atomic-contact-handoff/) | A productive atomic handoff can bridge the vacancy cut without co-location, but anonymous material totals hide incumbent identity loss. | 274 |
 | 275 · handoff-session-credits | [Frozen assay and full archive](experiments/275-handoff-session-credits/) | Reciprocal conserved tag exchange preserves fixed session credit; anonymous flow cannot expose a swap of expected labels. | 275 |
 | 276 · validity-stabilization | [Frozen assay and full archive](experiments/276-validity-stabilization/) | Gating stale identity protects service but removes its physical clamp; paid non-task flow holds the route without giving wrong credit. | 276 |
+| 277 · hold-only-stabilizer | [Frozen assay and full archive](experiments/277-hold-only-stabilizer/) | A joint hold and authorization replaces non-task stabilizing units pathwise; a hold without authorization can trap other service permanently. | 277 |
 
 ## Consolidation rule
 
