@@ -5,6 +5,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | Study | Evidence | Bounded verdict | Count |
 |---|---|---|---:|
 | 001 · Retention-value predictor | [Frozen assay and full archive](experiments/001-retention/) | Hazard ranking lost to matched no-hazard and conventional baselines; preserve the negative | 1 |
+| 002 · passive-adaptability | [Frozen assay and full archive](experiments/002-passive-adaptability/) | One-bit passive retention drops clocks and global order, but does not support novel relations. | 2 |
 
 ## Consolidation rule
 
