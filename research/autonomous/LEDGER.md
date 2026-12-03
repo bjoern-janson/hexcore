@@ -47,6 +47,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 041 · local-tour-repair | [Frozen assay and full archive](experiments/041-local-tour-repair/) | Perfect geometric crossover is useless if equal-speed phases never expose it; actual local meetings certify splices. | 41 |
 | 042 · tour-composition | [Frozen assay and full archive](experiments/042-tour-composition/) | Reordering the same reversible edge operators changes the result only where the composition is noncommutative. | 42 |
 | 043 · local-composition-switch | [Frozen assay and full archive](experiments/043-local-composition-switch/) | Parity prevents one successor swap from preserving a one-orbit tour; coordinated moves can change its semantics. | 43 |
+| 044 · encounter-rewire | [Frozen assay and full archive](experiments/044-encounter-rewire/) | Differently seeded local probes earn valid structural merger offers, not functional equivalence. | 44 |
 
 ## Consolidation rule
 
