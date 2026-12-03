@@ -1,0 +1,3 @@
+# Can two independently recovering rings regain a common physical startup phase?
+
+Freeze before implementation. Study 507 supplied a tiny genuine recovery signal for the disturbed upstream ring while the downstream module's background stayed intact. Disturb both rings independently without changing either stock count. Test whether local readiness signals compose directly, whether remembering them without preserving the material is stale, and when genuinely stopping the ready ring is a needed physical hold. Measure both full cascade truth and common reset, not just independently reported ready.

@@ -1,0 +1,11 @@
+{
+  "ident": 508,
+  "slug": "joint-native-readiness",
+  "verdict": "Actual stopped-state custody lets independent live gate readiness compose; stale flags or independently good phases are not a shared startup.",
+  "bundle_sha256": "f613ba3247ab1475c51e1a0989063391c543171ab7d75713e9a2aabee118c0da",
+  "bytes": 10007,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

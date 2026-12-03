@@ -1,0 +1,7 @@
+# 508. Two genuine readiness signals compose only if the early material stays ready
+
+The two rings independently recover a useful startup phase after a same-stock disturbance. Remembering that both were ready at some earlier time does not make both physically ready now. A real hold that freezes the first ring's actual state while the second continues genuinely changes that result. At joint startup the same mounted cascade still directly passes material and the eight input triples all satisfy its expected Boolean composition and physical reset.
+
+Across 64 paired perturbations, the first simultaneous current-ready rule delivers 40 complete cases. Stale ready flags deliver 44, and even an exact common native phase oracle reaches only 44 within the frozen window. An actual physical stopped-state hold plus the original local detectors reaches all 64, matching the independently timed physical reference. The difference is real waiting material: 88 stopped-ring ticks across the corpus, before accounting for the halt actuator. The held and freely advancing arrangements are not equal-hardware algorithms.
+
+The first replay importer failed because a preserved reference tuple also included its witness timestamps. The error is archived and the replay now reads the actual schema. No fixture or physical endpoint changed. The useful reduction is no external phase scheduling under this declared holding interface; it does not eliminate the protected full ring state or its cost.
