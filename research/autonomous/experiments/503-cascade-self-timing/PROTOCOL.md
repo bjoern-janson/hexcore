@@ -1,0 +1,3 @@
+# Can true local readiness replace a fixed exchange phase in the reusable traffic cascade?
+
+Freeze before implementation. Study 502 showed an actual physical nonlinear cascade at a selected fixed exchange phase. Test whether a local contact indicating a physically valid rail is enough to authorize the same operation without an independent timer. Compare first co-present pair, actual renewed co-presence after a gap, fixed witnessed read phase, and an exact stronger fixed phase oracle. Charge any retained prior readiness bit and all later reset time. Do not equate syntactically valid rail shape with the actual Boolean value the cascade needs.

@@ -1,0 +1,11 @@
+{
+  "ident": 503,
+  "slug": "cascade-self-timing",
+  "verdict": "Actual two-rail local validity and clearance do not establish computation epoch; fixed reusable cascade succeeds where tested self-timing indicators fail.",
+  "bundle_sha256": "749fef6caed3785fdad69590895d4cb140867c240f86c7e9994c96422b282eb2",
+  "bytes": 8472,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
