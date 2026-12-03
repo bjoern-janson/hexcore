@@ -1,0 +1,11 @@
+{
+  "ident": 109,
+  "slug": "excitable-break-heal",
+  "verdict": "Opening a known link and rejoining it can convert transient phase into stored winding.",
+  "bundle_sha256": "024fab349b5c6c88b11e0c8f0565d602d9bd242348d3bc5316ab63d55e44f0a5",
+  "bytes": 54226,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
