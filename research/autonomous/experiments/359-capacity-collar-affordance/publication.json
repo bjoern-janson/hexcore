@@ -1,0 +1,11 @@
+{
+  "ident": 359,
+  "slug": "capacity-collar-affordance",
+  "verdict": "A real count collar plus required ingress anchor preserves affordable service without freezing cooperative topology; independent outside growth defeats its local scope.",
+  "bundle_sha256": "dbbdacb091b18d28847409fead6801bcfd1614ca71f7199d9e39b892a0ce4e85",
+  "bytes": 1157930,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
