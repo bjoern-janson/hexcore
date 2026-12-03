@@ -1,0 +1,11 @@
+{
+  "ident": 111,
+  "slug": "excitable-one-hold",
+  "verdict": "Holding one endpoint after a slip permits eventual safe closure in the capacity-one five-cycle.",
+  "bundle_sha256": "1e3bdd23718d55167427abb1ccd6986f3b0550e2e43416dd6a0c27d612b9c656",
+  "bytes": 49037,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
