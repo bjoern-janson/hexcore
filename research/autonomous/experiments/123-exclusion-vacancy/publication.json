@@ -1,0 +1,11 @@
+{
+  "ident": 123,
+  "slug": "exclusion-vacancy",
+  "verdict": "Extra space did not consistently rescue fixed-deadline loading and completion in the transport model.",
+  "bundle_sha256": "2a9a487bfadda055bb881f6feb76316fef71632b9112cfc922e3dd82cffd04cd",
+  "bytes": 12497,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

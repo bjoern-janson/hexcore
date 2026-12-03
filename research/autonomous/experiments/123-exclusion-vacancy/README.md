@@ -1,0 +1,14 @@
+# Exclusion vacancy: finite transport closure
+
+Run `bash run.sh` (Python 3 standard library, Bash, GNU coreutils and flock). The frozen protocol and checksum precede the run. The deterministic seed indices reconstruct every trial via model.trial. summary.json contains integer counts and integer sums; a fresh replay reconstructs it byte for byte. `certificate` is a gate event; line starts ungated at step 1 even when it fails to load. It is not a line completion certificate. `correct` is complete decoded payload, not merely a valid certificate; undecoded cases are not silently discarded.
+
+## Findings
+- At the same workload deadline, more vacancies did not improve permanent-ring loading in the longer budget. With 5 packets, load success across n=6,8,10 was 504,492,431 of 512; with 10 packets at n=11,15,20 it was 100,67,22. At the short deadline the larger rings never brought both loading and readout close to the short-packet open-line reference (512/512 at n=6).
+- This is not a blanket claim that vacancies hurt. At n=8 the 5-packet remote receiver delivered 47 rather than 14 of 512 within the short budget; the 10-packet remote receiver at n=15 delivered 60 rather than 32 of 512 within the longer budget. The long-message short-budget line also improved from 4 to 250 at n=15 despite falling from 503 to 267 complete loads. Separate loading, receipt and streaming stages.
+- Among long-budget 5-packet remote trials with reported certificates, mean cue delay rose 93.8, 156.5, 282.4 offered events; conditional streaming means among complete reads were 203.8, 158.0, 186.7. Different denominators and censoring preclude interpreting these differences as unconditioned first-passage expectations.
+- Inlet-local pair observation triggered at the load event for every complete ring load, without a dedicated signal. It compares with an already informed reader at a different location: the inlet arm also moves its payload tap. Do not isolate a causal reduction in streaming latency from the observed near/remote contrast. The controller does not make the receipt available to a remote recipient for free.
+- The stationary hop and eligibility formulas agree with the exact combinatorial support enumerator. Their stationary distribution does not describe the partially loaded trajectory, and changing n also changes site-selection cost per offered event. One vacancy can still support circulation, but these finite results provide no case for a density sweep or a universal lower bound. Stop this fixed-rule transport branch.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `2a9a487bfadda055bb881f6feb76316fef71632b9112cfc922e3dd82cffd04cd`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
