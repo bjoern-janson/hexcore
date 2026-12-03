@@ -1,0 +1,11 @@
+{
+  "ident": 117,
+  "slug": "cyclic-geometry-code",
+  "verdict": "Consecutive clone blocks trade geometric span for named-bit identifiability under arbitrary rotation.",
+  "bundle_sha256": "8628c71f0c1a399635c62871c9c09fb4ed06217e2a20ed32f04ba2bd02238de5",
+  "bytes": 7176,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
