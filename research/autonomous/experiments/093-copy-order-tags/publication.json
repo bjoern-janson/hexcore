@@ -1,0 +1,11 @@
+{
+  "ident": 93,
+  "slug": "copy-order-tags",
+  "verdict": "Coarse chronological tags restore some provenance but not arbitrary named history.",
+  "bundle_sha256": "166c84c8ff287a53928a7fb2d91170ae6a72bc0d22e2f9b96fe26a8ff97b1643",
+  "bytes": 6391,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -96,6 +96,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 090 · voter-options | [Frozen assay and full archive](experiments/090-voter-options/) | Topology changes how opposed boundary activities are retained; conventional FIFO and equal-memory comparators bound interpretation. | 90 |
 | 091 · voter-ancestry | [Frozen assay and full archive](experiments/091-voter-ancestry/) | Source ancestry separates real record survival from accessible readout in the two-boundary voter model. | 91 |
 | 092 · copy-age-limit | [Frozen assay and full archive](experiments/092-copy-age-limit/) | Unlabelled old copies set an exact identification boundary for balanced historical questions. | 92 |
+| 093 · copy-order-tags | [Frozen assay and full archive](experiments/093-copy-order-tags/) | Coarse chronological tags restore some provenance but not arbitrary named history. | 93 |
 
 ## Consolidation rule
 
