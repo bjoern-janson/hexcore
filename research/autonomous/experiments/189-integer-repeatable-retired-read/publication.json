@@ -1,0 +1,11 @@
+{
+  "ident": 189,
+  "slug": "integer-repeatable-retired-read",
+  "verdict": "A robust first physical read need not be repeatable; the next identical pulse can go silent and later invert the output.",
+  "bundle_sha256": "2c18b2ddbcdf95044d57cc29012861175611205031463ce3a84a296c18c5a6ea",
+  "bytes": 27013,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -192,6 +192,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 186 · integer-load-conditioned-bond | [Frozen assay and full archive](experiments/186-integer-load-conditioned-bond/) | All tested absolute-load memoryless rules fail to replace the one physical connection state for zero-error intuitive recall and later physical transfer. | 186 |
 | 187 · integer-relative-conditioned-bond | [Frozen assay and full archive](experiments/187-integer-relative-conditioned-bond/) | Offset-invariant local-gradient conditioning also fails to replace the one transient hysteretic writing state in matched finite scopes. | 187 |
 | 188 · integer-remove-writer | [Frozen assay and full archive](experiments/188-integer-remove-writer/) | The writer bit can be retired after settling, but a fixed pressure boundary preserves the record and usable route; ordinary reopening erases it. | 188 |
+| 189 · integer-repeatable-retired-read | [Frozen assay and full archive](experiments/189-integer-repeatable-retired-read/) | A robust first physical read need not be repeatable; the next identical pulse can go silent and later invert the output. | 189 |
 
 ## Consolidation rule
 
