@@ -395,6 +395,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 389 · cross-role-physical-trails | [Frozen assay and full archive](experiments/389-cross-role-physical-trails/) | Two unrelated accepted jobs can physically compose a new path without a role label; reversing one approach or making overlap merely geometric defeats the local rule. | 389 |
 | 390 · use-built-service-integration | [Frozen assay and full archive](experiments/390-use-built-service-integration/) | Real user-independent residues can enable sustained new physical service when approaches align and local fuel remains; opposite paths, short shared-link windows and dry stock defeat composition. | 390 |
 | 391 · overlapping-old-new-service | [Frozen assay and full archive](experiments/391-overlapping-old-new-service/) | Some use-built paths sustain both ongoing old and new work without a phase switch, but realized fuel, deadline and completed prior departures determine the actual frontier. | 391 |
+| 392 · live-residue-path | [Frozen assay and full archive](experiments/392-live-residue-path/) | Accepted old work can physically finish a half-formed seam and launch new work while old service still runs; payload capacity, actual return, local fuel and supplied reservation information remain. | 392 |
 
 ## Consolidation rule
 

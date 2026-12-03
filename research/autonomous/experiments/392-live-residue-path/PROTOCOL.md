@@ -1,0 +1,3 @@
+# Can an overlap-created route carry service before the overlap ends?
+
+Freeze December 3 UTC. 391 held the already-grown network fixed while old and new work overlapped. Now allow a genuinely new path to harden during old continuing work, only from actual successfully delivered work and its real physical returns. Compare same-stock frozen preparation, blind phase separation, coupled receipt-driven local hardening, and an exact feasible placement/routing ceiling. Test whether no additional decision controller is needed or whether useful simultaneous service requires timing/force-supplied hardware.

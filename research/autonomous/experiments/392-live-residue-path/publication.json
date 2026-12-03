@@ -1,0 +1,11 @@
+{
+  "ident": 392,
+  "slug": "live-residue-path",
+  "verdict": "Accepted old work can physically finish a half-formed seam and launch new work while old service still runs; payload capacity, actual return, local fuel and supplied reservation information remain.",
+  "bundle_sha256": "c63748c3db1ec4fd3e4e9a7290cced696a404fd3db19453ff40a12181296d77f",
+  "bytes": 24239,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
