@@ -1,0 +1,13 @@
+{
+  "ident": 22,
+  "slug": "relay-quiet-authority",
+  "verdict": "Strict verification prevents corruption but the matched budget fails both repair and informative-cost gates.",
+  "bundle_sha256": "6b5d5e954e46b5af3b63c4141e2e0c422ea86ab3e20c4534de91d9e5d4cb2225",
+  "bytes": 40742,
+  "redacted": [
+    "hexcore-relay-quiet-authority-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
