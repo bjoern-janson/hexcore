@@ -1,0 +1,11 @@
+{
+  "ident": 110,
+  "slug": "excitable-slip",
+  "verdict": "A missing-edge phase slip counts exact future winding along the conserved path.",
+  "bundle_sha256": "1198af481946d1fbae55939f4e3dfcc0244e269b12e1dc2f570bffdf56b051ee",
+  "bytes": 51357,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
