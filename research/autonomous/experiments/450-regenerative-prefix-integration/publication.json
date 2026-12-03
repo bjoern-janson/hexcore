@@ -1,0 +1,11 @@
+{
+  "ident": 450,
+  "slug": "regenerative-prefix-integration",
+  "verdict": "Actual withdrawal can replace a separate winding act and preserve opposite late goals, but rate, storage and conservative ordinary controls bound the gain.",
+  "bundle_sha256": "4ad3d0ef5a64cde08f648d010b3d332bfda491dee7670c748329c3968cc3a784",
+  "bytes": 232619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

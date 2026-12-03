@@ -453,6 +453,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 447 · partial-work-reuse | [Frozen assay and full archive](experiments/447-partial-work-reuse/) | Actual compatible guide depth preserves incremental paid motion; false overlap causes unsafe transfer and a longer real route sometimes conserves more work. | 447 |
 | 448 · neutral-depth-budget | [Frozen assay and full archive](experiments/448-neutral-depth-budget/) | Maximum compatible depth dominates across goals only with reversible correction and a shared clock; separate post-cue budgets or irreversible depth defeat it. | 448 |
 | 449 · precharged-depth-response | [Frozen assay and full archive](experiments/449-precharged-depth-response/) | Prepaid reserve motion restores some split-clock options only through real instantaneous rate and true directional compatibility. | 449 |
+| 450 · regenerative-prefix-integration | [Frozen assay and full archive](experiments/450-regenerative-prefix-integration/) | Actual withdrawal can replace a separate winding act and preserve opposite late goals, but rate, storage and conservative ordinary controls bound the gain. | 450 |
 
 ## Consolidation rule
 

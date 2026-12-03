@@ -1,0 +1,3 @@
+# Can genuine withdrawal pay part of its own later correction?
+
+Freeze before code for integration 032. Study 447 retained real compatible work; 448 showed a phase budget can invalidate maximal retention; 449 wound stored response capacity at a separate setup cost. Integrate an actual physically withdrawing motion that transfers earlier invested work into one neutral movable charge, then test whether it removes a separate winding act while preserving either late role. Compare distinct ordinary winding, uncharged phase control, ordinary exact regenerative choice, direction-constrained recovery and real outlet rate. Count existing physically stored work and authority before binding.
