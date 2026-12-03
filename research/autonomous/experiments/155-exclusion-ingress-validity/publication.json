@@ -1,0 +1,11 @@
+{
+  "ident": 155,
+  "slug": "exclusion-ingress-validity",
+  "verdict": "A sound one-neighbor stale-proof gate can miss every actual safe opening; bounded nonuniform clipping preserves a stronger proof-chain invariant.",
+  "bundle_sha256": "ce4aad2b5d9c5cd445db8e7f51e7cc08ad6aa81689e6b1cd9f6ee68037133f41",
+  "bytes": 10957,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
