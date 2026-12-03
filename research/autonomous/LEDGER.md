@@ -122,6 +122,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 116 · toom-phase-invariant | [Frozen assay and full archive](experiments/116-toom-phase-invariant/) | Antipodal sampling preserves XOR under unknown rotation with exact extra observation requirements under loss. | 116 |
 | 117 · cyclic-geometry-code | [Frozen assay and full archive](experiments/117-cyclic-geometry-code/) | Consecutive clone blocks trade geometric span for named-bit identifiability under arbitrary rotation. | 117 |
 | 118 · toom-realized-code | [Frozen assay and full archive](experiments/118-toom-realized-code/) | Physical serial noisy transport weakens the ideal geometric decoding condition. | 118 |
+| 119 · necklace-baseline | [Frozen assay and full archive](experiments/119-necklace-baseline/) | Unrestricted necklace codes beat the constrained clone-block footprint; fixed writing is not clock-free writing. | 119 |
 
 ## Consolidation rule
 

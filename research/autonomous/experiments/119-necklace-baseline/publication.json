@@ -1,0 +1,11 @@
+{
+  "ident": 119,
+  "slug": "necklace-baseline",
+  "verdict": "Unrestricted necklace codes beat the constrained clone-block footprint; fixed writing is not clock-free writing.",
+  "bundle_sha256": "657e6796322ab94e303591dc94e20e41395c4f9ffcbc85423455433e0aa559da",
+  "bytes": 129940,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
