@@ -1,0 +1,11 @@
+{
+  "ident": 456,
+  "slug": "phase-width-provenance",
+  "verdict": "Equal overlap over intended contact need not preserve safety: receiver widening may grant real old admission when participant-specific custody does not.",
+  "bundle_sha256": "7d85cc467eb885e5d0775364a13fa66e81e43703753a11edd355bf7689f66493",
+  "bytes": 73642,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,7 @@
+# 456. Equal phase coverage is not equal safety
+
+An intended pulse can be held through another tick, or the receiving aperture can be held open through another tick. Both buy the same total window width, and when no old matter can physically reach the inlet, each arm completes 10,527 of 11,886 fixtures. They do not complete exactly the same cases: each has 901 the other misses. Extending a receipt window does not give the participant a new identity, and holding one participant does not widen the grant.
+
+With genuinely accessible old matter, intended-unit holding gives 7,969 valid and 3,281 wrong admissions, versus 5,609 valid and 5,944 wrong for gate widening. Ordinary fixed-width control gives 4,840 valid and 4,902 wrong. The keyed reference, with a physically separate authority path, restores 10,527 valid and zero wrong. The advantage for local custody is not universal: actual early gate receipt completes 920 fixtures the held-pulse arm does not, and scope-proof old matter can still enter the original window.
+
+In the clear witness equal overlap yields a trade: a single-unit hold reaches its intended aperture while the extra gate interval instead lets old matter enter first. A physically inaccessible old marker yields no contamination. This extends the phase geometry only to cases with real side effects; storage duration, receiving aperture exposure and separation of admissions are different resources. No unimplemented provenance classifier is claimed.
