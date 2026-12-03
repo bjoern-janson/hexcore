@@ -500,6 +500,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 494 · reconfigurable-threshold-witness | [Frozen assay and full archive](experiments/494-reconfigurable-threshold-witness/) | A genuinely movable comparator can replace stored thresholds only when real travel and authorized test remain inside the late deadline. | 494 |
 | 495 · consumable-threshold-composition | [Frozen assay and full archive](experiments/495-consumable-threshold-composition/) | Individual current thresholds do not add up to a conserved reservation for both roles; real scope and subsequent material keep joint policy possible. | 495 |
 | 496 · joint-transfer-envelope | [Frozen assay and full archive](experiments/496-joint-transfer-envelope/) | Authentic coupled net return can preserve joint availability without predicting either marginal; same marginals with broken coupling defeat it. | 496 |
+| 497 · coupled-prefix-liquidity | [Frozen assay and full archive](experiments/497-coupled-prefix-liquidity/) | Even authentic eventual net recovery cannot meet a missed earlier deadline; a true prefix guarantee requires real early stock or a paid bridge. | 497 |
 
 ## Consolidation rule
 

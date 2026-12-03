@@ -1,0 +1,11 @@
+{
+  "ident": 497,
+  "slug": "coupled-prefix-liquidity",
+  "verdict": "Even authentic eventual net recovery cannot meet a missed earlier deadline; a true prefix guarantee requires real early stock or a paid bridge.",
+  "bundle_sha256": "6136585620bca8d5abdeca651a3c3c61dfd8f11875cb93b02cfbc92fe1e79a3c",
+  "bytes": 12147,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
