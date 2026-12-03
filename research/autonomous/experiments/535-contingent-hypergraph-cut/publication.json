@@ -1,0 +1,11 @@
+{
+  "ident": 535,
+  "slug": "contingent-hypergraph-cut",
+  "verdict": "Pairwise affordable correctability understates needed retained classes when action choices differ; minimal forbidden groups can be arbitrarily large.",
+  "bundle_sha256": "aee0cfa87f66e039c64fc150141467c4f6324bfbe5decd071dbcd2fb7650b64b",
+  "bytes": 11467,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

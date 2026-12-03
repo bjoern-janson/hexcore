@@ -538,6 +538,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 532 · native-before-rearm-options | [Frozen assay and full archive](experiments/532-native-before-rearm-options/) | The full physical post-use state retains all distinctions, but no earlier stable phase makes either of two prescribed one-rail probes enough; timing alone cannot repair access. | 532 |
 | 533 · native-contingent-access | [Frozen assay and full archive](experiments/533-native-contingent-access/) | One parity-guided real contact per reachable region replaces original copies in the finite census, with physically priced routing and, on the seven-site witness, a five-edge hold. | 533 |
 | 534 · native-joint-custody | [Frozen assay and full archive](experiments/534-native-joint-custody/) | No-copy access fails cold under all masks even as parity passes; actual warm recovery and one six-edge hold restore contingent access through arbitrary finite waits. | 534 |
+| 535 · contingent-hypergraph-cut | [Frozen assay and full archive](experiments/535-contingent-hypergraph-cut/) | Pairwise affordable correctability understates needed retained classes when action choices differ; minimal forbidden groups can be arbitrarily large. | 535 |
 
 ## Consolidation rule
 
