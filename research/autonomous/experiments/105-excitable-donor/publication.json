@@ -1,0 +1,11 @@
+{
+  "ident": 105,
+  "slug": "excitable-donor",
+  "verdict": "A one-contact donor can excite a receiver but does not generally supply its orientation.",
+  "bundle_sha256": "40efa0e12832e0844f334aa3c86b0e02704e46bab49ff98e1965c4ba1fd4e2bf",
+  "bytes": 94220,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
