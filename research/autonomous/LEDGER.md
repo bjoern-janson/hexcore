@@ -196,6 +196,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 190 · integer-retired-writer-service | [Frozen assay and full archive](experiments/190-integer-retired-writer-service/) | Retired one-port writing can produce real later charge delivery with a passive inline interface; reciprocal side loading destroys the tested response. | 190 |
 | 191 · integer-shared-writer-composition | [Frozen assay and full archive](experiments/191-integer-shared-writer-composition/) | Two physical write/read tasks coexist when a common distal node is physically inert; that does not establish active pressure composition. | 191 |
 | 192 · integer-live-shared-support | [Frozen assay and full archive](experiments/192-integer-live-shared-support/) | Live nearer shared pressure degrades independent write/read operation; actual distal loading can coexist in the tested fixture. | 192 |
+| 193 · integer-common-suffix-service | [Frozen assay and full archive](experiments/193-integer-common-suffix-service/) | Same-dose histories with identical recent real pulses can demand different material receipt, but additional common loads can reverse or erase the signal. | 193 |
 
 ## Consolidation rule
 
