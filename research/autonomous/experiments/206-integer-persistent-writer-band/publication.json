@@ -1,0 +1,11 @@
+{
+  "ident": 206,
+  "slug": "integer-persistent-writer-band",
+  "verdict": "All 33 persistent band/static assignments alias exactly at service time in the calibrated task; only the original writer retired after writing passes.",
+  "bundle_sha256": "a4cff89fc9fb70cae5410039207178c2d0e49ca694ceb644461f147fa872a4d8",
+  "bytes": 37140,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

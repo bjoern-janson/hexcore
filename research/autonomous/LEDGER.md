@@ -209,6 +209,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 203 · integer-local-source-valve | [Frozen assay and full archive](experiments/203-integer-local-source-valve/) | An inlet pressure interlock replaces split fuel and survives arbitrary 4–10 unit supply in one reload; locked transfer remains defeated. | 203 |
 | 204 · integer-unbounded-offer-certificate | [Frozen assay and full archive](experiments/204-integer-unbounded-offer-certificate/) | An exact finite quotient proves the scoped valve survives unbounded surplus and arbitrary bursts at capacity four; less storage needs staged arrivals. | 204 |
 | 205 · integer-writing-while-mounted | [Frozen assay and full archive](experiments/205-integer-writing-while-mounted/) | Writer retirement and late receiver mounting are separately necessary for the tested composite; either elimination creates exact aliasing or early commitment. | 205 |
+| 206 · integer-persistent-writer-band | [Frozen assay and full archive](experiments/206-integer-persistent-writer-band/) | All 33 persistent band/static assignments alias exactly at service time in the calibrated task; only the original writer retired after writing passes. | 206 |
 
 ## Consolidation rule
 
