@@ -74,6 +74,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 068 · local-settling-cut | [Frozen assay and full archive](experiments/068-local-settling-cut/) | Spatial quotient isolation does not supply a local completion proof for an unsettled observation. | 68 |
 | 069 · local-transient-invariant | [Frozen assay and full archive](experiments/069-local-transient-invariant/) | Common neighbor updates cancel in a local difference during legal atomic topplings. | 69 |
 | 070 · twin-flight | [Frozen assay and full archive](experiments/070-twin-flight/) | Disaggregating deliveries moves the invariant into resident plus pending physical obligations. | 70 |
+| 071 · flow-reserve | [Frozen assay and full archive](experiments/071-flow-reserve/) | A conductance floor preserves options and speeds reversal at a measured stable-service cost. | 71 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 71,
+  "slug": "flow-reserve",
+  "verdict": "A conductance floor preserves options and speeds reversal at a measured stable-service cost.",
+  "bundle_sha256": "0f826587d0062e1da7fc6ba54eb8687694e6d01a873fd88f82f4060bd674e863",
+  "bytes": 714382,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
