@@ -1,0 +1,11 @@
+{
+  "ident": 398,
+  "slug": "reversible-freshness-pocket",
+  "verdict": "Physical reversible custody can delay an otherwise irreversible pre-evidence choice, but real retrieval latency and identical later evidence still defeat it.",
+  "bundle_sha256": "2f90a25534ede588ee191720f6bff49fea89065f3c745d7721094abf46fe66bf",
+  "bytes": 9378,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
