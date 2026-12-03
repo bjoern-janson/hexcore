@@ -1,0 +1,11 @@
+{
+  "ident": 232,
+  "slug": "option-budget-regret",
+  "verdict": "Perfect present accuracy hides a range of future query errors; exact state budgets and independently selected asks separate retention from forecasting.",
+  "bundle_sha256": "4d9dc29a9cb89f26fcfd61a62a9914cccdc9351b87c32b95619dc61bab22e7c4",
+  "bytes": 22301,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
