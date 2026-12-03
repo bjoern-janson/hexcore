@@ -75,3 +75,5 @@ Verified entries will be appended with their backfilled evidence.
 - **331–340.** True extreme contact cannot excuse unknown geometry, a truthful past certificate cannot survive an independent physical break, and local current or voltage can steer charged material without making robust new options. Single-wave superposition is not independent evidence. [Consolidation 034](consolidations/034.md).
 
 - **341–350.** Enough stock and a fair clock do not imply affordable repair; strict leveling, blind timers, fixed turn parity, authentic single-anchor laps, and random resampling with stale reference each fail a genuine reachable task. Less stationary memory is not a finite-speed advantage. [Consolidation 035](consolidations/035.md).
+
+- **351–360.** Silence, stale source depletion, partial faces, two clean tours, presupposed safe first choice, positive-link pins and historical count all fail genuine changed physical roles. Hard scope stays hard after a truthful query. [Consolidation 036](consolidations/036.md).

@@ -98,3 +98,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Building an option can require a real act with zero immediate progress
 
 [Studies 341–350](consolidations/035.md) separate a physical repair route from eventual or affordable actual service. Neutral motion, persistent targeting and genuine negative-contact evidence make some previously dormant scope usable without an explicit objective. Rotational topology and true local entropy can replace per-site memory, but do not remove time or hardware assumptions. The [bounded composition](integration/carried-contact-floor/) preserves that reduced-memory mode while exposing simpler neutral diffusion as the stronger finite control.
+
+## Physical permission can survive change without preserving every detail
+
+[Studies 351–360](consolidations/036.md) distinguish no event, actual negative event, and truth that survives physical evolution. Real stock can do both inquiry and later provision when return and retirement truly occur. A physically grounded capacity-plus-affordance condition can preserve valid action while letting other topology change. Cheaper fixed-template targets still do not imply genuinely novel extensions, and the [bounded guarded-pilot composition](integration/retiring-pilot-guarded-frontier/) fails outside its retained scope.

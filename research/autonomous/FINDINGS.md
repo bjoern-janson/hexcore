@@ -77,3 +77,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **331–340.** Verified convex or bounded-variation envelopes allow limited transfer to an unseen role. An authentic local coupler can also report its current bound, but old records do not survive a cut. Flow can reorganize equally conserved stock; genuine coverage can still favor uniform allocation. [Consolidation 034](consolidations/034.md).
 
 - **341–350.** Real neutral moves and empty contacts can open progress without a score increase or stock move. Persistent true port choice gives a stronger eventual argument, and randomized carried turning removes per-site rotors in the one-hole fixed case. The finite integrated rule still loses to neutral diffusion. [Consolidation 035](consolidations/035.md).
+
+- **351–360.** A truthful portable response and genuine return can reuse the same material as provision. Asynchronous absence composes under real monotonicity or a physically guarded cut, not under conservation alone. A capacity law and genuine ingress can allow changes without preserving exact old topology. [Consolidation 036](consolidations/036.md).

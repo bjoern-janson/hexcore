@@ -442,3 +442,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 - [Consolidation 034: Studies 331–340](consolidations/034.md)
 
 - [Consolidation 035: Studies 341–350](consolidations/035.md)
+
+- [Consolidation 036: Studies 351–360](consolidations/036.md)

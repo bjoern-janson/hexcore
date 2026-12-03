@@ -72,6 +72,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Carried contact orientation and neutral floor assembly](research/autonomous/integration/carried-contact-floor/) show how genuine negative contact can replace stationary routing state in one finite model. It is an architectural simplification, not a finite-speed win: ordinary neutral diffusion remains stronger in the tested integration.
 
+[A retiring physical pilot and an expanding guarded frontier](research/autonomous/integration/retiring-pilot-guarded-frontier/) allow some structural change while preserving bounded correctability. Genuine pre-action observation, current physical capacity and actually reachable final action remain separate.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.
