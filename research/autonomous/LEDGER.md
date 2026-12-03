@@ -423,6 +423,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 417 · one-body-aperture-exchange | [Frozen assay and full archive](experiments/417-one-body-aperture-exchange/) | One truly coupled physical move can open fresh service and close the old aperture without an exposed intermediate slot, but cannot erase previously admitted matter. | 417 |
 | 418 · passive-last-return-exchange | [Frozen assay and full archive](experiments/418-passive-last-return-exchange/) | Physically restrained registered stock can eliminate a supplied last-return label across genuine quiet gaps; hidden or lost old work defeats its broader liveness. | 418 |
 | 419 · ongoing-old-continuation-bypass | [Frozen assay and full archive](experiments/419-ongoing-old-continuation-bypass/) | A physically reachable continuation can preserve old work while new service starts before a final return; missing or shared routes and earlier residue restore the need for actual clearance. | 419 |
+| 420 · use-built-atomic-continuation | [Frozen assay and full archive](experiments/420-use-built-atomic-continuation/) | Actual old-work residue can build the bypass supporting earlier atomic exchange, but ordinary stopping, matched random, or waiting often wins after preparation costs are paid. | 420 |
 
 ## Consolidation rule
 

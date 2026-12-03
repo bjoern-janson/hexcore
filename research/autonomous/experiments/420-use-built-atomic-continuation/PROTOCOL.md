@@ -1,0 +1,3 @@
+# Can accepted work build the continuation that lets a one-body exchange happen early?
+
+Freeze December 3 UTC. Integrate local residue-built protection (416), actual one-body coupled exchange (417), and real continuation of unfinished old work (419), without an experimenter-provided last-old return trigger. Test whether actual accepted training work can form its own later bypass, so a legitimate old task finishes while genuinely different service starts. A physical aligned success must survive random deposition and conventional supplied-geometry references; retain all structural, time and safety defeats.
