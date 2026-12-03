@@ -99,3 +99,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 Use the canonical verifier with `--replay` to validate regenerated results. Study 377 keeps the original runner and its sealed output digest instead of a second large JSON; only its replay regenerates and checks that original output.
 
 [Consolidation 039](consolidations/039.md): accepted old work can compose a new usable path without a future role label. This supports real later service in the aligned case but loses on opposed encounters, tight shared deadlines, and exhausted local fuel. The next test removes the supplied separation between old and new work.
+
+[Consolidation 040](consolidations/040.md) shows growth that really adds service while changing what an unchanged detector can safely infer. Increasing time makes a prior two-source guarantee fail in one exact replay.

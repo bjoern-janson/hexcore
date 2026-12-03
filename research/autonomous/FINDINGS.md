@@ -89,3 +89,7 @@ For each finding record what was removed, what was already supplied, and where t
 ## 039. From old work to usable new service
 
 [389](experiments/389-cross-role-physical-trails/) gives a causal two-sided construction: actual old tasks jointly form a new path neither side can form on its own. [390](experiments/390-use-built-service-integration/) shows that this physical composition can carry real sustained novel work on conserved per-root remainder in the aligned case, not merely alter a connection graph. Opposed old approach, faked common geometry, and short simultaneous service each falsify broader claims about passive composition. The aligned tested rule matches the stronger supplied service-geometry arrangement; the opposed rule loses to random.
+
+## 040. More physical ability can weaken an unchanged inference
+
+[400](experiments/400-growth-provenance-integration/) shows a true new path that supports an existing label-free test and later useful work at one physical budget. Widen the clock on the same geometry and one source can now reach both supposed independent pockets. The rule's correctness, not its achievable output, was conditional on what was physically impossible. Freezing a previously viable graph or retesting after physical changes solves different problems. Use genuine extra origin observation or maintain physical separation only when the evidence supports that cost.

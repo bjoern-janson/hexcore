@@ -28,7 +28,7 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/039.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/040.md).
 
 ## Current: 381, walkability must be produced
 
@@ -37,3 +37,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 391, actual old and new work together
 
 [Consolidation 039](consolidations/039.md) verifies useful local construction from old accepted work and sharply bounds the conditions for sustained acquired service. [391 frozen protocol](frontier/391-protocol.md) removes the supplied phase boundary and compares strict physical contention on common infrastructure while an old obligation continues.
+
+## Current: 401, preserve existing meaning while adding routes
+
+[Consolidation 040](consolidations/040.md) adds a critical negative form of adaptability: authentic new work can invalidate the interpretation of already viable old work. [401 frozen protocol](frontier/401-protocol.md) tests simple actual directional geometry and resource scope against an added physically independent channel, not a new assumed identity decoder.
