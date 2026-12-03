@@ -44,7 +44,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–021 cover the first 210; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–022 cover the first 220; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
@@ -61,3 +61,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 020](consolidations/020.md) and [finite-source escrow](integration/finite-source-escrow/) distinguish early observation, affordable preparation and material stopping. Split reserves substitute for a timed controller in a bounded co-enabled physical integration, not in adjacent hidden reload contexts.
 
 [Consolidation 021](consolidations/021.md) and [live-writer local readiness](integration/live-writer-local-ready/) separate a truly dose-tolerant retired-writer valve from a live-writer result gated by one local edge and exact-five fuel.
+
+[Consolidation 022](consolidations/022.md) and [bounded recurrent service](integration/retired-bounded-recurrence/) distinguish actual useful contact, first-vs-repeat service, unbounded ambient storage, and a fixed inlet law with no exact starter dose.

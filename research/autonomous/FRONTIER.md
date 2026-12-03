@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–210 are published and verified. Start after the newest completed ledger entry; study 211 below is the first planned step after this checkpoint.
-2. The first 210 studies are consolidated. Consolidate at 220 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–220 are published and verified. Start after the newest completed ledger entry; study 221 below is the first planned step after this checkpoint.
+2. The first 220 studies are consolidated. Consolidate at 230 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 210](experiments/210-integer-live-writer-local-ready/) kept the writer active and replaced a supplied settling barrier with readiness at the inlet writer edge. It gives the same answer across the tested exact-five programs, but no successful draw is co-enabled with unobserved activity. [Consolidation 021](consolidations/021.md) also preserves the stronger, arbitrarily supplied result when the writer is retired.
+[Studies 217–220](consolidations/022.md) distinguish unbounded charge accumulation, bounded service with a scripted start, and bounded service with arbitrary startup surplus. The best scoped laws recur without a phase counter after the writer is retired, and some travel across six ordinary reload locations. The same laws fail when the writer is kept. [Integration 009](integration/retired-bounded-recurrence/).
 
-## Study 211: can unobserved shared traffic remain active?
- 
-[Frozen prospective protocol](frontier/211-protocol.md). Attach an equally charged pressure pair near, far, or in isolation. Keep the inlet readiness rule fixed and demand actual coupled motion during a successful service opportunity; inert support cannot establish coexistence.
+## Study 221: does the valve serve a whole order relation?
+
+[Frozen prospective protocol](frontier/221-protocol.md). Hold the tuned reusable valve fixed and test every same-dose word with differing first and last bits, then lock transfer to other reload contexts and lengths. A single certified pair is not an implemented relation. Use exact state and real limited actuation to distinguish a property absent from a property inaccessible at the interface.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/021.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/022.md).

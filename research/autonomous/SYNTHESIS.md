@@ -42,3 +42,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Thresholds, active composition, and structural effort
 
 [Studies 201–210](consolidations/021.md) prove that a pooled local valve can substitute for split fuel, preloading, external clock and offer cap after the writer is retired. They also show that removing writer retirement and late attachment is a separate physical problem: the live writer cannot simply be left in when its transitions merge states. Alternate reload placement retains relevant alternatives; a narrow service routine then needs only local inlet readiness rather than global waiting, while the actual material test remains serialized.
+
+## Recurrent paid action is not the same as bounded adaptive operation
+
+[Studies 211–220](consolidations/022.md) separate active shared geometry from functional combination, and actual first receipt from repeatability. Calibrated pressure and escrow feedback can serve an indefinite sequence under a fixed resource promise without accumulating unbounded material. The result still assumes a late-mounted receiver, a retired writer, and external request and replacement boundaries. Paired unbounded-growth witnesses and failed live integrations show where internal control was merely relocated.
