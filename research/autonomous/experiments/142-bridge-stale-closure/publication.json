@@ -1,0 +1,11 @@
+{
+  "ident": 142,
+  "slug": "bridge-stale-closure",
+  "verdict": "An equal-phase request can go stale into a deadlock; actual recheck or monitored virtual wraps can certify safe closure.",
+  "bundle_sha256": "ac214b542b27d402386a02a62e463cd548c708c53e45e8a91a0a88102a822197",
+  "bytes": 704763,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
