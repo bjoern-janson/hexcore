@@ -190,6 +190,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 184 · integer-mutable-connections | [Frozen assay and full archive](experiments/184-integer-mutable-connections/) | Local hysteretic links create one-port order and later physical transfer distinctions where ordinary or memoryless pressure rules do not. | 184 |
 | 185 · integer-single-mutable-bond | [Frozen assay and full archive](experiments/185-integer-single-mutable-bond/) | One mutable bond at a leaf inlet can write robust order into charges and close again; later real transfer need not read a stored link label. | 185 |
 | 186 · integer-load-conditioned-bond | [Frozen assay and full archive](experiments/186-integer-load-conditioned-bond/) | All tested absolute-load memoryless rules fail to replace the one physical connection state for zero-error intuitive recall and later physical transfer. | 186 |
+| 187 · integer-relative-conditioned-bond | [Frozen assay and full archive](experiments/187-integer-relative-conditioned-bond/) | Offset-invariant local-gradient conditioning also fails to replace the one transient hysteretic writing state in matched finite scopes. | 187 |
 
 ## Consolidation rule
 
