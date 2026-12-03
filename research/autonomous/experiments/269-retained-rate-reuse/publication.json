@@ -1,0 +1,11 @@
+{
+  "ident": 269,
+  "slug": "retained-rate-reuse",
+  "verdict": "Old exact rates suffice under the tested correlated drift, reduce but do not erase fresh evidence under bounded independent change.",
+  "bundle_sha256": "cc3c582e51da30da877f89eba4d30416a93323ec4548d3dd148427bc0cfcf64b",
+  "bytes": 39959,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

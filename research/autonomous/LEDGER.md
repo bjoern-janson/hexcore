@@ -272,6 +272,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 266 · horizon-independent-urgency | [Frozen assay and full archive](experiments/266-horizon-independent-urgency/) | No fixed absolute urgency aperture removes deadline order; an early extra transfer slot substitutes for the missing comparison, a late one fails. | 266 |
 | 267 · physical-deadline-order | [Frozen assay and full archive](experiments/267-physical-deadline-order/) | Equal pressure can hide opposite urgency under heterogeneous leaks; an adequate mirror supplies matched physical dynamics and prior time. | 267 |
 | 268 · physical-race-resolution | [Frozen assay and full archive](experiments/268-physical-race-resolution/) | Accelerating a calibrated race can collapse observable order at fixed readout bandwidth; mismatched dynamics can reverse it. | 268 |
+| 269 · retained-rate-reuse | [Frozen assay and full archive](experiments/269-retained-rate-reuse/) | Old exact rates suffice under the tested correlated drift, reduce but do not erase fresh evidence under bounded independent change. | 269 |
 
 ## Consolidation rule
 
