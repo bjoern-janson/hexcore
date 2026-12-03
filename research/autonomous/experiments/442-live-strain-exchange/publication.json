@@ -1,0 +1,11 @@
+{
+  "ident": 442,
+  "slug": "live-strain-exchange",
+  "verdict": "Actual incoming work can load a coupling without a separate retained setting, but structural anchor, relief timing and strong conventional fixed hardware retain their costs.",
+  "bundle_sha256": "da6623af9bd7cedf4b50649e1d43636a9e0eb82a6e2010433b240471d53c31f6",
+  "bytes": 14894,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

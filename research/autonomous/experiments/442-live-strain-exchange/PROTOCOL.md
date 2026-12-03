@@ -1,0 +1,3 @@
+# Does the exchange require a persistent set state, or can useful work load it live?
+
+Freeze before code. 441 used persistent strain-set orientation of a compliant link. Try removing that retained setting: the actual incoming B service stroke loads the same B face, while a scoped durable A attachment can provide instantaneous counterload only if A's return bay is actually prepared and physically free. Compare fixed prewired transform, retained old strain that may change after training, live contact-only loading, speculative unloaded switch and ordinary separate hardware. Require actual two-body output and ongoing old service; no retained distinction may be smuggled into time or labels.
