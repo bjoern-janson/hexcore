@@ -1,0 +1,11 @@
+{
+  "ident": 534,
+  "slug": "native-joint-custody",
+  "verdict": "No-copy access fails cold under all masks even as parity passes; actual warm recovery and one six-edge hold restore contingent access through arbitrary finite waits.",
+  "bundle_sha256": "5f3f6759fb8ad69684de8ca0278582a5903294683e0b3461e4bb0acf62363181",
+  "bytes": 16033,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -537,6 +537,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 531 · native-two-probe-cut | [Frozen assay and full archive](experiments/531-native-two-probe-cut/) | No reusable parity opportunity retains even one fixed post-reset original probe at first capture; no clairvoyant later reset preserves both alternatives without source copies. | 531 |
 | 532 · native-before-rearm-options | [Frozen assay and full archive](experiments/532-native-before-rearm-options/) | The full physical post-use state retains all distinctions, but no earlier stable phase makes either of two prescribed one-rail probes enough; timing alone cannot repair access. | 532 |
 | 533 · native-contingent-access | [Frozen assay and full archive](experiments/533-native-contingent-access/) | One parity-guided real contact per reachable region replaces original copies in the finite census, with physically priced routing and, on the seven-site witness, a five-edge hold. | 533 |
+| 534 · native-joint-custody | [Frozen assay and full archive](experiments/534-native-joint-custody/) | No-copy access fails cold under all masks even as parity passes; actual warm recovery and one six-edge hold restore contingent access through arbitrary finite waits. | 534 |
 
 ## Consolidation rule
 
