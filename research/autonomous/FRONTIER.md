@@ -10,3 +10,7 @@
 ## Permission and branch discipline
 
 The canonical home for this record is GitHub branch `autonomous-research`. No merges to `main`, force-pushes, silent history rewrites or changes outside this research scope. A new clone should contain all required research inputs and a practical resume path as backfill completes.
+
+## Completed forward integration
+
+[Shared vs. split relaxation](integration/shared-vs-split/) tested genuine coexistence. One shared lag preserves and reads two bits but cannot independently rewrite the higher-threshold bit. Split passive lags buy independent correction at the cost of a new fading state, pulse shaping and settling. Do not tune fixed thresholds or call the addressing marks learned. The next unsolved extension is how genuinely useful independent interaction affordances arise without preassigned scales/timing; first check earlier historical work for the same comparison rather than duplicating it.

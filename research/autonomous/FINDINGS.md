@@ -13,3 +13,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **021–030 · Third consolidation.** Bounded-cost reach can grow without new closure, and safe reuse demands match to the continuation and in-flight generation. [Scoped conclusions](consolidations/003.md).
 
 - **031–040 · Fourth consolidation.** An independent witness, a behaviorally sufficient actuator interface and a preserved route invariant do different work. [Durable comparisons](consolidations/004.md).
+
+- **Forward integration · Read/write coexistence is not independent mutation.** [Common drive in two hysteresis banks](integration/shared-vs-split/) restores independence only after branch-specific relaxation moves the addressing burden into distinct transient trajectories and shaped edges. Strong conventional dynamic-addressing hardware is cited; no novelty claim for dynamic addressing in general.

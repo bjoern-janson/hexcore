@@ -17,3 +17,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 003](consolidations/003.md) records defeats of fixed authority, transfer outside a validated promise, and controller savings that actually came from supplied event logic.
 
 [Consolidation 004](consolidations/004.md) separates witness correctness, controller memory, and local routing reach.
+
+[Integration checkpoint: shared vs. split relaxation](integration/shared-vs-split/) tests whether writable stored bits can coexist with a shared sensor and still be corrected independently.
