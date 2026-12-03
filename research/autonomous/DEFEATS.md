@@ -27,3 +27,5 @@ Verified entries will be appended with their backfilled evidence.
 - **091–100 · Tenth consolidation.** A compact tag does not universally preserve late queries; missing orientation cannot be repaired by storing an excitable mode or by looking only at its own phase. [Evidence bounds](consolidations/010.md).
 
 - **101–110.** Stable winding does not isolate a shared write; duplicate contacts do not reveal orientation. [Consolidation 011](consolidations/011.md).
+
+- **111–120.** Reachable local reconfiguration does not preserve stable correction, and unrestricted necklace codes beat the constrained clone layout. [Consolidation 012](consolidations/012.md).

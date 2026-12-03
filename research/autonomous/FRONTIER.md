@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the chronological ledger and resume the next incomplete publishable study. Studies 001–110 are verified and published. Resume at 111 (excitable one-hold), then follow the candidate inventory; resolve compound studies and gaps before assigning counts. Recover verified bundles and compare original protocol and result seals; do not reconstruct missing results as if they were observed.
-2. Keep the mechanism defeat ledger and findings map synchronized with evidence as it lands. The first 110 are consolidated. Revisit at 120 and then at every ten substantive studies.
+1. Read the chronological ledger and resume the next incomplete publishable study. Studies 001–120 are verified and published. Resume at 121 (exclusion tail), then follow the candidate inventory; resolve compound studies and gaps before assigning counts. Recover verified bundles and compare original protocol and result seals; do not reconstruct missing results as if they were observed.
+2. Keep the mechanism defeat ledger and findings map synchronized with evidence as it lands. The first 120 are consolidated. Revisit at 130 and then at every ten substantive studies.
 3. For live investigation, test whether the same minimal two-element memory and a passive fading state can convert timing of identical positive pulses into a durable, nondestructively readable distinction. Compare a simple one-element detector with direct sensing, and retain the absence of learned timing or a new operation if the linear recurrence explains all behavior.
 4. Integration candidate, not an outcome: combine the simplest robust retention mechanism with evidence-driven read/write selection. Ask first whether keeping state, distinguishing previously aliased circumstances, and reaching a corrective state remain compatible under shared timing, resources and input access. Do not call juxtaposed mechanisms a composition result.
 

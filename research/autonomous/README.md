@@ -35,3 +35,5 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 010](consolidations/010.md) separates recognizable ancestry, target-specific tag value and affordable local phase writes.
 
 [Consolidation 011](consolidations/011.md) Child and donor phase become inspectable without becoming independently writable.
+
+[Consolidation 012](consolidations/012.md) Known geometry can replace phase and counters only in the stated observation and write interfaces.
