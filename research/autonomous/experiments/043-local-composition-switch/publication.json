@@ -1,0 +1,11 @@
+{
+  "ident": 43,
+  "slug": "local-composition-switch",
+  "verdict": "Parity prevents one successor swap from preserving a one-orbit tour; coordinated moves can change its semantics.",
+  "bundle_sha256": "d0892081cb9945737a4957b096c3a401c0b1d202c2126be312d4d1d3ac0cccd6",
+  "bytes": 8025,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_parity.py \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_parity.py"
+}
