@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–220 are published and verified. Start after the newest completed ledger entry; study 221 below is the first planned step after this checkpoint.
-2. The first 220 studies are consolidated. Consolidate at 230 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–230 are published and verified. Start after the newest completed ledger entry; study 231 below is the first planned step after this checkpoint.
+2. The first 230 studies are consolidated. Consolidate at 240 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Studies 217–220](consolidations/022.md) distinguish unbounded charge accumulation, bounded service with a scripted start, and bounded service with arbitrary startup surplus. The best scoped laws recur without a phase counter after the writer is retired, and some travel across six ordinary reload locations. The same laws fail when the writer is kept. [Integration 009](integration/retired-bounded-recurrence/).
+[Study 230](experiments/230-contact-pipeline-integration/) integrates a designed independent packet contact with in-band completion, unconditional local reset, and actual output overlap. This is separate from the pressure pair, which did not recognize the whole semantic relation when held out. [Consolidation 023](consolidations/023.md) accounts for FIFO/backpressure, terminal encoding and positional storage.
 
-## Study 221: does the valve serve a whole order relation?
+## Study 231: can the same write preserve options for an unannounced later query?
 
-[Frozen prospective protocol](frontier/221-protocol.md). Hold the tuned reusable valve fixed and test every same-dose word with differing first and last bits, then lock transfer to other reload contexts and lengths. A single certified pair is not an implemented relation. Use exact state and real limited actuation to distinguish a property absent from a property inaccessible at the interface.
+[Frozen prospective protocol](frontier/231-protocol.md). Hold the independent contact input physical and compare specialized known queries against a passive state that must support several independent future paid demands. Quantify causal preservation, minimum retained states, and what the terminal selection already supplies.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/022.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/023.md).

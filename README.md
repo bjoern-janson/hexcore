@@ -24,6 +24,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded recurrent physical service](research/autonomous/integration/retired-bounded-recurrence/). A fixed two-band valve serves repeated actual requests from a finite material state, without precise startup dosing, after the writer has been retired.
 
+- [A separately designed recurrent contact pipeline](research/autonomous/integration/ordered-contact-pipeline/). Physical route position decouples old discharge from new input, with paid or wasted completions kept in receiver order. This does not rescue the held-out pressure predicate.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

@@ -46,3 +46,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Recurrent paid action is not the same as bounded adaptive operation
 
 [Studies 211–220](consolidations/022.md) separate active shared geometry from functional combination, and actual first receipt from repeatability. Calibrated pressure and escrow feedback can serve an indefinite sequence under a fixed resource promise without accumulating unbounded material. The result still assumes a late-mounted receiver, a retired writer, and external request and replacement boundaries. Paired unbounded-growth witnesses and failed live integrations show where internal control was merely relocated.
+
+## Paired receipt and causal overlap across an independent substrate
+
+[Studies 221–230](consolidations/023.md) defeat a semantic generalization of the tuned pressure pair. In an independent token/contact reference, explicitly ordered admission and a terminal demand can carry completion without a global observer, and physical route position can carry an old decision while a new state resets. Correct receipt totals with the wrong identity are still failures, so quietly sent-to-waste terminal outcomes must advance the same physical receiver order.
