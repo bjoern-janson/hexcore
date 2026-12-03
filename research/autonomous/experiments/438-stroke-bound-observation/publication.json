@@ -1,0 +1,11 @@
+{
+  "ident": 438,
+  "slug": "stroke-bound-observation",
+  "verdict": "A real precommit contact can fuse observation and its own act without an extra tick, but limited scope, abort and timing remain real costs.",
+  "bundle_sha256": "9f172016db1127ba113b53c43da84a129636711b9dcbd33349094e5c5d734885",
+  "bytes": 18138,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

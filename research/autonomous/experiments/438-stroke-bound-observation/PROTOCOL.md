@@ -1,0 +1,3 @@
+# Can a real stroke learn enough without paying for a separate probe?
+
+Freeze before code. 437 showed that an otherwise unusable live aperture can carry useful information and that spending a whole tick probing misses some deadlines. Test a stroke physically sharing the occupied B interface: when authentic reverse motion is actually possible, its precommit contact can report current B aperture state. The same stroke may either complete reversal or honor physical abort; it cannot choose another independent move in that tick. Compare contact-only, matched separate one-tick probe, B passive observation upper, and an aliased probe face that is physically unrelated to B. Distinguish removal of an extra action slot from relocating observation into the actuator's path.

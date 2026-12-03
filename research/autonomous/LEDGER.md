@@ -441,6 +441,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 435 · contact-exchange-rollback | [Frozen assay and full archive](experiments/435-contact-exchange-rollback/) | Actual coupled undo permits one contingent first decision across some indistinguishable futures, without expanding the individually feasible world set. | 435 |
 | 436 · nonanticipating-rollback | [Frozen assay and full archive](experiments/436-nonanticipating-rollback/) | Common-first feasibility overstates real contingent policy reach when later observations alias; actual coupled rollback preserves a larger causal policy set. | 436 |
 | 437 · inactive-contact-observation | [Frozen assay and full archive](experiments/437-inactive-contact-observation/) | A single authentic but inactive aperture can suffice per world pair, while a paid separate probe sometimes arrives after action is due and neither is universal relevance prediction. | 437 |
+| 438 · stroke-bound-observation | [Frozen assay and full archive](experiments/438-stroke-bound-observation/) | A real precommit contact can fuse observation and its own act without an extra tick, but limited scope, abort and timing remain real costs. | 438 |
 
 ## Consolidation rule
 
