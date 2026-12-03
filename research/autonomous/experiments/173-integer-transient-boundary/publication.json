@@ -1,0 +1,11 @@
+{
+  "ident": 173,
+  "slug": "integer-transient-boundary",
+  "verdict": "A single recharge/decay state replaces a report boundary only under a real inter-pulse gap promise; longer silence can trigger a false report and erase distinctions.",
+  "bundle_sha256": "de93313782e0a3c3c2f45bf779622c15229bb2e3a05f71ac6e9c787905ed5f8e",
+  "bytes": 22049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

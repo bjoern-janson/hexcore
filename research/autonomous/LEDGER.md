@@ -176,6 +176,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 170 · integer-self-reporting | [Frozen assay and full archive](experiments/170-integer-self-reporting/) | One permanently enabled passive readout bond distinguishes some equal-dose histories by recurring real exchange without a query or restoration. | 170 |
 | 171 · integer-recruited-readout | [Frozen assay and full archive](experiments/171-integer-recruited-readout/) | A uniform harmless-swap guard preserves some historical state distinctions but loses every always-on observable same-dose report in the frozen families. | 171 |
 | 172 · integer-local-rule-envelope | [Frozen assay and full archive](experiments/172-integer-local-rule-envelope/) | All 32,768 stationary reflection-symmetric shape-only gates fail a scoped reporting distinction that succeeds with a supplied hold boundary. | 172 |
+| 173 · integer-transient-boundary | [Frozen assay and full archive](experiments/173-integer-transient-boundary/) | A single recharge/decay state replaces a report boundary only under a real inter-pulse gap promise; longer silence can trigger a false report and erase distinctions. | 173 |
 
 ## Consolidation rule
 
