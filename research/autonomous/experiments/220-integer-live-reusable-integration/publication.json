@@ -1,0 +1,11 @@
+{
+  "ident": 220,
+  "slug": "integer-live-reusable-integration",
+  "verdict": "Bounded repeated service transfers across six retired-writer reload routes, but none of the same 44 laws composes with the persistent writer.",
+  "bundle_sha256": "d909888f64a8e4835541d3054669ab52eab78eb2e0d64bfe3fbd71f5856e9d0a",
+  "bytes": 137737,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
