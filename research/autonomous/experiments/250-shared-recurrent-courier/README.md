@@ -1,0 +1,11 @@
+# Finite local jobs can still starve under recurring competition
+
+The prepared pressure module really can keep requesting a pooled completion courier: under a valid four-unit supplier schedule its material state recurs every two jobs in each hidden reload. Those jobs make real paid receipt and return four units and then two units using actual completion-triggered paths. This supplies a concrete indefinitely repeating contender. No hypothetical receiver is needed for the starvation counterexample.
+
+With free neutral-token selection, that contender can repeatedly take the only courier before a second already eligible module receives it. The waiting selection is enabled **infinitely often** when the pool is free but is not enabled **continuously**, because it disappears during every other visit. Thus merely weakly fair asynchronous execution does not fix the race. A cyclic physically remembered branch position removes this lasso and allows at most one intervening other visit after a branch is continuously ready. This is a count of visits, not elapsed time. Each visit must itself eventually make and release real local progress.
+
+The checked composed material closure is the exact prior prepared union (99 reachable request-boundary configurations, retained mass at most 27), including arbitrary finite packet amount and finite delay of feedback. Routing identity ensures that lending the courier to another site only postpones one's own legitimate return acts; it never creates premature authorization there. Local-empty ownership holds finish for finite per-job offered work; a progress-or-empty release can grant shorter visits, at the cost of more reacquisition and preserving local completion evidence. The proof uses independent local pressure dynamics and finite fair local actions, not a fully coupled shared-pressure medium. `bash run.sh`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `63449a8d76760e874466f1afd062fc38f36effea7248e4bc9e11f2e3d61a418a`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

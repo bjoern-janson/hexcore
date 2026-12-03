@@ -1,0 +1,11 @@
+{
+  "ident": 250,
+  "slug": "shared-recurrent-courier",
+  "verdict": "A recurrent physical workload can starve a shared courier under weak fairness; preserving cyclic route position bounds intervening visits.",
+  "bundle_sha256": "63449a8d76760e874466f1afd062fc38f36effea7248e4bc9e11f2e3d61a418a",
+  "bytes": 61643,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
