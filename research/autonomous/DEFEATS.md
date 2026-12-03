@@ -101,3 +101,5 @@ Verified entries will be appended with their backfilled evidence.
 - **461–470.** Latest contact as occupied identity, optimistic vacancy, nominal bypass, one-berth theorem as online guarantee, true-but-costly measurement, role-only phase scope, nominal transforms and universal continuous contact all fail their stated controls. [Consolidation 047](consolidations/047.md).
 
 - **471–480.** Nominal rollback, reversal of consumed stock, early re-forming under old obligations, shared peak as independent drive, stale overload evidence, unconditional venting, presumed counterload and net-only eligibility fail their controls. [Consolidation 048](consolidations/048.md).
+
+- **481–490.** Spliced component minima, transfer of unchanged-law compression across real scope change, free adjustable range, stale moving signal, pre-wear proof, nominal abort, unsafe informative exposure, and proposed slow routes without actual time fail their controls. [Consolidation 049](consolidations/049.md).

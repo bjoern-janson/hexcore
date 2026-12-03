@@ -117,3 +117,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 047](consolidations/047.md) separates one-berth schedule capacity, late choice insulation and actual transformable preparation. A passed one-tick schedule theorem does not prove a causal controller.
 
 [Consolidation 048](consolidations/048.md) separates physically recovered work, genuine concurrent inputs and reliable productive interlocks. Folded operations still require real output support.
+
+[Consolidation 049](consolidations/049.md): lossless old evidence summaries need not preserve future retesting; authentic useful motion can replace a separate check only with real current scope.

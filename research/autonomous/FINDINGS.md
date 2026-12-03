@@ -113,3 +113,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **461–470.** One genuine pocket can be sufficient for every individually known dwell-one schedule and still fail the common contingent policy. Early affordable sensing, genuine fungibility and live transformation compensate in different cases; genuine old-work-coupled preloading removes a specific setup act. [Consolidation 047](consolidations/047.md).
 
 - **471–480.** Genuine rollback and actual return preserve already invested work only through authentic custody and sufficient time. Coupled loads can remove specific separate steps, while plain parallelism pays peak drive and net stress cannot certify efficacy. Ordinary signed scopes and exact timing remain stronger overall. [Consolidation 048](consolidations/048.md).
+
+- **481–490.** Genuine joint evidence compresses safely under verified invariant scope but can discard useful physical retest handles. Actual weighted change, wear and live safe-prefix boundaries decide whether an informative work stroke can also support timely action. [Consolidation 049](consolidations/049.md).

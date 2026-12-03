@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–480 are published. Start after the newest completed ledger entry; study 481 is the first planned step after this checkpoint.
-2. The first 480 studies are consolidated. Consolidate at 490 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–490 are published. Start after the newest completed ledger entry; study 491 is the first planned step after this checkpoint.
+2. The first 490 studies are consolidated. Consolidate at 500 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -28,7 +28,7 @@ Read the last chronological ledger row before resuming; later experiments may al
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/048.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/049.md).
 
 ## Current: 381, walkability must be produced
 
@@ -73,3 +73,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 481, formative productive envelope
 
 [Consolidation 048](consolidations/048.md) distinguishes actual recovered material, simultaneous peak and productive scope. [Integration 035](integration/productive-coupling/) composes live and carried relief only under authentic physical minima. [481 prospective protocol](frontier/481-protocol.md) asks what part of that positive operating envelope can be earned by genuine load history.
+
+## Current: 491, physically invalidate the witness when work changes
+
+[Consolidation 049](consolidations/049.md) separates historical compression, actual retest access and changing physical capacity. [Integration 036](integration/productive-calibration/) retains useful revalidation without assuming the initial body survives unchanged. [491 prospective protocol](frontier/491-protocol.md) asks whether physical validity can expire with a true change rather than with a separately timed observer.

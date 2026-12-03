@@ -1,0 +1,3 @@
+# 491 prospective question: can a useful test leave a mechanically self-invalidating certificate when it changes the body?
+
+Study 490 regained a real after-work readout; try replacing a distinct readout with a physical witness whose validity is consumed by the same wear/cut that destroys the useful margin. Compare common statutory certificate expiry, real local abrasion/release, separate paid retest, and matched conventional feed-through gating. Include actual changes that defeat nominal age, plus useful valid past work on a mechanically separate face. Search only for a novel physical invariance, not for software copying of a stale readout.
