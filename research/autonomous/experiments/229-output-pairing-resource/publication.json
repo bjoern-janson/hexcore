@@ -1,0 +1,11 @@
+{
+  "ident": 229,
+  "slug": "output-pairing-resource",
+  "verdict": "Perfect paid totals do not guarantee recipient alignment; ordered real completion or supplied sending identity separates reuse from aggregation.",
+  "bundle_sha256": "9859c19545703079a2c5b65de65d93771bf429c037baa0dbcadbb2e9bbd5b4e8",
+  "bytes": 15630,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

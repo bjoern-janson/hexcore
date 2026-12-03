@@ -232,6 +232,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 226 · inband-completion | [Frozen assay and full archive](experiments/226-inband-completion/) | One physically backpressured token cell carries terminal demand in-band and removes a separate completion observation; same-cost unordered concurrency fails. | 226 |
 | 227 · contact-repeat-reset | [Frozen assay and full archive](experiments/227-contact-repeat-reset/) | Reset on every routed terminal supports unrestricted concatenation in the contact model; reward-only reset and unsnapshotted split completion fail. | 227 |
 | 228 · reset-avoidable-wait | [Frozen assay and full archive](experiments/228-reset-avoidable-wait/) | Routing the paid unit before reset allows later writing to proceed before discharge; spatial position pays the same information cost as a captured bit. | 228 |
+| 229 · output-pairing-resource | [Frozen assay and full archive](experiments/229-output-pairing-resource/) | Perfect paid totals do not guarantee recipient alignment; ordered real completion or supplied sending identity separates reuse from aggregation. | 229 |
 
 ## Consolidation rule
 
