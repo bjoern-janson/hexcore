@@ -1,0 +1,11 @@
+{
+  "ident": 344,
+  "slug": "persistent-hole-port",
+  "verdict": "A truly persistent physical contact choice converts ordinary fairness into eventual one-hole progress; finite latency and removed ports still defeat some allocations.",
+  "bundle_sha256": "48c67b2737995fc9a77c456e32c6b7f7d12f7539f5464d2c7e4fea3b86ee5961",
+  "bytes": 822300,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
