@@ -1,0 +1,11 @@
+{
+  "ident": 85,
+  "slug": "bridge-learner",
+  "verdict": "Auxiliary live witnesses distinguish identical current marginals; a single absolute write without the right witness remains insufficient.",
+  "bundle_sha256": "cb31fbc060d6139fdcc39bc2ef2a6adbd1c087b38af71a1b30f91a7b3f9b6b2c",
+  "bytes": 11652,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
