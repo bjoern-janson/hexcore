@@ -1,0 +1,7 @@
+# Integration 017 · recurrent option preservation through a physically common fixture
+
+[Study 300](../../experiments/300-recurring-common-affordance/) composes one shared environmental affordance from 299 with genuinely conserved return and remount after actual use. L and R are not known until each next request, but the same mounted fixture is compatible with both. For minimum quiet gap G and late work capacity F, the frozen state graph supports every admissible sequence if and only if G+F covers all d return steps, a real remount steps, and one real label-specific act. The fixture's benefit is physically held before the choice, not a forecast of the label. Actual use consumes its ready state; the current request cannot also borrow the future mounted fixture.
+
+Previous-label shape and uncommitted shape requiring physical conversion need a second post-reveal slot in the worst case, even with arbitrarily generous prior setup, because the required action is not constructively available yet. Truly catalytic survival is a separate upper that changes the physics. An incompatible third task defeats the reusable fixture; restoring feasibility requires actual additional compatible work and matter. Early false readiness, potentially stale label and a blocked converter are kept as distinct witnesses.
+
+This is positive only for a supplied material compatibility and repeated physical lifecycle, not an emergence result or a predictor of the next task. [Consolidation 030](../../consolidations/030.md).

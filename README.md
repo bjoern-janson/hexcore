@@ -60,6 +60,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Durable partial work and shared material return](research/autonomous/consolidations/029.md) let short safe attempts accumulate and two independently remounted routes use one carrier. The correct physical release, conserved stock and cyclic acquisition still matter.
 
+[Common preparation and future options](research/autonomous/integration/recurring-common-affordance/) separate forecasting from keeping more than one eventual act affordable. Shared compatibility must really exist, and a consumed fixture must physically return and remount.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

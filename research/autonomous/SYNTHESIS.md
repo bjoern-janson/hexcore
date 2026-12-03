@@ -74,3 +74,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Durable work without predicting a future opening
 
 [Studies 281–290](consolidations/029.md) move selected requirements from diagnosis into causal guarantees: a protected local clearance sets the action boundary; actual deposited work can survive safe abort; independently remounted chemical-free material roles really reuse the same packets. Sharing a real carrier closes recurring service only with identity and local ordering accounted. None of these proofs substitutes a favorable aggregate for effective pathwise work.
+
+## The value of preparation is an affordance, not necessarily a forecast
+
+[Studies 291–300](consolidations/030.md) contrast passive use reinforcement, causal sensing, real future commitments and durable common work. The bounded recurring fixture covers either hidden label by preparing what they physically share and proving its lifecycle. Incomparable late option frontiers are not a prediction of which label happens next. Behavioral novelty that lacks shared compatible physics remains unresolved.
