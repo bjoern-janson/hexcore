@@ -1,0 +1,11 @@
+{
+  "ident": 188,
+  "slug": "integer-remove-writer",
+  "verdict": "The writer bit can be retired after settling, but a fixed pressure boundary preserves the record and usable route; ordinary reopening erases it.",
+  "bundle_sha256": "c31040674e87133cc96340fbb2bdab62476190f405357bcfa38555e092864b24",
+  "bytes": 18250,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
