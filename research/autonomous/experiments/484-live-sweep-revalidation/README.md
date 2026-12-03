@@ -1,0 +1,7 @@
+# 484. Real movement can calibrate itself if the moving contact actually tests the work
+
+An adjustable specimen can furnish a genuine new retest while taking a physical adjustment step instead of stopping for a separate stationary action. Under unchanged monotone force support, a real current pass then certifies the stronger suffix. Merely moving through a level is not that evidence. A measured answer from the previous level, assigned to the current one, yields a concrete false threshold on a downward stroke.
+
+Across 72 exact nonanticipating instrument configurations, summed valid coverage is 2,286 for separate paid tests, 2,740 if every actual traversed level has live revalidation, and 2,576 with only alternate levels open. A simple fixed sweep is much weaker: versus the ordinary move-and-test sweep, live full contact raises aggregate valid coverage from 3,380 to 3,420 across the 1,296 matched directional runs; intermittently closed contact lowers it to 2,800. There are 204 false certificates in the full-scope stale-read foil and 110 when alternate faces are active. Genuine correctly scoped live and stationary tests produce none.
+
+The movement can replace the extra test slot only where the actual work-sensitive sensor travels with it and responds to the current material. Inaccessible scope, ordinary paid retest choice and false apparent calibration remain separate costs. The strong exact controlled policy is a comparator, not a local controller learned by the material.

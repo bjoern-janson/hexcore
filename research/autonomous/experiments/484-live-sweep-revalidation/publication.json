@@ -1,0 +1,11 @@
+{
+  "ident": 484,
+  "slug": "live-sweep-revalidation",
+  "verdict": "An actual productive measurement carried through movement can remove a test slot; patchy contact and stale scope defeat the simple rule.",
+  "bundle_sha256": "20db1a253fd06dea9857ee8d1c15d8fcd810f8b1cd65b099de07e9d67d2edb36",
+  "bytes": 32505,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
