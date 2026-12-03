@@ -1,0 +1,11 @@
+{
+  "ident": 198,
+  "slug": "integer-escrow-one-bit",
+  "verdict": "A fixed local occupancy threshold matches exact buffer/sink feedback in every feasible tested case; sink-only feedback provides no gain over blind control.",
+  "bundle_sha256": "99c25cd03c3ea5f9ab01fbcf4faeb040b21bb9ab41e89090c31ba03e22a1fa9c",
+  "bytes": 23587,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
