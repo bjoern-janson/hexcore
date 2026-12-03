@@ -1,0 +1,11 @@
+{
+  "ident": 150,
+  "slug": "flow-late-decision",
+  "verdict": "A common prefix makes transient evidence actionable, but sharing the final observation and valve tick defeats full correction.",
+  "bundle_sha256": "65d2b2cc6680eca9200d480079ec599b9acc10b87b5e506ba530282afffe78d0",
+  "bytes": 7960,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
