@@ -1,0 +1,11 @@
+{
+  "ident": 238,
+  "slug": "local-fuel-return",
+  "verdict": "A physical quiet-or-receipt return path completes all tested service with only two units of local storage and returns parked surplus.",
+  "bundle_sha256": "8a008fecfe89c7f26224cfbcd1e7e115da18dc718446348e07790801dbf81051",
+  "bytes": 33722,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
