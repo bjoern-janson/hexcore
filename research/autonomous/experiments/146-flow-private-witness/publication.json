@@ -1,0 +1,11 @@
+{
+  "ident": 146,
+  "slug": "flow-private-witness",
+  "verdict": "Aggregate dynamics alias valve identity, while co-located sensing transfers only decisions supported by the fixed task family.",
+  "bundle_sha256": "5c3ce3b974aa8f0a8064d7f919e5900826c5f90e24e6ec11579e1de663905e11",
+  "bytes": 6906,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
