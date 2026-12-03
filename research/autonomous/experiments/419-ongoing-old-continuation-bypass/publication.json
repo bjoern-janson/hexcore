@@ -1,0 +1,11 @@
+{
+  "ident": 419,
+  "slug": "ongoing-old-continuation-bypass",
+  "verdict": "A physically reachable continuation can preserve old work while new service starts before a final return; missing or shared routes and earlier residue restore the need for actual clearance.",
+  "bundle_sha256": "7209d3ec8632b5b73fdebd3a3288ca34f70d9f8a0f27c023fa705de0a3e90c0a",
+  "bytes": 10335,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
