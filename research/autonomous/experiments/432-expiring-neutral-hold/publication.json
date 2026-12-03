@@ -1,0 +1,11 @@
+{
+  "ident": 432,
+  "slug": "expiring-neutral-hold",
+  "verdict": "A return path enlarges the informed feasible set when neutral storage expires; early physical return can overflow a real limited ingress and lose to a slower one.",
+  "bundle_sha256": "f15a1723ae372b7a65e1dd4356b334beb2d3cdbc4be96ad7238aadd370e914d1",
+  "bytes": 53552,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

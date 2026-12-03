@@ -1,0 +1,3 @@
+# Is real return valuable even when the future is known?
+
+Freeze before implementation. In 431 an informed schedule could always withhold endangered stock in a neutral pocket. Now make that pocket genuinely shrink while the clock continues. Test whether temporary external physical carriage plus return enlarges the feasible set even for a fully informed policy. Compare with an unchanged neutral pocket, non-returning displacement, fake receipt, and hard ingress capacity versus same-tick physical handoff. Match initial conserved material, terminal interfaces and deadlines. Do not call finite storage removal free.
