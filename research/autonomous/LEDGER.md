@@ -90,6 +90,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 084 · bridge-simulator | [Frozen assay and full archive](experiments/084-bridge-simulator/) | Finite read-only simulator transfer tests distinguish observed marginals from effective diagnostic interfaces. | 84 |
 | 085 · bridge-learner | [Frozen assay and full archive](experiments/085-bridge-learner/) | Auxiliary live witnesses distinguish identical current marginals; a single absolute write without the right witness remains insufficient. | 85 |
 | 086 · bridge-split | [Frozen assay and full archive](experiments/086-bridge-split/) | Aliasing can carry the needed bit through a physical branch instead of a separate explicit message. | 86 |
+| 087 · bridge-generators | [Frozen assay and full archive](experiments/087-bridge-generators/) | On all declared balanced three-bit law pairs, adaptation did not improve the frozen probe result under the same interface. | 87 |
 
 ## Consolidation rule
 

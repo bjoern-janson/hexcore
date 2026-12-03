@@ -1,0 +1,11 @@
+{
+  "ident": 87,
+  "slug": "bridge-generators",
+  "verdict": "On all declared balanced three-bit law pairs, adaptation did not improve the frozen probe result under the same interface.",
+  "bundle_sha256": "9c11dba23332ad97dc5b78a1cf2bc969ac9a0f1ce7c8c6758cf0a4cb6ba5168f",
+  "bytes": 38079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
