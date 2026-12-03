@@ -242,6 +242,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 236 · shared-reload-passive-valve | [Frozen assay and full archive](experiments/236-shared-reload-passive-valve/) | A fixed inlet pressure window serves two hidden reloads with six-unit headroom and no probe or pulse clock; no locked transfer. | 236 |
 | 237 · backpressured-physical-fuel | [Frozen assay and full archive](experiments/237-backpressured-physical-fuel/) | Retaining divisible backlog cuts reservoir capacity six to two for service, but transport remains pending; capacity six safely handles arbitrary lossy bursts. | 237 |
 | 238 · local-fuel-return | [Frozen assay and full archive](experiments/238-local-fuel-return/) | A physical quiet-or-receipt return path completes all tested service with only two units of local storage and returns parked surplus. | 238 |
+| 239 · local-return-certificate | [Frozen assay and full archive](experiments/239-local-return-certificate/) | Exact local-state collision defeats receiver-blind stateless fuel return even beyond the 428 tested threshold programs. | 239 |
 
 ## Consolidation rule
 
