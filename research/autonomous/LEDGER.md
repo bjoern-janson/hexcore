@@ -332,6 +332,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 326 · capacity-trapped-relaxation | [Frozen assay and full archive](experiments/326-capacity-trapped-relaxation/) | An anchored saturated maximum blocks passive strict departure, but real mark consumption after each crossing can exceed static gradient headroom. | 326 |
 | 327 · consumable-branch-options | [Frozen assay and full archive](experiments/327-consumable-branch-options/) | A first-choice gradient can exhaust shared substance; exact contingent viability depends on affordable role-scoped replenishment after real returns. | 327 |
 | 328 · recaptured-gate-stock | [Frozen assay and full archive](experiments/328-recaptured-gate-stock/) | True return can recycle actual spent gate stock; no extra reserve is needed when carrier, placement windows, and return scope all suffice. | 328 |
+| 329 · port-local-charge-escrow | [Frozen assay and full archive](experiments/329-port-local-charge-escrow/) | Port-local conserved charge removes carrier slots only when actual return contact is authentically scoped; a physical alias restores unsafe reuse. | 329 |
 
 ## Consolidation rule
 

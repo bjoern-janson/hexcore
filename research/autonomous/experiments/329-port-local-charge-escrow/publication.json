@@ -1,0 +1,11 @@
+{
+  "ident": 329,
+  "slug": "port-local-charge-escrow",
+  "verdict": "Port-local conserved charge removes carrier slots only when actual return contact is authentically scoped; a physical alias restores unsafe reuse.",
+  "bundle_sha256": "768e570f6a22415e6be6d7dd2b2f1238666bb0698d53e0ccf445ec890c21263a",
+  "bytes": 83584,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
