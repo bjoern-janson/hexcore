@@ -1,0 +1,11 @@
+{
+  "ident": 37,
+  "slug": "feedback-reset",
+  "verdict": "Exact policy enumeration distinguishes supplied sensing and affordable contingent reset.",
+  "bundle_sha256": "48d978f2eb21ac891ae6249c2bbc0b354c6f359478c05025bdada5840f9dbc4a",
+  "bytes": 18359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_recipe.py \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" && python check_recipe.py"
+}

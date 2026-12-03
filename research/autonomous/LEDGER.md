@@ -40,6 +40,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 034 · shared-reference | [Frozen assay and full archive](experiments/034-shared-reference/) | Known blank reference rescues shared polarity only when it observes the same failure mode. | 34 |
 | 035 · made-reference | [Frozen assay and full archive](experiments/035-made-reference/) | Prepared blank ports are only witnesses if their own errors are independent enough. | 35 |
 | 036 · action-calibration | [Frozen assay and full archive](experiments/036-action-calibration/) | Action/observation equivalence distinguishes geometric identifiability from mere state reachability. | 36 |
+| 037 · feedback-reset | [Frozen assay and full archive](experiments/037-feedback-reset/) | Exact policy enumeration distinguishes supplied sensing and affordable contingent reset. | 37 |
 
 ## Consolidation rule
 
