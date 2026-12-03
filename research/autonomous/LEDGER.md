@@ -162,6 +162,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 156 · exclusion-staggered-ingress | [Frozen assay and full archive](experiments/156-exclusion-staggered-ingress/) | A sound uniform reset can enable a future unsafe hop after two ordinary moves; clipping preserves the whole proof chain at the same reach. | 156 |
 | 157 · exclusion-reconvergent-routes | [Frozen assay and full archive](experiments/157-exclusion-reconvergent-routes/) | Joined routes have both stale-proof failures and real rear interference; restoring every certificate does not guarantee safe motion. | 157 |
 | 158 · exclusion-merge-recoverability | [Frozen assay and full archive](experiments/158-exclusion-merge-recoverability/) | Perfect sensing cannot recover many roomy merge states; simultaneous motion and temporary reversal restore distinct subsets. | 158 |
+| 159 · exclusion-merge-prevention | [Frozen assay and full archive](experiments/159-exclusion-merge-prevention/) | A local approach reservation matched the exact liveness supervisor in scope; pure current-safe admission and overly wide reservations failed. | 159 |
 
 ## Consolidation rule
 

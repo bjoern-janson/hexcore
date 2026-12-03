@@ -1,0 +1,11 @@
+{
+  "ident": 159,
+  "slug": "exclusion-merge-prevention",
+  "verdict": "A local approach reservation matched the exact liveness supervisor in scope; pure current-safe admission and overly wide reservations failed.",
+  "bundle_sha256": "2242ec785043de785d9362138abff8162a3da246ea7b22d7440c6cd760a128a6",
+  "bytes": 14816,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
