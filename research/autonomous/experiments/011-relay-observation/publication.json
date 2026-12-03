@@ -1,0 +1,11 @@
+{
+  "ident": 11,
+  "slug": "relay-observation",
+  "verdict": "A single observed rival does nearly all the work of full simultaneous row observation in the exact noisy model.",
+  "bundle_sha256": "661ec1d8a41d2d3a731dc0d09ffa9dc068809cbe5952f4cb910f51e601858522",
+  "bytes": 4320,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c FREEZE.sha256 SOURCE.sha256 && (if test -f test_model.py; then python -m unittest -q test_model; fi) && tmp=$(mktemp -d) && python run.py \"$tmp/RAW.json\" && cmp RAW.json \"$tmp/RAW.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c FREEZE.sha256 SOURCE.sha256 && (if test -f test_model.py; then python -m unittest -q test_model; fi) && tmp=$(mktemp -d) && python run.py \"$tmp/RAW.json\" && cmp RAW.json \"$tmp/RAW.json\""
+}
