@@ -1,0 +1,11 @@
+{
+  "ident": 160,
+  "slug": "exclusion-merge-composition",
+  "verdict": "Quarantining the precise physical support makes stale certificates harmless, eliminating global safety checks and backward clearing in the composed finite arm.",
+  "bundle_sha256": "6f811562269cda1ef6085b9f62ce7662fb4492c4ffef632b1942d74da1ad1bf0",
+  "bytes": 14527,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
