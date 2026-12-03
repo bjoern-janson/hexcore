@@ -1,0 +1,11 @@
+{
+  "ident": 261,
+  "slug": "tag-reset-interface",
+  "verdict": "A spent store can clear a material routing tag safely, but the clean boundary moves repeat-use storage offstage; local returns defeat matched pairs.",
+  "bundle_sha256": "facca9c7aeed49ef0382ca408b28bd6b049f9243cdc943ac903f76554a32229b",
+  "bytes": 38588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

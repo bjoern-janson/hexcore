@@ -264,6 +264,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 258 · local-routing-debit | [Frozen assay and full archive](experiments/258-local-routing-debit/) | Existing mouth needs one retained occupancy bit; remote wiring substitutes for storage but is not native physical gating. | 258 |
 | 259 · shared-route-transfer | [Frozen assay and full archive](experiments/259-shared-route-transfer/) | A shared remote gate transfers over eight worlds; a local latch pays one extra slot, and all nearby additions fail even with a state oracle. | 259 |
 | 260 · physical-occupancy-tag | [Frozen assay and full archive](experiments/260-physical-occupancy-tag/) | Relocating one buffer unit creates material branch memory and changes reachability; returning that unit on use fails at union scope. | 260 |
+| 261 · tag-reset-interface | [Frozen assay and full archive](experiments/261-tag-reset-interface/) | A spent store can clear a material routing tag safely, but the clean boundary moves repeat-use storage offstage; local returns defeat matched pairs. | 261 |
 
 ## Consolidation rule
 
