@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–340 are published and verified. Start after the newest completed ledger entry; study 341 is the first planned step after this checkpoint.
-2. The first 340 studies are consolidated. Consolidate at 350 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–350 are published and verified. Start after the newest completed ledger entry; study 351 is the first planned step after this checkpoint.
+2. The first 350 studies are consolidated. Consolidate at 360 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -18,14 +18,14 @@ A separate [timing-to-operator integration](integration/timing-to-operator/) has
 
 ## Recent result
 
-[Study 340](experiments/340-conserved-envelope-integration/) combines actual local adaptation with physically witnessed support of unseen interpolating demands and a true operating lifetime. The same-stock uniform apparatus still preserves more robust certified roles; that result defeats the universal adaptive advantage. [Consolidation 034](consolidations/034.md) explains what moved into the supplied physical law, timing, stock, and hold.
+[Study 350](experiments/350-carried-floor-integration/) composes authentic local bootstrap, paid empty-contact correction, and safe surplus response. It removes some stationary state but loses finite-time floor formation and true service to ordinary neutral diffusion. [Consolidation 035](consolidations/035.md) separates eventual graph support from affordable real work.
 
-## Study 341: preserve a floor, move only actual surplus
+## Study 351: can genuine negative contact arise without a supplied global clock?
 
-[Prospective protocol](frontier/341-protocol.md). Independently verify how much guaranteed physical provision is left after nondestructive real local action. Do not smuggle in future demand, stock, or a global path planner while measuring local adaptation.
+[Prospective protocol](frontier/351-protocol.md). Turn off external arbitrary contact scheduling; characterize actual material-initiated opportunity, held sensing, true negative response, and no free silent observation.
 
 Read the last chronological ledger row before resuming; later experiments may already supersede this entry. [Cross-study synthesis](SYNTHESIS.md).
 
 ## Consolidation rule
 
-Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/034.md).
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines, triggered defeats, and cross-substrate principles only when evidence is independent. Track topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try sharply scoped composition tests; freeze the null and a stop rule before integration. See the [latest consolidation](consolidations/035.md).

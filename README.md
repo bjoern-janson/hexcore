@@ -70,6 +70,8 @@ A [conserved service spare](research/autonomous/integration/collision-reserve/) 
 
 [Conserved adaptive flow and a held future-role envelope](research/autonomous/integration/conserved-flow-envelope/) compose under a verified electrical family and unchanged physical scope. Same-stock uniform remains the stronger coverage baseline; local adaptation and a truthful old certificate alone do not secure a physically altered future.
 
+[Carried contact orientation and neutral floor assembly](research/autonomous/integration/carried-contact-floor/) show how genuine negative contact can replace stationary routing state in one finite model. It is an architectural simplification, not a finite-speed win: ordinary neutral diffusion remains stronger in the tested integration.
+
 ## Relationship to earlier work
 
 [Computational Leverage](https://github.com/bjoern-janson/computational-leverage), [Representation Elasticity](https://github.com/bjoern-janson/representation-elasticity), [Constitutional Correction Capacity](https://github.com/bjoern-janson/constitutional-correction-capacity), [Interface Theory](https://github.com/bjoern-janson/interface-theory), [The Correctable Lineage](https://github.com/bjoern-janson/the-correctable-lineage). Practical architectural inspiration also came from bjarkiCC and bjarkiLearn.

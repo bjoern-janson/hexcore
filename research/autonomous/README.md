@@ -87,3 +87,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 033](consolidations/033.md) and [neutral prework with scoped recycling](integration/neutral-prework-scoped-recycling/) distinguish environmental memory formation, physically compatible preparation, and truly renewable access.
 
 [Consolidation 034](consolidations/034.md) and [conserved flow with a held envelope](integration/conserved-flow-envelope/) test what a genuine finite family lets you infer before observing its eventual role.
+
+[Consolidation 035](consolidations/035.md) and [carried contacts with a conserved floor](integration/carried-contact-floor/) test whether less stationary routing state really buys timely local provision.

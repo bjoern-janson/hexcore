@@ -94,3 +94,7 @@ Try to form a usable relation or control affordance from interaction without giv
 ## Conditional envelope knowledge is not future relevance
 
 [Studies 331–340](consolidations/034.md) distinguish certifying transfer inside a verified physical law from expecting a new future need or carrying an old guarantee across a real structural change. In the [conserved-flow integration](integration/conserved-flow-envelope/), real local adaptation and physically held validation compose, but an equal-stock uniform placement certifies more possible-role histories. Preserving options under absence of distributional evidence is therefore not the same objective as moving current/stock toward past demand.
+
+## Building an option can require a real act with zero immediate progress
+
+[Studies 341–350](consolidations/035.md) separate a physical repair route from eventual or affordable actual service. Neutral motion, persistent targeting and genuine negative-contact evidence make some previously dormant scope usable without an explicit objective. Rotational topology and true local entropy can replace per-site memory, but do not remove time or hardware assumptions. The [bounded composition](integration/carried-contact-floor/) preserves that reduced-memory mode while exposing simpler neutral diffusion as the stronger finite control.
