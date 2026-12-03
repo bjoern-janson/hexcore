@@ -1,0 +1,11 @@
+{
+  "ident": 161,
+  "slug": "exclusion-anonymous-fork",
+  "verdict": "Anonymous service needs no persistent lineage; fixed branch deficits reveal single-carrier provenance but alias shared order with several carriers.",
+  "bundle_sha256": "c881f411828d7dbaf1419de69973e226d1a05d379d1f59a9e1682ee484f128a6",
+  "bytes": 14542,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

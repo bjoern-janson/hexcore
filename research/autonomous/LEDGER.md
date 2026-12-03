@@ -164,6 +164,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 158 · exclusion-merge-recoverability | [Frozen assay and full archive](experiments/158-exclusion-merge-recoverability/) | Perfect sensing cannot recover many roomy merge states; simultaneous motion and temporary reversal restore distinct subsets. | 158 |
 | 159 · exclusion-merge-prevention | [Frozen assay and full archive](experiments/159-exclusion-merge-prevention/) | A local approach reservation matched the exact liveness supervisor in scope; pure current-safe admission and overly wide reservations failed. | 159 |
 | 160 · exclusion-merge-composition | [Frozen assay and full archive](experiments/160-exclusion-merge-composition/) | Quarantining the precise physical support makes stale certificates harmless, eliminating global safety checks and backward clearing in the composed finite arm. | 160 |
+| 161 · exclusion-anonymous-fork | [Frozen assay and full archive](experiments/161-exclusion-anonymous-fork/) | Anonymous service needs no persistent lineage; fixed branch deficits reveal single-carrier provenance but alias shared order with several carriers. | 161 |
 
 ## Consolidation rule
 
