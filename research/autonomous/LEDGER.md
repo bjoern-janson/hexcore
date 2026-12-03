@@ -536,6 +536,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 530 · native-parity-contingent-integration | [Frozen assay and full archive](experiments/530-native-parity-contingent-integration/) | Native physical parity composes with either authentic later operand but not a reusable socket; correct busy-recipient reuse can destroy recoverable old obligations. | 530 |
 | 531 · native-two-probe-cut | [Frozen assay and full archive](experiments/531-native-two-probe-cut/) | No reusable parity opportunity retains even one fixed post-reset original probe at first capture; no clairvoyant later reset preserves both alternatives without source copies. | 531 |
 | 532 · native-before-rearm-options | [Frozen assay and full archive](experiments/532-native-before-rearm-options/) | The full physical post-use state retains all distinctions, but no earlier stable phase makes either of two prescribed one-rail probes enough; timing alone cannot repair access. | 532 |
+| 533 · native-contingent-access | [Frozen assay and full archive](experiments/533-native-contingent-access/) | One parity-guided real contact per reachable region replaces original copies in the finite census, with physically priced routing and, on the seven-site witness, a five-edge hold. | 533 |
 
 ## Consolidation rule
 

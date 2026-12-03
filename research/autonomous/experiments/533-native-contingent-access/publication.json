@@ -1,0 +1,11 @@
+{
+  "ident": 533,
+  "slug": "native-contingent-access",
+  "verdict": "One parity-guided real contact per reachable region replaces original copies in the finite census, with physically priced routing and, on the seven-site witness, a five-edge hold.",
+  "bundle_sha256": "1bb08c2e2dd81a01d42789887d776d6b88315e3b6768c536f9f4e118a2f602aa",
+  "bytes": 23404,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,2 @@
+# 533. One contingent contact unlocks a physically present distinction
+A parity-dependent probe can recover both old inputs from either independently accessible region without copied source operands. All 7,728 rearmable export openings per recipient value admit such a plan, including 1,152 using only original port-region cells. Only 64 admit two fixed contacts. The specific seven-site recurring witness needs three routed contacts across the two choices and five physically held edges while it waits.
