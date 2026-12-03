@@ -1,0 +1,11 @@
+{
+  "ident": 271,
+  "slug": "width-scaled-collision",
+  "verdict": "Hidden earliest rank can force one ready spare per extra simultaneous contact; mixed recurrence repays that capacity only under timely tail slack.",
+  "bundle_sha256": "12e035bff367c5583a0665a6e144792054ebde56f77f021384ee51f9a302c7c1",
+  "bytes": 10394,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

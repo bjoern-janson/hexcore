@@ -1,0 +1,11 @@
+# Hidden collision width can force simultaneous capacity
+
+In the declared family, k opportunities are initially live, any one can secretly be the earliest to close, and exact singleton work fills all later slots before that earliest close. If a deadline-blind first action serves fewer than k contacts, there is an indistinguishable deadline permutation in which its omitted contact closes too soon. Thus k simultaneous transfers, including k-1 ready spare units, are necessary for universal success here. This is a lower bound for the supplied timings and unknown permutation, not for arbitrary queues with k jobs. EDF with actual deadlines meets every matched block using ordinary one-unit service alone. Replays sweep all deadline permutations for k=2..6 and blocker horizons zero through four.
+
+The same k-1 ordinary units are available in the tail once all k contacts receive early. For arbitrarily mixed widths two through six, a five-unit parked reserve closes from funded state when the inter-block gap is at least the extra return delay (zero, one or two ticks tested). Less storage or less time can fail even in a two-block word. An extra singleton inserted into the first otherwise-idle tail slot consumes a real repayment opportunity; even with zero transport delay and five starting units, two widths (two then six, without quiet gap) defeat the unchanged reserve. One extra real quiet tick restores the guarantee at zero delay; with one extra transport tick it takes two. The tail rival adds work, not an equal-work comparator.
+
+The medium does not identify which contact matters: it chooses constructive parallelism over identifying order. Ready, pending, used, returned and stale units are accounted by exact traces. The guarantee uses supplied contact reachability, atomic completion exclusion and separated block boundaries. Run `bash run.sh`, then `sha256sum -c MANIFEST.sha256`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `12e035bff367c5583a0665a6e144792054ebde56f77f021384ee51f9a302c7c1`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

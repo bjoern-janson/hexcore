@@ -274,6 +274,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 268 · physical-race-resolution | [Frozen assay and full archive](experiments/268-physical-race-resolution/) | Accelerating a calibrated race can collapse observable order at fixed readout bandwidth; mismatched dynamics can reverse it. | 268 |
 | 269 · retained-rate-reuse | [Frozen assay and full archive](experiments/269-retained-rate-reuse/) | Old exact rates suffice under the tested correlated drift, reduce but do not erase fresh evidence under bounded independent change. | 269 |
 | 270 · collision-reserve-integration | [Frozen assay and full archive](experiments/270-collision-reserve-integration/) | One conserved spare closes an deadline-blind recurrent service cycle after funding, but return latency or stale eligible state defeats it. | 270 |
+| 271 · width-scaled-collision | [Frozen assay and full archive](experiments/271-width-scaled-collision/) | Hidden earliest rank can force one ready spare per extra simultaneous contact; mixed recurrence repays that capacity only under timely tail slack. | 271 |
 
 ## Consolidation rule
 
