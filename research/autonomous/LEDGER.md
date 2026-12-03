@@ -109,6 +109,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 103 · excitable-two-loops | [Frozen assay and full archive](experiments/103-excitable-two-loops/) | Cycle independence under ordinary evolution does not isolate active writes across shared interfaces. | 103 |
 | 104 · excitable-ambient | [Frozen assay and full archive](experiments/104-excitable-ambient/) | Sign-neutral capture can inherit a contextual drive bias without an explicit sign selector. | 104 |
 | 105 · excitable-donor | [Frozen assay and full archive](experiments/105-excitable-donor/) | A one-contact donor can excite a receiver but does not generally supply its orientation. | 105 |
+| 106 · excitable-two-contact | [Frozen assay and full archive](experiments/106-excitable-two-contact/) | Two physically distinct contacts expose direction evidence in transient relative phase. | 106 |
 
 ## Consolidation rule
 

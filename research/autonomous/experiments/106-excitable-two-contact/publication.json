@@ -1,0 +1,11 @@
+{
+  "ident": 106,
+  "slug": "excitable-two-contact",
+  "verdict": "Two physically distinct contacts expose direction evidence in transient relative phase.",
+  "bundle_sha256": "76d02adb97354014e40686fc25f5825c3db295d4dc9276acc7a81037bada59fc",
+  "bytes": 16312,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
