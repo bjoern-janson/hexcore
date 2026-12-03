@@ -18,6 +18,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 - [Bounded integration: retire a physical writer and still serve a later request](research/autonomous/integration/retired-writer-service/). A fixed pressure boundary and inline load preserve the effect of one transient writing state; ordinary reopening or the wrong load can destroy it.
 
+- [Bounded integration: physical depletion replaces a timed controller](research/autonomous/integration/finite-source-escrow/). Two occupancy-selected finite reserves can serve an irreversible receiver without waiting for fixed pulse slots; pooled reserve and jointly hidden reload contexts do not pass.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.

@@ -44,7 +44,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
 
-[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–019 cover the first 190; the historical backfill boundary remains study 134.
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–020 cover the first 200; the historical backfill boundary remains study 134.
 
 [Consolidation 014](consolidations/014.md) Independent mutation, bounded timing and destructive-read backup were tested as separate obligations.
 
@@ -57,3 +57,5 @@ Check out the `autonomous-research` branch. Run `python3 research/autonomous/ver
 [Consolidation 018](consolidations/018.md) and [challenge-certified physical delivery](integration/probe-certified-delivery/) integrate original-source reporting with permission and actual energy transfer.
 
 [Consolidation 019](consolidations/019.md) and [retired-writer physical service](integration/retired-writer-service/) separate writing, passive retention, repeated use, and actual load compatibility.
+
+[Consolidation 020](consolidations/020.md) and [finite-source escrow](integration/finite-source-escrow/) distinguish early observation, affordable preparation and material stopping. Split reserves substitute for a timed controller in a bounded co-enabled physical integration, not in adjacent hidden reload contexts.

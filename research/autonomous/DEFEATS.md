@@ -43,3 +43,5 @@ Verified entries will be appended with their backfilled evidence.
 - **171–180.** Always-on shape-only reporting, silence as unconditional boundary evidence, noninvasive reports as free power, and IID-like marginals as certification all fail. [Consolidation 018](consolidations/018.md).
 
 - **181–190.** Branch topology, fixed defects, and tested memoryless pressure rules do not recover robust one-port order. Reopening erases, cutting blocks use, and reciprocal loading can suppress a valid unloaded signal. [Consolidation 019](consolidations/019.md).
+
+- **191–200.** Inert co-location is not active composition; exact state can fail to make a one-pulse correction feasible; direct or amplitude-gated permanent attachment can commit to the wrong outcome; sink-only feedback misses safe preparation; single-bit stationary control and matched finite pooling do not yield joint reloaded-context generality. [Consolidation 020](consolidations/020.md).
