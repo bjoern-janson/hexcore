@@ -1,0 +1,11 @@
+{
+  "ident": 303,
+  "slug": "local-undo-route-trace",
+  "verdict": "A rooted tree physically clears its useful trace via local undo, but one supplied chord can leave stale eligibility after a real return.",
+  "bundle_sha256": "960ac663b416ad2d5e9da974ed6641b3e0626c0bf915c9491a10ff7cf6865a57",
+  "bytes": 7862,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
