@@ -1,0 +1,11 @@
+{
+  "ident": 296,
+  "slug": "grant-versus-commitment",
+  "verdict": "Knowing a slot was open is distinct from reserving its physical availability through the full signal and payload trip.",
+  "bundle_sha256": "63a914b5bb9e7a6c66639f0da0eb9c06cddac6f56de037fb2c5ae4d7f1cb3b13",
+  "bytes": 11786,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
