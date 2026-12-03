@@ -28,6 +28,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 022 · relay-quiet-authority | [Frozen assay and full archive](experiments/022-relay-quiet-authority/) | Strict verification prevents corruption but the matched budget fails both repair and informative-cost gates. | 22 |
 | 023 · relay-local-authority | [Frozen assay and full archive](experiments/023-relay-local-authority/) | A local protection bit misses its strict target; frozen authority can harm reversal recovery. | 23 |
 | 024 · constructive-expressive-cut | [Frozen assay and full archive](experiments/024-constructive-expressive-cut/) | A supplied input-conditioned schedule is exactly the missing reversible gate, not acquired expressivity. | 24 |
+| 025 · affordable-reach | [Frozen assay and full archive](experiments/025-affordable-reach/) | Exposed operator tables improve bounded-cost reach while full closure is unchanged. | 25 |
 
 ## Consolidation rule
 

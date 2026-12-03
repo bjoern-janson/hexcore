@@ -1,0 +1,13 @@
+{
+  "ident": 25,
+  "slug": "affordable-reach",
+  "verdict": "Exposed operator tables improve bounded-cost reach while full closure is unchanged.",
+  "bundle_sha256": "5bf7701129fd6a05bc7114aa03b8ea967ae90e8217c59e66f461a3f9d2ec64f8",
+  "bytes": 12375,
+  "redacted": [
+    "hexcore-affordable-reach-v1/RED.txt"
+  ],
+  "archive_original_byte_identical": false,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
