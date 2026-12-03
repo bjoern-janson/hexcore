@@ -98,6 +98,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 092 · copy-age-limit | [Frozen assay and full archive](experiments/092-copy-age-limit/) | Unlabelled old copies set an exact identification boundary for balanced historical questions. | 92 |
 | 093 · copy-order-tags | [Frozen assay and full archive](experiments/093-copy-order-tags/) | Coarse chronological tags restore some provenance but not arbitrary named history. | 93 |
 | 094 · voter-seam | [Frozen assay and full archive](experiments/094-voter-seam/) | Local copying preserves order around the seam, not an unrestricted identity label. | 94 |
+| 095 · tag-query-envelope | [Frozen assay and full archive](experiments/095-tag-query-envelope/) | Tag regimes favor different future parity queries; no single retained tag dominates unconditionally. | 95 |
 
 ## Consolidation rule
 

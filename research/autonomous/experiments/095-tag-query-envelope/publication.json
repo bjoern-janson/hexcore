@@ -1,0 +1,11 @@
+{
+  "ident": 95,
+  "slug": "tag-query-envelope",
+  "verdict": "Tag regimes favor different future parity queries; no single retained tag dominates unconditionally.",
+  "bundle_sha256": "6a6bead5a49333c5747d28bba195626b2f8bed0ef651ba6087f59f6326f56156",
+  "bytes": 114106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
