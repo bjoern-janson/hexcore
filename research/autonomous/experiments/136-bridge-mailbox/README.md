@@ -1,0 +1,15 @@
+# A bounded-skew link bounds a mailbox, not event identity
+
+Two excitable five-site loops maintain independent winding. One guarded edge bounds their relative advance-count range by two. With one emission per producer tap advance, one consumption opportunity per receiver tap advance, and no debt for empty read attempts, ordinary queue occupancy is the reflected count imbalance. Thus two pending slots suffice, independent of start angle. Exact search of 15,360 phase/queue states reaches two and never exceeds it. The detached loops have a checked producer-only pump; interleaving consumer cycles with increasingly many producer cycles gives site-fair schedules with no uniform bound. Perfect admission transfer and coherent flags are part of the interface, not effects delivered by the clock link.
+
+**A one-slot mailbox also works, if full locally inhibits the producer.** Under the stated backpressure insertion, 12,960 reachable phase/slot states have no active deadlock. Fair site offerings imply some transition advances indefinitely; guarded connected phase gradients then force every site to continue advancing, including the receiver, so a held packet is eventually read. Without inhibition a one-slot mailbox drops packets. Across the same 512 paired tapes of 512 offers, the two-slot nonblocking interface delivered 7,097 packets; one slot plus backpressure delivered 6,735, with none dropped; one slot without blocking delivered 5,995 and dropped 1,321. Some in-flight items remained after horizons. These are counts of operations, not wall-clock throughput or proof for arbitrary topology.
+
+**Space can replace a pointer.** Give the producer three physical slots indexed by its own trit, with live occupancy at most two. Adjacent valid entries in cyclic order form a single live run, so the first live slot whose predecessor is empty is the oldest, without reading producer phase or keeping a receiver head. This matched coherent FIFO throughout the exact occupancy/tape checks. A fully occupied two-slot cyclic representation has no gap; identical flags and payloads can hide which item arrived first. A known initial offset and modulo ticks alone fail because attempted empty receives advance a physical clock but do not consume an item. A stale sender phase is not a substitute for coherent flags.
+
+Ordinary bounded FIFO/backpressure and a circular vacancy convention explain the result. The bridge controls how big the required buffer must be; local pause can save a slot at a work cost; a spare slot can replace explicit ordering state. This does not establish completion under arbitrary flight delay, status visibility, or skewed observations, and no additional throughput tuning is warranted.
+
+Run bash run.sh. Python 3 standard library.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `9a53b03afd707da2753100769734a05563fea4a253bb3e24548c7e237373fcdb`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

@@ -1,0 +1,11 @@
+{
+  "ident": 136,
+  "slug": "bridge-mailbox",
+  "verdict": "Bounded skew limits pending packets; one slot works with backpressure, while a spare phase slot replaces the head pointer.",
+  "bundle_sha256": "9a53b03afd707da2753100769734a05563fea4a253bb3e24548c7e237373fcdb",
+  "bytes": 10450,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
