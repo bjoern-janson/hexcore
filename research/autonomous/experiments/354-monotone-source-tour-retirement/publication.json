@@ -1,0 +1,11 @@
+{
+  "ident": 354,
+  "slug": "monotone-source-tour-retirement",
+  "verdict": "A true complete tour composes monotone depletion checks without a global snapshot; a partial face or fresh excess makes truthful old contacts insufficient.",
+  "bundle_sha256": "30794928571426d0c26307f7a4623a583dbbfdb1961bdcf0d6eaca00f644fba7",
+  "bytes": 164400,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

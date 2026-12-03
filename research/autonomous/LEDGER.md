@@ -357,6 +357,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 351 · occupancy-generated-contact | [Frozen assay and full archive](experiments/351-occupancy-generated-contact/) | Donor-generated interactions cannot witness selected emptiness; actual local queries or physical pilots restore finite support, with paid delay or observation. | 351 |
 | 352 · conserved-pilot-retirement | [Frozen assay and full archive](experiments/352-conserved-pilot-retirement/) | A genuinely phase-distinct borrowed unit can probe and become provision; premature, indefinite or aliased retirement loses the real continuation guarantee. | 352 |
 | 353 · depletion-certified-retirement | [Frozen assay and full archive](experiments/353-depletion-certified-retirement/) | True original-source depletion certifies final same-stock deposit under unique conserved excess; split physical sources beat the same local report. | 353 |
+| 354 · monotone-source-tour-retirement | [Frozen assay and full archive](experiments/354-monotone-source-tour-retirement/) | A true complete tour composes monotone depletion checks without a global snapshot; a partial face or fresh excess makes truthful old contacts insufficient. | 354 |
 
 ## Consolidation rule
 
