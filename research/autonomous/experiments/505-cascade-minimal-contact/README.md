@@ -1,0 +1,7 @@
+# 505. Three co-present neighboring cells can time a genuine cascade in a narrow scope
+
+With a true hard rail-validity guard, exact subset search finds four of 26 reusable traffic cascades that can be timed by nearby physical shape without reading either outgoing rail value. Three actual neighboring bits are necessary in each of these four among the tested observation interfaces: no subset of size zero, one or two passes. One conjunction suffices whenever an arbitrary Boolean predicate does in this family. Two of those four can use **only genuine positive co-presence** rather than a negative vacancy test. In the retained example the interface simply requires occupied cells 1, 4 and 5, plus the mechanically valid rail.
+
+The true first activation is verified for all eight input triples, with real mounted exchange and common physical background/rail recovery. The minimal subsets and thresholds were found offline, and timed downstream reading remains separately supplied. All four selected designs fail a matched one-token movement between idle sites, even though total background stock is preserved. The exact law is a local completion signal in this scoped material, not a phase survivor across arbitrary disturbances.
+
+This is a narrower control result than 504: a few genuine co-present contact points can replace an independent upstream clock for two physically valid configurations. A real passive switch implementing that conjunction would be the conventional counterpart. No claim is made that the medium spontaneously chooses the right three contact points.

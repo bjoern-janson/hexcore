@@ -1,0 +1,11 @@
+{
+  "ident": 505,
+  "slug": "cascade-minimal-contact",
+  "verdict": "Three genuine neighboring contacts can replace upstream timing within a narrow verified shape; positive co-presence works twice, same-mass perturbations defeat it.",
+  "bundle_sha256": "20a45df404b708107afe98d1a2f476000d0db870fdfbb208169919f519e0ca31",
+  "bytes": 8793,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
