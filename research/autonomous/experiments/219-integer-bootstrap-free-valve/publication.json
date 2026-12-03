@@ -1,0 +1,11 @@
+{
+  "ident": 219,
+  "slug": "integer-bootstrap-free-valve",
+  "verdict": "A fixed two-band local valve eliminates the exact startup dose and bounds indefinitely repeated physical service; no held-out context transfers.",
+  "bundle_sha256": "fa067ef6e4ff0cf2219e2f857ab258585bf50afa8438a970a424cfdc373cdd28",
+  "bytes": 79275,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
