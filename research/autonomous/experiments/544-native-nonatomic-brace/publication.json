@@ -1,0 +1,11 @@
+{
+  "ident": 544,
+  "slug": "native-nonatomic-brace",
+  "verdict": "Attempt and receipt need not be atomic, but material boundary gap breaks the correct read; overlap or actual pilot guarding restores safe reach.",
+  "bundle_sha256": "9948040aeb136c6c71e2d758efb892fa4325b381e4235d34e8b0e757835c9080",
+  "bytes": 12047,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
