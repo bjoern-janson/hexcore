@@ -1,0 +1,11 @@
+{
+  "ident": 299,
+  "slug": "common-work-futures",
+  "verdict": "Common physically prepared work supports both continuations before the reveal; incomparable option sets do not imply a predictive ranking.",
+  "bundle_sha256": "56336010258a8c8bf7836ef91246156ec6acf3c166df501c6c9561620ad0003b",
+  "bytes": 49151,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
