@@ -1,0 +1,11 @@
+{
+  "ident": 153,
+  "slug": "exclusion-guarded-headway",
+  "verdict": "A local headway guard repairs spacing without identifying the jam or using parallel updates; mobility needs spare vacancies.",
+  "bundle_sha256": "f443ea809589a3081941243cb9acb5b945b92dac59a1011f22c5b646d809b24e",
+  "bytes": 22699,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

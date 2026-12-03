@@ -156,6 +156,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 150 · flow-late-decision | [Frozen assay and full archive](experiments/150-flow-late-decision/) | A common prefix makes transient evidence actionable, but sharing the final observation and valve tick defeats full correction. | 150 |
 | 151 · flow-actuator-alignment | [Frozen assay and full archive](experiments/151-flow-actuator-alignment/) | Matched sensor and action frames cancel an unknown name; independently stale matching defeats late exact knowledge. | 151 |
 | 152 · flow-adequate-action | [Frozen assay and full archive](experiments/152-flow-adequate-action/) | A certified service floor can remove the need to identify the winner; exact steady gains still do not certify deadline service. | 152 |
+| 153 · exclusion-guarded-headway | [Frozen assay and full archive](experiments/153-exclusion-guarded-headway/) | A local headway guard repairs spacing without identifying the jam or using parallel updates; mobility needs spare vacancies. | 153 |
 
 ## Consolidation rule
 
