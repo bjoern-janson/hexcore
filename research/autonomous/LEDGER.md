@@ -54,6 +54,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 048 · exclusion-computation | [Frozen assay and full archive](experiments/048-exclusion-computation/) | Timed inputs and observations make a local traffic law nonlinear; they do not establish independently callable computation. | 48 |
 | 049 · exclusion-phase-cut | [Frozen assay and full archive](experiments/049-exclusion-phase-cut/) | Unknown phase destroys snapshot computation; time-window readouts perform the missing work. | 49 |
 | 050 · driven-exclusion-context | [Frozen assay and full archive](experiments/050-driven-exclusion-context/) | Ring closure retains phase-invariant traces, but the circular-shift necklace control explains the observed distinctions. | 50 |
+| 051 · exclusion-admission | [Frozen assay and full archive](experiments/051-exclusion-admission/) | Buffers admit traffic but do not automatically preserve timing-coded information. | 51 |
 
 ## Consolidation rule
 
