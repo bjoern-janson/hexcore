@@ -1,0 +1,7 @@
+# 452. A circulating reserve trades a berth for distance and phase gaps
+
+Instead of parking one actual recovered unit, send it around a real return loop. It visits the accepting interface at times a+nT, where a is its first arrival and T the lap time. It can power a response only if a compatible physical visit falls inside the post-cue window. Within the available surviving tours, a response window at least one full period can cover every phase; a shorter window leaves holes. The assertion still needs the first and last physically surviving visits to bracket the candidate cue family.
+
+Across 20,160 cases, direct arrival succeeds in 2,400, one fixed shifted arrival 3,960, finite circulation 4,058 and true stationary holding 9,600. The loop adds 1,658 cases over the direct path, while losing 5,542 versus dedicated holding. Over 2,880 families that require a guarantee across all seven cue ticks, looping serves 153, direct and shifted arrival zero, and stationary holding 1,120. The model charges 41,415 extra actually traversed loop edges across the whole corpus (including partial laps by the deadline). True early wear, exhausted laps, or incompatible transfer destroys capability rather than merely increasing latency.
+
+This is conventional periodic polling implemented in real propagating work. It can replace a separate addressable reserve berth, not waiting material, motion, or a response deadline. Perfectly timed ordinary synchronized transit is still a valid stronger control for known cues.

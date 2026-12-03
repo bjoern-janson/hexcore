@@ -1,0 +1,3 @@
+# Can circulation preserve a later motion option without a dedicated berth?
+
+Freeze before implementation. 451 showed that moving work can support a response at exact coincidence, but timing uncertainty makes fixed direct arrival fail. Let one actual uncaptured pulse continue around a finite loop and return repeatedly; it can be spent only on a real compatible accepting contact. Test whether latency coverage from real circulation equals using a stationary pending store and under which wear/handoff constraints it fails. Charge every travelled edge and enforce finite strain/decay cost. Do not name a nominal route 'memoryless' while its packet retains state.

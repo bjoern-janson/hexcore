@@ -455,6 +455,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 449 · precharged-depth-response | [Frozen assay and full archive](experiments/449-precharged-depth-response/) | Prepaid reserve motion restores some split-clock options only through real instantaneous rate and true directional compatibility. | 449 |
 | 450 · regenerative-prefix-integration | [Frozen assay and full archive](experiments/450-regenerative-prefix-integration/) | Actual withdrawal can replace a separate winding act and preserve opposite late goals, but rate, storage and conservative ordinary controls bound the gain. | 450 |
 | 451 · inflight-regenerative-response | [Frozen assay and full archive](experiments/451-inflight-regenerative-response/) | A genuine same-slot moving charge can remove dedicated parking, not conserved work or transport; unknown cue timing preserves the value of real holding. | 451 |
+| 452 · circulating-work | [Frozen assay and full archive](experiments/452-circulating-work/) | A true traversing reserve can preserve a physical option without parking, but periodic phase gaps, real wear and response time defeat ordinary holding equivalence. | 452 |
 
 ## Consolidation rule
 
