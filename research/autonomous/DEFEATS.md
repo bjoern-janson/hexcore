@@ -93,3 +93,5 @@ Verified entries will be appended with their backfilled evidence.
 - **421–430.** Attractive stopping marks, independent preflight on a too-short clock, irrevocable early launch, always-park, old-deposit midpoint as general deadline controller, pairwise cycle overlap, stock without departure bandwidth, double cargo under mass metering, and stale acceptance after real removal fail their controls. [Consolidation 043](consolidations/043.md).
 
 - **431–440.** Nonspendable return receipts, universally earliest recovery, capacity signal without a live feasible act, scope-free cross motion, clairvoyant suffix claims, paid probe equivalence, stationary contact truth tables, and unused optional parking all fail the declared controls. [Consolidation 044](consolidations/044.md).
+
+- **441–450.** Two bonds as direction proof, assumed identity-free inverse, anonymous rebound beyond binary, diagnostic progress without paid reset, false positioning overlap, keeping maximal depth under every deadline, charge as a substitute for any future action, and regeneration as universal control all fail their stronger tests. [Consolidation 045](consolidations/045.md).
