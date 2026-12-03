@@ -1,0 +1,11 @@
+{
+  "ident": 355,
+  "slug": "moving-excess-audit-boundary",
+  "verdict": "Nonincreasing global surplus allows migrating counterexamples to clean repeated visits; true boundary holds or timely authenticated receipts restore the finite invariant.",
+  "bundle_sha256": "4e9b36142818dcc1b5e16096608d2aa2bca76ce043f3964f708ab79108ff1976",
+  "bytes": 24353,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
