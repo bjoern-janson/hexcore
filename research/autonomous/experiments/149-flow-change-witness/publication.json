@@ -1,0 +1,11 @@
+{
+  "ident": 149,
+  "slug": "flow-change-witness",
+  "verdict": "Derivative signs suffice on a narrow swap prior but not for robust selection after broader change; exact delayed samples add evidence.",
+  "bundle_sha256": "1342498b2699a49cc6eb830d3ee7ee4364d517670b1374f7327f686470e84323",
+  "bytes": 4993,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

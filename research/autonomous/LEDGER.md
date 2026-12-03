@@ -152,6 +152,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 146 · flow-private-witness | [Frozen assay and full archive](experiments/146-flow-private-witness/) | Aggregate dynamics alias valve identity, while co-located sensing transfers only decisions supported by the fixed task family. | 146 |
 | 147 · flow-race-slow-drive | [Frozen assay and full archive](experiments/147-flow-race-slow-drive/) | A slow supplied ramp replaces estimating relative gains for separated scales but buys correctness with latency and margin. | 147 |
 | 148 · flow-prepaid-race | [Frozen assay and full archive](experiments/148-flow-prepaid-race/) | Prepaid passive relaxation speeds fixed-world selection but turns into stale prior under silent reversal. | 148 |
+| 149 · flow-change-witness | [Frozen assay and full archive](experiments/149-flow-change-witness/) | Derivative signs suffice on a narrow swap prior but not for robust selection after broader change; exact delayed samples add evidence. | 149 |
 
 ## Consolidation rule
 
