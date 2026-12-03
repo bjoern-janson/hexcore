@@ -115,6 +115,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 109 · excitable-break-heal | [Frozen assay and full archive](experiments/109-excitable-break-heal/) | Opening a known link and rejoining it can convert transient phase into stored winding. | 109 |
 | 110 · excitable-slip | [Frozen assay and full archive](experiments/110-excitable-slip/) | A missing-edge phase slip counts exact future winding along the conserved path. | 110 |
 | 111 · excitable-one-hold | [Frozen assay and full archive](experiments/111-excitable-one-hold/) | Holding one endpoint after a slip permits eventual safe closure in the capacity-one five-cycle. | 111 |
+| 112 · excitable-elastic-bond | [Frozen assay and full archive](experiments/112-excitable-elastic-bond/) | Locally openable and healable bonds expose a large state space but no persistent final activity in the declared arm. | 112 |
 
 ## Consolidation rule
 

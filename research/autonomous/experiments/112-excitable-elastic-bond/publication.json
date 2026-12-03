@@ -1,0 +1,11 @@
+{
+  "ident": 112,
+  "slug": "excitable-elastic-bond",
+  "verdict": "Locally openable and healable bonds expose a large state space but no persistent final activity in the declared arm.",
+  "bundle_sha256": "066df42dcbe328609aee15c4b9e2878517f9f7cc2ea15274e7fc4c7e74a13721",
+  "bytes": 28980,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
