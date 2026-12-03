@@ -1,0 +1,3 @@
+# Is one-bit recoil useful because there were only two possible faces?
+
+Freeze before implementation. Replace unique orientation on two sides with a real rotor of N equally spaced seats; one unknown native face supports real exchange, the rest yield the same actual failed-contact word unless a physically directional slope is added. Compare fixed state, reversible bounded rotor cycling, matched random neighbor moves, local physically descending directional load, whole-horizon informed comparator and conventional never-repeat exhaustive search. Separately charge actual failed attempts and adjacency travel. Do not let negative contact reporting magically select which direction was wrong.

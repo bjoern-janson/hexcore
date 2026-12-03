@@ -1,0 +1,7 @@
+# 445. Binary recoil works because rejecting one face leaves only one other
+
+On an N-face physical rotor, an anonymous genuine rejection rules out the tried face, not a direction or an untried face. A sure-fire controller must actually try every face in the worst case: any untried face could be the unique live one. Paying one slot per attempt and at least N−1 adjacent moves requires 2N−1 slots. A plain clockwise rotor matches the exact lower bound; adding a clever anonymous-feedback controller cannot improve it. At N=2, even the choice of direction is physically redundant.
+
+A real signed local slope is a stronger environment. Taking an actual trial and moving downhill after it gives 2⌊N/2⌋+1 worst slots. An informed comparator that can walk directly and test only at the true target uses ⌊N/2⌋+1. At nine faces these are 17, 9 and 5 slots, respectively. Matching random neighbor steps do not beat the clockwise sweep in the finite deadline aggregates. With independent terminal relief closed, all arms fail actual exchange, even if orientation is perfect.
+
+The study enumerates every start and target from N=2 to 9 and reconstructs each shorter deadline from recorded physical paths. Conservation includes actual separate output bodies. A negative tactile event can trigger exploration without an estimator, but it does not infer where to go in higher arity. An installed directional slope pays for a real additional observation. Neither the clock nor the needed exchange path is eliminated.

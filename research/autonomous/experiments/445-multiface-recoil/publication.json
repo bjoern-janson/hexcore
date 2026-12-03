@@ -1,0 +1,11 @@
+{
+  "ident": 445,
+  "slug": "multiface-recoil",
+  "verdict": "Anonymous recoil equals conventional cycle search in higher arity; directional advantage moves into true physical slope observation and does not fix independent blockage.",
+  "bundle_sha256": "a768fc05d5eece0c7ebcacb7820f1f2e4fceb3e060050347c741017ecf5e1f78",
+  "bytes": 43618,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
