@@ -1,0 +1,9 @@
+# Local storage accounting at matched elapsed work
+On a single-inlet single-outlet storage node, local incoming current minus local storage rate is exactly outlet service. Positive corrected credit and the directly measured delivered current give numerically identical paired trajectories; no long-range read is needed. This is a measurement result, **not an improvement to the adaptation policy**. With the same physical time and updates every 16 microticks, corrected first best-route current ≥0.7 after reversal takes 240 vs 192 for ordinary absolute-flow reinforcement, despite comparable delivered totals. Newly available cheaper route takes 784 vs 576; closure recovery 176 vs 112, with less delivered under corrected dynamics. Conservatively requiring both edges to be carrying onward current behaved similarly. Ordinary drive can be valuable in starting the subsequent route even when it does not yet deliver; upstream activity is the wrong outcome measure but not necessarily the wrong dynamical input to reinforcement.
+
+With two uninstrumented exits the same node observation gives only their sum. For two grounded exits, conductances (1,3) vs (3,1) make the same effective aggregate drain 4p for all node pressures p and hence identical upstream trajectories, but reverse which exit receives 3p. Without a local outlet-separated cue, one aggregate ledger cannot direct credit. The mathematical counterexample uses declared synthetic branches, not real measurement data.
+Reproduce with Python stdlib: sha256sum -c MANIFEST.sha256; python3 -m unittest -q; python3 assay.py > replay.json; cmp results.json replay.json.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `ffb928576a85fccd1163de6b8dd2197453e57d550bd990ac798d4decf52ae069`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

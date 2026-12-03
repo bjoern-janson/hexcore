@@ -1,0 +1,11 @@
+{
+  "ident": 74,
+  "slug": "storage-credit",
+  "verdict": "A local conservation correction measures delivered service without a remote read; it is not a new policy.",
+  "bundle_sha256": "ffb928576a85fccd1163de6b8dd2197453e57d550bd990ac798d4decf52ae069",
+  "bytes": 14164,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}
