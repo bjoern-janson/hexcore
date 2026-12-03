@@ -1,0 +1,36 @@
+# What Hexcore has established so far
+
+This note summarizes the completed backfilled corpus and its two composed checks. It is not a priority claim or evidence of autonomous operator discovery, reasoning or general intelligence. Every numbered study preserves its prospective scope, conventions, data and independent replay path. The historical ledgers retain failures that the synthesis does not expand.
+
+## The strongest cross-lineage result
+
+A mechanism can physically retain a distinction while lacking a usable observation or a timely action that exploits it. These are separate failures, not three names for accuracy:
+
+1. **Retention:** two histories become the same stored state or sensor-visible quotient. Additional late computation cannot restore erased evidence unless the environment provides it again.
+2. **Identifiability:** different relevant worlds generate the same transcript under the admitted interface. Some probes or independently grounded alignment refine the transcript, but persistence or more of an equally aliased observation do not.
+3. **Constructive, affordable reach:** even knowing the correct outcome need not provide an admissible action at the appropriate time. The unit of success is a single feasible contingent policy, not the union of separately clairvoyant successes.
+
+Their interaction is the recurring experimental object. The initial theory is in [study 001](experiments/001-retention/THEORY.md); [consolidation 008](consolidations/008.md) adds an exact prior-free ordering on finite joint success masks. Without any trusted future relevance law, a lossy encoding has no universal guarantee; a preparation may still strictly dominate another across a declared task family, or keep options before anyone knows which must be exercised.
+
+## Strong survivors and defeated explanations
+
+| Line | Survives | Defeated interpretation | Cost that remains |
+|---|---|---|---|
+| Marginal passive memory | One-bit local displacement veto without global ordering on the declared recurrence streams | A hazard estimator beat conventional retention; local protection predicts novelty | Storage, matching contact, addressing and provenance; silence behavior can differ |
+| Relational access | Same-evidence continuation can genuinely prefer an affordable contingent probe | Identification follows from repeated aliased observations; local transport discovered the group operation | Diagnostic acts, response order, latent priors, aligned interface |
+| Composition | A quotient can isolate the observed function of physically coupled modules | Conserved parity guarantees function or independent actuation; local quiet proves completion | Topology, observed projection, transit custody and boundary timing |
+| Dynamics and geometry | Guarded phase, oriented apertures, and internal fading can replace particular shared counters and controls | Unknown phase leaves every logical label readable; a positive static actuator is equivalent to signed dynamic drive | Ordering geometry, observation bandwidth, shaping, transient states and recovery time |
+| Passive readiness | Staging and reserve can keep affordable post-revelation options | Perfect information substitutes for expired action; pooled storage always dominates | Delivery deadlines, losses, reserve traffic and common failure domains |
+
+An exact savings must be scoped to what the interface uses. For example, directed insulation removed most reciprocal toppling work while preserving that observed trace, but did not preserve an unmodeled downlink and still consumed upstream work. On the other hand, replacing a bistable site by a lag demonstrably **moves** part of the addressed-work requirement; a shorter live-state list is not by itself a savings in function, precision or response time.
+
+## Real integration attempts, not just component successes
+
+- [Shared versus split relaxation](integration/shared-vs-split/): one passive actuator and one lag can program and read both bits but cannot independently rewrite the higher-threshold bit while preserving the other unknown value. Splitting relaxation buys independence with a second transient state and externally shaped timing, not a gratuitous extra bit once addressing is counted. Conventional physical dynamic addressing is a strong comparator.
+- [Timing to reusable operator](integration/timing-to-operator/): identical environmental pushes with different spacing can select AND or OR via a provided bridge at aligned quiet boundaries. Unknown gauge, lost/duplicated receipt and mid-query switches break it; at the old sensor a hidden switch yields identical traces requiring different answers. Arbitrary decoder sophistication cannot cure the missing distinction.
+
+The durable benefit of these integrations is the compatibility tests: shared medium, fixed read/write port, unknown old values, real recovery waits, stale or concurrent updates. Admitting the composing demonstrations only where those hidden obligations are satisfied is more informative than counting several separate pieces.
+
+## Next unearned step
+
+Try to form a usable relation or control affordance from interaction without giving the medium its future objective, calibrated label or phase as an input. Cross independently held-out changes in geometry, evidence and actuator vocabulary. Measure stable retention, evidence enough to distinguish relevant worlds, and actual affordable correction separately. Require a no-learning matched ordinary comparator, one causal ablation and the real full-lifecycle price before credit. Abandon variations of a defeated fixed interface unless the change removes a proven requirement or tests a genuinely different evidence path. See the [frontier](FRONTIER.md) for precise protocol checkpoints.

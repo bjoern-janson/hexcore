@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Verify canonical Hexcore ZIPs. --replay executes archived research code."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
+import re
+import stat
+import subprocess
+import tempfile
+import zipfile
+
+HERE = Path(__file__).resolve().parent
+LIMIT = 250 * 1024 * 1024
+DIGEST = re.compile(r'^([0-9a-f]{64})\s+[ *]?(\S.*)$')
+
+def sha(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+def verify_zip(zip_path: Path, expected: str) -> list[str]:
+    if not re.fullmatch(r'[0-9a-f]{64}', expected):
+        raise ValueError(f'Invalid external checksum for {zip_path.name}')
+    if sha(zip_path.read_bytes()) != expected:
+        raise ValueError(f'Archive checksum mismatch: {zip_path.name}')
+    with zipfile.ZipFile(zip_path) as z:
+        names = set()
+        total = 0
+        seals = []
+        for obj in z.infolist():
+            q = PurePosixPath(obj.filename)
+            if q.is_absolute() or '..' in q.parts or '\\' in obj.filename or stat.S_ISLNK(obj.external_attr >> 16):
+                raise ValueError(f'Unsafe archive member {obj.filename}')
+            if obj.filename in names:
+                raise ValueError(f'Duplicate archive member {obj.filename}')
+            names.add(obj.filename)
+            total += obj.file_size
+            if total > LIMIT:
+                raise ValueError(f'Extracted archive would exceed {LIMIT} bytes')
+            # SOURCE-FIRST records the previous source hash in a documented
+            # amendment, not the current contents of the corrected run file.
+            if q.name.endswith('.sha256') and q.name != 'SOURCE-FIRST.sha256':
+                seals.append(obj.filename)
+        corrupt = z.testzip()
+        if corrupt:
+            raise ValueError(f'ZIP checksum mismatch at {corrupt}')
+        for m in seals:
+            entries = z.read(m).decode('utf-8').splitlines()
+            for line in entries:
+                if not line.strip():
+                    continue
+                mt = DIGEST.fullmatch(line)
+                if mt is None:
+                    raise ValueError(f'Invalid seal line in {m}: {line}')
+                target = PurePosixPath(m).parent / mt.group(2).strip()
+                if target.is_absolute() or '..' in target.parts:
+                    raise ValueError(f'Unsafe sealed target: {target}')
+                if target.as_posix() not in names:
+                    raise ValueError(f'Archive seal references absent {target}')
+                if sha(z.read(target.as_posix())) != mt.group(1):
+                    raise ValueError(f'Scientific seal mismatch: {target}')
+        return seals
+
+def main() -> None:
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('studies', nargs='*', type=int, help='study numbers; default: all')
+    cli.add_argument('--replay', action='store_true', help='execute exact archived Bash/Python replay, not just digest verification')
+    cli.add_argument('--timeout', type=int, default=600, help='individual study replay timeout in seconds')
+    op = cli.parse_args()
+    base = HERE / 'experiments'
+    found = set()
+    for study in sorted(base.glob('[0-9][0-9][0-9]-*')):
+        n = int(study.name[:3])
+        if op.studies and n not in op.studies:
+            continue
+        if n in found:
+            raise ValueError(f'duplicate canonical study number {n}')
+        found.add(n)
+        metadata = json.loads((study / 'publication.json').read_text())
+        archive = study/'evidence.zip'
+        seals = verify_zip(archive, metadata['bundle_sha256'])
+        if op.replay:
+            command = metadata.get('entrypoint', 'bash replay.sh')
+            with tempfile.TemporaryDirectory(prefix='hexcore-evidence-') as name:
+                out = Path(name)
+                with zipfile.ZipFile(archive) as z:
+                    z.extractall(out)
+                paths = sorted(out.glob('PROTOCOL.md')) + sorted(out.glob('*/PROTOCOL.md'))
+                if len(paths) != 1:
+                    raise ValueError(f'{n}: ambiguous protocol root in archive')
+                subprocess.run(['bash','-ec',command], cwd=paths[0].parent, check=True, timeout=op.timeout)
+        replay = ' and replay passed' if op.replay else ''
+        print(f'{study.name}: archive + {len(seals)} internal seals{replay}')
+    missing = set(op.studies)-found
+    if missing:
+        raise SystemExit(f'Studies not present on this branch: {sorted(missing)}')
+    print(f'{len(found)} verified studies')
+
+if __name__ == '__main__':
+    main()

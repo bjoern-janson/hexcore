@@ -1,6 +1,6 @@
 # Autonomous Hexcore research
 
-This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). Backfill is in progress: a workspace inventory entry is not evidence that an experiment is verified or published.
+This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 ## Evidence standard
 
@@ -39,3 +39,9 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 [Consolidation 012](consolidations/012.md) Known geometry can replace phase and counters only in the stated observation and write interfaces.
 
 [Consolidation 013](consolidations/013.md) Local completion, access and fading control are distinct engineering obligations.
+
+## Reproduce from a fresh clone
+
+Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
+
+[Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–013 cover the first 130; studies 131–134 count once toward the next group.

@@ -168,3 +168,7 @@ Every ten substantive adjudicated experiments, append a dated consolidation in `
 [Consolidation 012: studies 111–120](consolidations/012.md)
 
 [Consolidation 013: studies 121–130](consolidations/013.md)
+
+## Backfill boundary
+
+All 134 recovered studies are present and linked above. Forward integration pages duplicate navigation to the same frozen work, not the scientific count. Consolidations continue at ten substantive studies each; the active interval is 131–140. The [inventory](INVENTORY.md) indexes original bundles and the [synthesis](SYNTHESIS.md) indexes what survived. No archived failures were dropped to make the synthesis cleaner.

@@ -1,0 +1,7 @@
+{
+  "ident": 1,
+  "slug": "retention",
+  "verdict": "Retire lane hazard under the original lifecycle accounting.",
+  "bundle_sha256": "eac1bfae5e41e99eeb33aa1716fe9ec99de52ec78fdff1142c7fab27b2ba31f2",
+  "entrypoint": "export PYTHONHASHSEED=0; python -m unittest -q test_assay; python run.py --mode fixtures; d=$(mktemp -d); python run.py --mode evaluation --workers 4 --out \"$d/RAW.csv\"; python analyze.py \"$d/RAW.csv\" \"$d/SUMMARY.json\"; cmp RAW.csv \"$d/RAW.csv\"; cmp SUMMARY.json \"$d/SUMMARY.json\"; python explore.py > \"$d/EXPLORE.json\"; cmp EXPLORE.json \"$d/EXPLORE.json\""
+}

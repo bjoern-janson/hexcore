@@ -8,7 +8,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
-- [Autonomous research ledger and evidence archive](research/autonomous/README.md): verified protocols, negative results, resume frontier and recurring consolidation. The first batch separates retention, identifiability and affordable correction, and records where costs move when local machinery replaces a global controller.
+- [Autonomous research ledger and evidence archive](research/autonomous/README.md): verified protocols, negative results, resume frontier and recurring consolidation. [Cross-study synthesis](research/autonomous/SYNTHESIS.md) and [full 134-study evidence inventory](research/autonomous/INVENTORY.md) separate retention, identifiability and affordable correction, and record where costs move when local machinery replaces a global controller.
 
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
