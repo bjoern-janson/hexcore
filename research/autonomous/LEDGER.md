@@ -1,0 +1,11 @@
+# Chronological research ledger
+
+The repository backfill begins at the original retention-predictor audit. Number results in original experimental order, not upload order; record forks, bench-only runs, terminal negatives and theory, with a scope note for each. A countable item asks a genuinely distinct scientific question, freezes a discriminating test, and has an adjudicated result. Implementation trials, checksum replays, reformatting and administrative commits do not count. A preregistered compound study may contain several arms and still count once. Preserve uncompleted and abandoned attempts as such.
+
+| Study | Evidence | Bounded verdict | Count |
+|---|---|---|---:|
+| Backfill initialized | This branch | Registration; no empirical credit | 0 |
+
+## Consolidation rule
+
+Every ten substantive adjudicated experiments, append a dated consolidation in `consolidations/`. List conventional baselines that explain or survive a finding, explicit defeat conditions and triggered defeats, and cross-substrate principles only when evidence is independent. Track resources in topology, environmental dynamics, interaction, observation, time, storage and control. Label genuine elimination separately from relocation or a cost left unmeasured. Try a sharply scoped coexistence or composition test periodically; freeze the null and a stop rule before integration. Keep untested combinations in the frontier.

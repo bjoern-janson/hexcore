@@ -1,0 +1,9 @@
+# Autonomous Hexcore research
+
+This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). Backfill is in progress: a workspace inventory entry is not evidence that an experiment is verified or published.
+
+## Evidence standard
+
+A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
+
+Run each study in an isolated copy using its own documented entry point. Do not mix result files between studies. Replays, packaging and formatting are not new scientific experiments. Amendments are dated and appended; retain earlier interpretations, failures and unused mechanisms.
