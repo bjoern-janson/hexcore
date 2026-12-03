@@ -1,0 +1,11 @@
+{
+  "ident": 323,
+  "slug": "unlabeled-contact-ready",
+  "verdict": "Unlabeled contact improves later options only when the supplied physical potential aligns with the interfaces; it loses outside that alignment.",
+  "bundle_sha256": "e109787a747d083756e8ea5b3c6c1bcc75aa130d5edbbf621bbb28975e47b61e",
+  "bytes": 241241,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

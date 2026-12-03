@@ -1,0 +1,13 @@
+# A passive medium picked up the geometry's bias, not general future usefulness
+
+The same local downhill contact rule preserved the two possible endpoint services in 2,699 of 7,072 finite fixtures, versus 1,504 for untouched stock and 1,593 / 1,576 for the two unbiased streams. But for all other potential site pairs the same rule preserved just 40,347 of 145,376 fixture-pair cases, below even untouched stock (44,976). Reversing the potential fell to 717 endpoint successes, despite slightly *more* real transfers than the successful polarity (6,490 vs. 6,336). The result survives matched local attempt slots and actual movement reporting; favorable interface alignment, not activity alone, explains the selective advantage. No future role is read by the passive rule in either case.
+
+The target-blind conventional centralized coverage optimizer covered 59,484 nonendpoint cases and only 2,368 endpoints. It had whole-state access and searched reachable configurations (102,672 recorded states counting repeated schedule fixtures), while meeting the same cap on actual material moves. It is not a same-computation comparator. The declared-pair bound reached 4,420 endpoint and 100,784 other cases, as predicted when its allowed advantage is access to the possible pair but not the eventual role. These grid counts are not priors or evidence of prediction. Nearness is physical, stock is conserved, and each later role is assessed from the same retained state with actual movement budget and a real final act.
+
+The passive mechanism eliminates an explicit online role estimator for this aligned family; the information about where future options can be maintained was instead supplied by the initial physical potential and output-interface placement. This defeats the interpretation that unlabeled relaxation alone discovers generally future-useful preparations. It does not show that interaction cannot physically shape the potential before a later request. The next discriminating question is whether genuine past interaction can build alignment, and which reversals defeat it.
+
+Run `bash run.sh` (standard-library Python). Four behavioral tests, all raw outcomes, per-arm costs and pair-oracle witnesses are included. The test-first transcript uses relative filenames in the publication copy.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `e109787a747d083756e8ea5b3c6c1bcc75aa130d5edbbf621bbb28975e47b61e`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.
