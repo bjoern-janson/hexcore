@@ -111,6 +111,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 105 · excitable-donor | [Frozen assay and full archive](experiments/105-excitable-donor/) | A one-contact donor can excite a receiver but does not generally supply its orientation. | 105 |
 | 106 · excitable-two-contact | [Frozen assay and full archive](experiments/106-excitable-two-contact/) | Two physically distinct contacts expose direction evidence in transient relative phase. | 106 |
 | 107 · excitable-affordable-write | [Frozen assay and full archive](experiments/107-excitable-affordable-write/) | Decoding donor sign does not make a correct persistent recipient write physically affordable. | 107 |
+| 108 · excitable-geometry-write | [Frozen assay and full archive](experiments/108-excitable-geometry-write/) | A topology-only intervention changes what direction can be written without directly forcing site phase. | 108 |
 
 ## Consolidation rule
 
