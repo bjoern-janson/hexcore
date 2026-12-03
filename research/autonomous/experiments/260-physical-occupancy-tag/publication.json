@@ -1,0 +1,11 @@
+{
+  "ident": 260,
+  "slug": "physical-occupancy-tag",
+  "verdict": "Relocating one buffer unit creates material branch memory and changes reachability; returning that unit on use fails at union scope.",
+  "bundle_sha256": "1b50ee228c84478f92248564fa13cb33a5089ee81199730e2d2a17d897bcdf9a",
+  "bytes": 34994,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

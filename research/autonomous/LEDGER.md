@@ -263,6 +263,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 257 · correction-resource-substitution | [Frozen assay and full archive](experiments/257-correction-resource-substitution/) | One initial nonempty-buffer bit repairs all six distinct five-world cores; one extra charged pulse cannot. | 257 |
 | 258 · local-routing-debit | [Frozen assay and full archive](experiments/258-local-routing-debit/) | Existing mouth needs one retained occupancy bit; remote wiring substitutes for storage but is not native physical gating. | 258 |
 | 259 · shared-route-transfer | [Frozen assay and full archive](experiments/259-shared-route-transfer/) | A shared remote gate transfers over eight worlds; a local latch pays one extra slot, and all nearby additions fail even with a state oracle. | 259 |
+| 260 · physical-occupancy-tag | [Frozen assay and full archive](experiments/260-physical-occupancy-tag/) | Relocating one buffer unit creates material branch memory and changes reachability; returning that unit on use fails at union scope. | 260 |
 
 ## Consolidation rule
 
