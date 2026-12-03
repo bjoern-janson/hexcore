@@ -1,0 +1,11 @@
+{
+  "ident": 443,
+  "slug": "orientation-location",
+  "verdict": "Reset live orientation can outperform retained settings under short reversals only when the inverse force relation is already physically supplied; novel clearance remains separate.",
+  "bundle_sha256": "8310061657b14c6e3b0b698d505980c46230523b030bdc8b6e1f3bf2414826b9",
+  "bytes": 9106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

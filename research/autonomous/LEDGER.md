@@ -446,6 +446,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 440 · return-fed-contact-exchange | [Frozen assay and full archive](experiments/440-return-fed-contact-exchange/) | A true return-fed joint exchange preserves opposing futures without separate staging; optional inlet holding is unused in this composition and old or shadow contact still matters. | 440 |
 | 441 · tension-formed-exchange | [Frozen assay and full archive](experiments/441-tension-formed-exchange/) | Two real bonds do not make a motion transformer; appropriately timed opposing loading can set declared compliance, but stronger fixed prewiring dominates this domain. | 441 |
 | 442 · live-strain-exchange | [Frozen assay and full archive](experiments/442-live-strain-exchange/) | Actual incoming work can load a coupling without a separate retained setting, but structural anchor, relief timing and strong conventional fixed hardware retain their costs. | 442 |
+| 443 · orientation-location | [Frozen assay and full archive](experiments/443-orientation-location/) | Reset live orientation can outperform retained settings under short reversals only when the inverse force relation is already physically supplied; novel clearance remains separate. | 443 |
 
 ## Consolidation rule
 

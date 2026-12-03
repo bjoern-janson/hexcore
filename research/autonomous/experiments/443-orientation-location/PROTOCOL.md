@@ -1,0 +1,3 @@
+# After removing the anchor setting, where does the orientation constraint go?
+
+Freeze before implementation. Study 442 replaced a retained transformer setting with a structurally signed A reference. Remove that preassigned signed reference by allowing a fork to swivel under actual incoming B load. Determine whether the coupling can orient before the unique useful contact without moving the omitted relation into the force law, latency, or another bias. Compare physical opposite, direct and genuinely symmetry-uncommitted force families with ordinary fixed two-sided prewire, fixed sign and retained adjustment. Cross stable, reversal, recurring and novel actual loading.
