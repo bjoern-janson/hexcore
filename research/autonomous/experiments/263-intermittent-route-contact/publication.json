@@ -1,0 +1,11 @@
+{
+  "ident": 263,
+  "slug": "intermittent-route-contact",
+  "verdict": "A fair moving seed can phase-lock out of every physical opening; positive contact and majority traffic are distinct guarantees.",
+  "bundle_sha256": "2383ccf5d00fd922fa830c1141698dc13d9b9347e26c51c60db48df1779d11d2",
+  "bytes": 594466,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

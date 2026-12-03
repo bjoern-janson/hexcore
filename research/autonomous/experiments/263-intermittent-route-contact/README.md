@@ -1,0 +1,11 @@
+# A fair rotating seed can miss every physical opening
+
+A one-slot cursor gives each route an allocation every three ticks but fails on every one-tick opening in two of the three predeclared clock phases, at all tested capacities. The third phase always establishes positive flux, not necessarily useful majority flux. A two-tick opening still admits one blind phase. Three ticks suffice for some positive contact in these fixtures; even then majority service can fail for every window in one phase, as at capacity 12. The uniform baseline gives the shortcut immediate majority flow in all windows; a three-slot permanent floor guarantees contact but may be too small to deliver majority. In continuous novelty the cost-efficient rotation can instead have time to build sufficient allocation.
+
+The exact geometric explanation is a one-tick offset: a freed allocation at tick i affects physical contact at tick i+1. If at least one route had positive flux during the final closed tick, the shortcut's next allocation equals the previous reserve assignment. Width-one pulses therefore sample only a single residue class. An unveiled random reservation breaks deterministic alignment but has only one-third positive-support probability per one-tick opportunity under the matched independent condition. In the 12-unit trials it reached 29.2–33.5% of one-tick windows, depending on phase; none got majority in one tick. No general guarantee for anticipatory closures follows.
+
+A rare random-arm no-flow exception did not remove the synchronization defeat. The medium can specialize entirely to the shortcut and then lose every active flow when it closes; the prespecified closed-no-flow rule preserves inert allocations. See `VERIFICATION-NOTE.md` and the seed-40 replay. Raw per-tick snapshots are encoded as three allocation bytes per tick in each `allocations_hex` string. Replaying reconstructs flux from the scheduled lengths. Run `bash run.sh` and verify `MANIFEST.sha256`.
+
+## Canonical reproducibility archive
+
+[Download frozen evidence](evidence.zip). SHA-256 `2383ccf5d00fd922fa830c1141698dc13d9b9347e26c51c60db48df1779d11d2`. Extract and run the study's replay entry point described above or in publication.json. The clean publication replay passed. Archive is byte-identical to the originally sealed handoff.

@@ -266,6 +266,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 260 · physical-occupancy-tag | [Frozen assay and full archive](experiments/260-physical-occupancy-tag/) | Relocating one buffer unit creates material branch memory and changes reachability; returning that unit on use fails at union scope. | 260 |
 | 261 · tag-reset-interface | [Frozen assay and full archive](experiments/261-tag-reset-interface/) | A spent store can clear a material routing tag safely, but the clean boundary moves repeat-use storage offstage; local returns defeat matched pairs. | 261 |
 | 262 · renewable-route-seeds | [Frozen assay and full archive](experiments/262-renewable-route-seeds/) | A direction-blind rotating seed revives absent routing options in the parallel model; movement and cursor state constitute the price. | 262 |
+| 263 · intermittent-route-contact | [Frozen assay and full archive](experiments/263-intermittent-route-contact/) | A fair moving seed can phase-lock out of every physical opening; positive contact and majority traffic are distinct guarantees. | 263 |
 
 ## Consolidation rule
 
