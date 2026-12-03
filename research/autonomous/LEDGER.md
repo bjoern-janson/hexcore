@@ -214,6 +214,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 208 · integer-live-writer-reach | [Frozen assay and full archive](experiments/208-integer-live-writer-reach/) | A live writer still permits settled three-pulse service in 15 of 16 reload placements; six are blind, and the original inlet reload remains exactly aliased. | 208 |
 | 209 · integer-live-writer-valves | [Frozen assay and full archive](experiments/209-integer-live-writer-valves/) | No stationary single-site pressure valve survives full concurrency with the live writer; settled service reappears only at exactly five offered units. | 209 |
 | 210 · integer-live-writer-local-ready | [Frozen assay and full archive](experiments/210-integer-live-writer-local-ready/) | A current inlet-edge readiness check recovers all 28 calibrated live-writer programs without a global observer, but never draws alongside active unobserved events. | 210 |
+| 211 · integer-live-distal-ready | [Frozen assay and full archive](experiments/211-integer-live-distal-ready/) | A one-edge inlet gate tolerates actual co-enabled distal coupling in 304 of 700 exact assignments; nearer coupling frequently fails. | 211 |
 
 ## Consolidation rule
 

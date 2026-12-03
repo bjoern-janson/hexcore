@@ -1,0 +1,11 @@
+{
+  "ident": 211,
+  "slug": "integer-live-distal-ready",
+  "verdict": "A one-edge inlet gate tolerates actual co-enabled distal coupling in 304 of 700 exact assignments; nearer coupling frequently fails.",
+  "bundle_sha256": "a18734500f9376950617084466a9e3e65b823a77fd09fc0121d9ee4225b5de46",
+  "bytes": 153712,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
