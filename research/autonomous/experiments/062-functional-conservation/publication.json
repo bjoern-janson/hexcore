@@ -1,0 +1,11 @@
+{
+  "ident": 62,
+  "slug": "functional-conservation",
+  "verdict": "Every internal chord defeats universal physical reuse with the old decoder, including parity-preserving edits.",
+  "bundle_sha256": "df0e58cdcb3bbcae4995b28bb29053e6e95cd6e10b6aadd15b6410fa9e19fc67",
+  "bytes": 10307,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\" \u203a exit 0",
+  "entrypoint": "sha256sum -c MANIFEST.sha256 && python -m unittest -q && tmp=$(mktemp -d) && python assay.py > \"$tmp/results.json\" && cmp results.json \"$tmp/results.json\""
+}

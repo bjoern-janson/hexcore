@@ -65,6 +65,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 059 · context-feedback | [Frozen assay and full archive](experiments/059-context-feedback/) | Error-return pulses choose an existing context; delay and novelty defeat broader adaptability. | 59 |
 | 060 · parity-topology | [Frozen assay and full archive](experiments/060-parity-topology/) | Cross-weight edits destroy the old parity invariant; topology changes what persistent information survives. | 60 |
 | 061 · context-interface | [Frozen assay and full archive](experiments/061-context-interface/) | New conserved charges do not become usable under the old compatible query and write ports. | 61 |
+| 062 · functional-conservation | [Frozen assay and full archive](experiments/062-functional-conservation/) | Every internal chord defeats universal physical reuse with the old decoder, including parity-preserving edits. | 62 |
 
 ## Consolidation rule
 
