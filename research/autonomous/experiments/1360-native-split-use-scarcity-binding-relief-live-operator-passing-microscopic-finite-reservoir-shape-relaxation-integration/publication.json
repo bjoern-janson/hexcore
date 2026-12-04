@@ -1,0 +1,11 @@
+{
+  "ident": 1360,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-finite-reservoir-shape-relaxation-integration",
+  "verdict": "Integrate finite prewetting with passively formed conductance.",
+  "bundle_sha256": "50d2d67e54475cc4c79a80eb2d2e98e6ff9571dda1f6649e49932db37c737464",
+  "bytes": 6186374,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
