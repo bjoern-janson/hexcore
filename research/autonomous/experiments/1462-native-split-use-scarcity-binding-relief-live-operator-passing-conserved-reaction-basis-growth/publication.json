@@ -1,0 +1,11 @@
+{
+  "ident": 1462,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reaction-basis-growth",
+  "verdict": "Internal reaction forms useful force directions while the old central trajectory is exact only under closed external dynamics.",
+  "bundle_sha256": "b6ea16783b25247956b1c8ed8cabc0f9cd6cb00c9e6848985981cd3ca3838d88",
+  "bytes": 933120,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
