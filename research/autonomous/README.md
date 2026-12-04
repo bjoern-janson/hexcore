@@ -257,3 +257,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 117](consolidations/117.md) distinguishes a missing physical branch from an unknown one, and verifies actual work-funded travel and contact without treating a later independent role as an early observable.
 
 [Consolidation 118](consolidations/118.md) distinguishes true reusable travel and placed work from old itinerary information. A genuine common pool makes early placement unnecessary in the tested two-duty composition.
+
+[Consolidation 119](consolidations/119.md) joins the three intervention sites in an affordable contingent decision problem and tests conserved portable custody with honest refusal against the exact conventional policy.

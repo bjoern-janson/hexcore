@@ -312,3 +312,5 @@ A material can respond without a global role selector if a real input brings exa
 ## Physical mobility and correct reuse of conserved stock (118)
 
 Actual prior work can create accessible future position or work without information about which particular independent role will matter. At matched physical conditions, traffic labels have no performance implication. Location and true energy draw shape affordable continuations. The strongest composition does not always need distributed prior placement: one common mouth with actual fused and paid operations supports the tested additional cases without knowing future role. [Consolidation 118](consolidations/118.md).
+
+The key invariant is real causal action feasibility across every compatible world, not a reconstruction of world identity. Held stock can remove a forecast but does not remove actuator geometry, refusal scope, competition, or contact time. [Consolidation 119](consolidations/119.md).

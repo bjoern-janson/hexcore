@@ -253,3 +253,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **1161–1170 · Real movement opportunities can expand without predicting a role.** Incoming physical geometry can supply an actual missing direction; real old work can supply future travel but cannot reveal a role outside its presence window. [Consolidation 117](consolidations/117.md).
 
 - **1171–1180 · Physical preparation does not imply prediction.** At matched starting contact, reflected movement of unrelated cargo preserves as many balanced future options as useful old cargo. Genuine work can later be carried, deposited or used from one shared mouth at different real costs. [Consolidation 118](consolidations/118.md).
+
+Affordable contingent policy reduces retention in 26/720 finite families; actual portable charge and authentic refusal compose in 574 paired fixtures, but equal-interface contextual policy reaches 854. [Consolidation 119](consolidations/119.md).

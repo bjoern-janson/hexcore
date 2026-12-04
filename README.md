@@ -229,3 +229,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 117](research/autonomous/consolidations/117.md) tests whether actual contacts supply missing physical branches and usable evidence. Old work can fund real exploration, not identify an independent role that has not arrived.
 
 [Consolidation 118](research/autonomous/consolidations/118.md) compares matched co-travel and conserved physically placed work. It verifies one setting where actual shared stock preserves future options without predicting the task or setting an extra trail.
+
+[Adaptive corrective capacity](research/autonomous/consolidations/119.md) now distinguishes preserved distinctions, observations and affordable action rather than identifying adaptability with any one of them. A contingent plan must be physically executable on each possible path; successful composition remains bounded by geometry, real stock and concurrent use.
