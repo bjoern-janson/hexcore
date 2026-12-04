@@ -1,0 +1,11 @@
+{
+  "ident": 581,
+  "slug": "physical-minimum-live-slot-cue",
+  "verdict": "One truthful slot-critical relational bit is necessary and sufficient in the two-live-job ordering cut; shared lifetimes let authentic FIFO substitute.",
+  "bundle_sha256": "30cc726fe6e945f3ce94ba06afeccb9765fb2ddf4e8a132f61e078f833a5856c",
+  "bytes": 7515,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
