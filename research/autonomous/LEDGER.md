@@ -626,6 +626,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 620 · integrated-aggregate-then-fanout | [Frozen assay and full archive](experiments/620-integrated-aggregate-then-fanout/) | Real proof assembly with unique inputs lets the resulting single-scope certificate fan out safely; duplicated upstream support remains invalid. | 620 |
 | 621 · conserved-receipt-routing | [Frozen assay and full archive](experiments/621-conserved-receipt-routing/) | Real one-per-source conserved receipt grains prevent duplicate ancestry without unique paths, but strict service still needs real routing. | 621 |
 | 622 · conserved-receipt-generation | [Frozen assay and full archive](experiments/622-conserved-receipt-generation/) | Real one-per-source grains need genuine generation custody; known safe clearance may serialize and sacrifice otherwise viable fresh work. | 622 |
+| 623 · minimum-live-receipt-lanes | [Frozen assay and full archive](experiments/623-minimum-live-receipt-lanes/) | Real clearance allows minimum simultaneous lane width, while fixed temporal reuse can violate documented scope even when enough lanes exist. | 623 |
 
 ## Consolidation rule
 
