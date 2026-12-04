@@ -1,0 +1,11 @@
+{
+  "ident": 1118,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-return-powered-reset-stroke",
+  "verdict": "The measured gain from reset coupling did not require useful recapture.",
+  "bundle_sha256": "85da4c6ca0761b410dc35f41b5c51e04a786902a27fdd04a9c7ae5be94dbdd7c",
+  "bytes": 13347,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

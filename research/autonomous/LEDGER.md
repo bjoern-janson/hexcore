@@ -1121,6 +1121,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1115 · native-split-use-scarcity-binding-relief-live-operator-passing-matched-peak-work-envelope | [Frozen assay and full archive](experiments/1115-native-split-use-scarcity-binding-relief-live-operator-passing-matched-peak-work-envelope/) | Recovered material work cannot replace a fixed total force capacity. | 1115 |
 | 1116 · native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work | [Frozen assay and full archive](experiments/1116-native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work/) | Direct transfer cannot substitute for enough physically available work. | 1116 |
 | 1117 · native-split-use-scarcity-binding-relief-live-operator-passing-donor-in-place-provision | [Frozen assay and full archive](experiments/1117-native-split-use-scarcity-binding-relief-live-operator-passing-donor-in-place-provision/) | Residual donor work replaces a bank only while the donor can remain in custody. | 1117 |
+| 1118 · native-split-use-scarcity-binding-relief-live-operator-passing-return-powered-reset-stroke | [Frozen assay and full archive](experiments/1118-native-split-use-scarcity-binding-relief-live-operator-passing-return-powered-reset-stroke/) | The measured gain from reset coupling did not require useful recapture. | 1118 |
 
 ## Consolidation rule
 
