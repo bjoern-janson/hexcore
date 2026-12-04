@@ -1,0 +1,11 @@
+{
+  "ident": 1349,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-physical-origin-collar",
+  "verdict": "Replace an internal reference count by real blocking loads.",
+  "bundle_sha256": "304b29a9f289c82cc190bec8d64fbec70cbb5db91df20cbf4c7707638876612c",
+  "bytes": 14599,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
