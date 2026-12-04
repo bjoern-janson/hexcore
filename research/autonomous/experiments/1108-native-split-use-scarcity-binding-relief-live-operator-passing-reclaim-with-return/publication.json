@@ -1,0 +1,11 @@
+{
+  "ident": 1108,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reclaim-with-return",
+  "verdict": "The final real return reopens shared ingress without a separate act.",
+  "bundle_sha256": "bfbed5669dc444e1b0aff20a38aafae793999fb97604dd68638932d37106a713",
+  "bytes": 22095,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

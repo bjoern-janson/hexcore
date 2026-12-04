@@ -1111,6 +1111,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1105 · native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence | [Frozen assay and full archive](experiments/1105-native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence/) | True exclusive incidence can replace a claim pulse mark. | 1105 |
 | 1106 · native-split-use-scarcity-binding-relief-live-operator-passing-drained-face-provenance | [Frozen assay and full archive](experiments/1106-native-split-use-scarcity-binding-relief-live-operator-passing-drained-face-provenance/) | A drained physical phase replaces a permanently private contact face at a deadline cost. | 1106 |
 | 1107 · native-split-use-scarcity-binding-relief-live-operator-passing-tail-releases-custody | [Frozen assay and full archive](experiments/1107-native-split-use-scarcity-binding-relief-live-operator-passing-tail-releases-custody/) | A true last-body release removes a separate test, not the best whole-service deadline. | 1107 |
+| 1108 · native-split-use-scarcity-binding-relief-live-operator-passing-reclaim-with-return | [Frozen assay and full archive](experiments/1108-native-split-use-scarcity-binding-relief-live-operator-passing-reclaim-with-return/) | The final real return reopens shared ingress without a separate act. | 1108 |
 
 ## Consolidation rule
 
