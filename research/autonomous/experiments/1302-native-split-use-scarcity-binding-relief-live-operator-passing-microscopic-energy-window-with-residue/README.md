@@ -1,0 +1,5 @@
+# Study 1302: an energy window has to include actual inherited work
+
+Exact least-new-work search identifies an integer interval: the cap must permit every open fixture's required work, yet be below every vetoed fixture's corresponding drive threshold. Out of 1,296 parameter families, clean or physically charged total-cap scope separates 473. Capping new supply alone while actual residual energy is available separates only 427. Real disposal and lost tick budget reduces the count to 276, or 230 when its timing does not also let the veto engagement gain time. Cases with no physical opposition are not rescued by a supply policy. No strict rate-only separator was found under this sweep; do not credit it as a new control mechanism.
+
+These are energy bookkeeping and true work reachability results, not sensing or controller claims. Counting prior reserve in the same constrained capacity matters, and discharging it as a separate act is not free. Independent budget-based simulation agrees with the direct minimum search.

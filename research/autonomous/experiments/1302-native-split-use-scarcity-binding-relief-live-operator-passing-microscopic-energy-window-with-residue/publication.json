@@ -1,0 +1,11 @@
+{
+  "ident": 1302,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-energy-window-with-residue",
+  "verdict": "Real prior work can defeat a shared energy window.",
+  "bundle_sha256": "5cc3f439bab62f8c7c3f2ed5285328538262c77d10917cd40d97868007e008b2",
+  "bytes": 7590,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
