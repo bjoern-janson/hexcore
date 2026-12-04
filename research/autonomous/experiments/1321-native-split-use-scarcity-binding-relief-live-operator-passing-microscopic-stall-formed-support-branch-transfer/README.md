@@ -1,0 +1,5 @@
+# Study 1321: only actual shared-prefix footholds help a branch that has not been reached
+
+Genuinely earned material on the old branch remains exactly there. A previously untouched or newly connected path may reuse a real shared prefix, but an identical index on another arm is not a physical foothold. In 720 finite families, last-stall deformation yields 191 later completions on the old branch and 86 on a genuinely new C, against 29 and 34 without any shape. Only 13 layouts protect all three later scopes versus 5 for randomly allocating real reached strain, and 59 for a strong historical plan chosen with later branch hindsight. Exact placement for the old goal still outruns training without a relevance model.
+
+This tests an actual transfer boundary, not a result that all useful engineering generalizes. Some old private supports are crucial and cannot benefit new paths without real material relocation. The new branch was never entered before the cue; the only initial hold benefits there came from genuinely shared coordinates.
