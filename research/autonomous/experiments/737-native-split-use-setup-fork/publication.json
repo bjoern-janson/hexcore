@@ -1,0 +1,11 @@
+{
+  "ident": 737,
+  "slug": "native-split-use-setup-fork",
+  "verdict": "One true setup tick creates a shared-prefix cut that actual completed reset can sometimes remove.",
+  "bundle_sha256": "3ce01071fe509b54493e7f11b8550fc4d303e01dd36d4dde6fcf86b8899c52e7",
+  "bytes": 7234,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
