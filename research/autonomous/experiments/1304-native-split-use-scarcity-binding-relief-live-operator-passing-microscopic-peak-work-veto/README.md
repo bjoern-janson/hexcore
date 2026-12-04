@@ -1,0 +1,5 @@
+# Study 1304: a real indivisible high-work step can outlast unlimited refill
+
+With continuing refill and no alternative path, a settled guard stops an eventual stroke exactly if some indivisible step costs more than the instantaneous reservoir cap; cumulative opposition alone does not. Waiting can pay each affordable step in turn. At identical total opposition the last-step concentrated profile yields 812 unsafe crossings against 2,531 uniformly spread across 4,032 timing/cap/friction fixtures. A front peak can be passed before true opposition engages, and a single peak is vulnerable to its own removal. Finite deadlines and continuous capacity are distinct boundaries.
+
+With at most one independently absent restraint on a now fully engaged path, two independent over-cap steps are necessary and sufficient for indefinite safety. With uniform open friction f<=C, the minimum additional integer opposition is 2(C−f+1), confirmed by finite exhaustive work compositions. Time-delayed, fragmented or physically bypassable peaks do not inherit that guarantee.
