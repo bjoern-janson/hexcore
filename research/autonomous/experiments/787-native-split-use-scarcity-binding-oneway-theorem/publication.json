@@ -1,0 +1,11 @@
+{
+  "ident": 787,
+  "slug": "native-split-use-scarcity-binding-oneway-theorem",
+  "verdict": "One-way actual relief is sufficient for all unit arrivals in the fixed two-seat model.",
+  "bundle_sha256": "68dfc765593e7a0e24c2206c59a28eb15453753c95a224a15b24328893e9374e",
+  "bytes": 7929,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

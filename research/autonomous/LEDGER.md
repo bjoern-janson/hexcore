@@ -790,6 +790,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 784 · native-split-use-scarcity-binding-relief-route | [Frozen assay and full archive](experiments/784-native-split-use-scarcity-binding-relief-route/) | True relief recovers compatible work but may accelerate damage elsewhere. | 784 |
 | 785 · native-split-use-scarcity-binding-relief-safety | [Frozen assay and full archive](experiments/785-native-split-use-scarcity-binding-relief-safety/) | Actual receiver headroom guards safety but leaves a same-prefix placement cut. | 785 |
 | 786 · native-split-use-scarcity-binding-relocatable-stress | [Frozen assay and full archive](experiments/786-native-split-use-scarcity-binding-relocatable-stress/) | A real movable delivered burden can restore options without new stock. | 786 |
+| 787 · native-split-use-scarcity-binding-oneway-theorem | [Frozen assay and full archive](experiments/787-native-split-use-scarcity-binding-oneway-theorem/) | One genuine direction removes foreknowledge throughout the fixed two-seat unit model. | 787 |
 
 ## Consolidation rule
 
