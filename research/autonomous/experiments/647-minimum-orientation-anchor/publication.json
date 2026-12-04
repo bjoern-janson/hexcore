@@ -1,0 +1,11 @@
+{
+  "ident": 647,
+  "slug": "minimum-orientation-anchor",
+  "verdict": "One true physical direction can align the current action without identifying the full frame; parallel anchors do not increase scope.",
+  "bundle_sha256": "d2b3157fff397c6b7780feab9d4e5c7add09ef51116b08a60f59823b24cbf2fa",
+  "bytes": 8281,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

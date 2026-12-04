@@ -650,6 +650,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 644 · native-pair-orientation-code | [Frozen assay and full archive](experiments/644-native-pair-orientation-code/) | Exact ternary correction is the physical pair-versus-complement orientation quotient, replacing a sender lookup under genuine geometry. | 644 |
 | 645 · native-pair-translation-repair | [Frozen assay and full archive](experiments/645-native-pair-translation-repair/) | Actual pair displacement and local physical translation remove both arbitrary lookup tables in the scoped three-slot geometry. | 645 |
 | 646 · native-orientation-scope-boundary | [Frozen assay and full archive](experiments/646-native-orientation-scope-boundary/) | Real pair translation needs the complement to have an accessible meeting slot; an extra nominal slot does not supply it. | 646 |
+| 647 · minimum-orientation-anchor | [Frozen assay and full archive](experiments/647-minimum-orientation-anchor/) | One authentic matching displacement may certify the desired action without resolving either the other modes or absolute coordinates. | 647 |
 
 ## Consolidation rule
 
