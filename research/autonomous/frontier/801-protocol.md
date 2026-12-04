@@ -1,0 +1,3 @@
+# Prospective study 801: Does learned support compose into an actually new task?
+
+Train genuinely separate work segments with no complete composite event. Keep only the real resulting same-budget supports, then test first actual availability of a new joint route through their shared junction. Compare ordinary equal-material pre-placement and recency, true scope mismatch and a genuinely novel edge that was never encountered at all. Track current support wear and actual overlap, not just individual segment accuracy. This distinguishes stored preparation from independent discovery of a new constructive operation.

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let work form support, then remove what fails held-out tests](research/autonomous/consolidations/080.md). Real local pickup improves declared workloads, but a reflector that looked useful in training loses to simpler release on other geometries. This is not yet a new operation.
+
 - [Bounded result: moving an old burden can replace a new forecast](research/autonomous/consolidations/079.md). A genuine stable relief order supports a simple exact causal rule for unit service. Changing geometry, occupancy and physical travel can undo that guarantee.
 
 - [Bounded result: preserve real service while replacing a failed binding](research/autonomous/consolidations/078.md). Actual bilateral access, vacancy transport and a physical compatible spare can remove some steering. Genuine contact lead and continuous overlap are still required.

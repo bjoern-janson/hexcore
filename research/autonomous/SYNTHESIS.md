@@ -218,3 +218,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [078: scarcity with genuine live repair](consolidations/078.md) retains an exploratory negative and a scoped positive. Conserved scarcity-driven rotation outperforms random but not honest strong current access; genuinely reachable spare plus independent real custody can preserve service during a directed reconfiguration.
 
 [079: stable and changing relief scope](consolidations/079.md) exposes the difference between safe local action and horizon-wide appropriate allocation. Real topology can eliminate the need for foresight in an exact family, but its own failure, occupancy or timing may restore the same information gap.
+
+[080: work-made support](consolidations/080.md) retains exploratory native gains and sharply rejects unnecessary return machinery. Neither established bracing patterns nor a valid action at a familiar port proves adaptivity in a newly composed role.

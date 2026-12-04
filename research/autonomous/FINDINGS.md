@@ -175,3 +175,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **771–780.** True bilateral access, genuine seeded vacancy and continuous support overlap replace selected state or control within physical scope. Honest live motion and separate relief enable bounded durable repair. [Consolidation 078](consolidations/078.md).
 
 - **781–790.** Rate limiting grants real lead, genuine one-way relocation supports exact fixed-order unit admission, and actual additional time or a genuinely compatible berth preserves the tested expanded option. [Consolidation 079](consolidations/079.md).
+
+- **791–800.** Actual work can install useful local static support; current-only pickup and true bounded side placement preserve repeated performance. Held-out results favor removing the reflector rather than preserving it. [Consolidation 080](consolidations/080.md).

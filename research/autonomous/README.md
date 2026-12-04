@@ -179,3 +179,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 078](consolidations/078.md) tests conserved scarcity feedback against stronger controls and then follows real vacancy through continuous repair. [Integration 065](integration/live-binding-bridge/) handles actual spare custody.
 
 [Consolidation 079](consolidations/079.md) traces genuine strain lead and stable ordered relief through changing berth availability. [Integration 066](integration/retained-relief-scope/) records the actual joint continuation test.
+
+[Consolidation 080](consolidations/080.md) records real work-made supports and defeat of the extra reflector. [Integration 067](integration/earned-bracing-without-reflector/) preserves simpler native placement and states its limits.
