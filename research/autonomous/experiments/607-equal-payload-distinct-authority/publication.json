@@ -1,0 +1,11 @@
+{
+  "ident": 607,
+  "slug": "equal-payload-distinct-authority",
+  "verdict": "Identical payload can be pooled, but independent withdrawal still requires a distinction for each real scope.",
+  "bundle_sha256": "bf42a99cbc3caf156b3b68b0a962ba34a4424ef3dd0d542f836bc832e78c47dd",
+  "bytes": 36803,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
