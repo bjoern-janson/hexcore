@@ -1175,6 +1175,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1169 · native-split-use-scarcity-binding-relief-live-operator-passing-located-role-probe | [Frozen assay and full archive](experiments/1169-native-split-use-scarcity-binding-relief-live-operator-passing-located-role-probe/) | A useful tactile distinction must be physically reachable. | 1169 |
 | 1170 · native-split-use-scarcity-binding-relief-live-operator-passing-located-guide-and-real-recovery-integration | [Frozen assay and full archive](experiments/1170-native-split-use-scarcity-binding-relief-live-operator-passing-located-guide-and-real-recovery-integration/) | Real old work can fund later travel without revealing a future role. | 1170 |
 | 1171 · native-split-use-scarcity-binding-relief-live-operator-passing-real-traffic-carries-explorer | [Frozen assay and full archive](experiments/1171-native-split-use-scarcity-binding-relief-live-operator-passing-real-traffic-carries-explorer/) | Real spare old transport can preserve independently useful future mobility. | 1171 |
+| 1172 · native-split-use-scarcity-binding-relief-live-operator-passing-colocated-traffic-counterfactual | [Frozen assay and full archive](experiments/1172-native-split-use-scarcity-binding-relief-live-operator-passing-colocated-traffic-counterfactual/) | Matched co-located travel has no inherent old-role advantage. | 1172 |
 
 ## Consolidation rule
 

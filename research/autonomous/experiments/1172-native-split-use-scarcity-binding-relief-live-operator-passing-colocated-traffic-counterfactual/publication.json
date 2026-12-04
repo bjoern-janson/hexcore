@@ -1,0 +1,11 @@
+{
+  "ident": 1172,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-colocated-traffic-counterfactual",
+  "verdict": "Matched co-located travel has no inherent old-role advantage.",
+  "bundle_sha256": "9216cf0bdf048bffcffe5a7e0b77240e13cfcfa88debd6fced0734a7fb2f3ab8",
+  "bytes": 16638,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
