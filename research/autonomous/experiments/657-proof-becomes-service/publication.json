@@ -1,0 +1,11 @@
+{
+  "ident": 657,
+  "slug": "proof-becomes-service",
+  "verdict": "Genuine common same-event service saves real timing, but at-site prepaid units do not improve worst-branch stock in this balanced fixture.",
+  "bundle_sha256": "95b1cbf5cbf450dbb1d53204d5f7c11f571212095e7570ad04875044a3e33d1b",
+  "bytes": 40375,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
