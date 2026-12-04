@@ -1,0 +1,11 @@
+{
+  "ident": 921,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-blind-reclosure",
+  "verdict": "Free full board evidence cannot be removed blindly; honest exterior and nearby paid contacts restore a bounded subset.",
+  "bundle_sha256": "7875cfa10420526ebb496cee79188e5549ea839073bbceca855e79f4bee615db",
+  "bytes": 108190,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

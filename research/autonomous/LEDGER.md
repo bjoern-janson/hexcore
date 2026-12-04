@@ -924,6 +924,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 918 · native-split-use-scarcity-binding-relief-live-operator-passing-overlap-bridge | [Frozen assay and full archive](experiments/918-native-split-use-scarcity-binding-relief-live-operator-passing-overlap-bridge/) | One real class-changing bridge removes the safe separator; a true neutral bridge adds speed without changing eventual reach. | 918 |
 | 919 · native-split-use-scarcity-binding-relief-live-operator-passing-live-bridge-fit | [Frozen assay and full archive](experiments/919-native-split-use-scarcity-binding-relief-live-operator-passing-live-bridge-fit/) | Historical fit and a source pin can fail; genuine shared-site custody or live material comparison prevents stale neutral permission. | 919 |
 | 920 · native-split-use-scarcity-binding-relief-live-operator-passing-revalidated-overlap-integration | [Frozen assay and full archive](experiments/920-native-split-use-scarcity-binding-relief-live-operator-passing-revalidated-overlap-integration/) | Independent ambient work and recurring paired service compose under honest new scope, but not a fixed old exterior or all live bridges. | 920 |
+| 921 · native-split-use-scarcity-binding-relief-live-operator-passing-blind-reclosure | [Frozen assay and full archive](experiments/921-native-split-use-scarcity-binding-relief-live-operator-passing-blind-reclosure/) | Free full board evidence cannot be removed blindly; honest exterior and nearby paid contacts restore a bounded subset. | 921 |
 
 ## Consolidation rule
 
