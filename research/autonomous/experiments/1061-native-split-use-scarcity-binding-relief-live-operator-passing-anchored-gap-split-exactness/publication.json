@@ -1,0 +1,11 @@
+{
+  "ident": 1061,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-anchored-gap-split-exactness",
+  "verdict": "One true anchored vacancy can be represented by its local split, with exact paid transport and release semantics.",
+  "bundle_sha256": "636bea03e15efdb223f26f330e47a7fe0f1b66d01cdb4c982ee0d182408beec0",
+  "bytes": 164008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
