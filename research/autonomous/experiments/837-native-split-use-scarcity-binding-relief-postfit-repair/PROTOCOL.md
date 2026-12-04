@@ -1,0 +1,3 @@
+# 837: Can a single authentic fit verdict repair a blind move word after it acted?
+
+The last cycle removed a dedicated read only when a real work outcome selected a continuation. Here the only cue is genuine acceptance or rejection of the whole arranged stock from a real socket. Does that one bit still suffice after a blind program has merged other distinctions? Test exact reachable corrective operations, not just detecting that something went wrong. Compare fixed programs with no cue, one truthful start contact/read, a work-outcome bit, and one real terminal fit verdict with physically returned stock. No decoder sees the original input or explicitly receives the desired final arrangement.

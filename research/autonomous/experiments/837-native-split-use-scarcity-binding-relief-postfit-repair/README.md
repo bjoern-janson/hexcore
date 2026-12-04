@@ -1,0 +1,7 @@
+# 837: Truthful rejection can drive repair, unless the failed stocks alias
+
+A single real fit response lets 1,598 of 6,264 fixed first words finish exactly with an ordinary one-word correction on rejection. A hard alias defeats 4,658: two really rejected jobs can return identical current stock while requiring different finals. In eight other cases there is no such alias, yet the allowed fixed pair/swap operations cannot realize the needed correction. A lost unit on rejected work defeats every exact repair in this closed plant, even when the response is true.
+
+Shortest exact completion takes six ticks under the declared fit and return delays: try D→A, accept if the actual socket verifies the resulting shape, and on genuine rejection run C→B, B→A, D→C on the returned stock. The first step plus repair costs at most four attempted operations. A proactive productive receipt can instead choose those movements before terminal transport. At five ticks at most fifteen of sixteen initial stocks complete among policies that eventually correct them all. For the best exact policy the average completion over uniform stock is 15/4 ticks.
+
+The environment has physically retained the earlier shape needed to issue a truthful fit result. That is real side information, not an evaluation result created internally, and it may come too late to preserve the same affordance. Authentic checking, actual return, stock integrity and available corrective actions are distinct requirements.
