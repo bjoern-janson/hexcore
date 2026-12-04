@@ -1,0 +1,11 @@
+{
+  "ident": 1390,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-variable-arity-operator-integration",
+  "verdict": "Integrate physical primitive formation with self-terminating variable arity.",
+  "bundle_sha256": "063c38a7d41beb297635a4003b69a97bd4c7a60472f067ba7bd8622b5d905470",
+  "bytes": 1757275,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
