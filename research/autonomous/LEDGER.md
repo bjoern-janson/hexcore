@@ -607,6 +607,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 601 · geometry-grounded-priority | [Frozen assay and full archive](experiments/601-geometry-grounded-priority/) | True narrow before wide contact works only when real nesting and time are available; hidden fit defects can reverse the required first choice. | 601 |
 | 602 · fixed-crossing-inventory-no-go | [Frozen assay and full archive](experiments/602-fixed-crossing-inventory-no-go/) | Additional real stock can repair the old benchmark but cannot remove a crossing obstruction to attaining the larger fixed inventory’s full offline frontier. | 602 |
 | 603 · provisional-crossing-custody-width | [Frozen assay and full archive](experiments/603-provisional-crossing-custody-width/) | Physical provisional support avoids premature irreversible choice exactly at unresolved overlap width, with late release increasing the required capacity. | 603 |
+| 604 · nonrival-provisional-support | [Frozen assay and full archive](experiments/604-nonrival-provisional-support/) | Genuine non-rival compatible broadcast collapses provisional occupancy; real separated paths or consumptive obligations restore independent support costs. | 604 |
 
 ## Consolidation rule
 

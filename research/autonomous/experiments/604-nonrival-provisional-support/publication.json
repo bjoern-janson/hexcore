@@ -1,0 +1,11 @@
+{
+  "ident": 604,
+  "slug": "nonrival-provisional-support",
+  "verdict": "True non-rival compatible broadcast collapses provisional occupancy; real separated paths or consumptive obligations restore independent support costs.",
+  "bundle_sha256": "6d22dfddba45184587415dd4b520769b432b4d15fa9932a57ea2dcebb137b98b",
+  "bytes": 8793,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

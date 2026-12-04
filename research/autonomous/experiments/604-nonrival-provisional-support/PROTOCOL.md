@@ -1,0 +1,3 @@
+# 604. When can one provision actually support several unresolved choices?
+
+603's width bound assumes supporting one request occupies a real unit unavailable to others. Challenge that assumption with a genuinely non-rival common output. Compare a true broadcast retained signal, segmented real coverage, one readable value treated falsely as distinct consumable allocations, and actual unicast. Demand scopes must all receive the right value while unresolved, not just at admission. Ask when pair count is replaced by number of simultaneous compatible emissions, and when a real topology restores the larger bound.
