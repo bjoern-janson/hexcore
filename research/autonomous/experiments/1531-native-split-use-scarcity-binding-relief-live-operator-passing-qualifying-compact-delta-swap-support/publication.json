@@ -1,0 +1,11 @@
+{
+  "ident": 1531,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support",
+  "verdict": "Known-origin single-slip rotation validation requires actual probe coverage of every allowed fault edge; target-only decisions need less.",
+  "bundle_sha256": "ef0a281d6a7e27e1cd7ad5438f62c7f03317a5633c7b044ae573adcb6e4fa3b0",
+  "bytes": 15867,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
