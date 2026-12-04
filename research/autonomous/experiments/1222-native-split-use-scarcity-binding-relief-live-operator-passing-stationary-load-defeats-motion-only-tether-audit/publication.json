@@ -1,0 +1,11 @@
+{
+  "ident": 1222,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-stationary-load-defeats-motion-only-tether-audit",
+  "verdict": "Stationary load invalidates compatibility certified by motion-only audit.",
+  "bundle_sha256": "1c8d30563ade89e447125d6c0645559754bf3b45e5d224bfdd4a3d39290bb3df",
+  "bytes": 8796,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

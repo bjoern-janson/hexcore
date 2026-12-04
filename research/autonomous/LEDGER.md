@@ -1225,6 +1225,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1219 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service | [Frozen assay and full archive](experiments/1219-native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service/) | Rearming and source retirement earned no extra paired case. | 1219 |
 | 1220 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-pulse-and-retired-source | [Frozen assay and full archive](experiments/1220-native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-pulse-and-retired-source/) | A pulse replaces polling across two services if old reach is physically retained. | 1220 |
 | 1221 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal | [Frozen assay and full archive](experiments/1221-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal/) | A finite tether can form through actual traversal at equal material. | 1221 |
+| 1222 · native-split-use-scarcity-binding-relief-live-operator-passing-stationary-load-defeats-motion-only-tether-audit | [Frozen assay and full archive](experiments/1222-native-split-use-scarcity-binding-relief-live-operator-passing-stationary-load-defeats-motion-only-tether-audit/) | Stationary load invalidates compatibility certified by motion-only audit. | 1222 |
 
 ## Consolidation rule
 
