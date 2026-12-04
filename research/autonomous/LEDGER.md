@@ -1291,6 +1291,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1285 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-context-agnostic-dock-priority | [Frozen assay and full archive](experiments/1285-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-context-agnostic-dock-priority/) | Characterize fixed priorities across unknown initial support. | 1285 |
 | 1286 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-dock-priority | [Frozen assay and full archive](experiments/1286-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-dock-priority/) | Form priority through real cumulative contact and test exposure skew. | 1286 |
 | 1287 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-degree-compensated-contact-tour | [Frozen assay and full archive](experiments/1287-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-degree-compensated-contact-tour/) | Generate scope-complete scalar calibration on tree contacts. | 1287 |
+| 1288 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-ordinal-contact-margin | [Frozen assay and full archive](experiments/1288-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-ordinal-contact-margin/) | Prove sharp ordinal measurement margins for fixed priority. | 1288 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1288,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-ordinal-contact-margin",
+  "verdict": "Prove the exact ordinal exposure margin and sharp perturbation tolerance.",
+  "bundle_sha256": "428d19fbb19651aae862783a1bd6a944ecf6c4b4419d3127f483e81ccb8e0ee3",
+  "bytes": 8618,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
