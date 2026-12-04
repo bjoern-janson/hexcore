@@ -1,0 +1,11 @@
+{
+  "ident": 770,
+  "slug": "native-split-use-consumptive-scope-seed-integration",
+  "verdict": "Keep the mode within an episode, but do not assume it stays private across genuine use.",
+  "bundle_sha256": "7e99e6c13d0d088d321774aa2134c87f9da59d78ac56ab62e9917abfb216f797",
+  "bytes": 10176,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

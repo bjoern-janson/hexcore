@@ -773,6 +773,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 767 · native-split-use-consumptive-persistent-coin | [Frozen assay and full archive](experiments/767-native-split-use-consumptive-persistent-coin/) | Fresh draws lose a test guarantee restored by true persistent random state. | 767 |
 | 768 · native-split-use-consumptive-shared-field | [Frozen assay and full archive](experiments/768-native-split-use-consumptive-shared-field/) | Real common physical phase can replace some local random retention. | 768 |
 | 769 · native-split-use-consumptive-minimum-seed | [Frozen assay and full archive](experiments/769-native-split-use-consumptive-minimum-seed/) | Three actual persistent modes are necessary and sufficient in the bounded anonymous class. | 769 |
+| 770 · native-split-use-consumptive-scope-seed-integration | [Frozen assay and full archive](experiments/770-native-split-use-consumptive-scope-seed-integration/) | Real scope reset restores randomized robustness after actual prior work has exposed the old mode. | 770 |
 
 ## Consolidation rule
 
