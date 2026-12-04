@@ -1,0 +1,11 @@
+{
+  "ident": 1362,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flow-strain-without-consuming-cargo",
+  "verdict": "Use actual pressure work to store strain without consuming cargo.",
+  "bundle_sha256": "cfbc37539af49d9b0e56339440fee557ff7545ca5f8fe214349b835e1139ebfd",
+  "bytes": 1287379,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
