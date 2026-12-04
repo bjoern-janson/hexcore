@@ -1,0 +1,11 @@
+{
+  "ident": 585,
+  "slug": "spent-body-custody",
+  "verdict": "A spent body can replace spare absorber mass only where real old output delivery and exposure residence can coexist.",
+  "bundle_sha256": "f91c8e2296ccb7a6a2b93083a18f87651a6acc98a57e9919f05d8b3cab819962",
+  "bytes": 22976,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
