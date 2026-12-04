@@ -1,0 +1,11 @@
+{
+  "ident": 1401,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-transition-acquisition-preflight",
+  "verdict": "Preflight attainable transfer in reversible and reset state-transition families.",
+  "bundle_sha256": "1289d04224296a91ad901df5770aa63bc33deca5090fdb20c57fce342e24efaf",
+  "bytes": 75480,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
