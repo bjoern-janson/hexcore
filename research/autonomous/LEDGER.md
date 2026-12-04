@@ -1353,6 +1353,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1347 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-mark-palette-order | [Frozen assay and full archive](experiments/1347-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-mark-palette-order/) | Find the minimum material tag palette for ordered retrace. | 1347 |
 | 1348 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-receipt-released-origin-marks | [Frozen assay and full archive](experiments/1348-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-receipt-released-origin-marks/) | Retire an origin mark by actual discharge and physical lift. | 1348 |
 | 1349 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-physical-origin-collar | [Frozen assay and full archive](experiments/1349-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-physical-origin-collar/) | Replace an internal reference count by real blocking loads. | 1349 |
+| 1350 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-scoped-collar-discharge-integration | [Frozen assay and full archive](experiments/1350-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-scoped-collar-discharge-integration/) | Integrate shared recovery, scoped release and genuine recurrence. | 1350 |
 
 ## Consolidation rule
 
