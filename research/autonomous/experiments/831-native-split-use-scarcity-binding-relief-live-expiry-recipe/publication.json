@@ -1,0 +1,11 @@
+{
+  "ident": 831,
+  "slug": "native-split-use-scarcity-binding-relief-live-expiry-recipe",
+  "verdict": "True expiry breaks late feedback traps; ordinary honest feasibility gating is stronger.",
+  "bundle_sha256": "8c71c8fbf1341ccdb190e92d1adc74cba1e9eff966bc51d01ed4008d7deeb782",
+  "bytes": 1173138,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

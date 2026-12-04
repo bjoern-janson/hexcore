@@ -1,0 +1,7 @@
+# 831: A true expiry contact breaks a route trap, but an ordinary feasibility gate is stronger
+
+In the declared finite shape/deadline workloads, actual empty-socket expiry feedback improved native route retention in 28 of 36 cohorts and tied in eight. A stale timer improved 28 but harmed eight, where false expiry can unset a useful path. Genuine expiry needed a real return path after a late arrival and did not reveal actual fit while the socket was closed.
+
+In the uniform recurring, intact five-tick family at receipt lag two, native completed 3,629 of 15,360 offers. True expiry completed 9,414, a stale timer 9,462, and ordinary pre-choice known-duration gating completed 10,674 of 10,975 timely compatible opportunities. Attempted actuation declined from 50,950 native to 25,360 with expiry and 16,837 with the ordinary gate; pre-choice eligibility has its own reads. The stale timer issued 99 spurious on-time expiry signals in that cohort. Qualify against the simpler comparator rather than keeping recoil solely because it is physical.
+
+A genuinely mounted aperture matched known duration when all paths stayed intact. Under certain cuts it improved service by refusing unavailable paths earlier, but that is paid actual entry knowledge and control, not a sensorless forecast. This modeled cut sign is not guaranteed to predict obstruction after the observation. No policy discovers a new compatible suffix from expiry alone.
