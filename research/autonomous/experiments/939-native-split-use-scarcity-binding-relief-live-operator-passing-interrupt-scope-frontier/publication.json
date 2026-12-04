@@ -1,0 +1,11 @@
+{
+  "ident": 939,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-interrupt-scope-frontier",
+  "verdict": "Individually backed standby outlets need not compose into one genuinely backed scope.",
+  "bundle_sha256": "428412d1b93d57048f82911095b214c2a91859f9279c5d69f6d66e7d42ea6b24",
+  "bytes": 37466,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
