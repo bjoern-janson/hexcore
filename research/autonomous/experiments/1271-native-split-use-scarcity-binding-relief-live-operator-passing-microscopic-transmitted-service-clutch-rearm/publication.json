@@ -1,0 +1,11 @@
+{
+  "ident": 1271,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-transmitted-service-clutch-rearm",
+  "verdict": "Real pressure transmitted through held contacts modestly extends service-initiated rearm.",
+  "bundle_sha256": "befb8e098a0c0e7ffb1b8b7d4bc204caeae71a1eb14a70d362a19a15d12b7649",
+  "bytes": 13095,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
