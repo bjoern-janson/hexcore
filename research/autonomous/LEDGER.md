@@ -685,6 +685,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 679 · native-slack-dependency-wave | [Frozen assay and full archive](experiments/679-native-slack-dependency-wave/) | Genuine one-bit refusal reach computes every safe unit stroke without absolute progress readout, provided actual coupling and timing are preserved. | 679 |
 | 680 · integrated-continuous-slack-wave | [Frozen assay and full archive](experiments/680-integrated-continuous-slack-wave/) | Actual shared continuous progression composes with binary physical refusal; valid endpoints alone do not authorize independent timing. | 680 |
 | 681 · minimum-true-motion-groups | [Frozen assay and full archive](experiments/681-minimum-true-motion-groups/) | Actual tight dependence cycles set minimum co-motion group size; independent groups reduce synchronization at real stage cost. | 681 |
+| 682 · minimum-safe-motion-headway | [Frozen assay and full archive](experiments/682-minimum-safe-motion-headway/) | Real known stroke-rate dominance permits paid overlap without full serial completion, while elapsed headway and actual rate evidence stay necessary. | 682 |
 
 ## Consolidation rule
 

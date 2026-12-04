@@ -1,0 +1,11 @@
+{
+  "ident": 682,
+  "slug": "minimum-safe-motion-headway",
+  "verdict": "Real rate dominance reduces strict stages to exact minimum headways; genuine rate shift defeats nominal timing.",
+  "bundle_sha256": "b8e6174da1c2d09b643d0985fcf7eb6f05e5e47031b8f8010e886a65b9b77fe5",
+  "bytes": 15279,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
