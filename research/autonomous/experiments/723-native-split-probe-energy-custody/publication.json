@@ -1,0 +1,11 @@
+{
+  "ident": 723,
+  "slug": "native-split-probe-energy-custody",
+  "verdict": "Real retained energy can rescue post-gate work only if physically returned in time.",
+  "bundle_sha256": "a9f1223787f0875a2f2d27933a9754e7f685ab247b4f514a3768997ced21f89c",
+  "bytes": 7973,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

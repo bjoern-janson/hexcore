@@ -726,6 +726,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 720 · native-split-probe-material-integration | [Frozen assay and full archive](experiments/720-native-split-probe-material-integration/) | True arrival-and-motion coevent preserves both information and constructive material. | 720 |
 | 721 · native-split-probe-dwell | [Frozen assay and full archive](experiments/721-native-split-probe-dwell/) | An early truthful cue and genuine packet-stroke overlap impose independent deadlines. | 721 |
 | 722 · native-split-contact-powered-port | [Frozen assay and full archive](experiments/722-native-split-contact-powered-port/) | A true packet contact can power admission within dwell at a real threshold and alignment cost. | 722 |
+| 723 · native-split-probe-energy-custody | [Frozen assay and full archive](experiments/723-native-split-probe-energy-custody/) | Time and scope of physical energy return determine whether a surviving packet can perform its job. | 723 |
 
 ## Consolidation rule
 
