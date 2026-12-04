@@ -1,0 +1,11 @@
+{
+  "ident": 1259,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-extra-actuator-bypasses-far-information",
+  "verdict": "A real alternate move bypasses the far-information witness.",
+  "bundle_sha256": "6203989ee63f7a5bf23db33ee1fd43ef8c10eb7763df743811b6fa1d57bb0bb0",
+  "bytes": 19078,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
