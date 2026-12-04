@@ -1457,6 +1457,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1451 · native-split-use-scarcity-binding-relief-live-operator-passing-return-seated-new-axis | [Frozen assay and full archive](experiments/1451-native-split-use-scarcity-binding-relief-live-operator-passing-return-seated-new-axis/) | An actual returned body can create a force axis but cannot also occupy a different old location. | 1451 |
 | 1452 · native-split-use-scarcity-binding-relief-live-operator-passing-pivot-shared-old-new-bearing | [Frozen assay and full archive](experiments/1452-native-split-use-scarcity-binding-relief-live-operator-passing-pivot-shared-old-new-bearing/) | A captive physical pivot can combine old distal work and new bearing scope where real torque permits. | 1452 |
 | 1453 · native-split-use-scarcity-binding-relief-live-operator-passing-load-centered-independent-bearing | [Frozen assay and full archive](experiments/1453-native-split-use-scarcity-binding-relief-live-operator-passing-load-centered-independent-bearing/) | Actual centering preserves an independent line where mere alignment can erase it. | 1453 |
+| 1454 · native-split-use-scarcity-binding-relief-live-operator-passing-bearing-offset-contingent-scope | [Frozen assay and full archive](experiments/1454-native-split-use-scarcity-binding-relief-live-operator-passing-bearing-offset-contingent-scope/) | A well-centered bearing can erase turning work; genuine contingent position needs time. | 1454 |
 
 ## Consolidation rule
 
