@@ -1,0 +1,11 @@
+{
+  "ident": 768,
+  "slug": "native-split-use-consumptive-shared-field",
+  "verdict": "Actual environmental persistence can replace a held coin, only if physically correlated and private to the decision.",
+  "bundle_sha256": "86bf570fec43627632654596203ed2a8d35c918b97dc50fe740c52c45ff3f6af",
+  "bytes": 36381,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
