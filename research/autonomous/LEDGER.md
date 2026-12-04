@@ -1505,6 +1505,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1499 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-pivot-update | [Frozen assay and full archive](experiments/1499-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-pivot-update/) | Actual coupled movement updates a relation and can erase an earlier-role option. | 1499 |
 | 1500 · native-split-use-scarcity-binding-relief-live-operator-passing-reversible-relative-profile-integration | [Frozen assay and full archive](experiments/1500-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-relative-profile-integration/) | Actual inverse pivot return restores earlier functionality without a saved original copy. | 1500 |
 | 1501 · native-split-use-scarcity-binding-relief-live-operator-passing-affine-to-physical-nonlinearity-preflight | [Frozen assay and full archive](experiments/1501-native-split-use-scarcity-binding-relief-live-operator-passing-affine-to-physical-nonlinearity-preflight/) | Whole-table affine closure identifies where actual two-input nonlinearity enters. | 1501 |
+| 1502 · native-split-use-scarcity-binding-relief-live-operator-passing-return-formed-nonlinear-contact | [Frozen assay and full archive](experiments/1502-native-split-use-scarcity-binding-relief-live-operator-passing-return-formed-nonlinear-contact/) | Two authentic old returns form a later nonlinear gate with paid negative evidence and drain. | 1502 |
 
 ## Consolidation rule
 
