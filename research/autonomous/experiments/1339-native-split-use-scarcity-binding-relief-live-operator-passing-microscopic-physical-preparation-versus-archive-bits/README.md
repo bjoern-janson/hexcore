@@ -1,0 +1,5 @@
+# Study 1339: aligning present pose can replace some storage, and erase a later relative option
+
+Known initial geometry permits a real paid pre-alignment before a later goal is declared. In the corrected no-sensor run and matched paid-sensor controls, across 1,728 finite scopes preparation creates 156 additional collectively feasible families and reduces the number of archive symbols in 68 cases that were already individually feasible. A physical prepose selected for present absolute usefulness fails a later relative-origin test in 141 cases. A new measurement of actual coalesced pose cannot recover the old anchor; keeping the initial physical correlation or actual memory may matter for that future task.
+
+**Recorded correction.** An initial flag encoded as a nonempty string supplied accidental parity observations in the alleged no-sensor cases. The original source and raw output are preserved under discarded; only the corrected replay supports these results. The cross-study control in 1340 exposed this, and a direct no-measurement regression is included.

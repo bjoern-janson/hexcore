@@ -1342,6 +1342,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1336 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-affordance-frame-refinement | [Frozen assay and full archive](experiments/1336-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-affordance-frame-refinement/) | Separate ordinary and alternating physical interface refinements. | 1336 |
 | 1337 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contingent-correction-memory-cover | [Frozen assay and full archive](experiments/1337-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contingent-correction-memory-cover/) | Compute sufficient archives from genuinely affordable conditional policies. | 1337 |
 | 1338 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retention-under-novel-task-family | [Frozen assay and full archive](experiments/1338-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retention-under-novel-task-family/) | Test which old archive distinctions survive genuinely new goals. | 1338 |
+| 1339 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-preparation-versus-archive-bits | [Frozen assay and full archive](experiments/1339-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-preparation-versus-archive-bits/) | Correct disabled observation and audit physical prealignment. | 1339 |
 
 ## Consolidation rule
 
