@@ -1,0 +1,11 @@
+{
+  "ident": 652,
+  "slug": "minimum-co-carried-route-mark",
+  "verdict": "Physically selective route marks are needed only at conflicting observation classes; losing a possibly present mark reintroduces the original ambiguity.",
+  "bundle_sha256": "cd6014be27af850693a79696d352186994e81817a9cacf8b3151b27f625d276f",
+  "bytes": 30324,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
