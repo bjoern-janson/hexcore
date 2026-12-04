@@ -1,0 +1,11 @@
+{
+  "ident": 759,
+  "slug": "native-split-use-consumptive-mixed-game",
+  "verdict": "Longer fixed-word futures can reduce the exact advantage of real randomization.",
+  "bundle_sha256": "bdee6f34ade87a1031914611223ae59ad937ef44e00ea73a2bd0963c9c8cc961",
+  "bytes": 13461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
