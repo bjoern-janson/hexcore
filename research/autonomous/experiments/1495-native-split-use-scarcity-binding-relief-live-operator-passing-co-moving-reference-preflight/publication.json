@@ -1,0 +1,11 @@
+{
+  "ident": 1495,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-co-moving-reference-preflight",
+  "verdict": "A real calibrated co-moving relative reference cancels common group motion, not differential slip or independently unknown payload.",
+  "bundle_sha256": "1744de41f6b7f596ddb33e0a762336bd733ab62b9d4367a37d861711943b7697",
+  "bytes": 61998,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
