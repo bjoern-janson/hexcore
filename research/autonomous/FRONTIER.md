@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–610 are published. Start after the newest completed ledger entry; study 611 is the first planned step after this checkpoint.
-2. The first 610 studies are consolidated. Consolidate at 620 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–620 are published. Start after the newest completed ledger entry; study 621 is the first planned step after this checkpoint.
+2. The first 620 studies are consolidated. Consolidate at 630 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -125,3 +125,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 611, attack the supplied fanout organization
 
 [Consolidation 061](consolidations/061.md) and [Integration 048](integration/continuous-authority-frontier/) distinguish preexisting geometric compatibility from genuine formed shared service. [611 prospective protocol](frontier/611-protocol.md) asks whether authentic local phase/contact can form shared output paths before required service without a global grouping controller.
+
+## Current: 621, attack installed source-unique paths
+
+[Consolidation 062](consolidations/062.md) and [Integration 049](integration/aggregate-then-fanout/) establish the boundary between unique evidence and repeatable output. The [621 prospective protocol](frontier/621-protocol.md) tests whether actual conserved receipt stock can replace fixed inlet path uniqueness under reconvergence, costly movement and old-generation overlap.

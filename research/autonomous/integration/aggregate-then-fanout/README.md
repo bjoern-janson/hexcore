@@ -1,0 +1,5 @@
+# Integration 049: Assemble exact completeness before sharing output
+
+[Study 620](../../experiments/620-integrated-aggregate-then-fanout/) couples actual source-unique receipt admission with genuine composite fanout. Distinct upstream receipts must really account for different contracted sources. One true assembled certificate can then safely serve multiple actual receivers; receiving a duplicate downstream copy does not make a new diagnostic condition.
+
+In the 8,192 permitted directed shapes, 2,817 support bounded direct tagged multicast by the three-tick deadline. Natural tagless inlets support 1,264 and spend fewer hops than optimized direct separate delivery in 1,083 of those shapes. An extra actual assembly tick destroys every two-tick aggregate solution. These are simultaneous/independent path assumptions with real charged hops; no proof of uniformly improved work or latency. Before aggregation, simple threshold count wrongly accepts paths that carry multiple copies of one independently authentic source. No multiple-diagnostic epochs are combined here.

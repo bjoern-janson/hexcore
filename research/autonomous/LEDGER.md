@@ -736,3 +736,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 060](consolidations/060.md) covers studies 591–600. [Integration 047](integration/charged-custody/) composes authentic gap service, no-delay refill and competing stock custody. Resume from the [601 prospective protocol](frontier/601-protocol.md).
 
 [Consolidation 061](consolidations/061.md) covers studies 601–610. [Integration 048](integration/continuous-authority-frontier/) composes true compatible shared output and movable distinct authority. Resume from the [611 prospective protocol](frontier/611-protocol.md).
+
+[Consolidation 062](consolidations/062.md) covers studies 611–620. [Integration 049](integration/aggregate-then-fanout/) composes real unique source completeness with activated shared receipt delivery. Resume from the [621 prospective protocol](frontier/621-protocol.md).

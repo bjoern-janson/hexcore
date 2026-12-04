@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: acquire, place, then share evidence](research/autonomous/consolidations/062.md). A true result may have to reach someone who did not participate in gathering it. Real evidence must be source-complete before one legitimate certificate can replace repeated transmission.
+
 - [Bounded result: share content without sharing authority](research/autonomous/consolidations/061.md). A genuine common signal can replace several simultaneous support emissions. Changing who is authorized remains a distinct requirement; shared payload and extra stock do not fix every irreversible online choice.
 
 - [Bounded result: support ongoing service without forecasting future gaps](research/autonomous/consolidations/060.md). In a finite transport model, actual gap support and motion-coupled refill compose. An external request still needs a real path to available charge at its deadline, not a total stock count.

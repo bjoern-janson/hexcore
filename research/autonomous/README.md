@@ -143,3 +143,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 060](consolidations/060.md): simultaneously usable physical capacity, not inventory counted separately at each port, governs what can be preserved. Nested structure can eliminate reassignment, and true motion-coupled refill can remove forecasting, when actual competing custody stays protected.
 
 [Consolidation 061](consolidations/061.md): spare stock can repair old failures without restoring the enlarged hindsight frontier. True non-rival service may collapse overlapping output work, but separately withdrawable roles cannot simply share permission.
+
+[Consolidation 062](consolidations/062.md): actual local phase can spare a common emission. A true diagnostic may still need a genuine route to a nonparticipant, and only valid assembled evidence can be safely shared as one result.
