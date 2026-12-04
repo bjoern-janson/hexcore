@@ -1270,6 +1270,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1264 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mobile-actuator-options-after-role-switch | [Frozen assay and full archive](experiments/1264-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mobile-actuator-options-after-role-switch/) | The same completed shape can leave different physically reachable future roles. | 1264 |
 | 1265 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-actuator-parking-without-reshaping | [Frozen assay and full archive](experiments/1265-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-actuator-parking-without-reshaping/) | Physical parking alone changes which future roles are reachable. | 1265 |
 | 1266 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking | [Frozen assay and full archive](experiments/1266-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking/) | A second physical face is not equivalent to one extra parking tick. | 1266 |
+| 1267 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-clutch-versus-contact-coupling | [Frozen assay and full archive](experiments/1267-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-clutch-versus-contact-coupling/) | The ability to switch actuator modes costs a real tick. | 1267 |
 
 ## Consolidation rule
 
