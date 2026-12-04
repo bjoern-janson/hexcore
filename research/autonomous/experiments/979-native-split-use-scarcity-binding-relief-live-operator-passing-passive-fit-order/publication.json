@@ -1,0 +1,11 @@
+{
+  "ident": 979,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-fit-order",
+  "verdict": "Passive fit matches optimal order in slack scopes but real urgency and sometimes true waiting are needed.",
+  "bundle_sha256": "dde6bbf2253db77060a7fde43f53f0f39f01e04d8850c3afb335e2f82eebb7a3",
+  "bytes": 8380,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

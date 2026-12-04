@@ -982,6 +982,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 976 · native-split-use-scarcity-binding-relief-live-operator-passing-typed-reserve-compatibility | [Frozen assay and full archive](experiments/976-native-split-use-scarcity-binding-relief-live-operator-passing-typed-reserve-compatibility/) | Correct early role information does not replace a real formation tick or a genuinely compatible reserve. | 976 |
 | 977 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-typed-exchange | [Frozen assay and full archive](experiments/977-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-typed-exchange/) | One real outer piece can enable repeated reciprocal exchanges without new supply only under the matching transition law. | 977 |
 | 978 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-batch-order | [Frozen assay and full archive](experiments/978-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-batch-order/) | Actual reorder of reciprocal service reduces required stock only if real arrival and deadlines permit. | 978 |
+| 979 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-fit-order | [Frozen assay and full archive](experiments/979-native-split-use-scarcity-binding-relief-live-operator-passing-passive-fit-order/) | Passive fit matches optimal order in slack scopes but real urgency and sometimes true waiting are needed. | 979 |
 
 ## Consolidation rule
 
