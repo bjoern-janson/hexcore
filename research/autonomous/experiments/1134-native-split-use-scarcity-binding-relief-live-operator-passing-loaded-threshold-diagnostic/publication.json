@@ -1,0 +1,11 @@
+{
+  "ident": 1134,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-loaded-threshold-diagnostic",
+  "verdict": "A true loaded threshold can replace exact sensing when its deadline contact fits.",
+  "bundle_sha256": "f7986fbe794586c416053f87ef798c5949c7a192d38f821b2690169a6c3df9f7",
+  "bytes": 10810,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

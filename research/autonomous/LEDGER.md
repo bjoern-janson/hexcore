@@ -1137,6 +1137,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1131 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-generated-order | [Frozen assay and full archive](experiments/1131-native-split-use-scarcity-binding-relief-live-operator-passing-contact-generated-order/) | Contact-generated order improves productive motion but not sterile travel. | 1131 |
 | 1132 · native-split-use-scarcity-binding-relief-live-operator-passing-work-funded-exploration | [Frozen assay and full archive](experiments/1132-native-split-use-scarcity-binding-relief-live-operator-passing-work-funded-exploration/) | Recovered mechanical work can fund exploration but not a sterile cold launch. | 1132 |
 | 1133 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-stroke-vs-credit-ledger | [Frozen assay and full archive](experiments/1133-native-split-use-scarcity-binding-relief-live-operator-passing-actual-stroke-vs-credit-ledger/) | Affordable direct action can match truthful accounting without a separate balance read. | 1133 |
+| 1134 · native-split-use-scarcity-binding-relief-live-operator-passing-loaded-threshold-diagnostic | [Frozen assay and full archive](experiments/1134-native-split-use-scarcity-binding-relief-live-operator-passing-loaded-threshold-diagnostic/) | A true loaded threshold can replace exact sensing when its deadline contact fits. | 1134 |
 
 ## Consolidation rule
 
