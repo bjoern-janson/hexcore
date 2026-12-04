@@ -1,0 +1,11 @@
+{
+  "ident": 601,
+  "slug": "geometry-grounded-priority",
+  "verdict": "Genuine nested contact order can replace a ranking readout, but actual search delay and hidden defects restore the obstruction.",
+  "bundle_sha256": "2106812d58e001ded3df1bae0c499cee09c7b5a344fef5c8217c93d6b22628f3",
+  "bytes": 45594,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

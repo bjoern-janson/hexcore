@@ -604,6 +604,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 598 · carried-gap-buffer | [Frozen assay and full archive](experiments/598-carried-gap-buffer/) | One real carried holder replaces atomic service transfer only where its charge, genuine refill sites and physical deadlines jointly fit. | 598 |
 | 599 · contact-saturation-refill | [Frozen assay and full archive](experiments/599-contact-saturation-refill/) | A genuinely concurrent fill removes route forecasting by conservation dominance, but stocked charge can be stranded without a real timely return. | 599 |
 | 600 · integrated-charged-custody | [Frozen assay and full archive](experiments/600-integrated-charged-custody/) | Separate live obligations compose with actual travel-buffer service only when custody is truly rejoined at the claim or exact admitted stock is escrowed. | 600 |
+| 601 · geometry-grounded-priority | [Frozen assay and full archive](experiments/601-geometry-grounded-priority/) | True narrow before wide contact works only when real nesting and time are available; hidden fit defects can reverse the required first choice. | 601 |
 
 ## Consolidation rule
 
