@@ -1,0 +1,11 @@
+{
+  "ident": 1355,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-quantization-conductance-heldout",
+  "verdict": "Test held-out passive transport with binary local contacts.",
+  "bundle_sha256": "5134f74cf6610e9a96d7e627c5d6a6c42bbddac7d439ec7728c80d50ebedd873",
+  "bytes": 1104301,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
