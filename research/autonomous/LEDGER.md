@@ -1251,6 +1251,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1245 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-berth-retains-options-not-roles | [Frozen assay and full archive](experiments/1245-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-berth-retains-options-not-roles/) | A neutral berth holds an object, not inherent flexibility. | 1245 |
 | 1246 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role | [Frozen assay and full archive](experiments/1246-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role/) | A paid early shape transform can preserve both later roles. | 1246 |
 | 1247 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice | [Frozen assay and full archive](experiments/1247-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice/) | The true output can perform a paid shape choice directly. | 1247 |
+| 1248 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flexibility-actually-spent-by-service | [Frozen assay and full archive](experiments/1248-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flexibility-actually-spent-by-service/) | Real service can spend the flexibility that made the first use possible. | 1248 |
 
 ## Consolidation rule
 

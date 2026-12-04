@@ -1,0 +1,11 @@
+{
+  "ident": 1248,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flexibility-actually-spent-by-service",
+  "verdict": "Real service can spend the flexibility that made the first use possible.",
+  "bundle_sha256": "55957ab969492363db732d84c680358f3be86f276600a498b024a91f656c0792",
+  "bytes": 5760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
