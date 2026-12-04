@@ -1,0 +1,11 @@
+{
+  "ident": 1175,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-selective-work-deposit",
+  "verdict": "Actual past pressure does not choose useful future reserve positions here.",
+  "bundle_sha256": "f1c1e17ddae3faa5706204aa294d4caaa1c7dda2105a347f150a575c18c103bf",
+  "bytes": 33272,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
