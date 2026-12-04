@@ -1,0 +1,11 @@
+{
+  "ident": 677,
+  "slug": "weak-proof-leak-quantized-bounds",
+  "verdict": "Genuine fine per-hop witness loss kills stale cycles without changing settled integer permission, but asynchronous transient execution still fails.",
+  "bundle_sha256": "cf0aeda11864a86b7989800ce8b849c064b2b67413601f86b396569eba761bb2",
+  "bytes": 76081,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
