@@ -1,0 +1,11 @@
+{
+  "ident": 972,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-return-affordance",
+  "verdict": "Actual return sustains matching recurring transition families, not arbitrary roles or missing physical support.",
+  "bundle_sha256": "c068909f3632ca9b3850594f63dbf99368de2a42832e0a30143daf835e53b09d",
+  "bytes": 9414,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
