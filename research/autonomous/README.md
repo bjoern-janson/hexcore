@@ -353,3 +353,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 146](consolidations/146.md) distinguishes teacherless paid force formation from the defeated one-sided live-load integration. Resume at the [1461 balanced physical-contact assay](frontier/1461-protocol.md).
 
 [Consolidation 147](consolidations/147.md) retires superior learned force directions and separates useful earned physical resources from hidden custody. Resume at the [1471 constitutive tether assay](frontier/1471-protocol.md).
+
+[Consolidation 148](consolidations/148.md) closes the current run of similar mechanical fixtures and separates provenance, actual support and common repair. Resume with the [1481 vacancy-rewrite preflight](frontier/1481-protocol.md).

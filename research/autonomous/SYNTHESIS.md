@@ -412,3 +412,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## A transferred physical action is not necessarily a useful adaptive advantage
 
 [Consolidation 147](consolidations/147.md) closes the learned-force superiority claim: truly held-out jobs did use the physically formed geometry, but ordinary isotropic apparatus wins overall and unchanged stock wins the tightly priced reversal exception. What carries across substrates is a narrower principle. Genuinely coupled contact may replace separate direction selection; genuine energy capture may replace a task-specific charge; a known finite family of pressures can use one deferred physical reserve. None of those substitutions grants arbitrary future simultaneous custody, free work, or prediction.
+
+## What can be forgotten when live dependence changes?
+
+[Studies 1476–1480](consolidations/148.md) distinguish provenance from current causal support, a guarded read from unguarded performance, and knowing a problem from reaching a physical correction. Origin can be unnecessary after actual detachment. A temporary protector can physically change the measured path; subtracting its own power is insufficient under coupling. Some cases instead have paid common work possible without identifying which world is present. Reusing the actual old guard can earn such an action, but it does not make the same moving stock ready in two places.
