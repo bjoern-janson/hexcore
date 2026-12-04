@@ -1,0 +1,11 @@
+{
+  "ident": 761,
+  "slug": "native-split-use-consumptive-ladder",
+  "verdict": "Many possible stopping points reduce even fixed-future randomized protection.",
+  "bundle_sha256": "224aaeb8bc93bf58ecd4622d8df2ffbe8308842f12bc6fe689567efe61a04a72",
+  "bytes": 18284,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
