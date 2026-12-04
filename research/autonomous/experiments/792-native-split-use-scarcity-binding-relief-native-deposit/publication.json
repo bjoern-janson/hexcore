@@ -1,0 +1,11 @@
+{
+  "ident": 792,
+  "slug": "native-split-use-scarcity-binding-relief-native-deposit",
+  "verdict": "Actual side-latch coexistence removes a deposit clock cost only on compatible geometry.",
+  "bundle_sha256": "872f04daf62774cf5bb131bb7b7d338acaaeed17f0e4bf3f47b3a5715789fff6",
+  "bytes": 8631,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

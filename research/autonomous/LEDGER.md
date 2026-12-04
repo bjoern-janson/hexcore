@@ -795,6 +795,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 789 · native-split-use-scarcity-binding-relief-changes | [Frozen assay and full archive](experiments/789-native-split-use-scarcity-binding-relief-changes/) | Genuine changing later topology restores opposite required first moves. | 789 |
 | 790 · native-split-use-scarcity-binding-relief-scope-integration | [Frozen assay and full archive](experiments/790-native-split-use-scarcity-binding-relief-scope-integration/) | A preserved edge can still fail when an intervening operation really fills its receiving berth. | 790 |
 | 791 · native-split-use-scarcity-binding-relief-growth | [Frozen assay and full archive](experiments/791-native-split-use-scarcity-binding-relief-growth/) | Real contact can form a cheaper path but does not learn genuinely novel first work. | 791 |
+| 792 · native-split-use-scarcity-binding-relief-native-deposit | [Frozen assay and full archive](experiments/792-native-split-use-scarcity-binding-relief-native-deposit/) | Actual side contact can remove a separate deposition stage if real material and geometry permit. | 792 |
 
 ## Consolidation rule
 
