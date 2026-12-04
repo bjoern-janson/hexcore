@@ -1,0 +1,11 @@
+{
+  "ident": 1085,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-strain-relaxation-options",
+  "verdict": "Real passive relaxation can improve or destroy genuine counterstrain options.",
+  "bundle_sha256": "0f7d1292431109d49be8ddc10e421a6091c1a495ebdb2acb8d37d14d5bceb516",
+  "bytes": 389635,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
