@@ -1,0 +1,11 @@
+{
+  "ident": 949,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-mobile-sterility-audit",
+  "verdict": "A full truthful serial scan can miss one genuinely moving defect forever.",
+  "bundle_sha256": "35e2e7b7e1ff3314052ffc23d800727724cbfbd0524592e20594df6f345bd47d",
+  "bytes": 10590,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

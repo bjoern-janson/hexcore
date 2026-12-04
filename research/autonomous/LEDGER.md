@@ -952,6 +952,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 946 · native-split-use-scarcity-binding-relief-live-operator-passing-sterile-certificate-live-invalidation | [Frozen assay and full archive](experiments/946-native-split-use-scarcity-binding-relief-live-operator-passing-sterile-certificate-live-invalidation/) | A genuine demand contact can reopen a once sterile route without predicting what will matter. | 946 |
 | 947 · native-split-use-scarcity-binding-relief-live-operator-passing-sterility-invariant-partition | [Frozen assay and full archive](experiments/947-native-split-use-scarcity-binding-relief-live-operator-passing-sterility-invariant-partition/) | Future sterility requires an invariant fixed family, not a forecast from one successful no-op. | 947 |
 | 948 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-sterility-contact-cut | [Frozen assay and full archive](experiments/948-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-sterility-contact-cut/) | Cheap sterility surveillance relies on real ingress scope and loses to ordinary direct reads under some costs. | 948 |
+| 949 · native-split-use-scarcity-binding-relief-live-operator-passing-mobile-sterility-audit | [Frozen assay and full archive](experiments/949-native-split-use-scarcity-binding-relief-live-operator-passing-mobile-sterility-audit/) | A full truthful serial scan can miss one genuinely moving defect forever. | 949 |
 
 ## Consolidation rule
 
