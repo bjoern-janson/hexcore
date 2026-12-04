@@ -1,0 +1,11 @@
+{
+  "ident": 557,
+  "slug": "physical-vacancy-contamination",
+  "verdict": "Independent conservative ingress and egress forge local refill; ordinary external motion can make the whole occupancy snapshot identical to authorized transfer.",
+  "bundle_sha256": "6959375ee69acf9fb47c11a4cfce1ff41bd20bf5cda686776098ec22d47aae00",
+  "bytes": 7322,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -560,6 +560,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 554 · physical-donor-aperture | [Frozen assay and full archive](experiments/554-physical-donor-aperture/) | Either non-atomic movement order leaks the wrong role with two live headings; one truly closed aperture phase or physical owner restores safety. | 554 |
 | 555 · physical-closed-recovery | [Frozen assay and full archive](experiments/555-physical-closed-recovery/) | Closed exclusion can be safe yet unrecoverable after operator interruption; genuine reversals keep the latent committed/uncommitted alias unless durable physical phase is available. | 555 |
 | 556 · physical-vacancy-idempotence | [Frozen assay and full archive](experiments/556-physical-vacancy-idempotence/) | Actual send-first vacancy makes refill idempotent under real ingress protection; a contact-relative extra hold or four fixed edges for the ordered scan avoid full stop. | 556 |
+| 557 · physical-vacancy-contamination | [Frozen assay and full archive](experiments/557-physical-vacancy-contamination/) | Independent conservative ingress and egress forge local refill; ordinary external motion can make the whole occupancy snapshot identical to authorized transfer. | 557 |
 
 ## Consolidation rule
 
