@@ -1206,6 +1206,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1200 · native-split-use-scarcity-binding-relief-live-operator-passing-reflection-ordered-protected-sources | [Frozen assay and full archive](experiments/1200-native-split-use-scarcity-binding-relief-live-operator-passing-reflection-ordered-protected-sources/) | A reflected physical contact composes with custody but is defeated by conventional dispatch. | 1200 |
 | 1201 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-eroded-scope-formation | [Frozen assay and full archive](experiments/1201-native-split-use-scarcity-binding-relief-live-operator-passing-locally-eroded-scope-formation/) | Repeated contact can make a graph look orderly by destroying options. | 1201 |
 | 1202 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-is-identified-by-complete-demand-capacity | [Frozen assay and full archive](experiments/1202-native-split-use-scarcity-binding-relief-live-operator-passing-scope-is-identified-by-complete-demand-capacity/) | Complete demand capacity identifies the access multiset up to permutation. | 1202 |
+| 1203 · native-split-use-scarcity-binding-relief-live-operator-passing-regenerative-graft-of-released-scope | [Frozen assay and full archive](experiments/1203-native-split-use-scarcity-binding-relief-live-operator-passing-regenerative-graft-of-released-scope/) | A spent contact can physically expand the surviving unit’s options. | 1203 |
 
 ## Consolidation rule
 
