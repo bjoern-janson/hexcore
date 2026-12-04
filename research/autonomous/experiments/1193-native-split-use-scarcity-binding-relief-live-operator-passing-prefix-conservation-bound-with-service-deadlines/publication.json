@@ -1,0 +1,11 @@
+{
+  "ident": 1193,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-prefix-conservation-bound-with-service-deadlines",
+  "verdict": "A prefix conservation bound eliminates the selector for queued service, not individual deadlines.",
+  "bundle_sha256": "cb40879aeb1dd4a089b7e02fd4c81255af8713a831afb39c7fd1b60386ff20c2",
+  "bytes": 7518,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
