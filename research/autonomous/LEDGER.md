@@ -657,6 +657,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 651 · self-routing-shaped-receipt | [Frozen assay and full archive](experiments/651-self-routing-shaped-receipt/) | Actual arriving shape can select correct local continuation only when distinct physical histories share a genuine available action. | 651 |
 | 652 · minimum-co-carried-route-mark | [Frozen assay and full archive](experiments/652-minimum-co-carried-route-mark/) | Actual conditional marks can omit most branch history while true intact marked versus bare state remains necessary. | 652 |
 | 653 · constructive-action-hypergraph | [Frozen assay and full archive](experiments/653-constructive-action-hypergraph/) | Pairwise overlap can fail to certify one shared affordable action: a real feasible-plan cover is the exact constructive bound. | 653 |
+| 654 · cooperative-constructive-observation | [Frozen assay and full archive](experiments/654-cooperative-constructive-observation/) | Actual complementary observations can recover a shared feasible act without individual identification; empty joint cells defeat all payloads. | 654 |
 
 ## Consolidation rule
 

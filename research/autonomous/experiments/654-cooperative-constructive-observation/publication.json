@@ -1,0 +1,11 @@
+{
+  "ident": 654,
+  "slug": "cooperative-constructive-observation",
+  "verdict": "Actual complementary observations can restore constructive options, but source ambiguity can increase the minimum payload despite legitimate same-goal actions.",
+  "bundle_sha256": "2dc3527f4a8235676e78baaf2a79e95dd9d3de4c934e7e831ab20b392c3ad31a",
+  "bytes": 111978,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
