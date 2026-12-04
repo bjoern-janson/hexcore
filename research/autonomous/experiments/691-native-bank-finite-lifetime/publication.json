@@ -1,0 +1,11 @@
+{
+  "ident": 691,
+  "slug": "native-bank-finite-lifetime",
+  "verdict": "Every finite fragment lifetime admits a paired target-free defeat, with a transparent parametric proof and exact witnesses.",
+  "bundle_sha256": "d312cdd34624c2ae8de656e7579ba4db96141c9e35e6f641eaed48489d16b44d",
+  "bytes": 8632,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

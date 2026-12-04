@@ -694,6 +694,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 688 · native-bank-split-grace | [Frozen assay and full archive](experiments/688-native-bank-split-grace/) | Real one-interval split grace preserves both options on the frozen pair, but strict grace does not remove every larger cut. | 688 |
 | 689 · native-bank-grace-dominance | [Frozen assay and full archive](experiments/689-native-bank-grace-dominance/) | Admission grace matches hindsight under target-known causal synthesis; four proposed simpler priorities fail. | 689 |
 | 690 · native-bank-continuous-integration | [Frozen assay and full archive](experiments/690-native-bank-continuous-integration/) | Real stroke safety and split grace compose, but admission grace still loses target-free hindsight by three intervals. | 690 |
+| 691 · native-bank-finite-lifetime | [Frozen assay and full archive](experiments/691-native-bank-finite-lifetime/) | Every finite fragment lifetime admits a paired target-free defeat, independently verified against a transparent parametric proof. | 691 |
 
 ## Consolidation rule
 
