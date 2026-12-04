@@ -1,0 +1,11 @@
+{
+  "ident": 1353,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-local-pressure-versus-global-steady-flow",
+  "verdict": "Compare actual local fluid with ideal equilibrated pressure.",
+  "bundle_sha256": "e0b5d2a2879fd8a62b50b0f64d5dea4f07046ea1ae453f2c30c8824ca2adbe35",
+  "bytes": 121186,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
