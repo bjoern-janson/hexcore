@@ -579,6 +579,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 573 · physical-window-online-cut | [Frozen assay and full archive](experiments/573-physical-window-online-cut/) | Some physically affordable future requests require incompatible early actions before any genuine distinguishing contact; truthful remote deadline helps and stale guesses do not. | 573 |
 | 574 · physical-admission-scope | [Frozen assay and full archive](experiments/574-physical-admission-scope/) | A real prebooked commitment suffices to wait causally; a physical admission cutoff narrows scope and rejects actual originally feasible requests. | 574 |
 | 575 · neutral-local-actuation-deposit | [Frozen assay and full archive](experiments/575-neutral-local-actuation-deposit/) | A real held actuator deposit preserves later contact independently of carrier travel; dormant reserve consumes time and single stock cannot occupy both sites. | 575 |
+| 576 · physical-neutral-precommit | [Frozen assay and full archive](experiments/576-physical-neutral-precommit/) | Genuine separable early preparation preserves one contingent later use only when true return and final deadline fit; it does not satisfy hard early completion. | 576 |
 
 ## Consolidation rule
 

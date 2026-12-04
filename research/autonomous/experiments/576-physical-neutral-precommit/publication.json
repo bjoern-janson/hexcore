@@ -1,0 +1,11 @@
+{
+  "ident": 576,
+  "slug": "physical-neutral-precommit",
+  "verdict": "Genuine separable early preparation preserves one contingent later use only when true return and final deadline fit; it does not satisfy hard early completion.",
+  "bundle_sha256": "79a208102a11b1c4f51d181ff9bc4cf3c33125df158ec616f1ed7f3f4c68014a",
+  "bytes": 10343,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
