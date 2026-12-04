@@ -1,0 +1,11 @@
+{
+  "ident": 1181,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options",
+  "verdict": "Equal first service leaves genuinely different later opportunities.",
+  "bundle_sha256": "99958bd8c9741f687d7f94353c23c721b4c78fda799044fd9a29a75915658865",
+  "bytes": 114076,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
