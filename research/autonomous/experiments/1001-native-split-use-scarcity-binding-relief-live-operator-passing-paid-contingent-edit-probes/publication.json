@@ -1,0 +1,11 @@
+{
+  "ident": 1001,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-paid-contingent-edit-probes",
+  "verdict": "Adaptive probes do not lower paid sensing costs in the tested ambiguity classes; physical access relocation dominates.",
+  "bundle_sha256": "9daa5b49c785f4eaf517a817c4eef9018a29b37941e1d8c877339c2c94d595ff",
+  "bytes": 26171,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
