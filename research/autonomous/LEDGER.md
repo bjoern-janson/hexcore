@@ -716,6 +716,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 710 · native-overflow-finite-terminal-integration | [Frozen assay and full archive](experiments/710-native-overflow-finite-terminal-integration/) | Finite coupled source and sink residence carries recurrent service without instant regulation. | 710 |
 | 711 · native-sink-role-occupancy | [Frozen assay and full archive](experiments/711-native-sink-role-occupancy/) | True terminal withdrawal organizes pressure, but two empty terminals initially alias the active demand. | 711 |
 | 712 · native-sink-empty-work | [Frozen assay and full archive](experiments/712-native-sink-empty-work/) | Local physically paid failed work breaks cold alias but does not generally improve recurring service. | 712 |
+| 713 · native-suction-self-termination | [Frozen assay and full archive](experiments/713-native-suction-self-termination/) | Real completion removes a guessed stop clock, not duplicate in-flight work or silent failure. | 713 |
 
 ## Consolidation rule
 

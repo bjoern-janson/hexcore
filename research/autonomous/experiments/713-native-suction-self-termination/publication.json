@@ -1,0 +1,11 @@
+{
+  "ident": 713,
+  "slug": "native-suction-self-termination",
+  "verdict": "Actual completion removes a guessed stop timer but not prior duplicate work or unresolved-failure effort.",
+  "bundle_sha256": "7d6ed7124a165de03e673c7d716f31d6e12c3f7640c517c2c7e76675c7348cdd",
+  "bytes": 8751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
