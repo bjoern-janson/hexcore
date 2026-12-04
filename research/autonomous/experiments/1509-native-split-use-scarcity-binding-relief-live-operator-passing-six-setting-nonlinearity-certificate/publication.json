@@ -1,0 +1,11 @@
+{
+  "ident": 1509,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate",
+  "verdict": "Six jointly observed raw settings are necessary and sufficient to exclude a one-AND explanation of the exact paired cascade.",
+  "bundle_sha256": "59f9e43dad75d834b179ef4b2df8fe6b11893a46a2f43288194dc6f36237fb1b",
+  "bytes": 24719,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
