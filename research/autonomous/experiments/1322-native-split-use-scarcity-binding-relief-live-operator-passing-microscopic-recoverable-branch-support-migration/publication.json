@@ -1,0 +1,11 @@
+{
+  "ident": 1322,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-recoverable-branch-support-migration",
+  "verdict": "Actual old material can be recovered only with real custody and paid transport.",
+  "bundle_sha256": "29758e6ea807d19dc8044d1b35033030e4aceb715f71a21a390dc271861c633e",
+  "bytes": 10576,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

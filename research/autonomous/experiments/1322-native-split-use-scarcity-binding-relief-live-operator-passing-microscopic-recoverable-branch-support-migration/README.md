@@ -1,0 +1,5 @@
+# Study 1322: getting the real old support out is not the same as knowing where it is
+
+A physically obsolete support can be extracted, carried and reinstalled on a new branch only with genuine reachable placement, paid lifting and mass during transit. With clear old access, exact real migration completes 443 of 1,440 trials against 320 with the already known but stationary shape. Some strict useful paths physically detour into the old arm. Closed old entrances or an independent still-loaded duty cut strict gains to 78 from 123, although shared reachable supports can still be reused. Providing an extra real binder from the source is stronger in the clean slice. Hindsight seeded stock is explicitly acquired outside the primary constraints.
+
+A real extraction removes the same structural hold from its original place. It cannot be used twice, and exact information alone does not affect the actual reach. This is measured recoverability and time, not an estimate of whether preserving every old structure will pay.
