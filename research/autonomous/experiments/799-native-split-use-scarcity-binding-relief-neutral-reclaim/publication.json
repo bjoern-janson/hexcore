@@ -1,0 +1,11 @@
+{
+  "ident": 799,
+  "slug": "native-split-use-scarcity-binding-relief-neutral-reclaim",
+  "verdict": "Real expiry can turn old supporting work into a genuinely neutral retained option.",
+  "bundle_sha256": "f7422411b614e1536897585f82b1c098bff6704f631490f6faa6cd86404a0830",
+  "bytes": 8084,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
