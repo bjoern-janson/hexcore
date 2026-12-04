@@ -664,6 +664,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 658 · when-bound-prepay-helps | [Frozen assay and full archive](experiments/658-when-bound-prepay-helps/) | Real prepayment changes the worst achievable branch budget iff it reduces all binding expensive continuations and beats actual common alternatives. | 658 |
 | 659 · joint-budget-policy-frontier | [Frozen assay and full archive](experiments/659-joint-budget-policy-frontier/) | Exact constructive feasibility uses joint per-branch budget frontiers, not isolated minima or only supported scalar optima. | 659 |
 | 660 · integrated-contingent-resource-conversion | [Frozen assay and full archive](experiments/660-integrated-contingent-resource-conversion/) | Genuine contingent converter access expands exact physical affordability, while scalar and assumed access can issue invalid promises. | 660 |
+| 661 · conserved-contact-refill-placement | [Frozen assay and full archive](experiments/661-conserved-contact-refill-placement/) | Leaving an actually restored grain at its genuine service contact saves repeated transport but cannot originally reach all future requests. | 661 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 661,
+  "slug": "conserved-contact-refill-placement",
+  "verdict": "Leaving the truly used restored grain at genuine contact removes many return trips but does not expand all future reach or rescue unreachable first use.",
+  "bundle_sha256": "4a25efe7c6b271f044501c84a64caea4160849da9b7102eed2b6b0a50693dfce",
+  "bytes": 152728,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
