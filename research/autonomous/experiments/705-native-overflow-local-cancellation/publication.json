@@ -1,0 +1,11 @@
+{
+  "ident": 705,
+  "slug": "native-overflow-local-cancellation",
+  "verdict": "Fungible opposite pre-execution obligations cancel to optimal transport on trees; a unique-path ring defeats the local rule.",
+  "bundle_sha256": "f7ced6948f8f0ded915da134b5c215911863bf454a59ead3e737a596b0264fb1",
+  "bytes": 9332,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
