@@ -1048,6 +1048,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1042 · native-split-use-scarcity-binding-relief-live-operator-passing-moving-echo-provenance | [Frozen assay and full archive](experiments/1042-native-split-use-scarcity-binding-relief-live-operator-passing-moving-echo-provenance/) | Authentic moving echo can prove a physical relative circuit but not an uncalibrated actual carrier traversal. | 1042 |
 | 1043 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-turn-span | [Frozen assay and full archive](experiments/1043-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-turn-span/) | A full return is stronger than needed: a genuine n−1-edge sweep is the exact threshold for fixed-span reversing. | 1043 |
 | 1044 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reversible-turn-stroke | [Frozen assay and full archive](experiments/1044-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reversible-turn-stroke/) | Conserved material length implements the counter physically, with real stroke and slip defeats. | 1044 |
+| 1045 · native-split-use-scarcity-binding-relief-live-operator-passing-atomic-fifo-front-transfer | [Frozen assay and full archive](experiments/1045-native-split-use-scarcity-binding-relief-live-operator-passing-atomic-fifo-front-transfer/) | Atomic FIFO custody replaces a tracking ledger under true scoped writers, while late reentry and stale acknowledgments defeat it. | 1045 |
 
 ## Consolidation rule
 

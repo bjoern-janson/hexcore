@@ -1,0 +1,11 @@
+{
+  "ident": 1045,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-atomic-fifo-front-transfer",
+  "verdict": "Atomic FIFO custody replaces a tracking ledger under true scoped writers, while late reentry and stale acknowledgments defeat it.",
+  "bundle_sha256": "0bc692f9d010f6961515d6e0ad39c2113a2c0cf43a044dad6a534e65757a2b29",
+  "bytes": 132745,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
