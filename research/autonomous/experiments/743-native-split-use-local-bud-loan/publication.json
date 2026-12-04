@@ -1,0 +1,11 @@
+{
+  "ident": 743,
+  "slug": "native-split-use-local-bud-loan",
+  "verdict": "One real bud can expand novelty at the cost of temporarily narrower local readiness.",
+  "bundle_sha256": "538076da5c96e6e153df135606d8a27adce24dc3ef8df7fcd9c977303c176279",
+  "bytes": 8422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
