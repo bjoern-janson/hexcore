@@ -843,6 +843,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 837 · native-split-use-scarcity-binding-relief-postfit-repair | [Frozen assay and full archive](experiments/837-native-split-use-scarcity-binding-relief-postfit-repair/) | Truthful fit can drive exact repair only if genuine returned stocks and distinctions survive. | 837 |
 | 838 · native-split-use-scarcity-binding-relief-local-fit | [Frozen assay and full archive](experiments/838-native-split-use-scarcity-binding-relief-local-fit/) | A local check replaces exhaustive fitting on a known shape family with physical costs. | 838 |
 | 839 · native-split-use-scarcity-binding-relief-scope-local-fit | [Frozen assay and full archive](experiments/839-native-split-use-scarcity-binding-relief-scope-local-fit/) | One truthful fit bit cannot distinguish three real role outputs; two oriented ports suffice. | 839 |
+| 840 · native-split-use-scarcity-binding-relief-live-orbit-integration | [Frozen assay and full archive](experiments/840-native-split-use-scarcity-binding-relief-live-orbit-integration/) | Reversible same-stock search covers every finite target if actual fit captures it locally. | 840 |
 
 ## Consolidation rule
 

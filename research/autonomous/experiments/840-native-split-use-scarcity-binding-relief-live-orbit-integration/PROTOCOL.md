@@ -1,0 +1,3 @@
+# 840: Can a single mutable medium find a genuinely new compatible shape by orbit and contact?
+
+Do not force a new relevance estimator into the cell. Compose the real returned-stock repair of 837, the physically scoped contact of 832, and genuine new target roles from 839. Try a neutral physical traversal of attainable shapes using only reversible local swaps. Real fitting work can itself stop the motion; no procedure learns a model of which role was chosen. Can the same physical cell explore, preserve its stock, and actually engage arbitrary new same-stock sockets under a bounded cost? Distinguish open-ended preparation from a known physical family, and do not give the mechanism free synchronization or oracle knowledge of the target.

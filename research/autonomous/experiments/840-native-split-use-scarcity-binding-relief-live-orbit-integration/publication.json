@@ -1,0 +1,11 @@
+{
+  "ident": 840,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-integration",
+  "verdict": "Reversible same-stock search covers every finite target if actual fit captures it locally.",
+  "bundle_sha256": "c2c5219bc5447cf3653439642bc9a1135d4448ef3bfabbe42e296c162837b18a",
+  "bytes": 11670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
