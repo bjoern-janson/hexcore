@@ -1,0 +1,11 @@
+{
+  "ident": 1039,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-cargo-reverse-contact-closure",
+  "verdict": "Actual failed motion holds the role and continuing the return direction implements recapture without a stored destination.",
+  "bundle_sha256": "a2392ff924a6efd3113eb2893507628b25c02663e03e36c398d6d10cc7480164",
+  "bytes": 29766,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
