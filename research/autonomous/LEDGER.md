@@ -567,6 +567,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 561 · physical-displaced-neutral-cut | [Frozen assay and full archive](experiments/561-physical-displaced-neutral-cut/) | A real overlapping moved cut can preserve old ambiguity in place while healthy work proceeds, but uncovered, gapped or permanently sealing cases lose scope. | 561 |
 | 562 · physical-perimeter-residue | [Frozen assay and full archive](experiments/562-physical-perimeter-residue/) | Two genuine overlapping cuts do not place old stock correctly; actual recontact/return and enough retained capacity or genuine wider protection restores progress. | 562 |
 | 563 · physical-directed-empty-scan | [Frozen assay and full archive](experiments/563-physical-directed-empty-scan/) | One truthful upstream-to-downstream vacancy scan replaces the simultaneous snapshot under real directed containment; truthful backward visits can give a false global certificate. | 563 |
+| 564 · physical-topological-scan | [Frozen assay and full archive](experiments/564-physical-topological-scan/) | Accurate vacancy scanning requires a topological order of actual flow; minimum cuts for truthful audit may strand stock and cost less than live drainage. | 564 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 564,
+  "slug": "physical-topological-scan",
+  "verdict": "Accurate vacancy scanning requires a topological order of actual flow; minimum cuts for truthful audit may strand stock and cost less than live drainage.",
+  "bundle_sha256": "b133f9e3068160315ae7619641f046eca5d7631fdde36a33c6c181356423739f",
+  "bytes": 58189,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
