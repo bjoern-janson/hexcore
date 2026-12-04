@@ -1,0 +1,11 @@
+{
+  "ident": 680,
+  "slug": "integrated-continuous-slack-wave",
+  "verdict": "One-bit authentic readiness composes with continuous coverage only under real in-motion coupling and timely refusal propagation.",
+  "bundle_sha256": "9528913b762437a8572706877f3aa5ac05fa97835882c2fa6b924983ada20c55",
+  "bytes": 29373,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
