@@ -1,0 +1,11 @@
+{
+  "ident": 908,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-distance-accounting",
+  "verdict": "Equal two-tick neutral movement is fully replaceable under true joint time and distance accounting, unlike all reverse roles.",
+  "bundle_sha256": "02aadd234db3b113e2368f4c0278e025b04e1f909f147e4aad4707775bec9b7c",
+  "bytes": 31016,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
