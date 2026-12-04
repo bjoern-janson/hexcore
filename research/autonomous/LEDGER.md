@@ -721,6 +721,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 715 · native-split-helly-dimension | [Frozen assay and full archive](experiments/715-native-split-helly-dimension/) | Arbitrarily many futures can be required to expose joint incompatibility at an equal-prefix physical decision. | 715 |
 | 716 · native-split-contact-obstruction | [Frozen assay and full archive](experiments/716-native-split-contact-obstruction/) | One true directed contact repairs the fixed family, while multiple isolated groups restore a related cut. | 716 |
 | 717 · native-split-robust-center | [Frozen assay and full archive](experiments/717-native-split-robust-center/) | The directed incoming center gives the exact physical transport bound for a blind initial action. | 717 |
+| 718 · native-split-cue-cover | [Frozen assay and full archive](experiments/718-native-split-cue-cover/) | The minimum truthful cue alphabet is the physical reach cover, not full source labels. | 718 |
 
 ## Consolidation rule
 

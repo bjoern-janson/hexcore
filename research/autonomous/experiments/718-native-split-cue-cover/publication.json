@@ -1,0 +1,11 @@
+{
+  "ident": 718,
+  "slug": "native-split-cue-cover",
+  "verdict": "The minimum truthful cue alphabet is a material-reach cover, not full source identity.",
+  "bundle_sha256": "e6b3d6c957f3f5ed425f509ff7f1ab43085ce63987fe56c657bb36779f2bbe79",
+  "bytes": 7264,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
