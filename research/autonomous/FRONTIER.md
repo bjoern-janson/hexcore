@@ -317,3 +317,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: additive strain, physical scope and genuine opposed exchange
 
 [109](consolidations/109.md) distinguishes additive capacity from real actuator timing and true intermediate support. [Integration 096](integration/actual-opposed-load-and-release/) records conditional composition and simpler-control deficits. [Frozen study 1091](frontier/1091-protocol.md) tests whether actual loading makes its own future route.
+
+## Latest consolidation: actual passage, scoped support and genuine descendant timing
+
+[110](consolidations/110.md) keeps old obligations, future availability, and paid physical installation separate. [Integration 097](integration/causal-descendant-support/) composes actual route and descendant return without a reset. [Frozen study 1101](frontier/1101-protocol.md) tests a genuine bilateral interface as a replacement for retained orientation.

@@ -278,3 +278,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [108: Actual controllable support versus old cue value](consolidations/108.md) connects recoverability to truthful signal timing, genuine inventory, and constrained preparation. Baseline-preserving improvement is a physical-support claim, not evidence that an uncreated role was predictable.
 
 - [109: Actual held topology, signed strain and opposed exchange](consolidations/109.md) gives a scoped constructive simulation of split resources, prices genuine phase concurrency, and tests reuse of same held material instead of a separate adaptive module.
+
+- [110: Endogenous support custody, causal gaps and descendant work](consolidations/110.md) distinguishes present safety from future admission and authentic arrival from actual reinstall-before-use, then tests their coexistence in a real sparse route.

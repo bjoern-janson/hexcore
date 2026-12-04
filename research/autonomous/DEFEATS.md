@@ -223,3 +223,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Truthful older cues create new physical options, or passive phase switching is automatically beneficial:** paid prep and missing work limit attainable support. Independent and remapped cues, in-lane immobilized stock, and irreversible lost work give matched negative evidence. [108](consolidations/108.md).
 
 - **Equal net load or capacity means equal constructive options:** genuine intermediate order, actual return, hard stops, physically independent actuators, and useful prestrain defeat the shortcut. [109](consolidations/109.md).
+
+- **Potential opening, true output, or co-arrival implies next readiness:** real support can be stranded, actual travelers can outlast their first receipt, and arriving work can precede physical installation. [110](consolidations/110.md).
