@@ -1,0 +1,11 @@
+{
+  "ident": 802,
+  "slug": "native-split-use-scarcity-binding-relief-sink-drift",
+  "verdict": "One-way work can sink conserved braces.",
+  "bundle_sha256": "5461cdbb6ada650a07294712fbb76688095b4adf0af61b0b836b9012fbb49052",
+  "bytes": 7344,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
