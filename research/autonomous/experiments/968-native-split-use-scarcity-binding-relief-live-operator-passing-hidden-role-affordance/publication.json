@@ -1,0 +1,11 @@
+{
+  "ident": 968,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hidden-role-affordance",
+  "verdict": "Success with each future role announced does not compose into one genuinely target-hidden preparation policy.",
+  "bundle_sha256": "9145da136f0bc250e71e4dbc32a039d7cbb4c2d984205f468d8ebe0ea97cd986",
+  "bytes": 23016,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
