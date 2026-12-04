@@ -1108,6 +1108,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1102 · native-split-use-scarcity-binding-relief-live-operator-passing-portable-socket-custody | [Frozen assay and full archive](experiments/1102-native-split-use-scarcity-binding-relief-live-operator-passing-portable-socket-custody/) | A unique key preserves scope but must be physically handed off. | 1102 |
 | 1103 · native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key | [Frozen assay and full archive](experiments/1103-native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key/) | A service output can carry a unique key only at genuine contact. | 1103 |
 | 1104 · native-split-use-scarcity-binding-relief-live-operator-passing-event-opened-key-sleeve | [Frozen assay and full archive](experiments/1104-native-split-use-scarcity-binding-relief-live-operator-passing-event-opened-key-sleeve/) | Authentic claim contact can open its own protective custody. | 1104 |
+| 1105 · native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence | [Frozen assay and full archive](experiments/1105-native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence/) | True exclusive incidence can replace a claim pulse mark. | 1105 |
 
 ## Consolidation rule
 
