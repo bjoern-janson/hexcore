@@ -1,0 +1,2 @@
+# 785: Can a destination's genuine headroom, not a global schedule, make relief safe?
+784's useful overflow can accelerate damage elsewhere. Add only a real local physical relief cap tied to the accepting terminal's true remaining margin. Compare blind split, clipped route, both terminal headroom, and genuinely shared or exclusive role demand with exact foresight under the same safety bound. Charge real interventions/offer losses and distinguish doing less work from learning where to do it. Include genuine delayed or false claimed headroom.

@@ -1,0 +1,11 @@
+{
+  "ident": 785,
+  "slug": "native-split-use-scarcity-binding-relief-safety",
+  "verdict": "True headroom makes local work safe without making every such allocation foresight-optimal.",
+  "bundle_sha256": "710c0097f64fd9f1172191167251cf6d689b57b71a3b018cc7988b502fb62416",
+  "bytes": 7282,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
