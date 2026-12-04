@@ -1,0 +1,11 @@
+{
+  "ident": 1192,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-port-overflow-custody",
+  "verdict": "Local overflow and rollback earn no additional robust options.",
+  "bundle_sha256": "8c36222b3c49fdd0f1768d4ba6f44d99dd112e099accc8f6365f1d2a7cad28d4",
+  "bytes": 7444,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

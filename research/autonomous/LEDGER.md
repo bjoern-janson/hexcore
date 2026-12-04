@@ -1195,6 +1195,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1189 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-of-mutable-custody | [Frozen assay and full archive](experiments/1189-native-split-use-scarcity-binding-relief-live-operator-passing-scope-of-mutable-custody/) | A carried unit protects future service but can starve concurrent use. | 1189 |
 | 1190 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-custody-with-retriable-mouth | [Frozen assay and full archive](experiments/1190-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-custody-with-retriable-mouth/) | Conserved portable charge and a retriable mouth compose, but placement still matters. | 1190 |
 | 1191 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-released-custody-without-selector | [Frozen assay and full archive](experiments/1191-native-split-use-scarcity-binding-relief-live-operator-passing-locally-released-custody-without-selector/) | A real release contact does not justify replacing early custody. | 1191 |
+| 1192 · native-split-use-scarcity-binding-relief-live-operator-passing-live-port-overflow-custody | [Frozen assay and full archive](experiments/1192-native-split-use-scarcity-binding-relief-live-operator-passing-live-port-overflow-custody/) | Local overflow and rollback earn no additional robust options. | 1192 |
 
 ## Consolidation rule
 
