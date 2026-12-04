@@ -1,0 +1,11 @@
+{
+  "ident": 1317,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-sign-sensitive-earned-support",
+  "verdict": "Earned signed supports do not generally hold under reversed actual load.",
+  "bundle_sha256": "ef5bc84945443ee6d7994c104463eff67fb1139bffbd1e0bcf5d201af84a1763",
+  "bytes": 12559,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
