@@ -1498,3 +1498,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 131](consolidations/131.md) covers studies 1301–1310. [Integration 118](integration/microscopic-retained-hold-work-cut-integration/) composes actual intermediate refill and local work relief. Resume from [1311](frontier/1311-protocol.md).
 
 [Consolidation 132](consolidations/132.md) covers studies 1311–1320. [Integration 119](integration/microscopic-formed-directional-support-integration/) composes true shape formation and vacancy-gated reversal. Resume from [1321](frontier/1321-protocol.md).
+
+[Consolidation 133](consolidations/133.md) covers studies 1321–1330. [Integration 120](integration/microscopic-live-fork-custody-integration/) composes true shared material service, bodily presence and genuine later departure. Resume from [1331](frontier/1331-protocol.md).

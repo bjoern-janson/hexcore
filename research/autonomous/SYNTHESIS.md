@@ -352,3 +352,7 @@ Neither battery label, nominal stroke nor unguarded sum of independent mechanism
 ## 132 · adapt by changing durable reach, not by labeling progress
 
 Physical work can be reused as preparation only when actual material retains it. Current genuine contact can alter a signed structure without a stored reset flag. Neither mechanism removes engineering of roles, adequate source, or finite route selection.
+
+## 133 · commitments are real when the world uses them
+
+A resource can remain useful and reversible only if its subsequent obligations are actually compatible with removal. Preserve options through real vacancies and feasible material continuation rather than guessing which later role will matter.

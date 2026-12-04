@@ -293,3 +293,7 @@ Exact affordable-work cuts and constrained guide budgets characterize fixed phys
 ## 132 · actual residual work earns directional structural memory
 
 Paid local contact can form a durable foothold without predicting a future role. Genuine current vacancy can convert the same support for reverse demand, while preserving actual other custody. Energy-accounted trajectories show both in sequence.
+
+## 133 · reversible mounting, induced obligation and bodily scope
+
+Matched extraction permits a formal mount-over-loose simulation. Independent work may make that equivalence false. Real co-located presence plus safe release can preserve both later branches from one physically completed first state.

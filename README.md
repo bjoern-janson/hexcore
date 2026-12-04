@@ -269,3 +269,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Formation is not prediction
 
 [Consolidation 132](research/autonomous/consolidations/132.md) tests when paid local work creates genuine supports, how their material cost limits access, and what lets them survive a reversed load.
+
+## Current use can change future reversibility
+
+[Consolidation 133](research/autonomous/consolidations/133.md) separates physically reversible preparation from commitments created by subsequent real work, and tests ways to preserve safe later access.

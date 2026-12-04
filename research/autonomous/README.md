@@ -297,3 +297,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Earned support that can actually turn
 
 [Consolidation 132](consolidations/132.md) measures real structural preparation and its costs. [Integration 119](integration/microscopic-formed-directional-support-integration/) composes paid formation with actual reversal in one retained trajectory.
+
+## Make useful support without accidentally promising its indefinite use
+
+[Consolidation 133](consolidations/133.md) bounds real mounting, foreign custody, and future contingent reach. [Integration 120](integration/microscopic-live-fork-custody-integration/) shows the named structures acting in one real retained path.

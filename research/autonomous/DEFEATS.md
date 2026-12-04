@@ -281,3 +281,7 @@ Debt in supplied work, reservoir recharge, genuine stable footholds, and an exte
 ## 132 · observation alone and prior vacancy do not make real support
 
 Simple depot shuttling, wholly preloaded carried stock and fictitiously symmetric earned shoulders all lose bounded controls. A remembered clearance can permit harmful changes while another real load still depends on the shoulder.
+
+## 133 · prior release and neutral labels do not establish present custody
+
+No benefit can pass a real return cut, actual other work can make supposedly reversible mounting presently unavailable, and an earlier adjacent aperture hold cannot stop present re-entry.
