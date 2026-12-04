@@ -1021,6 +1021,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1015 · native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges | [Frozen assay and full archive](experiments/1015-native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges/) | The broader live physical scope does not realize the abstract nonpairwise obstruction in this assay. | 1015 |
 | 1016 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity | [Frozen assay and full archive](experiments/1016-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity/) | Actual paid contingent repair has inclusion-minimal conflicts of three and four worlds. | 1016 |
 | 1017 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-policy-countercertificate | [Frozen assay and full archive](experiments/1017-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-policy-countercertificate/) | Under three actual ticks some impossible contingent repairs require five worlds to certify. | 1017 |
+| 1018 · native-split-use-scarcity-binding-relief-live-operator-passing-policy-history-alphabet | [Frozen assay and full archive](experiments/1018-native-split-use-scarcity-binding-relief-live-operator-passing-policy-history-alphabet/) | Pairwise compatibility incorrectly certifies no history in 320 affordable physical policy classes. | 1018 |
 
 ## Consolidation rule
 
