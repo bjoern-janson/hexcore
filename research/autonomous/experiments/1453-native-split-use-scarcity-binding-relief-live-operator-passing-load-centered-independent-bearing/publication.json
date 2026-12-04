@@ -1,0 +1,11 @@
+{
+  "ident": 1453,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-centered-independent-bearing",
+  "verdict": "Actual centering preserves an independent line where mere alignment can erase it.",
+  "bundle_sha256": "8e206fd66f50d80af5b626f967be7487ff6ff4d18e2dfa8a59608f8f7550c2b1",
+  "bytes": 95881,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
