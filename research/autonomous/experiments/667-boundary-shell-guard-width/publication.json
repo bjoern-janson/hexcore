@@ -1,0 +1,11 @@
+{
+  "ident": 667,
+  "slug": "boundary-shell-guard-width",
+  "verdict": "A genuinely threatened radius shell determines what must be checked; branch width can demand real independent observations.",
+  "bundle_sha256": "debce545b629ffbc496ebac49a53968d76496b00503d941a201f367652c23429",
+  "bytes": 147783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
