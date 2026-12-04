@@ -1,0 +1,11 @@
+{
+  "ident": 1399,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-atomic-live-parity-extraction",
+  "verdict": "Test a reversible correction read under continuous live-service constraints.",
+  "bundle_sha256": "713da881960fcc7268e700fb5b20e369fdfff8fa2c2b0c91e919c9d92682a35c",
+  "bytes": 9082,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
