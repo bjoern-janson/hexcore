@@ -1,0 +1,11 @@
+{
+  "ident": 1156,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-composite-fit-without-middle-state",
+  "verdict": "A single state replaces serial exterior fit only under matching access and duty.",
+  "bundle_sha256": "155566396d51e9e174f361556b1df692825216ae4ba89f1c3fa1bcb2974a3beb",
+  "bytes": 244261,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
