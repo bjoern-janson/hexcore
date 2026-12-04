@@ -728,6 +728,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 722 · native-split-contact-powered-port | [Frozen assay and full archive](experiments/722-native-split-contact-powered-port/) | A true packet contact can power admission within dwell at a real threshold and alignment cost. | 722 |
 | 723 · native-split-probe-energy-custody | [Frozen assay and full archive](experiments/723-native-split-probe-energy-custody/) | Time and scope of physical energy return determine whether a surviving packet can perform its job. | 723 |
 | 724 · native-split-gate-resident-open | [Frozen assay and full archive](experiments/724-native-split-gate-resident-open/) | Resident opening replaces repeated resets but needs real earlier geometry to reject disturbances. | 724 |
+| 725 · native-split-use-as-admission | [Frozen assay and full archive](experiments/725-native-split-use-as-admission/) | Actual reversible trials prevent false commits but still cost return work and can jam. | 725 |
 
 ## Consolidation rule
 

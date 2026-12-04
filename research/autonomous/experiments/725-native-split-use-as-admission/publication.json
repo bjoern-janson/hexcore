@@ -1,0 +1,11 @@
+{
+  "ident": 725,
+  "slug": "native-split-use-as-admission",
+  "verdict": "A reversible use trial prevents false commitment, not wasted work or unfinished rollback.",
+  "bundle_sha256": "8b8cba417d64307d2789f57075742d78ab90f7c4e580ff1805656ceb063de8fd",
+  "bytes": 6390,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
