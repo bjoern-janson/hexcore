@@ -1,0 +1,11 @@
+{
+  "ident": 580,
+  "slug": "physical-arrival-preflight-integration",
+  "verdict": "Coupling actual prework to needed arrival saves cases, while stopping for the same work or arriving one tick late defeats the gain.",
+  "bundle_sha256": "45dfdec3d573b665606155132d9db1f3d5b9809688d8ac2ca119c9d00601bb20",
+  "bytes": 7403,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
