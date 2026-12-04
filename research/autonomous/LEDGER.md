@@ -1474,6 +1474,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1468 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-deceleration-carriage | [Frozen assay and full archive](experiments/1468-native-split-use-scarcity-binding-relief-live-operator-passing-earned-deceleration-carriage/) | Actual braking replaces one precharge without altering the old stop under a lawful residual brake. | 1468 |
 | 1469 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-neutral-bank | [Frozen assay and full archive](experiments/1469-native-split-use-scarcity-binding-relief-live-operator-passing-earned-neutral-bank/) | An earned neutral bank preserves individually reachable options without guessing the next real pressure. | 1469 |
 | 1470 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-recurrent-body-integration | [Frozen assay and full archive](experiments/1470-native-split-use-scarcity-binding-relief-live-operator-passing-earned-recurrent-body-integration/) | One charged returning body can rearm but physical custody limits recurrence. | 1470 |
+| 1471 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tethered-bank | [Frozen assay and full archive](experiments/1471-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tethered-bank/) | A short real tether replaces a slide only with paid recoil and compatible old custody. | 1471 |
 
 ## Consolidation rule
 
