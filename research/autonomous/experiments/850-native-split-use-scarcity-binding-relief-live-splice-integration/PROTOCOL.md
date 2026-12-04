@@ -1,0 +1,3 @@
+# 850: Can one actual medium discover a splice and resume universal exploration?
+
+Compose 844 local orbit growth, 847 actual edge rendezvous, and 849 physically scoped binding. A sensing implementation with two child circuits running complete stocks uses two media. Test a single real stock instead: tentatively transfer across a truly reversible surveyed boundary, keep a paid physical footprint of the left dock and occurrence, and look for the compatible actual right edge. If no match exists for that dock, return the same stock and continue. Compare with two active media and with ordinary direct complete edge indexing; do not make a held footprint into a free second copy. Test delayed fit, destructive cuts and genuine ability to continue after binding.

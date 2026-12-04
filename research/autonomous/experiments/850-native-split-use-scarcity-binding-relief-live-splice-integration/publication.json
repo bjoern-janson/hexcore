@@ -1,0 +1,11 @@
+{
+  "ident": 850,
+  "slug": "native-split-use-scarcity-binding-relief-live-splice-integration",
+  "verdict": "One conserved medium can discover a real splice with paid scoped return and custody.",
+  "bundle_sha256": "d5ec082daa0c7fb89196672699b12affe33214402ef93dd17af586e3baffb533",
+  "bytes": 32392,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
