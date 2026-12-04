@@ -1,0 +1,11 @@
+{
+  "ident": 1482,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-double-seam-remount",
+  "verdict": "Actual one-body remount creates two independently needed paid rewrites in scope; ordinary shared-observation attainability remains finite.",
+  "bundle_sha256": "fa92686321be1f44d8bf4aaa689e30269f0c399c905bd46608edfe7ee87d46c5",
+  "bytes": 24079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
