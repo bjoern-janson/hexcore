@@ -1224,6 +1224,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1218 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-advance-through-recurrence | [Frozen assay and full archive](experiments/1218-native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-advance-through-recurrence/) | Real retained access and added return energy solve different problems. | 1218 |
 | 1219 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service | [Frozen assay and full archive](experiments/1219-native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service/) | Rearming and source retirement earned no extra paired case. | 1219 |
 | 1220 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-pulse-and-retired-source | [Frozen assay and full archive](experiments/1220-native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-pulse-and-retired-source/) | A pulse replaces polling across two services if old reach is physically retained. | 1220 |
+| 1221 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal | [Frozen assay and full archive](experiments/1221-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal/) | A finite tether can form through actual traversal at equal material. | 1221 |
 
 ## Consolidation rule
 

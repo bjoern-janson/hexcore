@@ -1,0 +1,11 @@
+{
+  "ident": 1221,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal",
+  "verdict": "A finite tether can form through actual traversal at equal material.",
+  "bundle_sha256": "0bf44c3e82c46cc5ebebfebe72218aafae5c571c5be50dd58711d006feda7093",
+  "bytes": 7396,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
