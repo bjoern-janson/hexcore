@@ -1,0 +1,11 @@
+{
+  "ident": 588,
+  "slug": "quantized-load-sharing",
+  "verdict": "Indivisible damage can retain exact feasible service with an alternating phase and real bypass, but not with a rigid guarded lane.",
+  "bundle_sha256": "3cd274d2c3c2b5a04783a809d234a4de3ba8e5fef26633058abca6306fc22904",
+  "bytes": 8704,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

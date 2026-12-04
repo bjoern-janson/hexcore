@@ -1,0 +1,5 @@
+# 588. Which machinery survives indivisible damage?
+
+587 allows a divisible exposure pulse. Now each real incident quantum consumes one of two residual integer quanta, while requiring cumulative old-side exposure at most floor(t/2) after every prefix t. Both outputs must retain at least one unit. The final exposure horizon is unknown when choosing each assignment. Compare all-tail/no guard, fixed alternating tail-first, a tail-first alternator that bypasses the old lane after genuine contact with its protected last unit, and randomized assignment constrained by prefix cap (with and without guards). Compare with an exact finite-horizon oracle. Keep alternating phase, local last-unit contact and true bypass actuation as real costs; a stored counter or warning is not an actual bypass.
+
+Defeat: if any lower-mechanism rule matches the exact oracle on all enumerated stocks and horizons, retain it over the more complex mechanism. Retain false negatives from absent last-unit witness, absent alternation and rigid disjoint lanes. Also record each protected output's actual charged remainder, not only total capacity.
