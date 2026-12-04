@@ -1,0 +1,11 @@
+{
+  "ident": 1163,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-one-coordinate-cam-branching",
+  "verdict": "A one-dimensional link needs actual physical branching to serve some three-role futures.",
+  "bundle_sha256": "96bc5155a4ba272ef786ae859748e967522afe3436bcac240ba65169cb1f93c2",
+  "bytes": 15640,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
