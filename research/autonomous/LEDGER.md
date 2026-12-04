@@ -1235,6 +1235,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1229 · native-split-use-scarcity-binding-relief-live-operator-passing-support-rides-its-actual-request-carrier | [Frozen assay and full archive](experiments/1229-native-split-use-scarcity-binding-relief-live-operator-passing-support-rides-its-actual-request-carrier/) | A real ride restores a blocked last hop, not the whole route. | 1229 |
 | 1230 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-sensitive-inbound-support-integration | [Frozen assay and full archive](experiments/1230-native-split-use-scarcity-binding-relief-live-operator-passing-scope-sensitive-inbound-support-integration/) | One conserved support unit can extend for one load, then ride with another. | 1230 |
 | 1231 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-exclusion-carriage | [Frozen assay and full archive](experiments/1231-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-exclusion-carriage/) | A real accompanying particle serves beyond microscopic exclusion. | 1231 |
+| 1232 · native-split-use-scarcity-binding-relief-live-operator-passing-repeat-contact-versus-durable-carriage | [Frozen assay and full archive](experiments/1232-native-split-use-scarcity-binding-relief-live-operator-passing-repeat-contact-versus-durable-carriage/) | Repeat physical adjacency can replace durable carriage in the synchronous lattice. | 1232 |
 
 ## Consolidation rule
 
