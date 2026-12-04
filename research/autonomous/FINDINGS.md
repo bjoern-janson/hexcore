@@ -345,3 +345,5 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 145: Old duty can supply the physically acquired reference, in scope
 
 [Consolidation 145](consolidations/145.md) shows actual local contact can form usable supplied scalar/two-arm reference shapes without storing prespecified numbers, and real accepted load and return custody furnish some evidence/axes. A good constrained model is not a forecast and an actually formed physical reference is not generic operation learning.
+
+- **1459–1460 · Passive direction formation and live old use separate.** A grounded plate with true returning stock, seed asymmetry and paid mechanical contacts can form a useful force basis without a teacher signal or preset compass. Reusing the live old displacement as a relative reference preserves final old equilibrium in scope, not live service through training. [Consolidation 146](consolidations/146.md).

@@ -349,3 +349,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Consolidation 145: actual reference formation, without pretending old scope is free
 
 [Accepted old work and trained physical guards](consolidations/145.md) demonstrate a useful bounded case beyond untargeted fatigue. Ordinary same-interface learning still matches, the scalar/linear morphology is supplied, and comprehensive old-reaction preservation fails.
+
+[Consolidation 146](consolidations/146.md) distinguishes teacherless paid force formation from the defeated one-sided live-load integration. Resume at the [1461 balanced physical-contact assay](frontier/1461-protocol.md).

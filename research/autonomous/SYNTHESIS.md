@@ -404,3 +404,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## 145: Correct evidence can still arrive in motion that cannot form the learned state
 
 [Consolidation 145](consolidations/145.md) separates quantified identification from constructive physical attainment in the same trials. Event-coupled operation can remove an external staged axis selector, at the cost of true old-body return/timing and independent actuation positions. Full-system old-output preservation remains unshown in the useful augmented integration.
+
+## Useful new force directions without a separate teacher
+
+[Consolidation 146](consolidations/146.md) shows that the same incoming stock can settle into usable directions it did not arrive with, through genuine spring work and structural asymmetry. This removes a separate direction teacher within the fixture, not the physical work or prior geometry. An old operation can coexist after the new structure seats, but failed to survive through every tested one-sided training contact that produced useful new actions.

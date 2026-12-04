@@ -333,3 +333,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 ## 145: Untargeted wear, rank and old scope are not interchangeable
 
 [Consolidation 145](consolidations/145.md) retires one-state blind fatigue, own-source-on absolute pose as old-use contrast, counterpart foot as a freely unloaded reference, true sign data as a guarantee of shape formation, and readout-only phase lag as independent teaching. The genuine co-loaded same-stock finite integration retains receiver-specific old competence but not the complete old operation.
+
+- **1456–1460 · Bare rank, freely changed shape and final coexistence are insufficient.** Tiny perturbation can yield novel lines without useful affordable force. A relative cradle cancels bias but not actual one-sided force during learning. No tested single-sided arm passed the joint live preservation and useful new repertoire test. [Consolidation 146](consolidations/146.md).

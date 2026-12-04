@@ -1,0 +1,3 @@
+# Integration 133: Actual loaded operation and passive direction formation
+
+The same old loaded body can supply a reference for new passive geometry. [Study 1460](../../experiments/1460-native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration/) exercises old load, live orientation by physical contact, withdrawal, zero-current seating and actual held-out actuation. It composes after seating in a scoped family. It fails the integration requirement that the old receiver remain useful through formation. Do not equate exact insertion matching with holding under arbitrarily changed old force. See [Consolidation 146](../../consolidations/146.md) and [the next frozen discriminant](../../frontier/1461-protocol.md).
