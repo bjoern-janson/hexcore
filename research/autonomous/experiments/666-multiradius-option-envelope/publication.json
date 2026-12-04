@@ -1,0 +1,11 @@
+{
+  "ident": 666,
+  "slug": "multiradius-option-envelope",
+  "verdict": "Guarding the minimum actual travel radius protects all larger radii on fixed geometry, but a real changed cut spoils the guarantee.",
+  "bundle_sha256": "58d0620087224d585af2835ac3190dc46ff34a4b7c82340f8abd7613c899d9bc",
+  "bytes": 9860,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

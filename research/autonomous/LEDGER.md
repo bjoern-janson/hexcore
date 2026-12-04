@@ -669,6 +669,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 663 · held-failure-authority | [Frozen assay and full archive](experiments/663-held-failure-authority/) | Real still-held failed requests admit constructive repair with no prediction; stale replay moves stock without serving the withdrawn scope. | 663 |
 | 664 · cover-preserving-negative-relocation | [Frozen assay and full archive](experiments/664-cover-preserving-negative-relocation/) | One authentic trailing contact certifies preservation of all current coverage; insufficient real stock can make conservative repair impossible. | 664 |
 | 665 · monotone-contact-option-formation | [Frozen assay and full archive](experiments/665-monotone-contact-option-formation/) | Guarded positive and negative motions can accumulate current affordable options without forecasting demand, under genuine unchanged travel scope. | 665 |
+| 666 · multiradius-option-envelope | [Frozen assay and full archive](experiments/666-multiradius-option-envelope/) | Minimum true radius protects larger budgets only on the same real graph; independently changed cuts reintroduce reach losses. | 666 |
 
 ## Consolidation rule
 
