@@ -1,0 +1,11 @@
+{
+  "ident": 744,
+  "slug": "native-split-use-home-free-return",
+  "verdict": "One actual missing site can replace home identity; multiple vacancies restore allocation.",
+  "bundle_sha256": "7327cc865f13e7e868cf08d467128d3e4625098a4681dbb143c4d5b1b046b73d",
+  "bytes": 7435,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
