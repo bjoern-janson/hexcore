@@ -1,0 +1,11 @@
+{
+  "ident": 710,
+  "slug": "native-overflow-finite-terminal-integration",
+  "verdict": "Real finite source and sink custody can compose without instant regulation; true physical head and terminal roles determine scope.",
+  "bundle_sha256": "9283171bba760fe4ee9b9426878cbd7696e5be2f5a9b4de5596db533f79fdfc0",
+  "bytes": 12803,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
