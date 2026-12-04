@@ -754,6 +754,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 748 · native-split-use-local-role-pulse | [Frozen assay and full archive](experiments/748-native-split-use-local-role-pulse/) | One genuine local mismatch read enables opposite binary actions. | 748 |
 | 749 · native-split-use-local-role-loop | [Frozen assay and full archive](experiments/749-native-split-use-local-role-loop/) | Iterating real local rejection trades label bandwidth for interaction and time. | 749 |
 | 750 · native-split-use-local-role-loop-integration | [Frozen assay and full archive](experiments/750-native-split-use-local-role-loop-integration/) | Joint service requires actual overlap of independently ready local outputs. | 750 |
+| 751 · native-split-use-joint-spent-option | [Frozen assay and full archive](experiments/751-native-split-use-joint-spent-option/) | Local service can consume a genuine later joint option. | 751 |
 
 ## Consolidation rule
 

@@ -1,0 +1,3 @@
+# Prospective study 751: Does using a locally ready result consume the later joint option?
+
+Begin with independently formed authentic local ready states in 750. Compare nonconsumptive local reads, real destructive service, replenishable organic return with finite delay and one physically independent paid spare. Test causal offers where useful individual service competes with an unknown later joint role request. Track real state residence, custody, use debit and recovery. If all uses are actually nonconsumptive, remove unnecessary reservation; if current use changes future reach, find opposite jointly affordable schedules with shared current observations. Compare exact ordinary inventory policy; no prediction from an unstarted request.

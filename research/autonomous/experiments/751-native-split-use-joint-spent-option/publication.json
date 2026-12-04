@@ -1,0 +1,11 @@
+{
+  "ident": 751,
+  "slug": "native-split-use-joint-spent-option",
+  "verdict": "Real local use may consume a later joint option; actual timely restitution restores it.",
+  "bundle_sha256": "ee59cfa8bfdfcb91f1f6c91a5862b324a6861e5fcfc5b5a27514e2edc632e56f",
+  "bytes": 6569,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
