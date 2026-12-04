@@ -1,0 +1,11 @@
+{
+  "ident": 964,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-compatible-blank-custody",
+  "verdict": "An actual compatible blank removes extra ingress only without a distinct provenance obligation.",
+  "bundle_sha256": "798b272fc1c1a60947a198d5c34186159313f83ac656cbdbbe4dd26b6b680082",
+  "bytes": 27109,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
