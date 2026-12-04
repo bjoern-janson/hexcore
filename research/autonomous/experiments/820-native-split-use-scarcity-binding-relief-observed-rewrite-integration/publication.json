@@ -1,0 +1,11 @@
+{
+  "ident": 820,
+  "slug": "native-split-use-scarcity-binding-relief-observed-rewrite-integration",
+  "verdict": "One truthful contact completes the four-slot family; interleaving breaks coexecution.",
+  "bundle_sha256": "0263e9388b1ddb1c9a8288aa9643eb56b2a0392b642bf084dd753d08e596bf7d",
+  "bytes": 12346,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
