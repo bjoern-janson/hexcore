@@ -1,0 +1,2 @@
+# 755: Does optimal robust response need to remember rejected service?
+Compare 753's exact full-history causal regret to the best deterministic rule that sees only current actual stored work, current offer, and remaining time. It cannot observe the counterfactual hindsight frontier or record prior offers. Seek a bounded necessity witness or a compact sufficient policy, not just better performance of a named heuristic. Compare greedy, simple reserves and full-history exact baseline at same finite plant. Account for extra controller state and observation scope if required.

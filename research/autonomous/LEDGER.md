@@ -758,6 +758,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 752 · native-split-use-spare-robust-limit | [Frozen assay and full archive](experiments/752-native-split-use-spare-robust-limit/) | Finite spare material cannot cover every future consumptive schedule. | 752 |
 | 753 · native-split-use-consumptive-regret | [Frozen assay and full archive](experiments/753-native-split-use-consumptive-regret/) | Exact equality with hindsight fails but robust causal value remains. | 753 |
 | 754 · native-split-use-consumptive-reservation | [Frozen assay and full archive](experiments/754-native-split-use-consumptive-reservation/) | Matched fixed reserves fail exact minimax despite useful ordinary greedy guarantees. | 754 |
+| 755 · native-split-use-consumptive-memory | [Frozen assay and full archive](experiments/755-native-split-use-consumptive-memory/) | Actual stock and time suffice for finite minimax regret without remembered rejected offers. | 755 |
 
 ## Consolidation rule
 

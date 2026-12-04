@@ -1,0 +1,11 @@
+{
+  "ident": 755,
+  "slug": "native-split-use-consumptive-memory",
+  "verdict": "Remembering rejected demand is not necessary for finite optimal regret in this cohort.",
+  "bundle_sha256": "f107360a9448fbbd5cf61df39db5c038fe065c5edb47090fe300791b303509c7",
+  "bytes": 8157,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
