@@ -1,0 +1,11 @@
+{
+  "ident": 775,
+  "slug": "native-split-use-scarcity-collision-consensus",
+  "verdict": "Real local conflict can organize a common mode, but not quickly or after irrevocable commitments.",
+  "bundle_sha256": "84f483ffe44972c1eb2bb0d3873e64ee80463687832713e0b3bc1cfa8941bbfa",
+  "bytes": 11675,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
