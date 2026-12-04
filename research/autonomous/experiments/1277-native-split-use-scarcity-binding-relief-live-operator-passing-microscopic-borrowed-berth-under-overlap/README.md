@@ -1,0 +1,5 @@
+# Study 1277: use true occupied support to carry a spare berth during admission
+
+With initial complementary rails, a real load on the current rail can back the simultaneous pivot of a genuinely empty seat when admitting a second load. The old contact stays occupied and is not moved. On two-job zero-slack individual deadlines, this matches all 48 fixtures the freely pivoting ideal passes, compared with 34 for a separately paid pivot and 24 for fixed rails. On three jobs with one slack tick, the analogous counts are 530 versus 360 and 208, with ideal at 632. Missing old pressure, absent alignment, or unusable occupied slots still matter.
+
+In the earliest unannounced either-rail test without slack, pressure-supported admission retains both futures from one actual old posture in all 14 ideal cases. Fixed geometry, paid pivot and unconditionally biasing the spare toward the previous request all retain zero. Bias gets all 14 repetitions and loses all 14 reversals; matched pressure retains both without reading a later cue early. The new force path is part of the mechanism, not a cheap digital conditional or another queue slot.
