@@ -1,0 +1,11 @@
+{
+  "ident": 1067,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-failure-elastic-vacancy",
+  "verdict": "Actual blocked contact can slide one real compliant hold, but it does not eliminate the later obstruction.",
+  "bundle_sha256": "a92c8532e5254ae7ad4f0320ac16128c01d084ba5e6a1d96e16e8060251a8c66",
+  "bytes": 933187,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
