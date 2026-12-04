@@ -1,0 +1,5 @@
+# 641 prospective: What is the smallest real receipt that restores a local correction?
+
+640 transferred a four-bit observation block along one genuine cross-slot link. Test whether one physically projected local contact, an independently computed binary aggregate, or an exact minimum code can replace that full block, without changing the need for a real directed and timely path. Compare existing independent local authority, a fixed single contact receipt, a physically grounded correction-specific combination, and exact known-world support. Search all certified ambiguity classes rather than only easiest examples.
+
+A candidate encoding only counts if the recipients can act on its actual output without an uncharged mode announcement, and independent local actions must still grant exactly one admissible correction. Price selected inspection contacts, real observed bits, payload storage, and the construction of any truth table. Include multiple independent simultaneous deficits as a defeat arm if it is discriminating. Prefer a genuinely naturally produced local signal over a hand-built truth-table controller.

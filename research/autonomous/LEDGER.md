@@ -644,6 +644,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 638 · coupled-corrective-probe | [Frozen assay and full archive](experiments/638-coupled-corrective-probe/) | Real shared-slot feedback attains the arbitrary one-probe immediate-actuation bound in the tested family, unlike piece-local contact. | 638 |
 | 639 · multiple-local-corrective-contacts | [Frozen assay and full archive](experiments/639-multiple-local-corrective-contacts/) | Two independent true local views do not guarantee a unique physical repair; some scopes require a genuinely shared fact or authority. | 639 |
 | 640 · integrated-selective-correction-links | [Frozen assay and full archive](experiments/640-integrated-selective-correction-links/) | A single actual observation link restores each otherwise impossible local correction scope without a common decision maker; uniform placement pays extra. | 640 |
+| 641 · minimum-corrective-link-payload | [Frozen assay and full archive](experiments/641-minimum-corrective-link-payload/) | One authentic raw bit restores twelve formerly unreachable scopes; arbitrary binary encoding cannot solve the three genuinely ternary cases. | 641 |
 
 ## Consolidation rule
 

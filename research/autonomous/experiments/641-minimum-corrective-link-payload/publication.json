@@ -1,0 +1,11 @@
+{
+  "ident": 641,
+  "slug": "minimum-corrective-link-payload",
+  "verdict": "One plainly observed bit replaces the larger block in twelve formerly unreachable scopes; three need genuinely ternary signaling.",
+  "bundle_sha256": "9db0ad0e92358f23fb239ed3054a71f63a87813b2f57c942fdfcacfce8e722b7",
+  "bytes": 10781,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
