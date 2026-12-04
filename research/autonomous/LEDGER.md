@@ -1148,6 +1148,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1142 · native-split-use-scarcity-binding-relief-live-operator-passing-friction-frontier | [Frozen assay and full archive](experiments/1142-native-split-use-scarcity-binding-relief-live-operator-passing-friction-frontier/) | Fixed local friction beats yielding under equal actual displacement budgets. | 1142 |
 | 1143 · native-split-use-scarcity-binding-relief-live-operator-passing-future-fit-without-prediction | [Frozen assay and full archive](experiments/1143-native-split-use-scarcity-binding-relief-live-operator-passing-future-fit-without-prediction/) | A real remaining act preserves some options when static preparation cannot. | 1143 |
 | 1144 · native-split-use-scarcity-binding-relief-live-operator-passing-bounded-compliant-future-fit | [Frozen assay and full archive](experiments/1144-native-split-use-scarcity-binding-relief-live-operator-passing-bounded-compliant-future-fit/) | Real compliance fails to beat matched rigid corrective motion under load. | 1144 |
+| 1145 · native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-seat | [Frozen assay and full archive](experiments/1145-native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-seat/) | A proposed load-bearing seat needs a truly reached capture geometry. | 1145 |
 
 ## Consolidation rule
 

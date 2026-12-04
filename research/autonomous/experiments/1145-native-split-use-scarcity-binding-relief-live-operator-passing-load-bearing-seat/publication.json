@@ -1,0 +1,11 @@
+{
+  "ident": 1145,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-seat",
+  "verdict": "A proposed load-bearing seat needs a truly reached capture geometry.",
+  "bundle_sha256": "334fedf5c43631d41affd0c4fb54fe9ccbcb7696ebeabd75364523a61d4394ea",
+  "bytes": 21833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
