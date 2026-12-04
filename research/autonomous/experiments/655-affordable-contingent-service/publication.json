@@ -1,0 +1,11 @@
+{
+  "ident": 655,
+  "slug": "affordable-contingent-service",
+  "verdict": "A truly affordable contingent policy can succeed without a common terminal or full identification; each actual branch needs real remaining time.",
+  "bundle_sha256": "7fe2fe3d943fcd3341bd7a15923ab309a40cc66118bdb9243cbeb911749b29c1",
+  "bytes": 40605,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
