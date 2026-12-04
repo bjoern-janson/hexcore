@@ -1,0 +1,11 @@
+{
+  "ident": 987,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-service-law",
+  "verdict": "A simple uniform physical donor law restores real chain coverage without approximating every exact overlap case.",
+  "bundle_sha256": "f1493f935b06facc05c4359fa1885e606ff4f8ee93cbe38b258f10b77ee026d1",
+  "bytes": 11084,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

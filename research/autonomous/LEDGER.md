@@ -990,6 +990,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 984 · native-split-use-scarcity-binding-relief-live-operator-passing-parked-local-composition | [Frozen assay and full archive](experiments/984-native-split-use-scarcity-binding-relief-live-operator-passing-parked-local-composition/) | Disjoint parked local media share one real return pulse exactly; shared bits defeat the naive product. | 984 |
 | 985 · native-split-use-scarcity-binding-relief-live-operator-passing-private-write-shared-scope | [Frozen assay and full archive](experiments/985-native-split-use-scarcity-binding-relief-live-operator-passing-private-write-shared-scope/) | A real private return route recovers some overlap where changing the written endpoint of the same pulse does not. | 985 |
 | 986 · native-split-use-scarcity-binding-relief-live-operator-passing-local-nozzle-selection | [Frozen assay and full archive](experiments/986-native-split-use-scarcity-binding-relief-live-operator-passing-local-nozzle-selection/) | One actual material relation replaces knowledge of sharing in one overlap geometry but fails other real mirrors. | 986 |
+| 987 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-service-law | [Frozen assay and full archive](experiments/987-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-service-law/) | A tiny paid local fit rule recovers substantial overlap without a global donor planner. | 987 |
 
 ## Consolidation rule
 
