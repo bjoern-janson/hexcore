@@ -1,0 +1,11 @@
+{
+  "ident": 1160,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-composite-and-middle-integration",
+  "verdict": "Physically retaining the middle preserves more old and new options than exact recorded reconstruction.",
+  "bundle_sha256": "76b2ec0769557f7aa74ffa6bd6f220a2149b31c16ec02ef77ce2dd3a636228a3",
+  "bytes": 24647,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

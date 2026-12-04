@@ -1163,6 +1163,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1157 · native-split-use-scarcity-binding-relief-live-operator-passing-recoverable-decomposition-vs-unfolding | [Frozen assay and full archive](experiments/1157-native-split-use-scarcity-binding-relief-live-operator-passing-recoverable-decomposition-vs-unfolding/) | Retained history cannot substitute for physically affordable reconstruction. | 1157 |
 | 1158 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-error-without-state-estimate | [Frozen assay and full archive](experiments/1158-native-split-use-scarcity-binding-relief-live-operator-passing-contact-error-without-state-estimate/) | True contact error can replace exact state sensing under its footprint. | 1158 |
 | 1159 · native-split-use-scarcity-binding-relief-live-operator-passing-real-contracting-stop | [Frozen assay and full archive](experiments/1159-native-split-use-scarcity-binding-relief-live-operator-passing-real-contracting-stop/) | A genuinely contracting jaw replaces identification only within real contact. | 1159 |
+| 1160 · native-split-use-scarcity-binding-relief-live-operator-passing-composite-and-middle-integration | [Frozen assay and full archive](experiments/1160-native-split-use-scarcity-binding-relief-live-operator-passing-composite-and-middle-integration/) | Physically retaining the middle preserves more old and new options than exact recorded reconstruction. | 1160 |
 
 ## Consolidation rule
 
