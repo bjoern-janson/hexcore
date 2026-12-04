@@ -1500,6 +1500,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1494 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-orbit-working-code | [Frozen assay and full archive](experiments/1494-native-split-use-scarcity-binding-relief-live-operator-passing-physical-orbit-working-code/) | True observably separate physical orbit families retain a working bit under declared disturbances. | 1494 |
 | 1495 · native-split-use-scarcity-binding-relief-live-operator-passing-co-moving-reference-preflight | [Frozen assay and full archive](experiments/1495-native-split-use-scarcity-binding-relief-live-operator-passing-co-moving-reference-preflight/) | True calibrated co-moving relative reference cancels common motion, not differential slip. | 1495 |
 | 1496 · native-split-use-scarcity-binding-relief-live-operator-passing-relational-output-without-datum | [Frozen assay and full archive](experiments/1496-native-split-use-scarcity-binding-relief-live-operator-passing-relational-output-without-datum/) | Pure relative demands remove the need for calibrated absolute datum. | 1496 |
+| 1497 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-relational-output | [Frozen assay and full archive](experiments/1497-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-relational-output/) | Real relative contact fuses its read with output but cannot use an occupied throat. | 1497 |
 
 ## Consolidation rule
 

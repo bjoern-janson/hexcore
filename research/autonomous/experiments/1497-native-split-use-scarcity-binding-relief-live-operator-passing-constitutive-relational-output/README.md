@@ -1,0 +1,11 @@
+# 1497 — A real relational contact can act directly; correct readout still cannot cross a closed throat
+
+Two unknown payloads physically meet and, where the fork fits, their relative geometry directly moves the actual workpiece on the first output edge. No separate compared label and follow-up field selection. Both unequal and equal physically positive outlets are required; silence never substitutes for one. The next actual path, genuine remaining pressure and availability of old shared throat still determine whether the correct observation yields a true completed task.
+
+Across **68,040** paired fixture rows, fused physical contact guarantees **686** actual correct outputs, same as the ordinary physically identical fork. Separate actual read followed by motion guarantees **644**. The fused saving comes from one compare-and-move act in the time-tight compatible scope; if the separate real read can already occur while older work occupies the necessary throat, fusion does not magically release it. There are **7,560** contexts in which every read is correct, and in **6,874** of those the fused architecture still cannot guarantee a real output. No-act always gives zero, and correct-looking missing stock, insufficient power or a blocked matching outlet is not counted as output.
+
+The actual late old-return pressure foil gives 700 guarantees but pays the true delay and uses legitimately returned old work. Separate independent output route bypasses real shared access in some contexts, but its extra work and geometry can lose others; do not treat it as an always faster matched mode. Differential or independent transport and absolute identity demands can trigger genuinely wrong physical paths. The selected primitive performs a useful relation without a separate label only where actual shared frame, real fit and enough output work hold.
+
+This is conditional elimination of a separate observation-actuation step, not of physical need or deliberate proof of new computational capability. Next join two relative contact operations that never share an absolute sensor: verify retaining the same intermediate role or measuring its true moved state.
+
+Run bash run.sh. Replays produce complete raw held-out comparison, true correct and incorrect physical branches, and read-without-delivery counts.
