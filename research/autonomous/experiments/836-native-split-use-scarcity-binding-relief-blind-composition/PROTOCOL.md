@@ -1,0 +1,3 @@
+# 836: Can coupling independent blind cells beat the product guarantee?
+
+Each four-site hard target has blind worst-case 5/6 with no truthful observation even with arbitrary fixed scratch. Independence of two physical cells multiplies their exact all-correct guarantee to 25/36 if each fixed word acts only inside its cell. Does temporarily moving real material across the boundary help a shared medium correlate failures usefully, rather than merely share a seed? Test same total attempt budget, no additional stock, and actual final count in each cell. Do not equate independent requested states with independence of errors after coupling.
