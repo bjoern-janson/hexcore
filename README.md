@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: undelivered work can change what becomes reachable](research/autonomous/consolidations/071.md). In a finite model actual accumulated source stock and a real occupied sink can reopen and later preserve service without an explicit prediction. A common terminal, thresholds, delay and physical capacity remain assumptions.
+
 - [Bounded result: characterize when local greed replaces forecasts](research/autonomous/consolidations/070.md). In a specified passive bank, marginal retention determines whether a causal rule matches hindsight. The receiving boundary can suppress or reactivate this failure, and equal isolated slots are not equivalent to a real shared holder.
 
 - [Bounded result: keep both corrective options without forecasting](research/autonomous/consolidations/069.md). A real lasting fragment can reopen both branches of a cooperative storage dilemma. Finite grace does not make the system optimal without a specified goal.

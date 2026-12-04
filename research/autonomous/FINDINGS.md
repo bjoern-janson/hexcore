@@ -157,3 +157,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **681–690.** Physically coupled groups, real banked work and one-interval split persistence can replace numerical machinery within explicit envelopes. Known-target robust policies and target-free maximizers have different information requirements. [Consolidation 069](consolidations/069.md).
 
 - **691–700.** Exact scalar retention criterion under full-band offers; true unit feed from empty hides out-of-range nonlinear states; pooled upstream custody matches ordinary stock but equal separate slots can defeat every causal action. [Consolidation 070](consolidations/070.md).
+
+- **701–710.** Genuine vacant-neighbor overflow, tree cut cancellation and own-pressure generation let simple physical processes replace scoped numeric steering. Finite shared downstream custody combines with finite source storage but does not support arbitrary thresholds or distinct receivers. [Consolidation 071](consolidations/071.md).

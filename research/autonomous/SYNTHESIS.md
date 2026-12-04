@@ -200,3 +200,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [069: motion with fragile custody](consolidations/069.md) separates actually held material from inferred future supply and separates physically preserved options from an early supplied goal. Real split grace reopens both branches of a cooperative-storage cut without predicting which occurs; it does not yield goal-free optimality.
 
 [070: retention dynamics and receiving topology](consolidations/070.md) gives a parametric criterion, then exposes its environmental scope. Apparent elimination of a mechanism by restricted grain size can vanish when individually benign feeds genuinely interact. Pairwise valid first choices are not jointly sufficient; a physically shared holder changes the feasible responses rather than predicting the demand.
+
+[071: actual material backpressure](consolidations/071.md) connects physical post-action vacancy and finite self-generated pressure. There is a native finite recurring integration without an instantaneous regulator, but motion timing, routing topology, correct common sink, yield and real two-sided stock are still required.

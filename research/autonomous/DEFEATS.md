@@ -145,3 +145,5 @@ Verified entries will be appended with their backfilled evidence.
 - **681–690.** Universal all-actor coexecution, nominal timing, accumulated offered work as real stock, conservation as sufficient dominance, failed heuristics as proof of required prediction, and a transient fragment as universal target-free retention fail matched tests. [Consolidation 069](consolidations/069.md).
 
 - **691–700.** Finite grace as indefinite guarantee, spent residue as free work, quiescent discharge as sufficient future value, short-horizon silence as proof, per-source unit grain as aggregate grain, and pairwise compatibility as joint sufficiency all fail matched controls. [Consolidation 070](consolidations/070.md).
+
+- **701–710.** Old vacancy announcements, one-way transfer as shared pooling, correct endpoint assignments as timed motion, nearest contact as optimal matching, cancellation as general cycle routing, pressure energy as shortest edge work, and instantly settled common pressure as free storage all fail matched controls. [Consolidation 071](consolidations/071.md).
