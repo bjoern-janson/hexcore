@@ -1,0 +1,11 @@
+{
+  "ident": 675,
+  "slug": "native-multigrain-skew-closure",
+  "verdict": "Actual local skew propagation gives exact greatest joint progress, but requires the real time for dependent bounds to reach affected sites.",
+  "bundle_sha256": "60118f8b6d1aac26cd66f937ede019eb2d702ec6fbb0dc2f9110c6da52122496",
+  "bytes": 148654,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

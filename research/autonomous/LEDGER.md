@@ -678,6 +678,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 672 · coverage-synchrony-margin | [Frozen assay and full archive](experiments/672-coverage-synchrony-margin/) | Real skew bounds and extended physical footprint trade exactly in the continuous handoff, unlike average alignment. | 672 |
 | 673 · native-synchrony-tether | [Frozen assay and full archive](experiments/673-native-synchrony-tether/) | Real joint skew limits can attain earliest feasible progress without forecasts; independent old-state checks can prevent any completion. | 673 |
 | 674 · conserved-slack-stroke-credit | [Frozen assay and full archive](experiments/674-conserved-slack-stroke-credit/) | Real conservative slack balance replaces absolute partner readout but needs authentic timely transfer or paired physical authorization. | 674 |
+| 675 · native-multigrain-skew-closure | [Frozen assay and full archive](experiments/675-native-multigrain-skew-closure/) | Real local graph bounds compose via min propagation, with actual transmission rounds determining whether greatest simultaneous progress is constructible. | 675 |
 
 ## Consolidation rule
 
