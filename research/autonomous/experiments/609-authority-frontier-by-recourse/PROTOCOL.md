@@ -1,0 +1,3 @@
+# 609. Can real rearrangement keep withdrawal compressible?
+
+608 bounds static ordered authority accounting. Let genuine identities be carried by physical units that can move through adjacent swaps before being withdrawn from the single authorized front. Can scalar frontier state serve out-of-order real withdrawals without a per-hole record? Compare real swaps, no movement, wrong identity after stationary address migration, and exact shortest safe native path. Price topology, secured identity, movement and actual service continuity. A request to revoke one unit cannot be handled by retiring any cheaper neighboring unit.

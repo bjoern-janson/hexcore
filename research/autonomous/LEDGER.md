@@ -612,6 +612,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 606 · authoritative-version-scope | [Frozen assay and full archive](experiments/606-authoritative-version-scope/) | Real historical custody preserves snapshots without blocking live publication; independent current-value obligations still require true contact. | 606 |
 | 607 · equal-payload-distinct-authority | [Frozen assay and full archive](experiments/607-equal-payload-distinct-authority/) | Equal payloads can share physical data; independent downstream authority cannot share a state unless its real fate also becomes common. | 607 |
 | 608 · ordered-authority-retirement | [Frozen assay and full archive](experiments/608-ordered-authority-retirement/) | Real ordered retirement allows one truthful physical frontier; independent exceptional holes reintroduce real state and otherwise false authority. | 608 |
+| 609 · authority-frontier-by-recourse | [Frozen assay and full archive](experiments/609-authority-frontier-by-recourse/) | Real mobility can keep retirement structurally ordered under out-of-order demand, trading exception records for paid topology and movement. | 609 |
 
 ## Consolidation rule
 

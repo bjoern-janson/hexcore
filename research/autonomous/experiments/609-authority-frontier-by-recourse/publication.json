@@ -1,0 +1,11 @@
+{
+  "ident": 609,
+  "slug": "authority-frontier-by-recourse",
+  "verdict": "Physical recourse can preserve a single ordered front under out-of-order demand, but relocates state to mobile identities and requires real swaps.",
+  "bundle_sha256": "9463bf4407fa7341a6e8dbd9e067973fb957ffc069484bf373da685510f6d395",
+  "bytes": 9065,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
