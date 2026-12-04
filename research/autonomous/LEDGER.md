@@ -1132,6 +1132,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1126 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-load-exchange | [Frozen assay and full archive](experiments/1126-native-split-use-scarcity-binding-relief-live-operator-passing-transient-load-exchange/) | Net-neutral physical moves can need transient energy storage. | 1126 |
 | 1127 · native-split-use-scarcity-binding-relief-live-operator-passing-relative-stroke-pacing | [Frozen assay and full archive](experiments/1127-native-split-use-scarcity-binding-relief-live-operator-passing-relative-stroke-pacing/) | Relative physical pacing replaces transient retention only on a bounded subset. | 1127 |
 | 1128 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-relative-rate | [Frozen assay and full archive](experiments/1128-native-split-use-scarcity-binding-relief-live-operator-passing-passive-relative-rate/) | Prepared fixed pacing outperforms tested local rules on buffered strokes. | 1128 |
+| 1129 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-buffer-frontier | [Frozen assay and full archive](experiments/1129-native-split-use-scarcity-binding-relief-live-operator-passing-transient-buffer-frontier/) | Small buffers expand paced reach, but actual recovery losses dominate. | 1129 |
 
 ## Consolidation rule
 

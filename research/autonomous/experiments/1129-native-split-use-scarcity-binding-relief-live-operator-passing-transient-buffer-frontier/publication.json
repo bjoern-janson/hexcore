@@ -1,0 +1,11 @@
+{
+  "ident": 1129,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-transient-buffer-frontier",
+  "verdict": "Small buffers expand paced reach, but actual recovery losses dominate.",
+  "bundle_sha256": "df98adf5386fbff2ba83c4abc7dcc04b843f0ac8390cee7ae6fef09dfd93ba83",
+  "bytes": 30646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
