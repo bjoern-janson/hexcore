@@ -1,0 +1,11 @@
+{
+  "ident": 605,
+  "slug": "native-signal-hold",
+  "verdict": "Actual held reception reduces repeated emissions; silence after reconnection cannot certify a past transition or current level.",
+  "bundle_sha256": "95bd187d8a5accf26af012ecf669ef17bcb20d36bfe11f0f95cabcd26d5f736a",
+  "bytes": 21261,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
