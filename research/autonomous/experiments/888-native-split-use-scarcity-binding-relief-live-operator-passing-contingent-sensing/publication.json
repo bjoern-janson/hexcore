@@ -1,0 +1,11 @@
+{
+  "ident": 888,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contingent-sensing",
+  "verdict": "Real nearby sensing makes some latent options usable, but its own time can consume the available option.",
+  "bundle_sha256": "ba790159c4827c87d23cebcea6e6fc72bc745f1fd56761c0c8b22df69028273c",
+  "bytes": 24762,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

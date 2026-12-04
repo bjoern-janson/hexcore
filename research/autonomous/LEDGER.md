@@ -891,6 +891,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 885 · native-split-use-scarcity-binding-relief-live-operator-passing-prefix-debt | [Frozen assay and full archive](experiments/885-native-split-use-scarcity-binding-relief-live-operator-passing-prefix-debt/) | Genuinely useful passing decisions require prefix debt that truthful nearby contacts can hide. | 885 |
 | 886 · native-split-use-scarcity-binding-relief-live-operator-passing-first-mismatch | [Frozen assay and full archive](experiments/886-native-split-use-scarcity-binding-relief-live-operator-passing-first-mismatch/) | Re-scanning a real boundary eliminates the numeric debt state at a significant travel cost. | 886 |
 | 887 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-ports | [Frozen assay and full archive](experiments/887-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-ports/) | Affordable contingent service can be impossible even when every full demand sequence is affordable in hindsight. | 887 |
+| 888 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-sensing | [Frozen assay and full archive](experiments/888-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-sensing/) | Real nearby sensing makes some latent options usable, but its own time can consume the available option. | 888 |
 
 ## Consolidation rule
 
