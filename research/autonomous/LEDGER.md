@@ -880,3 +880,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 072](consolidations/072.md) covers studies 711–720. [Integration 059](integration/working-probe-handoff/) composes authentic early observation and real material custody. Resume from [721](frontier/721-protocol.md).
 
 [Consolidation 073](consolidations/073.md) covers studies 721–730. [Integration 060](integration/guarded-writable-return/) composes actual mutable role transfer and true held service protection. Resume from [731](frontier/731-protocol.md).
+
+[Consolidation 074](consolidations/074.md) covers studies 731–740. [Integration 061](integration/neutral-productive-berth/) composes actual neutral production and real berth compatibility. Resume from [741](frontier/741-protocol.md).

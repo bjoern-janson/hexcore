@@ -1,0 +1,3 @@
+# Prospective study 741: Form a neutral workpiece through actual use
+
+Use small locally mutable workpiece shape. Change only positions genuinely involved in a physical contact, with no supplied forecast or global target label. Compare straightforward conventional constraint accumulation and matched random or untouched stock. Test stable, reversal, recurrence and genuinely novel contact requirements, including physically contradictory roles. Charge per-contact, edits, shape and actual matter needed for a positive change. If ordinary online constraints explain the effect, retain it as a bounded negative rather than presenting local feedback as a new optimizer.

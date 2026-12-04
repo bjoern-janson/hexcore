@@ -1,0 +1,5 @@
+# Integration 061: Neutral productive berth
+
+[Study 740](../../experiments/740-native-split-use-shared-neutral-integration/) tests two genuinely physical kinds of neutrality at once: absence of extra actuator setup after a real useful preliminary stroke, and a truly compatible physical position for the remaining work. Either a real dual-use held piece or an independent paid side berth retains the neutral step's benefit across the demonstrated demands. An incompatible piece in the only site defeats the same current plan, even if a controller reports the actuator is neutral. Relocation delays and actual extra stock are separate controls.
+
+This illustrates a scoped constructive substitute for early prediction. The unknown future need not be identified when the initial action actually preserves every relevant continuation. It does not show how the common progress was acquired or that all future tasks share such a prefix. A further native test should build geometry from real contacts while charging physical material and edits.

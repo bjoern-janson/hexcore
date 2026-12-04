@@ -206,3 +206,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [072: joint action and productive signals](consolidations/072.md) gives a scalable obstruction where every proper subfamily of future tests passes, an exact cost of material reach, and a true same-packet observation/work handoff. Neither evidence nor locally available state can be conflated with a feasible contingency.
 
 [073: use-induced admission and role return](consolidations/073.md) compares physical readiness with kept work on the same body. Some native contacts replace actuator commands or separate compatibility checks, but they must physically preserve future energy, time, role, and custody for the intended service.
+
+[074: useful neutrality](consolidations/074.md) separates eliminating an information requirement by making the same real act useful from relocating work into held setup, physical occupancy and backed retention. Expanded affordances can also expose conflicts absent from the old frontier.

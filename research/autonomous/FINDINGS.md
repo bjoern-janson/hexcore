@@ -163,3 +163,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **711–720.** Modeled physical locality makes real failed work informative, directed reach determines robust first action, and a real coevent can use the same material for observation and subsequent work. Reversal and genuinely new scope remain harder. [Consolidation 072](consolidations/072.md).
 
 - **721–730.** Actual contact can execute local admission, elastic custody can aid timely rollback, and mutable role exchange can substitute for some carrier movement if real guarded completion is available. Authenticated scope and paid resources still matter. [Consolidation 073](consolidations/073.md).
+
+- **731–740.** True captured zero narrows the need for guarded completion. Actual neutral productive work can repair a first-choice conflict when both its mode and real retained berth stay compatible. [Consolidation 074](consolidations/074.md).

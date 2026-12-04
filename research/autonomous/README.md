@@ -167,3 +167,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 072](consolidations/072.md) covers joint contingency, real early cues, and the difference between a true signal and the material available to act on it. [Integration 059](integration/working-probe-handoff/) tests both in one actual event.
 
 [Consolidation 073](consolidations/073.md) brings together contact-powered admission, real return budgets and guarded reversible roles. [Integration 060](integration/guarded-writable-return/) records the strongest scoped coexistence and its defeats.
+
+[Consolidation 074](consolidations/074.md) distinguishes harmless effects from material occupancy, and an exact old conflict from a new frontier. [Integration 061](integration/neutral-productive-berth/) composes useful mode neutrality and true berth compatibility.

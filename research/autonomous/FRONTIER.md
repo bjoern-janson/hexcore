@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–730 are published. Start after the newest completed ledger entry; study 731 is the first planned step after this checkpoint.
-2. The first 730 studies are consolidated. Consolidate at 740 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–740 are published. Start after the newest completed ledger entry; study 741 is the first planned step after this checkpoint.
+2. The first 740 studies are consolidated. Consolidate at 750 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -173,3 +173,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 731, try to avoid guarding a remaining real no-op
 
 [Consolidation 073](consolidations/073.md) and [Integration 060](integration/guarded-writable-return/) distinguish useful writable roles from exact physical identity. The [731 protocol](frontier/731-protocol.md) tests real no-effect evidence without relying on hoped-for future timing.
+
+## Current: 741, earn a shared productive shape from true contacts
+
+[Consolidation 074](consolidations/074.md) and [Integration 061](integration/neutral-productive-berth/) test scope rather than predicting the future. [741](frontier/741-protocol.md) attacks the supplied useful geometry.

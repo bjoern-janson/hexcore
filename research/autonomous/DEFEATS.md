@@ -151,3 +151,5 @@ Verified entries will be appended with their backfilled evidence.
 - **711–720.** Empty local stock as source identity, actual completion as duplicate prevention, redundant same-route tickets as resilience, pairwise tests as joint contingency, raw cue count as any particular sensor and true arrival as constructive service all fail matched controls. [Consolidation 072](consolidations/072.md).
 
 - **721–730.** Truthful timing as actual overlap, gate energy as payload budget, held openings as a predictor, correct trial contact as useful service, separate return reach as joint safety, symmetric mixing as reversible exchange and stale completion as authentic readiness fail physically matched checks. [Consolidation 073](consolidations/073.md).
+
+- **731–740.** Live zero snapshots, acknowledged occupancy, no-net-energy reservation as free capacity, real return in the wrong scope, retained work with costly mode switching as universally preemptible, and neutral setup with an incompatible held workpiece all fail matched controls. [Consolidation 074](consolidations/074.md).
