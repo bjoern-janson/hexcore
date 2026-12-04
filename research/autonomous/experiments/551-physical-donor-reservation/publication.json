@@ -1,0 +1,11 @@
+{
+  "ident": 551,
+  "slug": "physical-donor-reservation",
+  "verdict": "Actual old recipient stock from truthful last use refills the next sender without neutralization; genuine empty dock alone does not imply available custody.",
+  "bundle_sha256": "e00ff1221378b904db06461d846c6ffb44a932b7d5fd032d1c68fd4f62ccec56",
+  "bytes": 20197,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
