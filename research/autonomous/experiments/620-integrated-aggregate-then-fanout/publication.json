@@ -1,0 +1,11 @@
+{
+  "ident": 620,
+  "slug": "integrated-aggregate-then-fanout",
+  "verdict": "Source-unique physical completeness can compose with real output fanout, but duplicating one upstream origin is not harmless.",
+  "bundle_sha256": "e5b7543a142a8f6c692b2322ba5b601b985a418fb3cb8a4ba63ce0c2b2558de9",
+  "bytes": 21016,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

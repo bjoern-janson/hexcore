@@ -623,6 +623,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 617 · carried-diagnostic-contingency | [Frozen assay and full archive](experiments/617-carried-diagnostic-contingency/) | Actual positive branch evidence reduces travel without moving the robust negative-evidence-and-delivery deadline. | 617 |
 | 618 · native-negative-receipt-wave | [Frozen assay and full archive](experiments/618-native-negative-receipt-wave/) | Genuine parallel source waves can shorten the worst negative deadline while paying installed capacity, authenticated contact and forwarding work. | 618 |
 | 619 · path-multiplicity-receipts | [Frozen assay and full archive](experiments/619-path-multiplicity-receipts/) | Two real reports can double-count one source; tag-free counting is exact only with physically unique admitted ancestry. | 619 |
+| 620 · integrated-aggregate-then-fanout | [Frozen assay and full archive](experiments/620-integrated-aggregate-then-fanout/) | Real proof assembly with unique inputs lets the resulting single-scope certificate fan out safely; duplicated upstream support remains invalid. | 620 |
 
 ## Consolidation rule
 
