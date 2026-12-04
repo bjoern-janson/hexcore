@@ -1,0 +1,11 @@
+{
+  "ident": 842,
+  "slug": "native-split-use-scarcity-binding-relief-orbit-scaling",
+  "verdict": "Fixed blind repeat pays exponential phase geometry or loses coverage.",
+  "bundle_sha256": "8a64564ff6574abcba186c8208294c3cd364fcfc573bdd672c6efbbf40ab3800",
+  "bytes": 9786,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
