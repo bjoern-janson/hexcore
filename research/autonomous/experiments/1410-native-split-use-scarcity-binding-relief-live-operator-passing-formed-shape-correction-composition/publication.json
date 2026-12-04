@@ -1,0 +1,11 @@
+{
+  "ident": 1410,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-formed-shape-correction-composition",
+  "verdict": "Integrate truly formed profiles and reuse the carrier height as evidence.",
+  "bundle_sha256": "5ac63c88b9b9e2c0de03df639d1992e26b3cefe68baf6494f76395dbd28ca66f",
+  "bytes": 352107,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
