@@ -1532,6 +1532,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1526 · native-split-use-scarcity-binding-relief-live-operator-passing-composite-effect-without-retaining-parts | [Frozen assay and full archive](experiments/1526-native-split-use-scarcity-binding-relief-live-operator-passing-composite-effect-without-retaining-parts/) | Actual relayed pilots preserve the composite without separately retaining its parts. | 1526 |
 | 1527 · native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records | [Frozen assay and full archive](experiments/1527-native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records/) | Retain old component effects only when real future roles or lost probes require them. | 1527 |
 | 1528 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-inverse-updates-stored-composite | [Frozen assay and full archive](experiments/1528-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-inverse-updates-stored-composite/) | A truly accessible same historical inverse patches a stored compound capability. | 1528 |
+| 1529 · native-split-use-scarcity-binding-relief-live-operator-passing-reversible-installed-law-under-recurring-duty | [Frozen assay and full archive](experiments/1529-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-installed-law-under-recurring-duty/) | Installed capability stays correctable only with authentic compensators and paid duty windows. | 1529 |
 
 ## Consolidation rule
 
