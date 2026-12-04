@@ -1,0 +1,11 @@
+{
+  "ident": 716,
+  "slug": "native-split-contact-obstruction",
+  "verdict": "One real directed overflow contact defeats the original obstruction, but subsets of isolated pools can induce a new one.",
+  "bundle_sha256": "a0f6078f1e451460a8fcd2490303c13bdc6a66d52728cd11d043d08dd4a8dd6d",
+  "bytes": 9664,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
