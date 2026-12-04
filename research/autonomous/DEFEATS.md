@@ -193,3 +193,5 @@ Verified entries will be appended with their backfilled evidence.
 - **921–930.** Free blindness, one truthful retained role alone, routine physical tours, separate sensing as costless, whole-route selection as adequate response, and mandatory internal turn closure all fail controlled comparisons. [Consolidation 093](consolidations/093.md).
 
 - **Permanent earliest correct-output custody:** one six-site plant makes every first hold structurally impossible even with unlimited time; one paid release succeeds (934–935). Independent correct old roles do not necessarily compose (939). An extra response channel cures no full old-role case (940 vs equal-state serial controls). See [094](consolidations/094.md).
+
+- **Local sterility and cost-free sequential surveillance:** a perfectly matching full aperture hides an actual distant winding, and one clean comparison can leave the same full uncertainty under real movement. Added observations do not replace inaccessible capture, even at full current knowledge. [095](consolidations/095.md).

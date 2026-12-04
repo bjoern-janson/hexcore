@@ -248,3 +248,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [093: open constructive composition](consolidations/093.md) distinguishes held output roles from closed internal routines and authentic local sensing from an assumed whole-state plan.
 
 - [094: Physical standby continuity](consolidations/094.md) exposes structural early-hold defeat, real role-time deficit, and noncomposable standby scopes. An extra independent output actuator is not a substitute for material at the right port; do not retain it by default. When unrestricted work beats the mechanism, that simpler control remains the relevant baseline.
+
+- [095: invariant future sterility and actual capture](consolidations/095.md) gives a sufficient and necessary fixed-family test for stipulated permutations; experimenter-supplied environmental dynamics remain a cost. A conserved retained piece after contact substitutes for saved location only where the physical scope really permits capture.

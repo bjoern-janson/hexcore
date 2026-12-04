@@ -209,3 +209,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 093](consolidations/093.md) records real local response, the remaining affordance gap and exact open physical composition.
 
 [Consolidation 094](consolidations/094.md) follows true material during correction and tests genuine standby interruptions; an extra observation actuator mostly loses to simpler unlocked motion and real alternative routes.
+
+[Consolidation 095](consolidations/095.md) connects dormant future effects to invariance and puts a physical capture requirement after correct detection. It does not claim future relevance can be predicted without a constrained environment.

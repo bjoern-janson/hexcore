@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: an operation that does nothing today can matter tomorrow](research/autonomous/consolidations/095.md). A stable guarantee requires an invariant set of states, and a correct diagnosis still cannot replace real capture.
+
 - [Bounded result: individually backed outlets do not guarantee joint standby](research/autonomous/consolidations/094.md). Temporarily releasing one correct output can make repair possible; a second read channel mostly cannot restore the lost standby.
 
 - [Bounded result: let a useful intermediate become the next actual move](research/autonomous/consolidations/093.md). Holding a true output can be harmless while forcing every internal routine to close destroys affordable options.

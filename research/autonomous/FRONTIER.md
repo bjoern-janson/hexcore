@@ -257,3 +257,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: genuine standby and mutable topology
 
 [094](consolidations/094.md) and [integration 081](integration/physical-standby-scope/) separate true physical reach from adding standby observation. [Frozen study 941](frontier/941-protocol.md) tests whether actual hole-path structure supplies a minimal certificate for the held-route obstruction.
+
+## Latest consolidation: bounded future sterility, timed audits and real capture
+
+[095](consolidations/095.md) links dormant effects to invariant state classes and distinguishes correct detection from actual acquisition. [Integration 082](integration/constitutive-material-capture/) uses true constitutive contact and true scope. [Frozen study 951](frontier/951-protocol.md) tests whether actual moving occupancy replaces a supplied second capture port.

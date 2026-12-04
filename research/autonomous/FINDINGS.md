@@ -205,3 +205,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **921–930.** Honest exterior evidence and genuine present fit can remove observations or movement in scope; open physical intermediate work preserves more current and future options than obligatory closure. [Consolidation 093](consolidations/093.md).
 
 - **Support is stronger than reachability, and scopes need not compose** (931–940): actual early holds can remove all corrective routes. Relative to complete-state controls, a genuine release reopens bare correction and a genuine alternate edge can restore live interruptions. Neither a readiness announcement nor separate individually achievable scopes proves the joint standby promise. [094](consolidations/094.md).
+
+- **Future sterility is invariant closure, not predictive success** (941–950): fixed-neutral families can be certified under furnished environmental laws. True contact can confer an option without predicting its next use, but real movement, actual scope, retained material, and deadlines must close the constructive branch. [095](consolidations/095.md).
