@@ -1,0 +1,11 @@
+{
+  "ident": 668,
+  "slug": "minimum-physical-guard-lock",
+  "verdict": "True initial backup evidence needs actual persistence; certified joint movement restrictions can substitute for holding material.",
+  "bundle_sha256": "df5cb57816cb87e680908b78a4f2a29f686403f2a334d4d4c645862580d319ad",
+  "bytes": 61778,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

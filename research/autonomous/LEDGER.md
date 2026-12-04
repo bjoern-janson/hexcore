@@ -671,6 +671,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 665 · monotone-contact-option-formation | [Frozen assay and full archive](experiments/665-monotone-contact-option-formation/) | Guarded positive and negative motions can accumulate current affordable options without forecasting demand, under genuine unchanged travel scope. | 665 |
 | 666 · multiradius-option-envelope | [Frozen assay and full archive](experiments/666-multiradius-option-envelope/) | Minimum true radius protects larger budgets only on the same real graph; independently changed cuts reintroduce reach losses. | 666 |
 | 667 · boundary-shell-guard-width | [Frozen assay and full archive](experiments/667-boundary-shell-guard-width/) | Exact trailing shell isolates necessary evidence; a genuinely branching substrate can require arbitrarily many independent backup observations. | 667 |
+| 668 · minimum-physical-guard-lock | [Frozen assay and full archive](experiments/668-minimum-physical-guard-lock/) | True initial backup evidence needs actual persistence, while genuine jointly bounded motion can substitute for holding stock. | 668 |
 
 ## Consolidation rule
 
