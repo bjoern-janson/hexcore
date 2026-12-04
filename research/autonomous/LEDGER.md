@@ -804,6 +804,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 798 · native-split-use-scarcity-binding-relief-pickup-radius | [Frozen assay and full archive](experiments/798-native-split-use-scarcity-binding-relief-pickup-radius/) | Physical access can require actual advance carry beyond any immediate local pickup. | 798 |
 | 799 · native-split-use-scarcity-binding-relief-neutral-reclaim | [Frozen assay and full archive](experiments/799-native-split-use-scarcity-binding-relief-neutral-reclaim/) | Unavoidable real expiry can make a formerly specific brace genuinely reusable. | 799 |
 | 800 · native-split-use-scarcity-binding-relief-growth-integration | [Frozen assay and full archive](experiments/800-native-split-use-scarcity-binding-relief-growth-integration/) | Held-out composed experiments defeat retaining the reflection mechanism as the default. | 800 |
+| 801 · native-split-use-scarcity-binding-relief-compositional-transfer | [Frozen assay and full archive](experiments/801-native-split-use-scarcity-binding-relief-compositional-transfer/) | Separately earned bracing did not compose at a time limit. | 801 |
 
 ## Consolidation rule
 
