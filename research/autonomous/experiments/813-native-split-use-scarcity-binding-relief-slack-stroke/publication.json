@@ -1,0 +1,11 @@
+{
+  "ident": 813,
+  "slug": "native-split-use-scarcity-binding-relief-slack-stroke",
+  "verdict": "Conserved physical spill improves service without a denial rule or readiness query.",
+  "bundle_sha256": "1b57750687d9de6cdd2e2d692fcbc99ee82e5801144383711d27a39754a12a4e",
+  "bytes": 256117,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
