@@ -634,6 +634,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 628 · prepared-readiness-front | [Frozen assay and full archive](experiments/628-prepared-readiness-front/) | Real advance readiness supports unknown placements while shifting time and work into actual protected preparation, not predicting the source. | 628 |
 | 629 · minimum-preparation-tree | [Frozen assay and full archive](experiments/629-minimum-preparation-tree/) | Exact real preparation is a shared path-prefix union for single-request families, not a forecast of the actual request. | 629 |
 | 630 · integrated-prepared-receipt-capacity | [Frozen assay and full archive](experiments/630-integrated-prepared-receipt-capacity/) | Real shared readiness and unique receipt custody compose only with genuine joint route capacity, not individually affordable routes alone. | 630 |
+| 631 · actual-fusion-before-bottleneck | [Frozen assay and full archive](experiments/631-actual-fusion-before-bottleneck/) | Two genuine origins can combine into one physical downstream certificate, but meeting hardware and separate stock-service semantics remain essential. | 631 |
 
 ## Consolidation rule
 

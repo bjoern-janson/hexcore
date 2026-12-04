@@ -1,0 +1,11 @@
+{
+  "ident": 631,
+  "slug": "actual-fusion-before-bottleneck",
+  "verdict": "Two genuine compatible receipt paths can meet as one timely downstream certificate only through actual same-event fusion at the bottleneck.",
+  "bundle_sha256": "c596c3dcbf0fab095a274b7cb30ad1b0824700ce6a04fa7e803d92294c4bf9f1",
+  "bytes": 7386,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
