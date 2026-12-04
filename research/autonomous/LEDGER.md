@@ -1418,6 +1418,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1412 · native-split-use-scarcity-binding-relief-live-operator-passing-local-detent-calibration | [Frozen assay and full archive](experiments/1412-native-split-use-scarcity-binding-relief-live-operator-passing-local-detent-calibration/) | Test local failed physical detents for calibrating an unseen product. | 1412 |
 | 1413 · native-split-use-scarcity-binding-relief-live-operator-passing-live-gain-gauge-affordability | [Frozen assay and full archive](experiments/1413-native-split-use-scarcity-binding-relief-live-operator-passing-live-gain-gauge-affordability/) | Test calibrated gauges and available options under a live intermediate capacity. | 1413 |
 | 1414 · native-split-use-scarcity-binding-relief-live-operator-passing-network-minimum-gauge-options | [Frozen assay and full archive](experiments/1414-native-split-use-scarcity-binding-relief-live-operator-passing-network-minimum-gauge-options/) | Test local least-gauge choices against all admissible fixed future options. | 1414 |
+| 1415 · native-split-use-scarcity-binding-relief-live-operator-passing-nonlinear-gauge-live-co-motion | [Frozen assay and full archive](experiments/1415-native-split-use-scarcity-binding-relief-live-operator-passing-nonlinear-gauge-live-co-motion/) | Test a nonlinear calibrated operation during an actual coupled scale change. | 1415 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1415,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-nonlinear-gauge-live-co-motion",
+  "verdict": "Test a nonlinear calibrated operation during an actual coupled scale change.",
+  "bundle_sha256": "5fcb2859fc99460d3577e2ac1ed526f24fb290897a78b6e5fd493aad72b77a88",
+  "bytes": 14508,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
