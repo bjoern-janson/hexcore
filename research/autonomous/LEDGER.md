@@ -1143,6 +1143,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1137 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-held-validity | [Frozen assay and full archive](experiments/1137-native-split-use-scarcity-binding-relief-live-operator-passing-contact-held-validity/) | Real scope holds protect earlier observation only until breach. | 1137 |
 | 1138 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-commonizing-stroke | [Frozen assay and full archive](experiments/1138-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-commonizing-stroke/) | A true physically commonizing action removes an observation need for some tasks. | 1138 |
 | 1139 · native-split-use-scarcity-binding-relief-live-operator-passing-service-writes-common-route | [Frozen assay and full archive](experiments/1139-native-split-use-scarcity-binding-relief-live-operator-passing-service-writes-common-route/) | A real old output sometimes commonizes the later route without a separate stroke. | 1139 |
+| 1140 · native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration | [Frozen assay and full archive](experiments/1140-native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration/) | Genuine old-output reconfiguration explains all integrated gain; extra sensing is unnecessary. | 1140 |
 
 ## Consolidation rule
 
