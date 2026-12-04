@@ -1,0 +1,11 @@
+{
+  "ident": 648,
+  "slug": "real-frame-invariance",
+  "verdict": "Real common physical reindexing preserves old relative direction; shared coordinate relabeling can instead conjugate the needed correction.",
+  "bundle_sha256": "835ff4918979319c1d7139f18f0a9bc91bcdc8e54ce9767646a541ae33f71373",
+  "bytes": 13286,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

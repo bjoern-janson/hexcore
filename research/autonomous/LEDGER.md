@@ -651,6 +651,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 645 · native-pair-translation-repair | [Frozen assay and full archive](experiments/645-native-pair-translation-repair/) | Actual pair displacement and local physical translation remove both arbitrary lookup tables in the scoped three-slot geometry. | 645 |
 | 646 · native-orientation-scope-boundary | [Frozen assay and full archive](experiments/646-native-orientation-scope-boundary/) | Real pair translation needs the complement to have an accessible meeting slot; an extra nominal slot does not supply it. | 646 |
 | 647 · minimum-orientation-anchor | [Frozen assay and full archive](experiments/647-minimum-orientation-anchor/) | One authentic matching displacement may certify the desired action without resolving either the other modes or absolute coordinates. | 647 |
+| 648 · real-frame-invariance | [Frozen assay and full archive](experiments/648-real-frame-invariance/) | Real shared physical reindexing preserves direction evidence; apparently common coordinate motion can instead change the required mapping. | 648 |
 
 ## Consolidation rule
 
