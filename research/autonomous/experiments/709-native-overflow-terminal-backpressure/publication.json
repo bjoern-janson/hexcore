@@ -1,0 +1,11 @@
+{
+  "ident": 709,
+  "slug": "native-overflow-terminal-backpressure",
+  "verdict": "Actual common terminal opposition prevents waste, conserving real source head that speeds a second route cut.",
+  "bundle_sha256": "e878ef85ce65e2d735c0a469218baa7b2f21c45464992501b650179c78d3c4d9",
+  "bytes": 16768,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
