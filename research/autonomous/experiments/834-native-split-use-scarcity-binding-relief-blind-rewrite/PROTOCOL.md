@@ -1,0 +1,3 @@
+# 834: Can a blind choice replace a paid informative contact approximately?
+
+Any monotone conservative primitive touching at most three sites is already a fixed pair/swap word by 819, so arbitrary combinations of such safe primitives with fixed scratch cannot implement the hardest four-site table exactly. Now relax exactness. Can one initial unobserved fair or biased seed over fixed words preserve the desired stock sufficiently often without sensing which input is present? Compare exact currently informed choice and the strongest oblivious blind law, holding paid attempted interactions and real output correctness fixed. State clearly what randomness relocates and whether it is robust to a future that observes the seed.

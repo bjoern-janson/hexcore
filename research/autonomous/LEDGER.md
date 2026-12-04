@@ -837,6 +837,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 831 · native-split-use-scarcity-binding-relief-live-expiry-recipe | [Frozen assay and full archive](experiments/831-native-split-use-scarcity-binding-relief-live-expiry-recipe/) | True expiry breaks late feedback traps; ordinary honest feasibility gating is stronger. | 831 |
 | 832 · native-split-use-scarcity-binding-relief-scope-impulse | [Frozen assay and full archive](experiments/832-native-split-use-scarcity-binding-relief-scope-impulse/) | Direct true contact can replace the signal lane but still needs physical provenance. | 832 |
 | 833 · native-split-use-scarcity-binding-relief-conditioned-contact | [Frozen assay and full archive](experiments/833-native-split-use-scarcity-binding-relief-conditioned-contact/) | A reversible conditional contact saves a read in some maps but exposes unsafe prefixes. | 833 |
+| 834 · native-split-use-scarcity-binding-relief-blind-rewrite | [Frozen assay and full archive](experiments/834-native-split-use-scarcity-binding-relief-blind-rewrite/) | Blind random choice approximates the hard table but cannot replace exact observation. | 834 |
 
 ## Consolidation rule
 
