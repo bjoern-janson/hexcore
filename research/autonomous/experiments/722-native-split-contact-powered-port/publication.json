@@ -1,0 +1,11 @@
+{
+  "ident": 722,
+  "slug": "native-split-contact-powered-port",
+  "verdict": "Real offered force can replace an independent admission command only within its actual load and dwell envelope.",
+  "bundle_sha256": "75bd19a8a6f52cb4462ffc68b6bfdbc1aa34646a5a67ccce78c1adf696d58319",
+  "bytes": 6876,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
