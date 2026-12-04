@@ -1,0 +1,11 @@
+{
+  "ident": 1216,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling",
+  "verdict": "A real pulse can replace a poll by doing the actual hop.",
+  "bundle_sha256": "642a17e92eb9d6774510f16c7428824d6ac020cacdb33cc95e716bc848d5d749",
+  "bytes": 8262,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

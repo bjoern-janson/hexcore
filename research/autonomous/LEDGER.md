@@ -1219,6 +1219,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1213 · native-split-use-scarcity-binding-relief-live-operator-passing-wait-or-move-with-opposed-reopening | [Frozen assay and full archive](experiments/1213-native-split-use-scarcity-binding-relief-live-operator-passing-wait-or-move-with-opposed-reopening/) | A shared first hop can bypass the wait-or-leave dilemma. | 1213 |
 | 1214 · native-split-use-scarcity-binding-relief-live-operator-passing-nondestructive-stage-onset-contact | [Frozen assay and full archive](experiments/1214-native-split-use-scarcity-binding-relief-live-operator-passing-nondestructive-stage-onset-contact/) | A real non-destructive contact can replace the information from collapse. | 1214 |
 | 1215 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-onset-asynchronous-custody | [Frozen assay and full archive](experiments/1215-native-split-use-scarcity-binding-relief-live-operator-passing-stage-onset-asynchronous-custody/) | A held pulse did not fix asynchronous readiness. | 1215 |
+| 1216 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling | [Frozen assay and full archive](experiments/1216-native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling/) | A real pulse can replace a poll by doing the actual hop. | 1216 |
 
 ## Consolidation rule
 
