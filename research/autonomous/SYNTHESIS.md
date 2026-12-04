@@ -210,3 +210,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [074: useful neutrality](consolidations/074.md) separates eliminating an information requirement by making the same real act useful from relocating work into held setup, physical occupancy and backed retention. Expanded affordances can also expose conflicts absent from the old frontier.
 
 [075: achievable local shape and joint result](consolidations/075.md) distinguishes a physical process genuinely using the medium from an uncharged optimization baseline. Work can be stored over sites and invoked by a simple pulse, but neither a broadcast nor a remembered local success creates new joint material.
+
+[076: consumptive joint options](consolidations/076.md) distinguishes keeping a local outcome from spending its only instance. Ordinary regret policy need not remember rejected offers in the finite tests. Randomization improves expected causal performance only within precise physical commitment and exposure scopes.

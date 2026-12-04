@@ -167,3 +167,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **731–740.** True captured zero narrows the need for guarded completion. Actual neutral productive work can repair a first-choice conflict when both its mode and real retained berth stay compatible. [Consolidation 074](consolidations/074.md).
 
 - **741–750.** Resident bud conversion, genuine physical vacancy, local mismatch and actual output overlap can eliminate selected explicit coordination in bounded families. Storage, environment, material, timing and geometry charges remain. [Consolidation 075](consolidations/075.md).
+
+- **751–760.** Exact same-plant causal ratios and regret distinguish impossibility from useful adaptation. Genuine precommit timing supports randomized protections that honest action exposure can remove. [Consolidation 076](consolidations/076.md).

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: spending an option changes what adaptation can guarantee](research/autonomous/consolidations/076.md). In a consumptive model, genuine randomness helps against precommitted futures but loses that benefit as future demand can observe and react. Actual reuse is a different physical mechanism.
+
 - [Bounded result: make the work local, then check whether it truly composes](research/autonomous/consolidations/075.md). Real resident shape can replace mobile allocation for binary work. Joint service still needs actual compatible ready results at the same time.
 
 - [Bounded result: do useful work before knowing who will need it](research/autonomous/consolidations/074.md). A genuine common prefix removes a forced choice only when both the actuator and the retained physical work stay compatible with the future family.

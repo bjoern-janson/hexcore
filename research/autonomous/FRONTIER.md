@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–750 are published. Start after the newest completed ledger entry; study 751 is the first planned step after this checkpoint.
-2. The first 750 studies are consolidated. Consolidate at 760 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–760 are published. Start after the newest completed ledger entry; study 761 is the first planned step after this checkpoint.
+2. The first 760 studies are consolidated. Consolidate at 770 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -181,3 +181,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 751, audit whether using local outputs consumes future scope
 
 [Consolidation 075](consolidations/075.md) and [Integration 062](integration/held-local-role-composition/) preserve real joint overlap. The [751 protocol](frontier/751-protocol.md) attacks the assumption that using local readiness leaves it available.
+
+## Current: 761, extend the fixed-future bound beyond two stages
+
+[Consolidation 076](consolidations/076.md) and [Integration 063](integration/committed-consumptive-choice/) separate structural recovery from randomized expected insurance. [761](frontier/761-protocol.md) asks how many genuine stopping points change that insurance.

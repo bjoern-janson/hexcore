@@ -155,3 +155,5 @@ Verified entries will be appended with their backfilled evidence.
 - **731–740.** Live zero snapshots, acknowledged occupancy, no-net-energy reservation as free capacity, real return in the wrong scope, retained work with costly mode switching as universally preemptible, and neutral setup with an incompatible held workpiece all fail matched controls. [Consolidation 074](consolidations/074.md).
 
 - **741–750.** Local contact as a new optimizer, equal stock as reachable extra shape, remembered home as true restitution, first nearby return as optimal allocation, static reach as timed matching, broadcast as matter, and separate correct outcomes as joint service all fail controlled probes. [Consolidation 075](consolidations/075.md).
+
+- **751–760.** Real local use as automatically nonconsumptive, one finite spare as universal insurance, late refund as available capacity, fixed reserves as exact, randomized expected value as a guarantee on each run, and oblivious future as a description of a physically reactive environment all fail matched controls. [Consolidation 076](consolidations/076.md).

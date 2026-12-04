@@ -1,0 +1,3 @@
+# Prospective study 761: Can many real stopping points erode fixed-future randomized protection?
+
+Look past two-step paired future cuts. Use genuinely nested finite consumptive requests sharing a single indispensable stored unit and increasing total contribution. Demand can stop after each actual offer without revealing that in advance. Derive and verify the exact worst-case expected fraction with a true random stopping policy and an independently checkable fixed-future upper distribution. Keep all physical deadlines, actual stock, and missing genuine replenishment explicit. Compare conventional deterministic and greedy, actual nonconsumption, and separate history-state cost.
