@@ -1,0 +1,11 @@
+{
+  "ident": 665,
+  "slug": "monotone-contact-option-formation",
+  "verdict": "True local guarded contacts can add stock-access options without sacrificing prior coverage in the fixed declared family; changed budget can defeat it.",
+  "bundle_sha256": "d247e75a0af47072978335a96ab01c876c222a37c4c9e458be0926c8ab1daba0",
+  "bytes": 95358,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
