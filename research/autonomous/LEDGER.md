@@ -978,6 +978,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 972 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-return-affordance | [Frozen assay and full archive](experiments/972-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-return-affordance/) | Actual return sustains matching recurring transition families, not arbitrary roles or missing physical support. | 972 |
 | 973 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-rearm-energy | [Frozen assay and full archive](experiments/973-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-rearm-energy/) | Rare failures do not make a finite physical reserve sustainable without actual material replenishment. | 973 |
 | 974 · native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge | [Frozen assay and full archive](experiments/974-native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge/) | Early and late true discharge tie on recurrent coverage unless postponed real capacity can leak. | 974 |
+| 975 · native-split-use-scarcity-binding-relief-live-operator-passing-reserve-deficit-certificate | [Frozen assay and full archive](experiments/975-native-split-use-scarcity-binding-relief-live-operator-passing-reserve-deficit-certificate/) | Actual ordered deficit gives minimum reserve only when capacity is truly fungible and refill occurs physically. | 975 |
 
 ## Consolidation rule
 

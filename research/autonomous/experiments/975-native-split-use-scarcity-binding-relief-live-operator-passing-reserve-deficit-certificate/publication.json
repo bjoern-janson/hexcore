@@ -1,0 +1,11 @@
+{
+  "ident": 975,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reserve-deficit-certificate",
+  "verdict": "Actual ordered deficit gives minimum reserve only when capacity is truly fungible and refill occurs physically.",
+  "bundle_sha256": "7d48fd6602d5c9ceed243cda70184ab0ac4c49cf9ac052c25b07c81a4b2df332",
+  "bytes": 79651,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
