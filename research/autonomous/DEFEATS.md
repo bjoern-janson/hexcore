@@ -289,3 +289,7 @@ No benefit can pass a real return cut, actual other work can make supposedly rev
 ## 134 · pairwise agreement, eager patterns and stale meanings do not certify scope
 
 Three possible histories can agree pairwise but lack one common conditional policy. Eager arrivals may understate the adversarial wait. Real pose alignment can destroy old origin-specific affordances, and a truly occupied alternate is not free.
+
+## 135 · same pose does not imply shared discharge
+
+Issued travel, stale order, tag wrap, false release and authentic-but-unlifted notices fail distinct controls. Same-pose recovery cannot justify removing an unrelated live block. Parity, first release and a faulty attachment are unsafe.

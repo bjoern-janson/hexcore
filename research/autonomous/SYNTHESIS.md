@@ -360,3 +360,7 @@ A resource can remain useful and reversible only if its subsequent obligations a
 ## 134 · future usefulness is certifiable within a family, not predictable in general
 
 A valid code/pose is a physical contingent policy set, not just an accurate summary of current behavior. Extend it only when true prior semantics/observations permit, or prove new common routes. Outside the tested task family arbitrary old distinctions can matter.
+
+## 135 · require a common affordable continuation, not a common destination
+
+Same-pose requests can share restoration but diverge at selective retirement. Eliminate a count only with a real zero-test; preserve enough distinguishability in physical interaction to unbind the right commitment.

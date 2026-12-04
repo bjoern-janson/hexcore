@@ -301,3 +301,7 @@ Matched extraction permits a formal mount-over-loose simulation. Independent wor
 ## 134 · bounded causal policies provide a usable test for retained information
 
 A known future family supports an exact zero-error archive by common affordable contingent correction. Real before-cue placement, paid observation, and genuinely additional reach can jointly replace some archive symbols.
+
+## 135 · true contacts can supply scoped recovery and genuine release
+
+Productive movement can carry observation, hard stops can home within a fixed geometry, and a real tether or valid marker can preserve a lost origin. Actual blocking loads replace an internal reference counter while honest selectors preserve scope. [Evidence and conditions](consolidations/135.md).

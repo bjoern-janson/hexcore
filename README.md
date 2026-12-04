@@ -277,3 +277,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Preserve enough to act, not necessarily enough to identify
 
 [Consolidation 134](research/autonomous/consolidations/134.md) tests exact future correction within declared families and where the ability to act, observe or remember remains physically limited.
+
+[Consolidation 135](research/autonomous/consolidations/135.md) distinguishes recovering a shared state from having one safe act: later actions can still depend on which old obligation remains live, even when every request reaches the same place.

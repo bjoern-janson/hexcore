@@ -1522,3 +1522,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 133](consolidations/133.md) covers studies 1321–1330. [Integration 120](integration/microscopic-live-fork-custody-integration/) composes true shared material service, bodily presence and genuine later departure. Resume from [1331](frontier/1331-protocol.md).
 
 [Consolidation 134](consolidations/134.md) covers studies 1331–1340. [Integration 121](integration/microscopic-memory-prework-lateral-access-integration/) composes actual prepose, paid current observation and true next movement. Resume from [1341](frontier/1341-protocol.md).
+
+[Consolidation 135](consolidations/135.md) covers studies 1341–1350. [Integration 122](integration/microscopic-contact-scoped-collar-discharge-integration/) composes shared actual recovery, scoped discharge and real reuse. Resume from [1351](frontier/1351-protocol.md).

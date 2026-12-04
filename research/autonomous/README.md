@@ -305,3 +305,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Future usefulness, actual reach, and the archive budget
 
 [Consolidation 134](consolidations/134.md) compares ordinary strong planning and finite archive codes with structural preparation. [Integration 121](integration/microscopic-memory-prework-lateral-access-integration/) verifies strict joint cases and real failed scope.
+
+## Shared origin is not shared authority to release
+
+[Consolidation 135](consolidations/135.md) compares ordinary homing, exact address, paid observation, and actual contact. [Integration 122](integration/microscopic-contact-scoped-collar-discharge-integration/) shows that one shared pose can support separate live obligations without authorizing the same discharge.
