@@ -1116,6 +1116,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1110 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-shared-face-integration | [Frozen assay and full archive](experiments/1110-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-shared-face-integration/) | A reused shared face composes during two actual claims but ties ordinary gated pressure and fixed clocks. | 1110 |
 | 1111 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-branch-urgency | [Frozen assay and full archive](experiments/1111-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-branch-urgency/) | A two-episode deadline witness survives independent first and second clock optimization. | 1111 |
 | 1112 · native-split-use-scarcity-binding-relief-live-operator-passing-compliant-vacancy-filter | [Frozen assay and full archive](experiments/1112-native-split-use-scarcity-binding-relief-live-operator-passing-compliant-vacancy-filter/) | A compliant occupied aperture filters motion only within a physical force envelope. | 1112 |
+| 1113 · native-split-use-scarcity-binding-relief-live-operator-passing-strong-preload-envelope | [Frozen assay and full archive](experiments/1113-native-split-use-scarcity-binding-relief-live-operator-passing-strong-preload-envelope/) | A matched zero-latency active preload dominates compliant passive opening. | 1113 |
 
 ## Consolidation rule
 

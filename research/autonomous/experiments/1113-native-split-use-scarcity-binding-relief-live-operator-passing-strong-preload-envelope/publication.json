@@ -1,0 +1,11 @@
+{
+  "ident": 1113,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-strong-preload-envelope",
+  "verdict": "A matched zero-latency active preload dominates compliant passive opening.",
+  "bundle_sha256": "bfbd361f3b698cf68a6b275cd49afc683dc51d319e5de549623517dc6cd8a233",
+  "bytes": 82241,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
