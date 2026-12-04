@@ -1,0 +1,5 @@
+# Study 1337: compress memories by common affordable policies, not pairwise similarity
+
+A safe code cell is one belief group from which every declared future task admits one genuine affordable contingent policy. Its consistency is downward closed, so selecting a minimum cover and then assigning worlds to containing cells gives an exact minimum code alphabet. Pairwise agreement is insufficient: three physical situations can each share some corrective act with each other, yet no one feasible act works for all three. Two archive symbols are then necessary even though the pairwise graph shows no conflict.
+
+Across 514 exact finite cases, pair-only constraints underestimate the code size 82 times. A paid noisy probe can split an initial belief into groups that remain non-identifying yet have common real responses; supported action can save a code at actual movement/time cost. These are familiar strong-planning and zero-error ideas carried over to this finite corrective interface. Sound storage is stated relative to the real future family, deadline and allowed action, not assumed universal.
