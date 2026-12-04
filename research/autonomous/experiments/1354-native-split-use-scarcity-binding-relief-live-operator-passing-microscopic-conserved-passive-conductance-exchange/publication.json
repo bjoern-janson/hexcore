@@ -1,0 +1,11 @@
+{
+  "ident": 1354,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-conserved-passive-conductance-exchange",
+  "verdict": "Test conserved passive conductance exchange with neutral stock.",
+  "bundle_sha256": "fec6277e5514c519c4e8715d7841a05f9db770c15e16e2df0a5d529be9dce10f",
+  "bytes": 299388,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
