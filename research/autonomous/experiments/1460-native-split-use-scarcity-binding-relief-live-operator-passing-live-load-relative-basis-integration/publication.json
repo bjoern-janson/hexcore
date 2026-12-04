@@ -1,0 +1,11 @@
+{
+  "ident": 1460,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration",
+  "verdict": "Real loaded-frame orientation forms new modes but does not preserve original service during contact.",
+  "bundle_sha256": "b144812aba8e25df8734885790ea69357139ba7ef9b90d85d317a86001ff019c",
+  "bytes": 4779392,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
