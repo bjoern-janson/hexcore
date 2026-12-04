@@ -1,0 +1,11 @@
+{
+  "ident": 1511,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase",
+  "verdict": "A literal coupled bridge crossing substitutes for a separate phase bit under asynchronous scheduling; a bypass and old-lane aliases defeat naive reuse.",
+  "bundle_sha256": "cbafc1d4fa9ccf2c2367fd8821ca7db18b8dd4b9097a0c4ce7ab853931a35676",
+  "bytes": 30622,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
