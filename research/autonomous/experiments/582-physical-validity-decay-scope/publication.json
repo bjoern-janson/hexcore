@@ -1,0 +1,11 @@
+{
+  "ident": 582,
+  "slug": "physical-validity-decay-scope",
+  "verdict": "Common physical decay makes stock order truthful without predicting rate; independent drift creates identical current and past observations requiring opposite service.",
+  "bundle_sha256": "d4423827cbd18edb8f14fc6a5bb09c5d5f797ef0179d1c6f3569db5e74138b6d",
+  "bytes": 8833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
