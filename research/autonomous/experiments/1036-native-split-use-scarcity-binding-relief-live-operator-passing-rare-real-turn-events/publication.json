@@ -1,0 +1,11 @@
+{
+  "ident": 1036,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-rare-real-turn-events",
+  "verdict": "A rare private pulse can replace a memory-bearing random turn mechanism, but public timing removes that capability.",
+  "bundle_sha256": "d626c8f22ad94d8a169df078265405f3b3a3028be4e1e4d118fd247b7ea0493a",
+  "bytes": 15426,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
