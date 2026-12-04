@@ -1,0 +1,11 @@
+{
+  "ident": 1388,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-nonlinear-route-operator",
+  "verdict": "Test physical formation and held-out reuse of a nonlinear route.",
+  "bundle_sha256": "5e0bfddd3871c841a18c07c2a84e171cbf4b6d5456c36427a74f00f69bc8b587",
+  "bytes": 992679,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
