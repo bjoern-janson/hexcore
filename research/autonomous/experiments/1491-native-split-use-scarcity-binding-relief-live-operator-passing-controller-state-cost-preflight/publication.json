@@ -1,0 +1,11 @@
+{
+  "ident": 1491,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight",
+  "verdict": "Runtime control state remains after early history compression; physical probe identity can carry it in a bounded phase model.",
+  "bundle_sha256": "166e0bd3c0624472cd7ed047556392a69f6e7dcb41730b9afb2cd90503e17065",
+  "bytes": 14532,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
