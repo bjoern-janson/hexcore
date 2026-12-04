@@ -1,0 +1,11 @@
+{
+  "ident": 563,
+  "slug": "physical-directed-empty-scan",
+  "verdict": "One truthful upstream-to-downstream vacancy scan replaces the simultaneous snapshot under real directed containment; truthful backward visits can give a false global certificate.",
+  "bundle_sha256": "d98d7082b5ce090c28c1e0da197adff0134d9e70f7cb90912fde09c5a8c12bee",
+  "bytes": 47142,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,2 @@
+# 563. A true directed scan certifies vacancy without a simultaneous snapshot
+Upstream-to-downstream is the only fixed one-pass verified order for a draining native chain, all lengths 2–6 and every initial stock with enough real exit room. The scanner can advance on each true empty contact without pinning each visited cell. Reversing the scan or permitting actual backflow destroys its certificate.
