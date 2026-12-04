@@ -1,0 +1,11 @@
+{
+  "ident": 977,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-typed-exchange",
+  "verdict": "One real outer piece can enable repeated reciprocal exchanges without new supply only under the matching transition law.",
+  "bundle_sha256": "b33b88a4202baa01134e88e9612f777ab67c0eeef3d8d87bc61c7db27614da9f",
+  "bytes": 9952,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

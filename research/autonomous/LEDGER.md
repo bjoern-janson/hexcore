@@ -980,6 +980,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 974 · native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge | [Frozen assay and full archive](experiments/974-native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge/) | Early and late true discharge tie on recurrent coverage unless postponed real capacity can leak. | 974 |
 | 975 · native-split-use-scarcity-binding-relief-live-operator-passing-reserve-deficit-certificate | [Frozen assay and full archive](experiments/975-native-split-use-scarcity-binding-relief-live-operator-passing-reserve-deficit-certificate/) | Actual ordered deficit gives minimum reserve only when capacity is truly fungible and refill occurs physically. | 975 |
 | 976 · native-split-use-scarcity-binding-relief-live-operator-passing-typed-reserve-compatibility | [Frozen assay and full archive](experiments/976-native-split-use-scarcity-binding-relief-live-operator-passing-typed-reserve-compatibility/) | Correct early role information does not replace a real formation tick or a genuinely compatible reserve. | 976 |
+| 977 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-typed-exchange | [Frozen assay and full archive](experiments/977-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-typed-exchange/) | One real outer piece can enable repeated reciprocal exchanges without new supply only under the matching transition law. | 977 |
 
 ## Consolidation rule
 
