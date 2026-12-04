@@ -1,0 +1,11 @@
+{
+  "ident": 1053,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-fifo-port-co-location",
+  "verdict": "Actual FIFO head and tail positions defeat nominal co-location; a real atomic link splice accounts for the displaced work.",
+  "bundle_sha256": "5595f817753f671d9ec3e2e83890bd00c12142d7ecf7b1fe600d7499fbfd0d6d",
+  "bytes": 162136,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
