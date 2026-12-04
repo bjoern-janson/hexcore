@@ -1,0 +1,11 @@
+{
+  "ident": 1476,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-dependence-not-provenance",
+  "verdict": "True detached structures can forget origin; same history and shape do not determine live fault dependence.",
+  "bundle_sha256": "3d14a42459e52ee16bcb351eed01033940ee94d1884f5455e9f95017171bcea8",
+  "bytes": 135836,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
