@@ -1,0 +1,11 @@
+{
+  "ident": 554,
+  "slug": "physical-donor-aperture",
+  "verdict": "Either non-atomic movement order leaks the wrong role with two live headings; one truly closed aperture phase or physical owner restores safety.",
+  "bundle_sha256": "f5e38fd825f93b273b6ba1585ba10432ec040adfc64ad83641cab04c6caf57e4",
+  "bytes": 11790,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
