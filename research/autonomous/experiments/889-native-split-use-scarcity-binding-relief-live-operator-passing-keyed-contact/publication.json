@@ -1,0 +1,11 @@
+{
+  "ident": 889,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-keyed-contact",
+  "verdict": "A fixed material key can combine truthful distinction and actual movement in one event without guaranteeing every branch.",
+  "bundle_sha256": "d3862752e46976a373f1a2dd4de33ed99f3c1fb1e6164e119a4eba810ca84e15",
+  "bytes": 25080,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
