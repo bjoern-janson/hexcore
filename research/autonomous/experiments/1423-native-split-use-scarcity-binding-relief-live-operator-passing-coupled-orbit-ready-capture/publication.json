@@ -1,0 +1,11 @@
+{
+  "ident": 1423,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-coupled-orbit-ready-capture",
+  "verdict": "Actual inverse capture need not preserve future material readiness.",
+  "bundle_sha256": "5e76273464ae1f525bf61aece2a76a7f9edc8f7a0ca6cbd0b593fe5e58f0ec00",
+  "bytes": 193979,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
