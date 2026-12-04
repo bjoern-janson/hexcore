@@ -1429,6 +1429,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1423 · native-split-use-scarcity-binding-relief-live-operator-passing-coupled-orbit-ready-capture | [Frozen assay and full archive](experiments/1423-native-split-use-scarcity-binding-relief-live-operator-passing-coupled-orbit-ready-capture/) | Actual inverse capture need not preserve future material readiness. | 1423 |
 | 1424 · native-split-use-scarcity-binding-relief-live-operator-passing-functional-inversion-through-real-wear | [Frozen assay and full archive](experiments/1424-native-split-use-scarcity-binding-relief-live-operator-passing-functional-inversion-through-real-wear/) | Irreversible wear is compatible with reversible service only at preserved scope. | 1424 |
 | 1425 · native-split-use-scarcity-binding-relief-live-operator-passing-lockless-functional-edge-sacrifice | [Frozen assay and full archive](experiments/1425-native-split-use-scarcity-binding-relief-live-operator-passing-lockless-functional-edge-sacrifice/) | Strictly cheaper genuine witnesses permit concurrent functional link loss. | 1425 |
+| 1426 · native-split-use-scarcity-binding-relief-live-operator-passing-capacity-backed-functional-sacrifice | [Frozen assay and full archive](experiments/1426-native-split-use-scarcity-binding-relief-live-operator-passing-capacity-backed-functional-sacrifice/) | Pairwise exact sacrifices can erase concurrent service. | 1426 |
 
 ## Consolidation rule
 

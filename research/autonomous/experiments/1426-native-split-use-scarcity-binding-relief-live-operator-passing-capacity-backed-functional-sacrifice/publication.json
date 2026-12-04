@@ -1,0 +1,11 @@
+{
+  "ident": 1426,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-capacity-backed-functional-sacrifice",
+  "verdict": "Pairwise exact sacrifices can erase concurrent service; capacity is a separate scope.",
+  "bundle_sha256": "65ddbb10b1a89f6e761c903e2b929ea7c5843354ee0702e9806ccd0b7237027a",
+  "bytes": 20602,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
