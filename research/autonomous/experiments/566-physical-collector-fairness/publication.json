@@ -1,0 +1,11 @@
+{
+  "ident": 566,
+  "slug": "physical-collector-fairness",
+  "verdict": "Genuine authentic full collection replaces distributed vacancy observation, but weak-fair circulation stalls and terminal priority only fixes cycles passing through the outlet.",
+  "bundle_sha256": "634c3004541a6d3aafabb11fc6016a250fb6e77e1c35316b50881955301c8bb2",
+  "bytes": 26037,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

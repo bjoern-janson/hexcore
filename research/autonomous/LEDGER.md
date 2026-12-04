@@ -569,6 +569,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 563 · physical-directed-empty-scan | [Frozen assay and full archive](experiments/563-physical-directed-empty-scan/) | One truthful upstream-to-downstream vacancy scan replaces the simultaneous snapshot under real directed containment; truthful backward visits can give a false global certificate. | 563 |
 | 564 · physical-topological-scan | [Frozen assay and full archive](experiments/564-physical-topological-scan/) | Accurate vacancy scanning requires a topological order of actual flow; minimum cuts for truthful audit may strand stock and cost less than live drainage. | 564 |
 | 565 · physical-moving-scan-frontier | [Frozen assay and full archive](experiments/565-physical-moving-scan-frontier/) | Exact moving cut sometimes lowers peak held edges; ignoring the temporarily needed overlap underprices many real safe frontier transitions. | 565 |
+| 566 · physical-collector-fairness | [Frozen assay and full archive](experiments/566-physical-collector-fairness/) | Genuine authentic full collection replaces distributed vacancy observation, but weak-fair circulation stalls and terminal priority only fixes cycles passing through the outlet. | 566 |
 
 ## Consolidation rule
 
