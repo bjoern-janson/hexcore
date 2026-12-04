@@ -177,3 +177,5 @@ Verified entries will be appended with their backfilled evidence.
 - **841–850.** Movement as a surrogate for refusal, small fixed phase circuits as universal at scale, table compression as sensor removal, fair advancement as guaranteed paired coverage and an old match as live authority all fail controls. [Consolidation 085](consolidations/085.md).
 
 - **851–860.** Restored material as restored phase, fixed binary port type as universal, old authority as current authorization and one-change scope as arbitrary isolation all fail. [Consolidation 086](consolidations/086.md).
+
+- **861–870.** Last successful path as stable operation, FIFO as authentic correspondence, cheap heavy-probe count as low work, partial edit observation as full scope, and exact target knowledge as constructive access all fail. [Consolidation 087](consolidations/087.md).

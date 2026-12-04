@@ -193,3 +193,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 085](consolidations/085.md) compares finite periodic search, stock-dependent recursion, real rendezvous and one-medium splice search.
 
 [Consolidation 086](consolidations/086.md) verifies a genuinely shorter scout and role-conditioned observations, while retaining failures of stale contact and fixed wiring.
+
+[Consolidation 087](consolidations/087.md) verifies anonymous and scoped operator evidence, classic controls, and a physically limited repair integration.

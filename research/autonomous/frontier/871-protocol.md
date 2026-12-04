@@ -1,0 +1,3 @@
+# 871: Can a real medium execute an observable operator class without ever choosing an exact pairing?
+
+Real fits can reveal classes of interchangeable input/output sites. For a requested stock that takes a whole class, every compatible permutation gives the same answer: the destination class must be full. Try realizing that action by genuine type-compatible physical flows, without assigning every source to a named destination. Compare simple local capture, ordinary matching and actual reversible reassignment. Test when knowing the answer is not enough because the actual geometry, time, or stock custody cannot supply it.

@@ -232,3 +232,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [085: actual growing orbits](consolidations/085.md) separates simultaneous medium count, retained scope, observation, time and the cost of compiling actual geometric support.
 
 [086: physical entry and historic contact](consolidations/086.md) compares true retained information with its apparent replacement by a new receipt, and documents exactly when either stored bit or kept contact works.
+
+[087: genuine operator evidence](consolidations/087.md) relates known scope, actual observation, common useful output and physical construction without conflating them.
