@@ -1,0 +1,11 @@
+{
+  "ident": 577,
+  "slug": "physical-next-scope-escrow",
+  "verdict": "A true future-scope pocket allows later authorized work without reopening current scope, but capacity or real expiry still denies cases.",
+  "bundle_sha256": "180adb6e34ef0539eb59a2d9c8add99108fb5f004ecc9dc32d5c1ee6d4990cdb",
+  "bytes": 16576,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
