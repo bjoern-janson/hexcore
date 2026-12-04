@@ -718,6 +718,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 712 · native-sink-empty-work | [Frozen assay and full archive](experiments/712-native-sink-empty-work/) | Local physically paid failed work breaks cold alias but does not generally improve recurring service. | 712 |
 | 713 · native-suction-self-termination | [Frozen assay and full archive](experiments/713-native-suction-self-termination/) | Real completion removes a guessed stop clock, not duplicate in-flight work or silent failure. | 713 |
 | 714 · native-suction-moving-ticket | [Frozen assay and full archive](experiments/714-native-suction-moving-ticket/) | A physically carried request prevents duplicates but silent loss strands the request without actual return. | 714 |
+| 715 · native-split-helly-dimension | [Frozen assay and full archive](experiments/715-native-split-helly-dimension/) | Arbitrarily many futures can be required to expose joint incompatibility at an equal-prefix physical decision. | 715 |
 
 ## Consolidation rule
 
