@@ -1,0 +1,11 @@
+{
+  "ident": 707,
+  "slug": "native-overflow-yield-routing",
+  "verdict": "A physical yield margin gives exact minimum routing in a scoped case, but stale pressure can fail to open a restored option.",
+  "bundle_sha256": "2c5627baaeade668b3b84b0475cf04c5185a49f81120dd3a43cadfbc6eaf24d5",
+  "bytes": 24815,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
