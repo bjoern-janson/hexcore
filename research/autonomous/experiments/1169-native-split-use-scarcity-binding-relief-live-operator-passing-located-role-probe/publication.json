@@ -1,0 +1,11 @@
+{
+  "ident": 1169,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-located-role-probe",
+  "verdict": "A useful tactile distinction must be physically reachable.",
+  "bundle_sha256": "28b136fc49a5a3c0048dc551268cf8d8b7e01add1e180598f083dcc4a727e8de",
+  "bytes": 11856,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

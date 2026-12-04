@@ -1172,6 +1172,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1166 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-role-mark | [Frozen assay and full archive](experiments/1166-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-role-mark/) | Contact-formed marks reduce repeated work but cannot discover a never-tried direction. | 1166 |
 | 1167 · native-split-use-scarcity-binding-relief-live-operator-passing-negative-contact-bootstrap | [Frozen assay and full archive](experiments/1167-native-split-use-scarcity-binding-relief-live-operator-passing-negative-contact-bootstrap/) | True rejection can discover previously untried directions without a second stored selector. | 1167 |
 | 1168 · native-split-use-scarcity-binding-relief-live-operator-passing-options-without-direction-prediction | [Frozen assay and full archive](experiments/1168-native-split-use-scarcity-binding-relief-live-operator-passing-options-without-direction-prediction/) | Real trial affordance rather than predictive history bounds independent role success. | 1168 |
+| 1169 · native-split-use-scarcity-binding-relief-live-operator-passing-located-role-probe | [Frozen assay and full archive](experiments/1169-native-split-use-scarcity-binding-relief-live-operator-passing-located-role-probe/) | A useful tactile distinction must be physically reachable. | 1169 |
 
 ## Consolidation rule
 
