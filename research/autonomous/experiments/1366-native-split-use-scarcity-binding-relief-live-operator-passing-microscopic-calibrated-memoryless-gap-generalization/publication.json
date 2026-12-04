@@ -1,0 +1,11 @@
+{
+  "ident": 1366,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-calibrated-memoryless-gap-generalization",
+  "verdict": "Hold the stronger memoryless gap rule to its realized area budget.",
+  "bundle_sha256": "ec7ec3582f4767a3958818489319da547946221de45f0feeeb357e5e7925a361",
+  "bytes": 611263,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
