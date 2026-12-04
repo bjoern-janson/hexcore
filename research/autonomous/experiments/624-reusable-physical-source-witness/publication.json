@@ -1,0 +1,11 @@
+{
+  "ident": 624,
+  "slug": "reusable-physical-source-witness",
+  "verdict": "A genuinely early physical scope can transfer old evidence; same endpoints and later locks cannot certify the unobserved historical gap.",
+  "bundle_sha256": "fdabbaf9a713322c7a9cc2a57b5e3aa3cfa7f67fbd9528412c214c2951be8d28",
+  "bytes": 84749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 624. Can physical scope leases make two diagnostic epochs really share one test?
+
+623 treated generations as independent. Test correlated operations with a true per-source physical stay-proof: if an originally verified source level has continuously remained at its certified state, a newly scoped receipt can project that very same authentic witness rather than retest. Compare true held routes versus same apparent endpoint, cached generation, and authentically renewed but outdated relation. Score current conjunction and provenance continuity separately. Price held topology and independent authorized emissions; no stand-in for a forced independent mutation.
