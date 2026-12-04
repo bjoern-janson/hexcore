@@ -1,0 +1,11 @@
+{
+  "ident": 729,
+  "slug": "native-split-role-without-carrier",
+  "verdict": "Roles can move without moving bodies if the actual role state is writable and reversible.",
+  "bundle_sha256": "5584e6fd6449e53c366795fc5bbc831c05aaa15112bb129054984898f296f3d7",
+  "bytes": 7367,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
