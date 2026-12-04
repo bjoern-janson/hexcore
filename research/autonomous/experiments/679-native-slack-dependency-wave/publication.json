@@ -1,0 +1,11 @@
+{
+  "ident": 679,
+  "slug": "native-slack-dependency-wave",
+  "verdict": "One physically constrained refusal bit replaces numeric readiness for unit moves; true dependency reach and timing still matter.",
+  "bundle_sha256": "55b09c123783006391d8b8dad7566f6698fc945a3b2f92d2cbd9b0c75f0b1e2c",
+  "bytes": 67627,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

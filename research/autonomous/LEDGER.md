@@ -682,6 +682,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 676 · stale-zero-slack-confirmation | [Frozen assay and full archive](experiments/676-stale-zero-slack-confirmation/) | Independent honest echo can hold a false zero-slack fixed point after actual permission returns; genuinely common constraints eliminate that loop. | 676 |
 | 677 · weak-proof-leak-quantized-bounds | [Frozen assay and full archive](experiments/677-weak-proof-leak-quantized-bounds/) | A true small per-hop witness loss defeats stale loops without changing settled integer permission, at precision and actuation timing cost. | 677 |
 | 678 · oriented-proof-leak | [Frozen assay and full archive](experiments/678-oriented-proof-leak/) | Genuine oriented proof loss eliminates unsupported cycles with fewer paid arcs but distinct slower propagation and unsafe transient execution. | 678 |
+| 679 · native-slack-dependency-wave | [Frozen assay and full archive](experiments/679-native-slack-dependency-wave/) | Genuine one-bit refusal reach computes every safe unit stroke without absolute progress readout, provided actual coupling and timing are preserved. | 679 |
 
 ## Consolidation rule
 
