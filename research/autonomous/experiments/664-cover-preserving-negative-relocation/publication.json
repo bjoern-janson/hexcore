@@ -1,0 +1,11 @@
+{
+  "ident": 664,
+  "slug": "cover-preserving-negative-relocation",
+  "verdict": "One genuine trailing-boundary contact certifies option-safe motion; true scarcity can make all such repair impossible.",
+  "bundle_sha256": "92202b1b3e14be6a71ac7080a8e3b9143d0a33a1285e4df96ed05398e60dcfc1",
+  "bytes": 7293,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

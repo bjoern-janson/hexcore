@@ -667,6 +667,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 661 · conserved-contact-refill-placement | [Frozen assay and full archive](experiments/661-conserved-contact-refill-placement/) | Leaving an actually restored grain at its genuine service contact saves repeated transport but cannot originally reach all future requests. | 661 |
 | 662 · sterile-contact-relocation | [Frozen assay and full archive](experiments/662-sterile-contact-relocation/) | Real failed contacts can fund later physically paid option repair, though directed relocation loses some novel cases to neutral movement. | 662 |
 | 663 · held-failure-authority | [Frozen assay and full archive](experiments/663-held-failure-authority/) | Real still-held failed requests admit constructive repair with no prediction; stale replay moves stock without serving the withdrawn scope. | 663 |
+| 664 · cover-preserving-negative-relocation | [Frozen assay and full archive](experiments/664-cover-preserving-negative-relocation/) | One authentic trailing contact certifies preservation of all current coverage; insufficient real stock can make conservative repair impossible. | 664 |
 
 ## Consolidation rule
 
