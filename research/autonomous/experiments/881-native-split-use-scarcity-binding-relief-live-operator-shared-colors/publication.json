@@ -1,0 +1,11 @@
+{
+  "ident": 881,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-shared-colors",
+  "verdict": "Two independently executable class repairs may not compose in the actual medium.",
+  "bundle_sha256": "5115ada9df56972d7f12a9cc4b3e95f87973c0192ac00c049afb53b9fa12060d",
+  "bytes": 29882,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
