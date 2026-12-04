@@ -173,3 +173,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 075](consolidations/075.md) compares locally stored work, real transport and joint readiness. [Integration 062](integration/held-local-role-composition/) composes conditional local activity with genuinely held outcomes.
 
 [Consolidation 076](consolidations/076.md) characterizes physically consumptive joint service and the scope of randomized compensation. [Integration 063](integration/committed-consumptive-choice/) attaches it to true commitment and observation timing.
+
+[Consolidation 077](consolidations/077.md) keeps exact randomized opportunities distinct from constructed persistence. [Integration 064](integration/true-scope-mode-reset/) records a timed real mode reset and its physical costs.

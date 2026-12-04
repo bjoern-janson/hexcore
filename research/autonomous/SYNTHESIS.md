@@ -212,3 +212,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [075: achievable local shape and joint result](consolidations/075.md) distinguishes a physical process genuinely using the medium from an uncharged optimization baseline. Work can be stored over sites and invoked by a simple pulse, but neither a broadcast nor a remembered local success creates new joint material.
 
 [076: consumptive joint options](consolidations/076.md) distinguishes keeping a local outcome from spending its only instance. Ordinary regret policy need not remember rejected offers in the finite tests. Randomization improves expected causal performance only within precise physical commitment and exposure scopes.
+
+[077: persistence with real scope](consolidations/077.md) separates the information earned by executing a role from the chance behavior retained during it. Real useful randomness does not require forecasting, but needs real mode persistence, deadline, and limitations on what the future sees before it commits.

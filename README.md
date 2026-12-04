@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: keep a choice within its real scope, not forever](research/autonomous/consolidations/077.md). A genuine held choice improves a finite robust task, but carrying it after observed work can make the next scope predictable. Actual resets, timing and stock matter.
+
 - [Bounded result: spending an option changes what adaptation can guarantee](research/autonomous/consolidations/076.md). In a consumptive model, genuine randomness helps against precommitted futures but loses that benefit as future demand can observe and react. Actual reuse is a different physical mechanism.
 
 - [Bounded result: make the work local, then check whether it truly composes](research/autonomous/consolidations/075.md). Real resident shape can replace mobile allocation for binary work. Joint service still needs actual compatible ready results at the same time.

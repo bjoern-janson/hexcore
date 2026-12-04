@@ -157,3 +157,5 @@ Verified entries will be appended with their backfilled evidence.
 - **741–750.** Local contact as a new optimizer, equal stock as reachable extra shape, remembered home as true restitution, first nearby return as optimal allocation, static reach as timed matching, broadcast as matter, and separate correct outcomes as joint service all fail controlled probes. [Consolidation 075](consolidations/075.md).
 
 - **751–760.** Real local use as automatically nonconsumptive, one finite spare as universal insurance, late refund as available capacity, fixed reserves as exact, randomized expected value as a guarantee on each run, and oblivious future as a description of a physically reactive environment all fail matched controls. [Consolidation 076](consolidations/076.md).
+
+- **761–770.** Two-epoch randomized protection as horizon-universal, harmonic static threshold as general controller, raw new randomness as real persistence, and one revealed mode as safe indefinitely all fail. [Consolidation 077](consolidations/077.md).

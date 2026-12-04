@@ -1,0 +1,3 @@
+# Prospective study 771: Can local physical depletion produce a reusable spatial organization?
+
+Start from a symmetric ring of similar sites with two genuine local interaction modes. Allow real work to redistribute conserved grain and local failures to flip only their own physical sign. Compare equal-dose wrong-place updates, fixed/random orientation, and a conventional real current occupancy proxy. Test stable, shifting, recurring and genuinely novel sites, post-activity persistence, pairwise simultaneous readiness and spatial correlation against a matched shuffle. Freeze seeds and no controlled global objective, charge actual physical reads and traffic. No claim of emergent adaptivity if simple baselines explain the effect.
