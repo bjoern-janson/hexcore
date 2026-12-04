@@ -1,0 +1,11 @@
+{
+  "ident": 1101,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-bilateral-socket-without-orientation",
+  "verdict": "Bilateral access removes orientation only under matched authority.",
+  "bundle_sha256": "0a466608ceee93e38be67366409fa57532a73ebcfb8005dd96e1149226a292ee",
+  "bytes": 31078,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
