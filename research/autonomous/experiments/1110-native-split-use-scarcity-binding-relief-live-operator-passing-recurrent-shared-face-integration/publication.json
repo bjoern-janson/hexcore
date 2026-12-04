@@ -1,0 +1,11 @@
+{
+  "ident": 1110,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-shared-face-integration",
+  "verdict": "A reused shared face composes during two actual claims but ties ordinary gated pressure and fixed clocks.",
+  "bundle_sha256": "aadfb6dbae1483b3df60c66f60895fbfa226ec44ab64f874e2a75ce1cbf39f3f",
+  "bytes": 19439,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1113,6 +1113,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1107 · native-split-use-scarcity-binding-relief-live-operator-passing-tail-releases-custody | [Frozen assay and full archive](experiments/1107-native-split-use-scarcity-binding-relief-live-operator-passing-tail-releases-custody/) | A true last-body release removes a separate test, not the best whole-service deadline. | 1107 |
 | 1108 · native-split-use-scarcity-binding-relief-live-operator-passing-reclaim-with-return | [Frozen assay and full archive](experiments/1108-native-split-use-scarcity-binding-relief-live-operator-passing-reclaim-with-return/) | The final real return reopens shared ingress without a separate act. | 1108 |
 | 1109 · native-split-use-scarcity-binding-relief-live-operator-passing-branch-deadline-reclaim | [Frozen assay and full archive](experiments/1109-native-split-use-scarcity-binding-relief-live-operator-passing-branch-deadline-reclaim/) | Branch-specific deadlines can strictly defeat an optimized fixed timer. | 1109 |
+| 1110 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-shared-face-integration | [Frozen assay and full archive](experiments/1110-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-shared-face-integration/) | A reused shared face composes during two actual claims but ties ordinary gated pressure and fixed clocks. | 1110 |
 
 ## Consolidation rule
 
