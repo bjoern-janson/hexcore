@@ -1,0 +1,11 @@
+{
+  "ident": 684,
+  "slug": "capacity-bank-behind-live-stop",
+  "verdict": "A true finite bank improves no-forecast progress through two-coordinate dominance, with genuine overflow and support timing still counted.",
+  "bundle_sha256": "69a842d15ba512fa7b9972f70655b0d03f45751df2f9ff164e662d867ac843c4",
+  "bytes": 26541,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
