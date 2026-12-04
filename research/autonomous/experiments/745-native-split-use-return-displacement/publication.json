@@ -1,0 +1,11 @@
+{
+  "ident": 745,
+  "slug": "native-split-use-return-displacement",
+  "verdict": "Real reversible reassignment repairs collisions only as far as the actual return chain.",
+  "bundle_sha256": "3adf913a772c3311802094fffbb1f344349251f750d5d43c0ea3475562bb7f41",
+  "bytes": 8508,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

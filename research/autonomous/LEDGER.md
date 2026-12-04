@@ -748,6 +748,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 742 · native-split-use-local-shape-custody | [Frozen assay and full archive](experiments/742-native-split-use-local-shape-custody/) | A resident reversible bud eliminates global allocation on the binary family. | 742 |
 | 743 · native-split-use-local-bud-loan | [Frozen assay and full archive](experiments/743-native-split-use-local-bud-loan/) | Genuine adjacent lending enables novelty temporarily at a local readiness cost. | 743 |
 | 744 · native-split-use-home-free-return | [Frozen assay and full archive](experiments/744-native-split-use-home-free-return/) | An actual solitary vacancy can replace a stored home identity. | 744 |
+| 745 · native-split-use-return-displacement | [Frozen assay and full archive](experiments/745-native-split-use-return-displacement/) | Reversible physical reassignment helps only up to the actual repair chain. | 745 |
 
 ## Consolidation rule
 
