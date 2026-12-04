@@ -1,0 +1,11 @@
+{
+  "ident": 927,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-proof-reclosure",
+  "verdict": "Real inside reclosure recovers some later options after the local current task; a held former relation proof sometimes falsely certifies.",
+  "bundle_sha256": "43db328fe2ec60cb335d6ff7cbf9513966417b3eaca45c24f647aa46d74f57da",
+  "bytes": 58924,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
