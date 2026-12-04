@@ -1,0 +1,11 @@
+{
+  "ident": 724,
+  "slug": "native-split-gate-resident-open",
+  "verdict": "Genuine retained opening removes repeated reset work, but only real earlier geometry distinguishes some bad contacts.",
+  "bundle_sha256": "3b1af06756352734043274049bbf6ed41ab00c35675a8ea2bb946171bb588484",
+  "bytes": 7597,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
