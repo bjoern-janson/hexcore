@@ -1,0 +1,11 @@
+{
+  "ident": 569,
+  "slug": "physical-return-role-reversal",
+  "verdict": "Spent gates can strand the only newly advancing path; actual scoped local rewire restores progress without resetting unrelated history, but hidden downstream changes defeat it.",
+  "bundle_sha256": "55631f0af383d3b0bcf4eb263e27e2426bc32ff4fd52780ac8c742f6ad9253c7",
+  "bytes": 29237,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

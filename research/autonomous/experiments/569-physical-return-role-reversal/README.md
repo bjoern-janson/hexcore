@@ -1,0 +1,2 @@
+# 569. A good spent latch can strand tomorrow's valid forward path
+In all 7,181 actually triggered route reversals, retaining the old physical latch blocks the new only advancing path. Genuine local attachment reform restores progress in all, matching global reset while touching only the changed site. If the routing meaning changes downstream without a local rewire, the same local rule still fails.
