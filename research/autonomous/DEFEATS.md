@@ -219,3 +219,5 @@ Verified entries will be appended with their backfilled evidence.
 - **A numerical reserve, free site, or current-room receipt implies feasible ordered admission:** genuinely bound credits and headed/tail spatial separation defeat it; outer space can grow on the wrong side of physically committed work. Unaddressed gap flow cannot certify absolute holds. [106](consolidations/106.md).
 
 - **True event identity implies current action; independently feasible local scopes always compose:** authentic releases can stale, stock may remain inaccessible, shared nested scopes can depend on one vacancy, and genuinely past outputs can block recurrence. [107](consolidations/107.md).
+
+- **Truthful older cues create new physical options, or passive phase switching is automatically beneficial:** paid prep and missing work limit attainable support. Independent and remapped cues, in-lane immobilized stock, and irreversible lost work give matched negative evidence. [108](consolidations/108.md).

@@ -274,3 +274,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [106: Actual ordered admission and ordinary gap transport](consolidations/106.md) separates free physical stock from admissible spatial/temporal occupancy, derives exact classical work/clock reductions and bounds their scope, and prices a real staged composition that does not read the future.
 
 - [107: Physical contact, disjoint pressure, and true scope renewal](consolidations/107.md) records small self-selecting contact, exact relocation costs, and a real reversible material alternative to replenishing an abstract movement grant.
+
+- [108: Actual controllable support versus old cue value](consolidations/108.md) connects recoverability to truthful signal timing, genuine inventory, and constrained preparation. Baseline-preserving improvement is a physical-support claim, not evidence that an uncreated role was predictable.

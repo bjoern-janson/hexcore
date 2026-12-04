@@ -231,3 +231,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Ordered room can be kept ready during shortest preparation, but physical early commitment changes which motions are available** (1051–1060). Known transport/flow characterizes work and clock within rank scope; genuine same-site staging plus local movement can eliminate one separate store. [106](consolidations/106.md).
 
 - **A physical contact can replace operation selection without eliminating access, and real reverse movement can restore elastic scope** (1061–1070). Extreme two-ended pressure composes where vacancy paths are genuinely disjoint. [107](consolidations/107.md).
+
+- **Actual support expansion is required to add a preserved option without sacrificing the maximal original family** (1071–1080). A real chord can create additional joint policy space; a genuine cue chooses among existing affordances only when its receipt and physical use fit. [108](consolidations/108.md).

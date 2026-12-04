@@ -235,3 +235,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 106](consolidations/106.md) shows why an available permit, apparent free capacity and actual ordered commitment are different, then recovers exact motion costs and tests physical staging without a duplicate site.
 
 [Consolidation 107](consolidations/107.md) tests authentic release, local compound contact, genuinely disjoint motion and elastic recurrence without making selection or placement free.
+
+[Consolidation 108](consolidations/108.md) prices real earlier cues, displaced preparation and independent novelty. The guarded integration keeps original role coverage, credits real geometric expansion, and pits the result against the same changed plant without a cue.

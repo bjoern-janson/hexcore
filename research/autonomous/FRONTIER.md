@@ -309,3 +309,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: bounded physical contact and genuine elastic reversal
 
 [107](consolidations/107.md) separates source identity, actual placement, lawful motion and recurrence. [Integration 094](integration/elastic-scope-renewal/) tests genuine reverse scope without phase-counter reset. [Frozen study 1071](frontier/1071-protocol.md) tests actual fatigue aliases after real return.
+
+## Latest consolidation: option preservation versus conditional cue use
+
+[108](consolidations/108.md) separates old signal value from actual expansion of affordable policy support. [Integration 095](integration/guarded-physical-option-expansion/) keeps novel and matched-control defeats. [Frozen study 1081](frontier/1081-protocol.md) asks if the payload itself can make a real temporary route without a separate adapter.
