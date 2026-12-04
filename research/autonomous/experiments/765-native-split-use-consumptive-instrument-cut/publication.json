@@ -1,0 +1,11 @@
+{
+  "ident": 765,
+  "slug": "native-split-use-consumptive-instrument-cut",
+  "verdict": "One true last-window bit replaces full clock and total stock in the four-role case.",
+  "bundle_sha256": "866438c0e166ab4d8432bbe29c974c08f6c561cc14904d574b2843197001a6ea",
+  "bytes": 9333,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -768,6 +768,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 762 · native-split-use-consumptive-ladder-foil | [Frozen assay and full archive](experiments/762-native-split-use-consumptive-ladder-foil/) | Exact rational verification attributes the full finite game bound to nested physical stopping in three cohorts. | 762 |
 | 763 · native-split-use-consumptive-size-threshold | [Frozen assay and full archive](experiments/763-native-split-use-consumptive-size-threshold/) | A naive single static harmonic threshold fails on genuine overlapping then disjoint jobs. | 763 |
 | 764 · native-split-use-consumptive-coarse-policy | [Frozen assay and full archive](experiments/764-native-split-use-consumptive-coarse-policy/) | Anonymous physical fit, size, inventory count and phase suffice for the tested randomized decision. | 764 |
+| 765 · native-split-use-consumptive-instrument-cut | [Frozen assay and full archive](experiments/765-native-split-use-consumptive-instrument-cut/) | One real terminal event removes the full clock and total stock reader in the tested case. | 765 |
 
 ## Consolidation rule
 
