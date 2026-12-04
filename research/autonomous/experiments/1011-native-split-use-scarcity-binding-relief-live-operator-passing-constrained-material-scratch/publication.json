@@ -1,0 +1,11 @@
+{
+  "ident": 1011,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-constrained-material-scratch",
+  "verdict": "True material redundancy can make an embedded bit useful, at the cost of a smaller admissible family.",
+  "bundle_sha256": "739608b5a3ebae25c8e93c5fb21373ea12da136cd56ed7ff10a9f83bb6fd8590",
+  "bytes": 25407,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
