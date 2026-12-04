@@ -1,0 +1,11 @@
+{
+  "ident": 984,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-parked-local-composition",
+  "verdict": "Disjoint parked local media share one real return pulse exactly; shared bits defeat the naive product.",
+  "bundle_sha256": "9044f3eff526abb285812c05d54964f8f071d092fd514198ecff197f862778d9",
+  "bytes": 7883,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
