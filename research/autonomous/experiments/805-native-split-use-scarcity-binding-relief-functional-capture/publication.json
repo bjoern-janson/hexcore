@@ -1,0 +1,11 @@
+{
+  "ident": 805,
+  "slug": "native-split-use-scarcity-binding-relief-functional-capture",
+  "verdict": "A functional flow can dispense with allocation for eventual capacity.",
+  "bundle_sha256": "1ed9c3c3c5ea45253d25f312b3586bdea1c2ff85693e1e4cd526f851f530ed65",
+  "bytes": 6806,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
