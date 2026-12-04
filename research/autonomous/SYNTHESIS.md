@@ -256,3 +256,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [097: causal open work](consolidations/097.md) transfers physical scope reasoning to an asynchronous queue, rejects free future knowledge and times genuine compatible stock. Comparative coverage is not synergy; future roles require an affordable contingent policy, not hidden predictions.
 
 - [098: causal recurring reserve](consolidations/098.md) ties the physical clock, material count and genuine recurrent form. Stronger passive components are conditional; full test envelopes must include late loss, actual refill and nonfungibility.
+
+- [099: return-seeded local readiness](consolidations/099.md) removes a global contact rotation and, under isolation, an independent pulse per station. Physical outlet contact, energy and shared topology remain causal costs. A prior truthful action reference can be a better controller input without being a fresher estimate.

@@ -273,3 +273,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: real recurring reserves and reciprocal order
 
 [098](consolidations/098.md) distinguishes repeated genuine service from isolated correctness, reserves from mere counts, and physical order from instantaneous parallelism. [Integration 085](integration/reciprocal-live-urgency/) retains the matched upstream-custody defeat. [981](frontier/981-protocol.md) asks whether real local interaction can form useful diversity without a supplied predictable transition.
+
+## Latest consolidation: grounded local formation and the boundary of parked composition
+
+[099](consolidations/099.md) separates actual material return from a global clock, and parked product scope from shared writable material. [Integration 086](integration/physical-spent-reference/) preserves a useful earlier causal reference and a real composition negative. [Frozen study 991](frontier/991-protocol.md) tests whether the retained reference is genuinely necessary.

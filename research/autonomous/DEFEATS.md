@@ -201,3 +201,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Announced-role extrapolation and forced open-work synthesis:** separate strong role-conditioned plans do not imply one genuinely future-blind policy. Matched integration does not exceed component union, and physical disturbance may remove its gains, not merely hide them. [097](consolidations/097.md).
 
 - **Free recurring reset, scalar typing ignorance, unconditional prearrival reserve:** true frame exit can defeat recurrence, equal signed counts do not provide the right physical role, and a truthful early launch can still lose genuine ingress. [098](consolidations/098.md).
+
+- **Rotation as adaptation and composition by piling up useful rules:** actual local return replaces the rotating pulse, but neither a nominal nozzle nor a merely fresher read provides the required physical steering. Shared stock breaks independent products, and the donor/reference synergy fails. [099](consolidations/099.md).
