@@ -564,6 +564,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 558 · physical-shared-refill-cut | [Frozen assay and full archive](experiments/558-physical-shared-refill-cut/) | One true clean spatial throat substitutes for two independent cuts; alternation leaks across time, and authentic isolated drainage restores the tested dirty boundary. | 558 |
 | 559 · physical-neutral-throat-escrow | [Frozen assay and full archive](experiments/559-physical-neutral-throat-escrow/) | Actual neutral clearing frees the shared throat without deciding provenance, whereas blind drainage destroys the genuine donor in half the matched role worlds. | 559 |
 | 560 · neutral-custody-continuation | [Frozen assay and full archive](experiments/560-neutral-custody-continuation/) | Physical neutral clearing frees genuine unrelated work without deciding old roles; a second dirty throat forces a second pocket or authentic later cue. | 560 |
+| 561 · physical-displaced-neutral-cut | [Frozen assay and full archive](experiments/561-physical-displaced-neutral-cut/) | A real overlapping moved cut can preserve old ambiguity in place while healthy work proceeds, but uncovered, gapped or permanently sealing cases lose scope. | 561 |
 
 ## Consolidation rule
 

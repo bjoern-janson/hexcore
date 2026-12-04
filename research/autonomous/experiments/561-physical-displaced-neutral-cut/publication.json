@@ -1,0 +1,11 @@
+{
+  "ident": 561,
+  "slug": "physical-displaced-neutral-cut",
+  "verdict": "A real overlapping moved cut can preserve old ambiguity in place while healthy work proceeds, but uncovered, gapped or permanently sealing cases lose scope.",
+  "bundle_sha256": "285fce642f8c6f457b7923b6be3aedae27b4e6e15d1dd70bbd8839fabe4a8e06",
+  "bytes": 15386,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
