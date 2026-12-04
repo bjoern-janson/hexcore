@@ -1,0 +1,11 @@
+{
+  "ident": 992,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-independent-handedness-bound",
+  "verdict": "Independent physical handedness changes feasibility; one no-read law already matches most viable fixed assemblies.",
+  "bundle_sha256": "6f35f3273229e0fe029b70d1a20844528a5f77fff4b0dc2835ab54132dc0dc66",
+  "bytes": 13142,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
