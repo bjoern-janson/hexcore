@@ -1089,6 +1089,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1083 · native-split-use-scarcity-binding-relief-live-operator-passing-bridge-load-versus-return | [Frozen assay and full archive](experiments/1083-native-split-use-scarcity-binding-relief-live-operator-passing-bridge-load-versus-return/) | True elastic counterloading can restore actual return, unless work has left a physically hardened stop. | 1083 |
 | 1084 · native-split-use-scarcity-binding-relief-live-operator-passing-opposite-load-placement-windows | [Frozen assay and full archive](experiments/1084-native-split-use-scarcity-binding-relief-live-operator-passing-opposite-load-placement-windows/) | Actual signed balance does not certify ordered timely transport. | 1084 |
 | 1085 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-strain-relaxation-options | [Frozen assay and full archive](experiments/1085-native-split-use-scarcity-binding-relief-live-operator-passing-passive-strain-relaxation-options/) | Real passive relaxation can improve or destroy genuine counterstrain options. | 1085 |
+| 1086 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-overload-chooses-relaxation | [Frozen assay and full archive](experiments/1086-native-split-use-scarcity-binding-relief-live-operator-passing-actual-overload-chooses-relaxation/) | A real overload can trigger useful recentering without diagnosing future demand. | 1086 |
 
 ## Consolidation rule
 

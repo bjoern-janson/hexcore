@@ -1,0 +1,11 @@
+{
+  "ident": 1086,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-overload-chooses-relaxation",
+  "verdict": "A real overload can trigger useful recentering without diagnosing future demand.",
+  "bundle_sha256": "b0ae1638a1541e6ae8ab2e492d578af5a2d58c0678985a8135dc6cf6e7ae379b",
+  "bytes": 125486,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
