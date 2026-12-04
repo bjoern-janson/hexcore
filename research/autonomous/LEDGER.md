@@ -711,6 +711,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 705 · native-overflow-local-cancellation | [Frozen assay and full archive](experiments/705-native-overflow-local-cancellation/) | Actual opposing pending obligations cancel to optimal transport on trees but directed rings still waste work. | 705 |
 | 706 · native-overflow-pressure-routing | [Frozen assay and full archive](experiments/706-native-overflow-pressure-routing/) | Passive pressure routes conserved material but does not generally minimize transport or satisfy a unit deadline. | 706 |
 | 707 · native-overflow-yield-routing | [Frozen assay and full archive](experiments/707-native-overflow-yield-routing/) | A true marginal yielding gap can replace route ranking, while stale head can defeat availability. | 707 |
+| 708 · native-overflow-self-head | [Frozen assay and full archive](experiments/708-native-overflow-self-head/) | Real retained unmet work raises head and supports partial reversal recovery without a predictor. | 708 |
 
 ## Consolidation rule
 

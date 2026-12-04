@@ -1,0 +1,11 @@
+{
+  "ident": 708,
+  "slug": "native-overflow-self-head",
+  "verdict": "Real unserved work can pressurize a finite chamber and reopen blocked routes without estimating relevance.",
+  "bundle_sha256": "dd9228aa6c072eaeab8ac977acdd872d2eddc6de73c971ce7fc3d21abafb3a93",
+  "bytes": 13095,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
