@@ -1,0 +1,11 @@
+{
+  "ident": 644,
+  "slug": "native-pair-orientation-code",
+  "verdict": "The exact required ternary distinction equals pair versus complement, expressible by actual four-corner contact displacement.",
+  "bundle_sha256": "75940c59e47e44c3f8193eafab5acba0ff3f87a29a86de0f7d94ab98e4f3d501",
+  "bytes": 11761,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

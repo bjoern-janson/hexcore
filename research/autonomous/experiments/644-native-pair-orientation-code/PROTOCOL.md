@@ -1,0 +1,3 @@
+# 644. Does a genuine pair geometry replace the ternary correction lookup?
+
+Attack the exact ternary code of 643 by representing four possible proof-piece contacts as square corners. If exactly two ports truly participate at the transmitter, their row/column displacement is one of three values. A pair and its complement have the same displacement. Test whether this naturally interpretable local relation is necessary/sufficient, which actual placements permit it, and how cardinality or contact alias faults break it. Compare counts and unauthenticated guesses. Distinguish two true active adjacent events from three point occupancy read operations; no free complement assumption outside genuine degree two.
