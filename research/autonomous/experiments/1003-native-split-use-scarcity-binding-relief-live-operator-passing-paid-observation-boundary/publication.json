@@ -1,0 +1,11 @@
+{
+  "ident": 1003,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-paid-observation-boundary",
+  "verdict": "True read-linked protection restores the full moving-evidence envelope only with physically scoped holds.",
+  "bundle_sha256": "475279e1c96aa0458fe09d1adf4cd0ac3760bee97150c55d948c13ec9b2eeabe",
+  "bytes": 23608,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
