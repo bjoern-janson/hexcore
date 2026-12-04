@@ -262,3 +262,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [100: minimal edit medium](consolidations/100.md) links physical activation, actual reach, and observation-scope lower bounds in one true edit game. A selected local contact implements two constructive operation types without forecasting the future; picking that site remains the limiting problem.
 
 - [101: constructive value of old evidence](consolidations/101.md) adds matched physical costs to distributed sensing, and distinguishes actual commonization from erasing a future distinction. A held real relation can substitute for certain pins; a meaningful occupied site does not provide free memory.
+
+- [102: Paid contingent policies, physical merging and genuine history](consolidations/102.md) establishes nonpairwise obstruction in a real small mutable medium, and distinguishes destroying uncertainty in the medium from retaining distinctions in a code. The two can compose under constrained change, at visible selection, motion and storage costs.

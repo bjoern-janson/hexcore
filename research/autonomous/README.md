@@ -223,3 +223,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 100](consolidations/100.md) records a small truly local operating envelope and an exact distributed-observation defeat. The result is a scoped physical construction, not open-ended autonomous learning.
 
 [Consolidation 101](consolidations/101.md) tests whether actual observation and actual repair compose, and where a single truthful retained bit matters once recovery becomes physically affordable.
+
+[Consolidation 102](consolidations/102.md) exhibits a five-world minimal failure of real affordable contingent adaptation and tests whether paid physical prework and genuine retained evidence can coexist during subsequent motion.

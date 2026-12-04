@@ -285,3 +285,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: observed work, commonization and recovering old options
 
 [101](consolidations/101.md) distinguishes real observation, evidence persistence and physically executable correction. [Integration 088](integration/embedded-material-receipt/) retains a negative on borrowing a meaningful occupied site. [Frozen study 1011](frontier/1011-protocol.md) tests actually redundant material.
+
+## Latest consolidation: actual policy arity and physical prep under real motion
+
+[102](consolidations/102.md) separates pairwise from joint paid policy feasibility. [Integration 089](integration/contingent-prework-retention/) preserves the physical/history composition and its scope defeat. [Frozen study 1021](frontier/1021-protocol.md) tests whether the actual coalescing contact writes its own useful receipt.

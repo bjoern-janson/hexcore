@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: every small set can admit a repair plan while the whole set cannot](research/autonomous/consolidations/102.md). Exact five-world policy conflict, and a test of physical preparation against real late motion.
+
 - [Bounded result: old evidence can become useful when real repair becomes possible](research/autonomous/consolidations/101.md). One genuine recorded bit can match the full old state after the physical repair library opens; borrowing another meaningful site does not generally replace that record.
 
 - [Bounded result: local operation is not local selection](research/autonomous/consolidations/100.md). One genuine local contact can do the right kind of work without prediction. In wider shared topology, choosing its location can still require distributed evidence.
