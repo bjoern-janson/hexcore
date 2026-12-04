@@ -1,0 +1,11 @@
+{
+  "ident": 912,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-option-preserving-aperture",
+  "verdict": "Local apertures can admit much real work while retaining readiness; preserving the live output or reusing an old permission alone is insufficient.",
+  "bundle_sha256": "21beb181b501b623f8fa8555389a5537b38ae65003240dfb82a565a28fe07b2b",
+  "bytes": 37248,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
