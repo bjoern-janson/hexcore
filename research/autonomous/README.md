@@ -361,3 +361,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 150](consolidations/150.md) studies real working-state transport and the scope of reversible physical recovery. Resume from the [1501 whole-input nonlinear-operation audit](frontier/1501-protocol.md).
 
 [Consolidation 151](consolidations/151.md) isolates an exact six-setting nonlinear-work certificate and tests composition at unappointed crossings. Continue at the [1511 unclocked microscopic transfer preflight](frontier/1511-protocol.md).
+
+[Consolidation 152](consolidations/152.md) separates old work as future option memory, actual blocked evidence, the drift audit bound and recoverable physical options. Follow the [1521 acquisition preflight](frontier/1521-protocol.md).

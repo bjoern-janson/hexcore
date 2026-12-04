@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 151, studies 001–1510 are published. Resume from the [1511 unclocked microscopic transfer preflight](frontier/1511-protocol.md).
-2. The first 1510 studies are consolidated. Consolidate at 1520 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 152, studies 001–1520 are published. Resume from the [1521 acquisition preflight](frontier/1521-protocol.md).
+2. The first 1520 studies are consolidated. Consolidate at 1530 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -467,3 +467,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1511, does physically localized composition transfer to a microscopic substrate?
 
 [Consolidation 151](consolidations/151.md) retires superior macro rendezvous and preserves the exact six-setting nonlinear-work certificate. The [1511 preflight](frontier/1511-protocol.md) exposes the local update, scheduling, and physical role channels rather than tuning the former apparatus.
+
+## Current: 1521, can old work identify a new law rather than hold its output?
+
+[Consolidation 152](consolidations/152.md) closes the current probe and retention loop. The [1521 acquisition preflight](frontier/1521-protocol.md) seeks genuinely available evidence on a previously untraversed law and independently prices interpretation and action.

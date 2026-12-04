@@ -1,0 +1,135 @@
+21 pinned Git blob identities match d475ab34877995b66308409c09ef5ad1cdd96f5c; main confirmed unchanged 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+Fresh isolated extraction and exact replay of all 10 published studies, not a network clone.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+cascade1504.py: OK
+check1509.py: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Occupied real bridge prerequisite, premature gap foil, dead-end phase check, stale-key scope and all signed words verified.
+1511-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+cascade1504.py: OK
+check1509.py: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Predicating on a real retained D, independent C reuse, snapshot retention, correct signed zero and order foils verified.
+1512-native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Exact cell cover, affine comparison, one-parity witness, true early alias, and all demands verified.
+1513-native-split-use-scarcity-binding-relief-live-operator-passing-productive-side-effect-option-memory: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Independent literal decoders, real terminal outcomes, scoped affine baselines and sealed fixture sets verified.
+1514-native-split-use-scarcity-binding-relief-live-operator-passing-conditional-contact-affine-defeat: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+AMENDMENT.md: OK
+discarded/initial_summary.json.xz: OK
+discarded/initial_run.py: OK
+discarded/initial_model.py: OK
+Known mux witness, independent stock custody, truly returned body, authentic later lookups and strongest deliberate affine foil verified.
+1515-native-split-use-scarcity-binding-relief-live-operator-passing-productive-mux-without-ghost-source: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+TEST-NOTE.md: OK
+Conserved source, genuine complementary terminal outcomes, exactly bounded contingent branches verified.
+1516-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-probe-after-refusal: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+True absence versus repair, independent obstruction, input conservation, and paid action verification passed.
+1517-native-split-use-scarcity-binding-relief-live-operator-passing-earned-absence-versus-real-availability: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Known earliest and latest certified missing signatures, arbitrary external motion and paid associated measurement verified.
+1518-native-split-use-scarcity-binding-relief-live-operator-passing-retained-pivot-complementary-probe: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Independent hidden-history enumeration, physical trap and constructive directed work verified.
+1519-native-split-use-scarcity-binding-relief-live-operator-passing-exact-drift-blockage-audit-bound: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Common moving reference, no ghost body, matched true mode and finite real terminal response verified.
+1520-native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration: archive + 2 internal seals and replay passed
+10 verified studies
+COMPLETE: 1511–1520 all independently replayed.

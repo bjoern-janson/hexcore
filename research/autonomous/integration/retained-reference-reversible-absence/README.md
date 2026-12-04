@@ -1,0 +1,3 @@
+# Integration 139: does evidence of old closure coexist with restored future actuation?
+
+The [frozen integration study 1520](../../experiments/1520-native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration/) puts one authentic old switch result, actual old selected cover/stock, and genuinely continued local probe orientation on the same small material task. Compare it with moved stock, no mark, independently disturbed reopening, true co-moving click, standard retained selection and calibrated observation. Evidence is verified against explicit physical future action and each branch's total work. The comparative outcome and limits are in [Consolidation 152](../../consolidations/152.md).
