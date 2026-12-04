@@ -1,0 +1,11 @@
+{
+  "ident": 1111,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-branch-urgency",
+  "verdict": "A two-episode deadline witness survives independent first and second clock optimization.",
+  "bundle_sha256": "6b48769038f04ca2ce30ed75f2cce3b70f11939ca3f8cae911b95daffbf68f5f",
+  "bytes": 32303,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
