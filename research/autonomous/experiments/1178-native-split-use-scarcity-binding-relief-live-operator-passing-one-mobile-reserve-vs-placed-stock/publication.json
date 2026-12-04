@@ -1,0 +1,11 @@
+{
+  "ident": 1178,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-one-mobile-reserve-vs-placed-stock",
+  "verdict": "Real drag defeats the proposed mobile reservoir against ordinary placement.",
+  "bundle_sha256": "36011920d146abff9b9696832b3527f9a3cae20098f197b2a4b4e67c1d9311d8",
+  "bytes": 9384,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
