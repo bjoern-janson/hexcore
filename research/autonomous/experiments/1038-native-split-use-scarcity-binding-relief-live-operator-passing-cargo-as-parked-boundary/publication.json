@@ -1,0 +1,11 @@
+{
+  "ident": 1038,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-cargo-as-parked-boundary",
+  "verdict": "Actual single-material inventory requires a real temporary hold when stationary aperture and ready payload cannot coexist.",
+  "bundle_sha256": "bcf8869ba0a8617c56f47cdbafedfdb045064a416be69f53a48a3259dc95cff6",
+  "bytes": 11726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

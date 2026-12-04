@@ -1041,6 +1041,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1035 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-biased-turn-cost | [Frozen assay and full archive](experiments/1035-native-split-use-scarcity-binding-relief-live-operator-passing-physical-biased-turn-cost/) | The exact worst biased private timing law is attained by a stationary far-end role; a fair coin is not required. | 1035 |
 | 1036 · native-split-use-scarcity-binding-relief-live-operator-passing-rare-real-turn-events | [Frozen assay and full archive](experiments/1036-native-split-use-scarcity-binding-relief-live-operator-passing-rare-real-turn-events/) | A rare private pulse can replace a memory-bearing random turn mechanism, but public timing removes that capability. | 1036 |
 | 1037 · native-split-use-scarcity-binding-relief-live-operator-passing-ring-rank-no-passing-limit | [Frozen assay and full archive](experiments/1037-native-split-use-scarcity-binding-relief-live-operator-passing-ring-rank-no-passing-limit/) | A real boundary or motion dwell defeats a ring evasion invariant that private fresh turns cannot remove. | 1037 |
+| 1038 · native-split-use-scarcity-binding-relief-live-operator-passing-cargo-as-parked-boundary | [Frozen assay and full archive](experiments/1038-native-split-use-scarcity-binding-relief-live-operator-passing-cargo-as-parked-boundary/) | Actual single-material inventory requires a real temporary hold when stationary aperture and ready payload cannot coexist. | 1038 |
 
 ## Consolidation rule
 
