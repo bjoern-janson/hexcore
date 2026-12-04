@@ -673,6 +673,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 667 · boundary-shell-guard-width | [Frozen assay and full archive](experiments/667-boundary-shell-guard-width/) | Exact trailing shell isolates necessary evidence; a genuinely branching substrate can require arbitrarily many independent backup observations. | 667 |
 | 668 · minimum-physical-guard-lock | [Frozen assay and full archive](experiments/668-minimum-physical-guard-lock/) | True initial backup evidence needs actual persistence, while genuine jointly bounded motion can substitute for holding stock. | 668 |
 | 669 · concurrent-local-coverage-race | [Frozen assay and full archive](experiments/669-concurrent-local-coverage-race/) | True local guards can all certify separately but fail jointly when actual witnesses move simultaneously. | 669 |
+| 670 · integrated-reciprocal-coverage-handoff | [Frozen assay and full archive](experiments/670-integrated-reciprocal-coverage-handoff/) | Real reciprocal co-motion can preserve and expand true coverage in a designed witness; small primary safe pairs did not require atomic coupling. | 670 |
 
 ## Consolidation rule
 

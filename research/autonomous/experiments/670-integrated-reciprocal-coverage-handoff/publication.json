@@ -1,0 +1,11 @@
+{
+  "ident": 670,
+  "slug": "integrated-reciprocal-coverage-handoff",
+  "verdict": "Genuine coupled replacements can preserve and expand true options although each solo move fails; in the primary sample serial ordering always sufficed for safe pairs.",
+  "bundle_sha256": "43181baae5189900431e8acf56cd463b7228cfd22d14e42ec2158152cd2b2998",
+  "bytes": 110463,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
