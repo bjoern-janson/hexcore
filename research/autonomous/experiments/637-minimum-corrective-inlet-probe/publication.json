@@ -1,0 +1,11 @@
+{
+  "ident": 637,
+  "slug": "minimum-corrective-inlet-probe",
+  "verdict": "Identifying sufficient repair takes fewer authentic observations than identifying the physical world, with timing and actual one-bridge feasibility still required.",
+  "bundle_sha256": "958cfd5695e3c6cec84ace433661b68a67c122e0c9615fdab65bd243a3cc3ff3",
+  "bytes": 10350,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

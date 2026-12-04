@@ -640,6 +640,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 634 · unidentified-proofs-greedy-fusion | [Frozen assay and full archive](experiments/634-unidentified-proofs-greedy-fusion/) | A local authentic count exactly characterizes fastest assembly under true exchangeability; constrained access restores missing information and time costs. | 634 |
 | 635 · constrained-local-fusion-capacity | [Frozen assay and full archive](experiments/635-constrained-local-fusion-capacity/) | Actual inlet compatibility rather than piece or port counts bounds productive same-tick fusion. | 635 |
 | 636 · minimum-inlet-recourse | [Frozen assay and full archive](experiments/636-minimum-inlet-recourse/) | One real coupled reroute often repairs insufficient matching; coarse local selection and unavailable simultaneous actuation matter. | 636 |
+| 637 · minimum-corrective-inlet-probe | [Frozen assay and full archive](experiments/637-minimum-corrective-inlet-probe/) | Actual correction certificates are strictly weaker than graph identification in all nontrivial tested ambiguity classes; exact timing is separately needed. | 637 |
 
 ## Consolidation rule
 
