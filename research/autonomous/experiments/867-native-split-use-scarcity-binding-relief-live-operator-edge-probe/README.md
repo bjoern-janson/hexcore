@@ -1,0 +1,5 @@
+# 867: One fresh alternating stock can identify any single adjacent edit
+
+When the previous operator is known and the plant can truly have changed by only one allowed swap, a physical probe exposes that swap iff its two possible edit endpoints have different actual membership. The changed positions identify the edit. A sufficient set of parallel observation bits is exactly a proper coloring of the edit graph, giving ceil(log2 chi) unconstrained probes. One alternating stock is enough on the line, but odd cycles need another and fixed actual rank can make the coloring unaffordable. For eight line sites with one-unit inputs it takes four distinct probes, while one balanced alternating input suffices. Fewer heavy probes can cost much more real work than several light ones. This is chosen diagnostic experiment under an honest scope, not inference of a future hidden edit.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
