@@ -1,0 +1,11 @@
+{
+  "ident": 1184,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-three-bottlenecks-single-game",
+  "verdict": "Retention identification and physical reach are distinct interventions in one resource game.",
+  "bundle_sha256": "9430be85990eac9a569d3368053a58cdcc228c1fb5e56c8f13a1a6978c038b5f",
+  "bytes": 11469,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1187,6 +1187,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1181 · native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options | [Frozen assay and full archive](experiments/1181-native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options/) | Equal first service leaves genuinely different later opportunities. | 1181 |
 | 1182 · native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate | [Frozen assay and full archive](experiments/1182-native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate/) | Physical continuation certificates need the distinctions that change joint options. | 1182 |
 | 1183 · native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface | [Frozen assay and full archive](experiments/1183-native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface/) | Matching pairwise records does not preserve physical contingent control. | 1183 |
+| 1184 · native-split-use-scarcity-binding-relief-live-operator-passing-three-bottlenecks-single-game | [Frozen assay and full archive](experiments/1184-native-split-use-scarcity-binding-relief-live-operator-passing-three-bottlenecks-single-game/) | Retention identification and physical reach are distinct interventions in one resource game. | 1184 |
 
 ## Consolidation rule
 
