@@ -277,3 +277,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: grounded local formation and the boundary of parked composition
 
 [099](consolidations/099.md) separates actual material return from a global clock, and parked product scope from shared writable material. [Integration 086](integration/physical-spent-reference/) preserves a useful earlier causal reference and a real composition negative. [Frozen study 991](frontier/991-protocol.md) tests whether the retained reference is genuinely necessary.
+
+## Latest consolidation: local physical operation and distributed choice
+
+[100](consolidations/100.md) records bounded successes and the exact large-scope local-observation obstruction. [Integration 087](integration/minimal-edit-medium/) distinguishes one genuine local contact from selecting a true remote contact. [Frozen study 1001](frontier/1001-protocol.md) tests priced contingent probes rather than granting global reading.

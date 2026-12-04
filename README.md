@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: local operation is not local selection](research/autonomous/consolidations/100.md). One genuine local contact can do the right kind of work without prediction. In wider shared topology, choosing its location can still require distributed evidence.
+
 - [Bounded result: let the last real output seed the next preparation](research/autonomous/consolidations/099.md). One genuine return pulse supports independent parked modules, with no global rotation. Actual sharing and different contact clocks can defeat it.
 
 - [Bounded result: real ordering can replace a second stored piece](research/autonomous/consolidations/098.md). A completed reciprocal exchange can supply the next actual counterpart; simultaneous service cannot rely on its future return.

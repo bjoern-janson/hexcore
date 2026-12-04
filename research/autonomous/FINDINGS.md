@@ -215,3 +215,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **A recurring option requires a physical return and replenishment law** (971–980): true reciprocal reshaping can reuse the same material under verified order; matched arbitrary timing, simultaneous need or irreversible scope can bring back the costs. [098](consolidations/098.md).
 
 - **Real return can make local readiness self-maintaining in bounded geometry** (981–990). The stationary crowding response and one outgoing physical contact sustain independently chosen role duties with no relevance prediction; disjoint parked domains compose exactly, and actual shared sites and timing can defeat the property. [099](consolidations/099.md).
+
+- **Target-blind local formation does not imply free distributed choice** (991–1000). Constitutive contact can replace operation-type selection and fixed real return can eliminate a historical read. Exact recurrent support across mutable overlap can still require remote access and present-state observation. [100](consolidations/100.md).

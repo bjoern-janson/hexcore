@@ -258,3 +258,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [098: causal recurring reserve](consolidations/098.md) ties the physical clock, material count and genuine recurrent form. Stronger passive components are conditional; full test envelopes must include late loss, actual refill and nonfungibility.
 
 - [099: return-seeded local readiness](consolidations/099.md) removes a global contact rotation and, under isolation, an independent pulse per station. Physical outlet contact, energy and shared topology remain causal costs. A prior truthful action reference can be a better controller input without being a fresher estimate.
+
+- [100: minimal edit medium](consolidations/100.md) links physical activation, actual reach, and observation-scope lower bounds in one true edit game. A selected local contact implements two constructive operation types without forecasting the future; picking that site remains the limiting problem.
