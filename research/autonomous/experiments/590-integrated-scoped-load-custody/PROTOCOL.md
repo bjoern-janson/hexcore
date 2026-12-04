@@ -1,0 +1,5 @@
+# 590. Does contact-earned load sharing compose with actual output custody?
+
+Two served bodies are available as absorbers for two waiting outputs with independent local safety accounting. Interleave real incident quanta. For each pair the old absorber is a physical used body, not spare inventory. Its availability depends on whether a real whole-body handoff already removed it or the environment permitted a separated early output. Try per-pair contact gates, one shared naked gate, one movable gate erased on each change of physical custody, and tail-only. Test against a full action oracle that respects every pair's real cap and real withdrawal.
+
+Defeat is pre-specified: credit crossing physical pairs must never be accepted; a rule with good average but wrong scoped safety fails. A movable gate that succeeds only in serial service must not be credited for two overlapping streams. The study neither sets a global objective nor models physical implementation beyond the declared quanta, local gate transitions and delivery events.

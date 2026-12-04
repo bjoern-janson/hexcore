@@ -593,6 +593,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 587 · passive-load-conductance | [Frozen assay and full archive](experiments/587-passive-load-conductance/) | Equal stock-dependent conductance implements optimal sharing with no readout; unequal gains can break the branch constraint. | 587 |
 | 588 · quantized-load-sharing | [Frozen assay and full archive](experiments/588-quantized-load-sharing/) | Finite indivisible exposure admits an exact no-forecast bypass rule but the local last-unit contact and bypass path are both real costs. | 588 |
 | 589 · contact-earned-load-credit | [Frozen assay and full archive](experiments/589-contact-earned-load-credit/) | An actual tail contact replaces the clock with a local latch, but stale or false credit defeats safety on the first arrival. | 589 |
+| 590 · integrated-scoped-load-custody | [Frozen assay and full archive](experiments/590-integrated-scoped-load-custody/) | Physical body custody and local load credit compose under distinct actual scopes; sharing unsafe credit or erasing it during overlap is defeated. | 590 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 590,
+  "slug": "integrated-scoped-load-custody",
+  "verdict": "Real body custody and local earned credit compose with per-pair binding; naked sharing violates safety and reset sacrifices overlap.",
+  "bundle_sha256": "d2668931ad336561d409471bac67d0f1f99f6fff0d98810673181592a6858cdf",
+  "bytes": 70822,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
