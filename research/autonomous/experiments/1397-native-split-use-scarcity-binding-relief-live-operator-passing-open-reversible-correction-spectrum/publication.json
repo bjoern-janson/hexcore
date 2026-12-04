@@ -1,0 +1,11 @@
+{
+  "ident": 1397,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-open-reversible-correction-spectrum",
+  "verdict": "Bound task-relevant exterior history in an open reversible lattice.",
+  "bundle_sha256": "7623dd219efee5d29b6ea69e34f33eedaefbc74135e0b0467548e0c4a56a5f16",
+  "bytes": 19991,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
