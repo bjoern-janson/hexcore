@@ -1,0 +1,5 @@
+# 561 prospective: Can the cut move around ambiguity instead of moving its stock?
+
+Study 560 used a neutral pocket to free a shared throat for healthy work. Test physically relocating the protected scope so the real ambiguous old packet may remain where it is while a genuinely independent healthy path is enabled. Compare moving stock into a real escrow, moving an actual local barrier around the old stock while preserving its future recontact, ordinary global wait and a nominal bypass with no physical aperture protection. Use one/double dirty worlds and both actual old role assignments. No packet identity is guessed.
+ 
+Freeze geometry and allowed real cross routes before testing. Require safe healthy progress without old cues, later affordable old correction in every verified branch, and no forged authority during guard transfer. Any stronger periphery width, extra bypass path, increased crossing time or blocked old access is paid explicitly. A disappearing old contact or an unseen bypass defeats the architecture even if it avoids moving stock. Retain conventional same-material separate perimeters as a serious baseline.

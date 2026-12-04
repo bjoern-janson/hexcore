@@ -1,0 +1,5 @@
+# Integration 043: Leave old roles undecided while new work proceeds
+
+The actual one-token old result becomes a later refill donor only after true consumer release. An authentic occupied donor, empty reserved receiver, and real sender vacancy separate the physical phases. Shape alone breaks when independent stock can forge a refill. A shared true boundary prevents it under genuine clean-start conditions, or a protected neutral escrow physically clears it before roles become known.
+
+With one true contaminated scope, reserve one physical neutral place. Genuine healthy work proceeds along its assigned path even before an ambiguous old stock's identifying cue exists. If no such cue ever arrives, the old work cannot truthfully be declared done. Two contaminated scopes reveal the one-pocket limit. This does not invent a relevance estimator or prove a superior hardware implementation; it demonstrates a small composed option-preserving structure and locates costs in service occupancy, protected topology and actual escrow capacity.

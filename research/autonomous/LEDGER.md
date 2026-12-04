@@ -664,3 +664,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 054](consolidations/054.md) covers studies 531–540. [Integration 041](integration/physical-active-probe/) combines real native parity with one authentic active probe without copied originals. Resume from the [541 frozen protocol](frontier/541-protocol.md).
 
 [Consolidation 055](consolidations/055.md) covers studies 541–550. [Integration 042](integration/physical-receipt-directed-custody/) combines conserved physical completion, brace-as-receipt and a genuinely ordered handoff. Resume from the [551 frozen protocol](frontier/551-protocol.md).
+
+[Consolidation 056](consolidations/056.md) covers studies 551–560. [Integration 043](integration/neutral-custody-continuation/) composes truthful donor reuse, protected vacancy and useful progress with real unresolved stock. Resume from the [561 frozen protocol](frontier/561-protocol.md).

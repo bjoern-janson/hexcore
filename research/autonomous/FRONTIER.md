@@ -101,3 +101,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 551, actually reserve the receiver
 
 [Consolidation 055](consolidations/055.md) identifies the real physical prerequisites for receipt and protection. [Integration 042](integration/physical-receipt-directed-custody/) reuses a working brake as receipt and safely frees the sender through a real ordered custody transfer. [551 prospective](frontier/551-protocol.md) challenges the retained assumption that the output berth truly belongs to this transaction.
+
+## Current: 561, move the boundary instead of the ambiguous stock
+
+[Consolidation 056](consolidations/056.md) verifies reversible source repair through real vacancy, and role-neutral continuation under genuine isolated scope. [Integration 043](integration/neutral-custody-continuation/) demonstrates healthy work with old ambiguity still unresolved. [561 prospective protocol](frontier/561-protocol.md) attacks the protected neutral pocket by physically moving the cut instead.
