@@ -1,0 +1,11 @@
+{
+  "ident": 1173,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-traffic-leaves-reachable-work",
+  "verdict": "A real trail can deposit usable work; a recorded itinerary cannot.",
+  "bundle_sha256": "e9cad911fe5dc287dc6694f380226ee9c6da5fab0006800e1360fab6a1d379f5",
+  "bytes": 27578,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
