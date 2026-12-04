@@ -1,0 +1,3 @@
+# 599. Can actual no-delay refill eliminate the charge forecast?
+
+598 required enough stock for the next interval without a charger. Consider a real charging contact mechanically coupled to the obligatory move, not merely a claim that a charge operation is concurrent. Test a blind saturating refill rule with the same genuine physical energy and no forecast of future gaps or reachable sites. Compare exact optimal charged states under true zero added contact time, a paid stop as a negative control, and effects on an independent external obligation after the carried route. Credit energy stored in the holder only when a genuine return exposes it in time.

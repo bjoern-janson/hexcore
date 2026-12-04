@@ -602,6 +602,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 596 · laminar-stock-no-repair | [Frozen assay and full archive](experiments/596-laminar-stock-no-repair/) | Nested or disjoint entitlement topology permits local priority without repair; a crossing pair defeats immediate irreversible choice. | 596 |
 | 597 · vacancy-recourse-depth | [Frozen assay and full archive](experiments/597-vacancy-recourse-depth/) | Exact final compatibility does not supply an affordable continuous path: a conserved vacancy may require the full chain of actual handoffs. | 597 |
 | 598 · carried-gap-buffer | [Frozen assay and full archive](experiments/598-carried-gap-buffer/) | One real carried holder replaces atomic service transfer only where its charge, genuine refill sites and physical deadlines jointly fit. | 598 |
+| 599 · contact-saturation-refill | [Frozen assay and full archive](experiments/599-contact-saturation-refill/) | A genuinely concurrent fill removes route forecasting by conservation dominance, but stocked charge can be stranded without a real timely return. | 599 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 599,
+  "slug": "contact-saturation-refill",
+  "verdict": "Blind full refill from an authentic concurrent contact reaches the exact travel bound but may strand remaining stock unless it really returns.",
+  "bundle_sha256": "553ac117afa8aafee3225fb4d9db7da96e7bf120e2d904da2ed6555b5421ca2d",
+  "bytes": 25920,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
