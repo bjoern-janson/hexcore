@@ -1,0 +1,11 @@
+{
+  "ident": 1028,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-unbounded-physical-policy-conflicts",
+  "verdict": "A genuine parcel star gives an unbounded family of minimal affordable-policy impossibility witnesses.",
+  "bundle_sha256": "d3cfec330bfc698abe0006aa40a51affa89585ecb8077fd625f58c2b93203ecf",
+  "bytes": 8104,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
