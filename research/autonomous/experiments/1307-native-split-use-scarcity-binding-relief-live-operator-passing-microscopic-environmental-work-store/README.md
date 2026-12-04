@@ -1,0 +1,5 @@
+# Study 1307: cap all simultaneously usable work, not only the labelled onboard reservoir
+
+A truly coupled environmental spring can combine its charge with moving reservoir C at one actual placement. It makes 2,074 of 2,400 previously above-C vetoed crossings physically feasible; without environmental work none does. Serial operation serves only 438 of those vetoed cases, and only because the distinct secondary store can sometimes pay the whole moderate threshold by itself. At the full C+S threshold, serial serves none while actual coupled release serves 1,754. Losing the physical link can defeat stored benefit.
+
+The conventional single reservoir at matched total storage C+S and matched starting work never loses to the split storage in this assay, and wins 386 paired veto/peak fixtures. Apparent reduction in the carrier's energy requirement relocates actual storage and coupling; it does not eliminate work or capacity. Conservation and true timed winding were separately checked. No requirement about physical circuitry is inferred beyond the model.
