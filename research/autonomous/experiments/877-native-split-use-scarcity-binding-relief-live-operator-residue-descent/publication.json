@@ -1,0 +1,11 @@
+{
+  "ident": 877,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-residue-descent",
+  "verdict": "A genuinely useful return does not need its original pulse ancestry.",
+  "bundle_sha256": "e6ba6527a9d45c2c7c2e3afd4c1e6ac3c01db799548a0dc571aa3ef6aa779fae",
+  "bytes": 27887,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,5 @@
+# 877: A genuinely useful return does not need its original pulse ancestry
+
+Under reciprocal true sends with delays bounded by W, neighboring arrival times differ by at most W, even when the real delay law changes during propagation. A same-wave residue modulo 2W+1 therefore identifies strict earlier direction, with no historical per-link delay read. Every first-arrival nonroot has a real earlier neighbor. Starting at the earliest donor ensures decreasing interiors cannot contain another actually occupied donor. In all 1,376 verified cases this reached a clean actual root, with some different usable paths and a few longer ones. Narrow moduli can cycle, later donors invalidate the role argument, and real cuts can remove all supported descent. The necessary information is a truthful order, not causal ancestry if the goal is only valid refill; a real stored phase field remains.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
