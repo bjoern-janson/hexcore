@@ -1239,6 +1239,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1233 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carriage-unsampled-hops | [Frozen assay and full archive](experiments/1233-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carriage-unsampled-hops/) | Present contact replaces binding only if it can physically act. | 1233 |
 | 1234 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-inlet-contact-alias | [Frozen assay and full archive](experiments/1234-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-inlet-contact-alias/) | Two truthful inlet contacts can require opposite first allocations. | 1234 |
 | 1235 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-as-real-inlet-authority | [Frozen assay and full archive](experiments/1235-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-as-real-inlet-authority/) | Real inlet order replaces reading urgency only when it truthfully fixes access. | 1235 |
+| 1236 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-versus-real-approach-delay | [Frozen assay and full archive](experiments/1236-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-versus-real-approach-delay/) | Even a true earliest deadline can be the wrong first movement. | 1236 |
 
 ## Consolidation rule
 
