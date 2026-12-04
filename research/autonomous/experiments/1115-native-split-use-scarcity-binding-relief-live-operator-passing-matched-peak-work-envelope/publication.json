@@ -1,0 +1,11 @@
+{
+  "ident": 1115,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-matched-peak-work-envelope",
+  "verdict": "Recovered material work cannot replace a fixed total force capacity.",
+  "bundle_sha256": "cbe8ef83d6ae7385f0dea3365d555a22fef9f8aa7d021de3721d29daa9f4c5f3",
+  "bytes": 37351,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
