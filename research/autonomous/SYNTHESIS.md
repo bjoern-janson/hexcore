@@ -296,3 +296,7 @@ Endpoint equivalence does not imply an affordable physical path. For a convex qu
 ## Observing fewer distinctions, or removing the need for them (114)
 
 Some current distinctions affect no affordable action. A true physical threshold can separate only the decision-relevant cases, while charge-identical worlds can still demand opposite actions. Some interventions remove the need for that separation at all by changing actual route affordances without discarding earlier obligations. In the verified integrated carrier, genuine old output accounts for all additional success; supplied approach measurement adds none. The real next frontier is forming the route relation without the experimenter writing it. [Consolidation 114](consolidations/114.md).
+
+## Physical option value without predicting a role (115)
+
+The old service record can determine which preparations are affordable but cannot infer arbitrary future relevance. Exact intersection proves when the same physical state and one remaining action can support either bounded role. Higher plasticity can spend that action prematurely. A simple material deadzone preserves a surprising portion of the future support, while an actually loaded contact and real unloading only add options within their physical envelope. [Consolidation 115](consolidations/115.md).

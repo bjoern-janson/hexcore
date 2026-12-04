@@ -249,3 +249,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 113](consolidations/113.md) distinguishes endpoint energy from actual intermediate storage and separates accessible physical moves from spontaneously finding a useful schedule.
 
 [Consolidation 114](consolidations/114.md) asks which observations truly matter to affordable work and when the same physical old act can remove the need to identify the next route.
+
+[Consolidation 115](consolidations/115.md) compares contact-formed fit and true future action reserves without predicting which role will matter. A same-stock physical seat adds limited real support, while preserving work by not yielding proves more important in the recurrent integration.
