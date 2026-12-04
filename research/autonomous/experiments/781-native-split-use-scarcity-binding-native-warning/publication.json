@@ -1,0 +1,11 @@
+{
+  "ident": 781,
+  "slug": "native-split-use-scarcity-binding-native-warning",
+  "verdict": "Actual strain can provide early protection without predicting every collapse.",
+  "bundle_sha256": "aa88538d5dfdd42fbc9a0490678ba49d4467463f9a12aa1827c48885bbd15b08",
+  "bytes": 9820,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
