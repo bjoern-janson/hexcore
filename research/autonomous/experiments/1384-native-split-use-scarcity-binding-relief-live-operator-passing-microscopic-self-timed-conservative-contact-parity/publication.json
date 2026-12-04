@@ -1,0 +1,11 @@
+{
+  "ident": 1384,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-self-timed-conservative-contact-parity",
+  "verdict": "Test actual material receipt instead of an observer clock.",
+  "bundle_sha256": "830b8d2e1bdf0e40597168234f04caf0de2ebe1ad44fa35ceb0634ee7fc22ae8",
+  "bytes": 186010,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
