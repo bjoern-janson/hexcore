@@ -245,3 +245,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Recurrent physical fitting and reuse](research/autonomous/consolidations/125.md) separates physically retained adaptable matter from an accurate record of what used to fit, and tests when actual returned stock can restore useful options.
 
 [An exact locality limit and a physical way around it](research/autonomous/consolidations/126.md): a fixed edge can require distant present stock information, while a genuine alternative entry removes the specific ambiguity without any better inference.
+
+## Renewing an option without forecasting
+
+[Hexcore study 1270](research/autonomous/experiments/1270-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-rearm-and-recurrent-motion/) shows when completing one real service mechanically restores a clutch option for an unannounced next task, and where that stops working.

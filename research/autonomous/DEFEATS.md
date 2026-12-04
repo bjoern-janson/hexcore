@@ -257,3 +257,7 @@ Sample-and-hold does not substitute for microscopic timely co-contact. Truthful 
 A vacancy does not create multiple permits; timestamps cannot restart on admission; neutral storage does not create a dual fit; a former shape cannot be restored by a receipt for its prior use. [Consolidation 125](consolidations/125.md).
 
 Paid echo, small state-free tables and one-bit distributed traces fail the strongest matched current shape control. For one restricted edge, no bounded-radius exact equivalent works uniformly over the scalable witness. [Consolidation 126](consolidations/126.md).
+
+## 127 · automatic reset is not unlimited optional control
+
+A real correctly docked service press beats the identical blocked mount, but missing incidence, late service and the lack of within-role free changes leave exact failures. A separately paid reset gives no additional capability after the later role is disclosed in this model.

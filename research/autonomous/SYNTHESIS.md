@@ -328,3 +328,7 @@ Retaining a physical option can replace an inferred urgency if the placement gen
 Keeping a record, keeping a raw item, keeping physically adaptable shape and preserving a means to recover shape are different. Real use can spend the latter; a real return can sometimes recreate it. [Consolidation 125](consolidations/125.md).
 
 Necessary local evidence is defined relative to what the actuator can genuinely do. Added physical pathways can bypass the need for discrimination; this is scope relocation and is not universal over larger action requirements. [Consolidation 126](consolidations/126.md).
+
+## 127 · scope renewal is not a forecast
+
+A current real act can leave a correction option ready for an unknown future by renewing an actuator mode. This removes a separate control event, not the physical state, compatible coupling, timing or need to select a feasible later policy.

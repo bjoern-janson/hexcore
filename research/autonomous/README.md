@@ -273,3 +273,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 125](consolidations/125.md) verifies real exclusive occupancy, absolute deadlines, paid shape transformations, and recurring physically integrated return.
 
 [Consolidation 126](consolidations/126.md) includes the scalable exact-movement lower bound, real causal evidence timing, and a mounted common-act counterexample to universal sensing requirements.
+
+## Scoped renewal after genuine service
+
+[Consolidation 127](consolidations/127.md) and [integration 114](integration/microscopic-neutral-clutch-rearm-and-recurrent-motion/) test mechanically renewing a real actuator option during existing service, including genuinely non-overlapping future alternatives.

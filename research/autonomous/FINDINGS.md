@@ -269,3 +269,7 @@ Physical real adjacency can eliminate durable latch state in a synchronous line.
 Same-contact paid role fitting and real returned material compose across recurrent plastic use. Actual nonbinding storage and paid shaping preserve options without predicting the requested role. [Consolidation 125](consolidations/125.md).
 
 Constructive locality lower bound separates present material information from actionable physical scope. The same aliased pair admits one actual common move after a real alternate entrance is supplied. [Consolidation 126](consolidations/126.md).
+
+## 127 · one prior real service act can renew a genuine option
+
+A physical press can rearm a neutral clutch in its existing service tick while preserving material and pose. In an eight-site three-plus-three slice, strict gain survives both blocked-coupling control and novel roles without overlap.
