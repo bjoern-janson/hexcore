@@ -1,0 +1,11 @@
+{
+  "ident": 849,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-bind",
+  "verdict": "An honest rendezvous does not itself keep a splice live.",
+  "bundle_sha256": "b6bca80d96746ea69e01954281fbd28fd2384f6af681fa5021f9f967ba1ba151",
+  "bytes": 32362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
