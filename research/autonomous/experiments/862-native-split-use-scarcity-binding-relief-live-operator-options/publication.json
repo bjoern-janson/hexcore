@@ -1,0 +1,11 @@
+{
+  "ident": 862,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-options",
+  "verdict": "An entire allowed job family can be protected without predicting the next request.",
+  "bundle_sha256": "d9a1c6f3c8b1db653f7fc8815a94b6f936492f8e5bff399d2e58a422e9202ecc",
+  "bytes": 12903,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 862: How much genuine evidence preserves future operator options without guessing the next job?
+
+In a permutation family, actual accepted work can constrain the hidden operation without identifying every site. Test the smallest set of honest worked observations that suffices for an entire future job family. Do not select evidence using the actual future request. Compare ordinary retained history, neutral/random retention, greedy distinguishability, exact least total physical probe cost, and movement done solely for learning. Report the bound when real offered probes cannot distinguish some relevant sites.

@@ -1,0 +1,5 @@
+# 862: An entire allowed job family can be protected without predicting the next request
+
+The exact condition is pair separation: whenever some allowed new job uses one of two sites but not the other, at least one retained honest sample must distinguish them. This translates to set cover or partition refinement over actually available physical probes. At eight sites, central-rank probes need three chosen examples to cover all permutations, but cost 573 conservative contacts; seven single-unit probes cost 115. The cheaper sample count was not the cheaper experiment. Disjoint real bonded probes can certify a matching whole-half task, but cannot distinguish stripes that split the bonds, irrespective of how often the exact same observations are retained. The bound assumes a specified physical operator and allowed family, not a forecast of the particular future input.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
