@@ -1,0 +1,11 @@
+{
+  "ident": 1513,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-productive-side-effect-option-memory",
+  "verdict": "An authentic productive side effect can cover future option memory; an exact affine-fiber argument proves linear optimality with one affordable authentic read.",
+  "bundle_sha256": "01750347afd09c45af236ca3cb1732ff92cf90528093dc5809b25cb0764e35da",
+  "bytes": 48289,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
