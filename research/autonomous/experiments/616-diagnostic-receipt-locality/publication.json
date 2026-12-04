@@ -1,0 +1,11 @@
+{
+  "ident": 616,
+  "slug": "diagnostic-receipt-locality",
+  "verdict": "Using a real diagnostic can require delivering its receipt to genuine nonparticipants rather than all contributing nodes.",
+  "bundle_sha256": "2388f2a46a0cbf3dad1bffc0775ab75d802951fb39245dc14ed37e0684ec7db1",
+  "bytes": 8121,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

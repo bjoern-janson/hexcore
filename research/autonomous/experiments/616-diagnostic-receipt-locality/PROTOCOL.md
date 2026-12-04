@@ -1,0 +1,3 @@
+# 616. Which actual receivers need the diagnostic receipt?
+
+615 found aggregate local-contact diagnosis helps a compact broadcast only if appropriate decoders can interpret the chosen code. Determine the minimum real set of recipients that must share the probe result, rather than broadcasting diagnostic metadata indiscriminately. Treat participation in action and access to its global result separately: the result can be visible to a genuine shared instrument's connected recipients, but an endpoint merely contributing a measurement need not receive the total. Count added receipt routes and source bits.
