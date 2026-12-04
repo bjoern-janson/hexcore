@@ -1,0 +1,11 @@
+{
+  "ident": 1158,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-error-without-state-estimate",
+  "verdict": "True contact error can replace exact state sensing under its footprint.",
+  "bundle_sha256": "551b50d742b09113b93945ecdad782740e5c1970f45900c6f69de119555305b2",
+  "bytes": 88113,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

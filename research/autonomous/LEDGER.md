@@ -1161,6 +1161,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1155 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-contact-deadzone | [Frozen assay and full archive](experiments/1155-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-contact-deadzone/) | Real opposing contact does not outperform ordinary fixed local friction. | 1155 |
 | 1156 · native-split-use-scarcity-binding-relief-live-operator-passing-composite-fit-without-middle-state | [Frozen assay and full archive](experiments/1156-native-split-use-scarcity-binding-relief-live-operator-passing-composite-fit-without-middle-state/) | A single state replaces serial exterior fit only under matching access and duty. | 1156 |
 | 1157 · native-split-use-scarcity-binding-relief-live-operator-passing-recoverable-decomposition-vs-unfolding | [Frozen assay and full archive](experiments/1157-native-split-use-scarcity-binding-relief-live-operator-passing-recoverable-decomposition-vs-unfolding/) | Retained history cannot substitute for physically affordable reconstruction. | 1157 |
+| 1158 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-error-without-state-estimate | [Frozen assay and full archive](experiments/1158-native-split-use-scarcity-binding-relief-live-operator-passing-contact-error-without-state-estimate/) | True contact error can replace exact state sensing under its footprint. | 1158 |
 
 ## Consolidation rule
 
