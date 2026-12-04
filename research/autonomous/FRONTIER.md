@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 149, studies 001–1490 are published. Resume from the [1491 working-controller-cost preflight](frontier/1491-protocol.md).
-2. The first 1490 studies are consolidated. Consolidate at 1500 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 150, studies 001–1500 are published. Resume from the [1501 nonlinear-operation preflight](frontier/1501-protocol.md).
+2. The first 1500 studies are consolidated. Consolidate at 1510 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline

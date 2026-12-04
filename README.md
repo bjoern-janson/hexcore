@@ -307,3 +307,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 **Current result:** A sound correction may require neither original provenance nor full diagnosis, but only when present causal support or a genuinely affordable common move makes those distinctions irrelevant. Temporary safeguards can change the system being tested. [Evidence, defeats, and next substrate](research/autonomous/consolidations/148.md).
 
 **Bounded decision result:** A system can retain less than its full history if each remaining ambiguity supports an affordable contingent policy. Pairwise checks, bigger budgets and individually achievable tasks do not by themselves guarantee a safe smaller memory or a safe sequence. [Evidence, scoped proofs and counterexamples](research/autonomous/consolidations/149.md).
+
+**Current result:** A true relative invariant may make absolute records unnecessary, and real inverse physical motion can restore a usable relation without a saved copy. Neither claim applies to a changed reference or absent physical return. [Consolidation and next test](research/autonomous/consolidations/150.md).

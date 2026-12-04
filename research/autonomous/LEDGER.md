@@ -1702,3 +1702,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 148](consolidations/148.md) covers studies 1471–1480. [Integration 135](integration/earned-common-guard-cycle/) exercises actual paid common correction, old braking and true portable return. Resume from [1481](frontier/1481-protocol.md).
 
 [Consolidation 149](consolidations/149.md) covers studies 1481–1490. [Integration 136](integration/constitutive-memory-sequence-integration/) exercises actual lawful state normalization and genuine nonanticipating later work. Resume from [1491](frontier/1491-protocol.md).
+
+[Consolidation 150](consolidations/150.md) covers studies 1491–1500. [Integration 137](integration/reversible-relative-profile-integration/) exercises actual relative contact, physical update and genuine inverse recovery of one profile. Resume from [1501](frontier/1501-protocol.md).

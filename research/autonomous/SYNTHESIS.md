@@ -420,3 +420,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## A memory partition is a guarantee about allowed later work
 
 [Studies 1486–1490](consolidations/149.md) show that finite safe compression need not reconstruct world identity, yet a pairwise overlap or looser budget is not a nested quotient. Physical normalization can make an old distinction unnecessary for both future online roles without erasing any need for genuine law, budget or material. Exact past-sensitive requests still need old provenance, and late unknown role combinations can defeat full identity. [Studies 1481–1485](consolidations/149.md) make a parallel distinction between a true new constructive move and the affordable ability to choose it.
+
+## Functional return is not historical reconstruction
+
+[Consolidation 150](consolidations/150.md) shows that a genuine relative role can make absolute input records irrelevant and that actual inverse pivot motion can restore the prior usability of a single retained relation. Calling a carrier “returned” is insufficient if orientation, contact or available work changed. Working control state can likewise hide in physical phase or receipt identity rather than vanish. The next test asks where genuinely nonlinear physical behavior enters.
