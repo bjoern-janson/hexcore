@@ -1,0 +1,11 @@
+{
+  "ident": 1348,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-receipt-released-origin-marks",
+  "verdict": "Retire an origin mark by actual discharge and physical lift.",
+  "bundle_sha256": "25d72faa685498b29fc139c8b4661d3c345203f795e9634b7d54c6f3fdd9ba8d",
+  "bytes": 12388,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

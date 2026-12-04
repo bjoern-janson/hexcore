@@ -1,0 +1,7 @@
+# Study 1348: origin marks need real release, not lifetime forecasts
+
+True local discharge followed by a physically available lift safely permits a shape to be reused, without predicting its lifetime. A correct notice without lift is not enough: an earlier retired mark can intercept the new route. A finite lift window and overlapping live obligations still defeat a one-shape controller. Two live different poses with the same lip and no other discriminator cannot both be freely retrieved by the same first-hit key. Additional time can sometimes make a remote truthful delayed lift useful; its work is charged explicitly.
+
+In four sets of 400 seeded histories each evaluated at 1–3 shapes, true coupled discharge never returns to a wrong pose or lifts a live marker, but can decline placement. At three shapes it covers every demand without refusing placement in 90/400 fresh histories versus 216/400 with all unique tags; fresh histories use 28,850 mark-ticks and 2,853 cleanup strokes versus 58,662 mark-ticks and no cleanup for the distinct baseline. Stable histories show functional substitutability: lifting a still-live marker body can leave correct restoration if a same-pose replacement remains, so the recorded lift count is not by itself a failure count. Same-pose indistinguishable marker copies are interpreted as a multiplicity; the next study tests whether physical blocking can preserve that multiplicity without separate marker bodies.
+
+Run `bash run.sh` to reproduce.
