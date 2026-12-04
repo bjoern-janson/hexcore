@@ -1,0 +1,11 @@
+{
+  "ident": 1252,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-locally-propagated-pressure-and-stale-shape-echo",
+  "verdict": "A paid pressure echo loses blind diffusion under the same actuation cap.",
+  "bundle_sha256": "d42780639a21c0ae01fc4dc28169f61fe708d1f82655bb8f6f22bc02fc16cc36",
+  "bytes": 37584,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
