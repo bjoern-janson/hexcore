@@ -1,0 +1,11 @@
+{
+  "ident": 1215,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-stage-onset-asynchronous-custody",
+  "verdict": "A held pulse did not fix asynchronous readiness.",
+  "bundle_sha256": "f6185444b3e46284dbeca29040b85c0b8de3501bc3f216ecca8f39ded2d42b21",
+  "bytes": 12948,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
