@@ -1,0 +1,11 @@
+{
+  "ident": 651,
+  "slug": "self-routing-shaped-receipt",
+  "verdict": "An actually observed shape can choose a feasible continuation without past route knowledge only when compatible prior histories share a corrective choice.",
+  "bundle_sha256": "e2fdcd1fbc008f8730de7c282cb259e3e416f8248d3c1ca267bddd78bcfa765e",
+  "bytes": 29824,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
