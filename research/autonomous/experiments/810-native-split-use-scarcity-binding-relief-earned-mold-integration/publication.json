@@ -1,0 +1,11 @@
+{
+  "ident": 810,
+  "slug": "native-split-use-scarcity-binding-relief-earned-mold-integration",
+  "verdict": "One physical piece can compose two uses in sequence.",
+  "bundle_sha256": "7d97b8075f3f5eea5348b794ad0671d637110d23c11162ad64d4cb80664da787",
+  "bytes": 7366,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
