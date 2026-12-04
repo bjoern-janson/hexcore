@@ -1,0 +1,11 @@
+{
+  "ident": 1505,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-cascade-return-pacing",
+  "verdict": "Actual cascade driver returns are equivalent to conventional elastic acknowledgments under identical physical constraints.",
+  "bundle_sha256": "e2e04c1a976d3dcc4b0b3a9725c5eec54f0ccf750bdbd6684888fa290276aeb3",
+  "bytes": 87744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
