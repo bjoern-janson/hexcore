@@ -1,0 +1,11 @@
+{
+  "ident": 1416,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-skew-frame-acquisition",
+  "verdict": "Test a nonlinear truly unlabelled source frame on novel load combinations.",
+  "bundle_sha256": "69277b1d3b70b15bd07b1d16adedfbf7f61c7f33b5324ecd2a3f3483b8167641",
+  "bytes": 28043,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
