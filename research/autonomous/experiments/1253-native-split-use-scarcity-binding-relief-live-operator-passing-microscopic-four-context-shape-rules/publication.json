@@ -1,0 +1,11 @@
+{
+  "ident": 1253,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-four-context-shape-rules",
+  "verdict": "Sixteen memoryless maps lose ordinary correction on matched physical edges.",
+  "bundle_sha256": "c1eb173cae46fa2e4a3b1f9d12cce2a62a37e08b94d8b435cbeb51475e1e1a6e",
+  "bytes": 78234,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
