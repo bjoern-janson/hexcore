@@ -589,6 +589,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 583 · physical-common-decay-field | [Frozen assay and full archive](experiments/583-physical-common-decay-field/) | Actually coupling exposure removes an ordering distinction while changing workload feasibility; removing real load or paying setup changes the physical law. | 583 |
 | 584 · physical-ballast-minimum | [Frozen assay and full archive](experiments/584-physical-ballast-minimum/) | Real absorber capacity can recover second-slot service, but not the eight baseline worlds already lost before it can act. | 584 |
 | 585 · spent-body-custody | [Frozen assay and full archive](experiments/585-spent-body-custody/) | An already-served body replaces added absorber mass only if legitimate residence and actual old output delivery can coexist. | 585 |
+| 586 · damage-coupled-ballast | [Frozen assay and full archive](experiments/586-damage-coupled-ballast/) | A capped proportional split of real residual stocks tolerates every scalar exposure physically feasible for both outputs without forecasting it. | 586 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 586,
+  "slug": "damage-coupled-ballast",
+  "verdict": "One proportional split maximizes scalar exposure tolerance without forecasting the field; it cannot create absent physical damage capacity.",
+  "bundle_sha256": "9c4a5c8664952eb84a3ca4208d98b7cfc2879b5a58cc7e2fa51e979644a8d334",
+  "bytes": 8452,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
