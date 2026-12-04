@@ -1,0 +1,11 @@
+{
+  "ident": 1164,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-role-formed-third-branch",
+  "verdict": "A reachable real role guide can supply the missing branch without stored selector state.",
+  "bundle_sha256": "c0f10bc7a9d1b9942830ec02e92331fdcc52ce54a191c12276278096c152630d",
+  "bytes": 18391,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

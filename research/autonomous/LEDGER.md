@@ -1167,6 +1167,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1161 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-contracting-jaw | [Frozen assay and full archive](experiments/1161-native-split-use-scarcity-binding-relief-live-operator-passing-formed-contracting-jaw/) | Actual repeated service can form a narrow common jaw. | 1161 |
 | 1162 · native-split-use-scarcity-binding-relief-live-operator-passing-one-jaw-vs-two-local-states | [Frozen assay and full archive](experiments/1162-native-split-use-scarcity-binding-relief-live-operator-passing-one-jaw-vs-two-local-states/) | Actual asymmetric occupancy defeats some single linked jaw motions. | 1162 |
 | 1163 · native-split-use-scarcity-binding-relief-live-operator-passing-one-coordinate-cam-branching | [Frozen assay and full archive](experiments/1163-native-split-use-scarcity-binding-relief-live-operator-passing-one-coordinate-cam-branching/) | A one-dimensional link needs actual physical branching to serve some three-role futures. | 1163 |
+| 1164 · native-split-use-scarcity-binding-relief-live-operator-passing-role-formed-third-branch | [Frozen assay and full archive](experiments/1164-native-split-use-scarcity-binding-relief-live-operator-passing-role-formed-third-branch/) | A reachable real role guide can supply the missing branch without stored selector state. | 1164 |
 
 ## Consolidation rule
 
