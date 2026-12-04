@@ -1,0 +1,11 @@
+{
+  "ident": 980,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-urgency-integration",
+  "verdict": "Actual upstream custody can protect a scarce counterpart, but an honest lost ingress can turn the same reserve into a failure.",
+  "bundle_sha256": "6b3f95a0fce923161857139d8f48a911d2d545b9a575db3f77be943ee4b54629",
+  "bytes": 9453,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
