@@ -1,0 +1,5 @@
+# 865: One real anchor can protect a job family while operator ambiguity remains
+
+An authentic preserved pair inside a complete anonymous batch restricts the batch automorphism group by its genuine source shape. In the symmetric six-site central family three selected pairings are necessary for the complete operator, one for either declared whole-half or stripe task, and exact first-order receipt choices do not always attain that. The six-site ring requires two for the tested full/stripe tasks, while a genuine sparse-three cohort needs one for full identity and none for one invariant singleton. Bonded shapes can be impossible even retaining every current pairing. Missing an optimal anchor can restore a real ambiguity. The earlier executor mishandled unsorted ring order; the preserved discarded results are not scientific evidence, see the implementation amendment.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
