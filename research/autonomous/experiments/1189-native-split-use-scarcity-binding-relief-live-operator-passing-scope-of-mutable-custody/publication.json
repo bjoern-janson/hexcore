@@ -1,0 +1,11 @@
+{
+  "ident": 1189,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scope-of-mutable-custody",
+  "verdict": "A carried unit protects future service but can starve concurrent use.",
+  "bundle_sha256": "999dc629c52be743c112c46379f532d71e7267234073153ee0cf503d1c3b33da",
+  "bytes": 9764,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
