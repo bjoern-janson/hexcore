@@ -1,0 +1,11 @@
+{
+  "ident": 786,
+  "slug": "native-split-use-scarcity-binding-relocatable-stress",
+  "verdict": "Real transfer of an already accepted burden can remove a first-choice conflict.",
+  "bundle_sha256": "cc411809a0e61c3de48e1fa15be20205bcea4000f4d2723fd681c2dcc1474605",
+  "bytes": 7260,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
