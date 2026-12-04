@@ -1,0 +1,11 @@
+{
+  "ident": 896,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-phase-free-readiness",
+  "verdict": "Goal-free passing can robustly self-organize at five slots; at six and seven high duty is not an all-phase guarantee.",
+  "bundle_sha256": "931c7866d88ee3215eb8edc897c809fe974b383e7efc8b689f4f4983b9e66e81",
+  "bytes": 27027,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
