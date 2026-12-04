@@ -1,0 +1,11 @@
+{
+  "ident": 692,
+  "slug": "native-bank-load-bearing-residue",
+  "verdict": "Spent real residue can stabilize the remaining live singleton through arbitrarily long quiet, but does not restore all goal-free options.",
+  "bundle_sha256": "583d58f0d249a2017dc76c8b8495ea4aa44ebe0aafa7e56ca6b050dc4ea0cbb1",
+  "bytes": 8971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

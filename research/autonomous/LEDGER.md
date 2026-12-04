@@ -695,6 +695,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 689 · native-bank-grace-dominance | [Frozen assay and full archive](experiments/689-native-bank-grace-dominance/) | Admission grace matches hindsight under target-known causal synthesis; four proposed simpler priorities fail. | 689 |
 | 690 · native-bank-continuous-integration | [Frozen assay and full archive](experiments/690-native-bank-continuous-integration/) | Real stroke safety and split grace compose, but admission grace still loses target-free hindsight by three intervals. | 690 |
 | 691 · native-bank-finite-lifetime | [Frozen assay and full archive](experiments/691-native-bank-finite-lifetime/) | Every finite fragment lifetime admits a paired target-free defeat, independently verified against a transparent parametric proof. | 691 |
+| 692 · native-bank-load-bearing-residue | [Frozen assay and full archive](experiments/692-native-bank-load-bearing-residue/) | Spent real residue can stabilize the remaining live singleton through arbitrarily long quiet, but does not restore all goal-free options. | 692 |
 
 ## Consolidation rule
 
