@@ -1,0 +1,11 @@
+{
+  "ident": 1002,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-moving-edit-evidence",
+  "verdict": "Truthful separate readings fail under some real intervening changes; genuine same-contact work rescues only a bounded subset.",
+  "bundle_sha256": "3886566109533b7739d62403899e82e5b58163581838194a4878055a396f16ec",
+  "bytes": 23545,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
