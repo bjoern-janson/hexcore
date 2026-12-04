@@ -1582,3 +1582,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 138](consolidations/138.md) covers studies 1371–1380. [Integration 125](integration/microscopic-contact-formed-continuous-coverage-integration/) tests paid leading contact, currently coupled physical scope and genuine alternate transit. Resume from [1381](frontier/1381-protocol.md).
 
 [Consolidation 139](consolidations/139.md) covers studies 1381–1390. [Integration 126](integration/microscopic-contact-formed-variable-arity-operator-integration/) tests actual primitive formation, forwarded work and genuine end of variable-arity input. Resume from [1391](frontier/1391-protocol.md).
+
+[Consolidation 140](consolidations/140.md) covers studies 1391–1400. [Integration 127](integration/open-correction-live-service-integration/) tests real reversible correction transport and ongoing service. Resume from the [1401 preflight](frontier/1401-protocol.md).

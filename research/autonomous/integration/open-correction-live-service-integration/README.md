@@ -1,0 +1,7 @@
+# Open correction with live service
+
+[Study 1400 and frozen reproducibility archive](../../experiments/1400-native-split-use-scarcity-binding-relief-live-operator-passing-open-correction-live-service-integration/) integrates true disturbance generation in a reversible interior, actual rank-two physical transport, and a live local extraction interface. It does not merely combine findings by argument. [Consolidation 140](../../consolidations/140.md) keeps the measured results and failure scopes synchronized.
+
+The collector actually reaches center in 21/54 outer cases. Both physical transport and an individually viable extractor can still coexist with unusable phase in 800 complete arm rows. Across 5,184 full fixture-arm rows only 40 guarantee the original historical output and the ongoing live service; all of those have the actual physically reachable phase-aware port. In 12 rows, a present and aligned correction could not be received serially under the actual live parity. Real paired actuation covers some cases, same-hardware conventional synthesis matches, and a dedicated historical snapshot outperforms at its honestly granted storage and wire costs. No free learned mechanism was demonstrated.
+
+The architecture pays for two coordinate records, true carrier contacts and transport, a live layer observation, a sleeve-local mounting event, and timely exact actuation. Owning a correction log is not having a legal way to deliver its contents while the other task remains live.

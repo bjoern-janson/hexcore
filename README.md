@@ -287,3 +287,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 138](research/autonomous/consolidations/138.md) tests a way to make unsafe work physically unavailable: if the same currently load-bearing span carries both coverage and the act, a cut can stop the act rather than merely hide the obligation. This is bounded by the actual span and time.
 
 [Consolidation 139](research/autonomous/consolidations/139.md) stresses self-timed composition and genuinely held-out transfer. Physical output can release on real completion, but the tested native acquisition rule loses decisively to conventional constraint inference. The stronger synthesis remains unproven.
+
+[Consolidation 140](research/autonomous/consolidations/140.md) shows why extra correct outputs can be misleading: a measurement may create the option it claims to diagnose, and knowing a correction does not make it deliverable without disrupting live service. The new integration charges exterior records, physical travel, actual source phase, and legal extraction.

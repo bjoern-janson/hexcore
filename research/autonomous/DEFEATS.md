@@ -309,3 +309,7 @@ Nominal capacity changes defeat a previously redundant guard. Real opposite flow
 ## 139 · actual completion is not acquisition of a reusable operator
 
 Read-only approval cannot create a hold; a physically opened alternative can introduce new commitments. FIFO without positive ordered presence shifts cohorts. The native local endpoint update fails held-out relation transfer against standard parity constraints; repeated retuning of this premise is retired.
+
+## 140 · timing, causality and access do not disappear into a reversible medium
+
+A strong recipient load can be a supplied label. A redundant destructive read can manufacture the role it seems to diagnose. Logical reversal of the interior does not recover discarded exterior inputs. A minimally encoded log still needs physical mixing, and neither terminal restoration nor separately valid stages certify continuous service or a true end-to-end correction.

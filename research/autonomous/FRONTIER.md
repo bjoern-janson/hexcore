@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1390 are published. Start after the newest completed ledger entry; study 1391 is the first planned step after this checkpoint.
-2. The first 1390 studies are consolidated. Consolidate at 1400 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 140, studies 001–1400 are published. Start after the newest completed ledger entry; study 1401 begins with an exact feasibility preflight.
+2. The first 1400 studies are consolidated. Consolidate at 1410 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -437,3 +437,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1391, can a genuinely formed reference help without choosing an external future role?
 
 [Consolidation 139](consolidations/139.md) retires the failed endpoint-credit learner and records when honest self-timed route composition survives. [1391 frozen protocol](frontier/1391-protocol.md) tests relative constructive utility versus independent absolute tasks, with native physical reference formation and conventional controls.
+
+## Current: 1401, can service form a reusable transition before anyone supplies an operator table?
+
+[Consolidation 140](consolidations/140.md) separates genuinely acquired evidence from disturbance, external custody and physically allowed coexistence. [1401 prospective preflight](frontier/1401-protocol.md) requires attainable held-out transfer before implementing a new acquisition rule. The unresolved goal is still acquiring a reusable operation, not merely running a given one or improving a cache.

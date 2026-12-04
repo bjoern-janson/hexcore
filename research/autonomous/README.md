@@ -325,3 +325,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Higher-bar experiment: genuine transfer, ordinary baselines and no chosen readout
 
 [Consolidation 139](consolidations/139.md) distinguishes actual self-timed output from acquisition, and keeps the failed held-out native rule. [Integration 126](integration/microscopic-contact-formed-variable-arity-operator-integration/) confirms true variable-arity reuse where supported and retains stronger conventional alternatives.
+
+## Do not confuse changing the task with learning to solve it
+
+[Consolidation 140](consolidations/140.md) audits observation that changes the chosen role, exact exterior information for open reversal, and shared live correction. [Integration 127](integration/open-correction-live-service-integration/) tests real transport through a physically valid mount and live output. The [next preflight](frontier/1401-protocol.md) protects genuinely held-out acquisition tests from impossible exposure ceilings.

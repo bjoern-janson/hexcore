@@ -380,3 +380,7 @@ A coupled action can be safe without an internal count when a cut that would hid
 ## 139 · self-timed execution, operation formation and useful transfer need separate evidence
 
 Honest reception can move control into geometry. A physically changed action family may genuinely be nonlinear yet its choice of site/role can be weak on novel tasks. More output and more distinct topology do not establish learned transferable computation.
+
+## 140 · a correction has three remaining causal requirements
+
+A useful option can be retained without predicting its role in a fixed tested family. Real readout must preserve the option being measured, the required historical distinctions must still be physically accessible, and recovery must be affordable without suspending active service. These are separable failures even when the ordinary reference can compute the desired answer exactly.

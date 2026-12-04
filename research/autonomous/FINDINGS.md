@@ -321,3 +321,7 @@ A genuine shared span can remove detached coverage checking when both live suppo
 ## 139 · actual bodies can complete operations without an external clock
 
 Real receipt and ordered material delimiters can replace explicit readout/arity within honest scope. A genuinely formed shunt can act on unseen operands and reuse under true physical re-entry. Standard fixed one-actuator time-multiplexing remains stronger in the comparative suite. [Evidence](consolidations/139.md).
+
+## 140 · preserve the original option while observing and acting
+
+Exact family-conditional recovery comes from appropriate records and reachable interfaces, not necessarily full world identification. Real separated-tap evidence, an honestly accessible earlier layer, and true service-preserving paired acts survive in their finite scopes. Their coexistence requires the actual correction arrival, valid source phase and legal use of the already committed interface. [Evidence](consolidations/140.md).
