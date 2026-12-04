@@ -1,0 +1,11 @@
+{
+  "ident": 749,
+  "slug": "native-split-use-local-role-loop",
+  "verdict": "Repeated genuine local rejection can repair larger roles using time instead of a larger symbol.",
+  "bundle_sha256": "865c9f64ee117461523d6b06b9e804bdc5d47dd78a5ce7df4b2db3e790530f1d",
+  "bytes": 7305,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

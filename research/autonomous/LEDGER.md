@@ -752,6 +752,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 746 · native-split-use-return-time-network | [Frozen assay and full archive](experiments/746-native-split-use-return-time-network/) | Independent matches can be truthful yet fail timed joint transport. | 746 |
 | 747 · native-split-use-trigger-vs-bud | [Frozen assay and full archive](experiments/747-native-split-use-trigger-vs-bud/) | A real trigger can coordinate locally stocked work rather than carry missing matter. | 747 |
 | 748 · native-split-use-local-role-pulse | [Frozen assay and full archive](experiments/748-native-split-use-local-role-pulse/) | One genuine local mismatch read enables opposite binary actions. | 748 |
+| 749 · native-split-use-local-role-loop | [Frozen assay and full archive](experiments/749-native-split-use-local-role-loop/) | Iterating real local rejection trades label bandwidth for interaction and time. | 749 |
 
 ## Consolidation rule
 
