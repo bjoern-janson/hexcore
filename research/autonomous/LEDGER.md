@@ -1227,6 +1227,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1221 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal | [Frozen assay and full archive](experiments/1221-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-tether-formed-by-traversal/) | A finite tether can form through actual traversal at equal material. | 1221 |
 | 1222 · native-split-use-scarcity-binding-relief-live-operator-passing-stationary-load-defeats-motion-only-tether-audit | [Frozen assay and full archive](experiments/1222-native-split-use-scarcity-binding-relief-live-operator-passing-stationary-load-defeats-motion-only-tether-audit/) | Stationary load invalidates compatibility certified by motion-only audit. | 1222 |
 | 1223 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-triggered-load-bearing-collar | [Frozen assay and full archive](experiments/1223-native-split-use-scarcity-binding-relief-live-operator-passing-locally-triggered-load-bearing-collar/) | A truthful precursor does not justify auto-spending reinforcement. | 1223 |
+| 1224 · native-split-use-scarcity-binding-relief-live-operator-passing-load-coupled-temporary-support | [Frozen assay and full archive](experiments/1224-native-split-use-scarcity-binding-relief-live-operator-passing-load-coupled-temporary-support/) | The actual load can borrow local slack without earlier mounting. | 1224 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1224,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-coupled-temporary-support",
+  "verdict": "The actual load can borrow local slack without earlier mounting.",
+  "bundle_sha256": "0ada5b5dbc4699c385fa216b29d969040a4dc094fbf9b75e76076bfeec357021",
+  "bytes": 10734,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
