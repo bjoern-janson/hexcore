@@ -1,0 +1,11 @@
+{
+  "ident": 1089,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-atomic-opposite-load-exchange",
+  "verdict": "Actual safe subphase order, not net arithmetic alone, decides whether opposed work can be combined.",
+  "bundle_sha256": "9122a252e8afb2bd5da0fb7c5e125f18a61a8ccb98df4106eb0ae0b172b5888b",
+  "bytes": 30359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
