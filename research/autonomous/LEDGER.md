@@ -625,6 +625,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 619 · path-multiplicity-receipts | [Frozen assay and full archive](experiments/619-path-multiplicity-receipts/) | Two real reports can double-count one source; tag-free counting is exact only with physically unique admitted ancestry. | 619 |
 | 620 · integrated-aggregate-then-fanout | [Frozen assay and full archive](experiments/620-integrated-aggregate-then-fanout/) | Real proof assembly with unique inputs lets the resulting single-scope certificate fan out safely; duplicated upstream support remains invalid. | 620 |
 | 621 · conserved-receipt-routing | [Frozen assay and full archive](experiments/621-conserved-receipt-routing/) | Real one-per-source conserved receipt grains prevent duplicate ancestry without unique paths, but strict service still needs real routing. | 621 |
+| 622 · conserved-receipt-generation | [Frozen assay and full archive](experiments/622-conserved-receipt-generation/) | Real one-per-source grains need genuine generation custody; known safe clearance may serialize and sacrifice otherwise viable fresh work. | 622 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 622,
+  "slug": "conserved-receipt-generation",
+  "verdict": "One real grain per source is insufficient across live scopes; true separated receipt custody or verified clearance restores safe reuse.",
+  "bundle_sha256": "f448ec30db5dc21132ca93a12eb26daf1f5f1c9308128151bfe0ff2eba983ed2",
+  "bytes": 61209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

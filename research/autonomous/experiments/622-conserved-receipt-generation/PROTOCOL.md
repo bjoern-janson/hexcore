@@ -1,0 +1,3 @@
+# 622. Can genuine reissue keep anonymous material scoped across operations?
+
+621's safety assumed at most one issue per actual source and one active scope. Test whether a conserved travelling grain can be reused after a real completed receipt without adding digital epochs. Compare genuine separately mounted return scope, waiting for actual old equipment/stock clearance, accidental reuse of an old grain, inaccessible return, and individually identified generations. Count prior+current obligations and material occupancy. A physically old receipt does not prove a new condition and cannot move between scopes by declaration.
