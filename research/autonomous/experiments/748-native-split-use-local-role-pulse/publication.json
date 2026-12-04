@@ -1,0 +1,11 @@
+{
+  "ident": 748,
+  "slug": "native-split-use-local-role-pulse",
+  "verdict": "An authentic local mismatch permits a common enable to coordinate opposite binary effects.",
+  "bundle_sha256": "00663cd59ae92954b6690cca56f34dfe96b5f8dd7bb99779bf1e5b731bc7c750",
+  "bytes": 7153,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
