@@ -1,0 +1,3 @@
+# 855: Does incoming-identified traversal survive local growth without reorienting the whole orbit?
+
+Study 854 can replace the separate phase mode with a genuine incoming contact after globally orienting the stock walk. Study 845 compressed a phase-dependent controller by real boundary patches. Compose these: start only with small genuinely oriented child walks, splice live directed edges locally, and try to inherit their routing without introducing repeated directed contacts or recreating a table of phases. Charge mirrored/reversed access and current port identification; do not silently relabel an old live contact as new.

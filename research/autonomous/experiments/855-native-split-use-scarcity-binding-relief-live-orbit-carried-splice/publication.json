@@ -1,0 +1,11 @@
+{
+  "ident": 855,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-carried-splice",
+  "verdict": "Directed splicing preserves incoming identity but pays for wider branch keys.",
+  "bundle_sha256": "40d5bd736b91ec47373a1b77ff39793e7385ad4f75f3f4a8ea39eae041a454a8",
+  "bytes": 16829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

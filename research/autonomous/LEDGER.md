@@ -858,6 +858,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 852 · native-split-use-scarcity-binding-relief-live-splice-occurrence | [Frozen assay and full archive](experiments/852-native-split-use-scarcity-binding-relief-live-splice-occurrence/) | Blind resumption can strand a real splice even when stock is restored. | 852 |
 | 853 · native-split-use-scarcity-binding-relief-live-splice-return-choice | [Frozen assay and full archive](experiments/853-native-split-use-scarcity-binding-relief-live-splice-return-choice/) | Actual failed return can advance a genuine alternative without remembering the lost occurrence. | 853 |
 | 854 · native-split-use-scarcity-binding-relief-live-orbit-carried-entry | [Frozen assay and full archive](experiments/854-native-split-use-scarcity-binding-relief-live-orbit-carried-entry/) | A genuine incoming move can identify the needed continuation without a separate occurrence bit. | 854 |
+| 855 · native-split-use-scarcity-binding-relief-live-orbit-carried-splice | [Frozen assay and full archive](experiments/855-native-split-use-scarcity-binding-relief-live-orbit-carried-splice/) | Directed splicing preserves incoming identity but pays for wider branch keys. | 855 |
 
 ## Consolidation rule
 
