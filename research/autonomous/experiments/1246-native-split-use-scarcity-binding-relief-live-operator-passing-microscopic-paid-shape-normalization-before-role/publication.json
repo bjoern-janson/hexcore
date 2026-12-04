@@ -1,0 +1,11 @@
+{
+  "ident": 1246,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role",
+  "verdict": "A paid early shape transform can preserve both later roles.",
+  "bundle_sha256": "d53ddb9b68995d6b18cfcd46f16e988a080b73474ff7eb1e062d01ad43a82f93",
+  "bytes": 12210,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
