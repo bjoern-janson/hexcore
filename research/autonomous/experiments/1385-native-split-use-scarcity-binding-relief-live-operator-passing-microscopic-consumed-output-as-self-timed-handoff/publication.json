@@ -1,0 +1,11 @@
+{
+  "ident": 1385,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumed-output-as-self-timed-handoff",
+  "verdict": "Give a real output a second task and test receipt coupling.",
+  "bundle_sha256": "91d4343b9c4e3d6da1d54ad1319029747ea5526cd8ad6d006419ae4ae56a5854",
+  "bytes": 65229,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
