@@ -1,0 +1,11 @@
+{
+  "ident": 702,
+  "slug": "native-overflow-vacancy-transport",
+  "verdict": "Real vacancy moves attain ordinary transport cost, but pooled availability is not one-round execution.",
+  "bundle_sha256": "cce5f86d7841b2cbde71bb3014c05c5b2d718a385464d980279665736a9489b1",
+  "bytes": 7779,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
