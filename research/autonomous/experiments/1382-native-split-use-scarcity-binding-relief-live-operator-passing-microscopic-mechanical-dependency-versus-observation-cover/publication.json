@@ -1,0 +1,11 @@
+{
+  "ident": 1382,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mechanical-dependency-versus-observation-cover",
+  "verdict": "Find exact physical/observation cover under real service costs.",
+  "bundle_sha256": "a50a55b427b0ed724c3a2b4d57241b8ed5b618e343218d5b802d903857b2aaaa",
+  "bytes": 60134,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
