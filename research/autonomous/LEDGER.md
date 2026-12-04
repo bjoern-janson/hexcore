@@ -1441,6 +1441,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1435 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth | [Frozen assay and full archive](experiments/1435-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth/) | Dynamic future relevance has an exact support-change depth under fixed independent scope. | 1435 |
 | 1436 · native-split-use-scarcity-binding-relief-live-operator-passing-joint-perturbation-relevance-audit | [Frozen assay and full archive](experiments/1436-native-split-use-scarcity-binding-relief-live-operator-passing-joint-perturbation-relevance-audit/) | Joint graded exposure substitutes real installation for a dense read, not exact null certification. | 1436 |
 | 1437 · native-split-use-scarcity-binding-relief-live-operator-passing-constructive-future-relevance | [Frozen assay and full archive](experiments/1437-native-split-use-scarcity-binding-relief-live-operator-passing-constructive-future-relevance/) | Potential relevance can be constructively unavailable even with enough conserved material. | 1437 |
+| 1438 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-future-relevance | [Frozen assay and full archive](experiments/1438-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-future-relevance/) | A genuine productive prefix replaces a separate prospective query within physical scope. | 1438 |
 
 ## Consolidation rule
 
