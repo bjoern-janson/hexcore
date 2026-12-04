@@ -698,6 +698,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 692 · native-bank-load-bearing-residue | [Frozen assay and full archive](experiments/692-native-bank-load-bearing-residue/) | Spent real residue can stabilize the remaining live singleton through arbitrarily long quiet, but does not restore all goal-free options. | 692 |
 | 693 · native-bank-retention-characterization | [Frozen assay and full archive](experiments/693-native-bank-retention-characterization/) | Monotone scalar banks need at most unit adjacent gain, or two equal-prefix worlds defeat all causal control. | 693 |
 | 694 · native-bank-asymmetric-width | [Frozen assay and full archive](experiments/694-native-bank-asymmetric-width/) | Quiet recovery does not capture stock that can reactivate during a real future interaction. | 694 |
+| 695 · native-bank-effective-potential | [Frozen assay and full archive](experiments/695-native-bank-effective-potential/) | All eight narrow-stroke non-Lipschitz survivors fail by horizon six. | 695 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 695,
+  "slug": "native-bank-effective-potential",
+  "verdict": "All eight narrow-stroke non-Lipschitz survivors fail by horizon six; no permitted scalar effective reserve certifies them.",
+  "bundle_sha256": "dc7c250099b1880d88abc2c8bf32bcd66cbd2b1a3074d7107b52eb9b1daefb3d",
+  "bytes": 9139,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
