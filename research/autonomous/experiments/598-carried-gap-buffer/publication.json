@@ -1,0 +1,11 @@
+{
+  "ident": 598,
+  "slug": "carried-gap-buffer",
+  "verdict": "A real reusable charged holder replaces atomic handoff only when charge segments, genuine recharge access and time all fit.",
+  "bundle_sha256": "1b4bc77ffef9d79289f683f75875494889ababca4738db29f44c6a1648270c29",
+  "bytes": 25386,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

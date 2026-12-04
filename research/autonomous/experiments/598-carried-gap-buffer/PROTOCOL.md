@@ -1,0 +1,3 @@
+# 598. Can one carried buffer replace atomic transfer across a chain?
+
+597's final assignment needs actual uninterrupted support across n moves. Supply non-atomic moves with real outage widths and test whether one travelling service buffer can translate distributed reserve material or atomic handoff into an affordable contingent sequence. Compare bare break-before-make, distributed physical buffers, one genuine carried buffer with conserved initial charge, one with actual available recharge at the transfer locations, and exact feasible scheduling. A continuity requirement is considered met only when real output is supplied during the gap. No residual notification, promise or inferred correctness counts as delivered output.
