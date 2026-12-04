@@ -1019,6 +1019,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1013 · native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design | [Frozen assay and full archive](experiments/1013-native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design/) | Paid greater physical preparation can reduce the necessary history alphabet, but not uniformly. | 1013 |
 | 1014 · native-split-use-scarcity-binding-relief-live-operator-passing-hypergraph-common-action-bound | [Frozen assay and full archive](experiments/1014-native-split-use-scarcity-binding-relief-live-operator-passing-hypergraph-common-action-bound/) | Tolerant corrective relations can have higher-order conflicts despite pairwise genuine compatibility. | 1014 |
 | 1015 · native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges | [Frozen assay and full archive](experiments/1015-native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges/) | The broader live physical scope does not realize the abstract nonpairwise obstruction in this assay. | 1015 |
+| 1016 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity | [Frozen assay and full archive](experiments/1016-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity/) | Actual paid contingent repair has inclusion-minimal conflicts of three and four worlds. | 1016 |
 
 ## Consolidation rule
 
