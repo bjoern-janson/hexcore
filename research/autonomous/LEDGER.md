@@ -1539,6 +1539,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1533 · native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity | [Frozen assay and full archive](experiments/1533-native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity/) | Real packing replaces explicit phase links but not the weighted physical reach. | 1533 |
 | 1534 · native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion | [Frozen assay and full archive](experiments/1534-native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion/) | A genuine borrowed vacancy buys only certain rigid motions and recoveries. | 1534 |
 | 1535 · native-split-use-scarcity-binding-relief-live-operator-passing-temporary-real-release-trades-links-for-vacancy | [Frozen assay and full archive](experiments/1535-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-real-release-trades-links-for-vacancy/) | Real reversible release recovers local contact, not a coherent whole-body act. | 1535 |
+| 1536 · native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment | [Frozen assay and full archive](experiments/1536-native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment/) | Real staged local contacts enact full nonlinear paired output without simultaneous shape alignment. | 1536 |
 
 ## Consolidation rule
 
