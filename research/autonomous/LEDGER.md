@@ -1401,6 +1401,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1395 · native-split-use-scarcity-binding-relief-live-operator-passing-single-copy-load-contrast | [Frozen assay and full archive](experiments/1395-native-split-use-scarcity-binding-relief-live-operator-passing-single-copy-load-contrast/) | Test a true finite recipient load instead of a separate contrast phase. | 1395 |
 | 1396 · native-split-use-scarcity-binding-relief-live-operator-passing-destructive-relaxation-observability | [Frozen assay and full archive](experiments/1396-native-split-use-scarcity-binding-relief-live-operator-passing-destructive-relaxation-observability/) | Separate useful early evidence from a destructive observation changing the option. | 1396 |
 | 1397 · native-split-use-scarcity-binding-relief-live-operator-passing-open-reversible-correction-spectrum | [Frozen assay and full archive](experiments/1397-native-split-use-scarcity-binding-relief-live-operator-passing-open-reversible-correction-spectrum/) | Bound task-relevant exterior history in an open reversible lattice. | 1397 |
+| 1398 · native-split-use-scarcity-binding-relief-live-operator-passing-local-exterior-log-relocation | [Frozen assay and full archive](experiments/1398-native-split-use-scarcity-binding-relief-live-operator-passing-local-exterior-log-relocation/) | Price physical communication for an optimal exterior correction log. | 1398 |
 
 ## Consolidation rule
 

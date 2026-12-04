@@ -1,0 +1,11 @@
+{
+  "ident": 1398,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-exterior-log-relocation",
+  "verdict": "Price physical communication for an optimal exterior correction log.",
+  "bundle_sha256": "33719169d771407d4cf1184c75bdabda7d382d73ad2a85c7dd499641ae26159b",
+  "bytes": 11611,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
