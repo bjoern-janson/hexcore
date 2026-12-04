@@ -283,3 +283,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 136](research/autonomous/consolidations/136.md) distinguishes genuine passive organization from gross output: a local handoff can form useful channel structure and pre-wet a later route without forecasting the outlet, but old material can falsely look like new capacity and isolated dry paths cannot bootstrap from missing stock.
 
 [Consolidation 137](research/autonomous/consolidations/137.md) isolates a real starter interaction: a fully closed pore can open by actual work at a side interface before it carries through-flow. Recurrence needs a genuine receiving pocket and real scoped relief, not a remembered success label.
+
+[Consolidation 138](research/autonomous/consolidations/138.md) tests a way to make unsafe work physically unavailable: if the same currently load-bearing span carries both coverage and the act, a cut can stop the act rather than merely hide the obligation. This is bounded by the actual span and time.

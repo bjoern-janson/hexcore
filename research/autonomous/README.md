@@ -317,3 +317,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Real first contact and recurrent shape change
 
 [Consolidation 137](consolidations/137.md) tests wall and cargo separation, paid strain, minimal bistability, and real side-actuated dry opening. [Integration 124](integration/microscopic-chamber-funded-local-rearm-integration/) composes true pressurized chamber, receiver relief and paid same-gate reset.
+
+## Real load scope and coupled irreversible work
+
+[Consolidation 138](consolidations/138.md) preserves the paired capacity correction and tests actual scope. [Integration 125](integration/microscopic-contact-formed-continuous-coverage-integration/) distinguishes a paid leading stop from same-span actuation, and alternative access from a true new delivery.

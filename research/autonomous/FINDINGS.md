@@ -313,3 +313,7 @@ Locally available stock supplies conservative pressure dynamics; experimentally,
 ## 137 · a real first side stroke and a real reversible gate
 
 A zero-through-flow main pore can open through actual adjacent work. Same chamber potential can pay the barrier without a separate charge register when genuine receiving room exists. Local relief and reverse-work reset compose in bounded recurrence, not universal transport advantage. [Evidence](consolidations/137.md).
+
+## 138 · make unsafe irreversible work physically unavailable
+
+A genuine shared span can remove detached coverage checking when both live support and the act truly require it. A small exact scope still survives after initial wave, load handoff and real alternate-body transit. [Evidence and defeaters](consolidations/138.md).

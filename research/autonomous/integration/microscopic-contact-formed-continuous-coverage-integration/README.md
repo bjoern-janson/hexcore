@@ -1,0 +1,7 @@
+# Integration 125: genuine early contact and present physical coverage
+
+[Frozen study and evidence](../../experiments/1380-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-continuous-coverage-integration/) · [Consolidation 138](../../consolidations/138.md).
+
+The selected two-site witness starts with actual forward drive, emits a physically paid leading wave, forms a real stop and admits the first body. Its true load takes support on entry. An actual cut prevents continuous coupled actuation; the first body delivers at tick 6. The same span is physically live again and carries the rearm through completion, after which the later body approaches a second mouth, the real brace mounts there and two crossing strokes produce independent output at tick 11. Earlier truthful inspection alone allows an unsafe reset in this actual witness. All these are one single trajectory with no synthetic future label.
+
+A current early waveform is not sufficient coverage for a truly separate affected obligation. Across 336 finite matched fixtures this joint model reaches 78 full safe services and 36 unsafe closures, all outside true shared scope. The physically wider two-brace baseline delivers more often and has no unsafe target in the suite. Some simpler serial and moving-pulse alternatives also perform well, so the demonstrated coexistence does not imply the complete assembly's necessity. The amended audit distinguishes true physical alternate transit from the earlier informal access marker and retains both versions.

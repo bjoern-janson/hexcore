@@ -372,3 +372,7 @@ The same medium can retain old fluid, form useful structure from real flow and l
 ## 137 · useful physical state is measured by affordable effects
 
 Present pressure or volume can agree while actual actuator scope differs; elastic geometry, feasible displacement and a genuinely low receiver each change what can be done. Removing a numeric state moves capacity into physical stock only when real boundary and timing assumptions are met.
+
+## 138 · replace certification by a live physical constraint only when honestly scoped
+
+A coupled action can be safe without an internal count when a cut that would hide the duty would also prevent the act. Historical traversal does not suffice. Independent scope, hardware, timing and true admission still matter.

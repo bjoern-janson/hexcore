@@ -301,3 +301,7 @@ Destructive path recall can consume another job’s passage, a genuine receipt c
 ## 137 · stored potential not enough without physical support
 
 Coalescing wall and cargo usually starves transport under tested conditions. Same present chamber volume or pressure can have no safe work if the receiver is blocked or co-pressurized. True relief cannot bootstrap from a fully trapped first receiver, and symbolic reverse does not rearm the physical gate.
+
+## 138 · coverage can fail outside the span an act truly needs
+
+Nominal capacity changes defeat a previously redundant guard. Real opposite flow is not retirement. Actual leading waves can be weak or aliased, signed live forces can cancel, and a physical pulse already beyond a cut need not remain coupled to it.
