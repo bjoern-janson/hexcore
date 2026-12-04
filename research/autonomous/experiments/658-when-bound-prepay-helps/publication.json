@@ -1,0 +1,11 @@
+{
+  "ident": 658,
+  "slug": "when-bound-prepay-helps",
+  "verdict": "Actual local prepayment improves robust stock only when all binding branches benefit and a real common alternative is not already better.",
+  "bundle_sha256": "037a7135d5d51bd8b8d4b6c18e121dc77c8691030022c306dcdcfc481f60bb5a",
+  "bytes": 201387,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
