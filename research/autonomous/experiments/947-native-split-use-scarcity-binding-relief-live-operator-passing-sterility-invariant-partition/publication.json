@@ -1,0 +1,11 @@
+{
+  "ident": 947,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-sterility-invariant-partition",
+  "verdict": "Future sterility requires an invariant fixed family, not a forecast from one successful no-op.",
+  "bundle_sha256": "00ebad078ccad6a14d6faf960a2cb9db9813676418fc01a759aec0dee71898a2",
+  "bytes": 9537,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
