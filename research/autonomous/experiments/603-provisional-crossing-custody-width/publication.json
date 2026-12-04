@@ -1,0 +1,11 @@
+{
+  "ident": 603,
+  "slug": "provisional-crossing-custody-width",
+  "verdict": "A genuinely supporting deferred assignment removes crossing ambiguity exactly when real provisional service covers the unresolved overlap width.",
+  "bundle_sha256": "d05743800dc6d794150f87a6bbc8c34a163c3b771da6e14bb9b5046a30abf1bb",
+  "bytes": 95672,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

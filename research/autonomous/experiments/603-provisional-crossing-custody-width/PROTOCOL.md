@@ -1,0 +1,3 @@
+# 603. How many real provisional supports replace irreversible crossing choices?
+
+602's fixed-inventory guarantee fails for a crossing entitlement whenever immediate service irrevocably fixes a stock owner. Give each active common request a physically real non-destructive provisional support that can keep service alive until the true exclusive requests reveal which owner can be released. Test whether one shared holder suffices across independent crossing pairs, or whether the number of unresolved, genuinely simultaneous commitments is the actual support lower bound. Compare scheduling of true revealing events, finite lifetime and reservations; no slot is credited if it holds only a promise rather than actual service.
