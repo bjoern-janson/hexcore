@@ -1,0 +1,11 @@
+{
+  "ident": 632,
+  "slug": "arity-limited-receipt-fusion",
+  "verdict": "Binary fusion does not generally compose at the simultaneous physical deadline; local input arity becomes a real requirement.",
+  "bundle_sha256": "b55fbe4e6c507c2f9b4319c4ea56f6b8719e31ae6ed8f44b627416f726bfd7ff",
+  "bytes": 9562,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
