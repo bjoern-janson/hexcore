@@ -1,0 +1,11 @@
+{
+  "ident": 833,
+  "slug": "native-split-use-scarcity-binding-relief-conditioned-contact",
+  "verdict": "A reversible conditional contact saves a read in some maps but exposes unsafe prefixes.",
+  "bundle_sha256": "0843ef8cda89b8b57df421ea55f6ef99d88674d0d1828eb84321bacd63c5ad21",
+  "bytes": 10484,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

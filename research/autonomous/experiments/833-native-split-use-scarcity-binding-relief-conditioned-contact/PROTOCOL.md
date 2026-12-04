@@ -1,0 +1,3 @@
+# 833: Can reversible local coupling replace a read path without erasing where the work went?
+
+The four-slot hard rewrite defeats any fixed pair program even with constant scratch, but real movement can supply an outcome that selects two fixed suffixes. Test a different architecture: one genuine reversible three-site interaction. A real occupied or vacant control site determines whether two neighbors exchange their actual occupancy; no explicit outcome token or controller selects a program. Can a fixed chain of ordinary pair moves/swaps around this single physical conditional exchange realize the hard rewrite? Distinguish no measured bit from no conditional dependence. Check whether such synthesis can expose safe prefixes to ordinary external service.
