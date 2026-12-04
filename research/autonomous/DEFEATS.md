@@ -317,3 +317,7 @@ A strong recipient load can be a supplied label. A redundant destructive read ca
 ## 141 · a new query word or a completed output is not necessarily a new learned operation
 
 Coarse complete-word scores can hide whether any genuine transition was acquired. Confounded raw signed accumulation, rationally available but physically unconstructible strokes, and attempted release without returning a blocker all defeat broad claims. Geometry can form real operators yet still lose to ordinary fitting; later outputs can lose their coordinate even while they remain physically present.
+
+## 142 · an authentic receipt can still be biased, stale, or too late to use
+
+Phase-free likelihood accumulation is not time-free evidence under rate variation. A causally sound age estimate may still spend the stock or deadline needed for actual settling; correct service at issue does not certify reuse after an unseen change. Algebraic gauge equivalence and exact known products likewise cannot create missing physical detents or live paths.

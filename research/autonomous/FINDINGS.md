@@ -329,3 +329,7 @@ Exact family-conditional recovery comes from appropriate records and reachable i
 ## 141 · reuse already-embodied distinctions when the next operation can actually read them
 
 A carried old height can replace a separate persistent marker in a genuinely registered paired channel. The tested compound act builds both real shapes from contacts and consumes a real sensing path without damaging the height. This is conditional on physical fibers, not a universal representation trick. [Evidence](consolidations/141.md).
+
+## 142 · scoped least settings and no-clock action can survive exact ordinary baselines
+
+A genuine monotone least state can preserve a union of options without predicting need. A bounded mark latch needs no clock when relative delivered marks are sufficient, and a real existing decay state can supply timing under honest calibration. Usability still requires real stock and a timely allowed act. [Evidence](consolidations/142.md).

@@ -333,3 +333,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Real new operations and same-body evidence
 
 [Consolidation 141](consolidations/141.md) distinguishes new command sequences from genuinely untraversed transitions, and amortized output from legal capability. [Integration 128](integration/formed-shape-correction-composition/) demonstrates a bounded case in which two physically formed profiles compose without a duplicate input marker because the original carrier still holds a usable physical distinction.
+
+## From evidence to affordable action
+
+[Consolidation 142](consolidations/142.md) records exact gauge, receipt and action limits. [Integration 129](integration/clockless-evidence-action-integration/) tests whether reading one existing decaying resource produces enough information without spending the actual act. The [next preflight](frontier/1421-protocol.md) deliberately changes to untraversed noncommutative composition.

@@ -388,3 +388,7 @@ A useful option can be retained without predicting its role in a fixed tested fa
 ## 141 · separate operation acquisition, evidence for the next context, and physically legal delivery
 
 The same body's already useful height or a real returned object can retain the distinction a second act needs. This can remove duplicate state, while physical scope, lawful observation and exact action remain necessary. Held-out novelty must be counted at the unvisited transition level and checked for admissible evidence before choosing a learner.
+
+## 142 · confidence and physical readiness are separate constraints
+
+Removing an explicit clock or controller is real when its exact function is redundant, or provided by existing genuinely accessible state. It is not justified by ignoring missing information, negative resource transfers, or future physical roles that were never observable before commitment.

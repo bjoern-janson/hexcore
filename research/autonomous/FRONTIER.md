@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 141, studies 001–1410 are published. Start after the newest completed ledger entry; study 1411 begins with a fresh exact feasibility preflight.
-2. The first 1410 studies are consolidated. Consolidate at 1420 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 142, studies 001–1420 are published. Start after the newest completed ledger entry; study 1421 changes the operation family after an evidence preflight.
+2. The first 1420 studies are consolidated. Consolidate at 1430 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -447,3 +447,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1411, can genuine interactions calibrate a new product operation?
 
 [Consolidation 141](consolidations/141.md) leaves a bounded physical composition result and a strengthened evidence audit. The [1411 preflight](frontier/1411-protocol.md) changes the family to actual product gains at genuinely untraversed pairings, and charges connected evidence, factor scope and legal actuation independently.
+
+## Current: 1421, do authentic composite operations suffice for an untraversed pair?
+
+[Consolidation 142](consolidations/142.md) tracks where clocks, stock and constructive constraints survive. [1421 prospective preflight](frontier/1421-protocol.md) revisits acquisition on a different physical operation family, without granting a missing inverse or separately identified latent operators.
