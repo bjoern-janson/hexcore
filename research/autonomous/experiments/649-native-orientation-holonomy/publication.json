@@ -1,0 +1,11 @@
+{
+  "ident": 649,
+  "slug": "native-orientation-holonomy",
+  "verdict": "A genuine requested direction can survive unobserved route variation when the true relative cycle fixes it, even without whole-frame consistency.",
+  "bundle_sha256": "466d4f0ea97470e08f26cb664233355929eebb27d45d43b696c8b045b01c5b8c",
+  "bytes": 7540,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
