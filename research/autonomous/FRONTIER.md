@@ -97,3 +97,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 541, earn a true failure receipt
 
 [Consolidation 054](consolidations/054.md) ties exact contingent storage bounds to a real physical observation restriction. [Integration 041](integration/physical-active-probe/) replaces copied operand stock and global diagnostic clock within a held seven-site medium. [541 prospective protocol](frontier/541-protocol.md) attacks the remaining supplied completion after a real attempt, including negative service.
+
+## Current: 551, actually reserve the receiver
+
+[Consolidation 055](consolidations/055.md) identifies the real physical prerequisites for receipt and protection. [Integration 042](integration/physical-receipt-directed-custody/) reuses a working brake as receipt and safely frees the sender through a real ordered custody transfer. [551 prospective](frontier/551-protocol.md) challenges the retained assumption that the output berth truly belongs to this transaction.

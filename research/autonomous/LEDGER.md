@@ -652,3 +652,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 053](consolidations/053.md) covers studies 521–530. [Integration 040](integration/native-parity-real-recontact/) joins real reusable parity with authentic late source contact and explicitly defeats reusable sockets as substitute evidence. Resume from the [531 frozen protocol](frontier/531-protocol.md).
 
 [Consolidation 054](consolidations/054.md) covers studies 531–540. [Integration 041](integration/physical-active-probe/) combines real native parity with one authentic active probe without copied originals. Resume from the [541 frozen protocol](frontier/541-protocol.md).
+
+[Consolidation 055](consolidations/055.md) covers studies 541–550. [Integration 042](integration/physical-receipt-directed-custody/) combines conserved physical completion, brace-as-receipt and a genuinely ordered handoff. Resume from the [551 frozen protocol](frontier/551-protocol.md).
