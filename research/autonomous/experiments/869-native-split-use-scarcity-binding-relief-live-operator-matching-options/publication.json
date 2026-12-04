@@ -1,0 +1,11 @@
+{
+  "ident": 869,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-matching-options",
+  "verdict": "An ambiguous matching can still force useful new work.",
+  "bundle_sha256": "7e8b84891c4b060bd33dd7ceee7b2f5f651cbc036aa9e8041c495ec68e1d18e2",
+  "bytes": 16314,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
