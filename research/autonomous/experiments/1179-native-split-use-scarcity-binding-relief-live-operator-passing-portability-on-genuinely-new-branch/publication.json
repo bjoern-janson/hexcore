@@ -1,0 +1,11 @@
+{
+  "ident": 1179,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-portability-on-genuinely-new-branch",
+  "verdict": "Actual portability adds some options on a branch that did not previously exist.",
+  "bundle_sha256": "a401d6f293fdd3d35b54e486eb5e59821b08b9898096268a1b2862a2e28954ae",
+  "bytes": 11413,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
