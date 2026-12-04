@@ -1338,6 +1338,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1332 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-departure-held-tenant-aperture | [Frozen assay and full archive](experiments/1332-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-departure-held-tenant-aperture/) | Let genuine outgoing material hold an inlet during release. | 1332 |
 | 1333 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-adversarial-exit-shadow-vacancy | [Frozen assay and full archive](experiments/1333-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-adversarial-exit-shadow-vacancy/) | Test custody against adversarial renewal timing. | 1333 |
 | 1334 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-vacancy-safe-release-prework | [Frozen assay and full archive](experiments/1334-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-vacancy-safe-release-prework/) | Preserve actual prework through scattered safe windows. | 1334 |
+| 1335 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-prework-induced-physical-duty | [Frozen assay and full archive](experiments/1335-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-prework-induced-physical-duty/) | Measure new duties created by otherwise compatible preparation. | 1335 |
 
 ## Consolidation rule
 
