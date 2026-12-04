@@ -1,0 +1,11 @@
+{
+  "ident": 915,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-frozen-flank-certificate",
+  "verdict": "Genuinely frozen exterior material can certify arbitrary interior reordering; mere flank counts and real boundary breaches can fail.",
+  "bundle_sha256": "0aa706a7f6c8bc7cd9ce87f365f5224ff84cc4d7c8b6b0da35b12b89deeb1b0c",
+  "bytes": 36606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
