@@ -1,0 +1,11 @@
+{
+  "ident": 994,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-layout-transport",
+  "verdict": "Moving actual neighbor stock can repair some true layout switches, unlike a nominal identity alignment.",
+  "bundle_sha256": "516c749fc5cd548628d7b999767c215fac5296c2cdcbe1efab93b80c66d1a83d",
+  "bytes": 14886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
