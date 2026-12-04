@@ -760,3 +760,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 062](consolidations/062.md) covers studies 611–620. [Integration 049](integration/aggregate-then-fanout/) composes real unique source completeness with activated shared receipt delivery. Resume from the [621 prospective protocol](frontier/621-protocol.md).
 
 [Consolidation 063](consolidations/063.md) covers studies 621–630. [Integration 050](integration/prepared-receipt-capacity/) composes true conserved receipt custody and prepared physical reach while exposing joint capacity. Resume from the [631 prospective protocol](frontier/631-protocol.md).
+
+[Consolidation 064](consolidations/064.md) covers studies 631–640. [Integration 051](integration/selective-correction-links/) composes true probe locality, a directed observation link and an actual unique correction. Resume from the [641 prospective protocol](frontier/641-protocol.md).

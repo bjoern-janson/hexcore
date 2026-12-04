@@ -147,3 +147,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 062](consolidations/062.md): actual local phase can spare a common emission. A true diagnostic may still need a genuine route to a nonparticipant, and only valid assembled evidence can be safely shared as one result.
 
 [Consolidation 063](consolidations/063.md): stable aggregate evidence can remain useful while individual positions change. Genuine directed service and shared physical prep turn it into affordable work only where actual motion, source custody, and simultaneous route width fit.
+
+[Consolidation 064](consolidations/064.md): discovering a sufficient repair is cheaper than identifying the whole arrangement in the tested ambiguity classes. One carefully placed true evidence link can replace more extensive control without making physical timing or move authority disappear.

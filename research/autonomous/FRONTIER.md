@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–630 are published. Start after the newest completed ledger entry; study 631 is the first planned step after this checkpoint.
-2. The first 630 studies are consolidated. Consolidate at 640 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–640 are published. Start after the newest completed ledger entry; study 641 is the first planned step after this checkpoint.
+2. The first 640 studies are consolidated. Consolidate at 650 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -133,3 +133,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 631, before the physical bottleneck
 
 [Consolidation 063](consolidations/063.md) and [Integration 050](integration/prepared-receipt-capacity/) show where actual scoped preparation cannot overcome shared capacity. The [631 prospective protocol](frontier/631-protocol.md) tests actual local assembly of a genuine non-rival result before the bottleneck, rather than silently counting separate material twice.
+
+## Current: 641, remove excess diagnostic payload
+
+[Consolidation 064](consolidations/064.md) and [Integration 051](integration/selective-correction-links/) tested selective actual directed evidence and local grants. The [641 prospective protocol](frontier/641-protocol.md) asks whether the full local observation block can become a single authentic, useful physical signal without uncharged rule complexity.

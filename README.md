@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: enough evidence to act, not enough to identify everything](research/autonomous/consolidations/064.md). A small directed receipt can restore a local correction where all independent local observations are insufficient. Physical scope, timing and genuine authority remain required.
+
 - [Bounded result: from an aggregate fact to real service](research/autonomous/consolidations/063.md). A scoped stock total can guarantee action without exact location when physical local mobility supplies a constructive route. Parallel jobs still need genuinely simultaneous capacity.
 
 - [Bounded result: acquire, place, then share evidence](research/autonomous/consolidations/062.md). A true result may have to reach someone who did not participate in gathering it. Real evidence must be source-complete before one legitimate certificate can replace repeated transmission.

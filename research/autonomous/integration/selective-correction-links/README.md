@@ -1,0 +1,5 @@
+# Integration 051: Real selective evidence without a common decision maker
+
+[Study 640](../../experiments/640-integrated-selective-correction-links/) composes authentic local probe results, useful receipt delivery and genuinely exclusive local authorization. Study 639's fully independent even exhaustively observant ports can repair 124 tested scopes; receiving one well-placed real directed observation block supports all fifteen remaining scopes. The best single uniform fixed direction recovers only ten of the fifteen; two fixed directions cover all.
+
+There is no global decision maker at actuation. The compiled local rules either abstain or authorize a uniquely safe local bridge, checked across every actual scope. The required bits, exact compiled behavior, real edges and physical authority are supplied. A directive that does not reach the actor in time cannot instantiate the rule. This is measured removal of a central physical decision point in one fixture family, not evidence that the whole corrective policy or topology emerged autonomously.
