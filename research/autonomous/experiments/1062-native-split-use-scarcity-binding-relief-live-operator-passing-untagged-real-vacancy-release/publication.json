@@ -1,0 +1,11 @@
+{
+  "ident": 1062,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-untagged-real-vacancy-release",
+  "verdict": "A real but unlabeled release can fail an affordable policy even though each genuine source alone is actionable.",
+  "bundle_sha256": "8117489ec8c87e0336285b0faad8f39420766d5afb125b9eb4fbdae2174fb0ce",
+  "bytes": 88156,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
