@@ -1,0 +1,11 @@
+{
+  "ident": 1375,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-last-real-load-versus-reverse-flow-reset",
+  "verdict": "Use actual in-scope loads to inhibit premature reset.",
+  "bundle_sha256": "df007e9ca3d78764c6278a1933db1f28e3a9669547590e2b5b012fcfcf04935e",
+  "bytes": 32673,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
