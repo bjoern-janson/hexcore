@@ -1,0 +1,5 @@
+# Study 1306: the thing that breaks an indivisible peak is a real foothold, not knowing where motion stalled
+
+A material stroke cannot refill halfway unless the medium actually supports its partially advanced pose. The exact indefinite line condition is that every consecutive span between genuine stable points can be paid by one charge. The minimum number of stops is obtained by reaching the farthest currently affordable true stable point: moving farther makes the remaining forward work no greater, so exchanging the first stop cannot harm any continuation. Independent dynamic programming and bounded actual recharge give the same unbounded scope.
+
+Across 1,080 fixtures, seeing every microposition without support matches no retention exactly (27 completions). One real center hold gives 205; two genuine positions 283; all stable micropositions 339. Under possible loss of one true support, results fall materially. Work vector and unit reserve are identical. Indivisibility belongs to physical stable geometry, not an arbitrary time or numerical subdivision, and remaining time still matters.
