@@ -1002,6 +1002,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 996 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-topology-prework | [Frozen assay and full archive](experiments/996-native-split-use-scarcity-binding-relief-live-operator-passing-paid-topology-prework/) | One actual graph-wide formative contact covers unknown layout changes without prediction; bounded swaps do not. | 996 |
 | 997 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-common-formation-port | [Frozen assay and full archive](experiments/997-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-common-formation-port/) | The single useful preparation tick sometimes needs a real swap-or-invert library, not inversion alone. | 997 |
 | 998 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-common-edit-work | [Frozen assay and full archive](experiments/998-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-common-edit-work/) | An actual equality-conditioned contact replaces choosing operation type; choosing a reachable contact remains necessary. | 998 |
+| 999 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-edit-contact-cover | [Frozen assay and full archive](experiments/999-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-edit-contact-cover/) | A physical contact cover certifies exact recurrence and exposes the remaining reach cost. | 999 |
 
 ## Consolidation rule
 

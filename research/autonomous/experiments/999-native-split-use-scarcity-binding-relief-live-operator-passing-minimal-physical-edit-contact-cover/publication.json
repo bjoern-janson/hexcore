@@ -1,0 +1,11 @@
+{
+  "ident": 999,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-edit-contact-cover",
+  "verdict": "A physical contact cover certifies exact recurrence and exposes the remaining reach cost.",
+  "bundle_sha256": "4f32f5cfccfb2cf59b9e9209777a852c85f6cea1177af7f06e2f687b7c8add48",
+  "bytes": 15289,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
