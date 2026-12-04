@@ -441,3 +441,5 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1401, can service form a reusable transition before anyone supplies an operator table?
 
 [Consolidation 140](consolidations/140.md) separates genuinely acquired evidence from disturbance, external custody and physically allowed coexistence. [1401 prospective preflight](frontier/1401-protocol.md) requires attainable held-out transfer before implementing a new acquisition rule. The unresolved goal is still acquiring a reusable operation, not merely running a given one or improving a cache.
+
+**1401 audit.** An entirely unseen command word can be composed of already traversed elementary transitions. The registered reset/toggle family passes on complete words but reaches only 92.3% guaranteed recovery on truly untraversed transitions. [Exact independent audit](audits/1401-word-vs-edge.md). Do not build a learner for the stronger claim on that benchmark. A new task family or an honestly richer admissible interaction must be frozen before proceeding.
