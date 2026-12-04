@@ -1,0 +1,11 @@
+{
+  "ident": 1015,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges",
+  "verdict": "The broader live physical scope does not realize the abstract nonpairwise obstruction in this assay.",
+  "bundle_sha256": "99e77089bf968f18bd321973018e950bb1bee9064c7f6fac5a49b0667900d0cd",
+  "bytes": 101866,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

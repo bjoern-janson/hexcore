@@ -1018,6 +1018,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1012 · native-split-use-scarcity-binding-relief-live-operator-passing-zero-error-option-record | [Frozen assay and full archive](experiments/1012-native-split-use-scarcity-binding-relief-live-operator-passing-zero-error-option-record/) | The needed retained alphabet can grow when later physical motion creates overlapping side-information fibers. | 1012 |
 | 1013 · native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design | [Frozen assay and full archive](experiments/1013-native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design/) | Paid greater physical preparation can reduce the necessary history alphabet, but not uniformly. | 1013 |
 | 1014 · native-split-use-scarcity-binding-relief-live-operator-passing-hypergraph-common-action-bound | [Frozen assay and full archive](experiments/1014-native-split-use-scarcity-binding-relief-live-operator-passing-hypergraph-common-action-bound/) | Tolerant corrective relations can have higher-order conflicts despite pairwise genuine compatibility. | 1014 |
+| 1015 · native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges | [Frozen assay and full archive](experiments/1015-native-split-use-scarcity-binding-relief-live-operator-passing-reachable-tolerance-hyperedges/) | The broader live physical scope does not realize the abstract nonpairwise obstruction in this assay. | 1015 |
 
 ## Consolidation rule
 
