@@ -1027,6 +1027,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1021 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-written-receipt | [Frozen assay and full archive](experiments/1021-native-split-use-scarcity-binding-relief-live-operator-passing-contact-written-receipt/) | An honest contact-written bit gives a small real gain but cannot generally replace a spatially independent antecedent fact. | 1021 |
 | 1022 · native-split-use-scarcity-binding-relief-live-operator-passing-exact-contact-receipt-ceiling | [Frozen assay and full archive](experiments/1022-native-split-use-scarcity-binding-relief-live-operator-passing-exact-contact-receipt-ceiling/) | All local binary codes and the complete two-bit endpoint transcript hit the same access limit. | 1022 |
 | 1023 · native-split-use-scarcity-binding-relief-live-operator-passing-previous-real-return-receipt | [Frozen assay and full archive](experiments/1023-native-split-use-scarcity-binding-relief-live-operator-passing-previous-real-return-receipt/) | A genuine previous return can be fully aliased and does not replace a currently relevant remote fact. | 1023 |
+| 1024 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-motion-cut | [Frozen assay and full archive](experiments/1024-native-split-use-scarcity-binding-relief-live-operator-passing-physical-motion-cut/) | A truly scoped motion collar trades geometric restrictions for retention, with measured clock and fixed-placement deficits. | 1024 |
 
 ## Consolidation rule
 
