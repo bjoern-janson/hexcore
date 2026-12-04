@@ -1,0 +1,11 @@
+{
+  "ident": 696,
+  "slug": "native-bank-teachable-custody",
+  "verdict": "Real future work distinguishes the held stocks behind all scalar upward jumps at unit width, yielding a parametric cut.",
+  "bundle_sha256": "1ccd781297d77221edc09bcb2debdd60cf195734316403e1eba13b44fd41d4aa",
+  "bytes": 8637,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

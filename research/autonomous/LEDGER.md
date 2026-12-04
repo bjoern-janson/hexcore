@@ -699,6 +699,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 693 · native-bank-retention-characterization | [Frozen assay and full archive](experiments/693-native-bank-retention-characterization/) | Monotone scalar banks need at most unit adjacent gain, or two equal-prefix worlds defeat all causal control. | 693 |
 | 694 · native-bank-asymmetric-width | [Frozen assay and full archive](experiments/694-native-bank-asymmetric-width/) | Quiet recovery does not capture stock that can reactivate during a real future interaction. | 694 |
 | 695 · native-bank-effective-potential | [Frozen assay and full archive](experiments/695-native-bank-effective-potential/) | All eight narrow-stroke non-Lipschitz survivors fail by horizon six. | 695 |
+| 696 · native-bank-teachable-custody | [Frozen assay and full archive](experiments/696-native-bank-teachable-custody/) | Paid live work creates a parametric equal-prefix retention conflict at unit width. | 696 |
 
 ## Consolidation rule
 
