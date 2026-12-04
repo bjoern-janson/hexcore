@@ -1,0 +1,11 @@
+{
+  "ident": 766,
+  "slug": "native-split-use-consumptive-boundary-marker",
+  "verdict": "A reliably present event can matter more than its exact terminal semantics.",
+  "bundle_sha256": "b7fa36bc4be19147c318a14189a08e8a68237651734e9db391f1a4b08b53b03d",
+  "bytes": 10068,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
