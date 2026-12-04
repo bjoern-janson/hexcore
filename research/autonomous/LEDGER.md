@@ -860,6 +860,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 854 · native-split-use-scarcity-binding-relief-live-orbit-carried-entry | [Frozen assay and full archive](experiments/854-native-split-use-scarcity-binding-relief-live-orbit-carried-entry/) | A genuine incoming move can identify the needed continuation without a separate occurrence bit. | 854 |
 | 855 · native-split-use-scarcity-binding-relief-live-orbit-carried-splice | [Frozen assay and full archive](experiments/855-native-split-use-scarcity-binding-relief-live-orbit-carried-splice/) | Directed splicing preserves incoming identity but pays for wider branch keys. | 855 |
 | 856 · native-split-use-scarcity-binding-relief-live-orbit-port-colors | [Frozen assay and full archive](experiments/856-native-split-use-scarcity-binding-relief-live-orbit-port-colors/) | A fixed binary wire tag cannot supply every incoming distinction. | 856 |
+| 857 · native-split-use-scarcity-binding-relief-live-orbit-color-orientation | [Frozen assay and full archive](experiments/857-native-split-use-scarcity-binding-relief-live-orbit-color-orientation/) | Reorienting real edges reduces tag count but cannot make it binary. | 857 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 857,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-color-orientation",
+  "verdict": "Reorienting real edges reduces tag count, but cannot make it binary.",
+  "bundle_sha256": "97c7bdd02a83ac0a588f6b7ed3fc3f9c3f9df6efddbc3fbd601463a17a5c13a5",
+  "bytes": 17526,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
