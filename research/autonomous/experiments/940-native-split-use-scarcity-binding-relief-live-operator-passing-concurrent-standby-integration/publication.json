@@ -1,0 +1,11 @@
+{
+  "ident": 940,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-concurrent-standby-integration",
+  "verdict": "An independent standby contact almost never helps when the constraining deficit is actual material reach.",
+  "bundle_sha256": "42d7196cf31b57278ffc4c822ee67d59cc6a808db90c12d1e996af3bbfbc5c98",
+  "bytes": 29642,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

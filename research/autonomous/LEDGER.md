@@ -943,6 +943,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 937 · native-split-use-scarcity-binding-relief-live-operator-passing-live-interrupt-release | [Frozen assay and full archive](experiments/937-native-split-use-scarcity-binding-relief-live-operator-passing-live-interrupt-release/) | Genuine live interruptions can defeat temporary-release service that is otherwise physically reachable. | 937 |
 | 938 · native-split-use-scarcity-binding-relief-live-operator-passing-availability-deficit-frontier | [Frozen assay and full archive](experiments/938-native-split-use-scarcity-binding-relief-live-operator-passing-availability-deficit-frontier/) | Temporary release can reclaim correction without restoring any additional zero-deficit standby cases. | 938 |
 | 939 · native-split-use-scarcity-binding-relief-live-operator-passing-interrupt-scope-frontier | [Frozen assay and full archive](experiments/939-native-split-use-scarcity-binding-relief-live-operator-passing-interrupt-scope-frontier/) | Individually backed standby outlets need not compose into one genuinely backed scope. | 939 |
+| 940 · native-split-use-scarcity-binding-relief-live-operator-passing-concurrent-standby-integration | [Frozen assay and full archive](experiments/940-native-split-use-scarcity-binding-relief-live-operator-passing-concurrent-standby-integration/) | An independent standby contact almost never helps when the constraining deficit is actual material reach. | 940 |
 
 ## Consolidation rule
 
