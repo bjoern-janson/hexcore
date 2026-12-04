@@ -1333,6 +1333,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1327 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-endogenous-mount-commitment | [Frozen assay and full archive](experiments/1327-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-endogenous-mount-commitment/) | Test obligations induced by making a real support available. | 1327 |
 | 1328 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nonrenewable-material-tenancy | [Frozen assay and full archive](experiments/1328-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nonrenewable-material-tenancy/) | Scope renewal of real tenure rather than timing out a live load. | 1328 |
 | 1329 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-presence-held-tenant-gate | [Frozen assay and full archive](experiments/1329-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-presence-held-tenant-gate/) | Test actual co-located entry block against paid persistent closure. | 1329 |
+| 1330 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-fork-custody-integration | [Frozen assay and full archive](experiments/1330-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-fork-custody-integration/) | Compose shared material custody, bodily gate and genuine coupled departure. | 1330 |
 
 ## Consolidation rule
 

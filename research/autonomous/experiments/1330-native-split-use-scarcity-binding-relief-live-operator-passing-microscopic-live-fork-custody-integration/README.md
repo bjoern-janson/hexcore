@@ -1,0 +1,5 @@
+# Study 1330: a real shared binder earns work, then actually leaves with the same carrier
+
+A physically staged fork binder can serve genuine older loads. The same main carrier earns a common first endpoint, reaches actual custody, lets real old work finish, blocks new entry by bodily presence and then uses the actual paid departing motion to carry the genuinely freed binder. The literal occupied witness replays both later possibilities from one actual first state. It did not receive a free restock or forecast a role.
+
+Across 504 paired slices, coupled gives 189 common continuations versus 159 presence alone, 152 real paid persistent closure, 139 exposed bound, and 140 loose. Under true renewed short occupancy, 63 vs 51 for paid closure; optimizing the latter can still yield somewhat more completed other work across the cases it can serve. Cutting actual A return defeats all. The mechanism removes independent closure/archive work under supplied co-location and true release, not geometry, travel, shared duty or real energy. 
