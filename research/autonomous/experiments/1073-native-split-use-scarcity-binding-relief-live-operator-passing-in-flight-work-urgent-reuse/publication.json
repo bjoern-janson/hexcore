@@ -1,0 +1,11 @@
+{
+  "ident": 1073,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-in-flight-work-urgent-reuse",
+  "verdict": "A physically redirectable returned packet raises coverage while time and consumed work remain irreducible.",
+  "bundle_sha256": "de653a8969308f852d09f6861a8d5185f81a935d8702023617c1ea5300ae48d8",
+  "bytes": 21292,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
