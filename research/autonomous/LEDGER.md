@@ -1106,6 +1106,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1100 · native-split-use-scarcity-binding-relief-live-operator-passing-single-support-return-payload-integration | [Frozen assay and full archive](experiments/1100-native-split-use-scarcity-binding-relief-live-operator-passing-single-support-return-payload-integration/) | Real writable custody and appropriate storage let one support physically carry work out and its genuine descendant back. | 1100 |
 | 1101 · native-split-use-scarcity-binding-relief-live-operator-passing-bilateral-socket-without-orientation | [Frozen assay and full archive](experiments/1101-native-split-use-scarcity-binding-relief-live-operator-passing-bilateral-socket-without-orientation/) | Bilateral access removes orientation only under matched authority. | 1101 |
 | 1102 · native-split-use-scarcity-binding-relief-live-operator-passing-portable-socket-custody | [Frozen assay and full archive](experiments/1102-native-split-use-scarcity-binding-relief-live-operator-passing-portable-socket-custody/) | A unique key preserves scope but must be physically handed off. | 1102 |
+| 1103 · native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key | [Frozen assay and full archive](experiments/1103-native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key/) | A service output can carry a unique key only at genuine contact. | 1103 |
 
 ## Consolidation rule
 

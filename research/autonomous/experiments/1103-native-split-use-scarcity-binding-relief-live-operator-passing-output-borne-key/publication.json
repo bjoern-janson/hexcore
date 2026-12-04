@@ -1,0 +1,11 @@
+{
+  "ident": 1103,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key",
+  "verdict": "A service output can carry a unique key only at genuine contact.",
+  "bundle_sha256": "5c344c5fff2611b61a3a81144e9a92abca71bfe2861db1f4b95f7f07786202a3",
+  "bytes": 14995,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
