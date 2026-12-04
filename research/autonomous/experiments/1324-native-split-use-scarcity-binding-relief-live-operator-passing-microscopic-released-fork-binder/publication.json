@@ -1,0 +1,11 @@
+{
+  "ident": 1324,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-released-fork-binder",
+  "verdict": "A coupled actual departure can take the same real binder that previously refilled it.",
+  "bundle_sha256": "d8b8e681a156e54b617fe32fb8c5f824b7c1f3798b95aaf806a823f89967a261",
+  "bytes": 11538,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

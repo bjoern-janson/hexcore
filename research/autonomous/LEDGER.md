@@ -1327,6 +1327,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1321 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-support-branch-transfer | [Frozen assay and full archive](experiments/1321-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-support-branch-transfer/) | Test actual transfer of earned support to truly unvisited branches. | 1321 |
 | 1322 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-recoverable-branch-support-migration | [Frozen assay and full archive](experiments/1322-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-recoverable-branch-support-migration/) | Pay real extraction and transport for obsolete branch material. | 1322 |
 | 1323 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-fork-material-escrow | [Frozen assay and full archive](experiments/1323-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-fork-material-escrow/) | Compare genuinely staged neutral and bound fork options. | 1323 |
+| 1324 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-released-fork-binder | [Frozen assay and full archive](experiments/1324-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-released-fork-binder/) | Reuse the binder after true refill and real release in the same act. | 1324 |
 
 ## Consolidation rule
 
