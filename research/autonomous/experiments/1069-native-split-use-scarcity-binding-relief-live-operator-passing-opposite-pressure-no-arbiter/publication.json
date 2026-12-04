@@ -1,0 +1,11 @@
+{
+  "ident": 1069,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-opposite-pressure-no-arbiter",
+  "verdict": "True extreme pressure paths compose without arbitration when distinct reachable vacant destinations physically exist.",
+  "bundle_sha256": "d9b74886489ec813fec1154061281a18972dcc0153f567d3f15379b7dc82ec12",
+  "bytes": 320970,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
