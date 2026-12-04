@@ -1,0 +1,11 @@
+{
+  "ident": 871,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-atom-flow",
+  "verdict": "A whole interchangeable class can execute without a named source pairing.",
+  "bundle_sha256": "c0ea382664bcef04572e4298e4f4eb80b845b6fe6f06f0bb296b75d4d56b77e1",
+  "bytes": 21376,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

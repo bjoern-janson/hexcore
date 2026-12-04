@@ -1,0 +1,5 @@
+# 871: A whole interchangeable class can execute without a named source pairing
+
+Exact same-class transfer can be constructively reachable even if no one-shot source-to-destination perfect matching exists. On balanced reversible bipartite components, ordinary adjacent swaps generate all permutations of the actual occupancy, so the component stock count is the right feasibility invariant. Nine of 256 feasible three-plus-three geometries defeat one-shot matching but allow real reversible flow; sampled size four yields 19 more. Simple greedy first capture loses even when matching exists. A true temporary reverse move is useful, not a fictional copy. Construction still pays actual movement and deadlines; split-class inputs remain information-ambiguous and cannot be fixed by a flow law. The first small aggregate duplicate is preserved and corrected in the amendment.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
