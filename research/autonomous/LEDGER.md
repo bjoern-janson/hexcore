@@ -1460,6 +1460,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1454 · native-split-use-scarcity-binding-relief-live-operator-passing-bearing-offset-contingent-scope | [Frozen assay and full archive](experiments/1454-native-split-use-scarcity-binding-relief-live-operator-passing-bearing-offset-contingent-scope/) | A well-centered bearing can erase turning work; genuine contingent position needs time. | 1454 |
 | 1455 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-approach-preposition | [Frozen assay and full archive](experiments/1455-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-approach-preposition/) | A genuine keyed approach can make the causal preparatory movement before full load. | 1455 |
 | 1456 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-independent-bearing-basis | [Frozen assay and full archive](experiments/1456-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-independent-bearing-basis/) | True directional compliance forms scoped bearings but does not guarantee useful force repertoire. | 1456 |
+| 1457 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-residual-force-primitive | [Frozen assay and full archive](experiments/1457-native-split-use-scarcity-binding-relief-live-operator-passing-formed-residual-force-primitive/) | Actual residual motion can reorient real retained stock into an untraversed force primitive. | 1457 |
 
 ## Consolidation rule
 
