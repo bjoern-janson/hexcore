@@ -743,6 +743,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 737 · native-split-use-setup-fork | [Frozen assay and full archive](experiments/737-native-split-use-setup-fork/) | A true physical setup tick can create an exact shared-prefix conflict. | 737 |
 | 738 · native-split-use-reset-frontier | [Frozen assay and full archive](experiments/738-native-split-use-reset-frontier/) | Physical reset expands the attainable frontier and exposes new first-action conflicts. | 738 |
 | 739 · native-split-use-neutral-prefix | [Frozen assay and full archive](experiments/739-native-split-use-neutral-prefix/) | A real useful neutral prefix repairs the scoped scheduling family. | 739 |
+| 740 · native-split-use-shared-neutral-integration | [Frozen assay and full archive](experiments/740-native-split-use-shared-neutral-integration/) | A productive neutral prefix fails when its partially worked piece occupies the only useful berth. | 740 |
 
 ## Consolidation rule
 

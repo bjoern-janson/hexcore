@@ -1,0 +1,11 @@
+{
+  "ident": 740,
+  "slug": "native-split-use-shared-neutral-integration",
+  "verdict": "Neutral setup and retained work compose only when the physical berth is also compatible.",
+  "bundle_sha256": "f56e02fac97ef1c7bf0b32116bff02afe1d23241c2827190a5964ba69aac3b14",
+  "bytes": 7760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
