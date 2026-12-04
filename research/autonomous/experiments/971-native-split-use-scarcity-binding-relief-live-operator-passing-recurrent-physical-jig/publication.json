@@ -1,0 +1,11 @@
+{
+  "ident": 971,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-physical-jig",
+  "verdict": "A physically successful frame can leave a state outside the exact indefinite recurrence kernel.",
+  "bundle_sha256": "ecb95ac12a7d250d4959333c8b0061681612edf9bb4f3719cbcd95d171c13b76",
+  "bytes": 20704,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

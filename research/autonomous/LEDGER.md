@@ -974,6 +974,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 968 · native-split-use-scarcity-binding-relief-live-operator-passing-hidden-role-affordance | [Frozen assay and full archive](experiments/968-native-split-use-scarcity-binding-relief-live-operator-passing-hidden-role-affordance/) | Success with each future role announced does not compose into one genuinely target-hidden preparation policy. | 968 |
 | 969 · native-split-use-scarcity-binding-relief-live-operator-passing-open-prefix-revelation | [Frozen assay and full archive](experiments/969-native-split-use-scarcity-binding-relief-live-operator-passing-open-prefix-revelation/) | An open physical prefix retains options only when actual revelation leaves time to finish. | 969 |
 | 970 · native-split-use-scarcity-binding-relief-live-operator-passing-open-work-scope-integration | [Frozen assay and full archive](experiments/970-native-split-use-scarcity-binding-relief-live-operator-passing-open-work-scope-integration/) | Open work and real replacement broaden aggregate service without creating a genuinely new joint case in the tested stage. | 970 |
+| 971 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-physical-jig | [Frozen assay and full archive](experiments/971-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-physical-jig/) | A physically successful frame can leave a state outside the exact indefinite recurrence kernel. | 971 |
 
 ## Consolidation rule
 
