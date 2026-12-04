@@ -1,0 +1,11 @@
+{
+  "ident": 1268,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mode-preparation-without-future-role",
+  "verdict": "Common mode readiness is distinct from knowing the actual role.",
+  "bundle_sha256": "8897e65c42c21b0f0b73871f84cde32204ba336a1002c7557e544fcf9810ef10",
+  "bytes": 282733,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
