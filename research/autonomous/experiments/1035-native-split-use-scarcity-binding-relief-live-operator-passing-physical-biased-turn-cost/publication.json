@@ -1,0 +1,11 @@
+{
+  "ident": 1035,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-biased-turn-cost",
+  "verdict": "The exact worst biased private timing law is attained by a stationary far-end role; a fair coin is not required.",
+  "bundle_sha256": "e56903b35738fe176e13a544a3f22af434492a1d1d25b7cfda2f12d54915fafe",
+  "bytes": 22713,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
