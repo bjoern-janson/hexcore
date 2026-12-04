@@ -1,0 +1,11 @@
+{
+  "ident": 1411,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-product-gain-preflight",
+  "verdict": "Preflight untraversed product gains and a physically legal common calibration.",
+  "bundle_sha256": "08b03825ef691b2491fec07f1a79096ab2acaf9fb9b2d0889e8dd6a6998c48f8",
+  "bytes": 42609,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
