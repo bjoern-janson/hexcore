@@ -1,0 +1,11 @@
+{
+  "ident": 653,
+  "slug": "constructive-action-hypergraph",
+  "verdict": "Action sufficiency is a shared attainable-plan cover, not generally a pairwise confusability graph; incomplete sender scope can defeat every alphabet.",
+  "bundle_sha256": "6b8739036a2ca2a2dff345786ca303ddecb66d974e67946a4e76ab3f0d3d912a",
+  "bytes": 38532,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

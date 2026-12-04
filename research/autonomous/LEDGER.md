@@ -656,6 +656,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 650 · integrated-coupled-orientation-paths | [Frozen assay and full archive](experiments/650-integrated-coupled-orientation-paths/) | Real paired path choices can cancel local geometric mode changes and preserve table-free physical repair, unlike independent unobserved reroutes. | 650 |
 | 651 · self-routing-shaped-receipt | [Frozen assay and full archive](experiments/651-self-routing-shaped-receipt/) | Actual arriving shape can select correct local continuation only when distinct physical histories share a genuine available action. | 651 |
 | 652 · minimum-co-carried-route-mark | [Frozen assay and full archive](experiments/652-minimum-co-carried-route-mark/) | Actual conditional marks can omit most branch history while true intact marked versus bare state remains necessary. | 652 |
+| 653 · constructive-action-hypergraph | [Frozen assay and full archive](experiments/653-constructive-action-hypergraph/) | Pairwise overlap can fail to certify one shared affordable action: a real feasible-plan cover is the exact constructive bound. | 653 |
 
 ## Consolidation rule
 
