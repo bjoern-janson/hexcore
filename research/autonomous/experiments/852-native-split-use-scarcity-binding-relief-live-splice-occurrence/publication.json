@@ -1,0 +1,11 @@
+{
+  "ident": 852,
+  "slug": "native-split-use-scarcity-binding-relief-live-splice-occurrence",
+  "verdict": "Blind resumption can strand a real splice even when stock is restored.",
+  "bundle_sha256": "fe1f8fc5b33c613ef27cb83c8bb0c41dd03efa01e948b25642e364751cb523e4",
+  "bytes": 35772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
