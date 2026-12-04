@@ -1,0 +1,11 @@
+{
+  "ident": 1364,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-algebraic-pressure-wall-versus-retained-strain",
+  "verdict": "Compare actual current-pressure opening with retained strain.",
+  "bundle_sha256": "6edc6f2ddae15e0c9e9774df0157712d9592baf6697b4cf49046ab1a6b2aed39",
+  "bytes": 558134,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
