@@ -1,0 +1,3 @@
+# 863: Do genuine returns have to preserve every sample's identity to reveal an unknown operator?
+
+An actual permutation can be inferred from authentic accepted before/after evidence without forecasting the next job, but a typical update assumes all replies keep their individual pairing. Try eliminating per-sample identities. Use genuinely complete physical batches of source and accepted-target stocks, with no correspondence other than unchanged operator and actual batch scope. Test whether an asymmetric batch can still certify a useful operation, when truthful unpaired returns alias, and when a real missing or late item makes a wrong operator look consistent.

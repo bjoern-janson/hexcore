@@ -866,6 +866,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 860 · native-split-use-scarcity-binding-relief-live-splice-carried-integration | [Frozen assay and full archive](experiments/860-native-split-use-scarcity-binding-relief-live-splice-carried-integration/) | The old actual contact, not the latest arrival, can replace the phase bit. | 860 |
 | 861 · native-split-use-scarcity-binding-relief-live-operator-evidence | [Frozen assay and full archive](experiments/861-native-split-use-scarcity-binding-relief-live-operator-evidence/) | Actual fit reveals a reusable operator only up to the distinctions it exercised. | 861 |
 | 862 · native-split-use-scarcity-binding-relief-live-operator-options | [Frozen assay and full archive](experiments/862-native-split-use-scarcity-binding-relief-live-operator-options/) | An entire allowed job family can be protected without predicting the next request. | 862 |
+| 863 · native-split-use-scarcity-binding-relief-live-operator-anonymous-fit | [Frozen assay and full archive](experiments/863-native-split-use-scarcity-binding-relief-live-operator-anonymous-fit/) | Complete anonymous work batches can identify a stable operator. | 863 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 863,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-anonymous-fit",
+  "verdict": "Complete anonymous work batches can identify a stable operator.",
+  "bundle_sha256": "ff6be6f28bbe2d335d1ae40208e9de4f108492a5713a9dccae6b468d5ab68acb",
+  "bytes": 30670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
