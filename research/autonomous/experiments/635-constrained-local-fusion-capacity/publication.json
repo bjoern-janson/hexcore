@@ -1,0 +1,11 @@
+{
+  "ident": 635,
+  "slug": "constrained-local-fusion-capacity",
+  "verdict": "Actual constrained inlet geometry determines productive fusion; equal counts and degree summaries can hide different feasible one-tick reductions.",
+  "bundle_sha256": "778f09fa3eff5b3d8c0098bafac9f56bf38ee28ecbdb058a4a7b6e6a8648b9de",
+  "bytes": 12052,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

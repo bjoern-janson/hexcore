@@ -1,0 +1,3 @@
+# 635. Does local piece count survive a real restricted inlet?
+
+634's exact count recurrence assumes every authentic proof piece can physically reach every local output slot. Replace that with actual per-piece access geometry. How much assembly remains possible in one required tick? Compare total/count recurrence, fixed local largest compatible batch first, maximum raw admitted flow, and exact productive reduction (pieces admitted minus occupied output slots). Test whether identical reach totals and degrees force the same reduction. No step may duplicate or separate one actual existing receipt.

@@ -638,6 +638,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 632 · arity-limited-receipt-fusion | [Frozen assay and full archive](experiments/632-arity-limited-receipt-fusion/) | Associative proof composition does not remove physical same-tick junction arity; true larger input capacity fixes the measured deadline cut. | 632 |
 | 633 · fusion-time-width-tradeoff | [Frozen assay and full archive](experiments/633-fusion-time-width-tradeoff/) | Real parallel storage and staged work reduce low-arity latency but cannot create true same-tick multi-input hardware. | 633 |
 | 634 · unidentified-proofs-greedy-fusion | [Frozen assay and full archive](experiments/634-unidentified-proofs-greedy-fusion/) | A local authentic count exactly characterizes fastest assembly under true exchangeability; constrained access restores missing information and time costs. | 634 |
+| 635 · constrained-local-fusion-capacity | [Frozen assay and full archive](experiments/635-constrained-local-fusion-capacity/) | Actual inlet compatibility rather than piece or port counts bounds productive same-tick fusion. | 635 |
 
 ## Consolidation rule
 
