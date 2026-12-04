@@ -1,0 +1,11 @@
+{
+  "ident": 1065,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exchange-carried-payload",
+  "verdict": "Actual adjacent single-lane exchange replaces some separate travel capacity, at explicit two-piece work and scope costs.",
+  "bundle_sha256": "0f3679482e666f3ba3362646cee5cd47770caf339e33e283386712164821fdd7",
+  "bytes": 85817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
