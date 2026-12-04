@@ -1,0 +1,11 @@
+{
+  "ident": 659,
+  "slug": "joint-budget-policy-frontier",
+  "verdict": "Joint physical budget frontiers can contain feasible unsupported policies missed by all scalar weightings or false separate minima.",
+  "bundle_sha256": "fad0989d58304d4bba103701360ab1b80a5e80b2ff96e9cb8a19e22aa488c76c",
+  "bytes": 16293,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -662,6 +662,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 656 · proof-consumes-correction-stock | [Frozen assay and full archive](experiments/656-proof-consumes-correction-stock/) | Actual truth can consume scarce actuator stock while still meeting timing; conditional physical return restores only its genuine branch. | 656 |
 | 657 · proof-becomes-service | [Frozen assay and full archive](experiments/657-proof-becomes-service/) | Real shared same-event service saves actual time; stationary prepayment does not help the measured balanced worst branches. | 657 |
 | 658 · when-bound-prepay-helps | [Frozen assay and full archive](experiments/658-when-bound-prepay-helps/) | Real prepayment changes the worst achievable branch budget iff it reduces all binding expensive continuations and beats actual common alternatives. | 658 |
+| 659 · joint-budget-policy-frontier | [Frozen assay and full archive](experiments/659-joint-budget-policy-frontier/) | Exact constructive feasibility uses joint per-branch budget frontiers, not isolated minima or only supported scalar optima. | 659 |
 
 ## Consolidation rule
 
