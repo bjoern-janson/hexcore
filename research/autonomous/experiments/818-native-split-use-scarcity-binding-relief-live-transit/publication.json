@@ -1,0 +1,11 @@
+{
+  "ident": 818,
+  "slug": "native-split-use-scarcity-binding-relief-live-transit",
+  "verdict": "Positive travel preserves a conserved discrepancy unless real collision flips its sign.",
+  "bundle_sha256": "74e9a8379947b03269138f2d884304a99965c0339551c015a8f2b819359fd755",
+  "bytes": 10071,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

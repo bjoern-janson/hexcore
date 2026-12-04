@@ -1,0 +1,3 @@
+# 818: Can positive transit and lane capacity preserve a one-pulse recovery advantage?
+
+Replace the atomic multi-hop scan of 817 with binary real readiness, in-flight pulse occupancy, and asynchronous one-contact steps on a fixed path of finite lanes. On each encounter a real pulse fills a busy site, continues into a free successor lane if the site is already ready, or genuinely waits behind an occupied successor. Site use consumes readiness. Ask if the paired-service bound survives interleaved positive travel by tracking a single discrepancy as an actual missing or extra unit in site or lane. Compare real occupancy-capacity, simple neutral lanes and opposed physical annihilation; distinguish holding a pulse from dropping it or creating its successor.
