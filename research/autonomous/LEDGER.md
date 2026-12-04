@@ -574,6 +574,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 568 · physical-spent-backoff | [Frozen assay and full archive](experiments/568-physical-spent-backoff/) | A genuinely expended return allowance cuts the exact twelve-rung worst case from 6143 to 90; direction-blind one-shot motion strands the job. | 568 |
 | 569 · physical-return-role-reversal | [Frozen assay and full archive](experiments/569-physical-return-role-reversal/) | Spent gates can strand the only newly advancing path; actual scoped local rewire restores progress without resetting unrelated history, but hidden downstream changes defeat it. | 569 |
 | 570 · physical-bounded-role-renewal | [Frozen assay and full archive](experiments/570-physical-bounded-role-renewal/) | Genuine local reformation bounds additional hops under finite change far below resetting all sites; endless actual changes still permit starvation. | 570 |
+| 571 · conserved-renewal-charge | [Frozen assay and full archive](experiments/571-conserved-renewal-charge/) | Actual consumed rewire units enforce finite growth; pooled versus fixed local placement trades affordable adaptation options against worst progress bound. | 571 |
 
 ## Consolidation rule
 
