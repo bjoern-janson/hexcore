@@ -1,0 +1,11 @@
+{
+  "ident": 1198,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-tariffed-laminar-affordances",
+  "verdict": "Laminar physical access may preserve feasibility without preserving cost.",
+  "bundle_sha256": "8d67dad314b22ceee175846561c2b3b8618d50bf020f1b55095e3cf7113a856a",
+  "bytes": 24135,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
