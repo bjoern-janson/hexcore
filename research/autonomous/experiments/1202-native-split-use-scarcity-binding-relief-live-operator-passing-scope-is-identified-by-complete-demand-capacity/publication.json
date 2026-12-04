@@ -1,0 +1,11 @@
+{
+  "ident": 1202,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scope-is-identified-by-complete-demand-capacity",
+  "verdict": "Complete demand capacity identifies the access multiset up to permutation.",
+  "bundle_sha256": "30c49a0c9b56f58eeb066db2d2789fe287a2050963cc48da6bb239d5a4a2174e",
+  "bytes": 7950,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
