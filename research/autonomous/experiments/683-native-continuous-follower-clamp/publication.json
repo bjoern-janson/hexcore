@@ -1,0 +1,11 @@
+{
+  "ident": 683,
+  "slug": "native-continuous-follower-clamp",
+  "verdict": "True live physical following reaches the exact no-forecast bound, but nonbankable early offers can still be lost.",
+  "bundle_sha256": "fafde4b4dc16aeaa33adb09b7d76d2f726ad43c3df598c3b022f610756a4417b",
+  "bytes": 16219,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

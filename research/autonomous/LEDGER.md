@@ -686,6 +686,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 680 · integrated-continuous-slack-wave | [Frozen assay and full archive](experiments/680-integrated-continuous-slack-wave/) | Actual shared continuous progression composes with binary physical refusal; valid endpoints alone do not authorize independent timing. | 680 |
 | 681 · minimum-true-motion-groups | [Frozen assay and full archive](experiments/681-minimum-true-motion-groups/) | Actual tight dependence cycles set minimum co-motion group size; independent groups reduce synchronization at real stage cost. | 681 |
 | 682 · minimum-safe-motion-headway | [Frozen assay and full archive](experiments/682-minimum-safe-motion-headway/) | Real known stroke-rate dominance permits paid overlap without full serial completion, while elapsed headway and actual rate evidence stay necessary. | 682 |
+| 683 · native-continuous-follower-clamp | [Frozen assay and full archive](experiments/683-native-continuous-follower-clamp/) | Real causal following achieves the exact offered-rate bound without predicting future pace; unbankable early work can still disappear. | 683 |
 
 ## Consolidation rule
 
