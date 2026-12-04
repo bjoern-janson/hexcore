@@ -1,0 +1,11 @@
+{
+  "ident": 678,
+  "slug": "oriented-proof-leak",
+  "verdict": "Actual directional attenuation breaks every zero-cost echo with fewer penalized arcs but slower true settling and unsafe early outcomes.",
+  "bundle_sha256": "5bf4014cf9e5d39a881e01d45d7db826f62ef9b691725a44caf34747bf3518df",
+  "bytes": 66185,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

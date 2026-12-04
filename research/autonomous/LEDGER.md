@@ -681,6 +681,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 675 · native-multigrain-skew-closure | [Frozen assay and full archive](experiments/675-native-multigrain-skew-closure/) | Real local graph bounds compose via min propagation, with actual transmission rounds determining whether greatest simultaneous progress is constructible. | 675 |
 | 676 · stale-zero-slack-confirmation | [Frozen assay and full archive](experiments/676-stale-zero-slack-confirmation/) | Independent honest echo can hold a false zero-slack fixed point after actual permission returns; genuinely common constraints eliminate that loop. | 676 |
 | 677 · weak-proof-leak-quantized-bounds | [Frozen assay and full archive](experiments/677-weak-proof-leak-quantized-bounds/) | A true small per-hop witness loss defeats stale loops without changing settled integer permission, at precision and actuation timing cost. | 677 |
+| 678 · oriented-proof-leak | [Frozen assay and full archive](experiments/678-oriented-proof-leak/) | Genuine oriented proof loss eliminates unsupported cycles with fewer paid arcs but distinct slower propagation and unsafe transient execution. | 678 |
 
 ## Consolidation rule
 
