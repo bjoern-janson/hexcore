@@ -1,0 +1,11 @@
+{
+  "ident": 1400,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-open-correction-live-service-integration",
+  "verdict": "Integrate actual scoped correction transport with live-service extraction.",
+  "bundle_sha256": "2663efcc25ae4efc2c69f6cecc396665e62cb496aed39339008d9813982ae25e",
+  "bytes": 39310,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
