@@ -161,3 +161,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **701–710.** Genuine vacant-neighbor overflow, tree cut cancellation and own-pressure generation let simple physical processes replace scoped numeric steering. Finite shared downstream custody combines with finite source storage but does not support arbitrary thresholds or distinct receivers. [Consolidation 071](consolidations/071.md).
 
 - **711–720.** Modeled physical locality makes real failed work informative, directed reach determines robust first action, and a real coevent can use the same material for observation and subsequent work. Reversal and genuinely new scope remain harder. [Consolidation 072](consolidations/072.md).
+
+- **721–730.** Actual contact can execute local admission, elastic custody can aid timely rollback, and mutable role exchange can substitute for some carrier movement if real guarded completion is available. Authenticated scope and paid resources still matter. [Consolidation 073](consolidations/073.md).

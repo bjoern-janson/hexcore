@@ -204,3 +204,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [071: actual material backpressure](consolidations/071.md) connects physical post-action vacancy and finite self-generated pressure. There is a native finite recurring integration without an instantaneous regulator, but motion timing, routing topology, correct common sink, yield and real two-sided stock are still required.
 
 [072: joint action and productive signals](consolidations/072.md) gives a scalable obstruction where every proper subfamily of future tests passes, an exact cost of material reach, and a true same-packet observation/work handoff. Neither evidence nor locally available state can be conflated with a feasible contingency.
+
+[073: use-induced admission and role return](consolidations/073.md) compares physical readiness with kept work on the same body. Some native contacts replace actuator commands or separate compatibility checks, but they must physically preserve future energy, time, role, and custody for the intended service.

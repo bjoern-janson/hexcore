@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let a genuine contact perform part of its own setup](research/autonomous/consolidations/073.md). Force, retained energy and guarded writable roles can replace selected explicit moves, but nothing observes future availability merely by opening a gate.
+
 - [Bounded result: every smaller test can pass while the full family fails](research/autonomous/consolidations/072.md). Physical reach and actual custody, not a cleverer predictor, can restore a joint affordable response. A truthful cue may still outlive the only piece of material needed to act.
 
 - [Bounded result: undelivered work can change what becomes reachable](research/autonomous/consolidations/071.md). In a finite model actual accumulated source stock and a real occupied sink can reopen and later preserve service without an explicit prediction. A common terminal, thresholds, delay and physical capacity remain assumptions.

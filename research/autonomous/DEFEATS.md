@@ -149,3 +149,5 @@ Verified entries will be appended with their backfilled evidence.
 - **701–710.** Old vacancy announcements, one-way transfer as shared pooling, correct endpoint assignments as timed motion, nearest contact as optimal matching, cancellation as general cycle routing, pressure energy as shortest edge work, and instantly settled common pressure as free storage all fail matched controls. [Consolidation 071](consolidations/071.md).
 
 - **711–720.** Empty local stock as source identity, actual completion as duplicate prevention, redundant same-route tickets as resilience, pairwise tests as joint contingency, raw cue count as any particular sensor and true arrival as constructive service all fail matched controls. [Consolidation 072](consolidations/072.md).
+
+- **721–730.** Truthful timing as actual overlap, gate energy as payload budget, held openings as a predictor, correct trial contact as useful service, separate return reach as joint safety, symmetric mixing as reversible exchange and stale completion as authentic readiness fail physically matched checks. [Consolidation 073](consolidations/073.md).

@@ -868,3 +868,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 071](consolidations/071.md) covers studies 701–710. [Integration 058](integration/finite-pressure-custody/) composes actual inlet pressure, true yield and genuinely finite shared sink custody. Next: [711](frontier/711-protocol.md).
 
 [Consolidation 072](consolidations/072.md) covers studies 711–720. [Integration 059](integration/working-probe-handoff/) composes authentic early observation and real material custody. Resume from [721](frontier/721-protocol.md).
+
+[Consolidation 073](consolidations/073.md) covers studies 721–730. [Integration 060](integration/guarded-writable-return/) composes actual mutable role transfer and true held service protection. Resume from [731](frontier/731-protocol.md).
