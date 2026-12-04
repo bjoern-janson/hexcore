@@ -1,0 +1,11 @@
+{
+  "ident": 1079,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-cue-phase-switch",
+  "verdict": "Actual failed service can change the cue phase, but passive feedback does not isolate cause and paid switching often loses.",
+  "bundle_sha256": "dd6dfb2b216ac76e451e85f86ec08a1b394fd2ed0438b01baf41aed9579d60f0",
+  "bytes": 31329,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
