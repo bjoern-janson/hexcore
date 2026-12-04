@@ -1,0 +1,11 @@
+{
+  "ident": 1109,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-branch-deadline-reclaim",
+  "verdict": "Branch-specific deadlines can strictly defeat an optimized fixed timer.",
+  "bundle_sha256": "020b3995fedbfb19ebc227834f18c81c9e5e768d2082feb4188eeff02e0db753",
+  "bytes": 14799,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
