@@ -1,0 +1,11 @@
+{
+  "ident": 1405,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-chock-transfer",
+  "verdict": "Test reciprocal transfer of the same earned physical blocker.",
+  "bundle_sha256": "93c265953fca88c0421c8636717b58fb523856841e7a0f246e84b0ec6014af1b",
+  "bytes": 393574,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
