@@ -885,6 +885,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 879 · native-split-use-scarcity-binding-relief-live-operator-residue-hop-execution | [Frozen assay and full archive](experiments/879-native-split-use-scarcity-binding-relief-live-operator-residue-hop-execution/) | The vacancy can carry constructive progress through actual atomic handoffs. | 879 |
 | 880 · native-split-use-scarcity-binding-relief-live-operator-residue-integration | [Frozen assay and full archive](experiments/880-native-split-use-scarcity-binding-relief-live-operator-residue-integration/) | Reuse plus real fresh rescue composes; reuse alone strands work. | 880 |
 | 881 · native-split-use-scarcity-binding-relief-live-operator-shared-colors | [Frozen assay and full archive](experiments/881-native-split-use-scarcity-binding-relief-live-operator-shared-colors/) | Two independently executable class repairs may not compose in the actual medium. | 881 |
+| 882 · native-split-use-scarcity-binding-relief-live-operator-shared-color-exchange-bays | [Frozen assay and full archive](experiments/882-native-split-use-scarcity-binding-relief-live-operator-shared-color-exchange-bays/) | Sparse true exchange bays restore reach at a large, measured travel cost. | 882 |
 
 ## Consolidation rule
 

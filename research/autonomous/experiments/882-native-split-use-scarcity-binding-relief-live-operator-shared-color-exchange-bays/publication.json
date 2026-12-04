@@ -1,0 +1,11 @@
+{
+  "ident": 882,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-shared-color-exchange-bays",
+  "verdict": "Sparse true exchange bays restore reach at a large, measured travel cost.",
+  "bundle_sha256": "9fc3173749f681ccfb06171779c8d568a63ecc7a8feb26b28c07471f5b2c05ba",
+  "bytes": 16672,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
