@@ -1,0 +1,11 @@
+{
+  "ident": 800,
+  "slug": "native-split-use-scarcity-binding-relief-growth-integration",
+  "verdict": "Held-out geometry defeats keeping reflection as a default extra mechanism.",
+  "bundle_sha256": "242592d2ccfce91921d024ff738b7fe5817bc8de855bfaaf2a76ca7b7ded7bd6",
+  "bytes": 11985,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
