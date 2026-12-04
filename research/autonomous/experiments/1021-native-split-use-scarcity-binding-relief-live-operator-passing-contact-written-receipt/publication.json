@@ -1,0 +1,11 @@
+{
+  "ident": 1021,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-written-receipt",
+  "verdict": "An honest contact-written bit gives a small real gain but cannot generally replace a spatially independent antecedent fact.",
+  "bundle_sha256": "b5b750dc5c97eff335d6f33fdf4f3355f54bc45b47ebade4535500c90f312634",
+  "bytes": 220666,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
