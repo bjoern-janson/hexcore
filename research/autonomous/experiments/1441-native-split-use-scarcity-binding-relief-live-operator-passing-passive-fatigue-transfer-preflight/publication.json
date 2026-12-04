@@ -1,0 +1,11 @@
+{
+  "ident": 1441,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-fatigue-transfer-preflight",
+  "verdict": "Untargeted mechanical fatigue is defeated by uniform weakening and loses old response.",
+  "bundle_sha256": "3ed05a762b30ae6c0c0fac9b742fc20691cf55beae39c2f02812e39548c47e38",
+  "bytes": 64337,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
