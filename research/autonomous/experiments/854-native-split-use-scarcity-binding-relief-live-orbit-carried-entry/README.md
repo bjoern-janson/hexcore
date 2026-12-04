@@ -1,0 +1,5 @@
+# 854: A genuine incoming move can identify the needed continuation without a separate occurrence bit
+
+All inherited tested tours already had unique real incoming directed edges; reorientation was not required for them. More generally, if every undirected edge multiplicity is at most two, orient a doubled pair opposite ways, and orient the remaining balanced even-degree subgraph along real closed circuits. The connected oriented graph is balanced, admits one Euler circuit, and every directed edge is unique. That lets current stock and genuine incoming port replace a separate occurrence label. More than two copies of any edge defeats this uniqueness. In the 12-by-six orbit, alternate authorized arrivals change 100 stock continuations and 4,520 physically plausible stock/port combinations are unsupported by the certified orbit. A trusted still-live incoming contact is information, not zero retained state.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
