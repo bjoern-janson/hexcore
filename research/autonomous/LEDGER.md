@@ -1329,6 +1329,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1323 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-fork-material-escrow | [Frozen assay and full archive](experiments/1323-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-fork-material-escrow/) | Compare genuinely staged neutral and bound fork options. | 1323 |
 | 1324 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-released-fork-binder | [Frozen assay and full archive](experiments/1324-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-released-fork-binder/) | Reuse the binder after true refill and real release in the same act. | 1324 |
 | 1325 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retained-fork-binder-continuation | [Frozen assay and full archive](experiments/1325-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retained-fork-binder-continuation/) | Measure common continuations from a genuine first-leg end state. | 1325 |
+| 1326 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-mounted-option-dominance | [Frozen assay and full archive](experiments/1326-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-mounted-option-dominance/) | Prove the scoped dominance of truly reversible mounting. | 1326 |
 
 ## Consolidation rule
 

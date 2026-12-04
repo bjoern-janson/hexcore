@@ -1,0 +1,11 @@
+{
+  "ident": 1326,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-mounted-option-dominance",
+  "verdict": "A genuinely reversible mount can weakly dominate loose storage at matched physical cost.",
+  "bundle_sha256": "c7ddda3a645e897ffd1411970adc5d53d197ba42b3197dc6696d44b01b107080",
+  "bytes": 10343,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
