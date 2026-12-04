@@ -1,0 +1,11 @@
+{
+  "ident": 556,
+  "slug": "physical-vacancy-idempotence",
+  "verdict": "Actual send-first vacancy makes refill idempotent under real ingress protection; a contact-relative extra hold or four fixed edges for the ordered scan avoid full stop.",
+  "bundle_sha256": "8170319f1a6bef978811b5d671947d4ed98d5c9c64bb7a46927298802208e835",
+  "bytes": 20349,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

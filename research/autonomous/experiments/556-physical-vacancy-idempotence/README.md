@@ -1,0 +1,2 @@
+# 556. A truly empty source mouth makes refill idempotent
+Send-first can be made interruption-recoverable. The genuine output leaves two real cells empty; that vacancy proves refill is pending and makes a second refill physically ineligible once done. Holding the original two edges plus one at the contacted mate works in every case. A fixed four-edge mask suffices for the proven ordered mate scan.
