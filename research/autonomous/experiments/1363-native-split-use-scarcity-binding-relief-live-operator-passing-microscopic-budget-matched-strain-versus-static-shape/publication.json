@@ -1,0 +1,11 @@
+{
+  "ident": 1363,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-budget-matched-strain-versus-static-shape",
+  "verdict": "Match native strain against trained fixed geometry at equal area.",
+  "bundle_sha256": "b06bff973e5b73c2238d9763584db6a5ff886aa426018455235d1a85c61a7457",
+  "bytes": 574990,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
