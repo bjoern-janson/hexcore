@@ -1,0 +1,11 @@
+{
+  "ident": 814,
+  "slug": "native-split-use-scarcity-binding-relief-recovery-order",
+  "verdict": "One usable pulse can reduce both kinds of service under the same greedy law.",
+  "bundle_sha256": "6950cd8d9a1cd073d9313ff66dfe0d2d82af00a4aadea63886fe8b39ff2ea7ac",
+  "bytes": 9311,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
