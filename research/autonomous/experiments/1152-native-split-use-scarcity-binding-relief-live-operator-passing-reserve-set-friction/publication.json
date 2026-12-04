@@ -1,0 +1,11 @@
+{
+  "ident": 1152,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reserve-set-friction",
+  "verdict": "True remaining work can replace a separate friction history.",
+  "bundle_sha256": "426fc0e5d0e430c458570d4d68a53b2ebe63849f5001f40b83a89c3a4425dc83",
+  "bytes": 319980,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
