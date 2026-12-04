@@ -1,0 +1,11 @@
+{
+  "ident": 1422,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-closed-return-orbit-inversion",
+  "verdict": "Real closed orbits invert an operation without return calibration.",
+  "bundle_sha256": "3b72cb6c596734658fd0f9d7f3638100b0c890301475b92e0251f5ccff8f56d3",
+  "bytes": 287461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
