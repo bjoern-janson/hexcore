@@ -1,0 +1,11 @@
+{
+  "ident": 1394,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-regular-action-transfer-frontier",
+  "verdict": "Bound held-out regular action transfer over an uncalibrated interface.",
+  "bundle_sha256": "9bc0b7d2d992f269892b0de1828bf45269c4e692ddc63238a19fc48d8accc49a",
+  "bytes": 16729,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
