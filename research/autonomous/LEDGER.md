@@ -784,3 +784,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 064](consolidations/064.md) covers studies 631–640. [Integration 051](integration/selective-correction-links/) composes true probe locality, a directed observation link and an actual unique correction. Resume from the [641 prospective protocol](frontier/641-protocol.md).
 
 [Consolidation 065](consolidations/065.md) covers studies 641–650. [Integration 052](integration/coupled-orientation-paths/) composes table-free physical correction and genuine paired route transport. Resume from the [651 prospective protocol](frontier/651-protocol.md).
+
+[Consolidation 066](consolidations/066.md) covers studies 651–660. [Integration 053](integration/contingent-resource-conversion/) composes truthful physical observation with genuine branch-scoped conversion under joint budgets. Resume from the [661 prospective protocol](frontier/661-protocol.md).

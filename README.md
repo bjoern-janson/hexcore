@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: reserve a real affordable contingent action](research/autonomous/consolidations/066.md). A shared plan, not full identification, is the useful distinction. Even fully truthful observation can spend the time or charge needed to act.
+
 - [Bounded result: let geometry carry the correction](research/autonomous/consolidations/065.md). In one finite family, the orientation of two real contacts replaces a sender table and a local physical translation replaces a receiver table. Genuine frame and path scope matter.
 
 - [Bounded result: enough evidence to act, not enough to identify everything](research/autonomous/consolidations/064.md). A small directed receipt can restore a local correction where all independent local observations are insufficient. Physical scope, timing and genuine authority remain required.
