@@ -1,0 +1,11 @@
+{
+  "ident": 1206,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-claim-information-versus-constraint",
+  "verdict": "The useful information in a restrictive claim can be separated from the restriction.",
+  "bundle_sha256": "69ab6fc319adfb054a686644f288cd75393dea90f4c120eb3ac90c7f64128183",
+  "bytes": 7071,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
