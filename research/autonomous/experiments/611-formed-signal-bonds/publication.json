@@ -1,0 +1,11 @@
+{
+  "ident": 611,
+  "slug": "formed-signal-bonds",
+  "verdict": "Actual local agreement forms compatible non-rival signal groups, but held agreement fails after differential change and unrelated common drive aliases true scope.",
+  "bundle_sha256": "ee3825b66b34310dcfdf2268db9d74b4ffd9f48939fd118de75ffaea41b97ac0",
+  "bytes": 41422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
