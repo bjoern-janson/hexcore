@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 150, studies 001–1500 are published. Resume from the [1501 nonlinear-operation preflight](frontier/1501-protocol.md).
-2. The first 1500 studies are consolidated. Consolidate at 1510 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 151, studies 001–1510 are published. Resume from the [1511 unclocked microscopic transfer preflight](frontier/1511-protocol.md).
+2. The first 1510 studies are consolidated. Consolidate at 1520 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -463,3 +463,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1451, make a distinct force path instead of only selecting it
 
 [Consolidation 145](consolidations/145.md) and [Integration 132](integration/duty-formed-guard-integration/) expose the supplied second-axis mechanics. The [1451 preflight](frontier/1451-protocol.md) compares whether the actual return can install a bearing so differently available old/new force genuinely becomes possible without losing recurrence.
+
+## Current: 1511, does physically localized composition transfer to a microscopic substrate?
+
+[Consolidation 151](consolidations/151.md) retires superior macro rendezvous and preserves the exact six-setting nonlinear-work certificate. The [1511 preflight](frontier/1511-protocol.md) exposes the local update, scheduling, and physical role channels rather than tuning the former apparatus.

@@ -1,0 +1,175 @@
+21 pinned Git blob identities match 5ff91c8682f9a5c7e37eeb6c144416771105c6c2; main confirmed unchanged 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+Fresh isolated extraction and independent exact replay of all 10 published studies, not a network clone.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+CLARIFICATION.sha256: OK
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+model.py: OK
+test_model.py: OK
+run.py: OK
+run.sh: OK
+summary.json.xz: OK
+Affine closure inputs, real nonlinear toggle, both actual arrivals, duplicate source, loss and paid hold verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+affine1501.py: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+CLARIFICATION.sha256: OK
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+AMENDMENT.md: OK
+affine1501.py: OK
+model.py: OK
+test_model.py: OK
+run.py: OK
+run.sh: OK
+summary.json.xz: OK
+discarded/used_bit_value_as_tie_break.py: OK
+discarded/initial_run.py: OK
+discarded/initial_summary.json.xz: OK
+Actual returned material, supplied no-output silence, paid negative rails, two true outcomes and genuine drain verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+affine1501.py: OK
+formed1502.py: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+CLARIFICATION.sha256: OK
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+AMENDMENT.md: OK
+affine1501.py: OK
+formed1502.py: OK
+model.py: OK
+test_model.py: OK
+run.py: OK
+run.sh: OK
+summary.json.xz: OK
+discarded/hidden_peer_drain.py: OK
+discarded/initial_summary.json.xz: OK
+Genuine closed empty, old leaked B after early output, real drain and unseen valid late feeder verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+affine1501.py: OK
+formed1502.py: OK
+closed1503.py: OK
+SCORING.md: OK
+AMENDMENT.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+discarded/duplicated_stale_carrier.py: OK
+discarded/initial_run.py: OK
+discarded/initial_summary.json: OK
+Actual formed nonlinear cascade, nondestructive real transfer, no fictional zero, separate hold and missing-stage foils verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+affine1501.py: OK
+formed1502.py: OK
+closed1503.py: OK
+cascade1504.py: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+True body conservation, actual slot, independent stale body, false pulse, and exhaustive word behavior verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+verify_worlds.py: OK
+run.sh: OK
+summary.json.xz: OK
+Exhaustive mixed-law ambiguity, gated connectivity, and fixed-versus-contingent prep witness verified.
+Independent whole-table enumeration confirms singleton certification for both configurations.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+cascade1504.py: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Whole-word action, same-socket control, exposed old load, same-key alias, lost docking and real courier wait verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+AMENDMENT.md: OK
+discarded/initial_summary.json.xz: OK
+discarded/initial_run.py: OK
+discarded/initial_model.py: OK
+Conserved current and old carriers, signed table, actual obstruction, and ordinary match verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+cascade1504.py: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Frozen stage check, exact minimal witness candidates, fixed-D foil, and external nonlinear bypass verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+cascade1504.py: OK
+check1509.py: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+At most one operation per tick, real emergence sites, all signs, reversed phase foil, and stale-source scopes verified.
+1501-native-split-use-scarcity-binding-relief-live-operator-passing-affine-to-physical-nonlinearity-preflight: archive + 3 internal seals and replay passed
+1502-native-split-use-scarcity-binding-relief-live-operator-passing-return-formed-nonlinear-contact: archive + 3 internal seals and replay passed
+1503-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-closed-empty-nonlinearity: archive + 3 internal seals and replay passed
+1504-native-split-use-scarcity-binding-relief-live-operator-passing-formed-nonlinear-cascade: archive + 3 internal seals and replay passed
+1505-native-split-use-scarcity-binding-relief-live-operator-passing-actual-cascade-return-pacing: archive + 3 internal seals and replay passed
+1506-native-split-use-scarcity-binding-relief-live-operator-passing-unary-cross-coupling-closure: archive + 3 internal seals and replay passed
+1507-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-load-selection: archive + 3 internal seals and replay passed
+1508-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-placement: archive + 3 internal seals and replay passed
+1509-native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate: archive + 2 internal seals and replay passed
+1510-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration: archive + 3 internal seals and replay passed
+10 verified studies
+COMPLETE: 1501–1510 all independently replayed.

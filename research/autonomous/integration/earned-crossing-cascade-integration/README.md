@@ -1,0 +1,5 @@
+# Integration 138: one genuine mutable A body, two earned crossing operations
+
+The [frozen integration study 1510](../../experiments/1510-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration/) exercises old-path placement, authentic A carry, constitutive physical phase, real matched contacts, and an observed signed pair in the same medium. There is no intervening reported value that an evaluator may copy for the second operation. All 32 signed inputs and actual source/timing requirements are checked on each completed physical trace. The [small independent necessity test](../../experiments/1509-native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate/) screens for a hidden one-evaluation implementation.
+
+This integration supports coexistence with priced hardware and conventional rules. It does not show novel learned laws or better placement than the ordinary matched apparatus. A cheaper two-site static appointment succeeds more often in aggregate. Report real cut, unkeyed old-carrier and wrong-stage-order failures alongside the successful crossing pairs.

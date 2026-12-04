@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Exact operator audit: six paired readings rule out one nonlinear evaluation](research/autonomous/consolidations/151.md). Physical composition survived; ordinary matching tied, and cheaper static appointments won aggregate coverage.
+
 - [Bounded result: useful reference shape from genuine old duty](research/autonomous/consolidations/145.md). Physical feedback can guide which stock is retained, within a restricted old receiver scope; blind wear loses and whole-system old behavior is not preserved.
 
 - [Bounded result: the minimum changes before an idle brace becomes significant](research/autonomous/consolidations/144.md). Exact in the declared passive dynamic family; scope, sensor precision, physical ingress, and time still decide whether the result can be used.

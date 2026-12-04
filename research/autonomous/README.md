@@ -359,3 +359,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 149](consolidations/149.md) closes the current local-greedy claim, establishes exact scoped history guarantees, and names working decoder state as the next unpriced resource. Resume from the [1491 controller-state preflight](frontier/1491-protocol.md).
 
 [Consolidation 150](consolidations/150.md) studies real working-state transport and the scope of reversible physical recovery. Resume from the [1501 whole-input nonlinear-operation audit](frontier/1501-protocol.md).
+
+[Consolidation 151](consolidations/151.md) isolates an exact six-setting nonlinear-work certificate and tests composition at unappointed crossings. Continue at the [1511 unclocked microscopic transfer preflight](frontier/1511-protocol.md).

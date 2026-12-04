@@ -1715,3 +1715,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 150](consolidations/150.md) covers studies 1491–1500. [Integration 137](integration/reversible-relative-profile-integration/) exercises actual relative contact, physical update and genuine inverse recovery of one profile. Resume from [1501](frontier/1501-protocol.md).
 
+
+[Consolidation 151](consolidations/151.md) covers studies 1501–1510. [Integration 138](integration/earned-crossing-cascade-integration/) puts the two genuine unappointed contacts on one carried intermediate. Resume from [1511](frontier/1511-protocol.md).
