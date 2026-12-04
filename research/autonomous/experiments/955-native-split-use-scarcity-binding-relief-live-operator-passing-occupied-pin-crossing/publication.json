@@ -1,0 +1,11 @@
+{
+  "ident": 955,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-occupied-pin-crossing",
+  "verdict": "A real occluded crossing removes a reinstall only when no genuine intermediate gap opens.",
+  "bundle_sha256": "ddf562e5a8e730e450539462bc02d317ce9e67f248918fc0b12303f5a3a2c12f",
+  "bytes": 15961,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

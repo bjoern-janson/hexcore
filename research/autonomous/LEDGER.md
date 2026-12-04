@@ -958,6 +958,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 952 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut | [Frozen assay and full archive](experiments/952-native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut/) | A cut need only last through the actual acquisition frontier, not remain permanently closed. | 952 |
 | 953 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-terminal-frontier | [Frozen assay and full archive](experiments/953-native-split-use-scarcity-binding-relief-live-operator-passing-earned-terminal-frontier/) | True terminal contact can replace a cut timer only together with real cleared scope and same-tick action. | 953 |
 | 954 · native-split-use-scarcity-binding-relief-live-operator-passing-reusable-branch-pin | [Frozen assay and full archive](experiments/954-native-split-use-scarcity-binding-relief-live-operator-passing-reusable-branch-pin/) | A paid real fork pin restores acquisition where ghost pins and fresh known positions cannot. | 954 |
+| 955 · native-split-use-scarcity-binding-relief-live-operator-passing-occupied-pin-crossing | [Frozen assay and full archive](experiments/955-native-split-use-scarcity-binding-relief-live-operator-passing-occupied-pin-crossing/) | A real occluded crossing removes a reinstall only when no genuine intermediate gap opens. | 955 |
 
 ## Consolidation rule
 
