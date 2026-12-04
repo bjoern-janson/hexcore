@@ -1,0 +1,7 @@
+# Integration 046: Let a used body carry load without lending another pair its permission
+
+[Study 590](../../experiments/590-integrated-scoped-load-custody/) integrates real used-body residence, mandatory old body pickup, authenticated contact, real bypass and separate local credit. The two simultaneous pairs are deliberately interleaved, including orders that exhaust all-tail routing or cause a naked shared credit to violate a different pair's cap.
+
+Each actual tail absorption prepares precisely one local permission for its own pair. A physically scoped pair that can hold that permission across unrelated contacts achieves the independent full-state action oracle: 693 of 5,589 posed worlds after first-event pickup and 1,093 after either later pickup. A single moved latch with reset reaches the serial bound but fails overlap (657, 879 and 933 total respectively); a naked shared latch triggers genuine wrong-scope hits. Mandatory early body removal still reduces what can be accomplished. If only a separately delivered message is owed, real stock can stay; an unavailable output path does not satisfy that old obligation.
+
+No spare body or scoped global decision module enters the integration. Cost remains in installed bypasses, two physically distinct mutable gates while pairs overlap, residency and authentic contact. Scope labels are not inferred here. The model is not a claim of a hardware realization or of general zero-controller adaptation.

@@ -700,3 +700,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 057](consolidations/057.md) covers studies 561–570. [Integration 044](integration/local-authentic-renewal/) joins actual spent return work with local role renewal and the exact finite-change bound. Resume from the [571 frozen protocol](frontier/571-protocol.md).
 
 [Consolidation 058](consolidations/058.md) covers studies 571–580. [Integration 045](integration/arrival-coupled-preflight/) joins true next-scope custody and actual arrival-coupled early work. Resume from the [581 frozen protocol](frontier/581-protocol.md).
+
+[Consolidation 059](consolidations/059.md) covers studies 581–590. [Integration 046](integration/scoped-load-custody/) composes used-body custody and actual incident-earned credit with physical pair scope. Resume from the [591 prospective protocol](frontier/591-protocol.md).

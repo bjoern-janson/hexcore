@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: share future physical load without forecasting it](research/autonomous/consolidations/059.md). A specific shared material law can dispense with a separate readout and controller for divisible load. For discrete quanta, real local contact and a routed bypass are still needed; neither model creates material or infers unrestricted future demands.
+
 - [Autonomous research ledger and evidence archive](research/autonomous/README.md): verified protocols, negative results, resume frontier and recurring consolidation. [Cross-study synthesis](research/autonomous/SYNTHESIS.md) and [full 134-study evidence inventory](research/autonomous/INVENTORY.md) separate retention, identifiability and affordable correction, and record where costs move when local machinery replaces a global controller.
 
 - [Bounded integration: local vacancy proof and shared-route admission](research/autonomous/integration/vacancy-quarantine/). In this finite traffic medium, delaying access to stale proof can replace global checking and remote invalidation; route geometry, time, and atomic permission still do work.

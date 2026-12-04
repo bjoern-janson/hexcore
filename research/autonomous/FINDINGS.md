@@ -133,3 +133,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **561–570 (scoped exact).** Directed physical boundaries certify real reusable scope only if old stock can actually drain. Real spent local returns cut exponential rewind in the chain fixture, and genuine local rewire renews affected scope without resetting unrelated stored work. Explicit finite change limits are essential. [Consolidation 057](consolidations/057.md).
 
 - **571–580 (scoped exact).** A genuine held authority/charge can preserve affordable options without predicting later demand. Truthful admission and physical timing delimit the preserved family; true combined arrival/preparation sometimes removes an independently paid stop. [Consolidation 058](consolidations/058.md).
+
+- **581–590 (scoped exact).** A shared scalar exposure can be allocated optimally without forecasting its magnitude; equal local stock-proportional conductance can remove the separate readout and controller. With finite quanta a scoped contact-earned latch and actual bypass suffice, but scope, topology and genuine output custody still limit composition. [Consolidation 059](consolidations/059.md).

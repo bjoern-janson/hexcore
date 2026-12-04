@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–510 are published. Start after the newest completed ledger entry; study 511 is the first planned step after this checkpoint.
-2. The first 510 studies are consolidated. Consolidate at 520 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–590 are published. Start after the newest completed ledger entry; study 591 is the first planned step after this checkpoint.
+2. The first 590 studies are consolidated. Consolidate at 600 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -113,3 +113,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 581, expose minimal physically needed deadline distinction
 
 [Consolidation 058](consolidations/058.md) compares actual carried charge, no-forecast preparedness, true early admission and physically paid preflight. [Integration 045](integration/arrival-coupled-preflight/) shows when one actual arrival can also prepare later custody. [581 prospective protocol](frontier/581-protocol.md) asks whether actual validity can furnish the only deadline distinction needed.
+
+## Current: 591, attack the supplied flat shared field
+
+[Consolidation 059](consolidations/059.md) separates continuous local dynamics, quantized scoped latch, and actual occupied custody. [Integration 046](integration/scoped-load-custody/) separates serial rebind from independently live overlap. [591 prospective protocol](frontier/591-protocol.md) attacks whether no-readout sharing composes through branching under matched stock and real caps.

@@ -137,3 +137,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 057](consolidations/057.md): preserving a physical scope is not enough if its old stock cannot truly clear. A genuinely spent return gate prevents repeat work, and a real local rewire can renew only the affected permission. Boundaries, eventual service and finite change still cost real capacity.
 
 [Consolidation 058](consolidations/058.md): genuine preparedness preserves options without forecasting later demand. A real charged pocket or actual arrival-coupled work can remove a wait/stop; storage, authority and physical deadlines are not removed.
+
+[Consolidation 059](consolidations/059.md): common-field proportional wear and contact-earned quantized credit offer two independently bounded ways to preserve affordable corrective capacity without forecasting the next load. Matching physical scope and real usable material are essential.
