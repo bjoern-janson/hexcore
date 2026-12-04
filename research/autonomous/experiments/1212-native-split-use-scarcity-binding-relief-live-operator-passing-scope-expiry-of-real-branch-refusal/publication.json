@@ -1,0 +1,11 @@
+{
+  "ident": 1212,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scope-expiry-of-real-branch-refusal",
+  "verdict": "A negative should expire on real scope renewal, not a calendar.",
+  "bundle_sha256": "7e15a6bab09e4c6e6435da349c9bb1f8755e3c9e670a9c2538a0d38540cd996f",
+  "bytes": 7899,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
