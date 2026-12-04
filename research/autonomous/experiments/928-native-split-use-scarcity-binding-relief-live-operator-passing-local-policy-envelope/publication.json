@@ -1,0 +1,11 @@
+{
+  "ident": 928,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-policy-envelope",
+  "verdict": "An exact selector over existing local routes cannot match recurring viability even with complete current board knowledge.",
+  "bundle_sha256": "c7dd8f75c2b4a55e2f56c3fbe8b8bf012a9cfba5ab918d335a5ca8893c53d690",
+  "bytes": 59034,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
