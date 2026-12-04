@@ -1,0 +1,11 @@
+{
+  "ident": 1342,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-bounded-report-loss-productive-motion",
+  "verdict": "Compress bounded report faults without erasing their physical scope.",
+  "bundle_sha256": "494e07de7c05300b7fd75a8262a6e643a1303782f72a3fa5c86713ddd00fb626",
+  "bytes": 9514,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
