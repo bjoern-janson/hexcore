@@ -1,0 +1,11 @@
+{
+  "ident": 621,
+  "slug": "conserved-receipt-routing",
+  "verdict": "Actual conserved one-per-source issue removes fork/rejoin double counting, not liveness, source scope or physical motion.",
+  "bundle_sha256": "3a39ebb69ff88cea3c6d700585d0d2a241513be3929cf792ea1665e40de2b2cf",
+  "bytes": 10183,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
