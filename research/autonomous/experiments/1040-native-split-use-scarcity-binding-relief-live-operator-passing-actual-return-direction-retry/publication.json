@@ -1,0 +1,11 @@
+{
+  "ident": 1040,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-direction-retry",
+  "verdict": "Actual return flips one physical orientation and replaces parked stock and long holding when contingent role motion is truly bounded.",
+  "bundle_sha256": "8c3452dc73879888c48e48d81ac3d974d39bc07a1b546b6ff7a746a304cb14db",
+  "bytes": 24128,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
