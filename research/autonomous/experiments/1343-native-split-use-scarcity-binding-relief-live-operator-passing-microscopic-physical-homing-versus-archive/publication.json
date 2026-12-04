@@ -1,0 +1,11 @@
+{
+  "ident": 1343,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-homing-versus-archive",
+  "verdict": "Separate actual homing from restoration of the prior origin.",
+  "bundle_sha256": "31799fe2dbe4d6a660d9a2079d86f08c5f6b7270a9f7ec221c03aa38e9dd66fb",
+  "bytes": 8157,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
