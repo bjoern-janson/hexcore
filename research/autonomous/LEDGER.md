@@ -1197,6 +1197,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1191 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-released-custody-without-selector | [Frozen assay and full archive](experiments/1191-native-split-use-scarcity-binding-relief-live-operator-passing-locally-released-custody-without-selector/) | A real release contact does not justify replacing early custody. | 1191 |
 | 1192 · native-split-use-scarcity-binding-relief-live-operator-passing-live-port-overflow-custody | [Frozen assay and full archive](experiments/1192-native-split-use-scarcity-binding-relief-live-operator-passing-live-port-overflow-custody/) | Local overflow and rollback earn no additional robust options. | 1192 |
 | 1193 · native-split-use-scarcity-binding-relief-live-operator-passing-prefix-conservation-bound-with-service-deadlines | [Frozen assay and full archive](experiments/1193-native-split-use-scarcity-binding-relief-live-operator-passing-prefix-conservation-bound-with-service-deadlines/) | A prefix bound eliminates the selector for queued service, not individual deadlines. | 1193 |
+| 1194 · native-split-use-scarcity-binding-relief-live-operator-passing-empty-port-demands-local-withdrawal | [Frozen assay and full archive](experiments/1194-native-split-use-scarcity-binding-relief-live-operator-passing-empty-port-demands-local-withdrawal/) | Real emergency withdrawal is enough without forecasting when reliable. | 1194 |
 
 ## Consolidation rule
 

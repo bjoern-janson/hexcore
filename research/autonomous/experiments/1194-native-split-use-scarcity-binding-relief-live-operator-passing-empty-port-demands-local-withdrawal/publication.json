@@ -1,0 +1,11 @@
+{
+  "ident": 1194,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-empty-port-demands-local-withdrawal",
+  "verdict": "A real emergency withdrawal is enough without forecasting when reliable.",
+  "bundle_sha256": "5768dfe4e93023a1d7e6308bef1025978201d7e7818ad9ba83d9fd394c8c3e86",
+  "bytes": 7853,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
