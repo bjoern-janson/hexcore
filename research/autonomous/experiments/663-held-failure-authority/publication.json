@@ -1,0 +1,11 @@
+{
+  "ident": 663,
+  "slug": "held-failure-authority",
+  "verdict": "True held authority admits real later correction without forecasting; expired replay can move material but cannot serve the old request.",
+  "bundle_sha256": "3e2e54633bd5a38e7058dc8719f6be23c64769a181db16f3d41552b4f65428ab",
+  "bytes": 73264,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
