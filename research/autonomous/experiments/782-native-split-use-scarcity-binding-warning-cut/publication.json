@@ -1,0 +1,11 @@
+{
+  "ident": 782,
+  "slug": "native-split-use-scarcity-binding-warning-cut",
+  "verdict": "A truthful current strain reading is not a forecast of the next need.",
+  "bundle_sha256": "f1a2166e34046439cd19cf65551de7f60ec3b743ffaaf1cc5fefb55014cf5aef",
+  "bytes": 6867,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

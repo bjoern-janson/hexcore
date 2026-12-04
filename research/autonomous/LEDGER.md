@@ -785,6 +785,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 779 · native-split-use-scarcity-binding-overlap | [Frozen assay and full archive](experiments/779-native-split-use-scarcity-binding-overlap/) | Actual continuous seat overlap has an exact gap bound in the declared geometry. | 779 |
 | 780 · native-split-use-scarcity-binding-live-integration | [Frozen assay and full archive](experiments/780-native-split-use-scarcity-binding-live-integration/) | Genuine warning, spare travel and continuous overlap compose only before their physical deadlines. | 780 |
 | 781 · native-split-use-scarcity-binding-native-warning | [Frozen assay and full archive](experiments/781-native-split-use-scarcity-binding-native-warning/) | Actual material strain supplies real lead, but not certain future failure. | 781 |
+| 782 · native-split-use-scarcity-binding-warning-cut | [Frozen assay and full archive](experiments/782-native-split-use-scarcity-binding-warning-cut/) | True current strain and actual future failure can have identical early histories. | 782 |
 
 ## Consolidation rule
 
