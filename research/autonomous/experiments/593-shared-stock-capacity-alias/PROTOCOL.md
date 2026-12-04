@@ -1,0 +1,5 @@
+# 593. Does one physical reserve look like two when both ports can reach it?
+
+592 exposed exact effective capacity for disjoint nested branches. Here one actual reserve is reachable from both sides through a genuine shared port. Each local branch-alone inspection sees its exclusive stock plus that reserve. Test whether treating these exact local capacities as independent creates phantom affordable continuations. Compare independently duplicated stock (unmatched positive diagnostic only), equal disjoint partitions of the same physical reserve, dynamic actual pooled spill, and an exact exhaustive flow oracle. Also test whether a total-only scalar is sufficient when the two ports must satisfy genuine separate assignments.
+
+Freeze defeat: a reported feasible service is wrong if actual common reserve is spent twice or if an inaccessible exclusive unit is used on the wrong side; no duplicated reserve may be counted as cost-matched. Conversely, if passive real shared contention matches the oracle, credit that matched topology, not an unexplained allocation controller.

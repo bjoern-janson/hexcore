@@ -1,0 +1,11 @@
+{
+  "ident": 593,
+  "slug": "shared-stock-capacity-alias",
+  "verdict": "Two authentic local capacity tests double count one common reserve; actual contested local-first spill reaches the exact two-port bound.",
+  "bundle_sha256": "78223c3314f5802ba103adca102c4ca24679376cd7ad2974cce655a601c745cf",
+  "bytes": 19841,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
