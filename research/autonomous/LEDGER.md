@@ -748,3 +748,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 061](consolidations/061.md) covers studies 601–610. [Integration 048](integration/continuous-authority-frontier/) composes true compatible shared output and movable distinct authority. Resume from the [611 prospective protocol](frontier/611-protocol.md).
 
 [Consolidation 062](consolidations/062.md) covers studies 611–620. [Integration 049](integration/aggregate-then-fanout/) composes real unique source completeness with activated shared receipt delivery. Resume from the [621 prospective protocol](frontier/621-protocol.md).
+
+[Consolidation 063](consolidations/063.md) covers studies 621–630. [Integration 050](integration/prepared-receipt-capacity/) composes true conserved receipt custody and prepared physical reach while exposing joint capacity. Resume from the [631 prospective protocol](frontier/631-protocol.md).

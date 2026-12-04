@@ -1,0 +1,5 @@
+# Integration 050: Source-unique provision over a shared prepared tree
+
+[Study 630](../../experiments/630-integrated-prepared-receipt-capacity/) composes actual conserved receipt grains and a stored, genuinely live readiness front. A conventional exact scheduler checks whether both can arrive by a common deadline while each berth actually holds at most one grain. Independent success of either grain is not silently counted as success of both.
+
+Of 798 trials, 640 are individually feasible and also feasible with real doubled channels. The minimal shared individual prep transfers 615 pairs at single channel. Another actual preparation recovers 13; 12 remain unreachable on time even with full physical prep. In the smallest witness, two leaf grains at distance two share the final edge and require concurrent traversal to meet a two-tick deadline. A three-tick case may be resolved by advance work without predicting the request. This is bounded exact evidence of heterogeneous preparation/time/capacity tradeoffs, not a demonstration of emergent optimal scheduling.

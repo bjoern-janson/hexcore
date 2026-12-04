@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: from an aggregate fact to real service](research/autonomous/consolidations/063.md). A scoped stock total can guarantee action without exact location when physical local mobility supplies a constructive route. Parallel jobs still need genuinely simultaneous capacity.
+
 - [Bounded result: acquire, place, then share evidence](research/autonomous/consolidations/062.md). A true result may have to reach someone who did not participate in gathering it. Real evidence must be source-complete before one legitimate certificate can replace repeated transmission.
 
 - [Bounded result: share content without sharing authority](research/autonomous/consolidations/061.md). A genuine common signal can replace several simultaneous support emissions. Changing who is authorized remains a distinct requirement; shared payload and extra stock do not fix every irreversible online choice.
