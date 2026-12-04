@@ -1,0 +1,3 @@
+# 602. Can real extra inventory remove the crossing obstruction rather than defer it?
+
+596's opposite-first-action witness mounted only the crossing pair. Test the stronger question for one fixed, fully inventoried stock pile: if two stocked entitlement sets cross, can any additional compatible inventory make immediate irreversible online service match every word that the same enlarged inventory could serve offline? Compare robustness on the enlarged frontier against retaining the old two-request benchmark. In the former no revisiting, delay, motion or guessing is free. The action sees currently demanded role and all true installed capabilities, but not later requests.

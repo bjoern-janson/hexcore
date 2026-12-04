@@ -1,0 +1,11 @@
+{
+  "ident": 602,
+  "slug": "fixed-crossing-inventory-no-go",
+  "verdict": "With arbitrary requests and immediate irreversible assignment, adding real spare stock cannot remove a still-stocked crossing obstruction against the enlarged optimum.",
+  "bundle_sha256": "d6226ef9f8c8ad455a4c3610ee8d12d3f969a31f839db3ff8f8acb1d82f672f5",
+  "bytes": 7008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
