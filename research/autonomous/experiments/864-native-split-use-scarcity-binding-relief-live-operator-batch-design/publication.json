@@ -1,0 +1,11 @@
+{
+  "ident": 864,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-batch-design",
+  "verdict": "Repetition can break symmetry, but it costs genuine work.",
+  "bundle_sha256": "a3cae82e5186ff096428a95e92abc2c066b71bf925816fa369a64b470ebbe348",
+  "bytes": 11197,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
