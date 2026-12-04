@@ -910,6 +910,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 904 · native-split-use-scarcity-binding-relief-live-operator-passing-paired-travel-bound | [Frozen assay and full archive](experiments/904-native-split-use-scarcity-binding-relief-live-operator-passing-paired-travel-bound/) | An actual vacancy must visit both changed endpoints, and real stock can make joint readiness cost still more. | 904 |
 | 905 · native-split-use-scarcity-binding-relief-live-operator-passing-sparse-reciprocity | [Frozen assay and full archive](experiments/905-native-split-use-scarcity-binding-relief-live-operator-passing-sparse-reciprocity/) | Sparse real reciprocity can match the fast paired deadline in some scopes, not the full dense frontier. | 905 |
 | 906 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-reverse-contact | [Frozen assay and full archive](experiments/906-native-split-use-scarcity-binding-relief-live-operator-passing-earned-reverse-contact/) | A real one-bit parity can replace the fixed reverse atlas in some graphs, but actual alignment and dense-clock limits remain. | 906 |
+| 907 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-reciprocity | [Frozen assay and full archive](experiments/907-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-reciprocity/) | Actual class-sensitive reciprocal contact can replace site phase; real neutral motion has independent timing value. | 907 |
 
 ## Consolidation rule
 
