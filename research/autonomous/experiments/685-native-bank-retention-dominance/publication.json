@@ -1,0 +1,11 @@
+{
+  "ident": 685,
+  "slug": "native-bank-retention-dominance",
+  "verdict": "Physically lossy lipschitz retention preserves greedy performance, but conservative cooperative holding defeats both tested local priorities.",
+  "bundle_sha256": "bb8ef432455ee50b305eda8f89696493f6f3b9ce86db3426e44ae71d9589cd27",
+  "bytes": 41594,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
