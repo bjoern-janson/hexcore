@@ -1,0 +1,11 @@
+{
+  "ident": 1059,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-parallel-gap-throughput-bound",
+  "verdict": "Real parallel compacting moves match layered flow; static nearest-path choices can fail under actual rank holds.",
+  "bundle_sha256": "0e17585167eaddacf5dc9f0adae8f4a8a497b0ffe4614acfa53646f1f7d60a24",
+  "bytes": 33086,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
