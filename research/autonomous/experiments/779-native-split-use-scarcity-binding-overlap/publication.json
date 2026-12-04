@@ -1,0 +1,11 @@
+{
+  "ident": 779,
+  "slug": "native-split-use-scarcity-binding-overlap",
+  "verdict": "An exact continuous geometric bound separates safe handoff from gap.",
+  "bundle_sha256": "e2cb87307336f541e65a916fa63108c2768f681f6e86d0e7f70b933a0bfa1da8",
+  "bytes": 6608,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,2 @@
+# 779: When does a spare-to-new-owner handoff truly preserve uninterrupted service?
+Replace 778's endpoint make-before-break by actual continuous motion of outgoing spare and incoming new owner. Freeze mechanical occupancy law, service thresholds, and rates. Compare common berth, independent side berth, truthful coordination, and nonzero actual slack. Determine exact geometry condition and minimum unavailable time when possible. A correct endpoint cannot certify all intervening physical service.
