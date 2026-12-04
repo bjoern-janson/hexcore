@@ -992,6 +992,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 986 · native-split-use-scarcity-binding-relief-live-operator-passing-local-nozzle-selection | [Frozen assay and full archive](experiments/986-native-split-use-scarcity-binding-relief-live-operator-passing-local-nozzle-selection/) | One actual material relation replaces knowledge of sharing in one overlap geometry but fails other real mirrors. | 986 |
 | 987 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-service-law | [Frozen assay and full archive](experiments/987-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-service-law/) | A tiny paid local fit rule recovers substantial overlap without a global donor planner. | 987 |
 | 988 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-nozzle-composition | [Frozen assay and full archive](experiments/988-native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-nozzle-composition/) | Two local sensing uses can share a real read, but a charged separate read defeats tight donor service. | 988 |
+| 989 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-phase-steering | [Frozen assay and full archive](experiments/989-native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-phase-steering/) | More current material observation is not automatically a more useful steering reference. | 989 |
 
 ## Consolidation rule
 

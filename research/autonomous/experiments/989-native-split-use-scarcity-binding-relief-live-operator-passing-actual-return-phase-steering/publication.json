@@ -1,0 +1,11 @@
+{
+  "ident": 989,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-phase-steering",
+  "verdict": "Useful steering can reference the actual served role rather than infer the returned phase; more current sensing alone can be worse.",
+  "bundle_sha256": "30c2ea738ec8be379aff208899675afe0ab3950a3ee96f69f93020f632a9834a",
+  "bytes": 10461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
