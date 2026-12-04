@@ -1381,6 +1381,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1375 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-last-real-load-versus-reverse-flow-reset | [Frozen assay and full archive](experiments/1375-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-last-real-load-versus-reverse-flow-reset/) | Use actual in-scope loads to inhibit premature reset. | 1375 |
 | 1376 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-leading-load-inhibition | [Frozen assay and full archive](experiments/1376-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-leading-load-inhibition/) | Form a physical inhibitor with an earlier actual piece. | 1376 |
 | 1377 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-budgeted-leading-wave-versus-carried-inhibitor | [Frozen assay and full archive](experiments/1377-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-budgeted-leading-wave-versus-carried-inhibitor/) | Use paid wave work instead of parked guard cargo. | 1377 |
+| 1378 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-tension-as-a-distributed-live-load-or | [Frozen assay and full archive](experiments/1378-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-tension-as-a-distributed-live-load-or/) | Test true distributed positive load as a count-free guard. | 1378 |
 
 ## Consolidation rule
 

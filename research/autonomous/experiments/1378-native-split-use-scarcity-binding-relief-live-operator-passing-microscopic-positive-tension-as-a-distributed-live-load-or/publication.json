@@ -1,0 +1,11 @@
+{
+  "ident": 1378,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-tension-as-a-distributed-live-load-or",
+  "verdict": "Test true distributed positive load as a count-free guard.",
+  "bundle_sha256": "f7acaef596e618372a0275b634b5550a08e16812360be6e35d8cf47e1f027505",
+  "bytes": 39029,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
