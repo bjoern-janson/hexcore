@@ -1,0 +1,11 @@
+{
+  "ident": 1167,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-negative-contact-bootstrap",
+  "verdict": "True rejection can discover previously untried directions without a second stored selector.",
+  "bundle_sha256": "7913c6cdca5cc3f2a9cba37b359f4431e1008562b8023fd55b4fdce4e4476cd3",
+  "bytes": 94737,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
