@@ -1,0 +1,11 @@
+{
+  "ident": 617,
+  "slug": "carried-diagnostic-contingency",
+  "verdict": "Positive evidence can shorten actual receipt travel but a genuine negative continuation fixes the worst-case deadline.",
+  "bundle_sha256": "f8ce3ef89ab37f822ed86f76cc00d8fe5f02a01dc59a37b2a8207cf5b86ab196",
+  "bytes": 10413,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
