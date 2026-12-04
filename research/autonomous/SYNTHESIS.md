@@ -244,3 +244,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [091: genuine novelty and output scope](consolidations/091.md) distinguishes usable future transfer from mere expressivity, authentic spare geometric capacity from storage/control, and paid output custody from unrelated action censorship.
 
 [092: live evidence and scope](consolidations/092.md) distinguishes present output from future options, fixed geometric permission from arbitrary changing material, and preserving an ability from freezing its previous form.
+
+[093: open constructive composition](consolidations/093.md) distinguishes held output roles from closed internal routines and authentic local sensing from an assumed whole-state plan.

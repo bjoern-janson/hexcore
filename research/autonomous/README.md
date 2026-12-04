@@ -205,3 +205,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 091](consolidations/091.md) records new paired functions, true motion costs, and the composed output-scope and disturbance results.
 
 [Consolidation 092](consolidations/092.md) records output observability, independent ambient scope, live neutral bridges, and genuine recurring reclosure.
+
+[Consolidation 093](consolidations/093.md) records real local response, the remaining affordance gap and exact open physical composition.

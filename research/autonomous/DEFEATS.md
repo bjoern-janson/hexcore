@@ -189,3 +189,5 @@ Verified entries will be appended with their backfilled evidence.
 - **901–910.** A wrong certificate merely tested later, fixed role maps across all geometry, old endpoint service as novel paired availability, phase/alignment-free reciprocity, endpoint equivalence as midpoint safety and extra routine operation holds as better output service all fail controlled tests. [Consolidation 091](consolidations/091.md).
 
 - **911–920.** Current output truth as future capacity, a spatial collar as protection against arbitrary reordering, two safe scopes as automatically safe together, and old honest fit as continuing real authority all fail controls. [Consolidation 092](consolidations/092.md).
+
+- **921–930.** Free blindness, one truthful retained role alone, routine physical tours, separate sensing as costless, whole-route selection as adequate response, and mandatory internal turn closure all fail controlled comparisons. [Consolidation 093](consolidations/093.md).

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let a useful intermediate become the next actual move](research/autonomous/consolidations/093.md). Holding a true output can be harmless while forcing every internal routine to close destroys affordable options.
+
 - [Bounded result: let a medium keep working without freezing unrelated material](research/autonomous/consolidations/092.md). Authentic local scope can preserve options during internal changes, but two individually safe scopes can fail together unless their live overlap is respected.
 
 - [Bounded result: let existing preparation transfer to a new kind of output](research/autonomous/consolidations/091.md). Unchanged local organization sometimes helps new genuinely paired requests; preserved options still need real reciprocal travel, a clock, and truthful output custody.

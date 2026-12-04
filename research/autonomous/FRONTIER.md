@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–920 are published. Start after the newest completed ledger entry; study 921 is the first planned step after this checkpoint.
-2. The first 920 studies are consolidated. Consolidate at 930 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–930 are published. Start after the newest completed ledger entry; study 931 is the first planned step after this checkpoint.
+2. The first 930 studies are consolidated. Consolidate at 940 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -249,3 +249,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: genuine overlap, ambient activity and certified reclosure
 
 [092](consolidations/092.md) and [integration 079](integration/revalidated-overlap/) distinguish unchanged observed outcomes from repeatedly affordable future operations. [Frozen study 921](frontier/921-protocol.md) attacks free full-board knowledge in reclosure using actual partial observations and motion-conditioned fit.
+
+## Latest consolidation: bounded useful intermediate work
+
+[093](consolidations/093.md) and [integration 080](integration/open-physical-composition/) validate useful open physical work without silently supplying a learned controller. [Frozen study 931](frontier/931-protocol.md) attacks the exact scope of early correct output custody under real route and timing changes.
