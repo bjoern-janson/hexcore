@@ -1,0 +1,11 @@
+{
+  "ident": 1445,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-reference-lever",
+  "verdict": "A real signed contact forms a scoped scalar lever reference without a numeric target.",
+  "bundle_sha256": "5f085bd709ad2a4400844bd296b222c1414804d2c0538c2c6bda762b2509fd64",
+  "bytes": 92814,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
