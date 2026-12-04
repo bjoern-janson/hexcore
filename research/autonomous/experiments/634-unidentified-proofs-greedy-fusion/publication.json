@@ -1,0 +1,11 @@
+{
+  "ident": 634,
+  "slug": "unidentified-proofs-greedy-fusion",
+  "verdict": "Under genuine shared reach and distinct scopes, a monotone count recurrence achieves exact no-forecast assembly; separate inlets defeat count sufficiency.",
+  "bundle_sha256": "10c5d19dcd0dc7c51a0489b2695cc28e29140ae2231ee1d14ff4e6c406c6676b",
+  "bytes": 27488,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
