@@ -709,6 +709,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 703 · native-overflow-contact-train | [Frozen assay and full archive](experiments/703-native-overflow-contact-train/) | Actual moving contact compresses vacancy transit without reducing edge work. | 703 |
 | 704 · native-vacancy-local-claims | [Frozen assay and full archive](experiments/704-native-vacancy-local-claims/) | True unique nearest reservation can lose to exact matching despite honest timing. | 704 |
 | 705 · native-overflow-local-cancellation | [Frozen assay and full archive](experiments/705-native-overflow-local-cancellation/) | Actual opposing pending obligations cancel to optimal transport on trees but directed rings still waste work. | 705 |
+| 706 · native-overflow-pressure-routing | [Frozen assay and full archive](experiments/706-native-overflow-pressure-routing/) | Passive pressure routes conserved material but does not generally minimize transport or satisfy a unit deadline. | 706 |
 
 ## Consolidation rule
 

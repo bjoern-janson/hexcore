@@ -1,0 +1,11 @@
+{
+  "ident": 706,
+  "slug": "native-overflow-pressure-routing",
+  "verdict": "Passive pressure routes conserved material but does not generally minimize transport or satisfy a unit deadline.",
+  "bundle_sha256": "80d686ab919c007797e12d5d6f310a02de31cc621e4f2c7ac7c546dba689a700",
+  "bytes": 21643,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
