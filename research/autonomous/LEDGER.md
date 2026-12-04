@@ -1503,6 +1503,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1497 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-relational-output | [Frozen assay and full archive](experiments/1497-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-relational-output/) | Real relative contact fuses its read with output but cannot use an occupied throat. | 1497 |
 | 1498 · native-split-use-scarcity-binding-relief-live-operator-passing-true-relational-relay | [Frozen assay and full archive](experiments/1498-native-split-use-scarcity-binding-relief-live-operator-passing-true-relational-relay/) | Two actual relative operations compose only with genuine pivot continuity or paid drift bridge. | 1498 |
 | 1499 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-pivot-update | [Frozen assay and full archive](experiments/1499-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-pivot-update/) | Actual coupled movement updates a relation and can erase an earlier-role option. | 1499 |
+| 1500 · native-split-use-scarcity-binding-relief-live-operator-passing-reversible-relative-profile-integration | [Frozen assay and full archive](experiments/1500-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-relative-profile-integration/) | Actual inverse pivot return restores earlier functionality without a saved original copy. | 1500 |
 
 ## Consolidation rule
 
