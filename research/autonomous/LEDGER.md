@@ -1189,6 +1189,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1183 · native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface | [Frozen assay and full archive](experiments/1183-native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface/) | Matching pairwise records does not preserve physical contingent control. | 1183 |
 | 1184 · native-split-use-scarcity-binding-relief-live-operator-passing-three-bottlenecks-single-game | [Frozen assay and full archive](experiments/1184-native-split-use-scarcity-binding-relief-live-operator-passing-three-bottlenecks-single-game/) | Retention identification and physical reach are distinct interventions in one resource game. | 1184 |
 | 1185 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-retention-for-future-action-family | [Frozen assay and full archive](experiments/1185-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-retention-for-future-action-family/) | Minimal retention follows jointly affordable acts not arbitrary future value. | 1185 |
+| 1186 · native-split-use-scarcity-binding-relief-live-operator-passing-affordable-contingent-retention | [Frozen assay and full archive](experiments/1186-native-split-use-scarcity-binding-relief-live-operator-passing-affordable-contingent-retention/) | A truthful probe is not necessarily an affordable plan. | 1186 |
 
 ## Consolidation rule
 

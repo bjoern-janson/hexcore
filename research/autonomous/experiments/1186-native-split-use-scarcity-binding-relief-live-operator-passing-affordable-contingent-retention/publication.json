@@ -1,0 +1,11 @@
+{
+  "ident": 1186,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-affordable-contingent-retention",
+  "verdict": "A truthful probe is not necessarily an affordable plan.",
+  "bundle_sha256": "f3723f1f71ded5489b25ee3117df3a0e107d7a3e7fd449d08473059c64bbba97",
+  "bytes": 23076,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
