@@ -1,0 +1,11 @@
+{
+  "ident": 1087,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-true-urgent-headroom-viability",
+  "verdict": "A simple worst-case headroom band matches exact readiness in the tested schedules, at a real old-service cost.",
+  "bundle_sha256": "63b7d2981df983809375b4bda945bdb02e54e5c9a0a993636e9f87ccbb492d49",
+  "bytes": 48927,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
