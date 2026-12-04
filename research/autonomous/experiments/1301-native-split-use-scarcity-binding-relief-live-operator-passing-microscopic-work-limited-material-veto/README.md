@@ -1,0 +1,5 @@
+# Study 1301: actual work margin replaces a Boolean veto assumption
+
+In a discrete inert model, a real finite spring adds incremental opposing work once its physical coupling engages. It is not a stop: 1,106 of 3,456 held-veto fixtures can still complete, compared with 2,784 with no mechanical effect. A true hard stop at a specified remaining capture pose prevents completion whenever installed before that pose is passed, but delayed arrival gives 672 crossing fixtures under the frozen ranges. Perfect Boolean veto is merely a reference, zero crossings. Exact drive accounts for prior stored work and real lost surplus.
+
+With true zero-latency, no backlash, and integer forward displacements, cumulative work needed is friction times stroke length plus spring coefficient times length squared. A budget plus stored work strictly below that is a safety certificate; with sufficient per-step supply and enough actual ticks the bound is sharp. A physically late engagement has smaller opposing range, and "one true contact" does not repair it retroactively. Model only, no safety-critical conclusion.

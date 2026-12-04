@@ -1,0 +1,11 @@
+{
+  "ident": 1301,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-limited-material-veto",
+  "verdict": "A genuine finite material veto competes with stored and newly supplied work.",
+  "bundle_sha256": "c676dd254d5e104b024fc3d495116244dabd751c1682329e97ff22935309dcae",
+  "bytes": 8048,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
