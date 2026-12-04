@@ -1,0 +1,11 @@
+{
+  "ident": 625,
+  "slug": "conserved-aggregate-witness",
+  "verdict": "A true conservation law preserves an aggregate absent individual locks; authentic signed flow extends scope but cannot imply hidden inventory or location.",
+  "bundle_sha256": "7d279e72ecdc08edff37f8a255b69562595230e577c63b3d57ae3ed774f21e6e",
+  "bytes": 22532,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
