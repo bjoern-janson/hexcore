@@ -1,0 +1,11 @@
+{
+  "ident": 1225,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimum-circulating-support-path-cover",
+  "verdict": "Minimum circulating support is a physical path cover, not a simultaneous peak.",
+  "bundle_sha256": "117fc9e8b2cad915dc44d649aecd455f55a1cdaff19640eb1f7415d5e4b76dc7",
+  "bytes": 11313,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
