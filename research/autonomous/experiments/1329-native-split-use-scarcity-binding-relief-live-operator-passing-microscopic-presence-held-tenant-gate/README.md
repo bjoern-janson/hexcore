@@ -1,0 +1,5 @@
+# Study 1329: one physically co-located body's presence can hold closure through extraction
+
+A reserve spanning the genuine tenant entry and binder grip in one location maintains actual current closure while waiting and taking a truly vacant binder. In chained tenancy the coincident model protects 256 primary role instances versus 251 if the main body must leave the adjacent entry to reach the real grip, and 254 for the separately paid persistent close action. In burst cases the comparison is 256 versus 254 both. These small strict gains are real geometry at a short deadline. Supplying another actual plug can restore some blocked paths, but carrying its mass loses service in the matched finite test.
+
+Co-location sometimes denies genuine outside use when passing through and does not erase any present load. Actual attachment has to cover the grip interaction itself; the physical previous closure can disappear in the final step. Earlier receipt or reading is no substitute for an aperture that is at present truly occupied.

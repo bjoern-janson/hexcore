@@ -1,0 +1,11 @@
+{
+  "ident": 1329,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-presence-held-tenant-gate",
+  "verdict": "Only material presence at the actual extraction pose can replace persistent closure.",
+  "bundle_sha256": "6e77425d2253acefffb2be47bbc5f7211b7b7e7f061674e31c52ecebea266323",
+  "bytes": 13076,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
