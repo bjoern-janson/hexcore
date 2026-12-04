@@ -1,0 +1,11 @@
+{
+  "ident": 1064,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-travelling-payload-scope",
+  "verdict": "Real travelling stock can defeat advantageous tail control even with a true source label.",
+  "bundle_sha256": "4b5a8e03a01e36a61267ef4451af4bddae5073e8ddcd0dcdcc26177c59a16575",
+  "bytes": 39586,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

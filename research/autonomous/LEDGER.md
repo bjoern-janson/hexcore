@@ -1067,6 +1067,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1061 · native-split-use-scarcity-binding-relief-live-operator-passing-anchored-gap-split-exactness | [Frozen assay and full archive](experiments/1061-native-split-use-scarcity-binding-relief-live-operator-passing-anchored-gap-split-exactness/) | One true anchored vacancy can be represented by its local split, with exact paid transport and release semantics. | 1061 |
 | 1062 · native-split-use-scarcity-binding-relief-live-operator-passing-untagged-real-vacancy-release | [Frozen assay and full archive](experiments/1062-native-split-use-scarcity-binding-relief-live-operator-passing-untagged-real-vacancy-release/) | A real but unlabeled release can fail an affordable policy even though each genuine source alone is actionable. | 1062 |
 | 1063 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tail-admit-contact | [Frozen assay and full archive](experiments/1063-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tail-admit-contact/) | A single locally embodied tail contact selects a real conditional admission in a narrow shared reach. | 1063 |
+| 1064 · native-split-use-scarcity-binding-relief-live-operator-passing-travelling-payload-scope | [Frozen assay and full archive](experiments/1064-native-split-use-scarcity-binding-relief-live-operator-passing-travelling-payload-scope/) | Real travelling stock can defeat advantageous tail control even with a true source label. | 1064 |
 
 ## Consolidation rule
 
