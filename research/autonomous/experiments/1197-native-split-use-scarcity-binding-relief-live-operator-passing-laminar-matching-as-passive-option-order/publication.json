@@ -1,0 +1,11 @@
+{
+  "ident": 1197,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-laminar-matching-as-passive-option-order",
+  "verdict": "Laminar physical scopes make a fixed priority optimal on all subinventories.",
+  "bundle_sha256": "0451b588e624d99b072ce714dad96aac558ef79b97e226295eae3206284b481e",
+  "bytes": 15160,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1200,6 +1200,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1194 · native-split-use-scarcity-binding-relief-live-operator-passing-empty-port-demands-local-withdrawal | [Frozen assay and full archive](experiments/1194-native-split-use-scarcity-binding-relief-live-operator-passing-empty-port-demands-local-withdrawal/) | Real emergency withdrawal is enough without forecasting when reliable. | 1194 |
 | 1195 · native-split-use-scarcity-binding-relief-live-operator-passing-opposed-safe-first-placements | [Frozen assay and full archive](experiments/1195-native-split-use-scarcity-binding-relief-live-operator-passing-opposed-safe-first-placements/) | The same present contact can require opposite first placements. | 1195 |
 | 1196 · native-split-use-scarcity-binding-relief-live-operator-passing-protected-mouth-pressure-alias | [Frozen assay and full archive](experiments/1196-native-split-use-scarcity-binding-relief-live-operator-passing-protected-mouth-pressure-alias/) | A direct gate is not protection when destructive pressure looks the same. | 1196 |
+| 1197 · native-split-use-scarcity-binding-relief-live-operator-passing-laminar-matching-as-passive-option-order | [Frozen assay and full archive](experiments/1197-native-split-use-scarcity-binding-relief-live-operator-passing-laminar-matching-as-passive-option-order/) | Laminar physical scopes make a fixed priority optimal on all subinventories. | 1197 |
 
 ## Consolidation rule
 
