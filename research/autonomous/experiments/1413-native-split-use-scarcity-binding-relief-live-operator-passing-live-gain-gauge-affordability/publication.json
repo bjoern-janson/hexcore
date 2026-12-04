@@ -1,0 +1,11 @@
+{
+  "ident": 1413,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-gain-gauge-affordability",
+  "verdict": "Test calibrated gauges and available options under a live intermediate capacity.",
+  "bundle_sha256": "b0fd8a925418a9a47e20fe4b9691dc79a361d6ab38967a00326b90c5cceb6495",
+  "bytes": 23844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
