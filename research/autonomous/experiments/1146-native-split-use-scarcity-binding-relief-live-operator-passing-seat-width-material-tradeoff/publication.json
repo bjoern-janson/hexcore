@@ -1,0 +1,11 @@
+{
+  "ident": 1146,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-seat-width-material-tradeoff",
+  "verdict": "Genuine wide seating helps only at the corresponding physical load envelope.",
+  "bundle_sha256": "53ca82b225e323e406ffd20779b5fb4e28c26c1637fcf26f325d05bf12116dcb",
+  "bytes": 17437,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
