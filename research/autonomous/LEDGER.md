@@ -1016,6 +1016,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1010 · native-split-use-scarcity-binding-relief-live-operator-passing-embedded-receipt-integration | [Frozen assay and full archive](experiments/1010-native-split-use-scarcity-binding-relief-live-operator-passing-embedded-receipt-integration/) | Writing receipt information into already-needed material cannot generally replace a genuine separate record. | 1010 |
 | 1011 · native-split-use-scarcity-binding-relief-live-operator-passing-constrained-material-scratch | [Frozen assay and full archive](experiments/1011-native-split-use-scarcity-binding-relief-live-operator-passing-constrained-material-scratch/) | True material redundancy can make an embedded bit useful, at the cost of a smaller admissible family. | 1011 |
 | 1012 · native-split-use-scarcity-binding-relief-live-operator-passing-zero-error-option-record | [Frozen assay and full archive](experiments/1012-native-split-use-scarcity-binding-relief-live-operator-passing-zero-error-option-record/) | The needed retained alphabet can grow when later physical motion creates overlapping side-information fibers. | 1012 |
+| 1013 · native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design | [Frozen assay and full archive](experiments/1013-native-split-use-scarcity-binding-relief-live-operator-passing-coded-prework-co-design/) | Paid greater physical preparation can reduce the necessary history alphabet, but not uniformly. | 1013 |
 
 ## Consolidation rule
 
