@@ -963,6 +963,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 957 · native-split-use-scarcity-binding-relief-live-operator-passing-hub-active-width | [Frozen assay and full archive](experiments/957-native-split-use-scarcity-binding-relief-live-operator-passing-hub-active-width/) | The same parked locks can be physically reassigned at an occupied hub, halving the conjectured width. | 957 |
 | 958 · native-split-use-scarcity-binding-relief-live-operator-passing-hub-exchange-gap | [Frozen assay and full archive](experiments/958-native-split-use-scarcity-binding-relief-live-operator-passing-hub-exchange-gap/) | A real exposing gap increases required locks; a longer truly sealed act does not. | 958 |
 | 959 · native-split-use-scarcity-binding-relief-live-operator-passing-fragmented-exposure-escrow | [Frozen assay and full archive](experiments/959-native-split-use-scarcity-binding-relief-live-operator-passing-fragmented-exposure-escrow/) | Separate short openings can compose into a real leak when intermediate stock survives. | 959 |
+| 960 · native-split-use-scarcity-binding-relief-live-operator-passing-transit-drain-lock-integration | [Frozen assay and full archive](experiments/960-native-split-use-scarcity-binding-relief-live-operator-passing-transit-drain-lock-integration/) | A genuine directed drain restores service but loses to simpler continuous capture scope. | 960 |
 
 ## Consolidation rule
 

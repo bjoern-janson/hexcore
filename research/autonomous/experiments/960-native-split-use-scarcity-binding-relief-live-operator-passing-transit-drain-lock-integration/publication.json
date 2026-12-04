@@ -1,0 +1,11 @@
+{
+  "ident": 960,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-transit-drain-lock-integration",
+  "verdict": "Real directional drain restores service but cannot replace the low-width physically sealed transfer.",
+  "bundle_sha256": "f93b0f6b1b321c9375e15d8739b42c2e592e7936454575aa691c42708f068848",
+  "bytes": 10745,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
