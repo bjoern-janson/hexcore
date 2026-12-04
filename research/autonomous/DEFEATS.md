@@ -175,3 +175,5 @@ Verified entries will be appended with their backfilled evidence.
 - **831–840.** Physical expiry as better than honest feasibility, present occupancy as provenance, reversible contact as automatically prefix-safe, fixed scratch as exact, sampled cross-cell sharing as guaranteed advantage and a truthful old fit as currently captured all fail controls. [Consolidation 084](consolidations/084.md).
 
 - **841–850.** Movement as a surrogate for refusal, small fixed phase circuits as universal at scale, table compression as sensor removal, fair advancement as guaranteed paired coverage and an old match as live authority all fail controls. [Consolidation 085](consolidations/085.md).
+
+- **851–860.** Restored material as restored phase, fixed binary port type as universal, old authority as current authorization and one-change scope as arbitrary isolation all fail. [Consolidation 086](consolidations/086.md).

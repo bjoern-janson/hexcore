@@ -187,3 +187,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **831–840.** Scoped motion can replace a signal lane, exact blind choice has a 5/6 ceiling, and actual local fit can stop a reversible same-stock search across a bounded new role family. [Consolidation 084](consolidations/084.md).
 
 - **841–850.** Authentic refusal advances physical traversal; adjacent edge exchange composes a tested one-bit orbit hierarchy, and a single conserved stock can scout and bind a real splice under scoped return. [Consolidation 085](consolidations/085.md).
+
+- **851–860.** Authentic reversible entry removes a full footprint and traversal, actual incoming edges can carry phase, and real held contact survives an otherwise scope-erasing return. [Consolidation 086](consolidations/086.md).

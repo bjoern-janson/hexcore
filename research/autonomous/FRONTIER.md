@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–850 are published. Start after the newest completed ledger entry; study 851 is the first planned step after this checkpoint.
-2. The first 850 studies are consolidated. Consolidate at 860 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–860 are published. Start after the newest completed ledger entry; study 861 is the first planned step after this checkpoint.
+2. The first 860 studies are consolidated. Consolidate at 870 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -221,3 +221,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: real growth with one medium
 
 [085](consolidations/085.md) and [integration 072](integration/single-medium-live-splice/) establish where short phase, true geometry, scoped observation and one-medium travel genuinely remove control or material. [Frozen study 851](frontier/851-protocol.md) challenges the boundary-footprint and right-lap cost with actual incident operations immediately upon entry.
+
+## Latest consolidation: entry, contained observations, and genuine learning frontier
+
+[086](consolidations/086.md) and [integration 073](integration/carried-entry-and-return/) remove a full dock reference without claiming plant history is free. [Frozen study 861](frontier/861-protocol.md) tests learning a previously unknown same-stock permutation from actual repeated fit, with ordinary relational inference as a strong baseline.

@@ -230,3 +230,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [084: chance, fit and real orbit](consolidations/084.md) separates old evidence from current constructive capacity and distinguishes observation width from the cost of interacting sequentially.
 
 [085: actual growing orbits](consolidations/085.md) separates simultaneous medium count, retained scope, observation, time and the cost of compiling actual geometric support.
+
+[086: physical entry and historic contact](consolidations/086.md) compares true retained information with its apparent replacement by a new receipt, and documents exactly when either stored bit or kept contact works.

@@ -191,3 +191,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 084](consolidations/084.md) records exact blind approximation, late correction aliases, and a real reversible search with genuine fit capture.
 
 [Consolidation 085](consolidations/085.md) compares finite periodic search, stock-dependent recursion, real rendezvous and one-medium splice search.
+
+[Consolidation 086](consolidations/086.md) verifies a genuinely shorter scout and role-conditioned observations, while retaining failures of stale contact and fixed wiring.

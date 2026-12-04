@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let the stock itself carry a reversible entry](research/autonomous/consolidations/086.md). This removes a full saved placement. A genuine old contact may also replace a phase bit, but a new return cannot certify an overwritten phase.
+
 - [Bounded result: let one real stock find and test a splice](research/autonomous/consolidations/085.md). A reversible scout can replace a second live medium, but pays retained dock scope and actual travel. Honest fairness alone does not ensure the required contacts meet.
 
 - [Bounded result: let a genuine fit stop exploration](research/autonomous/consolidations/084.md). A reversible finite cell can try a new same-stock shape without predicting it. A late fit notice is not the same as physically capturing the shape.
