@@ -1,0 +1,11 @@
+{
+  "ident": 1155,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-contact-deadzone",
+  "verdict": "Real opposing contact does not outperform ordinary fixed local friction.",
+  "bundle_sha256": "2fa5de6f0dc07c507ed3a6e88b33563aa5529dfb9f223bde8bbea9fb9854686c",
+  "bytes": 142170,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

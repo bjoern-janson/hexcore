@@ -1158,6 +1158,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1152 · native-split-use-scarcity-binding-relief-live-operator-passing-reserve-set-friction | [Frozen assay and full archive](experiments/1152-native-split-use-scarcity-binding-relief-live-operator-passing-reserve-set-friction/) | True remaining work can replace a separate friction history. | 1152 |
 | 1153 · native-split-use-scarcity-binding-relief-live-operator-passing-reserve-force-coupling | [Frozen assay and full archive](experiments/1153-native-split-use-scarcity-binding-relief-live-operator-passing-reserve-force-coupling/) | Initial actual force does not certify full motion. | 1153 |
 | 1154 · native-split-use-scarcity-binding-relief-live-operator-passing-retained-partial-stroke | [Frozen assay and full archive](experiments/1154-native-split-use-scarcity-binding-relief-live-operator-passing-retained-partial-stroke/) | Retaining physically partial motion fails to justify custody in the tested scenarios. | 1154 |
+| 1155 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-contact-deadzone | [Frozen assay and full archive](experiments/1155-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-contact-deadzone/) | Real opposing contact does not outperform ordinary fixed local friction. | 1155 |
 
 ## Consolidation rule
 
