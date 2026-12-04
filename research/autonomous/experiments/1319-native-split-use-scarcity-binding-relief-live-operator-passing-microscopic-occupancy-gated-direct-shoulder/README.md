@@ -1,0 +1,5 @@
+# Study 1319: present physical vacancy can replace a separate neutral marker
+
+An actually unloaded signed shoulder can switch directly when opposite pressure supplies genuine reorientation work. No extra unset state is required. Prevailing compatible orientation can simply stay, so repeated work does not pay unnecessary latching. With 3,040 finite timed slices and actual two-leg states, direct current-vacancy coupling allows 495 round trips versus 468 by genuine neutral-release comparator and 84 with fixed orientation. It adds 29 and loses 2 against the neutral design, so it is a useful exact reduction in some cycles, not a universal equivalence.
+
+The safety result depends on truth at the actual switching event. Unconditional overwrite admits a possible harmful scope change in 1,401 slices. Reusing an old vacancy receipt still admits one in 570; the correctly occupancy-gated direct and neutral designs admit none. Actual other custody may be held while the work changes phase, and true usable turning work is not supplied by a history bit.

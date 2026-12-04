@@ -1322,6 +1322,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1316 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-potential-assisted-support-mass | [Frozen assay and full archive](experiments/1316-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-potential-assisted-support-mass/) | Expose genuine downhill work and conservation in closed cycles. | 1316 |
 | 1317 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-sign-sensitive-earned-support | [Frozen assay and full archive](experiments/1317-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-sign-sensitive-earned-support/) | Test reverse direction against actual signed earned support. | 1317 |
 | 1318 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-shoulder-at-unload | [Frozen assay and full archive](experiments/1318-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-shoulder-at-unload/) | Rearm a signed shoulder using genuine unload and retained contact work. | 1318 |
+| 1319 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-occupancy-gated-direct-shoulder | [Frozen assay and full archive](experiments/1319-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-occupancy-gated-direct-shoulder/) | Replace a separate neutral marker with actual current vacancy. | 1319 |
 
 ## Consolidation rule
 
