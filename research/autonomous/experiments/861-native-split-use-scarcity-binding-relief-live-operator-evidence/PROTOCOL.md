@@ -1,0 +1,3 @@
+# 861: Can repeated genuine fitting create a reusable operation rather than a remembered output?
+
+A real conserved medium can explore shapes and bind compatible traversals, but those achievements still use a known move basis. Next test an operator unknown to the controller: a stable or changing physical permutation of positions. Genuine same-stock fitting gives actual before/after stock, not an operator label. Ask when a reusable transformation can be constructed before identifying each position, and whether a trace of a successful path earns transfer beyond ordinary relational evidence and actual physical expressivity.

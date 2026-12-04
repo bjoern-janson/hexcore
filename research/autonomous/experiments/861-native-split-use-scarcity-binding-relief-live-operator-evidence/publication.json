@@ -1,0 +1,11 @@
+{
+  "ident": 861,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-evidence",
+  "verdict": "Actual fit reveals a reusable operator only up to the distinctions it exercised.",
+  "bundle_sha256": "67077e15f52892e698de4099b5ef34e0c78f6a8c40e393749e6215b0204cddb7",
+  "bytes": 143814,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
