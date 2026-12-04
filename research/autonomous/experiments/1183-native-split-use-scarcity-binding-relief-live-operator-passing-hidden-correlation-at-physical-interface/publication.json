@@ -1,0 +1,11 @@
+{
+  "ident": 1183,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface",
+  "verdict": "Matching pairwise records does not preserve physical contingent control.",
+  "bundle_sha256": "d3598c2a690a50b5398bb9aa7fa016fe3e98b975186b7ca49001d33d0a62cbd5",
+  "bytes": 18079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

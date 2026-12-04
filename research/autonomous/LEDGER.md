@@ -1186,6 +1186,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1180 · native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration | [Frozen assay and full archive](experiments/1180-native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration/) | Combined same-port stock serves two real tasks without a separate trail in this fixture. | 1180 |
 | 1181 · native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options | [Frozen assay and full archive](experiments/1181-native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options/) | Equal first service leaves genuinely different later opportunities. | 1181 |
 | 1182 · native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate | [Frozen assay and full archive](experiments/1182-native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate/) | Physical continuation certificates need the distinctions that change joint options. | 1182 |
+| 1183 · native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface | [Frozen assay and full archive](experiments/1183-native-split-use-scarcity-binding-relief-live-operator-passing-hidden-correlation-at-physical-interface/) | Matching pairwise records does not preserve physical contingent control. | 1183 |
 
 ## Consolidation rule
 

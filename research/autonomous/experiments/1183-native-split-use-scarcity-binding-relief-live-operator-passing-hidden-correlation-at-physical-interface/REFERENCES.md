@@ -1,0 +1,6 @@
+## Primary context
+
+- [Kaelbling, Littman and Cassandra, Planning and Acting in Partially Observable Stochastic Domains](https://cs.brown.edu/research/pubs/techreports/reports/96/cs96-08.pdf). The hidden-state belief supports planning for the given process. Here the exact finite belief must include the resource and actual actuator interface; observation of a useful prediction is not itself a physical intervention.
+- [de Alfaro and Henzinger, Interface Automata](https://research-explorer.ista.ac.at/record/4622). Composition can depend on component assumptions and guarantees, not merely standalone observed success. The present scoped finite examples price travel, physical energy and remaining role support at an interface.
+- [Littman, Sutton and Singh, Predictive Representations of State](https://proceedings.neurips.cc/paper/2001/hash/1e4d36177d71bbb3558e43af9577d70e-Abstract.html). Action-conditional tests can represent state. Restricting the tests to physically attainable resource-bounded continuations relates to the same principle; this note does not claim a new general representation theory.
+- [Chatterjee and Doyen, Energy Parity Games](https://arxiv.org/abs/1001.5183). Resource-constrained games already combine Boolean acceptance with quantitative availability. The narrower assays here compare what can be removed or relocated across physical designs.
