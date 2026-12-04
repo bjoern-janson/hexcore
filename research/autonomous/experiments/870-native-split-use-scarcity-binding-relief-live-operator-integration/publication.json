@@ -1,0 +1,11 @@
+{
+  "ident": 870,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-integration",
+  "verdict": "Real local probes repair a learned operation only within an intact edit family.",
+  "bundle_sha256": "190994c844f9374f787e6a57038aad022afa57d5d218b60f1daa40c6688b7751",
+  "bytes": 240729,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

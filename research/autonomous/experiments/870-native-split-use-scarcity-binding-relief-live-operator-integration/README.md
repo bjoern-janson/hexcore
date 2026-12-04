@@ -1,0 +1,5 @@
+# 870: Real local probes repair a learned operation only within an intact edit family
+
+A genuine short calibration learned a previously unknown permutation from accepted same-stock shapes. One physical alternating probe on an intact six-site line recovered all offered disjoint changes at the loose budget, costing 977 attempted diagnostic contacts versus 2,033 for ordinary general re-fit at identical downstream service. Under the tighter line budget neutral search reached 392 offers, targeted contact 646, and ordinary re-fit 718: the simpler flexible route is stronger at that deadline. On the tight intact ring, an acyclic probe sequence accepted 776 of 1,280, versus 641 for general re-fit. Challenging actual overlapping moves produced confidently wrong scoped continuations; fit rejected/corrected them when actuators and time allowed. With actual output access revoked, even known exact targets remained unreachable. The medium uses supplied real swap geometry; no open-ended learning claim follows.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

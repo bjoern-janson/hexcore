@@ -873,6 +873,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 867 · native-split-use-scarcity-binding-relief-live-operator-edge-probe | [Frozen assay and full archive](experiments/867-native-split-use-scarcity-binding-relief-live-operator-edge-probe/) | One fresh alternating stock can identify any single adjacent edit. | 867 |
 | 868 · native-split-use-scarcity-binding-relief-live-operator-matching-probe | [Frozen assay and full archive](experiments/868-native-split-use-scarcity-binding-relief-live-operator-matching-probe/) | Acyclic coloring is exactly the measurement boundary for disjoint swaps. | 868 |
 | 869 · native-split-use-scarcity-binding-relief-live-operator-matching-options | [Frozen assay and full archive](experiments/869-native-split-use-scarcity-binding-relief-live-operator-matching-options/) | An ambiguous matching can still force useful new work. | 869 |
+| 870 · native-split-use-scarcity-binding-relief-live-operator-integration | [Frozen assay and full archive](experiments/870-native-split-use-scarcity-binding-relief-live-operator-integration/) | Real local probes repair a learned operation only within an intact edit family. | 870 |
 
 ## Consolidation rule
 

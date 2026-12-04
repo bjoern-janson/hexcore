@@ -1,0 +1,3 @@
+# 870: Can a conserved medium earn and repair an unknown local operation?
+
+Compose actual accepted same-stock work (861), set-level scope-conditioned evidence (862), independent multi-edit probing (868), and common-output continuation despite unresolved identity (869). Start with an unknown fixed physical permutation and actually learn it through genuine fits. After real local edits, test whether physically chosen separating probes repair service more cheaply than learning from scratch, without measuring any fictional future operator label. Include wrong-scope mixtures and genuinely lost execution access. Reject an appealing synthesis if simple retained work is as good.
