@@ -1,0 +1,11 @@
+{
+  "ident": 1391,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-self-formed-frame-versus-absolute-task",
+  "verdict": "Test a physically formed relative frame against independent absolute tasks.",
+  "bundle_sha256": "b71756a6c82871614c37996c14378814d78e513a5015684c10c6cdaf7aa0819e",
+  "bytes": 468577,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,5 @@
+# A formed frame is not an absolute address
+
+On symmetric closed rings with real mobile stock and saturating local contact, 157 of 160 runs produced a complete relative frame at the 1024-step horizon. Only 27 produced the independently selected absolute address. Exact rotational orbit tests establish a 1/n hit probability conditional on a unique selected pin and an independent uniform target on a ring of n sites. There is no information about the absent target in a symmetry break. The preinstalled relative frame completed 160/160 with 990 measured work units, versus 28,938 for formation: removing installation is not removing work.
+
+Extra ingress separated unique-pin and single-cluster outcomes (157 versus 152). The explicit walking audit must pay actual movement, and can certify less than an atomic snapshot. See the amendment for the corrected measurement and independent target stream. The substrate supplies ring geometry, local contact response, and saturation stock; neither absolute task inference nor a performance win was demonstrated.
