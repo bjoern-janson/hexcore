@@ -1,0 +1,11 @@
+{
+  "ident": 717,
+  "slug": "native-split-robust-center",
+  "verdict": "Directed physical reach sets exact minimum transport time for blind first service.",
+  "bundle_sha256": "16140e2e669d6d332733bef04336ba1f6eab2e5aae0084534fdd1c6baf00cd49",
+  "bytes": 6701,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
