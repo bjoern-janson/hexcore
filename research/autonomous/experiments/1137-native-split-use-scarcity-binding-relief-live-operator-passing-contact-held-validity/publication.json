@@ -1,0 +1,11 @@
+{
+  "ident": 1137,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-held-validity",
+  "verdict": "Real scope holds protect earlier observation only until breach.",
+  "bundle_sha256": "e9e745932994d7fd69d9802ca70e144c64d6083799939fc083fb9b0f8fe22d95",
+  "bytes": 25611,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

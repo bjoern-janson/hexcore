@@ -1140,6 +1140,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1134 · native-split-use-scarcity-binding-relief-live-operator-passing-loaded-threshold-diagnostic | [Frozen assay and full archive](experiments/1134-native-split-use-scarcity-binding-relief-live-operator-passing-loaded-threshold-diagnostic/) | A true loaded threshold can replace exact sensing when its deadline contact fits. | 1134 |
 | 1135 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-observation | [Frozen assay and full archive](experiments/1135-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-observation/) | Affordable action classes determine the minimal useful observation. | 1135 |
 | 1136 · native-split-use-scarcity-binding-relief-live-operator-passing-real-prefix-diagnostic | [Frozen assay and full archive](experiments/1136-native-split-use-scarcity-binding-relief-live-operator-passing-real-prefix-diagnostic/) | Genuine compatible prework can reveal the information a charge read cannot. | 1136 |
+| 1137 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-held-validity | [Frozen assay and full archive](experiments/1137-native-split-use-scarcity-binding-relief-live-operator-passing-contact-held-validity/) | Real scope holds protect earlier observation only until breach. | 1137 |
 
 ## Consolidation rule
 
