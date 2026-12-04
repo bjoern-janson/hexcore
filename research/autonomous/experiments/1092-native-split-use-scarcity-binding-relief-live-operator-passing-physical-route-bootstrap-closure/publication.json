@@ -1,0 +1,11 @@
+{
+  "ident": 1092,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-route-bootstrap-closure",
+  "verdict": "Monotone reach closure overstates actual finite supported traversal, and first local opening is not always enough.",
+  "bundle_sha256": "33f7244c1158bd3816f2eeeba178235a3daa34b697cc840bed5bab1918acc4bc",
+  "bytes": 19807,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
