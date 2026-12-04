@@ -1,0 +1,11 @@
+{
+  "ident": 1264,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mobile-actuator-options-after-role-switch",
+  "verdict": "The same completed shape can leave different physically reachable future roles.",
+  "bundle_sha256": "690bbf814d6963314748fb62671b93940bca11d242aba468909f3a994960f1a6",
+  "bytes": 114300,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
