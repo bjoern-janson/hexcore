@@ -1,0 +1,11 @@
+{
+  "ident": 806,
+  "slug": "native-split-use-scarcity-binding-relief-functional-deadline",
+  "verdict": "True deadlines defeat untimed functional capture.",
+  "bundle_sha256": "66d6fab971ad9dd85bfccc09dbeeb968f87547f8cdd6e469c01ed9ee208986a1",
+  "bytes": 6635,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
