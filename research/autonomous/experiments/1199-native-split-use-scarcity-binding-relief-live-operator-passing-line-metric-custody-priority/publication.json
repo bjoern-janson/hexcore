@@ -1,0 +1,11 @@
+{
+  "ident": 1199,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-line-metric-custody-priority",
+  "verdict": "A one-sided line orders custody without making far units cheap.",
+  "bundle_sha256": "d827be91a1c8858c25db7aa8f2d1544cf91bdf016d3aa431ff31096311d47cb6",
+  "bytes": 124329,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
