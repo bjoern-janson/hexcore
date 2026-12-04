@@ -1,0 +1,11 @@
+{
+  "ident": 1493,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-carried-pose-working-bit",
+  "verdict": "Actual same-carrier pose can replace a separate tag, but genuine alignment and scope changes erase its signal.",
+  "bundle_sha256": "9467e4a20a48637cfcbc5c78acdaa8aa8ac3cf876782c9f130b030f471c537b9",
+  "bytes": 59181,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

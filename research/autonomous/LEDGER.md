@@ -1496,6 +1496,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1490 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-memory-sequence-integration | [Frozen assay and full archive](experiments/1490-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-memory-sequence-integration/) | Lawful real state change reduces retained bits without creating missing physical sequences. | 1490 |
 | 1491 · native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight | [Frozen assay and full archive](experiments/1491-native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight/) | Early history elimination can leave real transient control or phase state. | 1491 |
 | 1492 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit | [Frozen assay and full archive](experiments/1492-native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit/) | Real traveled line can retain a working bit but merging or timing overlap erases it. | 1492 |
+| 1493 · native-split-use-scarcity-binding-relief-live-operator-passing-carried-pose-working-bit | [Frozen assay and full archive](experiments/1493-native-split-use-scarcity-binding-relief-live-operator-passing-carried-pose-working-bit/) | The same carrier pose can hold a working bit on one path but true alignment erases it. | 1493 |
 
 ## Consolidation rule
 
