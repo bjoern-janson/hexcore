@@ -998,6 +998,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 992 · native-split-use-scarcity-binding-relief-live-operator-passing-independent-handedness-bound | [Frozen assay and full archive](experiments/992-native-split-use-scarcity-binding-relief-live-operator-passing-independent-handedness-bound/) | Independent real handedness mostly constrains physical viability rather than requiring additional sensing. | 992 |
 | 993 · native-split-use-scarcity-binding-relief-live-operator-passing-moving-handedness-scope | [Frozen assay and full archive](experiments/993-native-split-use-scarcity-binding-relief-live-operator-passing-moving-handedness-scope/) | Individually viable assemblies may have no real transition between recurrent scopes. | 993 |
 | 994 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-layout-transport | [Frozen assay and full archive](experiments/994-native-split-use-scarcity-binding-relief-live-operator-passing-physical-layout-transport/) | Moving actual neighbor stock can repair some true layout switches, unlike a nominal identity alignment. | 994 |
+| 995 · native-split-use-scarcity-binding-relief-live-operator-passing-bounded-live-edit-hold | [Frozen assay and full archive](experiments/995-native-split-use-scarcity-binding-relief-live-operator-passing-bounded-live-edit-hold/) | Waiting during genuine continuing service does not enlarge the safe edit envelope in the studied layouts. | 995 |
 
 ## Consolidation rule
 
