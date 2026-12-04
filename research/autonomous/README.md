@@ -175,3 +175,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 076](consolidations/076.md) characterizes physically consumptive joint service and the scope of randomized compensation. [Integration 063](integration/committed-consumptive-choice/) attaches it to true commitment and observation timing.
 
 [Consolidation 077](consolidations/077.md) keeps exact randomized opportunities distinct from constructed persistence. [Integration 064](integration/true-scope-mode-reset/) records a timed real mode reset and its physical costs.
+
+[Consolidation 078](consolidations/078.md) tests conserved scarcity feedback against stronger controls and then follows real vacancy through continuous repair. [Integration 065](integration/live-binding-bridge/) handles actual spare custody.

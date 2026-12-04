@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: preserve real service while replacing a failed binding](research/autonomous/consolidations/078.md). Actual bilateral access, vacancy transport and a physical compatible spare can remove some steering. Genuine contact lead and continuous overlap are still required.
+
 - [Bounded result: keep a choice within its real scope, not forever](research/autonomous/consolidations/077.md). A genuine held choice improves a finite robust task, but carrying it after observed work can make the next scope predictable. Actual resets, timing and stock matter.
 
 - [Bounded result: spending an option changes what adaptation can guarantee](research/autonomous/consolidations/076.md). In a consumptive model, genuine randomness helps against precommitted futures but loses that benefit as future demand can observe and react. Actual reuse is a different physical mechanism.

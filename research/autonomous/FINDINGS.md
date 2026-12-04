@@ -171,3 +171,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **751–760.** Exact same-plant causal ratios and regret distinguish impossibility from useful adaptation. Genuine precommit timing supports randomized protections that honest action exposure can remove. [Consolidation 076](consolidations/076.md).
 
 - **761–770.** Actual anonymous fit and simple mode state can match full finite randomized control. Three modes are sharp in one family; genuine current boundary and real refill/reset support scoped recurring reuse. [Consolidation 077](consolidations/077.md).
+
+- **771–780.** True bilateral access, genuine seeded vacancy and continuous support overlap replace selected state or control within physical scope. Honest live motion and separate relief enable bounded durable repair. [Consolidation 078](consolidations/078.md).

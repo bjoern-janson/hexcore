@@ -1,0 +1,3 @@
+# Prospective study 781: Can true local strain supply enough early warning?
+
+Replace 780's assumed lead event with genuinely accumulating local deformation in a model containing both recoverable strain and actual sudden rupture. Compare actual emission, paid conventional sampling, reactive mobility and explicitly matched presence of an independently current bound. Freeze shared-prefix relapse cases and measure service, false dispatch and physically consumed travel. The cue can report actual strain without knowing whether the future will deepen it. Compare in changed topology without silently retaining the old signal-to-repair relationship.

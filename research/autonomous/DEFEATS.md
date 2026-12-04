@@ -159,3 +159,5 @@ Verified entries will be appended with their backfilled evidence.
 - **751–760.** Real local use as automatically nonconsumptive, one finite spare as universal insurance, late refund as available capacity, fixed reserves as exact, randomized expected value as a guarantee on each run, and oblivious future as a description of a physically reactive environment all fail matched controls. [Consolidation 076](consolidations/076.md).
 
 - **761–770.** Two-epoch randomized protection as horizon-universal, harmonic static threshold as general controller, raw new randomness as real persistence, and one revealed mode as safe indefinitely all fail. [Consolidation 077](consolidations/077.md).
+
+- **771–780.** Local depletion as durable optimization, authentic first hits as joint matching, independent seeds as safe globally, temporary fix as free durable vacancy, endpoints as continuous support and same spare as automatically ready for a second failure all fail matched controls. [Consolidation 078](consolidations/078.md).
