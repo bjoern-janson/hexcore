@@ -1282,6 +1282,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1276 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-overlapping-load-neutrals | [Frozen assay and full archive](experiments/1276-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-overlapping-load-neutrals/) | Expose the real deadline for separating admission from custody. | 1276 |
 | 1277 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-borrowed-berth-under-overlap | [Frozen assay and full archive](experiments/1277-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-borrowed-berth-under-overlap/) | Borrow an empty berth through genuine load-supported admission. | 1277 |
 | 1278 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-borrowed-berth-return-spring | [Frozen assay and full archive](experiments/1278-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-borrowed-berth-return-spring/) | Measure real return spring timing against keeping the borrowed pose. | 1278 |
+| 1279 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-home-free-berth-release | [Frozen assay and full archive](experiments/1279-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-home-free-berth-release/) | Remove seat-specific homes with true duplicate release. | 1279 |
 
 ## Consolidation rule
 
