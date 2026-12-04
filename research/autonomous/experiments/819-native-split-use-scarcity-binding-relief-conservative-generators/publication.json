@@ -1,0 +1,11 @@
+{
+  "ident": 819,
+  "slug": "native-split-use-scarcity-binding-relief-conservative-generators",
+  "verdict": "A safe four-site rewrite defeats fixed pair movement even with fixed scratch.",
+  "bundle_sha256": "24386474fd1ba1a63d23f29114c3a358776c4f0a070b87e2942201213e2b79eb",
+  "bytes": 9062,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

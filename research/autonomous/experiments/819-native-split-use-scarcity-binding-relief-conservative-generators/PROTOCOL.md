@@ -1,0 +1,3 @@
+# 819: How much safe local recovery can be implemented as pairwise motion?
+
+Study 818 suggested that any order-preserving stock-conserving local update moves one live discrepancy without flipping it. Can the simplest physical primitive, move one real unit from an occupied source into a vacant destination, express every safe equal-stock rewrite on a small cell, or are there safe rewrites whose local architecture still demands higher-arity coupling? Test no auxiliary slots, then genuine fixed site permutations as a stronger comparator, then one real neutral auxiliary slot initially empty and returned empty. Charging site and interaction count, do not call a controller eliminated if a state-dependent pair choice replaces fixed wiring.
