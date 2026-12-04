@@ -1,0 +1,11 @@
+{
+  "ident": 1351,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-return-selector",
+  "verdict": "Form local return selectors through actual passages.",
+  "bundle_sha256": "f790d607d9d1e9d2a2dc8731ccbdb545daf8ce480dacfa5eb24cec1069ba91be",
+  "bytes": 14754,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
