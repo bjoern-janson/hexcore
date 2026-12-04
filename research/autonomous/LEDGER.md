@@ -552,6 +552,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 546 · native-threat-seats-brace | [Frozen assay and full archive](experiments/546-native-threat-seats-brace/) | The actual first incoming hop can seat its own blocking brace; delayed catch and distant travel fail, while the tested scope needs no separate seating action. | 546 |
 | 547 · native-receipt-headroom | [Frozen assay and full archive](experiments/547-native-receipt-headroom/) | Actual resident bearing restores truthful seating and rearm from all three-stock starts; crossing-only stalls on a full berth, and empty/changed stock has separate deficits. | 547 |
 | 548 · native-custody-release | [Frozen assay and full archive](experiments/548-native-custody-release/) | A genuine local read permits ordinary unprotected release and rearm, whereas ready-only or next-use-ready cannot satisfy the old output obligation. | 548 |
+| 549 · native-shared-output-custody | [Frozen assay and full archive](experiments/549-native-shared-output-custody/) | Conservative handoff releases sender before both readers finish, but one-cell swaps lose material and no fixed mate suffices; actual recipient holds the old result. | 549 |
 
 ## Consolidation rule
 

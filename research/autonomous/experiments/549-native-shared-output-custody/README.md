@@ -1,0 +1,2 @@
+# 549. One real handoff can release the sender before both readers finish
+One honest read does not authorize erasing a result still owed to another. A conserved two-cell material exchange can relocate the old value into a shared physical receiver and immediately release the sender. But there is no fixed complementary mate for every reachable output; the physical router must be able to choose among at least three candidates.

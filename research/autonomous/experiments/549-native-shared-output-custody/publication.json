@@ -1,0 +1,11 @@
+{
+  "ident": 549,
+  "slug": "native-shared-output-custody",
+  "verdict": "Conservative handoff releases sender before both readers finish, but one-cell swaps lose material and no fixed mate suffices; real recipient holds old result.",
+  "bundle_sha256": "ddc58f2328bed57fa52e0ed8c2e61746cec3e06a6377f42efb3697db46092ab1",
+  "bytes": 15599,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
