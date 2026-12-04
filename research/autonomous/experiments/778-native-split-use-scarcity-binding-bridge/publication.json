@@ -1,0 +1,11 @@
+{
+  "ident": 778,
+  "slug": "native-split-use-scarcity-binding-bridge",
+  "verdict": "A real bridge can preserve service while repair runs only if it leaves the actual vacancy free.",
+  "bundle_sha256": "a3f4a8b1eba0e632241be3bc23dc33bff66f059c44d4643c9b46922054c69596",
+  "bytes": 8977,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
