@@ -1,0 +1,11 @@
+{
+  "ident": 1131,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-generated-order",
+  "verdict": "Contact-generated order improves productive motion but not sterile travel.",
+  "bundle_sha256": "aebdc05999b5f78bdb1f20c3a0d1407d9953ae17ae5f8f8370a371228a9d84bc",
+  "bytes": 97940,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
