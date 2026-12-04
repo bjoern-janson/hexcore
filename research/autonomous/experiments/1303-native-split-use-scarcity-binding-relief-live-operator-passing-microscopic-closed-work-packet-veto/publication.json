@@ -1,0 +1,11 @@
+{
+  "ident": 1303,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-closed-work-packet-veto",
+  "verdict": "Instantaneous charge capacity is not a cumulative work limit.",
+  "bundle_sha256": "8163aea760045113f704bcb7a5576adae363555379978e3c658465c9c54395af",
+  "bytes": 22727,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,5 @@
+# Study 1303: cap on charge is not cap on actual work over the full stroke
+
+With the same instantaneous storage capacity, an openly refillable reservoir can spend more than its starting charge on one stroke, whereas a genuinely detached packet cannot. The open source permits 425 of 768 contested crossings, versus 228 sealed; the initial safe-open feasibility goes the other way (752 versus 528) because more energy can aid legitimate service too. Per-attempt new supply plus real old residue permits 406 crossings. A real dump costs a tick and lowers open feasibility to 232. No arm is given credit for continuing an unsafe first episode as if nothing happened.
+
+In repeated trials, authentic return consumes stored work needed for reverse motion; recharge at the actual dock must replenish it. Sealing reduces cumulative authority but may stop later legitimate work when there is no replenishment. Positive source flow, inventory, energy dissipation, true detach and paid return remain explicit. The packet does not infer a future veto.
