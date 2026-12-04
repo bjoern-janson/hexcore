@@ -1,0 +1,11 @@
+{
+  "ident": 880,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-residue-integration",
+  "verdict": "Reuse plus real fresh rescue composes; reuse alone strands work.",
+  "bundle_sha256": "f34904fe0aa3704e962316ecf7c4fc8fe4049a7bd588c3e8348de487c5367323",
+  "bytes": 42494,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
