@@ -1,0 +1,11 @@
+{
+  "ident": 1257,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-constructive-half-ring-locality-lower-bound",
+  "verdict": "Exact local correction can require material information almost half a ring away.",
+  "bundle_sha256": "0beead62316925231150fc021c4a788c38ca1ba048bde967521aba115ae14fd7",
+  "bytes": 45258,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
