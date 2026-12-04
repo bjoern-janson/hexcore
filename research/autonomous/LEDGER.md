@@ -1237,6 +1237,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1231 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-exclusion-carriage | [Frozen assay and full archive](experiments/1231-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-exclusion-carriage/) | A real accompanying particle serves beyond microscopic exclusion. | 1231 |
 | 1232 · native-split-use-scarcity-binding-relief-live-operator-passing-repeat-contact-versus-durable-carriage | [Frozen assay and full archive](experiments/1232-native-split-use-scarcity-binding-relief-live-operator-passing-repeat-contact-versus-durable-carriage/) | Repeat physical adjacency can replace durable carriage in the synchronous lattice. | 1232 |
 | 1233 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carriage-unsampled-hops | [Frozen assay and full archive](experiments/1233-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carriage-unsampled-hops/) | Present contact replaces binding only if it can physically act. | 1233 |
+| 1234 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-inlet-contact-alias | [Frozen assay and full archive](experiments/1234-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-inlet-contact-alias/) | Two truthful inlet contacts can require opposite first allocations. | 1234 |
 
 ## Consolidation rule
 

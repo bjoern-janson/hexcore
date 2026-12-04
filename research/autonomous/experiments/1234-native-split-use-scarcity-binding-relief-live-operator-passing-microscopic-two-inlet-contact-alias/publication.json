@@ -1,0 +1,11 @@
+{
+  "ident": 1234,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-inlet-contact-alias",
+  "verdict": "Two truthful inlet contacts can require opposite first allocations.",
+  "bundle_sha256": "4cf0802670925be8cbd8fdf8f4ff8570500c77a379ef45ac1d9e307f39585e47",
+  "bytes": 7216,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
