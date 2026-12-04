@@ -201,3 +201,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 089](consolidations/089.md) compares colored physical composition, paid observability, affordable contingent service, and material return under scoped custody.
 
 [Consolidation 090](consolidations/090.md) records bounded passive formation, true relation-based stopping, and the composed recurring material service and six-slot defeat.
+
+[Consolidation 091](consolidations/091.md) records new paired functions, true motion costs, and the composed output-scope and disturbance results.

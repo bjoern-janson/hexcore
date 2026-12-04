@@ -240,3 +240,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [089: viable contingent service](consolidations/089.md) separates honest individual access from joint action, future sequence existence from affordable online continuity, and actual discriminatory contact from the separate sensor it replaces.
 
 [090: target-free organization and invariant scope](consolidations/090.md) distinguishes honest past fit from future value, useful initial readiness from persistent service, and an actual standby certificate from obligations at every operation.
+
+[091: genuine novelty and output scope](consolidations/091.md) distinguishes usable future transfer from mere expressivity, authentic spare geometric capacity from storage/control, and paid output custody from unrelated action censorship.

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let existing preparation transfer to a new kind of output](research/autonomous/consolidations/091.md). Unchanged local organization sometimes helps new genuinely paired requests; preserved options still need real reciprocal travel, a clock, and truthful output custody.
+
 - [Bounded result: let a medium make itself ready before a request exists](research/autonomous/consolidations/090.md). Real local passage and two genuine nearby relations can form and retain useful options in a seven-slot line. The same certificate blocks a required operation in a six-slot line.
 
 - [Bounded result: keep a future option you can actually use](research/autonomous/consolidations/089.md). Individually reachable fixes can fail together, and every possible sequence can be feasible in hindsight while no affordable online policy can promise it. One genuine carried passing contact and focused return custody help in the tested medium.
