@@ -1,0 +1,7 @@
+# Composing genuinely formed shapes through an embodied carrier
+
+[Study 1410, including frozen evidence and replay](../../experiments/1410-native-split-use-scarcity-binding-relief-live-operator-passing-formed-shape-correction-composition/). [Consolidation 141](../../consolidations/141.md).
+
+A true locally joined profile made the first displacements. Real subsequent work generated the two physical signed returns that assembled a correction template. The same test body then passed through both actual interfaces. At fresh probes, a pair funnel destroyed the sufficiency of destination slot: no completed three-probe profiles out of 360 with literal slot-only correction. The actual surviving first height supplied the missing positional distinction and restored all 360 at the tested generous budget without carrying a separate input tag; a full tag also obtained 360 but paid more output-actuation slots. The height is already part of useful output, but accessing it safely and routing to the second device still cost real work. A different chute left same-height aliases, and a reader that disturbed the existing height failed despite seeing its value. Strong same-hardware conventional methods matched or beat formation and timing.
+
+This is genuine coexistence within a declared physical family. It is not unrestricted transfer, free observation, or a method for learning arbitrary hidden actuator laws. Both materials, the old-height preservation rule, correction provenance and the fitted routing interface are explicitly present.

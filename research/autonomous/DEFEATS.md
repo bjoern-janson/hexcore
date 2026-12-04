@@ -313,3 +313,7 @@ Read-only approval cannot create a hold; a physically opened alternative can int
 ## 140 · timing, causality and access do not disappear into a reversible medium
 
 A strong recipient load can be a supplied label. A redundant destructive read can manufacture the role it seems to diagnose. Logical reversal of the interior does not recover discarded exterior inputs. A minimally encoded log still needs physical mixing, and neither terminal restoration nor separately valid stages certify continuous service or a true end-to-end correction.
+
+## 141 · a new query word or a completed output is not necessarily a new learned operation
+
+Coarse complete-word scores can hide whether any genuine transition was acquired. Confounded raw signed accumulation, rationally available but physically unconstructible strokes, and attempted release without returning a blocker all defeat broad claims. Geometry can form real operators yet still lose to ordinary fitting; later outputs can lose their coordinate even while they remain physically present.

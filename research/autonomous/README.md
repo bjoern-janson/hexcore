@@ -329,3 +329,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Do not confuse changing the task with learning to solve it
 
 [Consolidation 140](consolidations/140.md) audits observation that changes the chosen role, exact exterior information for open reversal, and shared live correction. [Integration 127](integration/open-correction-live-service-integration/) tests real transport through a physically valid mount and live output. The [next preflight](frontier/1401-protocol.md) protects genuinely held-out acquisition tests from impossible exposure ceilings.
+
+## Real new operations and same-body evidence
+
+[Consolidation 141](consolidations/141.md) distinguishes new command sequences from genuinely untraversed transitions, and amortized output from legal capability. [Integration 128](integration/formed-shape-correction-composition/) demonstrates a bounded case in which two physically formed profiles compose without a duplicate input marker because the original carrier still holds a usable physical distinction.

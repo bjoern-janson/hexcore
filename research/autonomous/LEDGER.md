@@ -1594,3 +1594,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 139](consolidations/139.md) covers studies 1381–1390. [Integration 126](integration/microscopic-contact-formed-variable-arity-operator-integration/) tests actual primitive formation, forwarded work and genuine end of variable-arity input. Resume from [1391](frontier/1391-protocol.md).
 
 [Consolidation 140](consolidations/140.md) covers studies 1391–1400. [Integration 127](integration/open-correction-live-service-integration/) tests real reversible correction transport and ongoing service. Resume from the [1401 preflight](frontier/1401-protocol.md).
+
+[Consolidation 141](consolidations/141.md) covers studies 1401–1410. [Integration 128](integration/formed-shape-correction-composition/) verifies the two formed profiles on the same carrier and reuse of physical height. Resume from the [1411 preflight](frontier/1411-protocol.md).

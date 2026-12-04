@@ -384,3 +384,7 @@ Honest reception can move control into geometry. A physically changed action fam
 ## 140 · a correction has three remaining causal requirements
 
 A useful option can be retained without predicting its role in a fixed tested family. Real readout must preserve the option being measured, the required historical distinctions must still be physically accessible, and recovery must be affordable without suspending active service. These are separable failures even when the ordinary reference can compute the desired answer exactly.
+
+## 141 · separate operation acquisition, evidence for the next context, and physically legal delivery
+
+The same body's already useful height or a real returned object can retain the distinction a second act needs. This can remove duplicate state, while physical scope, lawful observation and exact action remain necessary. Held-out novelty must be counted at the unvisited transition level and checked for admissible evidence before choosing a learner.

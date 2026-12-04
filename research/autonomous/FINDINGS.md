@@ -325,3 +325,7 @@ Real receipt and ordered material delimiters can replace explicit readout/arity 
 ## 140 · preserve the original option while observing and acting
 
 Exact family-conditional recovery comes from appropriate records and reachable interfaces, not necessarily full world identification. Real separated-tap evidence, an honestly accessible earlier layer, and true service-preserving paired acts survive in their finite scopes. Their coexistence requires the actual correction arrival, valid source phase and legal use of the already committed interface. [Evidence](consolidations/140.md).
+
+## 141 · reuse already-embodied distinctions when the next operation can actually read them
+
+A carried old height can replace a separate persistent marker in a genuinely registered paired channel. The tested compound act builds both real shapes from contacts and consumes a real sensing path without damaging the height. This is conditional on physical fibers, not a universal representation trick. [Evidence](consolidations/141.md).

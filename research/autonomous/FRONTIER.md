@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 140, studies 001–1400 are published. Start after the newest completed ledger entry; study 1401 begins with an exact feasibility preflight.
-2. The first 1400 studies are consolidated. Consolidate at 1410 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 141, studies 001–1410 are published. Start after the newest completed ledger entry; study 1411 begins with a fresh exact feasibility preflight.
+2. The first 1410 studies are consolidated. Consolidate at 1420 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -443,3 +443,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 [Consolidation 140](consolidations/140.md) separates genuinely acquired evidence from disturbance, external custody and physically allowed coexistence. [1401 prospective preflight](frontier/1401-protocol.md) requires attainable held-out transfer before implementing a new acquisition rule. The unresolved goal is still acquiring a reusable operation, not merely running a given one or improving a cache.
 
 **1401 audit.** An entirely unseen command word can be composed of already traversed elementary transitions. The registered reset/toggle family passes on complete words but reaches only 92.3% guaranteed recovery on truly untraversed transitions. [Exact independent audit](audits/1401-word-vs-edge.md). Do not build a learner for the stronger claim on that benchmark. A new task family or an honestly richer admissible interaction must be frozen before proceeding.
+
+## Current: 1411, can genuine interactions calibrate a new product operation?
+
+[Consolidation 141](consolidations/141.md) leaves a bounded physical composition result and a strengthened evidence audit. The [1411 preflight](frontier/1411-protocol.md) changes the family to actual product gains at genuinely untraversed pairings, and charges connected evidence, factor scope and legal actuation independently.

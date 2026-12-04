@@ -289,3 +289,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 139](research/autonomous/consolidations/139.md) stresses self-timed composition and genuinely held-out transfer. Physical output can release on real completion, but the tested native acquisition rule loses decisively to conventional constraint inference. The stronger synthesis remains unproven.
 
 [Consolidation 140](research/autonomous/consolidations/140.md) shows why extra correct outputs can be misleading: a measurement may create the option it claims to diagnose, and knowing a correction does not make it deliverable without disrupting live service. The new integration charges exterior records, physical travel, actual source phase, and legal extraction.
+
+[Consolidation 141](research/autonomous/consolidations/141.md) tests when two genuinely formed operations compose. In a bounded channel, reading the height that the first operation already put on the body replaces a separate input tag. This does not generalize to paths where the height aliases or the sensor changes the output, and ordinary same-hardware methods still match or beat formation.
