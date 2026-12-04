@@ -1269,6 +1269,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1263 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-mobile-edge-actuator | [Frozen assay and full archive](experiments/1263-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-mobile-edge-actuator/) | A real push can carry the actuator but can also overshoot. | 1263 |
 | 1264 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mobile-actuator-options-after-role-switch | [Frozen assay and full archive](experiments/1264-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mobile-actuator-options-after-role-switch/) | The same completed shape can leave different physically reachable future roles. | 1264 |
 | 1265 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-actuator-parking-without-reshaping | [Frozen assay and full archive](experiments/1265-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-actuator-parking-without-reshaping/) | Physical parking alone changes which future roles are reachable. | 1265 |
+| 1266 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking | [Frozen assay and full archive](experiments/1266-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking/) | A second physical face is not equivalent to one extra parking tick. | 1266 |
 
 ## Consolidation rule
 
