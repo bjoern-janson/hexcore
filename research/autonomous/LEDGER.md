@@ -841,6 +841,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 835 · native-split-use-scarcity-binding-relief-blind-seed-width | [Frozen assay and full archive](experiments/835-native-split-use-scarcity-binding-relief-blind-seed-width/) | The structural 5/6 ceiling survives fixed scratch, with six genuinely distinct hidden modes. | 835 |
 | 836 · native-split-use-scarcity-binding-relief-blind-composition | [Frozen assay and full archive](experiments/836-native-split-use-scarcity-binding-relief-blind-composition/) | Matched real crossing did not beat the independent product in the sampled assay. | 836 |
 | 837 · native-split-use-scarcity-binding-relief-postfit-repair | [Frozen assay and full archive](experiments/837-native-split-use-scarcity-binding-relief-postfit-repair/) | Truthful fit can drive exact repair only if genuine returned stocks and distinctions survive. | 837 |
+| 838 · native-split-use-scarcity-binding-relief-local-fit | [Frozen assay and full archive](experiments/838-native-split-use-scarcity-binding-relief-local-fit/) | A local check replaces exhaustive fitting on a known shape family with physical costs. | 838 |
 
 ## Consolidation rule
 

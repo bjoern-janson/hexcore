@@ -1,0 +1,3 @@
+# 838: How little authentic fit evidence can replace a supplied whole-output verifier?
+
+Study 837 assumed a physical socket capable of exact whole-stock acceptance and real return. Try to remove that central verifier. Use only a fixed local physical interface at the returned material: individual contact slots can affirm actual coincidence with needed matter, or independently witness positive and negative fit through real inspection. Can one or two local contacts preserve enough of the relevant distinction to choose a constructive continuation? A reported fit is not a label for original input, but the environment supplies any target footprint it can actually test.

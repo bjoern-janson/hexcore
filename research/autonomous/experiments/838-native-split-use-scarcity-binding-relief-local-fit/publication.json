@@ -1,0 +1,11 @@
+{
+  "ident": 838,
+  "slug": "native-split-use-scarcity-binding-relief-local-fit",
+  "verdict": "Local oriented fit supports shorter correction than an undirected joint yes/no probe.",
+  "bundle_sha256": "ee61c0da9fc152ec46954c5d86204a1a453f218bb5c6cbd02a3dbedd9fc89213",
+  "bytes": 9551,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

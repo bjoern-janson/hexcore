@@ -1,0 +1,7 @@
+# 838: A local fit check can replace full fitting, but what it reports matters
+
+For the known four-slot target, an honest physical match at a single site is enough for exact control of two fixed write sequences. Its best positive-only policy makes that observation before any stock change, however: this is a genuine local read, not a cheap replacement for terminal correction after real motion. It must not be presented as a sensorless write.
+
+When an affirmative observation must actually certify stopping, one positive-only fit port or one oriented mismatch port still suffices in the finite closure. The best examples need five attempted actuations and seven ticks. A two-site oriented check after a real D→A movement is stronger: it detects whether a unit is missing or extra at each tested port, permits true stopping when both sites match, and finishes with at most two attempted actuations and five ticks in the declared serial-contact timing. A simple joint yes/no check at the same two sites loses direction and cannot match that repair time; the best then is seven ticks.
+
+Returning the location and direction of a missing/excess piece is more real information than a bare fit bit. It requires the socket to expose actual fit or genuine vacancy and gives no permission to treat silence as empty. A physically parallel accurate full fitter is a different comparator, not four serialized checks just by definition. Results are restricted to the specified known target law and cannot be transferred to a novel role without checking the actual observed equivalences.
