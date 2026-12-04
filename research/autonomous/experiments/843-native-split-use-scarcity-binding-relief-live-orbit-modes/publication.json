@@ -1,0 +1,11 @@
+{
+  "ident": 843,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-modes",
+  "verdict": "One extra mode suffices in tested lines when full stock and compiled control are available.",
+  "bundle_sha256": "845117163bfd72161e5c509361d8b118c7dda31d93a33698f45d69f9a185ea94",
+  "bytes": 10155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

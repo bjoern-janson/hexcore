@@ -846,6 +846,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 840 · native-split-use-scarcity-binding-relief-live-orbit-integration | [Frozen assay and full archive](experiments/840-native-split-use-scarcity-binding-relief-live-orbit-integration/) | Reversible same-stock search covers every finite target if actual fit captures it locally. | 840 |
 | 841 · native-split-use-scarcity-binding-relief-return-orbit | [Frozen assay and full archive](experiments/841-native-split-use-scarcity-binding-relief-return-orbit/) | Actual refusal drives short periodic physical search; movement alone stalls. | 841 |
 | 842 · native-split-use-scarcity-binding-relief-orbit-scaling | [Frozen assay and full archive](experiments/842-native-split-use-scarcity-binding-relief-orbit-scaling/) | Fixed blind repeat pays exponential phase geometry or loses coverage. | 842 |
+| 843 · native-split-use-scarcity-binding-relief-live-orbit-modes | [Frozen assay and full archive](experiments/843-native-split-use-scarcity-binding-relief-live-orbit-modes/) | One extra mode suffices in tested lines when full stock and compiled control are available. | 843 |
 
 ## Consolidation rule
 
