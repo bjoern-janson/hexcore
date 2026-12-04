@@ -706,6 +706,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 700 · native-metered-motion-integration | [Frozen assay and full archive](experiments/700-native-metered-motion-integration/) | Shared upstream custody matches ordinary banking; separate holders admit a genuine three-way future conflict. | 700 |
 | 701 · native-overflow-contact | [Frozen assay and full archive](experiments/701-native-overflow-contact/) | True bidirectional post-stroke overflow contact exactly provides two-slot pooling; missing timing or direction defeats it. | 701 |
 | 702 · native-overflow-vacancy-transport | [Frozen assay and full archive](experiments/702-native-overflow-vacancy-transport/) | Constructive real vacancy transport exactly pays the ordinary matching cost; an honest deadline can defeat it. | 702 |
+| 703 · native-overflow-contact-train | [Frozen assay and full archive](experiments/703-native-overflow-contact-train/) | Actual moving contact compresses vacancy transit without reducing edge work. | 703 |
 
 ## Consolidation rule
 

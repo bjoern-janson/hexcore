@@ -1,0 +1,11 @@
+{
+  "ident": 703,
+  "slug": "native-overflow-contact-train",
+  "verdict": "Real common motion compresses vacancy settling time without reducing edge work; local signal lag is not joint actuation.",
+  "bundle_sha256": "9973de11ecd688040c33675974c2d3160b74ec43fa2be51a807531c6a81d06fd",
+  "bytes": 7303,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
