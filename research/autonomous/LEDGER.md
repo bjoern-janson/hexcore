@@ -1464,6 +1464,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1458 · native-split-use-scarcity-binding-relief-live-operator-passing-free-rotor-residual-formation | [Frozen assay and full archive](experiments/1458-native-split-use-scarcity-binding-relief-live-operator-passing-free-rotor-residual-formation/) | A genuinely free rotor can form new directions without a compass or teacher in the tested scope. | 1458 |
 | 1459 · native-split-use-scarcity-binding-relief-live-operator-passing-teacherless-passive-basis-growth | [Frozen assay and full archive](experiments/1459-native-split-use-scarcity-binding-relief-live-operator-passing-teacherless-passive-basis-growth/) | An elastic plate forms a useful force basis without a teacher signal. | 1459 |
 | 1460 · native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration | [Frozen assay and full archive](experiments/1460-native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration/) | Real loaded-frame orientation forms new modes but does not preserve original service during contact. | 1460 |
+| 1461 · native-split-use-scarcity-binding-relief-live-operator-passing-balanced-dual-face-basis-growth | [Frozen assay and full archive](experiments/1461-native-split-use-scarcity-binding-relief-live-operator-passing-balanced-dual-face-basis-growth/) | Balanced physical contact preserves a real central load while useful directions form. | 1461 |
 
 ## Consolidation rule
 
