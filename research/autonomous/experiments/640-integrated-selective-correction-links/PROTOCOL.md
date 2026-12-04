@@ -1,0 +1,3 @@
+# 640. Is selective physical signal routing enough to restore correction?
+
+639 found real coordination needed by some scopes despite exhaustive local reading. Integrate limited true directional contact that conveys actual local readings, with genuine slot-local final action. Find minimum real communication edges required for the exact globally obtainable repairs, without installing a universal common controller. Compare one live direction, reciprocal or arbitrary minimal selected links, direct central selection, and a physically late routed notice. All actual actors must agree on exactly one real correcting grant, not issue multiple plausible ones.

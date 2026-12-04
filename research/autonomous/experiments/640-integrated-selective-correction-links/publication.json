@@ -1,0 +1,11 @@
+{
+  "ident": 640,
+  "slug": "integrated-selective-correction-links",
+  "verdict": "Selective actual evidence sharing restores every remaining corrective scope with one tuned directed link; two fixed directions cover all.",
+  "bundle_sha256": "539c09560b9b3aed9a3b04d2f06a840759870c0b3706cd66d131bb82e24a9cbc",
+  "bytes": 11298,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
