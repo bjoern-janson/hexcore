@@ -368,3 +368,7 @@ Same-pose requests can share restoration but diverge at selective retirement. El
 ## 136 · preparation and feedback need an actual coupled environment
 
 The same medium can retain old fluid, form useful structure from real flow and later respond to an unannounced contact; true pressure fields, material access, interaction and settling still perform the work. Real transport after a shift, not just output, independently audits the scope.
+
+## 137 · useful physical state is measured by affordable effects
+
+Present pressure or volume can agree while actual actuator scope differs; elastic geometry, feasible displacement and a genuinely low receiver each change what can be done. Removing a numeric state moves capacity into physical stock only when real boundary and timing assumptions are met.

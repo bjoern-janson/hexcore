@@ -1546,3 +1546,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 135](consolidations/135.md) covers studies 1341–1350. [Integration 122](integration/microscopic-contact-scoped-collar-discharge-integration/) composes shared actual recovery, scoped discharge and real reuse. Resume from [1351](frontier/1351-protocol.md).
 
 [Consolidation 136](consolidations/136.md) covers studies 1351–1360. [Integration 123](integration/microscopic-finite-reservoir-shape-relaxation-integration/) composes finite prewetting, real flow and passively formed conductance. Resume from [1361](frontier/1361-protocol.md).
+
+[Consolidation 137](consolidations/137.md) covers studies 1361–1370. [Integration 124](integration/microscopic-chamber-funded-local-rearm-integration/) composes chamber-funded opening, true receiver relief and paid same-gate recurrence. Resume from [1371](frontier/1371-protocol.md).

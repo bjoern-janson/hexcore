@@ -309,3 +309,7 @@ Productive movement can carry observation, hard stops can home within a fixed ge
 ## 136 · actual fluid and contact can replace a solver and full flow readout
 
 Locally available stock supplies conservative pressure dynamics; experimentally, one calibrated touch bit per arm can guide real reshaping under finite held-out conditions. A paired brake preserves relative sensitivity. Budgeted common prewet plus true reshaping composes in a bounded subset, not generally. [Consolidation 136](consolidations/136.md).
+
+## 137 · a real first side stroke and a real reversible gate
+
+A zero-through-flow main pore can open through actual adjacent work. Same chamber potential can pay the barrier without a separate charge register when genuine receiving room exists. Local relief and reverse-work reset compose in bounded recurrence, not universal transport advantage. [Evidence](consolidations/137.md).

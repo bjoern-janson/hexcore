@@ -281,3 +281,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 135](research/autonomous/consolidations/135.md) distinguishes recovering a shared state from having one safe act: later actions can still depend on which old obligation remains live, even when every request reaches the same place.
 
 [Consolidation 136](research/autonomous/consolidations/136.md) distinguishes genuine passive organization from gross output: a local handoff can form useful channel structure and pre-wet a later route without forecasting the outlet, but old material can falsely look like new capacity and isolated dry paths cannot bootstrap from missing stock.
+
+[Consolidation 137](research/autonomous/consolidations/137.md) isolates a real starter interaction: a fully closed pore can open by actual work at a side interface before it carries through-flow. Recurrence needs a genuine receiving pocket and real scoped relief, not a remembered success label.

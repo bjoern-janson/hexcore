@@ -313,3 +313,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Passive physical transport and memory under changing outlets
 
 [Consolidation 136](consolidations/136.md) records held-out binary contact comparisons, truthful force scaling and dynamically trapped stock. [Integration 123](integration/microscopic-finite-reservoir-shape-relaxation-integration/) tests real prewet and local formation through successive new reservoirs. Strong counterexamples remain.
+
+## Real first contact and recurrent shape change
+
+[Consolidation 137](consolidations/137.md) tests wall and cargo separation, paid strain, minimal bistability, and real side-actuated dry opening. [Integration 124](integration/microscopic-chamber-funded-local-rearm-integration/) composes true pressurized chamber, receiver relief and paid same-gate reset.
