@@ -1,0 +1,11 @@
+{
+  "ident": 650,
+  "slug": "integrated-coupled-orientation-paths",
+  "verdict": "Table-free physical correction can survive paired transport changes through actual interstage coupling, not unobserved independent branch choices.",
+  "bundle_sha256": "9a798918bae56789c54d803b7434d38549feea32589285331ab7c602c83d9444",
+  "bytes": 10544,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
