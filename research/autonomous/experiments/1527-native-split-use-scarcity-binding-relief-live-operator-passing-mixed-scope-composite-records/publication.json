@@ -1,0 +1,11 @@
+{
+  "ident": 1527,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records",
+  "verdict": "Pure composite records fail standalone and changed middle scopes; exact mixed retention prices available contingent source probes.",
+  "bundle_sha256": "ad6f8789c774146285b355513159e11eb1dc436af089fd2952145fa5c8d7ba07",
+  "bytes": 16957,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

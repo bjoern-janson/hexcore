@@ -1530,6 +1530,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1524 · native-split-use-scarcity-binding-relief-live-operator-passing-move-law-bearing-module-with-real-old-duty | [Frozen assay and full archive](experiments/1524-native-split-use-scarcity-binding-relief-live-operator-passing-move-law-bearing-module-with-real-old-duty/) | Moving the real tool preserves no free old capacity and does not win on speed. | 1524 |
 | 1525 · native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator | [Frozen assay and full archive](experiments/1525-native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator/) | One true pilot can carry a cyclic effect but not arbitrary action or receiver frame. | 1525 |
 | 1526 · native-split-use-scarcity-binding-relief-live-operator-passing-composite-effect-without-retaining-parts | [Frozen assay and full archive](experiments/1526-native-split-use-scarcity-binding-relief-live-operator-passing-composite-effect-without-retaining-parts/) | Actual relayed pilots preserve the composite without separately retaining its parts. | 1526 |
+| 1527 · native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records | [Frozen assay and full archive](experiments/1527-native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records/) | Retain old component effects only when real future roles or lost probes require them. | 1527 |
 
 ## Consolidation rule
 
