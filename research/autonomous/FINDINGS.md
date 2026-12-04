@@ -237,3 +237,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **A genuine signed material sum can replace two matched one-actuator compartments** (1081–1090). Useful earlier strain and actual opposing work survive conditions that defeat separate phase assumptions; genuine two-body exchange and paid overload response sometimes compose. [109](consolidations/109.md).
 
 - **Real passage and output can generate usable later authority and a bounded causal return gap** (1091–1100). Genuine local custody, nonempty footprint and actual shared staging can replace separate estimates or copies; independent future work and old holds stay explicit. [110](consolidations/110.md).
+
+- **1101–1110 · Conserved authority and actual deadline advantage.** True private incidence can replace an identity mark, and returned occupancy can replace a separate reopening act. Genuine branch-specific urgency can defeat fixed clocks without changing topology, while independent urgency can eliminate that gain. Ordinary pressure and fixed clocks still tie the composed medium on its tested wider-slack fixture. [Consolidation 111](consolidations/111.md).

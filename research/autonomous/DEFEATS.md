@@ -225,3 +225,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Equal net load or capacity means equal constructive options:** genuine intermediate order, actual return, hard stops, physically independent actuators, and useful prestrain defeat the shortcut. [109](consolidations/109.md).
 
 - **Potential opening, true output, or co-arrival implies next readiness:** real support can be stranded, actual travelers can outlast their first receipt, and arriving work can precede physical installation. [110](consolidations/110.md).
+
+- **1101–1110 · Custody cannot be made free by changing its surface.** Unscoped bilateral copies, early key handoff, merged nominal lanes, unproven silence, first or outbound contact, and clocks evaluated only on makespan all have scoped defeats. [Consolidation 111](consolidations/111.md).

@@ -213,3 +213,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 050](research/autonomous/consolidations/050.md) reviews the first 500 finite studies and the remaining task of earning reliable scope without supplying it in the apparatus.
 
 [Consolidation 051](research/autonomous/consolidations/051.md) traces a native two-stage conservative traffic computation through real direct transfer, locally triggered reads, and a still-separate reset.
+
+[Consolidation 111](research/autonomous/consolidations/111.md) separates genuinely contingent service from a clock that only matches the latest deadline. The recurrent shared-face composition succeeds under bounded contact but does not beat ordinary gated pressure or an optimized clock under the tested wider-slack contract.

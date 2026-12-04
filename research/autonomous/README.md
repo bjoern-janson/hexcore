@@ -241,3 +241,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 109](consolidations/109.md) relates real holding, route formation and signed material work. It bounds when a single additive state replaces compartments and retains the actual time/parallelism and counterstrain defeats.
 
 [Consolidation 110](consolidations/110.md) tests real route bootstrapping, safe support loans, and actual descendant admission using the same conserved support without resetting physical work.
+
+[Consolidation 111](consolidations/111.md) connects physical custody, true exclusive incidence, delayed return and the exact boundary between clocks and contingent use. A good absolute makespan can hide real branch-specific adaptation.

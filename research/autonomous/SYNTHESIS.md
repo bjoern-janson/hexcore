@@ -280,3 +280,7 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [109: Actual held topology, signed strain and opposed exchange](consolidations/109.md) gives a scoped constructive simulation of split resources, prices genuine phase concurrency, and tests reuse of same held material instead of a separate adaptive module.
 
 - [110: Endogenous support custody, causal gaps and descendant work](consolidations/110.md) distinguishes present safety from future admission and authentic arrival from actual reinstall-before-use, then tests their coexistence in a real sparse route.
+
+## Physical custody, conditional deadlines, and clock equivalence (111)
+
+A real material path can carry evidence of authority through conserved custody or true isolation. Where attribution is supplied by a physical barrier, it is not also needed as a per-packet logical field. Where a real completion makes a face empty, a separate opening act can be unnecessary. Neither eliminates the distinction that the plant must enforce. A comparison of shared policies should use branch-specific deadlines and actual old obligations: the same adequate makespan can conceal 39 lost contingent cases in study 1109. The recurrent integration itself ties ordinary gated pressure and optimized timers on the tested regime. [Evidence](consolidations/111.md).
