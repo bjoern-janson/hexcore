@@ -1,0 +1,11 @@
+{
+  "ident": 628,
+  "slug": "prepared-readiness-front",
+  "verdict": "Real no-forecast readiness front buys request-time response while spending advance interactions and genuinely protected topology.",
+  "bundle_sha256": "7dd77b390bd4de60172eb2196b8c456c0855172a73e4fd30b8a81e0098e52322",
+  "bytes": 9365,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -631,6 +631,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 625 · conserved-aggregate-witness | [Frozen assay and full archive](experiments/625-conserved-aggregate-witness/) | Real conservative dynamics can retain an aggregate witness while all individuals change, but hidden sources and position-sensitive actions remain distinct. | 625 |
 | 626 · conserved-witness-to-service | [Frozen assay and full archive](experiments/626-conserved-witness-to-service/) | A real local exclusion sweep achieves an exact constructive deadline from aggregate stock without first observing positions. | 626 |
 | 627 · single-vacancy-contact-sweep | [Frozen assay and full archive](experiments/627-single-vacancy-contact-sweep/) | One real mobile contact can replace wide parallel actuation, but it pays an exact search-return deadline price. | 627 |
+| 628 · prepared-readiness-front | [Frozen assay and full archive](experiments/628-prepared-readiness-front/) | Real advance readiness supports unknown placements while shifting time and work into actual protected preparation, not predicting the source. | 628 |
 
 ## Consolidation rule
 

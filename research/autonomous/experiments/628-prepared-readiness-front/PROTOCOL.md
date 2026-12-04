@@ -1,0 +1,3 @@
+# 628. Can a prepared actual readiness front remove reactive search time?
+
+627 paid for receiver-to-stock search and return with one marker. Test a real protective readiness front propagated before the first unknown grain placement. It can leave the destination sector genuinely ready for future contacts without predicting which source will be used. Compare on-demand front, already propagated front with real protected authority, nominal stale front under genuine route cut or receiver withdrawal, and fully installed parallel actuation. Count actual advance preparation, stored authorization, shipping and freshness separately.
