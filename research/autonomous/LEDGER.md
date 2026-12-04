@@ -898,6 +898,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 892 · native-split-use-scarcity-binding-relief-live-operator-passing-current-material-cue | [Frozen assay and full archive](experiments/892-native-split-use-scarcity-binding-relief-live-operator-passing-current-material-cue/) | A trusted actual request body sometimes replaces persistent keying, but real transit and unknown fit can defeat availability. | 892 |
 | 893 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-ready-geometry | [Frozen assay and full archive](experiments/893-native-split-use-scarcity-binding-relief-live-operator-passing-passive-ready-geometry/) | Local target-free contact builds some truly contingent readiness without predicting a request. | 893 |
 | 894 · native-split-use-scarcity-binding-relief-live-operator-passing-ready-cost-factorization | [Frozen assay and full archive](experiments/894-native-split-use-scarcity-binding-relief-live-operator-passing-ready-cost-factorization/) | Improved readiness survives matching the real hole and pricing serial contact, but does not follow from alternation alone. | 894 |
+| 895 · native-split-use-scarcity-binding-relief-live-operator-passing-one-flank-affordance | [Frozen assay and full archive](experiments/895-native-split-use-scarcity-binding-relief-live-operator-passing-one-flank-affordance/) | A true one-flank match replaces full local gain computation but permits neutral cycles. | 895 |
 
 ## Consolidation rule
 

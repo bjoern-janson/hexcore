@@ -1,0 +1,11 @@
+{
+  "ident": 895,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-one-flank-affordance",
+  "verdict": "A true one-flank match replaces full local gain computation but permits neutral cycles.",
+  "bundle_sha256": "7cab190ddfaf6524dc441ea9f4ff0cd5172a61d3e507c485404f28c490025f10",
+  "bytes": 32809,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
