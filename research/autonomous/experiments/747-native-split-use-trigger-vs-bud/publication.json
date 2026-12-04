@@ -1,0 +1,11 @@
+{
+  "ident": 747,
+  "slug": "native-split-use-trigger-vs-bud",
+  "verdict": "A shared bottleneck can carry a trigger instead of two units only if work already exists locally.",
+  "bundle_sha256": "a35f05059836125662a541498f965648a7c3adb5076424038fa04b2d59c9a9f0",
+  "bytes": 8409,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

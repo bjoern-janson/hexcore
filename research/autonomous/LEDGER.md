@@ -750,6 +750,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 744 · native-split-use-home-free-return | [Frozen assay and full archive](experiments/744-native-split-use-home-free-return/) | An actual solitary vacancy can replace a stored home identity. | 744 |
 | 745 · native-split-use-return-displacement | [Frozen assay and full archive](experiments/745-native-split-use-return-displacement/) | Reversible physical reassignment helps only up to the actual repair chain. | 745 |
 | 746 · native-split-use-return-time-network | [Frozen assay and full archive](experiments/746-native-split-use-return-time-network/) | Independent matches can be truthful yet fail timed joint transport. | 746 |
+| 747 · native-split-use-trigger-vs-bud | [Frozen assay and full archive](experiments/747-native-split-use-trigger-vs-bud/) | A real trigger can coordinate locally stocked work rather than carry missing matter. | 747 |
 
 ## Consolidation rule
 
