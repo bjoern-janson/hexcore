@@ -1,0 +1,11 @@
+{
+  "ident": 1014,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hypergraph-common-action-bound",
+  "verdict": "Tolerant corrective relations can have higher-order conflicts despite pairwise genuine compatibility.",
+  "bundle_sha256": "ac2c39cc34d5f0657328dcf4b08b0c85959ea6cc0665788e31e46549b797328f",
+  "bytes": 22338,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
