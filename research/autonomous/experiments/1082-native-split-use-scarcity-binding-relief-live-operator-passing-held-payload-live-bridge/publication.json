@@ -1,0 +1,11 @@
+{
+  "ident": 1082,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-held-payload-live-bridge",
+  "verdict": "An actual held support at an articulation creates real routes an extra clock cannot recover.",
+  "bundle_sha256": "81c3cd86d1f3a0e8e474bff0cf2581aded5f2965525beb35d722381f87e2b1b9",
+  "bytes": 13707,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
