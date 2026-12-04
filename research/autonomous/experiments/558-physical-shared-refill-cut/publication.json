@@ -1,0 +1,11 @@
+{
+  "ident": 558,
+  "slug": "physical-shared-refill-cut",
+  "verdict": "One true clean spatial throat substitutes for two independent cuts; alternation leaks across time, and authentic isolated drainage restores the tested dirty boundary.",
+  "bundle_sha256": "1f2757aa88241906f2e4713960378279142e9561197eeed2b64e4cf751be186f",
+  "bytes": 7336,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
