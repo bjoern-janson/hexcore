@@ -1,0 +1,11 @@
+{
+  "ident": 1439,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-wave-cue-ambiguity",
+  "verdict": "A live mechanical echo does not authenticate downstream permission.",
+  "bundle_sha256": "3997a531e791b9c54dcad6eb2685550c6a63f87841d8679d364e17dc7c68cd43",
+  "bytes": 47026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
