@@ -1,0 +1,11 @@
+{
+  "ident": 791,
+  "slug": "native-split-use-scarcity-binding-relief-growth",
+  "verdict": "Real use can leave helpful physical support without demonstrating general discovery.",
+  "bundle_sha256": "98e6de2568e4369204af48750d8e19ea282034d53973506de9dadb687946b5c3",
+  "bytes": 150971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
