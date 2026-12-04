@@ -308,3 +308,7 @@ The same external behavior can arise with different physically available futures
 ## Real future branching and located verification (117)
 
 A material can respond without a global role selector if a real input brings exactly the additional coupling it needs and can touch in time. When roles are independent and physically indistinguishable beforehand, useful reserve increases affordable trials and movement, not the information available about which role will appear. Existing useful contact can reveal a needed distinction only if the physical source already exists in scope. [Consolidation 117](consolidations/117.md).
+
+## Physical mobility and correct reuse of conserved stock (118)
+
+Actual prior work can create accessible future position or work without information about which particular independent role will matter. At matched physical conditions, traffic labels have no performance implication. Location and true energy draw shape affordable continuations. The strongest composition does not always need distributed prior placement: one common mouth with actual fused and paid operations supports the tested additional cases without knowing future role. [Consolidation 118](consolidations/118.md).

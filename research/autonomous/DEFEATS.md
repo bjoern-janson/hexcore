@@ -239,3 +239,5 @@ Verified entries will be appended with their backfilled evidence.
 - **1151–1160 · Free intermediate reconstruction and speculative retention.** Partial progress, aggregate charge, external equivalence and exact old data do not establish later attainable physical service. [Consolidation 116](consolidations/116.md).
 
 - **1161–1170 · Missing branches and imagined sensing.** Nominal guides, fake unlabeled contact, guessed future directions and telepathic sensing are rejected by physical contact, access and deadline controls. [Consolidation 117](consolidations/117.md).
+
+- **1171–1180 · Stock, location and history are not interchangeable.** Earning real work does not buy its timing, placement or prior access to a new road. Simple common pooling can beat unnecessary placement but only when physically reachable and usable. [Consolidation 118](consolidations/118.md).

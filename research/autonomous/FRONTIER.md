@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1170 are published. Start after the newest completed ledger entry; study 1171 is the first planned step after this checkpoint.
-2. The first 1170 studies are consolidated. Consolidate at 1180 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1180 are published. Start after the newest completed ledger entry; study 1181 is the first planned step after this checkpoint.
+2. The first 1180 studies are consolidated. Consolidate at 1190 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -349,3 +349,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: genuine branching and located evidence
 
 [117](consolidations/117.md) tests formed jaws, incoming actual guides, true failure and located role sensing. [Integration 104](integration/located-role-recovery/) shows how paid old work can fund later travel without revealing independent future role. [Frozen study 1171](frontier/1171-protocol.md) tests useful versus independently paid and unrelated traffic.
+
+## Latest consolidation: position and stock without predicting role
+
+[118](consolidations/118.md) compares true spare co-travel, placed work and a reachable shared mouth. [Integration 105](integration/lived-trail-and-pool/) removes needless earlier placement in a paired-duty fixture. [Frozen study 1181](frontier/1181-protocol.md) tests which isolated options can actually compose.

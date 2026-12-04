@@ -251,3 +251,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **1151–1160 · Separately price recoverability, identifiability and physical reach.** A genuine state quotient preserves all histories under matched scope but can erase a future intermediate duty. Old knowledge and actual ability to construct are distinct. [Consolidation 116](consolidations/116.md).
 
 - **1161–1170 · Real movement opportunities can expand without predicting a role.** Incoming physical geometry can supply an actual missing direction; real old work can supply future travel but cannot reveal a role outside its presence window. [Consolidation 117](consolidations/117.md).
+
+- **1171–1180 · Physical preparation does not imply prediction.** At matched starting contact, reflected movement of unrelated cargo preserves as many balanced future options as useful old cargo. Genuine work can later be carried, deposited or used from one shared mouth at different real costs. [Consolidation 118](consolidations/118.md).
