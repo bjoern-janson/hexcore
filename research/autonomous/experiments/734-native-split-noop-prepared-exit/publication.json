@@ -1,0 +1,11 @@
+{
+  "ident": 734,
+  "slug": "native-split-noop-prepared-exit",
+  "verdict": "Neutral prework can save response time without free availability.",
+  "bundle_sha256": "f1dfb63367dfc6347ba60dc1be6c47f2bfd6d54f5bd6c7466a3382399f7537ed",
+  "bytes": 6927,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

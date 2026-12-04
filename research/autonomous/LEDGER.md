@@ -737,6 +737,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 731 · native-split-noop-scope | [Frozen assay and full archive](experiments/731-native-split-noop-scope/) | A snapshot zero is not a lasting physical operand. | 731 |
 | 732 · native-split-noop-occupancy | [Frozen assay and full archive](experiments/732-native-split-noop-occupancy/) | An inert carrier can still physically block new work. | 732 |
 | 733 · native-split-noop-lazy-release | [Frozen assay and full archive](experiments/733-native-split-noop-lazy-release/) | Actual notice has an exact deadline for releasing a blocked route. | 733 |
+| 734 · native-split-noop-prepared-exit | [Frozen assay and full archive](experiments/734-native-split-noop-prepared-exit/) | Neutral charged prep avoids committing but still occupies a real seat. | 734 |
 
 ## Consolidation rule
 
