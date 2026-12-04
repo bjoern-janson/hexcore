@@ -1,0 +1,5 @@
+# Study 1323: an unbound spare has genuine scope, not automatic superiority
+
+One genuine binder can remain at source, be staged loose at a reached common fork, or be mounted as actual support there before any task cue. With intact storage, ordinary root setup protects 308 future pairs, loose fork escrow 288, mounted fork 412 and best actual prior intervention 527 across 864 cases. Not every physical staging pose was reachable under real carried mass. Loose escrow protects 24 pairs mounted does not (including differences in true installation availability), and improves over remaining at source in 42. A real fault to the fork storage destroys those 42 improvements over source. A bounded mounted hold can be useful immediately; a loose reserve preserves mobility only if it can be reached and taken.
+
+No claims that one structure dominates under different initial reach or real loads. The material and actual source preparation were matched; an unseen role received no new physical reserve. The next comparison isolates co-located genuine reversibility.
