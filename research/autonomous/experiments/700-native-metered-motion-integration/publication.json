@@ -1,0 +1,11 @@
+{
+  "ident": 700,
+  "slug": "native-metered-motion-integration",
+  "verdict": "Real upstream shared custody matches an ordinary bank; separated equal-capacity holders restore a three-way information cut.",
+  "bundle_sha256": "3ca672a81ba89cc6a7195f1f66ff25f5b3046b35ad6ab9748cd34333b2366ec6",
+  "bytes": 10210,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

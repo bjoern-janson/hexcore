@@ -703,6 +703,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 697 · native-bank-width-robust-cut | [Frozen assay and full archive](experiments/697-native-bank-width-robust-cut/) | Unit adjacent retention gain characterizes goal-free causal performance throughout the full-band width range. | 697 |
 | 698 · native-bank-input-granularity | [Frozen assay and full archive](experiments/698-native-bank-input-granularity/) | Actual unit-grain inflow and empty start make distant nonlinear retention states unreachable. | 698 |
 | 699 · native-split-feed-composition | [Frozen assay and full archive](experiments/699-native-split-feed-composition/) | Two individually unit-grain feeds reawaken a cooperative information cut when they genuinely co-arrive. | 699 |
+| 700 · native-metered-motion-integration | [Frozen assay and full archive](experiments/700-native-metered-motion-integration/) | Shared upstream custody matches ordinary banking; separate holders admit a genuine three-way future conflict. | 700 |
 
 ## Consolidation rule
 
