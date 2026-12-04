@@ -1,0 +1,11 @@
+{
+  "ident": 771,
+  "slug": "native-split-use-scarcity-niches",
+  "verdict": "True local failure redirects work without a label, while true two-sided observation remains stronger and stable niche formation is unsupported.",
+  "bundle_sha256": "7831f6f2ca5c300c9f6959f731ef32bceca5d3e5547629a41aa5c7c1a7ecc07c",
+  "bytes": 73970,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
