@@ -265,3 +265,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 121](consolidations/121.md) proves the static scope identification boundary, verifies conserved dynamic grafts and stages, and records the conventional controller defeat.
 
 [Consolidation 122](consolidations/122.md) isolates the selector component that genuine pulse-to-motion coupling can eliminate and prices the surviving old-access topology.
+
+[Consolidation 123](consolidations/123.md) connects actual timed circulation, trusted forward lead, stationary load under conserved cable, and the mixed support/ride integration.

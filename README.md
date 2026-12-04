@@ -237,3 +237,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Static scope versus dynamic preparation](research/autonomous/consolidations/121.md): all stationary demand capacities determine access types in the one-use assay; a real relinquished contact can change the future set rather than merely renaming its links. The strongest local composition remains behind matched control.
 
 [Event-to-action without polling](research/autonomous/consolidations/122.md) distinguishes a genuinely dispensable sensing/dispatch step from supplied physical eligibility, old reach, and the still-essential broader contingent route policy.
+
+[Physical co-use and circulating support](research/autonomous/consolidations/123.md) separates genuinely shared motion and temporary physical material from nominal stock, early forecasts and unpriced simultaneous work.

@@ -249,3 +249,5 @@ Forecast-free selection under actual conservation survives, but automatic custod
 Erosion cannot safely make unrestricted static crossing scopes nested; a restrictive claim can block feasible motion, and attraction to readiness does not solve simultaneous load. [Consolidation 121](consolidations/121.md).
 
 Timed branch refusal and storage of a late pulse do not replace missing motion; authentic truth can prematurely force an act under recurrence; remembering old reach does not preserve connectivity. [Consolidation 122](consolidations/122.md).
+
+Motion-only tether validation, automatic precursor reinforcement, peak-only stocking, unstable lead labels, and mandatory severity gating all lose their scoped controls. [Consolidation 123](consolidations/123.md).

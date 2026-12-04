@@ -320,3 +320,5 @@ Selection may actually disappear if a physical invariant preserves all relevant 
 Static rearrangement that promises every old option is constrained by coverage inversion. Actual use can alter the attainable future via conserved contact, adjacency, receiver and time, while control still dominates local fixed choices. [Consolidation 121](consolidations/121.md).
 
 Native event-to-action coupling removes a distinct sensing/dispatch step only if a genuine physical act and timely observation are jointly supplied; state retention cannot repair missed opportunities or counterfeit contact. [Consolidation 122](consolidations/122.md).
+
+Conserved physical co-use can remove a distinct command or trip while retaining stock and time constraints. Late or speculative evidence cannot substitute for physically committed early lead. [Consolidation 123](consolidations/123.md).

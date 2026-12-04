@@ -261,3 +261,5 @@ Lossless local withdrawal matches a know-the-schedule controller in its exact co
 Complete stationary request capacity identifies access multiplicities. Actual consumed-contact salvage can change options dynamically; native ready-state observation does not require the same mechanism as physical restriction. [Consolidation 121](consolidations/121.md).
 
 A real pulse can substitute for scheduled sensing and actuation under compatible scope. Retained old access restores a conditional two-service composition but the fixed route default still loses. [Consolidation 122](consolidations/122.md).
+
+Actual temporary support and true shared-transport coupling compose with one conserved unit; the known-schedule inventory is a standard physical path cover, not an online guarantee. [Consolidation 123](consolidations/123.md).
