@@ -1,0 +1,11 @@
+{
+  "ident": 1331,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-occupied-overlap-aperture",
+  "verdict": "Only actual footprint at the grip can preserve entry closure.",
+  "bundle_sha256": "5173ee73bf693a8e4b314dd49ea6f4c8d2b7b21d832f4ecd1f9023d6f88723e5",
+  "bytes": 10237,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
