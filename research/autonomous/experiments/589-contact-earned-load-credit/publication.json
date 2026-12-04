@@ -1,0 +1,11 @@
+{
+  "ident": 589,
+  "slug": "contact-earned-load-credit",
+  "verdict": "Actual tail absorption can replace a clock and counter with one scoped local latch; false and stale credits defeat prefix safety.",
+  "bundle_sha256": "2eb72179f98dafbe2978fb66259369c49533988ae4fa0d26c04c8533b466bf2d",
+  "bytes": 10342,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

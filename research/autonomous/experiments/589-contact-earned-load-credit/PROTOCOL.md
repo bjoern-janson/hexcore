@@ -1,0 +1,3 @@
+# 589. Remove the clock from quantized load sharing
+
+Replace 588's parity phase with one real local credit earned only by an actual tail absorption; it is consumed on actual old-side absorption. Pay no clock or central count. The tail refreshes rather than stacks a credit if old is at the protected last unit. On a new pair, resetting the logical or physical scope is required unless the credit is known to belong to this pair. Test stale real credit across old/new pairs, false tail acknowledgments, external idle ticks, and information-free deterministic rules. Clock removal defeats a timing requirement but must not be described as removing causal memory if a gating state remains.
