@@ -1241,6 +1241,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1235 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-as-real-inlet-authority | [Frozen assay and full archive](experiments/1235-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-as-real-inlet-authority/) | Real inlet order replaces reading urgency only when it truthfully fixes access. | 1235 |
 | 1236 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-versus-real-approach-delay | [Frozen assay and full archive](experiments/1236-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-versus-real-approach-delay/) | Even a true earliest deadline can be the wrong first movement. | 1236 |
 | 1237 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-replaced-by-real-holding-or-reach | [Frozen assay and full archive](experiments/1237-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-urgency-replaced-by-real-holding-or-reach/) | A real common actuator plus a berth can remove the need to know urgency. | 1237 |
+| 1238 · native-split-use-scarcity-binding-relief-live-operator-passing-one-physical-hold-tick-replaces-urgency-dispatch | [Frozen assay and full archive](experiments/1238-native-split-use-scarcity-binding-relief-live-operator-passing-one-physical-hold-tick-replaces-urgency-dispatch/) | For two roles, one held tick removes the urgency selector. | 1238 |
 
 ## Consolidation rule
 

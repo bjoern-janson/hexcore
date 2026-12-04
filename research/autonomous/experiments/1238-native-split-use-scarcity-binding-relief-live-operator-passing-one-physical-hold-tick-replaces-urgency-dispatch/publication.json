@@ -1,0 +1,11 @@
+{
+  "ident": 1238,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-one-physical-hold-tick-replaces-urgency-dispatch",
+  "verdict": "For two roles, one held tick removes the urgency selector.",
+  "bundle_sha256": "7a91f336441f02858c8320883438b898415cd4557f68106086a00abc4bd3ad4d",
+  "bytes": 6119,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
