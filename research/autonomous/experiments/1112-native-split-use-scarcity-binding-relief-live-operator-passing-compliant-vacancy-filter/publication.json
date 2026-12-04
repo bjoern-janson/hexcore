@@ -1,0 +1,11 @@
+{
+  "ident": 1112,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-compliant-vacancy-filter",
+  "verdict": "A compliant occupied aperture filters motion only within a physical force envelope.",
+  "bundle_sha256": "b5b08de1b279b0f45bb1573237bff3d1b0f67568cec898d9a9d58d924c40951e",
+  "bytes": 292169,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
