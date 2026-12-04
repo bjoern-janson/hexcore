@@ -1,0 +1,11 @@
+{
+  "ident": 1365,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-bistable-opening-versus-analog-strain",
+  "verdict": "Compare one real bistable opening with analog stored strain.",
+  "bundle_sha256": "7c0976cf980767dccfc57bf650d9dadca7f99ccbfc4371fd823830ed266a2133",
+  "bytes": 628462,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
