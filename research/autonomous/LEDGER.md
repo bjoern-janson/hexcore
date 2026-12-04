@@ -755,6 +755,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 749 · native-split-use-local-role-loop | [Frozen assay and full archive](experiments/749-native-split-use-local-role-loop/) | Iterating real local rejection trades label bandwidth for interaction and time. | 749 |
 | 750 · native-split-use-local-role-loop-integration | [Frozen assay and full archive](experiments/750-native-split-use-local-role-loop-integration/) | Joint service requires actual overlap of independently ready local outputs. | 750 |
 | 751 · native-split-use-joint-spent-option | [Frozen assay and full archive](experiments/751-native-split-use-joint-spent-option/) | Local service can consume a genuine later joint option. | 751 |
+| 752 · native-split-use-spare-robust-limit | [Frozen assay and full archive](experiments/752-native-split-use-spare-robust-limit/) | Finite spare material cannot cover every future consumptive schedule. | 752 |
 
 ## Consolidation rule
 
