@@ -1,0 +1,11 @@
+{
+  "ident": 1432,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-affordable-future-relevance",
+  "verdict": "True future relevance can be below affordable observation or actuation thresholds.",
+  "bundle_sha256": "6bff5a0976f9e89c9875079fb38cc48cac529011c22333e7e37640b5b68b5a65",
+  "bytes": 258840,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

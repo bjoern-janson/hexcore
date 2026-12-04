@@ -1435,6 +1435,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1429 · native-split-use-scarcity-binding-relief-live-operator-passing-coupled-tolerance-sacrifice | [Frozen assay and full archive](experiments/1429-native-split-use-scarcity-binding-relief-live-operator-passing-coupled-tolerance-sacrifice/) | Accurate stand-alone release effects do not compose under coupled tolerance. | 1429 |
 | 1430 · native-split-use-scarcity-binding-relief-live-operator-passing-live-null-brace-redeployment-integration | [Frozen assay and full archive](experiments/1430-native-split-use-scarcity-binding-relief-live-operator-passing-live-null-brace-redeployment-integration/) | One certified idle brace can form new independent service without sacrificing old load. | 1430 |
 | 1431 · native-split-use-scarcity-binding-relief-live-operator-passing-future-null-relevance-depth | [Frozen assay and full archive](experiments/1431-native-split-use-scarcity-binding-relief-live-operator-passing-future-null-relevance-depth/) | A physical coupling chain determines the exact minimum independent changes that can reveal relevance. | 1431 |
+| 1432 · native-split-use-scarcity-binding-relief-live-operator-passing-affordable-future-relevance | [Frozen assay and full archive](experiments/1432-native-split-use-scarcity-binding-relief-live-operator-passing-affordable-future-relevance/) | True future relevance can be below affordable observation or actuation thresholds. | 1432 |
 
 ## Consolidation rule
 
