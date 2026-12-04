@@ -1484,6 +1484,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1478 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-safe-probe-window | [Frozen assay and full archive](experiments/1478-native-split-use-scarcity-binding-relief-live-operator-passing-earned-safe-probe-window/) | Authentic completion earns some safe test windows while common work replaces diagnosis. | 1478 |
 | 1479 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-bypass | [Frozen assay and full archive](experiments/1479-native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-bypass/) | An actual old guard becomes a common correction when a real free tip can prepare. | 1479 |
 | 1480 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-cycle | [Frozen assay and full archive](experiments/1480-native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-cycle/) | One honestly recharged common-correction guard recurs with real custody and old-service tradeoffs. | 1480 |
+| 1481 · native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight | [Frozen assay and full archive](experiments/1481-native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight/) | An actually carried hinge creates strict new paid vacancy rewrites in finite preflight. | 1481 |
 
 ## Consolidation rule
 

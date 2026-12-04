@@ -1,0 +1,11 @@
+{
+  "ident": 1481,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight",
+  "verdict": "An actual carried hinge creates strict new paid vacancy rewrites in a bounded shared-observation preflight.",
+  "bundle_sha256": "e528645e79cb3f9778db855a2f370a9d900177e2b116e3cde11da8465732c73f",
+  "bytes": 23024,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
