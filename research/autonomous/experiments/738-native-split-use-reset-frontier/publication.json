@@ -1,0 +1,11 @@
+{
+  "ident": 738,
+  "slug": "native-split-use-reset-frontier",
+  "verdict": "Completion reset repairs the old family but creates a larger frontier with a new cut.",
+  "bundle_sha256": "ff46fd1bfbe7e468560bee509854eb0b98968ff35009e9d49712f15fe4724af0",
+  "bytes": 7004,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
