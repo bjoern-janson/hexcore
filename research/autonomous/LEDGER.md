@@ -907,6 +907,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 901 · native-split-use-scarcity-binding-relief-live-operator-passing-phase-scoped-certificate | [Frozen assay and full archive](experiments/901-native-split-use-scarcity-binding-relief-live-operator-passing-phase-scoped-certificate/) | Deferred certification cannot rescue an excluded material role; two real standby pockets restore some branches, not all. | 901 |
 | 902 · native-split-use-scarcity-binding-relief-live-operator-passing-return-gated-pocket | [Frozen assay and full archive](experiments/902-native-split-use-scarcity-binding-relief-live-operator-passing-return-gated-pocket/) | An actual typed return can remove pocket choice in a six-slot family, but fixed maps lose to genuine flexibility after transfer. | 902 |
 | 903 · native-split-use-scarcity-binding-relief-live-operator-passing-novel-paired-demand | [Frozen assay and full archive](experiments/903-native-split-use-scarcity-binding-relief-live-operator-passing-novel-paired-demand/) | Target-free preparation sometimes transfers to true new paired demands, but single-port readiness does not ensure composition. | 903 |
+| 904 · native-split-use-scarcity-binding-relief-live-operator-passing-paired-travel-bound | [Frozen assay and full archive](experiments/904-native-split-use-scarcity-binding-relief-live-operator-passing-paired-travel-bound/) | An actual vacancy must visit both changed endpoints, and real stock can make joint readiness cost still more. | 904 |
 
 ## Consolidation rule
 
