@@ -243,3 +243,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Microscopic holding and endogenous deadlines](research/autonomous/consolidations/124.md): a physically retained load can replace an urgency inference in a two-job setting. Under recurrent work, serving an existing job can change the waiting place and hence the deadline of a later arrival.
 
 [Recurrent physical fitting and reuse](research/autonomous/consolidations/125.md) separates physically retained adaptable matter from an accurate record of what used to fit, and tests when actual returned stock can restore useful options.
+
+[An exact locality limit and a physical way around it](research/autonomous/consolidations/126.md): a fixed edge can require distant present stock information, while a genuine alternative entry removes the specific ambiguity without any better inference.

@@ -267,3 +267,5 @@ Actual temporary support and true shared-transport coupling compose with one con
 Physical real adjacency can eliminate durable latch state in a synchronous line. One extra real tick in one berth eliminates urgency selection for two jobs on a serial common actuator, but not repeated demand. [Consolidation 124](consolidations/124.md).
 
 Same-contact paid role fitting and real returned material compose across recurrent plastic use. Actual nonbinding storage and paid shaping preserve options without predicting the requested role. [Consolidation 125](consolidations/125.md).
+
+Constructive locality lower bound separates present material information from actionable physical scope. The same aliased pair admits one actual common move after a real alternate entrance is supplied. [Consolidation 126](consolidations/126.md).

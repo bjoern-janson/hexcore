@@ -255,3 +255,5 @@ Motion-only tether validation, automatic precursor reinforcement, peak-only stoc
 Sample-and-hold does not substitute for microscopic timely co-contact. Truthful fuse order fails under real approach variation, and fixed EDF does not account for freeing an actual scarce berth. [Consolidation 124](consolidations/124.md).
 
 A vacancy does not create multiple permits; timestamps cannot restart on admission; neutral storage does not create a dual fit; a former shape cannot be restored by a receipt for its prior use. [Consolidation 125](consolidations/125.md).
+
+Paid echo, small state-free tables and one-bit distributed traces fail the strongest matched current shape control. For one restricted edge, no bounded-radius exact equivalent works uniformly over the scalable witness. [Consolidation 126](consolidations/126.md).

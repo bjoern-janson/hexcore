@@ -326,3 +326,5 @@ Conserved physical co-use can remove a distinct command or trip while retaining 
 Retaining a physical option can replace an inferred urgency if the placement genuinely keeps a future act affordable. In recurrent systems the acts themselves can change future feasible deadlines. [Consolidation 124](consolidations/124.md).
 
 Keeping a record, keeping a raw item, keeping physically adaptable shape and preserving a means to recover shape are different. Real use can spend the latter; a real return can sometimes recreate it. [Consolidation 125](consolidations/125.md).
+
+Necessary local evidence is defined relative to what the actuator can genuinely do. Added physical pathways can bypass the need for discrimination; this is scope relocation and is not universal over larger action requirements. [Consolidation 126](consolidations/126.md).
