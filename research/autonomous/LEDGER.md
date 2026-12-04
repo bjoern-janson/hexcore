@@ -691,6 +691,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 685 · native-bank-retention-dominance | [Frozen assay and full archive](experiments/685-native-bank-retention-dominance/) | Real passive Lipschitz retention preserves greedy performance, but conserved cooperative threshold storage defeats both tested priorities. | 685 |
 | 686 · native-bank-online-cut | [Frozen assay and full archive](experiments/686-native-bank-online-cut/) | Exact causal contingent policy matches threshold storage hindsight on all four-interval words; priority defeats do not imply foresight. | 686 |
 | 687 · native-bank-state-dominance | [Frozen assay and full archive](experiments/687-native-bank-state-dominance/) | Two indistinguishable future branches defeat all causal retention rules at target five despite matching hindsight at target four. | 687 |
+| 688 · native-bank-split-grace | [Frozen assay and full archive](experiments/688-native-bank-split-grace/) | Real one-interval split grace preserves both options on the frozen pair, but strict grace does not remove every larger cut. | 688 |
 
 ## Consolidation rule
 

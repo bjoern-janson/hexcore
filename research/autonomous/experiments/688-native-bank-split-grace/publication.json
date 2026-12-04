@@ -1,0 +1,11 @@
+{
+  "ident": 688,
+  "slug": "native-bank-split-grace",
+  "verdict": "A real one-interval split fragment preserves both options on the frozen pair, but strict grace does not remove every larger causal cut.",
+  "bundle_sha256": "67d14391d6f477fe4f53481d3e4d3234c67f3c5cb0e57f885b843bb14a110d2f",
+  "bytes": 11916,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
