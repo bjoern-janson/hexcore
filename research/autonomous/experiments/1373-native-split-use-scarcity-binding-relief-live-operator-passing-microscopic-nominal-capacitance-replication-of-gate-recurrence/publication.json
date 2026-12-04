@@ -1,0 +1,11 @@
+{
+  "ident": 1373,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nominal-capacitance-replication-of-gate-recurrence",
+  "verdict": "Replicate same-gate recurrence at explicit nominal capacities.",
+  "bundle_sha256": "d1e3d5ca3175ef4680695b8aaa902dce251fe75ca000072727ac68f2de544adb",
+  "bytes": 572596,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
