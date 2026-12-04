@@ -1,0 +1,11 @@
+{
+  "ident": 1392,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-shared-frame-and-heldout-role",
+  "verdict": "Test whether two self-formed frames can register through actual held-out contact.",
+  "bundle_sha256": "4eac488ed478293c72f77a881beae25c124e567877b0dcdc8a3a26eb38b9f4c5",
+  "bytes": 180625,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
