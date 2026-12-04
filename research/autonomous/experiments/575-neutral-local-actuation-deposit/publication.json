@@ -1,0 +1,11 @@
+{
+  "ident": 575,
+  "slug": "neutral-local-actuation-deposit",
+  "verdict": "A real held actuator deposit preserves later contact independently of carrier travel; dormant reserve consumes time and single stock cannot occupy both sites.",
+  "bundle_sha256": "4e47b38c145862feb5b3f9ded7714cc13574bcc1df583bd2dfe589f641719c80",
+  "bytes": 12963,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
