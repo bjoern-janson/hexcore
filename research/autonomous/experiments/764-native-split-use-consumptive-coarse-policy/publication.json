@@ -1,0 +1,11 @@
+{
+  "ident": 764,
+  "slug": "native-split-use-consumptive-coarse-policy",
+  "verdict": "Actual anonymous inventory, fit, size and phase suffice for the exact bounded mixed value.",
+  "bundle_sha256": "fddd90c4c5ef4facc8b98a95a9350f6b03d6ea2fce5591d65602360741b59ac0",
+  "bytes": 8327,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
