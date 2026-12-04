@@ -1,0 +1,11 @@
+{
+  "ident": 839,
+  "slug": "native-split-use-scarcity-binding-relief-scope-local-fit",
+  "verdict": "One truthful fit bit cannot distinguish three real role outputs; two oriented ports suffice.",
+  "bundle_sha256": "6bbd9dcd108d9937bdc7cc6c970a29747f1d266315045e2313909eeac26a94de",
+  "bytes": 12339,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

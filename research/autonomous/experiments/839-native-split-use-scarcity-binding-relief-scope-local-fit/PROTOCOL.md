@@ -1,0 +1,3 @@
+# 839: Does a genuinely local fit signal remain enough across changing physical roles?
+
+Study 838 may replace full output fitting with a small local probe, but its correcting suffixes know which role family is in force. Test the same observation controller with no role label across actual original, reversing and novel sockets. Every role in a tested family shares the same blind first word; afterward only physical contact at chosen real ports can select fixed pair operations. Determine whether the minimum feedback width changes, and whether a truthful fit bit can be too weak even when the whole stock is measured.

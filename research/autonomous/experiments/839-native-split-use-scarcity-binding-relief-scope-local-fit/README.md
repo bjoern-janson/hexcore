@@ -1,0 +1,7 @@
+# 839: A true binary fit check is too weak when three actual outputs remain possible
+
+For one fixed socket family a single output port can distinguish the needed continuation. With genuinely reversing socket roles from 829 and no role label, two inspected positions were the minimum for all tested observation classes. With the new A/B-swapped role also possible, neither one binary fit verdict nor any full positive-only contact mask sufficed, even though truthful and even when probing all positions. Two real oriented mismatch ports did suffice, reporting underfill separately from overfill.
+
+There is an exact alias, not a noisy threshold. For the one-unit input at C (binary stock 4), the three roles need A, C or B. Every fixed blind first word still leaves exactly one unit in one place. A positive-contact-only probe can only say that this actual unit touches the matching port or does not, so it has at most two outcomes; full-stock compatibility as one yes/no bit has the same limit. Output ignorance with three viable worlds is not repaired merely by making that one check perfectly truthful.
+
+The two oriented contacts pay for authentic signals about actual vacancies and excess. Their construction is exact across the three supplied roles but does not infer a future fourth shape. A different approach would reuse the actual material and actively try another fit, paying movement and repeated interaction instead of richer simultaneous observation.
