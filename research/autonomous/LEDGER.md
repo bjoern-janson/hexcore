@@ -1000,6 +1000,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 994 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-layout-transport | [Frozen assay and full archive](experiments/994-native-split-use-scarcity-binding-relief-live-operator-passing-physical-layout-transport/) | Moving actual neighbor stock can repair some true layout switches, unlike a nominal identity alignment. | 994 |
 | 995 · native-split-use-scarcity-binding-relief-live-operator-passing-bounded-live-edit-hold | [Frozen assay and full archive](experiments/995-native-split-use-scarcity-binding-relief-live-operator-passing-bounded-live-edit-hold/) | Waiting during genuine continuing service does not enlarge the safe edit envelope in the studied layouts. | 995 |
 | 996 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-topology-prework | [Frozen assay and full archive](experiments/996-native-split-use-scarcity-binding-relief-live-operator-passing-paid-topology-prework/) | One actual graph-wide formative contact covers unknown layout changes without prediction; bounded swaps do not. | 996 |
+| 997 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-common-formation-port | [Frozen assay and full archive](experiments/997-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-common-formation-port/) | The single useful preparation tick sometimes needs a real swap-or-invert library, not inversion alone. | 997 |
 
 ## Consolidation rule
 

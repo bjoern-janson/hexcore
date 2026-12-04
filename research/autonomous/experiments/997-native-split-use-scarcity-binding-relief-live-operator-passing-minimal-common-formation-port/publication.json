@@ -1,0 +1,11 @@
+{
+  "ident": 997,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-common-formation-port",
+  "verdict": "The single useful preparation tick sometimes needs a real swap-or-invert library, not inversion alone.",
+  "bundle_sha256": "39e75e521ef26fbf8254621f1b6fc2a3c00585e9c7f3120a81e8aed701ed43dd",
+  "bytes": 21146,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
