@@ -1420,6 +1420,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1414 · native-split-use-scarcity-binding-relief-live-operator-passing-network-minimum-gauge-options | [Frozen assay and full archive](experiments/1414-native-split-use-scarcity-binding-relief-live-operator-passing-network-minimum-gauge-options/) | Test local least-gauge choices against all admissible fixed future options. | 1414 |
 | 1415 · native-split-use-scarcity-binding-relief-live-operator-passing-nonlinear-gauge-live-co-motion | [Frozen assay and full archive](experiments/1415-native-split-use-scarcity-binding-relief-live-operator-passing-nonlinear-gauge-live-co-motion/) | Test a nonlinear calibrated operation during an actual coupled scale change. | 1415 |
 | 1416 · native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-skew-frame-acquisition | [Frozen assay and full archive](experiments/1416-native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-skew-frame-acquisition/) | Test a nonlinear truly unlabelled source frame on novel load combinations. | 1416 |
+| 1417 · native-split-use-scarcity-binding-relief-live-operator-passing-single-vane-skew-acquisition | [Frozen assay and full archive](experiments/1417-native-split-use-scarcity-binding-relief-live-operator-passing-single-vane-skew-acquisition/) | Test a single physical vane replacing simultaneous statistical sensor mounts. | 1417 |
 
 ## Consolidation rule
 

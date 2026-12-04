@@ -1,0 +1,11 @@
+{
+  "ident": 1417,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-single-vane-skew-acquisition",
+  "verdict": "Test a single physical vane replacing simultaneous statistical sensor mounts.",
+  "bundle_sha256": "b5ffbb1073cba067e162f995ad004caf964f59ccce7b01c63998f5a9ebf2ee6d",
+  "bytes": 134750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
