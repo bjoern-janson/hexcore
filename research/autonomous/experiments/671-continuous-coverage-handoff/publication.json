@@ -1,0 +1,11 @@
+{
+  "ident": 671,
+  "slug": "continuous-coverage-handoff",
+  "verdict": "A truly safe discrete handoff can be impossible under every finite-speed motion at original radius; actual overlap or reserve repairs it.",
+  "bundle_sha256": "b4ec5999098561ddf8de6a9a4274c92fb65f0c8bb9177366a171511641cb32ec",
+  "bytes": 6201,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

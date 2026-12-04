@@ -1,0 +1,5 @@
+# 671 prospective: Does boundary-safe co-motion hide an unsafe continuous gap?
+
+670's supplemental ring move was proved safe at logical transition boundaries. Replace indivisible movement with true finite-speed progress along the same edges, checking continuous geometric receiver distances. Begin with two grains at opposing positions of the six-cycle and the same two shifts. Compare one hard time step, absolutely synchronized real motion, arbitrary monotone staged motion, and actual reserve or real footprint overlap. Search for the exact minimal footprint or relay needed to preserve each originally served receiver throughout the real move.
+
+Freeze true intended trajectories, service radius and exact critical positions. A physical control that postpones observation until boundaries changes the contract and cannot satisfy an independently continuous duty. Quote failure and rescue by real overlap, not by defining away time between events. If coverage expansion proves legitimate only current-mode or discretely timed, explicitly retain that limitation before the next integration.
