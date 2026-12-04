@@ -862,6 +862,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 856 · native-split-use-scarcity-binding-relief-live-orbit-port-colors | [Frozen assay and full archive](experiments/856-native-split-use-scarcity-binding-relief-live-orbit-port-colors/) | A fixed binary wire tag cannot supply every incoming distinction. | 856 |
 | 857 · native-split-use-scarcity-binding-relief-live-orbit-color-orientation | [Frozen assay and full archive](experiments/857-native-split-use-scarcity-binding-relief-live-orbit-color-orientation/) | Reorienting real edges reduces tag count but cannot make it binary. | 857 |
 | 858 · native-split-use-scarcity-binding-relief-live-orbit-targeted-port | [Frozen assay and full archive](experiments/858-native-split-use-scarcity-binding-relief-live-orbit-targeted-port/) | A known stock needs only a targeted bit within a truthful two-arrival scope. | 858 |
+| 859 · native-split-use-scarcity-binding-relief-live-orbit-scope-veto | [Frozen assay and full archive](experiments/859-native-split-use-scarcity-binding-relief-live-orbit-scope-veto/) | A narrow physical pin can preserve a real continuity decision only at its tested horizon. | 859 |
 
 ## Consolidation rule
 

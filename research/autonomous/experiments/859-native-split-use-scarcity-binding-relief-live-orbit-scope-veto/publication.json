@@ -1,0 +1,11 @@
+{
+  "ident": 859,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-scope-veto",
+  "verdict": "A narrow physical pin can preserve a real continuity decision only at its tested horizon.",
+  "bundle_sha256": "1c89581d61fcf307f90312e7445c5d519a957bb6e977d75e33ef88dda9b914d4",
+  "bytes": 105296,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
