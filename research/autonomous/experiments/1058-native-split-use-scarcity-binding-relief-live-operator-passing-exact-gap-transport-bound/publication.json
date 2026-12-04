@@ -1,0 +1,11 @@
+{
+  "ident": 1058,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exact-gap-transport-bound",
+  "verdict": "Ordinary gap transport exactly prices real FIFO compaction, but an absolute hold defeats the unaddressed representation.",
+  "bundle_sha256": "66906b8c3050d1fc56cfd91373e86d4940678d26c69ef2a2d09fcaa7322ebe73",
+  "bytes": 165753,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
