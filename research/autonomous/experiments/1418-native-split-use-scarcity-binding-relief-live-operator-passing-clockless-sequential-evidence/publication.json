@@ -1,0 +1,11 @@
+{
+  "ident": 1418,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-clockless-sequential-evidence",
+  "verdict": "Test truthful clockless statistical stopping under actual evidence loss and drift.",
+  "bundle_sha256": "55662410f95c2d4c8a443ee75c7dcc23184378e59e5583c302df8132fcf039bd",
+  "bytes": 86339,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
