@@ -1,0 +1,11 @@
+{
+  "ident": 923,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-paired-response",
+  "verdict": "A real local endpoint sweep can construct every tested pair eventually, but wastes most of the affordable clock.",
+  "bundle_sha256": "a3353fa3f3f421e2e7bf38bb019d828b55ca94cb3ff82ed7b0cd73b2e855f3db",
+  "bytes": 47449,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
