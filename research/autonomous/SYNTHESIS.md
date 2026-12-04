@@ -224,3 +224,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [081: functional capture and earned mold](consolidations/081.md) separates genuinely deleted allocation in untimed functional flow from physical timing and custody costs, and verifies sequential reuse of one work-formed support without claiming joint material.
 
 [082: safe recovery and local generators](consolidations/082.md) shows where a live extra unit is provably useful without prediction, then separates reachability under fixed pair moves from realization with one truthful contact and a real completion boundary.
+
+[083: productive scope](consolidations/083.md) unifies concrete differences between a missing record, an unavailable observation and an infeasible corrective action without claiming that the distinctions all collapse.

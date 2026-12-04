@@ -1,0 +1,3 @@
+# 831: Can true local deadline contact eliminate a separate route-relevance estimator?
+
+Study 830's local route state could stay stuck on late work forever because a closed socket returns neither success nor clean refusal. Test whether actual timing feedback, not a supplied duration label, can break that trap. Compare ordinary timeout without authenticated cause, actual expired-port recoil, and a truly carried expiry constraint that physically leaves only affordable route continuations. Keep distinction between shape incompatibility, lateness, and near-deadline fit. An architecture with an ordinary timer is a legitimate baseline and its cost must be counted.

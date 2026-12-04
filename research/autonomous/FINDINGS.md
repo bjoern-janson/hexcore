@@ -181,3 +181,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **801–810.** Common functional continuation supports exact eventual capture; honest timed holding and scope conversion preserve different options. A genuinely earned mold and nonconsumptive release compose in part of the finite domain. [Consolidation 081](consolidations/081.md).
 
 - **811–820.** Unit-wear singleton/pair use preserves an added readiness discrepancy; first-busy recovery with real capacity waiting composes. One truthful local occupancy check suffices for every otherwise unexpressible safe four-slot rewrite. [Consolidation 082](consolidations/082.md).
+
+- **821–830.** Exact job partitions delimit cost-free concurrency; real movement can replace a dedicated read without erasing independent diagnostic cost. Actual fit retains scope-limited routes, not new operations. [Consolidation 083](consolidations/083.md).

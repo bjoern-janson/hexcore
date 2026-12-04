@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–820 are published. Start after the newest completed ledger entry; study 821 is the first planned step after this checkpoint.
-2. The first 820 studies are consolidated. Consolidate at 830 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–830 are published. Start after the newest completed ledger entry; study 831 is the first planned step after this checkpoint.
+2. The first 830 studies are consolidated. Consolidate at 840 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -209,3 +209,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: honest local contact and transient safety
 
 [082](consolidations/082.md) and [integration 069](integration/honest-contact-and-live-rewrite/) show the proof for genuine unit recovery, the exact finite pair-generator boundary, and the difference between safely completed rewrites and live service. [Frozen study 821](frontier/821-protocol.md) tests whether fixed one-read branch sequences can expose only safe intermediate maps, and whether such exposure actually composes with intervening work. Check the last ledger row before resuming.
+
+## Latest consolidation: productive evidence with real delay
+
+[083](consolidations/083.md) and [integration 070](integration/productive-evidence-changing-roles/) locate the paid boundaries of real contact, independent cells and after-contact learning. [Frozen study 831](frontier/831-protocol.md) tests whether actual local expiry can correct a late recipe without a relevance estimator.
