@@ -1,0 +1,11 @@
+{
+  "ident": 1010,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-embedded-receipt-integration",
+  "verdict": "Writing receipt information into already-needed material cannot generally replace a genuine separate record.",
+  "bundle_sha256": "757b66e331d994fc98fe0cfa073fdabb11035a7faeb6c37afe1466ffabfcf973",
+  "bytes": 25810,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
