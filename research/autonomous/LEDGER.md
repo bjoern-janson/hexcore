@@ -1054,6 +1054,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1048 · native-split-use-scarcity-binding-relief-live-operator-passing-scoped-dual-writer-credit | [Frozen assay and full archive](experiments/1048-native-split-use-scarcity-binding-relief-live-operator-passing-scoped-dual-writer-credit/) | Individually adequate scopes can jointly sustain evasion, and pooling true credits may remove an otherwise genuine scope guarantee. | 1048 |
 | 1049 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-scope-breach-credit | [Frozen assay and full archive](experiments/1049-native-split-use-scarcity-binding-relief-live-operator-passing-actual-scope-breach-credit/) | An isolated bad item and one persistent physical scope breach have different constructive consequences. | 1049 |
 | 1050 · native-split-use-scarcity-binding-relief-live-operator-passing-renewed-atomic-credit-epoch | [Frozen assay and full archive](experiments/1050-native-split-use-scarcity-binding-relief-live-operator-passing-renewed-atomic-credit-epoch/) | Actual capture can renew a finite admission scope without resetting legitimate older pending work. | 1050 |
+| 1051 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-urgent-admission-reserve | [Frozen assay and full archive](experiments/1051-native-split-use-scarcity-binding-relief-live-operator-passing-actual-urgent-admission-reserve/) | A reserve sufficient once can remain genuinely bound and fail the next immediate admission. | 1051 |
 
 ## Consolidation rule
 

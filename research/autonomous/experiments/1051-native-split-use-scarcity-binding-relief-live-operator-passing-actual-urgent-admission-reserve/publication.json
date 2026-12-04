@@ -1,0 +1,11 @@
+{
+  "ident": 1051,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-urgent-admission-reserve",
+  "verdict": "A reserve sufficient once can remain genuinely bound and fail the next immediate admission.",
+  "bundle_sha256": "60990d810d8430dad6887f19b938bc5e07cb8a58173d081c796e3354c0188109",
+  "bytes": 213972,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
