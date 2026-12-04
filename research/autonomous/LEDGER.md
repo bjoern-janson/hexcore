@@ -722,6 +722,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 716 · native-split-contact-obstruction | [Frozen assay and full archive](experiments/716-native-split-contact-obstruction/) | One true directed contact repairs the fixed family, while multiple isolated groups restore a related cut. | 716 |
 | 717 · native-split-robust-center | [Frozen assay and full archive](experiments/717-native-split-robust-center/) | The directed incoming center gives the exact physical transport bound for a blind initial action. | 717 |
 | 718 · native-split-cue-cover | [Frozen assay and full archive](experiments/718-native-split-cue-cover/) | The minimum truthful cue alphabet is the physical reach cover, not full source labels. | 718 |
+| 719 · native-split-early-wave | [Frozen assay and full archive](experiments/719-native-split-early-wave/) | A real early wave supplies a useful bit without revealing full source identity. | 719 |
 
 ## Consolidation rule
 

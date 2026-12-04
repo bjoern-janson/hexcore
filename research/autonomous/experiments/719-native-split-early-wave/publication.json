@@ -1,0 +1,11 @@
+{
+  "ident": 719,
+  "slug": "native-split-early-wave",
+  "verdict": "An actual early wave can provide exactly the needed distinction without identifying all sources.",
+  "bundle_sha256": "5229ae28b1e33a8ca607f64ba83977c113b8e41cb237f975bdacc727373ec725",
+  "bytes": 8018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
