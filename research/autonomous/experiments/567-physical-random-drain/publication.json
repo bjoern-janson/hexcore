@@ -1,0 +1,11 @@
+{
+  "ident": 567,
+  "slug": "physical-random-drain",
+  "verdict": "Uniform native local arbitration drains almost surely but incurs exponential expected expense on a real backwards-reset chain, unlike authored directional movement.",
+  "bundle_sha256": "88a5fa0f2a94508f6d4e00db14c288bab054be76f92b2e1df2ee9a3719094884",
+  "bytes": 60139,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
