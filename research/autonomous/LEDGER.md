@@ -1285,6 +1285,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1279 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-home-free-berth-release | [Frozen assay and full archive](experiments/1279-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-home-free-berth-release/) | Remove seat-specific homes with true duplicate release. | 1279 |
 | 1280 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-recurrent-berth-pressure-integration | [Frozen assay and full archive](experiments/1280-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-recurrent-berth-pressure-integration/) | Integrate true borrowing and home-free release in recurrent work. | 1280 |
 | 1281 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-complementary-berth-simulation | [Frozen assay and full archive](experiments/1281-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-complementary-berth-simulation/) | Prove complementary vacancies simulate ideal admission without pivot commands. | 1281 |
+| 1282 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumptive-dock-cover | [Frozen assay and full archive](experiments/1282-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumptive-dock-cover/) | Separate static and clairvoyant coverage from online robustness. | 1282 |
 
 ## Consolidation rule
 

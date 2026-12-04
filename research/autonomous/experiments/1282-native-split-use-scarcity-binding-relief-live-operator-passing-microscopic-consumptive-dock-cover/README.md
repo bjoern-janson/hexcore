@@ -1,0 +1,5 @@
+# Study 1282: covering each next role does not cover the next two
+
+On a four-ring with a real old load at rail 0, vacant berth bases at 1 and 3, and one-hop contact, every two-role sequence is independently feasible with full advance knowledge. But role 2 can occupy either seat now, which removes the only direct future access to rail 1 or 3. No current online choice preserves both, even with universal recurrence on actually held roles. Across all four-ring two-vacancy fixtures full-information feasibility holds in 24, online only in 12. Extra genuine face reach or an extra paid movement tick closes those gaps in the four-ring.
+
+The options differ in larger geometry. On the six-ring three-vacancy slice all 120 face-enlarged fixtures are clairvoyantly feasible but only 60 universal online; a paid movement tick allowing an unconsumed empty berth to move preserves all 120. That activity does more than widen the current service aperture: it changes later geometry. Holds and cuts remain real. No storage is created by the fact that admitting another copy of a physically supported role is easier.

@@ -1,0 +1,11 @@
+{
+  "ident": 1282,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumptive-dock-cover",
+  "verdict": "Static one-role and clairvoyant coverage fail to imply online burst robustness.",
+  "bundle_sha256": "1799065663d1bb8e817c41cb5bfc9eb2ab8a0e4bddb011522d95409500758c44",
+  "bytes": 8214,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
