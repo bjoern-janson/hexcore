@@ -301,3 +301,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Make useful support without accidentally promising its indefinite use
 
 [Consolidation 133](consolidations/133.md) bounds real mounting, foreign custody, and future contingent reach. [Integration 120](integration/microscopic-live-fork-custody-integration/) shows the named structures acting in one real retained path.
+
+## Future usefulness, actual reach, and the archive budget
+
+[Consolidation 134](consolidations/134.md) compares ordinary strong planning and finite archive codes with structural preparation. [Integration 121](integration/microscopic-memory-prework-lateral-access-integration/) verifies strict joint cases and real failed scope.

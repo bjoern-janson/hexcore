@@ -285,3 +285,7 @@ Simple depot shuttling, wholly preloaded carried stock and fictitiously symmetri
 ## 133 · prior release and neutral labels do not establish present custody
 
 No benefit can pass a real return cut, actual other work can make supposedly reversible mounting presently unavailable, and an earlier adjacent aperture hold cannot stop present re-entry.
+
+## 134 · pairwise agreement, eager patterns and stale meanings do not certify scope
+
+Three possible histories can agree pairwise but lack one common conditional policy. Eager arrivals may understate the adversarial wait. Real pose alignment can destroy old origin-specific affordances, and a truly occupied alternate is not free.

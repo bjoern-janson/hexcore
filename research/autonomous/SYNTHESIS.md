@@ -356,3 +356,7 @@ Physical work can be reused as preparation only when actual material retains it.
 ## 133 · commitments are real when the world uses them
 
 A resource can remain useful and reversible only if its subsequent obligations are actually compatible with removal. Preserve options through real vacancies and feasible material continuation rather than guessing which later role will matter.
+
+## 134 · future usefulness is certifiable within a family, not predictable in general
+
+A valid code/pose is a physical contingent policy set, not just an accurate summary of current behavior. Extend it only when true prior semantics/observations permit, or prove new common routes. Outside the tested task family arbitrary old distinctions can matter.

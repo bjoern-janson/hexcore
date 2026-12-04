@@ -297,3 +297,7 @@ Paid local contact can form a durable foothold without predicting a future role.
 ## 133 · reversible mounting, induced obligation and bodily scope
 
 Matched extraction permits a formal mount-over-loose simulation. Independent work may make that equivalence false. Real co-located presence plus safe release can preserve both later branches from one physically completed first state.
+
+## 134 · bounded causal policies provide a usable test for retained information
+
+A known future family supports an exact zero-error archive by common affordable contingent correction. Real before-cue placement, paid observation, and genuinely additional reach can jointly replace some archive symbols.

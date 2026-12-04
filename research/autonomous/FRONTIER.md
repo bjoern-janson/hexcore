@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1330 are published. Start after the newest completed ledger entry; study 1331 is the first planned step after this checkpoint.
-2. The first 1330 studies are consolidated. Consolidate at 1340 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1340 are published. Start after the newest completed ledger entry; study 1341 is the first planned step after this checkpoint.
+2. The first 1340 studies are consolidated. Consolidate at 1350 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -413,3 +413,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1331: replace co-location with a real material footprint
 
 [Prospective study](frontier/1331-protocol.md). Test whether a body can hold the entry throughout motion and actual removal, and where an intervening gap defeats it.
+
+## Study 1341: can a useful true act produce the needed observation?
+
+[Prospective study](frontier/1341-protocol.md). Test literal successful/obstructed movement as an observation at the same paid tick, and distinguish real progress from choosing a more informative bad move.

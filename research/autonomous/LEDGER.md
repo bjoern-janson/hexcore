@@ -1510,3 +1510,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 132](consolidations/132.md) covers studies 1311–1320. [Integration 119](integration/microscopic-formed-directional-support-integration/) composes true shape formation and vacancy-gated reversal. Resume from [1321](frontier/1321-protocol.md).
 
 [Consolidation 133](consolidations/133.md) covers studies 1321–1330. [Integration 120](integration/microscopic-live-fork-custody-integration/) composes true shared material service, bodily presence and genuine later departure. Resume from [1331](frontier/1331-protocol.md).
+
+[Consolidation 134](consolidations/134.md) covers studies 1331–1340. [Integration 121](integration/microscopic-memory-prework-lateral-access-integration/) composes actual prepose, paid current observation and true next movement. Resume from [1341](frontier/1341-protocol.md).

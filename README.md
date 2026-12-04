@@ -273,3 +273,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Current use can change future reversibility
 
 [Consolidation 133](research/autonomous/consolidations/133.md) separates physically reversible preparation from commitments created by subsequent real work, and tests ways to preserve safe later access.
+
+## Preserve enough to act, not necessarily enough to identify
+
+[Consolidation 134](research/autonomous/consolidations/134.md) tests exact future correction within declared families and where the ability to act, observe or remember remains physically limited.
