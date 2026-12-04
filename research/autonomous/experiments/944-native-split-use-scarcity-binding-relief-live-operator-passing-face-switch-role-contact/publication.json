@@ -1,0 +1,11 @@
+{
+  "ident": 944,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-face-switch-role-contact",
+  "verdict": "Already-paid mismatch yields a narrow face switch gain but shifts held-out cases without expanding readiness.",
+  "bundle_sha256": "b34ecd3733b84f99990253b4bf06256a0e2bce559eceaad0925b29418642b133",
+  "bytes": 20237,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -947,6 +947,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 941 · native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-cycle-factor | [Frozen assay and full archive](experiments/941-native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-cycle-factor/) | A held outlet can destroy the only useful winding without making remaining stock disconnected. | 941 |
 | 942 · native-split-use-scarcity-binding-relief-live-operator-passing-count-free-vacancy-return | [Frozen assay and full archive](experiments/942-native-split-use-scarcity-binding-relief-live-operator-passing-count-free-vacancy-return/) | Actual scoped vacancy return replaces a lap counter without replacing travel or contact. | 942 |
 | 943 · native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-face-excursion | [Frozen assay and full archive](experiments/943-native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-face-excursion/) | A true branch return can preserve the entire board yet consume the useful winding window. | 943 |
+| 944 · native-split-use-scarcity-binding-relief-live-operator-passing-face-switch-role-contact | [Frozen assay and full archive](experiments/944-native-split-use-scarcity-binding-relief-live-operator-passing-face-switch-role-contact/) | Already-paid mismatch yields a narrow face switch gain but shifts held-out cases without expanding readiness. | 944 |
 
 ## Consolidation rule
 
