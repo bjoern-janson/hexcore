@@ -364,3 +364,7 @@ A valid code/pose is a physical contingent policy set, not just an accurate summ
 ## 135 · require a common affordable continuation, not a common destination
 
 Same-pose requests can share restoration but diverge at selective retirement. Eliminate a count only with a real zero-test; preserve enough distinguishability in physical interaction to unbind the right commitment.
+
+## 136 · preparation and feedback need an actual coupled environment
+
+The same medium can retain old fluid, form useful structure from real flow and later respond to an unannounced contact; true pressure fields, material access, interaction and settling still perform the work. Real transport after a shift, not just output, independently audits the scope.

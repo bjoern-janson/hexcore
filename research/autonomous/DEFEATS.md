@@ -293,3 +293,7 @@ Three possible histories can agree pairwise but lack one common conditional poli
 ## 135 · same pose does not imply shared discharge
 
 Issued travel, stale order, tag wrap, false release and authentic-but-unlifted notices fail distinct controls. Same-pose recovery cannot justify removing an unrelated live block. Parity, first release and a faulty attachment are unsafe.
+
+## 136 · honest activity does not certify the future
+
+Destructive path recall can consume another job’s passage, a genuine receipt can update only part of a path, and old fluid can appear as fresh service. Fixed force thresholds can alias or saturate; local stock pressure cannot supply a truly isolated dry colony.

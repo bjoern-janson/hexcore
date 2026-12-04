@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1350 are published. Start after the newest completed ledger entry; study 1351 is the first planned step after this checkpoint.
-2. The first 1350 studies are consolidated. Consolidate at 1360 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1360 are published. Start after the newest completed ledger entry; study 1361 is the first planned step after this checkpoint.
+2. The first 1360 studies are consolidated. Consolidate at 1370 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -421,3 +421,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1351, produce the return selector through real forward work
 
 [Consolidation 135](consolidations/135.md) verifies shared actual recovery with separate release scope. [1351 frozen protocol](frontier/1351-protocol.md) charges for physically forming a return selector on actual forward passages, and tests whether different return orders reveal the extra scope still supplied by the workload.
+
+## Current: 1361, can the moving material itself make the conductance memory?
+
+[Consolidation 136](consolidations/136.md) retains honest local preparation and real physical transport, but the integrated model still has distinct fluid and shape stocks. [1361 frozen protocol](frontier/1361-protocol.md) charges a real common inert mass for each choice to form structure or remain mobile.

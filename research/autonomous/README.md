@@ -309,3 +309,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Shared origin is not shared authority to release
 
 [Consolidation 135](consolidations/135.md) compares ordinary homing, exact address, paid observation, and actual contact. [Integration 122](integration/microscopic-contact-scoped-collar-discharge-integration/) shows that one shared pose can support separate live obligations without authorizing the same discharge.
+
+## Passive physical transport and memory under changing outlets
+
+[Consolidation 136](consolidations/136.md) records held-out binary contact comparisons, truthful force scaling and dynamically trapped stock. [Integration 123](integration/microscopic-finite-reservoir-shape-relaxation-integration/) tests real prewet and local formation through successive new reservoirs. Strong counterexamples remain.

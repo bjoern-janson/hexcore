@@ -305,3 +305,7 @@ A known future family supports an exact zero-error archive by common affordable 
 ## 135 · true contacts can supply scoped recovery and genuine release
 
 Productive movement can carry observation, hard stops can home within a fixed geometry, and a real tether or valid marker can preserve a lost origin. Actual blocking loads replace an internal reference counter while honest selectors preserve scope. [Evidence and conditions](consolidations/135.md).
+
+## 136 · actual fluid and contact can replace a solver and full flow readout
+
+Locally available stock supplies conservative pressure dynamics; experimentally, one calibrated touch bit per arm can guide real reshaping under finite held-out conditions. A paired brake preserves relative sensitivity. Budgeted common prewet plus true reshaping composes in a bounded subset, not generally. [Consolidation 136](consolidations/136.md).
