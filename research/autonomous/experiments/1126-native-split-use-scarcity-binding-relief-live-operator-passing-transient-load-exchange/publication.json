@@ -1,0 +1,11 @@
+{
+  "ident": 1126,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-transient-load-exchange",
+  "verdict": "Net-neutral physical moves can need transient energy storage.",
+  "bundle_sha256": "5dbca75c38a635b01b16bde1fa5b6d060e56ff9351a3e66b32dbf40dbf8a7053",
+  "bytes": 26786,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
