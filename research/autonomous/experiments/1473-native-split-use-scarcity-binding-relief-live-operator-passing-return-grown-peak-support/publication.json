@@ -1,0 +1,11 @@
+{
+  "ident": 1473,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-peak-support",
+  "verdict": "Actual old returns can earn new peak support, but greedy first placement cannot form both roles and loses ordinary placement.",
+  "bundle_sha256": "4c937d7ad150246997ab295488f998b7f86f8ba6227ac26fa1af947e42375fdb",
+  "bytes": 61789,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
