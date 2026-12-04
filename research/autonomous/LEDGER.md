@@ -863,6 +863,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 857 · native-split-use-scarcity-binding-relief-live-orbit-color-orientation | [Frozen assay and full archive](experiments/857-native-split-use-scarcity-binding-relief-live-orbit-color-orientation/) | Reorienting real edges reduces tag count but cannot make it binary. | 857 |
 | 858 · native-split-use-scarcity-binding-relief-live-orbit-targeted-port | [Frozen assay and full archive](experiments/858-native-split-use-scarcity-binding-relief-live-orbit-targeted-port/) | A known stock needs only a targeted bit within a truthful two-arrival scope. | 858 |
 | 859 · native-split-use-scarcity-binding-relief-live-orbit-scope-veto | [Frozen assay and full archive](experiments/859-native-split-use-scarcity-binding-relief-live-orbit-scope-veto/) | A narrow physical pin can preserve a real continuity decision only at its tested horizon. | 859 |
+| 860 · native-split-use-scarcity-binding-relief-live-splice-carried-integration | [Frozen assay and full archive](experiments/860-native-split-use-scarcity-binding-relief-live-splice-carried-integration/) | The old actual contact, not the latest arrival, can replace the phase bit. | 860 |
 
 ## Consolidation rule
 

@@ -1,0 +1,5 @@
+# 860: The old actual contact, not the latest arrival, can replace the phase bit
+
+In all tested phases, a genuinely held old circuit contact exactly matched the ordinary retained occurrence bit when a single stock crossed, probed current real geometry and returned or bound. In the eight-site five-unit case both completed 24/24 from a real current start; treating the new crossing as the old incoming identity let the fallback complete only 8/24. A true old held contact uses physical tenure while the material is elsewhere. It is not created by reversing the crossing, and detecting an incorrect route on arrival does not reconstruct the lost old phase. Earlier checked true neighboring disturbances still defeat unscoped entry. The result removes an independent encoded phase only with genuinely maintained contact and does not remove all custody, physical topology, or local observation.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

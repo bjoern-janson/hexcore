@@ -1,0 +1,3 @@
+# 860: Does a live splice still work when the separate phase tag is removed?
+
+Compose true one-medium reversible entry (851), unique real incoming transitions (854–855), targeted physical phase queries (858), and genuinely held scope (859). An honest failed scout returns the same actual stock, but the last incoming port is then the *crossing*, not necessarily the old left circuit port. Test whether a real held old contact preserves exact continuation without a stored independent mode, and whether treating the new arrival as the old one is sufficient. Keep material conservation, availability and scope separate.

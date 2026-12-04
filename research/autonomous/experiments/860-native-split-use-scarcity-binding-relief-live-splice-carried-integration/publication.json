@@ -1,0 +1,11 @@
+{
+  "ident": 860,
+  "slug": "native-split-use-scarcity-binding-relief-live-splice-carried-integration",
+  "verdict": "The old actual contact, not the latest arrival, can replace the phase bit.",
+  "bundle_sha256": "a8862e70b06df09b6bb4db83fba1b8d9edf3c7485678d2c9dbc64788f1104e1f",
+  "bytes": 40246,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
