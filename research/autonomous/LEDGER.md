@@ -1490,6 +1490,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1484 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-fit-contact | [Frozen assay and full archive](experiments/1484-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-fit-contact/) | Real fit and act fusion saves one observation but leaves most local reconfiguration unattained. | 1484 |
 | 1485 · native-split-use-scarcity-binding-relief-live-operator-passing-hidden-goal-fit-preflight | [Frozen assay and full archive](experiments/1485-native-split-use-scarcity-binding-relief-live-operator-passing-hidden-goal-fit-preflight/) | Exact local-observation preflight separates target ambiguity from physically blocked correction. | 1485 |
 | 1486 · native-split-use-scarcity-binding-relief-live-operator-passing-affordable-policy-memory-quotient | [Frozen assay and full archive](experiments/1486-native-split-use-scarcity-binding-relief-live-operator-passing-affordable-policy-memory-quotient/) | Exact affordable policy classes show pairwise and nested retention can fail. | 1486 |
+| 1487 · native-split-use-scarcity-binding-relief-live-operator-passing-exact-memory-migration | [Frozen assay and full archive](experiments/1487-native-split-use-scarcity-binding-relief-live-operator-passing-exact-memory-migration/) | Paid recoding can recover revised labels without recovering the entire history. | 1487 |
 
 ## Consolidation rule
 

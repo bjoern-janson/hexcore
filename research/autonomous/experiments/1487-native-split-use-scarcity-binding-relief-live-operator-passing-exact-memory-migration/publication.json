@@ -1,0 +1,11 @@
+{
+  "ident": 1487,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exact-memory-migration",
+  "verdict": "Exact paid recoding can regain revised memory bins; unknown kind of change can require precautionary bits.",
+  "bundle_sha256": "5f03146787e5a0dbe710c838e60015408a2b613ba71b1852b59b8e18d579e518",
+  "bytes": 67116,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
