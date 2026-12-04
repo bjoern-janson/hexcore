@@ -1,0 +1,11 @@
+{
+  "ident": 898,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-relational-stop",
+  "verdict": "Two actual pair relations and one real spatial exclusion replace the seven-slot safe-state table, but fail transfer for some larger or altered plants.",
+  "bundle_sha256": "2f902c2159284ec28ff960e185c5f30a7e0444a089a60fa7904bf583f6f1dee4",
+  "bytes": 32418,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
