@@ -1,0 +1,5 @@
+# Study 1310: keeping partial work and reducing the next step can defeat separate safeguards
+
+In the same real sequence, pressure first reaches an actually held intermediate site and refills, then crosses the next edge whose resistance the same true coupled helper reduces. The two primitives can compose even where either independently did not break the limit. The literal two-edge control uses initial work (4,6), capacity 4, guide strength 2 and one helper. No unaided, hold-only, guide-only or exclusive-one-helper path completes; one genuinely dual-function helper makes both real operations usable.
+
+Across 227 open geometries, designs fitted only to relief fail against true coupled helpers in 146 and hold-only designs fail in 154. Designing for exclusive material roles costs 572 but fails in 108 genuinely coupled fixtures; exact coupled guard cost is 726. A conservative union assuming each separate stock independently available costs 738, strictly more in 10. Coupling itself matters in 103 cost comparisons. This is measured compositional capability and its cost, not a claim that two useful options remain separately bounded when one real support does both.
