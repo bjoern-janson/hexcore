@@ -191,3 +191,5 @@ Verified entries will be appended with their backfilled evidence.
 - **911–920.** Current output truth as future capacity, a spatial collar as protection against arbitrary reordering, two safe scopes as automatically safe together, and old honest fit as continuing real authority all fail controls. [Consolidation 092](consolidations/092.md).
 
 - **921–930.** Free blindness, one truthful retained role alone, routine physical tours, separate sensing as costless, whole-route selection as adequate response, and mandatory internal turn closure all fail controlled comparisons. [Consolidation 093](consolidations/093.md).
+
+- **Permanent earliest correct-output custody:** one six-site plant makes every first hold structurally impossible even with unlimited time; one paid release succeeds (934–935). Independent correct old roles do not necessarily compose (939). An extra response channel cures no full old-role case (940 vs equal-state serial controls). See [094](consolidations/094.md).

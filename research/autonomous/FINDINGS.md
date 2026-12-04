@@ -203,3 +203,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **911–920.** Actual unchanged flanks can preserve wide reorganization; true neutral compatibility can preserve safe overlap, and renewed genuine scope can coexist with recurring objectively new service in bounded fixtures. [Consolidation 092](consolidations/092.md).
 
 - **921–930.** Honest exterior evidence and genuine present fit can remove observations or movement in scope; open physical intermediate work preserves more current and future options than obligatory closure. [Consolidation 093](consolidations/093.md).
+
+- **Support is stronger than reachability, and scopes need not compose** (931–940): actual early holds can remove all corrective routes. Relative to complete-state controls, a genuine release reopens bare correction and a genuine alternate edge can restore live interruptions. Neither a readiness announcement nor separate individually achievable scopes proves the joint standby promise. [094](consolidations/094.md).

@@ -253,3 +253,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: bounded useful intermediate work
 
 [093](consolidations/093.md) and [integration 080](integration/open-physical-composition/) validate useful open physical work without silently supplying a learned controller. [Frozen study 931](frontier/931-protocol.md) attacks the exact scope of early correct output custody under real route and timing changes.
+
+## Latest consolidation: genuine standby and mutable topology
+
+[094](consolidations/094.md) and [integration 081](integration/physical-standby-scope/) separate true physical reach from adding standby observation. [Frozen study 941](frontier/941-protocol.md) tests whether actual hole-path structure supplies a minimal certificate for the held-route obstruction.

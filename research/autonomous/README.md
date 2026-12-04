@@ -207,3 +207,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 092](consolidations/092.md) records output observability, independent ambient scope, live neutral bridges, and genuine recurring reclosure.
 
 [Consolidation 093](consolidations/093.md) records real local response, the remaining affordance gap and exact open physical composition.
+
+[Consolidation 094](consolidations/094.md) follows true material during correction and tests genuine standby interruptions; an extra observation actuator mostly loses to simpler unlocked motion and real alternative routes.

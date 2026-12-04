@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: individually backed outlets do not guarantee joint standby](research/autonomous/consolidations/094.md). Temporarily releasing one correct output can make repair possible; a second read channel mostly cannot restore the lost standby.
+
 - [Bounded result: let a useful intermediate become the next actual move](research/autonomous/consolidations/093.md). Holding a true output can be harmless while forcing every internal routine to close destroys affordable options.
 
 - [Bounded result: let a medium keep working without freezing unrelated material](research/autonomous/consolidations/092.md). Authentic local scope can preserve options during internal changes, but two individually safe scopes can fail together unless their live overlap is respected.
