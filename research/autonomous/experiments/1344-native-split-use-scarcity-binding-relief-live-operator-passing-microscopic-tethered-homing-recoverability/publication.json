@@ -1,0 +1,11 @@
+{
+  "ident": 1344,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-tethered-homing-recoverability",
+  "verdict": "Use a real origin tether instead of preserving the old address.",
+  "bundle_sha256": "038845ce972f2af6b6712bdb585b9dd3594081e752ab95ba3b1f35b1ed1bdfab",
+  "bytes": 8823,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

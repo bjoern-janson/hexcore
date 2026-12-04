@@ -1347,6 +1347,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1341 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-producing-pose-observation | [Frozen assay and full archive](experiments/1341-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-producing-pose-observation/) | Test observation earned by useful physical movement. | 1341 |
 | 1342 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-bounded-report-loss-productive-motion | [Frozen assay and full archive](experiments/1342-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-bounded-report-loss-productive-motion/) | Compress bounded report faults without erasing their physical scope. | 1342 |
 | 1343 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-homing-versus-archive | [Frozen assay and full archive](experiments/1343-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-homing-versus-archive/) | Separate actual homing from restoration of the prior origin. | 1343 |
+| 1344 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-tethered-homing-recoverability | [Frozen assay and full archive](experiments/1344-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-tethered-homing-recoverability/) | Use a real origin tether instead of preserving the old address. | 1344 |
 
 ## Consolidation rule
 
