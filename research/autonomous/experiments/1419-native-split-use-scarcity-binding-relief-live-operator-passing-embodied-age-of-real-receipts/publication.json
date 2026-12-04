@@ -1,0 +1,11 @@
+{
+  "ident": 1419,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-embodied-age-of-real-receipts",
+  "verdict": "Test a true receipt dating from the remaining physical actuation stock.",
+  "bundle_sha256": "b72ffe5c6e10a7bd888e79ee354e24f505961995a399a82ffb5fc191313525f3",
+  "bytes": 28102,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
