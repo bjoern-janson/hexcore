@@ -1,0 +1,11 @@
+{
+  "ident": 1296,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-on-path-veto-installation",
+  "verdict": "Physically enforcing eligibility during installation can remove an observational wait.",
+  "bundle_sha256": "d8daee74639b19036b1e2815145cd18f85b2f3e1e6525f225306f096e1cdd0d7",
+  "bytes": 14955,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

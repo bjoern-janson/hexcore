@@ -1,0 +1,5 @@
+# Study 1296: enforce the veto in the material act
+
+A real veto built into the installation path can leave a failed attempt safely in neutral custody and let the same physical reserve try another rail. It need not time out an observer's receipt to be safe. In 1,939 paired feasible-quota fixtures the already-engaged material guard yields 236 successful repairs with no false installation, versus 98 when the observer can overlap the truthful check with actual walking, and 75 for a separate check. All 138 additional cases are genuine strict gains over concurrent observation. Actual closest-valid placement known in advance gives 286.
+
+If the physical guard itself must first engage after arrival, the guarded result drops to 96. A bypass that silently loses the live guard yields 1,444 adversarial faulty cases; folding in mere path naming does not restore physical authority. Strong safety requires real intact enforcement or an actual failed attempt, not a sensor word. Gains spend real walks and attempted acts, and require a neutral staging position physically accessible even after rejection.

@@ -1299,6 +1299,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1293 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-material-anchor-recourse | [Frozen assay and full archive](experiments/1293-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-material-anchor-recourse/) | Measure paid contingent movement of shared support reserve. | 1293 |
 | 1294 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-substitute-signatures | [Frozen assay and full archive](experiments/1294-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-substitute-signatures/) | Derive exact common site substitution without identifying lost support. | 1294 |
 | 1295 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-contact-veto-substitute | [Frozen assay and full archive](experiments/1295-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-contact-veto-substitute/) | Test real positive veto and the limits of silence. | 1295 |
+| 1296 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-on-path-veto-installation | [Frozen assay and full archive](experiments/1296-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-on-path-veto-installation/) | Enforce eligibility during actual placement instead of waiting for a receipt. | 1296 |
 
 ## Consolidation rule
 
