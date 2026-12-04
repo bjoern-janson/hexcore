@@ -245,3 +245,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 111](consolidations/111.md) connects physical custody, true exclusive incidence, delayed return and the exact boundary between clocks and contingent use. A good absolute makespan can hide real branch-specific adaptation.
 
 [Consolidation 112](consolidations/112.md) compares physical timing and work from discrete custody to exact damped motion. A genuine additional route or force capacity can create reach; recoverable work at equal peak can only substitute for its source.
+
+[Consolidation 113](consolidations/113.md) distinguishes endpoint energy from actual intermediate storage and separates accessible physical moves from spontaneously finding a useful schedule.

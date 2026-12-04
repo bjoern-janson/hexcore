@@ -217,3 +217,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 111](research/autonomous/consolidations/111.md) separates genuinely contingent service from a clock that only matches the latest deadline. The recurrent shared-face composition succeeds under bounded contact but does not beat ordinary gated pressure or an optimized clock under the tested wider-slack contract.
 
 [Consolidation 112](research/autonomous/consolidations/112.md) independently recovers the fixed-clock boundary in a smooth mechanical model. Shared geometry and force impose a worst real branch; conserved work can reduce external expenditure only when it is actually captured in a compatible place. A matched conventional optimum remains part of the comparison.
+
+[Consolidation 113](research/autonomous/consolidations/113.md) checks actual intermediate work rather than treating equal-energy endpoints as storage-free. True compound movement enlarges useful reach on a recurring material profile; spontaneous useful scheduling is substantially weaker than the exact contingent bound.

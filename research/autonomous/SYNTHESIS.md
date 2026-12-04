@@ -288,3 +288,7 @@ A real material path can carry evidence of authority through conserved custody o
 ## Timing, physical capacity, and usable stored work (112)
 
 Actual interaction can make a new useful branch available without forecasting the future. Under matched geometry a complete cross of return and absolute deadline includes a hard simultaneous worst branch, making an appropriately preloaded fixed control adequate whenever the reactive candidates are adequate. A genuine extra physical port or a bounded correlated urgency changes this argument. Conserved energy is separate: the same matched force can pair different sources with its required work, but cannot move sooner just because an additional source is present. Neutral true contact can preserve the option to spend unavoidable returned work. Cost remains in preload, physical compatibility and timing. [Consolidation 112](consolidations/112.md).
+
+## Whole-path feasibility and genuine compound contact (113)
+
+Endpoint equivalence does not imply an affordable physical path. For a convex quadratic physical stroke the exact within-act return equals the endpoint energy minus the intermediate minimum. Real relative pacing can trade transient memory for timing in some cases, but cannot approach an endpoint uphill in every allowed coordinate. Repeated local reconfiguration benefits more from actual compound directions than from a small reservoir in the tested integration; the remaining generation of useful contact order is still unproven. [Consolidation 113](consolidations/113.md).
