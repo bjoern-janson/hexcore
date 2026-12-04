@@ -1,0 +1,11 @@
+{
+  "ident": 1447,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-coupled-slip-reference",
+  "verdict": "Actual proportional slip resolves mixed-contact ratchet cycles only under low stiction.",
+  "bundle_sha256": "64e11da26f353eb446069f73bef1cadd863be05d626db87591e438722af9f2cb",
+  "bytes": 1008902,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

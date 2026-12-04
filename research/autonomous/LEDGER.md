@@ -1450,6 +1450,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1444 · native-split-use-scarcity-binding-relief-live-operator-passing-running-common-mode-reference | [Frozen assay and full archive](experiments/1444-native-split-use-scarcity-binding-relief-live-operator-passing-running-common-mode-reference/) | A real running reference removes quiet replay only within its actual common-mode span. | 1444 |
 | 1445 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-reference-lever | [Frozen assay and full archive](experiments/1445-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-reference-lever/) | A real signed contact forms a scoped scalar lever reference without a numeric target. | 1445 |
 | 1446 · native-split-use-scarcity-binding-relief-live-operator-passing-mixed-contact-two-arm-reference | [Frozen assay and full archive](experiments/1446-native-split-use-scarcity-binding-relief-live-operator-passing-mixed-contact-two-arm-reference/) | Enough physical evidence can coexist with a nonconstructive quantized motion cycle. | 1446 |
+| 1447 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-coupled-slip-reference | [Frozen assay and full archive](experiments/1447-native-split-use-scarcity-binding-relief-live-operator-passing-passive-coupled-slip-reference/) | Actual proportional slip resolves mixed-contact ratchet cycles only under low stiction. | 1447 |
 
 ## Consolidation rule
 
