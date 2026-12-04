@@ -1,0 +1,11 @@
+{
+  "ident": 1182,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate",
+  "verdict": "Physical continuation certificates need the distinctions that change joint options.",
+  "bundle_sha256": "98f9457948df98352e75184a56e29eba0ad475bb99e49a3cac47074c960df978",
+  "bytes": 21936,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1185,6 +1185,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1179 · native-split-use-scarcity-binding-relief-live-operator-passing-portability-on-genuinely-new-branch | [Frozen assay and full archive](experiments/1179-native-split-use-scarcity-binding-relief-live-operator-passing-portability-on-genuinely-new-branch/) | Actual portability adds some options on a branch that did not previously exist. | 1179 |
 | 1180 · native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration | [Frozen assay and full archive](experiments/1180-native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration/) | Combined same-port stock serves two real tasks without a separate trail in this fixture. | 1180 |
 | 1181 · native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options | [Frozen assay and full archive](experiments/1181-native-split-use-scarcity-binding-relief-live-operator-passing-composition-of-affordable-options/) | Equal first service leaves genuinely different later opportunities. | 1181 |
+| 1182 · native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate | [Frozen assay and full archive](experiments/1182-native-split-use-scarcity-binding-relief-live-operator-passing-continuation-interface-certificate/) | Physical continuation certificates need the distinctions that change joint options. | 1182 |
 
 ## Consolidation rule
 
