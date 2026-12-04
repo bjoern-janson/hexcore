@@ -1,0 +1,11 @@
+{
+  "ident": 1174,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-real-placement-of-retained-work",
+  "verdict": "Affordable work needs actual useful placement, not only enough initial quantity.",
+  "bundle_sha256": "764a84d81a87ec9bf974f5524672b5279c6faa8f5d1b903d8208baa8eb2d8ce0",
+  "bytes": 20087,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
