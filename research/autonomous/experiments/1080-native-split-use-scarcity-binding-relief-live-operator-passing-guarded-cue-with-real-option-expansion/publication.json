@@ -1,0 +1,11 @@
+{
+  "ident": 1080,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-guarded-cue-with-real-option-expansion",
+  "verdict": "Baseline-preserving cue gains require genuine expansion of attainable support, not better conditioning alone.",
+  "bundle_sha256": "17bf0dc9948daf4e52195d2e2d7a263792beacfd2ee415f5c44c9e5376d5fe07",
+  "bytes": 25513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
