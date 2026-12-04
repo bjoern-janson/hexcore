@@ -1,0 +1,11 @@
+{
+  "ident": 570,
+  "slug": "physical-bounded-role-renewal",
+  "verdict": "Genuine local reformation bounds additional hops under finite change far below resetting all sites; endless actual changes still permit starvation.",
+  "bundle_sha256": "6dd65d5464ad9df00bd9d40d69735805d3233165320f25f79d43a2ad63e01aec",
+  "bytes": 32280,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

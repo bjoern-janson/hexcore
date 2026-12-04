@@ -573,6 +573,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 567 · physical-random-drain | [Frozen assay and full archive](experiments/567-physical-random-drain/) | Uniform native local arbitration drains almost surely but incurs exponential expected expense on a real backwards-reset chain, unlike authored directional movement. | 567 |
 | 568 · physical-spent-backoff | [Frozen assay and full archive](experiments/568-physical-spent-backoff/) | A genuinely expended return allowance cuts the exact twelve-rung worst case from 6143 to 90; direction-blind one-shot motion strands the job. | 568 |
 | 569 · physical-return-role-reversal | [Frozen assay and full archive](experiments/569-physical-return-role-reversal/) | Spent gates can strand the only newly advancing path; actual scoped local rewire restores progress without resetting unrelated history, but hidden downstream changes defeat it. | 569 |
+| 570 · physical-bounded-role-renewal | [Frozen assay and full archive](experiments/570-physical-bounded-role-renewal/) | Genuine local reformation bounds additional hops under finite change far below resetting all sites; endless actual changes still permit starvation. | 570 |
 
 ## Consolidation rule
 
