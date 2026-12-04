@@ -1478,6 +1478,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1472 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-neutral-prestress | [Frozen assay and full archive](experiments/1472-native-split-use-scarcity-binding-relief-live-operator-passing-earned-neutral-prestress/) | Neutral old-earned prestress preserves both later signs only with a real rated release. | 1472 |
 | 1473 · native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-peak-support | [Frozen assay and full archive](experiments/1473-native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-peak-support/) | Actual low-peak returns form support but greedy seating defeats shared peak readiness. | 1473 |
 | 1474 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-paired-support | [Frozen assay and full archive](experiments/1474-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-paired-support/) | Two authentic joined halves complete a grounded support with one actual mounting carrier. | 1474 |
+| 1475 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation | [Frozen assay and full archive](experiments/1475-native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation/) | Real same-source clips can form complementary geometry without creating independent provenance. | 1475 |
 
 ## Consolidation rule
 
