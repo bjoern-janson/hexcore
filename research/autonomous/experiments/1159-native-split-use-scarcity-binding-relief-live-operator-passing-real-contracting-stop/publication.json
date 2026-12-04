@@ -1,0 +1,11 @@
+{
+  "ident": 1159,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-real-contracting-stop",
+  "verdict": "A genuinely contracting jaw replaces identification only within real contact.",
+  "bundle_sha256": "fc5e76bff32ee30daecdb4eae5a8f74e4463948eb0e6ae1402f9e9748135da0d",
+  "bytes": 39049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
