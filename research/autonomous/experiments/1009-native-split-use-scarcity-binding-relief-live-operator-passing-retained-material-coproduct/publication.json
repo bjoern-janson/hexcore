@@ -1,0 +1,11 @@
+{
+  "ident": 1009,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-retained-material-coproduct",
+  "verdict": "One actual source or equality bit preserves useful old distinctions; the genuine destination bit does not.",
+  "bundle_sha256": "0b2a8c541b946ba841b4683ee82439ebfe466634b684146d485f58777da2db1e",
+  "bytes": 21461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

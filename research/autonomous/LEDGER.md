@@ -1012,6 +1012,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1006 · -native-split-use-scarcity-binding-relief-live-operator-passing-blind-physical-commonization | [Frozen assay and full archive](experiments/1006-native-split-use-scarcity-binding-relief-live-operator-passing-blind-physical-commonization/) | Blind physical commonization can beat more reading in some actual timed ambiguity groups. | 1006 |
 | 1007 · -native-split-use-scarcity-binding-relief-live-operator-passing-commonization-retained-option | [Frozen assay and full archive](experiments/1007-native-split-use-scarcity-binding-relief-live-operator-passing-commonization-retained-option/) | The extra true old option is usually physically unreachable even if all old evidence is retained. | 1007 |
 | 1008 · -native-split-use-scarcity-binding-relief-live-operator-passing-paid-old-option-reconstruction | [Frozen assay and full archive](experiments/1008-native-split-use-scarcity-binding-relief-live-operator-passing-paid-old-option-reconstruction/) | Real late reconstruction makes one truthful old receipt useful where old data alone previously could not create an affordance. | 1008 |
+| 1009 · native-split-use-scarcity-binding-relief-live-operator-passing-retained-material-coproduct | [Frozen assay and full archive](experiments/1009-native-split-use-scarcity-binding-relief-live-operator-passing-retained-material-coproduct/) | One actual source or equality bit preserves useful old distinctions; the genuine destination bit does not. | 1009 |
 
 ## Consolidation rule
 
