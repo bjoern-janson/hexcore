@@ -838,6 +838,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 832 · native-split-use-scarcity-binding-relief-scope-impulse | [Frozen assay and full archive](experiments/832-native-split-use-scarcity-binding-relief-scope-impulse/) | Direct true contact can replace the signal lane but still needs physical provenance. | 832 |
 | 833 · native-split-use-scarcity-binding-relief-conditioned-contact | [Frozen assay and full archive](experiments/833-native-split-use-scarcity-binding-relief-conditioned-contact/) | A reversible conditional contact saves a read in some maps but exposes unsafe prefixes. | 833 |
 | 834 · native-split-use-scarcity-binding-relief-blind-rewrite | [Frozen assay and full archive](experiments/834-native-split-use-scarcity-binding-relief-blind-rewrite/) | Blind random choice approximates the hard table but cannot replace exact observation. | 834 |
+| 835 · native-split-use-scarcity-binding-relief-blind-seed-width | [Frozen assay and full archive](experiments/835-native-split-use-scarcity-binding-relief-blind-seed-width/) | The structural 5/6 ceiling survives fixed scratch, with six genuinely distinct hidden modes. | 835 |
 
 ## Consolidation rule
 

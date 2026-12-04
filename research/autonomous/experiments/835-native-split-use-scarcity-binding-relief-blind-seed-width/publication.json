@@ -1,0 +1,11 @@
+{
+  "ident": 835,
+  "slug": "native-split-use-scarcity-binding-relief-blind-seed-width",
+  "verdict": "The structural 5/6 ceiling survives fixed scratch, with six genuinely distinct hidden modes.",
+  "bundle_sha256": "4bd1c6a47c6623cd35e6e6135554f1761198965379d6899f8f647a736e932849",
+  "bytes": 10390,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
