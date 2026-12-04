@@ -1,0 +1,11 @@
+{
+  "ident": 1407,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-earned-contact-correction-geometry",
+  "verdict": "Test a physically returned correction at genuinely untraversed output positions.",
+  "bundle_sha256": "ff30e03a3f1d724afe09e3e254327647cd5ddb94ce7e74910d06b10d463fef7e",
+  "bytes": 53041,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
