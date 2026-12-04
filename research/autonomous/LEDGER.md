@@ -1433,6 +1433,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1427 · native-split-use-scarcity-binding-relief-live-operator-passing-null-strain-scope-sacrifice | [Frozen assay and full archive](experiments/1427-native-split-use-scarcity-binding-relief-live-operator-passing-null-strain-scope-sacrifice/) | True null strain over independent load scope permits actual coupling retirement. | 1427 |
 | 1428 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-local-null-probe | [Frozen assay and full archive](experiments/1428-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-local-null-probe/) | Reciprocal local force replaces spanning external drive, not terminal sensing. | 1428 |
 | 1429 · native-split-use-scarcity-binding-relief-live-operator-passing-coupled-tolerance-sacrifice | [Frozen assay and full archive](experiments/1429-native-split-use-scarcity-binding-relief-live-operator-passing-coupled-tolerance-sacrifice/) | Accurate stand-alone release effects do not compose under coupled tolerance. | 1429 |
+| 1430 · native-split-use-scarcity-binding-relief-live-operator-passing-live-null-brace-redeployment-integration | [Frozen assay and full archive](experiments/1430-native-split-use-scarcity-binding-relief-live-operator-passing-live-null-brace-redeployment-integration/) | One certified idle brace can form new independent service without sacrificing old load. | 1430 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1430,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-null-brace-redeployment-integration",
+  "verdict": "One certified idle brace can form new independent service without sacrificing old load.",
+  "bundle_sha256": "7766c318b62c466678539803edd364ab70b3664265f97037d0b484b358793641",
+  "bytes": 63205,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
