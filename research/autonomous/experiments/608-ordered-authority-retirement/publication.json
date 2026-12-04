@@ -1,0 +1,11 @@
+{
+  "ident": 608,
+  "slug": "ordered-authority-retirement",
+  "verdict": "A real retirement frontier compresses authority only while genuine withdrawal order is enforced; out-of-order holes need real state.",
+  "bundle_sha256": "4376173df3004b2dafb507ac0806fe38d653c5a9c9661408a6e8f2cea1ed4b53",
+  "bytes": 8742,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

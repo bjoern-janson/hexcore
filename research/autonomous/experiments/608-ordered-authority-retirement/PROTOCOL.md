@@ -1,0 +1,3 @@
+# 608. Can a real withdrawal frontier replace independent authority bits?
+
+607 requires n authority distinctions for arbitrary independent withdrawal. Test a genuine constraint: retire ordered scopes as a physical one-direction drain. Compare exact state under certified prefix retirement, count-only retirement under arbitrary scope loss, a real closed frontier that quarantines gaps, and one additional physically distinguishable exceptional hole. Count false denial as lost availability and false permission as unsafe, even for an identical payload. An outside withdrawal may occur out of order; don't explain it away as forbidden after it happens.
