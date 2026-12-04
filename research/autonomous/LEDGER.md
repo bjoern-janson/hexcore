@@ -826,6 +826,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 820 · native-split-use-scarcity-binding-relief-observed-rewrite-integration | [Frozen assay and full archive](experiments/820-native-split-use-scarcity-binding-relief-observed-rewrite-integration/) | One truthful contact completes the four-slot family; interleaving breaks coexecution. | 820 |
 | 821 · native-split-use-scarcity-binding-relief-live-rewrite | [Frozen assay and full archive](experiments/821-native-split-use-scarcity-binding-relief-live-rewrite/) | Every four-slot safe map admits safe prefixes at any fixed selector, not necessarily safe coexecution. | 821 |
 | 822 · native-split-use-scarcity-binding-relief-conflict-lens | [Frozen assay and full archive](experiments/822-native-split-use-scarcity-binding-relief-conflict-lens/) | A structural contact lens buys real early service; current stock can lose the serial-order witness. | 822 |
+| 823 · native-split-use-scarcity-binding-relief-conflict-memory | [Frozen assay and full archive](experiments/823-native-split-use-scarcity-binding-relief-conflict-memory/) | Exact conflict colors and real prior move marks separate future relevance from prediction. | 823 |
 
 ## Consolidation rule
 

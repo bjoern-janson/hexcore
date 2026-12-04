@@ -1,0 +1,12 @@
+# 823: Real move marks can retain the missing distinction without predicting demand
+
+For each retained branch program, initial occupancies are joined when some future job and phase have the same currently observable evidence but require opposite answers about safe concurrent service. A written record with no access to the future job is sufficient exactly when its symbols color that conflict graph. In this experiment the outcome is the complete yes/no decision; a more conservative controller can always decline work using less evidence. The graph coloring is a finite application of [Witsenhausen's zero-error side-information construction](https://ieeexplore.ieee.org/document/1055607/), not a new general encoding theorem.
+
+| Truthful evidence available later | Exact minimum retained symbols across the four selector programs | Straight-line real gate marks |
+|---|---|---|
+| All current slot bits | 3, 2, 3, 2 | Two, one, two, one fixed-stage actual compare-move bits attain the minimum width in bits. Keeping only the latest can fail. |
+| Only the requested ports' current bits | 5, 4, 6, 5 | Even all available fixed-stage move marks and the tested single source-port marks fail when tried as separate methods. |
+
+The five/six-symbol cases need three retained bits for a fixed binary record; the four-symbol case needs two. Exact cliques certify all minima and explicit color tables attain them. In the full-current case a real mark records whether an actual transfer occurred, not whether an experimenter later decided its information was relevant. This separates future value from future predictability: the upcoming job was not known, but a bounded family of allowed jobs and exact service semantics was. The relevant alternatives were supplied. No claim follows for arbitrary new roles, and the compiled encoders and full live stock reads are not free local mechanisms.
+
+**Connection to the broader Hexcore question.** Recoverability here is whether the earlier difference survives the rewrite. Identifiability is whether that record together with allowed observations separates futures that demand opposite decisions. Constructive reachability is separate: even exact identification never creates a missing affordable action. For a finite generalization where several answers may work, require one action or affordable contingent continuation in the intersection for each information class; pairwise differences need not capture a jointly empty intersection. That is a scoped decision criterion, not a claim that the literatures use these three labels.

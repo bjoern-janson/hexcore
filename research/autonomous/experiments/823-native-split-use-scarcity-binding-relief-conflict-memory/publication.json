@@ -1,0 +1,11 @@
+{
+  "ident": 823,
+  "slug": "native-split-use-scarcity-binding-relief-conflict-memory",
+  "verdict": "Exact conflict colors and real prior move marks separate future relevance from prediction.",
+  "bundle_sha256": "d5cd75809a2f5ce2ed24c6cfade7483f80e7af186c67fbe519386b0426ea3f81",
+  "bytes": 22068,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

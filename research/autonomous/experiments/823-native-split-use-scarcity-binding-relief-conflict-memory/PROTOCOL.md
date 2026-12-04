@@ -1,0 +1,3 @@
+# 823: What minimal evidence survives the first irreversible pair move?
+
+Study 822 found that even exact live stock, branch and phase can alias histories on opposite sides of legal serial behavior. Compute the minimum fixed retained distinction before the future job is known, and compare it against real local markers written by actual compare-moves. Ask whether a truthful process marker, chosen without predicting which job arrives, can be cheaper than storing the whole original occupancy. Distinguish representational minimum from actually writable/observable local evidence. Use the same fixed maps, service offers, and serial reference as 822.
