@@ -1250,6 +1250,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1244 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nonbinding-berth-before-late-claim | [Frozen assay and full archive](experiments/1244-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nonbinding-berth-before-late-claim/) | A neutral berth can keep a real item without spending the output slot. | 1244 |
 | 1245 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-berth-retains-options-not-roles | [Frozen assay and full archive](experiments/1245-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-berth-retains-options-not-roles/) | A neutral berth holds an object, not inherent flexibility. | 1245 |
 | 1246 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role | [Frozen assay and full archive](experiments/1246-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role/) | A paid early shape transform can preserve both later roles. | 1246 |
+| 1247 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice | [Frozen assay and full archive](experiments/1247-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice/) | The true output can perform a paid shape choice directly. | 1247 |
 
 ## Consolidation rule
 

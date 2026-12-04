@@ -1,0 +1,11 @@
+{
+  "ident": 1247,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice",
+  "verdict": "The true output can perform a paid shape choice directly.",
+  "bundle_sha256": "2d69b72dd6185d94e98d25f671862b697a5ad80596712ee7fff832b378764833",
+  "bytes": 9276,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
