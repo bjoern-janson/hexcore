@@ -1,0 +1,11 @@
+{
+  "ident": 1091,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-load-writes-route",
+  "verdict": "Real blocked-port contact can write a physically useful gate, but only where safe pre-pressure can genuinely reach.",
+  "bundle_sha256": "7ee00c930a98965c0417b7811f60cf8654988a15fec6344174f1b87cadc9eac9",
+  "bytes": 47809,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
