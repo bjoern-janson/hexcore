@@ -1,0 +1,11 @@
+{
+  "ident": 772,
+  "slug": "native-split-use-scarcity-contact-choice",
+  "verdict": "Real bilateral access removes one local direction bit; genuine simultaneous allocations can still conflict.",
+  "bundle_sha256": "202e9c9c98d1cce1a44527a2dc56f7bdf05d8cfeee0997cdff468fb754fef271",
+  "bytes": 7534,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
