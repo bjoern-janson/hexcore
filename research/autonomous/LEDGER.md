@@ -1183,6 +1183,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1177 · native-split-use-scarcity-binding-relief-live-operator-passing-fused-mouth-draw | [Frozen assay and full archive](experiments/1177-native-split-use-scarcity-binding-relief-live-operator-passing-fused-mouth-draw/) | Actual mouth crossing can consume stock without a separate withdrawal. | 1177 |
 | 1178 · native-split-use-scarcity-binding-relief-live-operator-passing-one-mobile-reserve-vs-placed-stock | [Frozen assay and full archive](experiments/1178-native-split-use-scarcity-binding-relief-live-operator-passing-one-mobile-reserve-vs-placed-stock/) | Real drag defeats the proposed mobile reservoir against ordinary placement. | 1178 |
 | 1179 · native-split-use-scarcity-binding-relief-live-operator-passing-portability-on-genuinely-new-branch | [Frozen assay and full archive](experiments/1179-native-split-use-scarcity-binding-relief-live-operator-passing-portability-on-genuinely-new-branch/) | Actual portability adds some options on a branch that did not previously exist. | 1179 |
+| 1180 · native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration | [Frozen assay and full archive](experiments/1180-native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration/) | Combined same-port stock serves two real tasks without a separate trail in this fixture. | 1180 |
 
 ## Consolidation rule
 

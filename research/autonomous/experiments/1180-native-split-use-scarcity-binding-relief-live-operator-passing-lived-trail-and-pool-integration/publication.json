@@ -1,0 +1,11 @@
+{
+  "ident": 1180,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-lived-trail-and-pool-integration",
+  "verdict": "Combined same-port stock serves two real tasks without a separate trail in this fixture.",
+  "bundle_sha256": "f289fe9172dd1cfeaeeee5e2dd8e3ad9bb1af898761a3652cb5f5722d2e75a7f",
+  "bytes": 15296,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
