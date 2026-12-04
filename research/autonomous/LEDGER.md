@@ -714,6 +714,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 708 · native-overflow-self-head | [Frozen assay and full archive](experiments/708-native-overflow-self-head/) | Real retained unmet work raises head and supports partial reversal recovery without a predictor. | 708 |
 | 709 · native-overflow-terminal-backpressure | [Frozen assay and full archive](experiments/709-native-overflow-terminal-backpressure/) | True common opposition retains prepared source pressure without wasteful overdelivery. | 709 |
 | 710 · native-overflow-finite-terminal-integration | [Frozen assay and full archive](experiments/710-native-overflow-finite-terminal-integration/) | Finite coupled source and sink residence carries recurrent service without instant regulation. | 710 |
+| 711 · native-sink-role-occupancy | [Frozen assay and full archive](experiments/711-native-sink-role-occupancy/) | True terminal withdrawal organizes pressure, but two empty terminals initially alias the active demand. | 711 |
 
 ## Consolidation rule
 

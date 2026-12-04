@@ -1,0 +1,11 @@
+{
+  "ident": 711,
+  "slug": "native-sink-role-occupancy",
+  "verdict": "Actual withdrawal can give a role-local pressure signal, but empty active and dormant terminals initially alias.",
+  "bundle_sha256": "8ae806ea281b3b6f66740a576b99b28ab4a183bb2439dec059a9a1fe28bd4292",
+  "bytes": 11524,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
