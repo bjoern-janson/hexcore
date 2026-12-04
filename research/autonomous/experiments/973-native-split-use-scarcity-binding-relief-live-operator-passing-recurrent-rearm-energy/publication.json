@@ -1,0 +1,11 @@
+{
+  "ident": 973,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-rearm-energy",
+  "verdict": "Rare failures do not make a finite physical reserve sustainable without actual material replenishment.",
+  "bundle_sha256": "f73c28ab658bd4f5de15198668f231794402d125973e116dcb5d4cc134b0aabb",
+  "bytes": 8207,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
