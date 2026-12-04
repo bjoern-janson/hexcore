@@ -932,6 +932,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 926 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-handoff | [Frozen assay and full archive](experiments/926-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-handoff/) | Genuine material handoff can combine a useful move and its test; charging real settling restores the separate-read loss. | 926 |
 | 927 · native-split-use-scarcity-binding-relief-live-operator-passing-local-proof-reclosure | [Frozen assay and full archive](experiments/927-native-split-use-scarcity-binding-relief-live-operator-passing-local-proof-reclosure/) | Real inside reclosure recovers some later options after the local current task; a held former relation proof sometimes falsely certifies. | 927 |
 | 928 · native-split-use-scarcity-binding-relief-live-operator-passing-local-policy-envelope | [Frozen assay and full archive](experiments/928-native-split-use-scarcity-binding-relief-live-operator-passing-local-policy-envelope/) | An exact selector over existing local routes cannot match recurring viability even with complete current board knowledge. | 928 |
+| 929 · native-split-use-scarcity-binding-relief-live-operator-passing-temporary-correction | [Frozen assay and full archive](experiments/929-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-correction/) | Early true endpoint custody does not change exact affordable outcome sets in the tested class-conditioned line. | 929 |
 
 ## Consolidation rule
 
