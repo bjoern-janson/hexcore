@@ -1,0 +1,3 @@
+# 858: Can one actual yes/no port check replace the entire address in a known stock?
+
+A single globally wired bit cannot distinguish all incoming contacts in 856. The actual current stock, however, has at most two permissible incoming moves in each certified cycle. Test a genuine local yes/no query to one nominated physical port when those two possibilities require different actions. Show what computing the nomination costs, and when a real unsupported contact creates the same negative answer as the other legal port. Do not equate this context-dependent physical read with a fixed cheap wire tag.
