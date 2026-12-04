@@ -1,0 +1,11 @@
+{
+  "ident": 736,
+  "slug": "native-split-use-preemptible-loan",
+  "verdict": "Actual retained work can replace a spare, until switching itself costs time.",
+  "bundle_sha256": "12652f22bfa37bafe6f80aa6a1c26fce7f5cac4ee52e573fdad9964036d74ddb",
+  "bytes": 6587,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

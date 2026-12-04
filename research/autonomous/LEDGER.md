@@ -739,6 +739,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 733 · native-split-noop-lazy-release | [Frozen assay and full archive](experiments/733-native-split-noop-lazy-release/) | Actual notice has an exact deadline for releasing a blocked route. | 733 |
 | 734 · native-split-noop-prepared-exit | [Frozen assay and full archive](experiments/734-native-split-noop-prepared-exit/) | Neutral charged prep avoids committing but still occupies a real seat. | 734 |
 | 735 · native-split-noop-borrowed-preparation | [Frozen assay and full archive](experiments/735-native-split-noop-borrowed-preparation/) | A real loan requires an actual timely same-scope return. | 735 |
+| 736 · native-split-use-preemptible-loan | [Frozen assay and full archive](experiments/736-native-split-use-preemptible-loan/) | Real retained progress can remove a scheduling conflict if physical setup is free. | 736 |
 
 ## Consolidation rule
 
