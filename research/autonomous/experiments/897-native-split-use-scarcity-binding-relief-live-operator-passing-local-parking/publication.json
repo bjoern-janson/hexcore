@@ -1,0 +1,11 @@
+{
+  "ident": 897,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-parking",
+  "verdict": "Safe genuine local parking restores phase-independent service; naive wall or center stops alias unsafe boards.",
+  "bundle_sha256": "68c62bf48777eac27cd052fa70ded878598c399a15ef6d718432b54c77218389",
+  "bytes": 28186,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
