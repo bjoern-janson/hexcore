@@ -1,0 +1,11 @@
+{
+  "ident": 714,
+  "slug": "native-suction-moving-ticket",
+  "verdict": "Carried physical custody prevents duplicate launches but silent destruction prevents liveness until actual independent release.",
+  "bundle_sha256": "9e86c18d3c4900fe10a042615dc0ee46e0761762bcc26b51dd1921665bc7a79f",
+  "bytes": 9225,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
