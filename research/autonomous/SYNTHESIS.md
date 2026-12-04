@@ -304,3 +304,7 @@ The old service record can determine which preparations are affordable but canno
 ## Physical state quotients and real intermediate options (116)
 
 The same external behavior can arise with different physically available futures. If no later role needs the intermediate stage, one physical sum replaces separate serial offsets exactly under matched authority. If a later new target is supplied, remembering the previous decomposition need not help, but actual physical transformation must be available. In exact historical restoration the old distinction can be essential, and a preserved physical geometry typically helps more than having its description while the body is absent. [Consolidation 116](consolidations/116.md).
+
+## Real future branching and located verification (117)
+
+A material can respond without a global role selector if a real input brings exactly the additional coupling it needs and can touch in time. When roles are independent and physically indistinguishable beforehand, useful reserve increases affordable trials and movement, not the information available about which role will appear. Existing useful contact can reveal a needed distinction only if the physical source already exists in scope. [Consolidation 117](consolidations/117.md).

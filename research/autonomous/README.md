@@ -253,3 +253,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 115](consolidations/115.md) compares contact-formed fit and true future action reserves without predicting which role will matter. A same-stock physical seat adds limited real support, while preserving work by not yielding proves more important in the recurrent integration.
 
 [Consolidation 116](consolidations/116.md) finds an exact state quotient for matched exterior service and a distinct failure once a real historical middle is required. Recoverable information cannot substitute for physically affordable reconstruction.
+
+[Consolidation 117](consolidations/117.md) distinguishes a missing physical branch from an unknown one, and verifies actual work-funded travel and contact without treating a later independent role as an early observable.

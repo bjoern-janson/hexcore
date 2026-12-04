@@ -237,3 +237,5 @@ Verified entries will be appended with their backfilled evidence.
 - **1141–1150 · Wide unloaded fit and more plasticity do not imply useful future options.** Matched fixed friction, true force tolerance, real release time and independent future scope each defeat a distinct apparent win. [Consolidation 115](consolidations/115.md).
 
 - **1151–1160 · Free intermediate reconstruction and speculative retention.** Partial progress, aggregate charge, external equivalence and exact old data do not establish later attainable physical service. [Consolidation 116](consolidations/116.md).
+
+- **1161–1170 · Missing branches and imagined sensing.** Nominal guides, fake unlabeled contact, guessed future directions and telepathic sensing are rejected by physical contact, access and deadline controls. [Consolidation 117](consolidations/117.md).
