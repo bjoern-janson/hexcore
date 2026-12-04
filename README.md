@@ -261,3 +261,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Make the wrong action fail physically, not just statistically
 
 [Consolidation 130](research/autonomous/consolidations/130.md) pairs common real support replacement with a live veto designed to fail closed, and records the availability cost of holding actual links.
+
+## Test work and support at the level where they can actually combine
+
+[Consolidation 131](research/autonomous/consolidations/131.md) shows why a guard that looked sufficient under static geometry can fail when real material both changes the route and sustains partial progress.

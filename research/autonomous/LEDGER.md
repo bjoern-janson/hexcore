@@ -1474,3 +1474,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 129](consolidations/129.md) covers studies 1281–1290. [Integration 116](integration/microscopic-earned-priority-live-burst-integration/) composes true contact calibration with live supported allocation. Resume from [1291](frontier/1291-protocol.md).
 
 [Consolidation 130](consolidations/130.md) covers studies 1291–1300. [Integration 117](integration/microscopic-live-safe-substitute-integration/) composes true substitute, positive veto and minimal live dependency. Resume from [1301](frontier/1301-protocol.md).
+
+[Consolidation 131](consolidations/131.md) covers studies 1301–1310. [Integration 118](integration/microscopic-retained-hold-work-cut-integration/) composes actual intermediate refill and local work relief. Resume from [1311](frontier/1311-protocol.md).

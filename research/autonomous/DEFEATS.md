@@ -273,3 +273,7 @@ Individual and full-knowledge burst feasibility do not imply one current online 
 ## 130 · a veto record cannot replace live material impossibility
 
 A finite quiet window is not proof after silent loss. A real shared path already crossed by a reserve may fail before actuation, leaving an unsafe bypass. Holding every guard edge is safe at higher real availability cost.
+
+## 131 · the old peak may disappear under real preparation
+
+Debt in supplied work, reservoir recharge, genuine stable footholds, and an external drive contribution each defeat a guard justified only by the old nominal stroke. Prior graph cut and marking receipt do not cover mechanically enabled new routes.

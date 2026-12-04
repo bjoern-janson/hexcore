@@ -285,3 +285,7 @@ A fixed priority guarantees all finite consumptive streams exactly within the ce
 ## 130 · common substitute and minimal connected live veto
 
 Per-position deficit quotas characterize common physical substitutes, and true connected live cuts can prevent invalid installation during the action without waiting on a separate receipt. The integration measures safe strict wins and availability losses.
+
+## 131 · actual stable refills and local relief can compose
+
+Exact affordable-work cuts and constrained guide budgets characterize fixed physical protection. Real load-bearing structure can let a depleted reserve refill on the path, and actual local relief can simultaneously create a newly affordable step.

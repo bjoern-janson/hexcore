@@ -344,3 +344,7 @@ Use verified real reach to preserve affordable choices without predicting which 
 ## 130 · put authority in the act only where it actually constrains it
 
 A quiet observer is not a guard. When compatibility is an actual material condition of installation, maintaining the smallest real attachment can replace separate verification while preserving service under some faults. Hidden lost engagement cannot be relabeled as guaranteed enforcement.
+
+## 131 · account for every physically available intermediate and source
+
+Neither battery label, nominal stroke nor unguarded sum of independent mechanism capacities captures the true cost. Preserve authentic work, holds and structure in one state graph; then assess which preparation can actually coexist.
