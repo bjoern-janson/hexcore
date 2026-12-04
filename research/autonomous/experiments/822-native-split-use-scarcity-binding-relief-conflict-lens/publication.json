@@ -1,0 +1,11 @@
+{
+  "ident": 822,
+  "slug": "native-split-use-scarcity-binding-relief-conflict-lens",
+  "verdict": "A structural contact lens buys real early service; current stock can lose the serial-order witness.",
+  "bundle_sha256": "0ab5adf14fd2573d992273bdd251c8c7f9210680975c2dd6bdf9f436fa0707f4",
+  "bytes": 19999,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
