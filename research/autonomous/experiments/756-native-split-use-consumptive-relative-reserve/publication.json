@@ -1,0 +1,11 @@
+{
+  "ident": 756,
+  "slug": "native-split-use-consumptive-relative-reserve",
+  "verdict": "Actual imbalance compresses some robust reserve rules but not always the table.",
+  "bundle_sha256": "5028c32e8a7a30644d27e03756d9e1e476cb76607ec47915a1936cee59764fed",
+  "bytes": 7665,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

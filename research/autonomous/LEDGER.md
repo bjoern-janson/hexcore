@@ -759,6 +759,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 753 · native-split-use-consumptive-regret | [Frozen assay and full archive](experiments/753-native-split-use-consumptive-regret/) | Exact equality with hindsight fails but robust causal value remains. | 753 |
 | 754 · native-split-use-consumptive-reservation | [Frozen assay and full archive](experiments/754-native-split-use-consumptive-reservation/) | Matched fixed reserves fail exact minimax despite useful ordinary greedy guarantees. | 754 |
 | 755 · native-split-use-consumptive-memory | [Frozen assay and full archive](experiments/755-native-split-use-consumptive-memory/) | Actual stock and time suffice for finite minimax regret without remembered rejected offers. | 755 |
+| 756 · native-split-use-consumptive-relative-reserve | [Frozen assay and full archive](experiments/756-native-split-use-consumptive-relative-reserve/) | An actual imbalance rule compresses some controllers but fails stricter schedules. | 756 |
 
 ## Consolidation rule
 
