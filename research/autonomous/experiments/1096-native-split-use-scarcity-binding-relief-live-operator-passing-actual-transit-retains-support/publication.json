@@ -1,0 +1,11 @@
+{
+  "ident": 1096,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-transit-retains-support",
+  "verdict": "Whole real transit footprint can replace receipts for safe withdrawal, but not clearance for future ingress.",
+  "bundle_sha256": "e0695aadefdd5da1152fa8c1285191b9ad53abcd333b6e95a7ced7c848fb87c5",
+  "bytes": 161921,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
