@@ -1,0 +1,5 @@
+# Study 1299: tether only the dangerous physical cuts, not the entire veto circuit
+
+For each physically reachable candidate, list faults that preserve material admission while disabling one possible sole actual veto. A live dependency set is safe exactly when it intersects every such fault set. Minimum abstract cut cover is a lower reference: a physically real dependency must also form a connected footprint to the interlock, which can add real required links. Compare greedy weighted coverage plus physical connecting links and full-circuit hold.
+
+In 576 fixtures, minimum-cost connected live tethers cost 4,120 weighted units against full-circuit 7,756, and preserve 3,471 legitimate no-veto fault outcomes versus 1,862. The abstract cover costs 2,994, and simple greedy with actual connection 4,346. Connected implementation adds cost over abstract in 242 fixtures. Choosing slightly more expensive connected assets can preserve even more availability in 10 fixtures. This is reduced physical scope, not eradicated live dependency or a claim that the exact finite search builds a real device.

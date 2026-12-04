@@ -1,0 +1,11 @@
+{
+  "ident": 1299,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-minimal-live-cut-tether",
+  "verdict": "Minimum connected tethers avoid unnecessary holds without admitting bypass cuts.",
+  "bundle_sha256": "1de23d8d60ce3b604e307a41f8add5e48b58393c2a66091b386792b85466a1a9",
+  "bytes": 10098,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
