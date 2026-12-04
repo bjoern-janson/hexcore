@@ -1179,6 +1179,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1173 · native-split-use-scarcity-binding-relief-live-operator-passing-traffic-leaves-reachable-work | [Frozen assay and full archive](experiments/1173-native-split-use-scarcity-binding-relief-live-operator-passing-traffic-leaves-reachable-work/) | A real trail can deposit usable work; a recorded itinerary cannot. | 1173 |
 | 1174 · native-split-use-scarcity-binding-relief-live-operator-passing-real-placement-of-retained-work | [Frozen assay and full archive](experiments/1174-native-split-use-scarcity-binding-relief-live-operator-passing-real-placement-of-retained-work/) | Affordable work needs actual useful placement, not only enough initial quantity. | 1174 |
 | 1175 · native-split-use-scarcity-binding-relief-live-operator-passing-load-selective-work-deposit | [Frozen assay and full archive](experiments/1175-native-split-use-scarcity-binding-relief-live-operator-passing-load-selective-work-deposit/) | Actual past pressure does not choose useful future reserve positions here. | 1175 |
+| 1176 · native-split-use-scarcity-binding-relief-live-operator-passing-branch-mouth-stock-vs-trail | [Frozen assay and full archive](experiments/1176-native-split-use-scarcity-binding-relief-live-operator-passing-branch-mouth-stock-vs-trail/) | Common stock cannot replace every situated energy deposit. | 1176 |
 
 ## Consolidation rule
 
