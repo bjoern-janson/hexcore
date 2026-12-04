@@ -1,0 +1,11 @@
+# 1477 — A temporary guard can hide the dependence the test is meant to measure
+
+The same actual old source isolation can make a test safer and less informative. In the small witness, unguarded ratings across two faults are (2,2) and (3,3). A real one-unit guard raises the first observed pair to the target, but removing the borrowed guard returns it to (2,2). That certificate is valid **for the actually guarded system**, not the original. An ordinary real live-capacity calculation already explains this.
+
+Across **419,904** exact test-world, budget and guard rows, naïvely reporting guarded positives for an unguarded future produces **124,002 false assurances**; every one is instead compatible with the *same guard actually staying available for that future*. Under the separately modeled additive law, measuring actual direct guard contribution and subtracting is sound. In the fixture where the guard also seats a genuine other support, subtracting its own delivered units misses the created path and yields **4,144 false positives**. Current observed output is not generally additive under physical rewiring. The obvious old-side-only check has 168,750 false positives in this panel.
+
+A real isolated measurement path lets the guard pay old service without contributing to the new readout. It yields **254,460** correct decisions, zero false positives, and **165,444 unknowns** under the tested cost/time/old-safety limits. It still measures every actual required fault and both new roles: it does not declare untested faults safe, and some trial disturbances still violate old service even with limited physical guard. Legitimate abstention is not a failed yes/no guess. The ordinary known dependency graph classifies all, with a different supplied information privilege.
+
+What is saved is needing the original source history if relevant present support and fault response can actually be established. The cost migrates to physical isolation, an independently loaded view, support custody, genuine observation time and ongoing scope. The next useful discriminant is timing: after authentic old completion, can it be cheaper to defer a now-definitive test, or to perform a common affordable repair without diagnosing?
+
+Run bash run.sh for immutable inputs, witness and exact raw replay. Each binary row is 46 bytes under the explicit schema in summary.json.

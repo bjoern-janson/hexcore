@@ -1480,6 +1480,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1474 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-paired-support | [Frozen assay and full archive](experiments/1474-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-paired-support/) | Two authentic joined halves complete a grounded support with one actual mounting carrier. | 1474 |
 | 1475 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation | [Frozen assay and full archive](experiments/1475-native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation/) | Real same-source clips can form complementary geometry without creating independent provenance. | 1475 |
 | 1476 · native-split-use-scarcity-binding-relief-live-operator-passing-live-dependence-not-provenance | [Frozen assay and full archive](experiments/1476-native-split-use-scarcity-binding-relief-live-operator-passing-live-dependence-not-provenance/) | Detached structure can forget origin while same history hides different live fault dependence. | 1476 |
+| 1477 · native-split-use-scarcity-binding-relief-live-operator-passing-guarded-fault-certificate | [Frozen assay and full archive](experiments/1477-native-split-use-scarcity-binding-relief-live-operator-passing-guarded-fault-certificate/) | Temporary physical guards can produce false clean fault tests and invalidate subtraction. | 1477 |
 
 ## Consolidation rule
 

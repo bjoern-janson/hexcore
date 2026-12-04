@@ -1,0 +1,11 @@
+{
+  "ident": 1477,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-guarded-fault-certificate",
+  "verdict": "Temporary physical support masks fault dependence; subtraction is valid only for a genuinely additive guard.",
+  "bundle_sha256": "22d6a2570e9b625c4d92bfc2f1a834b3460ca914843c0ee13e9b6f49088e4eba",
+  "bytes": 288025,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
