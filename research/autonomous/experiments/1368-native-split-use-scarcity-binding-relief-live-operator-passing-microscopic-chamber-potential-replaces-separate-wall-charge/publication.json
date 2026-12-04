@@ -1,0 +1,11 @@
+{
+  "ident": 1368,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-chamber-potential-replaces-separate-wall-charge",
+  "verdict": "Use real chamber pressure instead of an independent charge record.",
+  "bundle_sha256": "9e37909122a8b867b6ea80035937d4b5e05b6ed3cb876cabfe8dd55859fefc48",
+  "bytes": 820813,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
