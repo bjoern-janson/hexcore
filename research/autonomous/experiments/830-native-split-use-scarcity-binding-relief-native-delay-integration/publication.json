@@ -1,0 +1,11 @@
+{
+  "ident": 830,
+  "slug": "native-split-use-scarcity-binding-relief-native-delay-integration",
+  "verdict": "Useful one-role prework fails to compose with real reversal flexibility at the same deadline.",
+  "bundle_sha256": "5023f7e6081de79638f8d1ed910355ca79f5528d7c6d560e26a77643cacc228c",
+  "bytes": 518740,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

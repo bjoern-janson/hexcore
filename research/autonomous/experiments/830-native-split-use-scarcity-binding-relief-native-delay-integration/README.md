@@ -1,0 +1,9 @@
+# 830: Learned fit and single-role prework do not compose under these time limits
+
+[827](../827-native-split-use-scarcity-binding-relief-receipt-delay/) used outcome-blind work to absorb real wait while respecting one fixed role. [829](../829-native-split-use-scarcity-binding-relief-native-recipe/) used authentic fit to retain a route between episodes. This test asks both from the same real initial compare, stock and pre-receipt interactions, with two independently correct suffix targets and the result of actual motion.
+
+Only 48 first-stroke/prefix programs retained exact continuations for all four required role/outcome combinations. None improved the worst case over ordinary wait at the tested lags. The optimal flexible program used no prework; its worst times were 4, 5, 6 and 7 ticks at lags 0–3. One-role prework preserved 4, 5, 5 and 5, but paid for correctness only in the first role. Its apparent slack could not be retained while keeping the specified reversal open.
+
+In uniform reversing workloads with a five-tick deadline, the actual outcome-held flexible rail completed 14,965 of 15,360 offers at lag one; lag two cut it to 3,623, versus 13,058 timely opportunities available to a privileged role-informed chooser from the same finite suffix family. The physical socket's refusal signal did not arrive from work that was too late even to engage it. That is a diagnostic failure under this plant, distinct from lacking an affordable path and distinct from a genuinely novel output for which neither existing route fits. No extra lateness oracle was added to force a synthesis.
+
+This bounded integration therefore retains two isolated results but rejects their claimed combination as a universally useful mechanism. The next frontier is whether a true local time boundary can make expiry observable without adding a relevance predictor.

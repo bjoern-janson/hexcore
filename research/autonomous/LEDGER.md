@@ -833,6 +833,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 827 · native-split-use-scarcity-binding-relief-receipt-delay | [Frozen assay and full archive](experiments/827-native-split-use-scarcity-binding-relief-receipt-delay/) | Actual compatible prework absorbs receipt travel but cannot replace an authentic result. | 827 |
 | 828 · native-split-use-scarcity-binding-relief-productive-directsum | [Frozen assay and full archive](experiments/828-native-split-use-scarcity-binding-relief-productive-directsum/) | A true cross-cell move receipt cannot replace two independent diagnostics in the worst case. | 828 |
 | 829 · native-split-use-scarcity-binding-relief-native-recipe | [Frozen assay and full archive](experiments/829-native-split-use-scarcity-binding-relief-native-recipe/) | Actual fit learns a bounded route association, equivalent to contextual recency. | 829 |
+| 830 · native-split-use-scarcity-binding-relief-native-delay-integration | [Frozen assay and full archive](experiments/830-native-split-use-scarcity-binding-relief-native-delay-integration/) | Useful one-role prework fails to compose with real reversal flexibility at the same deadline. | 830 |
 
 ## Consolidation rule
 

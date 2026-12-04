@@ -1,0 +1,3 @@
+# 830: Does compatible prework coexist with a genuinely earned recipe under changing roles?
+
+Study 827 found useful work during a delayed truthful receipt when one eventual target was fixed. Study 829 made role selection depend on actual earlier completed output rather than a prediction. Integrate the same conserved four-slot stock, a true first compare, pending physical result, real fixed candidate suffixes, and a local return-earned selector. Challenge the apparent synthesis by requiring the prework to preserve a genuinely reversing role family, not only the target for which it was built. Compare actual delay, deadline, rejection history and physical costs; do not rescue a failed arm by supplying future labels.
