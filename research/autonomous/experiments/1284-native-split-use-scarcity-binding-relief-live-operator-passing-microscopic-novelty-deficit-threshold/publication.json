@@ -1,0 +1,11 @@
+{
+  "ident": 1284,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-novelty-deficit-threshold",
+  "verdict": "Prove the exact worst-case novelty deficit threshold with static priority.",
+  "bundle_sha256": "dd679117fe4385acefbb27d7867552832dbde2565f43d72b0b7d56cf3e95deb2",
+  "bytes": 8018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
