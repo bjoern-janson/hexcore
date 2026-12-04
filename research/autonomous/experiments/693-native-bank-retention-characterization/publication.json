@@ -1,0 +1,11 @@
+{
+  "ident": 693,
+  "slug": "native-bank-retention-characterization",
+  "verdict": "Exact goal-free retention characterization: monotone scalar banks need at most unit adjacent gain, or two equal-prefix worlds defeat all causal control.",
+  "bundle_sha256": "062934cb338fe9f98b1427ab6614ec9d81c8f7ba3eaa09774f2ddfb9fd57c5be",
+  "bytes": 11886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

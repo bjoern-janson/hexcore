@@ -696,6 +696,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 690 · native-bank-continuous-integration | [Frozen assay and full archive](experiments/690-native-bank-continuous-integration/) | Real stroke safety and split grace compose, but admission grace still loses target-free hindsight by three intervals. | 690 |
 | 691 · native-bank-finite-lifetime | [Frozen assay and full archive](experiments/691-native-bank-finite-lifetime/) | Every finite fragment lifetime admits a paired target-free defeat, independently verified against a transparent parametric proof. | 691 |
 | 692 · native-bank-load-bearing-residue | [Frozen assay and full archive](experiments/692-native-bank-load-bearing-residue/) | Spent real residue can stabilize the remaining live singleton through arbitrarily long quiet, but does not restore all goal-free options. | 692 |
+| 693 · native-bank-retention-characterization | [Frozen assay and full archive](experiments/693-native-bank-retention-characterization/) | Monotone scalar banks need at most unit adjacent gain, or two equal-prefix worlds defeat all causal control. | 693 |
 
 ## Consolidation rule
 
