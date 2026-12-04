@@ -1,0 +1,11 @@
+{
+  "ident": 746,
+  "slug": "native-split-use-return-time-network",
+  "verdict": "Individually reachable matching can still overstate joint material delivery.",
+  "bundle_sha256": "ec9c4c21f8a5d68973999aef7486e7c66d0f66378a2474003082142c4617479e",
+  "bytes": 7897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
