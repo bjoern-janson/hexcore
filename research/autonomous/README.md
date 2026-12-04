@@ -195,3 +195,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 086](consolidations/086.md) verifies a genuinely shorter scout and role-conditioned observations, while retaining failures of stale contact and fixed wiring.
 
 [Consolidation 087](consolidations/087.md) verifies anonymous and scoped operator evidence, classic controls, and a physically limited repair integration.
+
+[Consolidation 088](consolidations/088.md) verifies one-vacancy construction, short-phase return and physically paid local refill.

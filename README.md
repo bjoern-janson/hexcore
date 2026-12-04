@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: use a real route without remembering the whole trip](research/autonomous/consolidations/088.md). One genuine vacancy can suffice for optimal reversible filling; a short same-wave phase can choose a valid return without a stored parent. Real scope, local viability and fresh recovery still matter.
+
 - [Bounded result: learn only what actual work needs](research/autonomous/consolidations/087.md). Genuine fit supports unknown operator classes, and a true local probe repairs a verified edit scope without a full re-fit. It does not repair missing physical access.
 
 - [Bounded result: let the stock itself carry a reversible entry](research/autonomous/consolidations/086.md). This removes a full saved placement. A genuine old contact may also replace a phase bit, but a new return cannot certify an overwritten phase.

@@ -234,3 +234,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [086: physical entry and historic contact](consolidations/086.md) compares true retained information with its apparent replacement by a new receipt, and documents exactly when either stored bit or kept contact works.
 
 [087: genuine operator evidence](consolidations/087.md) relates known scope, actual observation, common useful output and physical construction without conflating them.
+
+[088: operational descent](consolidations/088.md) deletes causal history when the goal only needs a genuinely usable route, and separates true reuse from failure by omission.

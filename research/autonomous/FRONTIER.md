@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–870 are published. Start after the newest completed ledger entry; study 871 is the first planned step after this checkpoint.
-2. The first 870 studies are consolidated. Consolidate at 880 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–880 are published. Start after the newest completed ledger entry; study 881 is the first planned step after this checkpoint.
+2. The first 880 studies are consolidated. Consolidate at 890 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -229,3 +229,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: learned operators and true physical evidence
 
 [087](consolidations/087.md) and [integration 074](integration/real-fit-operator-repair/) establish honest learned permutations from real fits and bounded repair inside actual matching changes. [Frozen study 871](frontier/871-protocol.md) tests whether the resulting independent physical classes can execute correct transfers without assigning named source/output pairs.
+
+## Latest consolidation: stage-free local refill and shared stock frontier
+
+[088](consolidations/088.md) and [integration 075](integration/same-stock-residue-repair/) distinguish reversible constructive reach from causal ancestry and validate real residue reuse only with an honest rescue. [Frozen study 881](frontier/881-protocol.md) tests whether the useful one-class flow survives when distinct classes share the same vacancies and topology.

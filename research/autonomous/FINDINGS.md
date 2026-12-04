@@ -191,3 +191,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **851–860.** Authentic reversible entry removes a full footprint and traversal, actual incoming edges can carry phase, and real held contact survives an otherwise scope-erasing return. [Consolidation 086](consolidations/086.md).
 
 - **861–870.** Truthful fits preserve signature classes, authentic anonymous batches sometimes replace sample IDs, and real matching probes can certify independently changing operator structure without predicting a future task. [Consolidation 087](consolidations/087.md).
+
+- **871–880.** Exact one-vacancy construction, genuine signed direction without parent record, and local phase retirement plus truthful fresh rescue reduce specific costs without removing real scope. [Consolidation 088](consolidations/088.md).
