@@ -1,0 +1,11 @@
+{
+  "ident": 727,
+  "slug": "native-split-joint-rollback",
+  "verdict": "Two legal individual rollbacks need not fit one shared physical return lane.",
+  "bundle_sha256": "46f3e246a30609975ec803494b3d3e0914c92145a4ec62ee39fab7af27e5cb6d",
+  "bytes": 6795,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
