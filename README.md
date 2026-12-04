@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: ready capacity is not committed capacity](research/autonomous/consolidations/106.md). Ordinary transport exactly prices many real compaction paths, while true held addresses, ordered stages and independent commitments limit reuse.
+
 - [Bounded result: bounded stock does not imply progress](research/autonomous/consolidations/105.md). Actual atomic custody can replace tracking, but critical live ingress or old binding can still block recurrence.
 
 - [Bounded result: let a genuine failed return choose the next direction](research/autonomous/consolidations/104.md). No orientation read or parked lock is needed under a real no-passing scope and bounded physical reversals.

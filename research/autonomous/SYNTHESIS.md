@@ -270,3 +270,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [104: Boundaries, private timing and real failed return](consolidations/104.md) separates order from liveness and probability from deadlines. A real physical return can replace prediction and a stationary lock on a bounded direction-moving ring; actual topology and the environmental motion law remain essential.
 
 - [105: Physical span, FIFO drainage and authentic credit renewal](consolidations/105.md) links a true spatial frontier to atomic queue custody across distinct substrates, rejects finite stock as a progress criterion, and demonstrates recurrence without resetting legitimate older pending work.
+
+- [106: Actual ordered admission and ordinary gap transport](consolidations/106.md) separates free physical stock from admissible spatial/temporal occupancy, derives exact classical work/clock reductions and bounds their scope, and prices a real staged composition that does not read the future.

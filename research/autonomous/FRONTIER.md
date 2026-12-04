@@ -301,3 +301,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: monotone drainage and honest admission renewal
 
 [105](consolidations/105.md) separates true span from authentic but insufficient return evidence. [Integration 092](integration/renewed-atomic-admission/) keeps genuine old queue state during fresh admission. [Frozen study 1051](frontier/1051-protocol.md) finds the actual material reserve for independent immediately active jobs.
+
+## Latest consolidation: bounded ready space, genuine order and physically useful staging
+
+[106](consolidations/106.md) connects actual serial and parallel motion to established transport and validates the precise address-specific defeat. [Integration 093](integration/ordered-vacancy-staging/) keeps the old hold, next actual ordering and visible commitment distinct. [Frozen study 1061](frontier/1061-protocol.md) tests a truly held physical vacancy as a local split.

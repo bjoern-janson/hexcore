@@ -231,3 +231,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 104](consolidations/104.md) tests actual excluded volume and private event timing against true bypasses, then shows when the last failed physical return can eliminate a parked parcel, timer, and role-orientation read.
 
 [Consolidation 105](consolidations/105.md) bounds truly necessary sweep span and transfers the no-passing principle to mutable FIFO processing. Real new ingress and still-bound credits are exact defeats of free recurrence.
+
+[Consolidation 106](consolidations/106.md) shows why an available permit, apparent free capacity and actual ordered commitment are different, then recovers exact motion costs and tests physical staging without a duplicate site.

@@ -227,3 +227,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Real excluded volume can replace persistent failure latches; a true failed return can replace a separate retry controller** (1031–1040). The survivors require genuine physical contact, an actual no-bypass scope, and finite role reversals for the bounded return law. [104](consolidations/104.md).
 
 - **A genuine sufficient physical span and actual monotone net drainage replace tracking** (1041–1050). Reversible material stroke realizes the former; paid atomic dequeue with authentic credit restrictions realizes the latter. Persistent scope change, weighted motion and genuinely new admission remain real costs. [105](consolidations/105.md).
+
+- **Ordered room can be kept ready during shortest preparation, but physical early commitment changes which motions are available** (1051–1060). Known transport/flow characterizes work and clock within rank scope; genuine same-site staging plus local movement can eliminate one separate store. [106](consolidations/106.md).

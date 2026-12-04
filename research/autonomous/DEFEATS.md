@@ -215,3 +215,5 @@ Verified entries will be appended with their backfilled evidence.
 - **No passing implies timely liveness, or private stochastic timing restores any geometry:** fast interleaving defeats separate offer and advance. Cyclic matching motion is a real separation invariant against either coin result; unnecessary parameters are not a substitute for an actual boundary. [104](consolidations/104.md).
 
 - **Full return is always essential; bounded conserved stock guarantees eventual capture:** genuine shorter complete sweeps can suffice, and real critical FIFO ingress can defeat finite material and an atomic reader. An actual queue capture cannot immediately free other still-bound credits. [105](consolidations/105.md).
+
+- **A numerical reserve, free site, or current-room receipt implies feasible ordered admission:** genuinely bound credits and headed/tail spatial separation defeat it; outer space can grow on the wrong side of physically committed work. Unaddressed gap flow cannot certify absolute holds. [106](consolidations/106.md).
