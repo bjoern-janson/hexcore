@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1110 are published. Start after the newest completed ledger entry; study 1111 is the first planned step after this checkpoint.
-2. The first 1110 studies are consolidated. Consolidate at 1120 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1120 are published. Start after the newest completed ledger entry; study 1121 is the first planned step after this checkpoint.
+2. The first 1120 studies are consolidated. Consolidate at 1130 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -325,3 +325,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: physical custody and conditional deadline scope
 
 [111](consolidations/111.md) connects actual authority, real incidence and local return. [Integration 098](integration/recurrent-shared-face/) composes two successive claims but does not beat ordinary pressure or optimized clocks. [Frozen study 1111](frontier/1111-protocol.md) challenges recurrence with nonfactorable timing and branch-specific urgency.
+
+## Latest consolidation: bounded timing and actual neutral stored work
+
+[112](consolidations/112.md) checks independent calendar demand, matched force, genuine recovered energy, and neutral real custody. [Integration 099](integration/physical-neutral-preload/) composes two strokes with no fixture rescue at the same peak. [Frozen study 1121](frontier/1121-protocol.md) tests genuinely scarce individual uses, where common early spending might no longer be harmless.

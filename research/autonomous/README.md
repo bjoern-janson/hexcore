@@ -243,3 +243,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 110](consolidations/110.md) tests real route bootstrapping, safe support loans, and actual descendant admission using the same conserved support without resetting physical work.
 
 [Consolidation 111](consolidations/111.md) connects physical custody, true exclusive incidence, delayed return and the exact boundary between clocks and contingent use. A good absolute makespan can hide real branch-specific adaptation.
+
+[Consolidation 112](consolidations/112.md) compares physical timing and work from discrete custody to exact damped motion. A genuine additional route or force capacity can create reach; recoverable work at equal peak can only substitute for its source.

@@ -227,3 +227,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Potential opening, true output, or co-arrival implies next readiness:** real support can be stranded, actual travelers can outlast their first receipt, and arriving work can precede physical installation. [110](consolidations/110.md).
 
 - **1101–1110 · Custody cannot be made free by changing its surface.** Unscoped bilateral copies, early key handoff, merged nominal lanes, unproven silence, first or outbound contact, and clocks evaluated only on makespan all have scoped defeats. [Consolidation 111](consolidations/111.md).
+
+- **1111–1120 · Neither information nor recovered work implies physical authority.** Independence, matched preload, true peak limits, missed receiving contact, mandatory reset and paid compression each defeat a distinct apparent mechanism. [Consolidation 112](consolidations/112.md).
