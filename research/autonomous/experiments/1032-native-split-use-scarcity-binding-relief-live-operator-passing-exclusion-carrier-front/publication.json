@@ -1,0 +1,11 @@
+{
+  "ident": 1032,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exclusion-carrier-front",
+  "verdict": "Excluded carrier volume replaces a lock register, while genuine coincident contact remains necessary for liveness under fast motion.",
+  "bundle_sha256": "31b38a72d891a767cb9a31045ed0386bed61c86e11a2fc1bdfd944f345e0378f",
+  "bytes": 23584,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
