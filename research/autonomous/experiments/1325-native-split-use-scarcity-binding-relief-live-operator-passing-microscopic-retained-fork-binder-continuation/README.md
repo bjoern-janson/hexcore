@@ -1,0 +1,5 @@
+# Study 1325: finishing first quickly is not the same as preserving an affordable continuation
+
+The very same material carrier finishes A and begins the next B/C requirement with actual remaining work and physical binder state. One real first completion must leave both possibilities available. Across 1,728 paired cases, coupled binder preparation leaves 102 common continuations versus 79 ordinary bound, 69 neutral and 63 root stock. A real cut of the A return route defeats every matched mode, even with exact knowledge.
+
+No fastest first completion in these cases preserves both later choices, even permitting a benevolent choice among all tied fastest endpoints or choosing the highest actual remaining charge within ties. The viable warm starts take actual extra effort in this bounded ensemble. There was no observed gap between individually compatible and common finishes once first-leg slack was permitted; do not generalize that absence. A completed current job is not the same as a task-independent reset.

@@ -1,0 +1,11 @@
+{
+  "ident": 1325,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retained-fork-binder-continuation",
+  "verdict": "A real useful first endpoint must preserve affordable contingent continuation.",
+  "bundle_sha256": "2693d77067344485bb3ea9bbe5618c36f72425d6b540bbf598876a1388bc3628",
+  "bytes": 13460,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
