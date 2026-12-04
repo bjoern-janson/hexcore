@@ -595,6 +595,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 589 · contact-earned-load-credit | [Frozen assay and full archive](experiments/589-contact-earned-load-credit/) | An actual tail contact replaces the clock with a local latch, but stale or false credit defeats safety on the first arrival. | 589 |
 | 590 · integrated-scoped-load-custody | [Frozen assay and full archive](experiments/590-integrated-scoped-load-custody/) | Physical body custody and local load credit compose under distinct actual scopes; sharing unsafe credit or erasing it during overlap is defeated. | 590 |
 | 591 · hierarchical-load-shares | [Frozen assay and full archive](experiments/591-hierarchical-load-shares/) | Divisible local sharing composes through an actually additive shared inlet with the true matched cap; same mass under a restricted inlet does not. | 591 |
+| 592 · bottleneck-exposed-conductance | [Frozen assay and full archive](experiments/592-bottleneck-exposed-conductance/) | A true downstream restriction changes usable compound capacity; re-reading raw mass at finer pulses cannot recover the missing boundary. | 592 |
 
 ## Consolidation rule
 

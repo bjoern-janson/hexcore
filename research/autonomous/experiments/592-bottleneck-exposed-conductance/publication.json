@@ -1,0 +1,11 @@
+{
+  "ident": 592,
+  "slug": "bottleneck-exposed-conductance",
+  "verdict": "An internal real limit must affect upstream effective capacity; finer raw-sum resampling cannot recover the hidden bottleneck.",
+  "bundle_sha256": "0b1856681d5c590b1a905e6de8027a135bfb3a90a097792c15a57c3a0d693444",
+  "bytes": 13966,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
