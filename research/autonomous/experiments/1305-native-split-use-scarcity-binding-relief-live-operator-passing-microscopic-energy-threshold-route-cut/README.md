@@ -1,0 +1,5 @@
+# Study 1305: veto strength must form a real cut, not a high aggregate number
+
+In a graph of actual indivisible material steps with eventually refillable capacity C, retain only edges of work at most C. Reachability in that graph is the exact indefinite affordance. A true permanent veto is a cut; the minimum integer additional work assigned without faults is the weighted cut with cost C−baseline+1 per newly blocked edge. Under one independently missing restraint, every available route must contain two independently hardened edges. Actual single-path intuition can be defeated by an alternate physically below-cap route.
+
+Across 596 open-topology fixtures, an exact safe installation of constraints exists in 462, with total 2,436 work units versus greedy 2,495. Evenly distributing exactly the same total opposition gives only 15 permanent guarantees; 119 of its apparent early 4-tick safeguards are not permanent. A genuinely new rewiring opens an actual bypass in 221 previously exact cases. Peak structure needs explicit current reachable moves and real capacity, not merely a fixed total or initial graph certificate.

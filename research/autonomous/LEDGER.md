@@ -1308,6 +1308,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1302 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-energy-window-with-residue | [Frozen assay and full archive](experiments/1302-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-energy-window-with-residue/) | Account for prior work in robust energy windows. | 1302 |
 | 1303 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-closed-work-packet-veto | [Frozen assay and full archive](experiments/1303-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-closed-work-packet-veto/) | Separate actual battery capacity from cumulative released work. | 1303 |
 | 1304 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-peak-work-veto | [Frozen assay and full archive](experiments/1304-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-peak-work-veto/) | Characterize indivisible peak barriers under real refill. | 1304 |
+| 1305 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-energy-threshold-route-cut | [Frozen assay and full archive](experiments/1305-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-energy-threshold-route-cut/) | Require a real work-threshold cut across alternative material routes. | 1305 |
 
 ## Consolidation rule
 
