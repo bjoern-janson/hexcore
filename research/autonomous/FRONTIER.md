@@ -305,3 +305,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: bounded ready space, genuine order and physically useful staging
 
 [106](consolidations/106.md) connects actual serial and parallel motion to established transport and validates the precise address-specific defeat. [Integration 093](integration/ordered-vacancy-staging/) keeps the old hold, next actual ordering and visible commitment distinct. [Frozen study 1061](frontier/1061-protocol.md) tests a truly held physical vacancy as a local split.
+
+## Latest consolidation: bounded physical contact and genuine elastic reversal
+
+[107](consolidations/107.md) separates source identity, actual placement, lawful motion and recurrence. [Integration 094](integration/elastic-scope-renewal/) tests genuine reverse scope without phase-counter reset. [Frozen study 1071](frontier/1071-protocol.md) tests actual fatigue aliases after real return.

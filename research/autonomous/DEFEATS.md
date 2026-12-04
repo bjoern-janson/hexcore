@@ -217,3 +217,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Full return is always essential; bounded conserved stock guarantees eventual capture:** genuine shorter complete sweeps can suffice, and real critical FIFO ingress can defeat finite material and an atomic reader. An actual queue capture cannot immediately free other still-bound credits. [105](consolidations/105.md).
 
 - **A numerical reserve, free site, or current-room receipt implies feasible ordered admission:** genuinely bound credits and headed/tail spatial separation defeat it; outer space can grow on the wrong side of physically committed work. Unaddressed gap flow cannot certify absolute holds. [106](consolidations/106.md).
+
+- **True event identity implies current action; independently feasible local scopes always compose:** authentic releases can stale, stock may remain inaccessible, shared nested scopes can depend on one vacancy, and genuinely past outputs can block recurrence. [107](consolidations/107.md).

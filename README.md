@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let actual contact choose permitted movement](research/autonomous/consolidations/107.md). Physical scope can substitute for operation selection and reverse displacement can recover genuine mobility. Real access and output clearance remain necessary.
+
 - [Bounded result: ready capacity is not committed capacity](research/autonomous/consolidations/106.md). Ordinary transport exactly prices many real compaction paths, while true held addresses, ordered stages and independent commitments limit reuse.
 
 - [Bounded result: bounded stock does not imply progress](research/autonomous/consolidations/105.md). Actual atomic custody can replace tracking, but critical live ingress or old binding can still block recurrence.

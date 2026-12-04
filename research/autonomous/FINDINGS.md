@@ -229,3 +229,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **A genuine sufficient physical span and actual monotone net drainage replace tracking** (1041–1050). Reversible material stroke realizes the former; paid atomic dequeue with authentic credit restrictions realizes the latter. Persistent scope change, weighted motion and genuinely new admission remain real costs. [105](consolidations/105.md).
 
 - **Ordered room can be kept ready during shortest preparation, but physical early commitment changes which motions are available** (1051–1060). Known transport/flow characterizes work and clock within rank scope; genuine same-site staging plus local movement can eliminate one separate store. [106](consolidations/106.md).
+
+- **A physical contact can replace operation selection without eliminating access, and real reverse movement can restore elastic scope** (1061–1070). Extreme two-ended pressure composes where vacancy paths are genuinely disjoint. [107](consolidations/107.md).
