@@ -1,0 +1,11 @@
+{
+  "ident": 951,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-carrier-exclusion-cut",
+  "verdict": "A genuine moving exclusion body and a fixed cut replace the need for a second simultaneous capture endpoint.",
+  "bundle_sha256": "537e2021ecd0e85f582421dde5ea30ad77eb6a54a3eb81d2f4e112ea91e0d0bd",
+  "bytes": 9103,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
