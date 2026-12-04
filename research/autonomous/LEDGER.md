@@ -1389,6 +1389,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1383 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-design-dependent-hazard-closure | [Frozen assay and full archive](experiments/1383-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-design-dependent-hazard-closure/) | Test old safety claims under new reachable physical commitments. | 1383 |
 | 1384 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-self-timed-conservative-contact-parity | [Frozen assay and full archive](experiments/1384-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-self-timed-conservative-contact-parity/) | Test actual material receipt instead of an observer clock. | 1384 |
 | 1385 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumed-output-as-self-timed-handoff | [Frozen assay and full archive](experiments/1385-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-consumed-output-as-self-timed-handoff/) | Give a real output a second task and test receipt coupling. | 1385 |
+| 1386 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-null-and-physical-fifo-epoch-scope | [Frozen assay and full archive](experiments/1386-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-null-and-physical-fifo-epoch-scope/) | Distinguish source order from actual completed per-source slots. | 1386 |
 
 ## Consolidation rule
 
