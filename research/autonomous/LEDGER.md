@@ -582,6 +582,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 576 · physical-neutral-precommit | [Frozen assay and full archive](experiments/576-physical-neutral-precommit/) | Genuine separable early preparation preserves one contingent later use only when true return and final deadline fit; it does not satisfy hard early completion. | 576 |
 | 577 · physical-next-scope-escrow | [Frozen assay and full archive](experiments/577-physical-next-scope-escrow/) | A true future-scope pocket allows later authorized work without reopening current scope, but capacity or real expiry still denies cases. | 577 |
 | 578 · physical-paid-deadline-order | [Frozen assay and full archive](experiments/578-physical-paid-deadline-order/) | Truthful deadline selection buys no improvement when arriving worker must physically reorder; actual early prepositioning or independent access can. | 578 |
+| 579 · physical-one-preflight | [Frozen assay and full archive](experiments/579-physical-one-preflight/) | One authentic early swap matches all allowed two-job prep under same physical access, while three-job traffic needs richer capability in some cases. | 579 |
 
 ## Consolidation rule
 

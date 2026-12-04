@@ -1,0 +1,11 @@
+{
+  "ident": 579,
+  "slug": "physical-one-preflight",
+  "verdict": "One authentic early swap matches all allowed two-job prep under same physical access, while three-job traffic needs richer capability in some cases.",
+  "bundle_sha256": "9ea52f3baedbe23c29484dea90a267b5bf742d3d33a36f5e3d843af79dbc105c",
+  "bytes": 7774,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
