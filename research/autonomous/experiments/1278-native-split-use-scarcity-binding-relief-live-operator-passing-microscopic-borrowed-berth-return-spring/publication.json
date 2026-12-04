@@ -1,0 +1,11 @@
+{
+  "ident": 1278,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-borrowed-berth-return-spring",
+  "verdict": "True delivery can restore an empty borrowed berth; a late return loses.",
+  "bundle_sha256": "bc3dd80ee4bf949d0af1bb068daa9184e76a69fc59176d498dc57952d157e4e7",
+  "bytes": 9882,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

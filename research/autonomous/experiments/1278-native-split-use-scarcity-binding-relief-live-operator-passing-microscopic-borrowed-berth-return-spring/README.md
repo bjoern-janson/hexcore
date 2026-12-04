@@ -1,0 +1,5 @@
+# Study 1278: a real return can renew a berth, if it arrives in time
+
+Returning a borrowed berth to its real home during true delivery adds 22 of 1,944 finite known three-job fixtures over keeping its last pose (552 vs 530 on individual deadlines with one slack tick). A real one-tick transit lowers the result to 524, below keeping the pose. With either third rail genuinely unannounced until the third release, gap three and one slack tick, same-tick home return covers 198 of 216 compared with 168 kept, 186 delayed and 204 ideal unrestricted. In these suites, conditioning return on real local redundancy matches mandatory home return and the optional upper comparison. No keep-only success is found relative to immediate home return in these ranges.
+
+The mechanism couples release of the true occupied workpiece and restoration of empty-seat reach. It retains a real home per seat, a matching physical docking route and enough force to move that seat on the old paid event. Mere delivery completion signals are not treated as force. The next controlled comparison removes the separate home landmarks.
