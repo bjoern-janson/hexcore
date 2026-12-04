@@ -1,0 +1,11 @@
+{
+  "ident": 965,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-paid-neutral-preparation",
+  "verdict": "Even charged neutral formation can preserve options when the true actuator has spare early work ticks.",
+  "bundle_sha256": "92714e37bb70cde94ee0a934deaa57cba227465a1b6e81e5b06b57b13ce91cac",
+  "bytes": 29112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
