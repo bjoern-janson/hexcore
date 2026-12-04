@@ -1,0 +1,11 @@
+{
+  "ident": 1147,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-seated-recurrent-release",
+  "verdict": "Genuine unloading reuses a physical seat without pretending rebound is instant.",
+  "bundle_sha256": "f38c7e1f09da536aa6d1a31d3ce193fa8c5d9d426481cf4e9d7391db1b3fb468",
+  "bytes": 15037,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
