@@ -622,6 +622,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 616 · diagnostic-receipt-locality | [Frozen assay and full archive](experiments/616-diagnostic-receipt-locality/) | Real shared-code diagnostics sometimes need actual receipts at nonparticipants; probe provenance and useful recipient scope are distinct. | 616 |
 | 617 · carried-diagnostic-contingency | [Frozen assay and full archive](experiments/617-carried-diagnostic-contingency/) | Actual positive branch evidence reduces travel without moving the robust negative-evidence-and-delivery deadline. | 617 |
 | 618 · native-negative-receipt-wave | [Frozen assay and full archive](experiments/618-native-negative-receipt-wave/) | Genuine parallel source waves can shorten the worst negative deadline while paying installed capacity, authenticated contact and forwarding work. | 618 |
+| 619 · path-multiplicity-receipts | [Frozen assay and full archive](experiments/619-path-multiplicity-receipts/) | Two real reports can double-count one source; tag-free counting is exact only with physically unique admitted ancestry. | 619 |
 
 ## Consolidation rule
 

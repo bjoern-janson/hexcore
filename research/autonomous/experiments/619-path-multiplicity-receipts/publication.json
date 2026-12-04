@@ -1,0 +1,11 @@
+{
+  "ident": 619,
+  "slug": "path-multiplicity-receipts",
+  "verdict": "Removing source tags works only when physical admission prevents duplicated ancestry; real path copies otherwise manufacture false negative certificates.",
+  "bundle_sha256": "d8cfa54676def049e776e771457abc2d9bac8b035eda93f11933c5ed652cace4",
+  "bytes": 15720,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
