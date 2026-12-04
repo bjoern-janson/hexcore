@@ -1,0 +1,5 @@
+# 868: Acyclic coloring is exactly the measurement boundary for disjoint swaps
+
+Concurrent disjoint swaps transfer membership signatures to each moved endpoint. Revealing every possible matching requires a proper coloring with each two-color subgraph a forest. Properness exposes every touched site. For each reciprocal color pair, there is exactly one perfect matching of the touched endpoints in a forest, since disagreement would form an alternating cycle. Conversely two alternating matchings of a two-color cycle produce the same real signatures, and a same-color edge is entirely invisible. Thus one genuine alternating work sample reveals every disjoint edit in a forest, but not the edge pairs in an even loop; a second suitable probe repairs the studied loop. Rank constraints and physical probing costs remain. Overlapping sequential swaps or changing roles across probes can impersonate a legal reported matching, so acyclic signatures do not certify the scope itself.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.
