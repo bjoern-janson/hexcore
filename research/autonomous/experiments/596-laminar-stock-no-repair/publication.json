@@ -1,0 +1,11 @@
+{
+  "ident": 596,
+  "slug": "laminar-stock-no-repair",
+  "verdict": "Laminar stock entitlements permit nested-priority no-forecast assignment; any crossing pair gives an opposite-action obstruction for immediate irreversible delivery.",
+  "bundle_sha256": "da03adcbca3379fd739d55880efae074cb082c982db1762928eaff5a21c5b6b4",
+  "bytes": 41160,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
