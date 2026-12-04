@@ -333,3 +333,7 @@ A carried old height can replace a separate persistent marker in a genuinely reg
 ## 142 · scoped least settings and no-clock action can survive exact ordinary baselines
 
 A genuine monotone least state can preserve a union of options without predicting need. A bounded mark latch needs no clock when relative delivered marks are sufficient, and a real existing decay state can supply timing under honest calibration. Usability still requires real stock and a timely allowed act. [Evidence](consolidations/142.md).
+
+## 143: Reusable function with scoped material loss
+
+[Consolidation 143](consolidations/143.md): old exactly equivalent interactive behavior can survive loss of raw physical state; same least-cost transport can survive real irreversible links giving way if replacement certificates are strictly descending; fixed-scope terminal response can survive simultaneous genuinely zero-strain releases. None of these preserve arbitrary concurrent resources or novel loading. [Actual same-stock integration](integration/live-null-brace-redeployment-integration/) physically reuses one brace for a new independent load.

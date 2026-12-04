@@ -337,3 +337,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## From evidence to affordable action
 
 [Consolidation 142](consolidations/142.md) records exact gauge, receipt and action limits. [Integration 129](integration/clockless-evidence-action-integration/) tests whether reading one existing decaying resource produces enough information without spending the actual act. The [next preflight](frontier/1421-protocol.md) deliberately changes to untraversed noncommutative composition.
+
+## Consolidation 143: safe release is conditional, even after an exact diagnosis
+
+[Old-null release and actual stock reuse](consolidations/143.md) demonstrates why removing microscopic material need not damage existing operation, but also why the same true observation does not preserve new roles, concurrent capacity, or unrelated authorized changes. The analysis changes the preservation criterion, not the evidence for open-ended learning.

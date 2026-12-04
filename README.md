@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: an exact old null is not a general disposal permission](research/autonomous/consolidations/143.md). One truly idle brace can be reused without harming old reactions under independent loads, while very small coupled changes or genuinely new loading can invalidate the old certificate.
+
 - [Bounded result: let a genuine output create the next safe return condition](research/autonomous/consolidations/110.md). The same physically returned support can serve a causal descendant, while independent early ingress can defeat reuse.
 
 - [Bounded result: one material state can replace two under a genuine additive law](research/autonomous/consolidations/109.md). Physical support and actual load can compose, but real timing, separate actuators, and useful old strain defeat broader equivalence.

@@ -321,3 +321,7 @@ Coarse complete-word scores can hide whether any genuine transition was acquired
 ## 142 · an authentic receipt can still be biased, stale, or too late to use
 
 Phase-free likelihood accumulation is not time-free evidence under rate variation. A causally sound age estimate may still spend the stock or deadline needed for actual settling; correct service at issue does not certify reuse after an unseen change. Algebraic gauge equivalence and exact known products likewise cannot create missing physical detents or live paths.
+
+## 143: A true old null is not a general disposal permission
+
+[1421–1430 consolidation](consolidations/143.md) retires paper inference as physical inversion, payload correctness as recurring readiness, untyped or slack permission as lock-free exact release, single-job tests as joint capacity reservations, correlated or approximate silence as a full-scope null, and independent error accounting after coupled cuts. Even an old exact zero can amplify another authorized physical change. Genuine independent loading and known support class survive; no claim about arbitrary future scope.

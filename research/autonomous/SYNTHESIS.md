@@ -392,3 +392,7 @@ The same body's already useful height or a real returned object can retain the d
 ## 142 · confidence and physical readiness are separate constraints
 
 Removing an explicit clock or controller is real when its exact function is redundant, or provided by existing genuinely accessible state. It is not justified by ignoring missing information, negative resource transfers, or future physical roles that were never observable before commitment.
+
+## 143: The future load class, not alone the quality of current evidence
+
+[Consolidation 143](consolidations/143.md) exhibits independent scoped proofs of exact transport option preservation and exact scalar force response preservation. These do not license budget slack, simultaneous payload capacity, a changed affordance after other edits, or new terminals. The most useful current empirical question is whether a paid physical interaction can certify the minimal support changes that might break current relevance conclusions, without a prior over which change will arrive. See [1431](frontier/1431-protocol.md).

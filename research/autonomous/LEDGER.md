@@ -1618,3 +1618,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 141](consolidations/141.md) covers studies 1401–1410. [Integration 128](integration/formed-shape-correction-composition/) verifies the two formed profiles on the same carrier and reuse of physical height. Resume from the [1411 preflight](frontier/1411-protocol.md).
 
 [Consolidation 142](consolidations/142.md) covers studies 1411–1420. [Integration 129](integration/clockless-evidence-action-integration/) integrates physical receipts, existing age state and an actual affordable selected act. Resume from the [1421 preflight](frontier/1421-protocol.md).
+
+[Consolidation 143](consolidations/143.md) covers studies 1421–1430. [Integration 130](integration/live-null-brace-redeployment-integration/) redeploys a physically certified idle brace under true independent loads. Resume from [1431](frontier/1431-protocol.md).
