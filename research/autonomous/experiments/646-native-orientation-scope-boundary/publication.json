@@ -1,0 +1,11 @@
+{
+  "ident": 646,
+  "slug": "native-orientation-scope-boundary",
+  "verdict": "Genuine four-corner repair needs accessible complement pairing; a wider actual topology can separate rather than supply the necessary fallback.",
+  "bundle_sha256": "421b54a5d31c52c9023ac63a300a3a8f096b38614968870a54d60d96d1d0a8aa",
+  "bytes": 121554,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
