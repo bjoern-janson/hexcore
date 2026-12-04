@@ -1,0 +1,11 @@
+{
+  "ident": 1098,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-causal-return-gap-bound",
+  "verdict": "Real earlier output can generate the safe availability gap for its descendant without predicting a new independent arrival.",
+  "bundle_sha256": "4d1655e72991605f38153aceb866ba85e0f9ce87c66973306284b29dacbca198",
+  "bytes": 38892,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
