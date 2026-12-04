@@ -1,0 +1,11 @@
+{
+  "ident": 798,
+  "slug": "native-split-use-scarcity-binding-relief-pickup-radius",
+  "verdict": "Some new constructive options need real advance carry even when local pickup usually wins.",
+  "bundle_sha256": "4b008a72998d6f08aa4861ea6fab75348870e5f6cd55b6bfaf647ebd5bcddefd",
+  "bytes": 11486,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
