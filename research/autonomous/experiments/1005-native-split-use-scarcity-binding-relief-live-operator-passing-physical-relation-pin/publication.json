@@ -1,0 +1,11 @@
+{
+  "ident": 1005,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-relation-pin",
+  "verdict": "A real relative pin can preserve useful evidence without immobilizing both physically movable values.",
+  "bundle_sha256": "cad1d0d8aba641f2d1ca1fabff7a70c3f6f3d10234df6ba999203a597a053944",
+  "bytes": 29607,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
