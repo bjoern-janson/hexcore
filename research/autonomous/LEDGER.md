@@ -712,3 +712,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 058](consolidations/058.md) covers studies 571–580. [Integration 045](integration/arrival-coupled-preflight/) joins true next-scope custody and actual arrival-coupled early work. Resume from the [581 frozen protocol](frontier/581-protocol.md).
 
 [Consolidation 059](consolidations/059.md) covers studies 581–590. [Integration 046](integration/scoped-load-custody/) composes used-body custody and actual incident-earned credit with physical pair scope. Resume from the [591 prospective protocol](frontier/591-protocol.md).
+
+[Consolidation 060](consolidations/060.md) covers studies 591–600. [Integration 047](integration/charged-custody/) composes authentic gap service, no-delay refill and competing stock custody. Resume from the [601 prospective protocol](frontier/601-protocol.md).

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: support ongoing service without forecasting future gaps](research/autonomous/consolidations/060.md). In a finite transport model, actual gap support and motion-coupled refill compose. An external request still needs a real path to available charge at its deadline, not a total stock count.
+
 - [Bounded result: share future physical load without forecasting it](research/autonomous/consolidations/059.md). A specific shared material law can dispense with a separate readout and controller for divisible load. For discrete quanta, real local contact and a routed bypass are still needed; neither model creates material or infers unrestricted future demands.
 
 - [Autonomous research ledger and evidence archive](research/autonomous/README.md): verified protocols, negative results, resume frontier and recurring consolidation. [Cross-study synthesis](research/autonomous/SYNTHESIS.md) and [full 134-study evidence inventory](research/autonomous/INVENTORY.md) separate retention, identifiability and affordable correction, and record where costs move when local machinery replaces a global controller.

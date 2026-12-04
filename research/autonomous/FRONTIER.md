@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–590 are published. Start after the newest completed ledger entry; study 591 is the first planned step after this checkpoint.
-2. The first 590 studies are consolidated. Consolidate at 600 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–600 are published. Start after the newest completed ledger entry; study 601 is the first planned step after this checkpoint.
+2. The first 600 studies are consolidated. Consolidate at 610 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -117,3 +117,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 591, attack the supplied flat shared field
 
 [Consolidation 059](consolidations/059.md) separates continuous local dynamics, quantized scoped latch, and actual occupied custody. [Integration 046](integration/scoped-load-custody/) separates serial rebind from independently live overlap. [591 prospective protocol](frontier/591-protocol.md) attacks whether no-readout sharing composes through branching under matched stock and real caps.
+
+## Current: 601, attack supplied local entitlement order
+
+[Consolidation 060](consolidations/060.md) records exact boundaries for compounded physical capacity, irreversible matching and charged continuity. [Integration 047](integration/charged-custody/) prices real protection at an intermediate claim. The [601 prospective protocol](frontier/601-protocol.md) investigates whether authentic contact can expose useful inclusion without a global map.
