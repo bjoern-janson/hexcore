@@ -1,0 +1,11 @@
+{
+  "ident": 875,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-residue-renewal",
+  "verdict": "True removals permit local retirement of stale phase without remeasuring every path.",
+  "bundle_sha256": "fa9ea7695e00a7aa81387f8372c9bdcbce5782115b794ad72bef9a51618337d3",
+  "bytes": 47011,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
