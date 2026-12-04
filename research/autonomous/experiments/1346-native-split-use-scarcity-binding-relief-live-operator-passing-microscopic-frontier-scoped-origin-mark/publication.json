@@ -1,0 +1,11 @@
+{
+  "ident": 1346,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-frontier-scoped-origin-mark",
+  "verdict": "Audit refusal with a truthful ordered origin frontier.",
+  "bundle_sha256": "ea7de62ebdd2855d4bced40f8148eb9835088f1840c1a303ec1210a8804ac8d5",
+  "bytes": 16065,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
