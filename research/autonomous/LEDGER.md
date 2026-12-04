@@ -1469,6 +1469,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1463 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-basis-constitutive-transfer | [Frozen assay and full archive](experiments/1463-native-split-use-scarcity-binding-relief-live-operator-passing-formed-basis-constitutive-transfer/) | Formed directions transfer to real unseen jobs but ordinary matched isotropy wins. | 1463 |
 | 1464 · native-split-use-scarcity-binding-relief-live-operator-passing-wall-earned-transfer | [Frozen assay and full archive](experiments/1464-native-split-use-scarcity-binding-relief-live-operator-passing-wall-earned-transfer/) | Actual wall movement replaces a selector and isolates a tight-work exception. | 1464 |
 | 1465 · native-split-use-scarcity-binding-relief-live-operator-passing-low-work-waveform-falsification | [Frozen assay and full archive](experiments/1465-native-split-use-scarcity-binding-relief-live-operator-passing-low-work-waveform-falsification/) | Unchanged stock defeats the formed force basis even in the tight reversal exception. | 1465 |
+| 1466 · native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-asynchronous-rendezvous | [Frozen assay and full archive](experiments/1466-native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-asynchronous-rendezvous/) | Real old returns build an asynchronous join while physical side identity and contention remain. | 1466 |
 
 ## Consolidation rule
 
