@@ -1,0 +1,11 @@
+{
+  "ident": 1132,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-work-funded-exploration",
+  "verdict": "Recovered mechanical work can fund exploration but not a sterile cold launch.",
+  "bundle_sha256": "2918f842d8e2fe8aeff9da915d3b8df4503855611e85f37a60dff427190f8c39",
+  "bytes": 22997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
