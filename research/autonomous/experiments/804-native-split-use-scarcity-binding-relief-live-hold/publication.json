@@ -1,0 +1,11 @@
+{
+  "ident": 804,
+  "slug": "native-split-use-scarcity-binding-relief-live-hold",
+  "verdict": "A live hold can block the refill it needs.",
+  "bundle_sha256": "0689a28a7055c36c4be362bb5c072ad21ab185add1a8087d1904b269d4e9f36c",
+  "bytes": 8206,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

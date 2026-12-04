@@ -807,6 +807,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 801 · native-split-use-scarcity-binding-relief-compositional-transfer | [Frozen assay and full archive](experiments/801-native-split-use-scarcity-binding-relief-compositional-transfer/) | Separately earned bracing did not compose at a time limit. | 801 |
 | 802 · native-split-use-scarcity-binding-relief-sink-drift | [Frozen assay and full archive](experiments/802-native-split-use-scarcity-binding-relief-sink-drift/) | One-way work can sink conserved braces. | 802 |
 | 803 · native-split-use-scarcity-binding-relief-closed-circulation | [Frozen assay and full archive](experiments/803-native-split-use-scarcity-binding-relief-closed-circulation/) | Circulation does not ensure adjacent support. | 803 |
+| 804 · native-split-use-scarcity-binding-relief-live-hold | [Frozen assay and full archive](experiments/804-native-split-use-scarcity-binding-relief-live-hold/) | A live hold can block the refill it needs. | 804 |
 
 ## Consolidation rule
 
