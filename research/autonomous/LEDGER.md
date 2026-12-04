@@ -1047,6 +1047,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1041 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-origin-erasure | [Frozen assay and full archive](experiments/1041-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-origin-erasure/) | Fixed timing is adequate only with a true span bound; one actual landmark works without an origin address. | 1041 |
 | 1042 · native-split-use-scarcity-binding-relief-live-operator-passing-moving-echo-provenance | [Frozen assay and full archive](experiments/1042-native-split-use-scarcity-binding-relief-live-operator-passing-moving-echo-provenance/) | Authentic moving echo can prove a physical relative circuit but not an uncalibrated actual carrier traversal. | 1042 |
 | 1043 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-turn-span | [Frozen assay and full archive](experiments/1043-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-turn-span/) | A full return is stronger than needed: a genuine n−1-edge sweep is the exact threshold for fixed-span reversing. | 1043 |
+| 1044 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reversible-turn-stroke | [Frozen assay and full archive](experiments/1044-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reversible-turn-stroke/) | Conserved material length implements the counter physically, with real stroke and slip defeats. | 1044 |
 
 ## Consolidation rule
 

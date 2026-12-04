@@ -1,0 +1,11 @@
+{
+  "ident": 1044,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reversible-turn-stroke",
+  "verdict": "Conserved material length implements the counter physically, with real stroke and slip defeats.",
+  "bundle_sha256": "a10ac243057e88896d96f7912ca2471819333b2edacb5bb0dfd8b6272d58fd05",
+  "bytes": 63988,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
