@@ -1,0 +1,11 @@
+{
+  "ident": 1157,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-recoverable-decomposition-vs-unfolding",
+  "verdict": "Retained history cannot substitute for physically affordable reconstruction.",
+  "bundle_sha256": "d8e4979f67ce06b33db62d6f2afd00ccc4594e64b80e264eb9638ccb2241ccf5",
+  "bytes": 39258,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
