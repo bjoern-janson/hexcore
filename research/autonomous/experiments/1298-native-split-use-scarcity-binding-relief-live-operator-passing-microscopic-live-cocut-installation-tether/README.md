@@ -1,0 +1,5 @@
+# Study 1298: a crossed link must stay physically load-bearing until the final act
+
+A reserve really crosses a shared link, continues toward the installation rail, and then the earlier link breaks before commitment. The reserve remains present on the far side, but the live veto no longer reaches it. An attachment inferred from having crossed once is not a current dependency. A prior truthful independent read can also lose scope by the next real action; the exact strong prior active-state observer avoids steady-veto mistakes here but allows 4,466 unsafe late-activation cases.
+
+Across 291,450 timed scope/deadline cases per arm, using past traversal allows 20,680 unsafe installs; redundant graph reception alone allows 12,078. A true live tether prevents every such installation in this finite assay with 107,440 legitimate no-veto completions, versus 148,800 for the exact instantaneous reference. Rechecking and then installing with a true retained physical tether is safe, but a separate action often misses deadline. Actual held edges, alternative paths, changes to duty and true same-tick sequencing carry the remaining cost.
