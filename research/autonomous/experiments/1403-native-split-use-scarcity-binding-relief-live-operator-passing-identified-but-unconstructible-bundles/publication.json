@@ -1,0 +1,11 @@
+{
+  "ident": 1403,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-identified-but-unconstructible-bundles",
+  "verdict": "Separate known causal effects from integer and bounded actuation.",
+  "bundle_sha256": "9a0b6e80d8107c135daf4c21b3797aeb8b9099f302071175a776ed660ba3254a",
+  "bytes": 42744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
