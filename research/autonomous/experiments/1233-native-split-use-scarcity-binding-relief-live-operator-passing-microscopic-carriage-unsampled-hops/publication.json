@@ -1,0 +1,11 @@
+{
+  "ident": 1233,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carriage-unsampled-hops",
+  "verdict": "Present contact replaces binding only if it can physically act.",
+  "bundle_sha256": "2e806e2ad3790a608209093fe8fb6f78ea4f2964a9912408cc2334530301683a",
+  "bytes": 8848,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
