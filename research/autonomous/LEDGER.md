@@ -1439,6 +1439,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1433 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-relevance-passband | [Frozen assay and full archive](experiments/1433-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-relevance-passband/) | Paid inertial propagation changes observability beyond the static affordance floor. | 1433 |
 | 1434 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-null-certificate | [Frozen assay and full archive](experiments/1434-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-null-certificate/) | Steady-state null is not a dynamic removal certificate. | 1434 |
 | 1435 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth | [Frozen assay and full archive](experiments/1435-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth/) | Dynamic future relevance has an exact support-change depth under fixed independent scope. | 1435 |
+| 1436 · native-split-use-scarcity-binding-relief-live-operator-passing-joint-perturbation-relevance-audit | [Frozen assay and full archive](experiments/1436-native-split-use-scarcity-binding-relief-live-operator-passing-joint-perturbation-relevance-audit/) | Joint graded exposure substitutes real installation for a dense read, not exact null certification. | 1436 |
 
 ## Consolidation rule
 
