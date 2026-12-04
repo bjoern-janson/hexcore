@@ -1,0 +1,11 @@
+{
+  "ident": 1154,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-retained-partial-stroke",
+  "verdict": "Retaining physically partial motion fails to justify custody in the tested scenarios.",
+  "bundle_sha256": "cd0b1432e65c4365d213ee04b8d3204b4f3cabd06aaca48e8fabf7b418a9072c",
+  "bytes": 141325,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
