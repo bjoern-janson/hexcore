@@ -1,0 +1,11 @@
+{
+  "ident": 825,
+  "slug": "native-split-use-scarcity-binding-relief-observation-directsum",
+  "verdict": "Independent safe four-slot rewrites require independent local observation, even with live moves between reads.",
+  "bundle_sha256": "952826f0f24e6402df8ef77eec38013862be9e199d98fbc35924e92035c5b05b",
+  "bytes": 9255,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 825: Does one truthful local read scale when several genuinely independent cells compose?
+
+Use the hard four-cell rewrite of 819 and its honest one-read construction of 820. Compare independent copies, perfect shared selector correlation, genuine structurally shared external roles, and altered correlation. Give a scope-correct lower bound for deterministic truthful single-site reads and fixed pair moves/swaps between reads, even if gates cross cell boundaries and reuse fixed scratch. Distinguish a passive shared environmental cue from a physically authentic local distinction. Do not equate any finite read bound with a general prediction claim.

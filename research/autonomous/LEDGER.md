@@ -828,6 +828,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 822 · native-split-use-scarcity-binding-relief-conflict-lens | [Frozen assay and full archive](experiments/822-native-split-use-scarcity-binding-relief-conflict-lens/) | A structural contact lens buys real early service; current stock can lose the serial-order witness. | 822 |
 | 823 · native-split-use-scarcity-binding-relief-conflict-memory | [Frozen assay and full archive](experiments/823-native-split-use-scarcity-binding-relief-conflict-memory/) | Exact conflict colors and real prior move marks separate future relevance from prediction. | 823 |
 | 824 · native-split-use-scarcity-binding-relief-observational-ports | [Frozen assay and full archive](experiments/824-native-split-use-scarcity-binding-relief-observational-ports/) | Exact port partitions identify when a real rewrite needs no concurrency evidence. | 824 |
+| 825 · native-split-use-scarcity-binding-relief-observation-directsum | [Frozen assay and full archive](experiments/825-native-split-use-scarcity-binding-relief-observation-directsum/) | Independent safe four-slot rewrites require independent live observation. | 825 |
 
 ## Consolidation rule
 
