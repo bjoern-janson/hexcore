@@ -1,0 +1,11 @@
+{
+  "ident": 956,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-paid-recontamination-bound",
+  "verdict": "Temporary loss of real clearance enables or accelerates paid capture under the bounded internal model.",
+  "bundle_sha256": "9429f548fb8507686d2502f13f7351de79c8f5137f369f309c38da0973c68c62",
+  "bytes": 13553,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
