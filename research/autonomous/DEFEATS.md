@@ -205,3 +205,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Rotation as adaptation and composition by piling up useful rules:** actual local return replaces the rotating pulse, but neither a nominal nozzle nor a merely fresher read provides the required physical steering. Shared stock breaks independent products, and the donor/reference synergy fails. [099](consolidations/099.md).
 
 - **Static adequacy implies dynamic composition; local operation implies local policy:** viable fixed assemblies can fail at their first permitted transition; an identical local observation class can require mutually incompatible real preparation contacts. Waiting and isolated swaps fail their matched controls. [100](consolidations/100.md).
+
+- **Truthful readings compose automatically; any existing physical slot is free storage:** live stock changes invalidate separate readings. A real commonizing action can erase needed history, and putting it into an already-needed site may erase a different future option. [101](consolidations/101.md).

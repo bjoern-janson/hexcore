@@ -221,3 +221,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 099](consolidations/099.md) finds a bounded target-blind physical mechanism for recurrent readiness and sharply separates disjoint composition, real overlap, and artificial global clock assumptions.
 
 [Consolidation 100](consolidations/100.md) records a small truly local operating envelope and an exact distributed-observation defeat. The result is a scoped physical construction, not open-ended autonomous learning.
+
+[Consolidation 101](consolidations/101.md) tests whether actual observation and actual repair compose, and where a single truthful retained bit matters once recovery becomes physically affordable.

@@ -281,3 +281,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: local physical operation and distributed choice
 
 [100](consolidations/100.md) records bounded successes and the exact large-scope local-observation obstruction. [Integration 087](integration/minimal-edit-medium/) distinguishes one genuine local contact from selecting a true remote contact. [Frozen study 1001](frontier/1001-protocol.md) tests priced contingent probes rather than granting global reading.
+
+## Latest consolidation: observed work, commonization and recovering old options
+
+[101](consolidations/101.md) distinguishes real observation, evidence persistence and physically executable correction. [Integration 088](integration/embedded-material-receipt/) retains a negative on borrowing a meaningful occupied site. [Frozen study 1011](frontier/1011-protocol.md) tests actually redundant material.

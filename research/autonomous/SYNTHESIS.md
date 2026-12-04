@@ -260,3 +260,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [099: return-seeded local readiness](consolidations/099.md) removes a global contact rotation and, under isolation, an independent pulse per station. Physical outlet contact, energy and shared topology remain causal costs. A prior truthful action reference can be a better controller input without being a fresher estimate.
 
 - [100: minimal edit medium](consolidations/100.md) links physical activation, actual reach, and observation-scope lower bounds in one true edit game. A selected local contact implements two constructive operation types without forecasting the future; picking that site remains the limiting problem.
+
+- [101: constructive value of old evidence](consolidations/101.md) adds matched physical costs to distributed sensing, and distinguishes actual commonization from erasing a future distinction. A held real relation can substitute for certain pins; a meaningful occupied site does not provide free memory.
