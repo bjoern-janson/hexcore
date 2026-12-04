@@ -1086,6 +1086,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1080 · native-split-use-scarcity-binding-relief-live-operator-passing-guarded-cue-with-real-option-expansion | [Frozen assay and full archive](experiments/1080-native-split-use-scarcity-binding-relief-live-operator-passing-guarded-cue-with-real-option-expansion/) | Baseline-preserving cue gains require genuine expansion of attainable support, not better conditioning alone. | 1080 |
 | 1081 · native-split-use-scarcity-binding-relief-live-operator-passing-payload-as-temporary-affordance | [Frozen assay and full archive](experiments/1081-native-split-use-scarcity-binding-relief-live-operator-passing-payload-as-temporary-affordance/) | A real payload can supply a temporary connection, but one actual extra tick matches its measured gains. | 1081 |
 | 1082 · native-split-use-scarcity-binding-relief-live-operator-passing-held-payload-live-bridge | [Frozen assay and full archive](experiments/1082-native-split-use-scarcity-binding-relief-live-operator-passing-held-payload-live-bridge/) | An actual held support at an articulation creates real routes an extra clock cannot recover. | 1082 |
+| 1083 · native-split-use-scarcity-binding-relief-live-operator-passing-bridge-load-versus-return | [Frozen assay and full archive](experiments/1083-native-split-use-scarcity-binding-relief-live-operator-passing-bridge-load-versus-return/) | True elastic counterloading can restore actual return, unless work has left a physically hardened stop. | 1083 |
 
 ## Consolidation rule
 

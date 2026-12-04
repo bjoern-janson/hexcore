@@ -1,0 +1,11 @@
+{
+  "ident": 1083,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-bridge-load-versus-return",
+  "verdict": "True elastic counterloading can restore actual return, unless work has left a physically hardened stop.",
+  "bundle_sha256": "a2cd04ba9352f3bc22cd5a11cde5599bc00d9c75ce29cdea73d34484c7dc4ba7",
+  "bytes": 27897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
