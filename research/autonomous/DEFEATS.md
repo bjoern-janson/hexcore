@@ -253,3 +253,5 @@ Timed branch refusal and storage of a late pulse do not replace missing motion; 
 Motion-only tether validation, automatic precursor reinforcement, peak-only stocking, unstable lead labels, and mandatory severity gating all lose their scoped controls. [Consolidation 123](consolidations/123.md).
 
 Sample-and-hold does not substitute for microscopic timely co-contact. Truthful fuse order fails under real approach variation, and fixed EDF does not account for freeing an actual scarce berth. [Consolidation 124](consolidations/124.md).
+
+A vacancy does not create multiple permits; timestamps cannot restart on admission; neutral storage does not create a dual fit; a former shape cannot be restored by a receipt for its prior use. [Consolidation 125](consolidations/125.md).

@@ -324,3 +324,5 @@ Native event-to-action coupling removes a distinct sensing/dispatch step only if
 Conserved physical co-use can remove a distinct command or trip while retaining stock and time constraints. Late or speculative evidence cannot substitute for physically committed early lead. [Consolidation 123](consolidations/123.md).
 
 Retaining a physical option can replace an inferred urgency if the placement genuinely keeps a future act affordable. In recurrent systems the acts themselves can change future feasible deadlines. [Consolidation 124](consolidations/124.md).
+
+Keeping a record, keeping a raw item, keeping physically adaptable shape and preserving a means to recover shape are different. Real use can spend the latter; a real return can sometimes recreate it. [Consolidation 125](consolidations/125.md).

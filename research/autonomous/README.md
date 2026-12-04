@@ -269,3 +269,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 123](consolidations/123.md) connects actual timed circulation, trusted forward lead, stationary load under conserved cable, and the mixed support/ride integration.
 
 [Consolidation 124](consolidations/124.md) tests live repeated contact in a microscopic lattice and identifies when actual holding time, not an urgency report, makes service feasible.
+
+[Consolidation 125](consolidations/125.md) verifies real exclusive occupancy, absolute deadlines, paid shape transformations, and recurring physically integrated return.

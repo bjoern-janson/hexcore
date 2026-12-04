@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1240 are published. Start after the newest completed ledger entry; study 1241 is the first planned step after this checkpoint.
-2. The first 1240 studies are consolidated. Consolidate at 1250 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1250 are published. Start after the newest completed ledger entry; study 1251 is the first planned step after this checkpoint.
+2. The first 1250 studies are consolidated. Consolidate at 1260 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -377,3 +377,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1241: can real vacancy order emission without changing the offered deadline?
 
 [Prospective study](frontier/1241-protocol.md). Price real upstream storage and age before physical entry.
+
+## Study 1251: can a useful multi-fit morphology form through actual encounters?
+
+[Prospective study](frontier/1251-protocol.md). Remove the supplied final mold and count physically acquired and later spent affordances.
