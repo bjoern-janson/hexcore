@@ -1,0 +1,11 @@
+{
+  "ident": 1076,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-single-true-affordance-option-cover",
+  "verdict": "A new physical chord sometimes restores a common plan but a single real extra tick matches those cases.",
+  "bundle_sha256": "dfe030c5802176a17bdc7c470efe988b36cfb873909bb88de431f44bd600c395",
+  "bytes": 11891,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
