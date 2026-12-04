@@ -1487,6 +1487,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1481 · native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight | [Frozen assay and full archive](experiments/1481-native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight/) | An actually carried hinge creates strict new paid vacancy rewrites in finite preflight. | 1481 |
 | 1482 · native-split-use-scarcity-binding-relief-live-operator-passing-double-seam-remount | [Frozen assay and full archive](experiments/1482-native-split-use-scarcity-binding-relief-live-operator-passing-double-seam-remount/) | One physically remounted hinge creates two genuinely necessary paid vacancy rewrites. | 1482 |
 | 1483 · native-split-use-scarcity-binding-relief-live-operator-passing-local-vacancy-affordance | [Frozen assay and full archive](experiments/1483-native-split-use-scarcity-binding-relief-live-operator-passing-local-vacancy-affordance/) | Paid local target fits defeat the minimal policy despite genuine exact dual-rewrite capability. | 1483 |
+| 1484 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-fit-contact | [Frozen assay and full archive](experiments/1484-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-fit-contact/) | Real fit and act fusion saves one observation but leaves most local reconfiguration unattained. | 1484 |
 
 ## Consolidation rule
 

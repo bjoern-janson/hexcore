@@ -1,0 +1,9 @@
+# 1484 — Fusing fit and action helps a little; a simpler local algorithm still fails most attainable rewrites
+
+A genuine socket contact now **is the movement** when physically allowed. It either inserts the true fit, meets its actual wanted-but-blocked deeper stop, or physically refuses a misfit. No separate lookahead unit and no virtual target position. The truthful stopping depth can direct an actual conserved hinge if reachable. An optional actual compliance mechanism admits one temporarily unkeyed move after a fully observed refusal round, costing a true separate act.
+
+In the same **9,555** target/context/budget rows, fused physical contact gets **11** strict two-new-seam guarantees, versus **zero** from separate read-then-act and four from plain blind motion. Ordinary identical contact yields the same 11. Removing the depth distinction reduces this only to ten, though it spends many more inconclusive actual operations. A real carried last-port face improves to **20/330** exactly attainable strict outcomes. The extra paid full-refusal compliance move does not improve the 11 robust successes in this panel despite 19,958 paid detours across underlying worlds. A short constitutive move removes one genuine observation step, not the need to arrange the subsequent work.
+
+Keep the bounded gains and the completed competence preflight; retire this particular local greedy family as an explanation of most capability. The remaining gap is not evidence that no local controller can work: an exact shared-observation analysis with genuinely restricted goal cues is needed to distinguish insufficient task information from policy limitation. That post-defeat diagnostic will not tune another hand-built greedy policy.
+
+Run bash run.sh. Replays use full earlier sealed inputs, actual result/refusal traces and exact local partial observations; no novel target word qualifies without both originally dormant physical seams actually moving.

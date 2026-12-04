@@ -1,0 +1,11 @@
+{
+  "ident": 1484,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-fit-contact",
+  "verdict": "Physical read-act fusion removes one true step but the minimal local rewrite policy remains sharply defeated.",
+  "bundle_sha256": "045555520ddac0acf14018f7c4c49f8519d178e8df89534fdfb65650600ab180",
+  "bytes": 92756,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
