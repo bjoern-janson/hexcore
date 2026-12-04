@@ -1,0 +1,3 @@
+# 832: Can the motion itself carry the distinction, without a receipt bit?
+
+A true transfer result helped every four-site target in 826, but the reply was treated as a separate arriving token. Replace it with direct mechanical coupling: if the original object actually crosses D to A it physically meets and blocks the fallback stroke; a motionless object sitting at A does not. This may delete the path for a separate diagnostic signal, but could only move its burden into synchrony, alignment or transient momentum. Compare actual motion, literal end occupancy, brief residual contact, and direct received result under paired obstruction, interruption and unrelated motion. Count genuine changed stock and valid fallback work, not only agreement of observations.

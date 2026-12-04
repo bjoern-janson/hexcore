@@ -1,0 +1,11 @@
+{
+  "ident": 832,
+  "slug": "native-split-use-scarcity-binding-relief-scope-impulse",
+  "verdict": "Direct true contact can replace the signal lane, but still needs physical provenance.",
+  "bundle_sha256": "615822d4cea73f3307d20e41444a88a6526d8b66f1637e1cccbbec289afd4416",
+  "bytes": 46361,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
