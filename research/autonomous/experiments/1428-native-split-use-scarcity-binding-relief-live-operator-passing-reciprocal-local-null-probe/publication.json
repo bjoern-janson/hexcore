@@ -1,0 +1,11 @@
+{
+  "ident": 1428,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-local-null-probe",
+  "verdict": "Reciprocal local force replaces spanning external drive, not terminal sensing.",
+  "bundle_sha256": "a603bb7c368cfa03f5904afb3474b2fdf22b17db231dc48df2cb2df3fe9e652d",
+  "bytes": 310951,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
