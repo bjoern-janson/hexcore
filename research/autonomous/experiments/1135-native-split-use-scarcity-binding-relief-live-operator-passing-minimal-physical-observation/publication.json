@@ -1,0 +1,11 @@
+{
+  "ident": 1135,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-observation",
+  "verdict": "Affordable action classes determine the minimal useful observation.",
+  "bundle_sha256": "c08c46c35a46102fc139ebf3849564fb402a97ae0ca027fa4ee0474b8e96495c",
+  "bytes": 15435,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
