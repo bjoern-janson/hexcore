@@ -187,3 +187,5 @@ Verified entries will be appended with their backfilled evidence.
 - **891–900.** Genuine historical imprint as future relevance, maximum alternation as preparedness, convenient sampling as persistent viability, cheap local wall/center labels as stop certificates, and a standby certificate as universal in-service invariant all fail. [Consolidation 090](consolidations/090.md).
 
 - **901–910.** A wrong certificate merely tested later, fixed role maps across all geometry, old endpoint service as novel paired availability, phase/alignment-free reciprocity, endpoint equivalence as midpoint safety and extra routine operation holds as better output service all fail controlled tests. [Consolidation 091](consolidations/091.md).
+
+- **911–920.** Current output truth as future capacity, a spatial collar as protection against arbitrary reordering, two safe scopes as automatically safe together, and old honest fit as continuing real authority all fail controls. [Consolidation 092](consolidations/092.md).
