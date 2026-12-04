@@ -1,0 +1,11 @@
+{
+  "ident": 600,
+  "slug": "integrated-charged-custody",
+  "verdict": "Real coupled refill and live repair compose with a truly reachable holder or genuine advance escrow, not with assumed access to stored charge.",
+  "bundle_sha256": "d5137c166bd4e2731a04d1dc3d92c80cbd037cab2555554756de09cf8a0ea13c",
+  "bytes": 74378,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

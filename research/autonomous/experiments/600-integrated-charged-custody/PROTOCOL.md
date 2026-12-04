@@ -1,0 +1,3 @@
+# 600. Can real charged custody preserve an independent deadline while repairing old routes?
+
+Combine continuous incumbent support by a carried buffer, route-coupled recharge, actual outside stock withdrawal, and the distinction between possessed stock and a real scoped return. Introduce a legitimate second customer that claims real charge once at an intermediate deadline. Compare blind fill, actual prior reservation of admitted outside stock, genuine lossless access to the holder at the claim, and exact feasible charge scheduling. Joint service is required for credit; hiding the denied party is not robustness. Test whether information about upcoming repair gaps and chargers can still be removed when actual custody boundaries are present.
