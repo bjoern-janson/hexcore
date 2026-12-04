@@ -1,0 +1,11 @@
+{
+  "ident": 1244,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-nonbinding-berth-before-late-claim",
+  "verdict": "A neutral berth can keep a real item without spending the output slot.",
+  "bundle_sha256": "da0f77d43f0764b7c8533341289ead00d22f80397c291248d0664dc64b71d8de",
+  "bytes": 5743,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
