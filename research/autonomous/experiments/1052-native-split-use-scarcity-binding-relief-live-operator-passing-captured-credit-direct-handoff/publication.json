@@ -1,0 +1,11 @@
+{
+  "ident": 1052,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-captured-credit-direct-handoff",
+  "verdict": "A truly registered captured head can replace independent reserve for one immediate next admission at the same physical port.",
+  "bundle_sha256": "79eab05c3cefa54e7d413b8054ff6a9c31e292fb93225cc1a374d0cf61434667",
+  "bytes": 74692,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
