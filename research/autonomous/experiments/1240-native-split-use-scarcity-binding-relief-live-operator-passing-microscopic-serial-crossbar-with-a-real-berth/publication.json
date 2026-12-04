@@ -1,0 +1,11 @@
+{
+  "ident": 1240,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-serial-crossbar-with-a-real-berth",
+  "verdict": "A serial crossbar and real berth compose in the microscopic lattice.",
+  "bundle_sha256": "05fb943c3c6411e2eaab77cf1646ff41c7234b268be5b61d5291eb6dda9f1b6a",
+  "bytes": 10287,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
