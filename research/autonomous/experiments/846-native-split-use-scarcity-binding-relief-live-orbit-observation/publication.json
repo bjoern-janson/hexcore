@@ -1,0 +1,11 @@
+{
+  "ident": 846,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-observation",
+  "verdict": "Sparse control still needs real distinctions at its boundary.",
+  "bundle_sha256": "901e5d75ea584e44aaebbb9e4f1727b998b5eee3b69c1050dcfe089c8a87a641",
+  "bytes": 15880,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
