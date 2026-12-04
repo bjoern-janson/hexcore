@@ -1,0 +1,11 @@
+{
+  "ident": 795,
+  "slug": "native-split-use-scarcity-binding-relief-conflict",
+  "verdict": "A real shared lane can eliminate the benefit of no-address return.",
+  "bundle_sha256": "5593918d451db411d0f222fce946fbbd9cb0bb311744c7797684fc7b135a49cc",
+  "bytes": 9824,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

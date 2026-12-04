@@ -798,6 +798,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 792 · native-split-use-scarcity-binding-relief-native-deposit | [Frozen assay and full archive](experiments/792-native-split-use-scarcity-binding-relief-native-deposit/) | Actual side contact can remove a separate deposition stage if real material and geometry permit. | 792 |
 | 793 · native-split-use-scarcity-binding-relief-return | [Frozen assay and full archive](experiments/793-native-split-use-scarcity-binding-relief-return/) | Returning every brace home does not uniformly beat genuine local release or neutral motion. | 793 |
 | 794 · native-split-use-scarcity-binding-relief-reflection | [Frozen assay and full archive](experiments/794-native-split-use-scarcity-binding-relief-reflection/) | One-edge real rebound can replace retained home addresses on fixed supported traces. | 794 |
+| 795 · native-split-use-scarcity-binding-relief-conflict | [Frozen assay and full archive](experiments/795-native-split-use-scarcity-binding-relief-conflict/) | Single-lane return and work contention defeats assuming free reflection. | 795 |
 
 ## Consolidation rule
 
