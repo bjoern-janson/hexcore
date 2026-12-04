@@ -1,0 +1,11 @@
+{
+  "ident": 1444,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-running-common-mode-reference",
+  "verdict": "A real running reference removes quiet replay only within its actual common-mode span.",
+  "bundle_sha256": "485b1f224a5f1dd3476c20516a137f0883adc300a708481a3ac6d32fb8574a33",
+  "bytes": 541181,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
