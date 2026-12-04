@@ -1,0 +1,11 @@
+{
+  "ident": 1356,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-hidden-drain-versus-transient-fill",
+  "verdict": "Audit when local flux can tell drainage from dead storage.",
+  "bundle_sha256": "f6b28860e7aed2f6cfe8dfe51b705106bf3aaa4a29277dc4d2df1863c06c9d05",
+  "bytes": 594830,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
