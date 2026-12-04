@@ -1,0 +1,11 @@
+{
+  "ident": 1102,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-portable-socket-custody",
+  "verdict": "A unique key preserves scope but must be physically handed off.",
+  "bundle_sha256": "d87047161edd0e687a743ea1cbed5742383e8b12edfd3ed89ef4d346a87603e3",
+  "bytes": 8338,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
