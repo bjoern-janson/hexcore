@@ -1,0 +1,11 @@
+{
+  "ident": 932,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-double-bridge-custody",
+  "verdict": "Holding two real bridge-outlets can block service; favorable one-hold choice preserves sampled counts but not all exact outcomes.",
+  "bundle_sha256": "9278cda81865d5ff78eb507ab3ddfc5611276064f18040952ec1558e6d021636",
+  "bytes": 44192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

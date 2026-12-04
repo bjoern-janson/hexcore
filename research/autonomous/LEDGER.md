@@ -935,6 +935,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 929 · native-split-use-scarcity-binding-relief-live-operator-passing-temporary-correction | [Frozen assay and full archive](experiments/929-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-correction/) | Early true endpoint custody does not change exact affordable outcome sets in the tested class-conditioned line. | 929 |
 | 930 · native-split-use-scarcity-binding-relief-live-operator-passing-open-composition-integration | [Frozen assay and full archive](experiments/930-native-split-use-scarcity-binding-relief-live-operator-passing-open-composition-integration/) | Real paid intermediate work can compose more usefully than mandatory closure even under true endpoint custody. | 930 |
 | 931 · native-split-use-scarcity-binding-relief-live-operator-passing-early-custody-geometry | [Frozen assay and full archive](experiments/931-native-split-use-scarcity-binding-relief-live-operator-passing-early-custody-geometry/) | Early custody can cost no real outcomes on a regular line yet destroy affordance when an outlet is a physical passage. | 931 |
+| 932 · native-split-use-scarcity-binding-relief-live-operator-passing-double-bridge-custody | [Frozen assay and full archive](experiments/932-native-split-use-scarcity-binding-relief-live-operator-passing-double-bridge-custody/) | Holding two real bridge-outlets can block service; favorable one-hold choice preserves sampled counts but not all exact outcomes. | 932 |
 
 ## Consolidation rule
 
