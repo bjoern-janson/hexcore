@@ -199,3 +199,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 088](consolidations/088.md) verifies one-vacancy construction, short-phase return and physically paid local refill.
 
 [Consolidation 089](consolidations/089.md) compares colored physical composition, paid observability, affordable contingent service, and material return under scoped custody.
+
+[Consolidation 090](consolidations/090.md) records bounded passive formation, true relation-based stopping, and the composed recurring material service and six-slot defeat.

@@ -183,3 +183,5 @@ Verified entries will be appended with their backfilled evidence.
 - **871–880.** One-shot matching as all reversible capacity, arrival measurement as historical causality, bare upward phase as donor proof, and phase reuse alone as robust complete service all fail. [Consolidation 088](consolidations/088.md).
 
 - **881–890.** Separate class reach as joint reach, fixed nearby mismatch as globally useful pass, one successful request as sustained viability, clairvoyant capacity as online readiness, paid diagnosis as guaranteed repair, and observed completion as safe physical return all fail. [Consolidation 089](consolidations/089.md).
+
+- **891–900.** Genuine historical imprint as future relevance, maximum alternation as preparedness, convenient sampling as persistent viability, cheap local wall/center labels as stop certificates, and a standby certificate as universal in-service invariant all fail. [Consolidation 090](consolidations/090.md).

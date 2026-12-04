@@ -195,3 +195,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **871–880.** Exact one-vacancy construction, genuine signed direction without parent record, and local phase retirement plus truthful fresh rescue reduce specific costs without removing real scope. [Consolidation 088](consolidations/088.md).
 
 - **881–890.** One vacancy-held passing contact removes the occupied exchange. True boundary revisit removes numeric debt, and physically keyed movement plus true scoped loan return recovers some otherwise lost branches, with actual topology, sensing, time and custody costs. [Consolidation 089](consolidations/089.md).
+
+- **891–900.** Target-free local passage and true relation tests can form durable affordable options in a bounded family and coexist with conserved physical return; stopping, role, time and custody costs remain. [Consolidation 090](consolidations/090.md).

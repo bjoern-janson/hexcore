@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let a medium make itself ready before a request exists](research/autonomous/consolidations/090.md). Real local passage and two genuine nearby relations can form and retain useful options in a seven-slot line. The same certificate blocks a required operation in a six-slot line.
+
 - [Bounded result: keep a future option you can actually use](research/autonomous/consolidations/089.md). Individually reachable fixes can fail together, and every possible sequence can be feasible in hindsight while no affordable online policy can promise it. One genuine carried passing contact and focused return custody help in the tested medium.
 
 - [Bounded result: use a real route without remembering the whole trip](research/autonomous/consolidations/088.md). One genuine vacancy can suffice for optimal reversible filling; a short same-wave phase can choose a valid return without a stored parent. Real scope, local viability and fresh recovery still matter.

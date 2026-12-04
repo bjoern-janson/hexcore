@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–890 are published. Start after the newest completed ledger entry; study 891 is the first planned step after this checkpoint.
-2. The first 890 studies are consolidated. Consolidate at 900 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–900 are published. Start after the newest completed ledger entry; study 901 is the first planned step after this checkpoint.
+2. The first 900 studies are consolidated. Consolidate at 910 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -237,3 +237,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: affordable contingent service and real returns
 
 [089](consolidations/089.md) and [integration 076](integration/scoped-material-passing/) distinguish whole future sequences from affordable live policy, useful color discrimination from a separate read, and observed fit from conserved material return. [Frozen study 891](frontier/891-protocol.md) asks if genuinely returned material can replace a fixed key without predicting later demand.
+
+## Latest consolidation: target-free preparation and actual recurrent material service
+
+[090](consolidations/090.md) and [integration 077](integration/latent-ready-material/) consolidate the genuine seven-slot effect without hiding the six-slot structural service defeat. [Frozen study 901](frontier/901-protocol.md) asks if true standby and in-service physical commitments can be scoped differently at equal stock and paid time.
