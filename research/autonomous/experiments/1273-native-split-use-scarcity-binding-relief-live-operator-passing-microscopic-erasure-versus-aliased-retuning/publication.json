@@ -1,0 +1,11 @@
+{
+  "ident": 1273,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-erasure-versus-aliased-retuning",
+  "verdict": "Hidden honest erasure preserves every feasible nominal path; forced retuning does not.",
+  "bundle_sha256": "ac117713f8ac83a5c54c6daf028f918b52ee5b23a1a44ffd6251ea958ddaac0d",
+  "bytes": 11826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

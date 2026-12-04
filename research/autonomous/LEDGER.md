@@ -1276,6 +1276,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1270 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-rearm-and-recurrent-motion | [Frozen assay and full archive](experiments/1270-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-rearm-and-recurrent-motion/) | Rearm a finite-use clutch by genuine service contact. | 1270 |
 | 1271 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-transmitted-service-clutch-rearm | [Frozen assay and full archive](experiments/1271-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-transmitted-service-clutch-rearm/) | Test traveling reset pressure against a paid receipt. | 1271 |
 | 1272 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-pressure-without-site-latches | [Frozen assay and full archive](experiments/1272-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-pressure-without-site-latches/) | Carry reset pressure without distributed visit latches. | 1272 |
+| 1273 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-erasure-versus-aliased-retuning | [Frozen assay and full archive](experiments/1273-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-erasure-versus-aliased-retuning/) | Prove hidden erasure preserves feasible motion without identifying its source. | 1273 |
 
 ## Consolidation rule
 
