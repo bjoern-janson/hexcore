@@ -1,0 +1,11 @@
+{
+  "ident": 1210,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-stage-graft-with-live-attachment",
+  "verdict": "The medium can earn and use a later door; fixed staging still loses.",
+  "bundle_sha256": "10fa7ee09af2f727a47a1925f508bf52b18d348be9c6cfc6bc8a19af727f79cd",
+  "bytes": 8113,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
