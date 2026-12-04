@@ -1,0 +1,11 @@
+{
+  "ident": 905,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-sparse-reciprocity",
+  "verdict": "Sparse real reciprocity can match the fast paired deadline in some scopes, not the full dense frontier.",
+  "bundle_sha256": "1a6914c2536727169089b13dd07e8f6031a354c94359625a9acb3cea1ad3f35f",
+  "bytes": 23931,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
