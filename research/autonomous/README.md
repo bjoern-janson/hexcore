@@ -133,3 +133,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 055](consolidations/055.md): a real local brake doubles as receipt, and a physical three-contact sequence preserves and relocates shared result custody with no extra holding edges. True refusal, site order, and actual recipient reservation cannot be replaced by reported readiness.
 
 [Consolidation 056](consolidations/056.md): truthful last-use stock can be recycled without normalization, native refill can use genuine vacancy as a durable recovery witness, and protected neutral clearing keeps healthy work moving while the ambiguous original role remains unknown.
+
+[Consolidation 057](consolidations/057.md): preserving a physical scope is not enough if its old stock cannot truly clear. A genuinely spent return gate prevents repeat work, and a real local rewire can renew only the affected permission. Boundaries, eventual service and finite change still cost real capacity.

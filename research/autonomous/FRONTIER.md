@@ -105,3 +105,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 561, move the boundary instead of the ambiguous stock
 
 [Consolidation 056](consolidations/056.md) verifies reversible source repair through real vacancy, and role-neutral continuation under genuine isolated scope. [Integration 043](integration/neutral-custody-continuation/) demonstrates healthy work with old ambiguity still unresolved. [561 prospective protocol](frontier/561-protocol.md) attacks the protected neutral pocket by physically moving the cut instead.
+
+## Current: 571, make finite change physically true
+
+[Consolidation 057](consolidations/057.md) separates truthful scope, affordable physical progress and actual locally caused renewal. [Integration 044](integration/local-authentic-renewal/) bounds genuine per-change added work, but unbounded actual change can still starve service. [571 prospective protocol](frontier/571-protocol.md) attacks finite-change assumptions with real consumed permission and measured denied obligations.
