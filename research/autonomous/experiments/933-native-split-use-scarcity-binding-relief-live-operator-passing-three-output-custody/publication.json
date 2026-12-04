@@ -1,0 +1,11 @@
+{
+  "ident": 933,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-three-output-custody",
+  "verdict": "A favorable single early hold survives current and recurring counts for sampled genuine triples; more physical custody can obstruct both.",
+  "bundle_sha256": "4ab5ca456004902243f5906322f6a2dca4d15f4cc02faaae81110b4ce43031ec",
+  "bytes": 47664,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
