@@ -1,0 +1,3 @@
+# Amendment: the unresolved-read foil must not print hypothetical real-probe policies
+
+The frozen scorer already denied all late probe credit in the no-guaranteed-response mode. The per-witness path exporter nevertheless listed candidate actions as if a finalized result were available in that mode. Correct the exporter to allow only an immediate constant answer in the unresolved-read foil. All exact widths, formal observations, scope switches and meaningful comparison counts are unchanged. Retain the old complete result and sources with a replay. The ordinary controls and material-coordinate conservation are unchanged.
