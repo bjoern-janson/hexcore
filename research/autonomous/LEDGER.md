@@ -621,6 +621,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 615 · minimum-need-to-probe-scope | [Frozen assay and full archive](experiments/615-minimum-need-to-probe-scope/) | Minimal physical diagnosis depends on where diagnostic evidence is usable; a private one-bit sender result need not restore the small common code. | 615 |
 | 616 · diagnostic-receipt-locality | [Frozen assay and full archive](experiments/616-diagnostic-receipt-locality/) | Real shared-code diagnostics sometimes need actual receipts at nonparticipants; probe provenance and useful recipient scope are distinct. | 616 |
 | 617 · carried-diagnostic-contingency | [Frozen assay and full archive](experiments/617-carried-diagnostic-contingency/) | Actual positive branch evidence reduces travel without moving the robust negative-evidence-and-delivery deadline. | 617 |
+| 618 · native-negative-receipt-wave | [Frozen assay and full archive](experiments/618-native-negative-receipt-wave/) | Genuine parallel source waves can shorten the worst negative deadline while paying installed capacity, authenticated contact and forwarding work. | 618 |
 
 ## Consolidation rule
 

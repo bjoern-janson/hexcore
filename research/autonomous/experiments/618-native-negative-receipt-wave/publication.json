@@ -1,0 +1,11 @@
+{
+  "ident": 618,
+  "slug": "native-negative-receipt-wave",
+  "verdict": "Authentic parallel receipts beat sequential negative evidence collection at elapsed time cost shifted into installed field and paid transmissions.",
+  "bundle_sha256": "04846cb889c460a06f8f35bf23f17f79d05d6905aeab6314139210283856709c",
+  "bytes": 18754,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
