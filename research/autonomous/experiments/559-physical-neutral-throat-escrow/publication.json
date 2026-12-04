@@ -1,0 +1,11 @@
+{
+  "ident": 559,
+  "slug": "physical-neutral-throat-escrow",
+  "verdict": "Actual neutral clearing frees the shared throat without deciding provenance, whereas blind drainage destroys the genuine donor in half the matched role worlds.",
+  "bundle_sha256": "312d249bb59c7f8c611d31f752389169c568b3fad958987e8ee97c7de8718a00",
+  "bytes": 7405,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
