@@ -1,0 +1,11 @@
+{
+  "ident": 562,
+  "slug": "physical-perimeter-residue",
+  "verdict": "Two genuine overlapping cuts do not place old stock correctly; actual recontact/return and enough retained capacity or genuine wider protection restores progress.",
+  "bundle_sha256": "35c1dffbfaa6c9552504f33227cee35e83e5932e6279cc90c8e07f9633a2a420",
+  "bytes": 9258,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
