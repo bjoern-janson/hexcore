@@ -1,0 +1,7 @@
+# 841: A true failed fit can advance a short circuit, but real movement alone stalls
+
+On four slots, an honest refusal that advances a circulating port visits all equal-stock shapes from every stock and every starting port phase. Minimum period over the complete topology is three: swap AB, AC, AD cyclically, with worst ten attempts to find the shape. On the adjacent line, minimum tested/exact period is five, with worst seventeen. Neither has a global scheduled clock; the ordered circuit is nevertheless a real physical state carrier, and each true refusal must advance it. The fixed nine-step traversal from 840 is a different starting-scope design.
+
+Advancing only when a unit visibly changes slots defeated all period-one through five candidates on both topologies. An authentic failed fit and a physically completed contact that changed no stock are meaningful. Freezing at equal values strands other reachable shapes. Straight first-active-gate ordering reached at most 38 of seventy equal-rank pairs; a full stock-indexed stationary policy can cover the complete topology via Hamilton cycles, but no such nontrivial whole orbit exists on the line for this four-slot assay.
+
+Independent random ports need no retained phase, but actually pay draws and swaps: exact worst expected hitting attempts are nine on complete and twenty-seven on line; there is no corresponding finite worst-case deadline guarantee. The evidence supports a small real recurrence, not a phase-free universal shape constructor.

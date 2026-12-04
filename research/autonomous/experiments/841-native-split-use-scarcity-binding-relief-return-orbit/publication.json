@@ -1,0 +1,11 @@
+{
+  "ident": 841,
+  "slug": "native-split-use-scarcity-binding-relief-return-orbit",
+  "verdict": "Actual refusal drives short periodic physical search; movement alone stalls.",
+  "bundle_sha256": "98b13459d294a43c448320dcdab4b4030acc2e3fc0365e5ffcb7c168792aa34b",
+  "bytes": 9629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
