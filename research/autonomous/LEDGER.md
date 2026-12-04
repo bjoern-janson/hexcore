@@ -1535,6 +1535,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1529 · native-split-use-scarcity-binding-relief-live-operator-passing-reversible-installed-law-under-recurring-duty | [Frozen assay and full archive](experiments/1529-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-installed-law-under-recurring-duty/) | Installed capability stays correctable only with authentic compensators and paid duty windows. | 1529 |
 | 1530 · native-split-use-scarcity-binding-relief-live-operator-passing-compact-actual-delta-preserves-two-capabilities | [Frozen assay and full archive](experiments/1530-native-split-use-scarcity-binding-relief-live-operator-passing-compact-actual-delta-preserves-two-capabilities/) | A compact real change preserves two capabilities within a true scope. | 1530 |
 | 1531 · native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support | [Frozen assay and full archive](experiments/1531-native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support/) | Authentic verification of rigidity must cover real possible failure edges. | 1531 |
+| 1532 · native-split-use-scarcity-binding-relief-live-operator-passing-task-specific-conjugate-repair-memory | [Frozen assay and full archive](experiments/1532-native-split-use-scarcity-binding-relief-live-operator-passing-task-specific-conjugate-repair-memory/) | A smaller authentic old reference can carry exactly the future correction. | 1532 |
 
 ## Consolidation rule
 
