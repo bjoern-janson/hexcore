@@ -1,0 +1,11 @@
+{
+  "ident": 1124,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-equalized-cam-headroom",
+  "verdict": "Equalizing physical headroom reduces time at the same remount work.",
+  "bundle_sha256": "33759b3f6c6797f8e4ea881396f288b4f09f65c287751ee17cb3f8a449da6f19",
+  "bytes": 31490,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
