@@ -195,3 +195,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Permanent earliest correct-output custody:** one six-site plant makes every first hold structurally impossible even with unlimited time; one paid release succeeds (934–935). Independent correct old roles do not necessarily compose (939). An extra response channel cures no full old-role case (940 vs equal-state serial controls). See [094](consolidations/094.md).
 
 - **Local sterility and cost-free sequential surveillance:** a perfectly matching full aperture hides an actual distant winding, and one clean comparison can leave the same full uncertainty under real movement. Added observations do not replace inaccessible capture, even at full current knowledge. [095](consolidations/095.md).
+
+- **Permanent monotone certainty and apparently harmless fragmented openings:** some paid tasks require temporarily letting real uncertainty return. In the exhibited star, dropping needless permanent certainty more than halves lock width. Real retained transit lets short openings compose. A drain does not match the simpler continuous geometry. [096](consolidations/096.md).

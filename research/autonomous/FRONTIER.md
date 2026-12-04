@@ -261,3 +261,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: bounded future sterility, timed audits and real capture
 
 [095](consolidations/095.md) links dormant effects to invariant state classes and distinguishes correct detection from actual acquisition. [Integration 082](integration/constitutive-material-capture/) uses true constitutive contact and true scope. [Frozen study 951](frontier/951-protocol.md) tests whether actual moving occupancy replaces a supplied second capture port.
+
+## Latest consolidation: reusable physical scope and genuine intermediate leakage
+
+[096](consolidations/096.md) separates physically occluded motion, reusable exclusion width and actual intermediate storage. [Integration 083](integration/physical-transit-drain/) preserves the negative against true continuous closing. [Frozen study 961](frontier/961-protocol.md) moves the distinction to an asynchronous service pipeline.

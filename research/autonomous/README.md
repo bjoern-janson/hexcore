@@ -211,3 +211,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 094](consolidations/094.md) follows true material during correction and tests genuine standby interruptions; an extra observation actuator mostly loses to simpler unlocked motion and real alternative routes.
 
 [Consolidation 095](consolidations/095.md) connects dormant future effects to invariance and puts a physical capture requirement after correct detection. It does not claim future relevance can be predicted without a constrained environment.
+
+[Consolidation 096](consolidations/096.md) follows how actual custody lets scarce locks change duties, and why short openings still compose if the intermediate material persists.

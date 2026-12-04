@@ -207,3 +207,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Support is stronger than reachability, and scopes need not compose** (931–940): actual early holds can remove all corrective routes. Relative to complete-state controls, a genuine release reopens bare correction and a genuine alternate edge can restore live interruptions. Neither a readiness announcement nor separate individually achievable scopes proves the joint standby promise. [094](consolidations/094.md).
 
 - **Future sterility is invariant closure, not predictive success** (941–950): fixed-neutral families can be certified under furnished environmental laws. True contact can confer an option without predicting its next use, but real movement, actual scope, retained material, and deadlines must close the constructive branch. [095](consolidations/095.md).
+
+- **One physical resource can change duties while a true boundary holds** (951–960): a continuous genuine hub lets actual locks go from protecting cleared space to isolating possible stock. Real moving rate, intermediate capture and current scope determine width; timing alone does not. [096](consolidations/096.md).
