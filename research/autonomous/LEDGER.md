@@ -1361,6 +1361,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1355 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-quantization-conductance-heldout | [Frozen assay and full archive](experiments/1355-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-quantization-conductance-heldout/) | Test held-out passive transport with binary local contacts. | 1355 |
 | 1356 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-hidden-drain-versus-transient-fill | [Frozen assay and full archive](experiments/1356-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-hidden-drain-versus-transient-fill/) | Audit when local flux can tell drainage from dead storage. | 1356 |
 | 1357 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-rate-versus-fixed-threshold | [Frozen assay and full archive](experiments/1357-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-rate-versus-fixed-threshold/) | Distinguish relative force, binary calibration and timed contact. | 1357 |
+| 1358 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-prewetting-without-drain-forecast | [Frozen assay and full archive](experiments/1358-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-prewetting-without-drain-forecast/) | Prepare a real fluid path before the future drain exists. | 1358 |
 
 ## Consolidation rule
 

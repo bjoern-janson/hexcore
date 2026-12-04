@@ -1,0 +1,11 @@
+{
+  "ident": 1358,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-prewetting-without-drain-forecast",
+  "verdict": "Prepare a real fluid path before the future drain exists.",
+  "bundle_sha256": "12b790353c6a0ec1aa7a6634e6bf89436801d0578c4fc8d6a7c544f09c73c1c3",
+  "bytes": 782901,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
