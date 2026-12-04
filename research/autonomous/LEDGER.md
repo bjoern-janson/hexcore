@@ -1355,6 +1355,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1349 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-physical-origin-collar | [Frozen assay and full archive](experiments/1349-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-physical-origin-collar/) | Replace an internal reference count by real blocking loads. | 1349 |
 | 1350 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-scoped-collar-discharge-integration | [Frozen assay and full archive](experiments/1350-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-scoped-collar-discharge-integration/) | Integrate shared recovery, scoped release and genuine recurrence. | 1350 |
 | 1351 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-return-selector | [Frozen assay and full archive](experiments/1351-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-return-selector/) | Form local return selectors through actual passages. | 1351 |
+| 1352 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-return-leaf-receipt | [Frozen assay and full archive](experiments/1352-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-return-leaf-receipt/) | Test reversible return with genuine physical leaf receipts. | 1352 |
 
 ## Consolidation rule
 

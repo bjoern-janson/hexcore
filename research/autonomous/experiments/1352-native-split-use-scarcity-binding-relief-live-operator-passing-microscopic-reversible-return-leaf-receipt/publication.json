@@ -1,0 +1,11 @@
+{
+  "ident": 1352,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-return-leaf-receipt",
+  "verdict": "Test reversible return with genuine physical leaf receipts.",
+  "bundle_sha256": "36764756ddab5bc8f19c400cfc79d7361fb05df6895508ff56b387b86169f8ce",
+  "bytes": 10989,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
