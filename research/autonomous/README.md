@@ -135,3 +135,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 056](consolidations/056.md): truthful last-use stock can be recycled without normalization, native refill can use genuine vacancy as a durable recovery witness, and protected neutral clearing keeps healthy work moving while the ambiguous original role remains unknown.
 
 [Consolidation 057](consolidations/057.md): preserving a physical scope is not enough if its old stock cannot truly clear. A genuinely spent return gate prevents repeat work, and a real local rewire can renew only the affected permission. Boundaries, eventual service and finite change still cost real capacity.
+
+[Consolidation 058](consolidations/058.md): genuine preparedness preserves options without forecasting later demand. A real charged pocket or actual arrival-coupled work can remove a wait/stop; storage, authority and physical deadlines are not removed.

@@ -109,3 +109,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 571, make finite change physically true
 
 [Consolidation 057](consolidations/057.md) separates truthful scope, affordable physical progress and actual locally caused renewal. [Integration 044](integration/local-authentic-renewal/) bounds genuine per-change added work, but unbounded actual change can still starve service. [571 prospective protocol](frontier/571-protocol.md) attacks finite-change assumptions with real consumed permission and measured denied obligations.
+
+## Current: 581, expose minimal physically needed deadline distinction
+
+[Consolidation 058](consolidations/058.md) compares actual carried charge, no-forecast preparedness, true early admission and physically paid preflight. [Integration 045](integration/arrival-coupled-preflight/) shows when one actual arrival can also prepare later custody. [581 prospective protocol](frontier/581-protocol.md) asks whether actual validity can furnish the only deadline distinction needed.
