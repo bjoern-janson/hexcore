@@ -724,3 +724,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 059](consolidations/059.md) covers studies 581–590. [Integration 046](integration/scoped-load-custody/) composes used-body custody and actual incident-earned credit with physical pair scope. Resume from the [591 prospective protocol](frontier/591-protocol.md).
 
 [Consolidation 060](consolidations/060.md) covers studies 591–600. [Integration 047](integration/charged-custody/) composes authentic gap service, no-delay refill and competing stock custody. Resume from the [601 prospective protocol](frontier/601-protocol.md).
+
+[Consolidation 061](consolidations/061.md) covers studies 601–610. [Integration 048](integration/continuous-authority-frontier/) composes true compatible shared output and movable distinct authority. Resume from the [611 prospective protocol](frontier/611-protocol.md).

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–600 are published. Start after the newest completed ledger entry; study 601 is the first planned step after this checkpoint.
-2. The first 600 studies are consolidated. Consolidate at 610 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–610 are published. Start after the newest completed ledger entry; study 611 is the first planned step after this checkpoint.
+2. The first 610 studies are consolidated. Consolidate at 620 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -121,3 +121,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 601, attack supplied local entitlement order
 
 [Consolidation 060](consolidations/060.md) records exact boundaries for compounded physical capacity, irreversible matching and charged continuity. [Integration 047](integration/charged-custody/) prices real protection at an intermediate claim. The [601 prospective protocol](frontier/601-protocol.md) investigates whether authentic contact can expose useful inclusion without a global map.
+
+## Current: 611, attack the supplied fanout organization
+
+[Consolidation 061](consolidations/061.md) and [Integration 048](integration/continuous-authority-frontier/) distinguish preexisting geometric compatibility from genuine formed shared service. [611 prospective protocol](frontier/611-protocol.md) asks whether authentic local phase/contact can form shared output paths before required service without a global grouping controller.
