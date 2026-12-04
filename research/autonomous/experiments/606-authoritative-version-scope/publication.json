@@ -1,0 +1,11 @@
+{
+  "ident": 606,
+  "slug": "authoritative-version-scope",
+  "verdict": "Historical scopes can retain actual custody without blocking the live source; a claim on current authority still needs timely real observation or genuine update control.",
+  "bundle_sha256": "55f1006f2458243f1f6aa359c91d0c061db88e6add23d9d5c8ace572a167a69a",
+  "bytes": 8871,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

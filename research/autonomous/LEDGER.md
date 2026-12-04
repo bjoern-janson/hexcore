@@ -609,6 +609,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 603 · provisional-crossing-custody-width | [Frozen assay and full archive](experiments/603-provisional-crossing-custody-width/) | Physical provisional support avoids premature irreversible choice exactly at unresolved overlap width, with late release increasing the required capacity. | 603 |
 | 604 · nonrival-provisional-support | [Frozen assay and full archive](experiments/604-nonrival-provisional-support/) | Genuine non-rival compatible broadcast collapses provisional occupancy; real separated paths or consumptive obligations restore independent support costs. | 604 |
 | 605 · native-signal-hold | [Frozen assay and full archive](experiments/605-native-signal-hold/) | Actual held reception reduces recurrent emissions, but a silently reconnected edge wire cannot restore a missed change. | 605 |
+| 606 · authoritative-version-scope | [Frozen assay and full archive](experiments/606-authoritative-version-scope/) | Real historical custody preserves snapshots without blocking live publication; independent current-value obligations still require true contact. | 606 |
 
 ## Consolidation rule
 

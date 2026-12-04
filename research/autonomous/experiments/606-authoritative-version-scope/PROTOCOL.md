@@ -1,0 +1,3 @@
+# 606. Does freezing a physical version preserve a live obligation?
+
+605 separated a true currently readable value from retained stale evidence. Compare an actual one-slot pin that postpones mutable writes, a separately retained physical old version, an already-held certified local value, and a cosmetic pin that cannot stop the independent authority. Test genuine snapshot obligations against current-value obligations, controlled publication versus an independently forced update, and occupancy/release cost. A missed new publication deadline or wrong old live value fails; neither obligation can be renamed.
