@@ -73,6 +73,15 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
                     raise ValueError(f'Scientific seal mismatch: {target}')
         return seals, replay_seals
 
+def study_dirs(base: Path) -> list[tuple[int, Path]]:
+    """Find canonical numbered archives in numeric order, including 1000+."""
+    found = []
+    for path in base.iterdir():
+        match = re.match(r'^([0-9]{3,})-', path.name)
+        if match and path.is_dir():
+            found.append((int(match.group(1)), path))
+    return sorted(found)
+
 def main() -> None:
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('studies', nargs='*', type=int, help='study numbers; default: all')
@@ -81,8 +90,7 @@ def main() -> None:
     op = cli.parse_args()
     base = HERE / 'experiments'
     found = set()
-    for study in sorted(base.glob('[0-9][0-9][0-9]-*')):
-        n = int(study.name[:3])
+    for n, study in study_dirs(base):
         if op.studies and n not in op.studies:
             continue
         if n in found:
