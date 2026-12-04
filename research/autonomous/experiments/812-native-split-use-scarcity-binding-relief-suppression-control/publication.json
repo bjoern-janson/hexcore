@@ -1,0 +1,11 @@
+{
+  "ident": 812,
+  "slug": "native-split-use-scarcity-binding-relief-suppression-control",
+  "verdict": "Matched blind suppression defeats adaptive phase coordination in finite expected assays.",
+  "bundle_sha256": "334e6dab337e69d902f98fcc3322f48df3d9721b414cd91728c43815c383efee",
+  "bytes": 20726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
