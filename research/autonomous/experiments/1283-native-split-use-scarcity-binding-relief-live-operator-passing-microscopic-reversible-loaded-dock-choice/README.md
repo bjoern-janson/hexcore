@@ -1,0 +1,5 @@
+# Study 1283: keeping actual support while making a first choice reversible
+
+A real first workpiece can re-seat in the other already touching berth while admitting the second real workpiece to the first, without a third place or premature release in this discrete model. This resolves the original 1-versus-3 question after first pressure at 2 in the four-ring. Requiring a true direct link between the two bases itself blocks that witness; severing the common real grip also defeats it.
+
+Across the frozen strata the same-tick joint act adds 1,462 next-role pairs over irreversible placement, but a separate later tick with real transfer or real relocation protects 33,306 cases unavailable to the same-tick joint, and the joint covers no cases this extra time cannot. In the clean six-ring slice joint covers 3,570 vs 3,426 irreversible, with delayed freedom 5,940. Independent possible loss of the joint primitive reduces worst-case one-tick service to the baseline. This is feasible recourse, not predicting the future or crediting physically unverified overlap as free transfer.
