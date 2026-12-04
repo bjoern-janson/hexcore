@@ -1,0 +1,11 @@
+{
+  "ident": 1090,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-exchange-recenter-integration",
+  "verdict": "Real local relaxation and opposing exchange compose in some cases, while the ordinary local FIFO still has a measured deficit.",
+  "bundle_sha256": "54230af7d741306657edfb7434f8f49f7c5cdb21e4775956d5664cccb276195b",
+  "bytes": 31088,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
