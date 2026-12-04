@@ -1,0 +1,11 @@
+{
+  "ident": 1213,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-wait-or-move-with-opposed-reopening",
+  "verdict": "A shared first hop can bypass the wait-or-leave dilemma.",
+  "bundle_sha256": "ace8376a76e59b7777b0cd4f4059451416810d4035199e4c6eabae7b16c6a019",
+  "bytes": 11783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

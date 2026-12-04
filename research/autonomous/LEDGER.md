@@ -1216,6 +1216,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1210 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-graft-with-live-attachment | [Frozen assay and full archive](experiments/1210-native-split-use-scarcity-binding-relief-live-operator-passing-stage-graft-with-live-attachment/) | The medium can earn and use a later door; fixed staging still loses. | 1210 |
 | 1211 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-earned-branch-refusal | [Frozen assay and full archive](experiments/1211-native-split-use-scarcity-binding-relief-live-operator-passing-locally-earned-branch-refusal/) | A local refusal replaces little of the global door cue. | 1211 |
 | 1212 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-expiry-of-real-branch-refusal | [Frozen assay and full archive](experiments/1212-native-split-use-scarcity-binding-relief-live-operator-passing-scope-expiry-of-real-branch-refusal/) | A negative should expire on real scope renewal, not a calendar. | 1212 |
+| 1213 · native-split-use-scarcity-binding-relief-live-operator-passing-wait-or-move-with-opposed-reopening | [Frozen assay and full archive](experiments/1213-native-split-use-scarcity-binding-relief-live-operator-passing-wait-or-move-with-opposed-reopening/) | A shared first hop can bypass the wait-or-leave dilemma. | 1213 |
 
 ## Consolidation rule
 
