@@ -1294,6 +1294,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1288 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-ordinal-contact-margin | [Frozen assay and full archive](experiments/1288-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-ordinal-contact-margin/) | Prove sharp ordinal measurement margins for fixed priority. | 1288 |
 | 1289 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-unit-crest-contact-tour | [Frozen assay and full archive](experiments/1289-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-unit-crest-contact-tour/) | Replace fractional calibration with one genuine incoming crest. | 1289 |
 | 1290 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-earned-priority-live-burst-integration | [Frozen assay and full archive](experiments/1290-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-earned-priority-live-burst-integration/) | Integrate true contour calibration and live supported burst allocation. | 1290 |
+| 1291 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-authentic-scope-delta-repair | [Frozen assay and full archive](experiments/1291-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-authentic-scope-delta-repair/) | Repair static priority from authentic material scope changes. | 1291 |
 
 ## Consolidation rule
 
