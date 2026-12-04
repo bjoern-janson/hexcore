@@ -341,3 +341,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Consolidation 143: safe release is conditional, even after an exact diagnosis
 
 [Old-null release and actual stock reuse](consolidations/143.md) demonstrates why removing microscopic material need not damage existing operation, but also why the same true observation does not preserve new roles, concurrent capacity, or unrelated authorized changes. The analysis changes the preservation criterion, not the evidence for open-ended learning.
+
+## Consolidation 144: When an apparently irrelevant part can next matter
+
+[Exact depth, real observability and constructive policy](consolidations/144.md) connects known dynamical support families to bounded future significance, with independent true ready-by-deadline measurement and action. This is scoped anticipation, not knowledge of a future task.

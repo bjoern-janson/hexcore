@@ -325,3 +325,7 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 ## 143: A true old null is not a general disposal permission
 
 [1421–1430 consolidation](consolidations/143.md) retires paper inference as physical inversion, payload correctness as recurring readiness, untyped or slack permission as lock-free exact release, single-job tests as joint capacity reservations, correlated or approximate silence as a full-scope null, and independent error accounting after coupled cuts. Even an old exact zero can amplify another authorized physical change. Genuine independent loading and known support class survive; no claim about arbitrary future scope.
+
+## 144: Measured relevance is not affordable authority
+
+[Consolidation 144](consolidations/144.md) defeats exact current silence as future dynamic protection, detectable response as action authority, mathematically possible support counts as actual reachability, free knowledge of a timely stage cue, and pulse-grade joint tests as a deterministic null certificate. Costs and all branch-specific deadlines are made explicit.

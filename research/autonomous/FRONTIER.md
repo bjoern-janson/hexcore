@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 143, studies 001–1430 are published. Start after the newest completed ledger entry; study 1431 tests whether to preserve a presently idle coupling across an allowed family of later changes.
-2. The first 1430 studies are consolidated. Consolidate at 1440 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 144, studies 001–1440 are published. Start after the newest completed ledger entry; study 1441 tests whether genuine untargeted exposure can form transferable operation without supplied direction.
+2. The first 1440 studies are consolidated. Consolidate at 1450 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -455,3 +455,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1431, how many independently possible changes could make a current null matter?
 
 [Consolidation 143](consolidations/143.md) and [Integration 130](integration/live-null-brace-redeployment-integration/) distinguish safe fixed-scope loss from one aged certificate surviving another real physical change. [1431 frozen protocol](frontier/1431-protocol.md) tests an exact relation between measurable baseline cross-compliance and the minimum number of independently possible future changes that restore significance, with exact finite subset controls and tied-change foils.
+
+## Current: 1441, can untargeted interaction form a useful unseen transfer?
+
+[Consolidation 144](consolidations/144.md) and [Integration 131](integration/wave-guided-productive-prefix-integration/) confirm a true motion-and-observation overlap under honest wave scope. The next [preflight](frontier/1441-protocol.md) asks whether local physically paid yield forms useful held-out counterflow without a target instruction, rather than mainly revealing or tuning an installed mode.

@@ -337,3 +337,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 143: Reusable function with scoped material loss
 
 [Consolidation 143](consolidations/143.md): old exactly equivalent interactive behavior can survive loss of raw physical state; same least-cost transport can survive real irreversible links giving way if replacement certificates are strictly descending; fixed-scope terminal response can survive simultaneous genuinely zero-strain releases. None of these preserve arbitrary concurrent resources or novel loading. [Actual same-stock integration](integration/live-null-brace-redeployment-integration/) physically reuses one brace for a new independent load.
+
+## 144: Minimum depth to significance versus minimum affordable policy
+
+[Consolidation 144](consolidations/144.md) bounds future significance exactly for independent finite passive support changes across steady and dynamic scope. Isolated known rank, unknown future loader, physical controls and true auditable authority remain distinct. Genuine overlap of a paid useful motion and its own read can eliminate a separate query with no learned predictor.

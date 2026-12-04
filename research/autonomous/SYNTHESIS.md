@@ -396,3 +396,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## 143: The future load class, not alone the quality of current evidence
 
 [Consolidation 143](consolidations/143.md) exhibits independent scoped proofs of exact transport option preservation and exact scalar force response preservation. These do not license budget slack, simultaneous payload capacity, a changed affordance after other edits, or new terminals. The most useful current empirical question is whether a paid physical interaction can certify the minimal support changes that might break current relevance conclusions, without a prior over which change will arrive. See [1431](frontier/1431-protocol.md).
+
+## 144: Structural anticipation is not forecasting
+
+[Consolidation 144](consolidations/144.md) places an exact conditional bound on future relevance when a whole admissible alteration family is physically declared, while finite precision, scarce ingress and active timing still control constructive use. Strong exact known-family arithmetic and material policies are conventional comparators. The next frontier is to form the relevant affordance with local wear, not add another observer for a manually supplied one.
