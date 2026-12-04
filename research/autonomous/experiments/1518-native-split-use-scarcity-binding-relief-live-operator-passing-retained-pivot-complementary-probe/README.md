@@ -1,0 +1,9 @@
+# Study 1518: real relative contact survives common motion, not independent slip
+
+Under arbitrary common rotation, an absolute read strategy cannot guarantee a distinction from real absence in any horizon tested. A probe that actually keeps the same relative pivot does: with two possible faces and no independent obstruction, two physical attempts plus a paid final dispatch suffice; three faces require three attempts plus dispatch. A separately paid setup tick is not free. Ordinary controls that use the same local relative geometry match exactly. If a distinct local calibrated measurement is paid for each attempt, output can be certified at three total steps with no obstructor even for three faces, so the attached scan is not uniformly cheaper than stronger ordinary sensing.
+
+One true differential slip across the held contact increases optimal schedules (including dispatch) from 3 to 4 steps for two faces, from 4 to 6 for three. If one unrelated hard denial can strike any contact even with no slip, the two-face minimum increases to 5; three faces require more than the tested six. The independent measurement comparator reaches five under that one interference, with a different actual receiver and calibration obligation. Hard freezing may simplify the test but removes the problem's required continuing motion and costs one setup step. Genuine blocked responses do not each pin one cause. The trace verifier records complete contingent strategies across all compatible worlds and charges an actual terminal step rather than relabeling thought as output.
+
+The narrower mechanism that survived is a real continuing reference, not a way to know the current absolute state or infer absence from an arbitrary refusal. Held state is in attachment and supported relative geometry; finite accessible contact and constructive outage scopes remain necessary. Ordinary same-reference sampling ties.
+
+Reproduce with Python 3, xz, and Bash using `bash run.sh`.

@@ -1,0 +1,11 @@
+{
+  "ident": 1518,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-retained-pivot-complementary-probe",
+  "verdict": "A genuinely retained relative pivot preserves complementary probing under common motion, not differential slip or all obstruction.",
+  "bundle_sha256": "0615ea682ddee6514467b776e842bb5f1ddb3c98607488d77de96e4064d390d8",
+  "bytes": 13629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
