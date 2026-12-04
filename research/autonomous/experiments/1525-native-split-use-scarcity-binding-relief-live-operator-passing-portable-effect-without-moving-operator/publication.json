@@ -1,0 +1,11 @@
+{
+  "ident": 1525,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator",
+  "verdict": "A true relative pilot carries cyclic effect without moving the operator; larger actions and independent frames need actual extra base marks.",
+  "bundle_sha256": "37dfd9801e418bfe5a94271dbafe2bcfb6f531e32bf701bfdd44d2fa0b6119c0",
+  "bytes": 21968,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1528,6 +1528,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1522 · native-split-use-scarcity-binding-relief-live-operator-passing-unmeasured-shear-by-physical-composition | [Frozen assay and full archive](experiments/1522-native-split-use-scarcity-binding-relief-live-operator-passing-unmeasured-shear-by-physical-composition/) | Old physical strokes can enact a new unknown effect with no estimate. | 1522 |
 | 1523 · native-split-use-scarcity-binding-relief-live-operator-passing-prefix-drift-constructive-scope | [Frozen assay and full archive](experiments/1523-native-split-use-scarcity-binding-relief-live-operator-passing-prefix-drift-constructive-scope/) | Unknown drift matters exactly to the exposed prefixes of real composition. | 1523 |
 | 1524 · native-split-use-scarcity-binding-relief-live-operator-passing-move-law-bearing-module-with-real-old-duty | [Frozen assay and full archive](experiments/1524-native-split-use-scarcity-binding-relief-live-operator-passing-move-law-bearing-module-with-real-old-duty/) | Moving the real tool preserves no free old capacity and does not win on speed. | 1524 |
+| 1525 · native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator | [Frozen assay and full archive](experiments/1525-native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator/) | One true pilot can carry a cyclic effect but not arbitrary action or receiver frame. | 1525 |
 
 ## Consolidation rule
 
