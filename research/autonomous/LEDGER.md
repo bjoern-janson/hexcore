@@ -1515,6 +1515,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1509 · native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate | [Frozen assay and full archive](experiments/1509-native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate/) | Six observed settings exclude a one-evaluation explanation of the cascade. | 1509 |
 | 1510 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration | [Frozen assay and full archive](experiments/1510-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration/) | Two unappointed contacts compose but do not beat ordinary phase matching. | 1510 |
 | 1511 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase | [Frozen assay and full archive](experiments/1511-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase/) | An actual productive crossing can carry stage order without a separate phase bit. | 1511 |
+| 1512 · native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling | [Frozen assay and full archive](experiments/1512-native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling/) | Living coupling removes input order but not nonlinear dependence or release costs. | 1512 |
 
 ## Consolidation rule
 

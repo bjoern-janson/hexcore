@@ -1,0 +1,11 @@
+{
+  "ident": 1512,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling",
+  "verdict": "Live coupling removes forced arrival order but ordinary incremental maintenance matches and immutable output requires real isolation.",
+  "bundle_sha256": "83aac208783af1aa5164a6b141d858f9ef75acccb8971f82b1e950f9ed32b479",
+  "bytes": 42014,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
