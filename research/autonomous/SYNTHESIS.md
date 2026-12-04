@@ -376,3 +376,7 @@ Present pressure or volume can agree while actual actuator scope differs; elasti
 ## 138 · replace certification by a live physical constraint only when honestly scoped
 
 A coupled action can be safe without an internal count when a cut that would hide the duty would also prevent the act. Historical traversal does not suffice. Independent scope, hardware, timing and true admission still matter.
+
+## 139 · self-timed execution, operation formation and useful transfer need separate evidence
+
+Honest reception can move control into geometry. A physically changed action family may genuinely be nonlinear yet its choice of site/role can be weak on novel tasks. More output and more distinct topology do not establish learned transferable computation.

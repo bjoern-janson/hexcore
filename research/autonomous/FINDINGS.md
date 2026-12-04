@@ -317,3 +317,7 @@ A zero-through-flow main pore can open through actual adjacent work. Same chambe
 ## 138 · make unsafe irreversible work physically unavailable
 
 A genuine shared span can remove detached coverage checking when both live support and the act truly require it. A small exact scope still survives after initial wave, load handoff and real alternate-body transit. [Evidence and defeaters](consolidations/138.md).
+
+## 139 · actual bodies can complete operations without an external clock
+
+Real receipt and ordered material delimiters can replace explicit readout/arity within honest scope. A genuinely formed shunt can act on unseen operands and reuse under true physical re-entry. Standard fixed one-actuator time-multiplexing remains stronger in the comparative suite. [Evidence](consolidations/139.md).

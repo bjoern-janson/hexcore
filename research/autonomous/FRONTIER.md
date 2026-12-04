@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1380 are published. Start after the newest completed ledger entry; study 1381 is the first planned step after this checkpoint.
-2. The first 1380 studies are consolidated. Consolidate at 1390 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1390 are published. Start after the newest completed ledger entry; study 1391 is the first planned step after this checkpoint.
+2. The first 1390 studies are consolidated. Consolidate at 1400 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -433,3 +433,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1381, can actual body contact replace the lead guard?
 
 [Consolidation 138](consolidations/138.md) tests when real coupling can remove detached checks. [1381 frozen protocol](frontier/1381-protocol.md) reopens early actuation versus honest delayed physical admission, charging refused work and honoring already binding obligations.
+
+## Current: 1391, can a genuinely formed reference help without choosing an external future role?
+
+[Consolidation 139](consolidations/139.md) retires the failed endpoint-credit learner and records when honest self-timed route composition survives. [1391 frozen protocol](frontier/1391-protocol.md) tests relative constructive utility versus independent absolute tasks, with native physical reference formation and conventional controls.

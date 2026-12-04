@@ -1570,3 +1570,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 137](consolidations/137.md) covers studies 1361–1370. [Integration 124](integration/microscopic-chamber-funded-local-rearm-integration/) composes chamber-funded opening, true receiver relief and paid same-gate recurrence. Resume from [1371](frontier/1371-protocol.md).
 
 [Consolidation 138](consolidations/138.md) covers studies 1371–1380. [Integration 125](integration/microscopic-contact-formed-continuous-coverage-integration/) tests paid leading contact, currently coupled physical scope and genuine alternate transit. Resume from [1381](frontier/1381-protocol.md).
+
+[Consolidation 139](consolidations/139.md) covers studies 1381–1390. [Integration 126](integration/microscopic-contact-formed-variable-arity-operator-integration/) tests actual primitive formation, forwarded work and genuine end of variable-arity input. Resume from [1391](frontier/1391-protocol.md).

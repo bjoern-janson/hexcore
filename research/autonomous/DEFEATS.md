@@ -305,3 +305,7 @@ Coalescing wall and cargo usually starves transport under tested conditions. Sam
 ## 138 · coverage can fail outside the span an act truly needs
 
 Nominal capacity changes defeat a previously redundant guard. Real opposite flow is not retirement. Actual leading waves can be weak or aliased, signed live forces can cancel, and a physical pulse already beyond a cut need not remain coupled to it.
+
+## 139 · actual completion is not acquisition of a reusable operator
+
+Read-only approval cannot create a hold; a physically opened alternative can introduce new commitments. FIFO without positive ordered presence shifts cohorts. The native local endpoint update fails held-out relation transfer against standard parity constraints; repeated retuning of this premise is retired.

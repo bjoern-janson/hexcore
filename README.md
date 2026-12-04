@@ -285,3 +285,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 137](research/autonomous/consolidations/137.md) isolates a real starter interaction: a fully closed pore can open by actual work at a side interface before it carries through-flow. Recurrence needs a genuine receiving pocket and real scoped relief, not a remembered success label.
 
 [Consolidation 138](research/autonomous/consolidations/138.md) tests a way to make unsafe work physically unavailable: if the same currently load-bearing span carries both coverage and the act, a cut can stop the act rather than merely hide the obligation. This is bounded by the actual span and time.
+
+[Consolidation 139](research/autonomous/consolidations/139.md) stresses self-timed composition and genuinely held-out transfer. Physical output can release on real completion, but the tested native acquisition rule loses decisively to conventional constraint inference. The stronger synthesis remains unproven.
