@@ -1524,6 +1524,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1518 · native-split-use-scarcity-binding-relief-live-operator-passing-retained-pivot-complementary-probe | [Frozen assay and full archive](experiments/1518-native-split-use-scarcity-binding-relief-live-operator-passing-retained-pivot-complementary-probe/) | Complementary probes survive common motion only with a real continuing reference. | 1518 |
 | 1519 · native-split-use-scarcity-binding-relief-live-operator-passing-exact-drift-blockage-audit-bound | [Frozen assay and full archive](experiments/1519-native-split-use-scarcity-binding-relief-live-operator-passing-exact-drift-blockage-audit-bound/) | Exact observation work under bounded relative drift and independent blockage. | 1519 |
 | 1520 · native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration | [Frozen assay and full archive](experiments/1520-native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration/) | Reversible closure and relative probing compose without a fused guide-through-reopening. | 1520 |
+| 1521 · native-split-use-scarcity-binding-relief-live-operator-passing-productive-loop-identifies-hidden-shear | [Frozen assay and full archive](experiments/1521-native-split-use-scarcity-binding-relief-live-operator-passing-productive-loop-identifies-hidden-shear/) | A productive old loop identifies unseen relative slope but not curvature. | 1521 |
 
 ## Consolidation rule
 
