@@ -1,0 +1,11 @@
+{
+  "ident": 1143,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-future-fit-without-prediction",
+  "verdict": "A real remaining act preserves some options when static preparation cannot.",
+  "bundle_sha256": "fe4523984ed64a8c063a84dbdfd37df5841ae209a6d095012223fc57b13c1a16",
+  "bytes": 82401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

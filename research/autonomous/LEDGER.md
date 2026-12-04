@@ -1146,6 +1146,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1140 · native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration | [Frozen assay and full archive](experiments/1140-native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration/) | Genuine old-output reconfiguration explains all integrated gain; extra sensing is unnecessary. | 1140 |
 | 1141 · native-split-use-scarcity-binding-relief-live-operator-passing-unassigned-contact-shaping | [Frozen assay and full archive](experiments/1141-native-split-use-scarcity-binding-relief-live-operator-passing-unassigned-contact-shaping/) | Actual contact shapes a neutral slider but consumes real movement. | 1141 |
 | 1142 · native-split-use-scarcity-binding-relief-live-operator-passing-friction-frontier | [Frozen assay and full archive](experiments/1142-native-split-use-scarcity-binding-relief-live-operator-passing-friction-frontier/) | Fixed local friction beats yielding under equal actual displacement budgets. | 1142 |
+| 1143 · native-split-use-scarcity-binding-relief-live-operator-passing-future-fit-without-prediction | [Frozen assay and full archive](experiments/1143-native-split-use-scarcity-binding-relief-live-operator-passing-future-fit-without-prediction/) | A real remaining act preserves some options when static preparation cannot. | 1143 |
 
 ## Consolidation rule
 
