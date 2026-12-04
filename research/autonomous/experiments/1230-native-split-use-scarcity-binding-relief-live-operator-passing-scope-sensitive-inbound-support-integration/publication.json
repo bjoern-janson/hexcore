@@ -1,0 +1,11 @@
+{
+  "ident": 1230,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scope-sensitive-inbound-support-integration",
+  "verdict": "One conserved support unit can extend for one load, then ride with another.",
+  "bundle_sha256": "03d97b5855116ca83e951e0cb726c491d7da1373a1d1815878d822cb9f672636",
+  "bytes": 10395,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
