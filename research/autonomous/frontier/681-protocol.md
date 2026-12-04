@@ -1,0 +1,5 @@
+# 681 prospective: Which physical strokes actually need the same moment?
+
+680 synchronized every accepted stroke. Test whether actual tight-edge dependencies tell us the exact minimal real co-motion groups for those same desired strokes, not globally synchronous execution. Compare one universal jointly actuated event, a serial plan over genuine dependency components, independent local actuation, and exact grouped-order motion. For unit strokes derive whether every true directed cycle must be genuinely coupled; in the undirected nonnegative slack fixture cycles may be precisely real zero-slack components. Charge group width, number of actual events, component formation and line propagation.
+
+Freeze topology, time budgets, independent offered strokes and edge-slack read scope. An authentically coupled component cannot safely move if an actual necessary arm is missing. Test fault/changed membership and an honest upper bound with real timing rather than assuming any strongly connected abstract label installs a joint actuator. Preserve known tasks where serializable groups still fail before a strict common deadline.

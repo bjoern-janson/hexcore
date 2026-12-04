@@ -808,3 +808,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 066](consolidations/066.md) covers studies 651–660. [Integration 053](integration/contingent-resource-conversion/) composes truthful physical observation with genuine branch-scoped conversion under joint budgets. Resume from the [661 prospective protocol](frontier/661-protocol.md).
 
 [Consolidation 067](consolidations/067.md) covers studies 661–670. [Integration 054](integration/reciprocal-coverage-handoff/) composes authentic conserved placement, an exact coverage guard, and true paired replacement. Resume from the [671 prospective protocol](frontier/671-protocol.md).
+
+[Consolidation 068](consolidations/068.md) covers studies 671–680. [Integration 055](integration/continuous-slack-wave/) composes authentic binary refusal, conserved scope and actual continuous co-motion. Resume from the [681 prospective protocol](frontier/681-protocol.md).

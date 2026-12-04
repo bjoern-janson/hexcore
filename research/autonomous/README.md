@@ -155,3 +155,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 066](consolidations/066.md): preserving a useful output is not always enough to know which real action remains affordable. Count actual contingent branches and simultaneous budgets; true later charge conversion can improve them only where the physical converter is reachable.
 
 [Consolidation 067](consolidations/067.md): actual encountered material and a local trailing guard can grow fixed-scope service options without prediction. Branching backup evidence, simultaneous true departures and continuous physical timing remain open limits.
+
+[Consolidation 068](consolidations/068.md): real local slack can replace absolute position readout, but endpoint-safe corrections may lose service midway. Actual whole-trajectory overlap and time to assemble authentic evidence stay charged.
