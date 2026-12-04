@@ -289,3 +289,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: actual policy arity and physical prep under real motion
 
 [102](consolidations/102.md) separates pairwise from joint paid policy feasibility. [Integration 089](integration/contingent-prework-retention/) preserves the physical/history composition and its scope defeat. [Frozen study 1021](frontier/1021-protocol.md) tests whether the actual coalescing contact writes its own useful receipt.
+
+## Latest consolidation: restricting motion versus storing evidence
+
+[103](consolidations/103.md) verifies unbounded affordable-policy obstruction across physical geometries. [Integration 090](integration/real-return-motion-aperture/) tests true scope renewal and keeps the failed immediate activation and wrapping cases. [Frozen study 1031](frontier/1031-protocol.md) tests actual moving instead of dispersed closures.

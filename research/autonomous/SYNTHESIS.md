@@ -264,3 +264,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [101: constructive value of old evidence](consolidations/101.md) adds matched physical costs to distributed sensing, and distinguishes actual commonization from erasing a future distinction. A held real relation can substitute for certain pins; a meaningful occupied site does not provide free memory.
 
 - [102: Paid contingent policies, physical merging and genuine history](consolidations/102.md) establishes nonpairwise obstruction in a real small mutable medium, and distinguishes destroying uncertainty in the medium from retaining distinctions in a code. The two can compose under constrained change, at visible selection, motion and storage costs.
+
+- [103: Actual motion restriction and unbounded policy conflicts](consolidations/103.md) transfers the feasibility distinction from the mutable stock chain to real parcel custody and proves an unbounded star family. Local encoding, phase order, authentic observation, and actual environmental rearrangement are separate resources.

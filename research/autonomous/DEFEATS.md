@@ -209,3 +209,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Truthful readings compose automatically; any existing physical slot is free storage:** live stock changes invalidate separate readings. A real commonizing action can erase needed history, and putting it into an already-needed site may erase a different future option. [101](consolidations/101.md).
 
 - **Pairwise affordable plans imply global affordable plans; physically merged stock needs no memory:** exact five-world minimal failures overcome every proper subset; new genuine motion restores a role for history and defeats the still-medium guarantee. [102](consolidations/102.md).
+
+- **More local coding substitutes for access, or active collar selection for useful physical separation:** exhaustive endpoint laws hit the same finite cap; fixed placement with the same observation matches active selection. Permanent and wrapping scopes defeat honest new service. [103](consolidations/103.md).

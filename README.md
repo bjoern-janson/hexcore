@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: there is no universal small-subset repair test](research/autonomous/consolidations/103.md). A physical delivery star gives a constructive unbounded family; genuine contacts and motion limits change the cost without predicting demand.
+
 - [Bounded result: every small set can admit a repair plan while the whole set cannot](research/autonomous/consolidations/102.md). Exact five-world policy conflict, and a test of physical preparation against real late motion.
 
 - [Bounded result: old evidence can become useful when real repair becomes possible](research/autonomous/consolidations/101.md). One genuine recorded bit can match the full old state after the physical repair library opens; borrowing another meaningful site does not generally replace that record.

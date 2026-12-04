@@ -221,3 +221,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Old evidence is valuable only with affordable physical restoration** (1001–1010): one genuine receipt can be useless under one actual action and match the full archive once three verified moves exist. Value is conditional on the real constructive scope, not an intrinsic measure of data richness. [101](consolidations/101.md).
 
 - **Actual policy conflict can require five worlds**, not a failed pair (1016–1018). Real prework can physically remove the relevant distinctions in quiet stock (1019), and can still combine with authentic history under movement without removing its general need (1020). [102](consolidations/102.md).
+
+- **Policy obstruction has unbounded arity as physical scale and deadline grow** (1027–1028). Physical negative contact, actual motion exclusion and true return give bounded alternatives to prediction, but space, timing and recurrence remain real costs (1029–1030). [103](consolidations/103.md).
