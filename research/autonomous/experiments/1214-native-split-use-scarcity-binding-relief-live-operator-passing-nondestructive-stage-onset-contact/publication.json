@@ -1,0 +1,11 @@
+{
+  "ident": 1214,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-nondestructive-stage-onset-contact",
+  "verdict": "A real non-destructive contact can replace the information from collapse.",
+  "bundle_sha256": "41bf653e1f0d36df0ca4c985fe6e9a377e2c33b7347ad6ffdd339dd2e5cfa01d",
+  "bytes": 7247,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
