@@ -1,0 +1,11 @@
+{
+  "ident": 1395,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-single-copy-load-contrast",
+  "verdict": "Test a true finite recipient load instead of a separate contrast phase.",
+  "bundle_sha256": "392c0180e91fd173832966906b2ee5a8344b49050547bdf76a5983a0fa82df60",
+  "bytes": 194646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

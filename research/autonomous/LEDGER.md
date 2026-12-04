@@ -1398,6 +1398,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1392 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-shared-frame-and-heldout-role | [Frozen assay and full archive](experiments/1392-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-shared-frame-and-heldout-role/) | Test whether two self-formed frames can register through actual held-out contact. | 1392 |
 | 1393 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-uniform-lattice-collision-operator-falsification | [Frozen assay and full archive](experiments/1393-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-uniform-lattice-collision-operator-falsification/) | Test learned obstruction placement in a uniform nonlinear collision medium. | 1393 |
 | 1394 · native-split-use-scarcity-binding-relief-live-operator-passing-regular-action-transfer-frontier | [Frozen assay and full archive](experiments/1394-native-split-use-scarcity-binding-relief-live-operator-passing-regular-action-transfer-frontier/) | Bound held-out regular action transfer over an uncalibrated interface. | 1394 |
+| 1395 · native-split-use-scarcity-binding-relief-live-operator-passing-single-copy-load-contrast | [Frozen assay and full archive](experiments/1395-native-split-use-scarcity-binding-relief-live-operator-passing-single-copy-load-contrast/) | Test a true finite recipient load instead of a separate contrast phase. | 1395 |
 
 ## Consolidation rule
 
