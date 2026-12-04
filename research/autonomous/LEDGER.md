@@ -1212,6 +1212,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1206 · native-split-use-scarcity-binding-relief-live-operator-passing-claim-information-versus-constraint | [Frozen assay and full archive](experiments/1206-native-split-use-scarcity-binding-relief-live-operator-passing-claim-information-versus-constraint/) | The useful information in a restrictive claim can be separated from the restriction. | 1206 |
 | 1207 · native-split-use-scarcity-binding-relief-live-operator-passing-slack-stage-with-earned-claim-contact | [Frozen assay and full archive](experiments/1207-native-split-use-scarcity-binding-relief-live-operator-passing-slack-stage-with-earned-claim-contact/) | An earned claim report rides a real stage, but the stage does most of the work. | 1207 |
 | 1208 · native-split-use-scarcity-binding-relief-live-operator-passing-role-neutral-slack-versus-directional-prework | [Frozen assay and full archive](experiments/1208-native-split-use-scarcity-binding-relief-live-operator-passing-role-neutral-slack-versus-directional-prework/) | A shared physical prefix prepares for an unknown role, not an arbitrary route. | 1208 |
+| 1209 · native-split-use-scarcity-binding-relief-live-operator-passing-emergent-attachment-to-actual-prework | [Frozen assay and full archive](experiments/1209-native-split-use-scarcity-binding-relief-live-operator-passing-emergent-attachment-to-actual-prework/) | A novel route can find real prework, but attraction can create a bottleneck. | 1209 |
 
 ## Consolidation rule
 
