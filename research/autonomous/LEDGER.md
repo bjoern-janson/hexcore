@@ -1438,3 +1438,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 101](consolidations/101.md) covers studies 1001–1010. [Integration 088](integration/embedded-material-receipt/) tests actual material memory across genuine restoration. Resume from [1011](frontier/1011-protocol.md).
 
 [Consolidation 127](consolidations/127.md) covers studies 1261–1270. [Integration 114](integration/microscopic-neutral-clutch-rearm-and-recurrent-motion/) composes genuine service and real neutral clutch renewal. Resume from [1271](frontier/1271-protocol.md).
+
+[Consolidation 128](consolidations/128.md) covers studies 1271–1280. [Integration 115](integration/microscopic-recurrent-berth-pressure-integration/) composes true borrowing and home-free duplicate unloading. Resume from [1281](frontier/1281-protocol.md).

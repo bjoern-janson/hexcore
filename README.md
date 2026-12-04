@@ -249,3 +249,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Renewing an option without forecasting
 
 [Hexcore study 1270](research/autonomous/experiments/1270-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-rearm-and-recurrent-motion/) shows when completing one real service mechanically restores a clutch option for an unannounced next task, and where that stops working.
+
+## Do not reset what must stay physically true
+
+[Consolidation 128](research/autonomous/consolidations/128.md) shows when physical custody can outlive a safely erased commitment, and when real admission and delivery can move a spare berth without an assigned home or separate motion tick.

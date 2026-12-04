@@ -277,3 +277,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Scoped renewal after genuine service
 
 [Consolidation 127](consolidations/127.md) and [integration 114](integration/microscopic-neutral-clutch-rearm-and-recurrent-motion/) test mechanically renewing a real actuator option during existing service, including genuinely non-overlapping future alternatives.
+
+## Real load, honest erasure and a free berth with no assigned home
+
+[Consolidation 128](consolidations/128.md) contrasts safe optionality with actual support loss. [Integration 115](integration/microscopic-recurrent-berth-pressure-integration/) exhibits borrowing and duplication-triggered empty-berth redirection in the same recurring work trace.

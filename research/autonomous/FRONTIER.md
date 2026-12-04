@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1270 are published. Start after the newest completed ledger entry; study 1271 is the first planned step after this checkpoint.
-2. The first 1270 studies are consolidated. Consolidate at 1280 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1280 are published. Start after the newest completed ledger entry; study 1281 is the first planned step after this checkpoint.
+2. The first 1280 studies are consolidated. Consolidate at 1290 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -389,3 +389,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1271: can real service transmit a reset without a designated dock?
 
 [Prospective study](frontier/1271-protocol.md). Test received force versus an independent receipt, late or uncovered paths, and incorrect unlock under unrelated pulses.
+
+## Study 1281: does complementary vacancy yield pathwise equivalence?
+
+[Prospective study](frontier/1281-protocol.md). Attempt all-horizon simulation without separate pivot control, and test which missing true contact defeats it.

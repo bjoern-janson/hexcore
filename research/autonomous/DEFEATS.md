@@ -261,3 +261,7 @@ Paid echo, small state-free tables and one-bit distributed traces fail the stron
 ## 127 · automatic reset is not unlimited optional control
 
 A real correctly docked service press beats the identical blocked mount, but missing incidence, late service and the lack of within-role free changes leave exact failures. A separately paid reset gives no additional capability after the later role is disclosed in this model.
+
+## 128 · reset may disturb custody; home geometry may constrain choice
+
+Arbitrary retuning and clearing under live support fail. An actual home label can block release of the vacated native seat while its borrowed neighbor still holds work. A third unsupported rail is not fixed by relabeling; local contention still loses some feasible schedules.

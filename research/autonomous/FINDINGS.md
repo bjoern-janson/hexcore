@@ -273,3 +273,7 @@ Constructive locality lower bound separates present material information from ac
 ## 127 · one prior real service act can renew a genuine option
 
 A physical press can rearm a neutral clutch in its existing service tick while preserving material and pose. In an eight-site three-plus-three slice, strict gain survives both blocked-coupling control and novel roles without overlap.
+
+## 128 · true erasure, supported borrowing and home-free release
+
+Path-preserving erasure needs no reset observation if the same movement can select neutral engagement without affecting material. Real contact can then couple admission and actual release to the useful motion of a free seat. Two-rail local duplication can remove the return home label.

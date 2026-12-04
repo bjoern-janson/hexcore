@@ -332,3 +332,7 @@ Necessary local evidence is defined relative to what the actuator can genuinely 
 ## 127 · scope renewal is not a forecast
 
 A current real act can leave a correction option ready for an unknown future by renewing an actuator mode. This removes a separate control event, not the physical state, compatible coupling, timing or need to select a feasible later policy.
+
+## 128 · custody, neutral control and contact share one physical timeline
+
+Separate what must remain physically true from what may be safely unset. Assigning a home is not required where the remaining support determines a unique physically reachable alternate port. Sensing and action selection cannot be credited as eliminated where request, conditions or geometry still supply them.
