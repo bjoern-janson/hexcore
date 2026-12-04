@@ -1407,6 +1407,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1401 · native-split-use-scarcity-binding-relief-live-operator-passing-transition-acquisition-preflight | [Frozen assay and full archive](experiments/1401-native-split-use-scarcity-binding-relief-live-operator-passing-transition-acquisition-preflight/) | Preflight attainable transfer in reversible and reset state-transition families. | 1401 |
 | 1402 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-causal-contrast | [Frozen assay and full archive](experiments/1402-native-split-use-scarcity-binding-relief-live-operator-passing-passive-causal-contrast/) | Test a passive ambient causal instrument against matched signed accumulation. | 1402 |
 | 1403 · native-split-use-scarcity-binding-relief-live-operator-passing-identified-but-unconstructible-bundles | [Frozen assay and full archive](experiments/1403-native-split-use-scarcity-binding-relief-live-operator-passing-identified-but-unconstructible-bundles/) | Separate known causal effects from integer and bounded actuation. | 1403 |
+| 1404 · native-split-use-scarcity-binding-relief-live-operator-passing-refusal-formed-selective-stroke | [Frozen assay and full archive](experiments/1404-native-split-use-scarcity-binding-relief-live-operator-passing-refusal-formed-selective-stroke/) | Test a physically rejected body forming a new selective stroke. | 1404 |
 
 ## Consolidation rule
 

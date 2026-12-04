@@ -1,0 +1,11 @@
+{
+  "ident": 1404,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-refusal-formed-selective-stroke",
+  "verdict": "Test a physically rejected body forming a new selective stroke.",
+  "bundle_sha256": "fa8ca9063d8713d57dd33dbc32f59260aece1d205d1cafa776531fe7722d7845",
+  "bytes": 61488,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
