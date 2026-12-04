@@ -1,0 +1,11 @@
+{
+  "ident": 1262,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shortest-distance-versus-shortest-time",
+  "verdict": "A minimum-distance move need not be the minimum-time move.",
+  "bundle_sha256": "bc828c4a504ef97509cf17d0823c57c738cfda4cb8f1b1022ed0ce8c359c7e06",
+  "bytes": 27186,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
