@@ -1,0 +1,11 @@
+{
+  "ident": 578,
+  "slug": "physical-paid-deadline-order",
+  "verdict": "Truthful deadline selection buys no improvement when arriving worker must physically reorder; actual early prepositioning or independent access can.",
+  "bundle_sha256": "2d925632628e47cbf1039e37f54f408f5b0f40c1bcd54acd247c0c2f0ca22969",
+  "bytes": 18168,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

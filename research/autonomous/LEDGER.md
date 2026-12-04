@@ -581,6 +581,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 575 · neutral-local-actuation-deposit | [Frozen assay and full archive](experiments/575-neutral-local-actuation-deposit/) | A real held actuator deposit preserves later contact independently of carrier travel; dormant reserve consumes time and single stock cannot occupy both sites. | 575 |
 | 576 · physical-neutral-precommit | [Frozen assay and full archive](experiments/576-physical-neutral-precommit/) | Genuine separable early preparation preserves one contingent later use only when true return and final deadline fit; it does not satisfy hard early completion. | 576 |
 | 577 · physical-next-scope-escrow | [Frozen assay and full archive](experiments/577-physical-next-scope-escrow/) | A true future-scope pocket allows later authorized work without reopening current scope, but capacity or real expiry still denies cases. | 577 |
+| 578 · physical-paid-deadline-order | [Frozen assay and full archive](experiments/578-physical-paid-deadline-order/) | Truthful deadline selection buys no improvement when arriving worker must physically reorder; actual early prepositioning or independent access can. | 578 |
 
 ## Consolidation rule
 
