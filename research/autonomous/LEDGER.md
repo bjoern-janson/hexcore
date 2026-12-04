@@ -1423,6 +1423,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1417 · native-split-use-scarcity-binding-relief-live-operator-passing-single-vane-skew-acquisition | [Frozen assay and full archive](experiments/1417-native-split-use-scarcity-binding-relief-live-operator-passing-single-vane-skew-acquisition/) | Test a single physical vane replacing simultaneous statistical sensor mounts. | 1417 |
 | 1418 · native-split-use-scarcity-binding-relief-live-operator-passing-clockless-sequential-evidence | [Frozen assay and full archive](experiments/1418-native-split-use-scarcity-binding-relief-live-operator-passing-clockless-sequential-evidence/) | Test truthful clockless statistical stopping under actual evidence loss and drift. | 1418 |
 | 1419 · native-split-use-scarcity-binding-relief-live-operator-passing-embodied-age-of-real-receipts | [Frozen assay and full archive](experiments/1419-native-split-use-scarcity-binding-relief-live-operator-passing-embodied-age-of-real-receipts/) | Test a true receipt dating from the remaining physical actuation stock. | 1419 |
+| 1420 · native-split-use-scarcity-binding-relief-live-operator-passing-clockless-evidence-action-integration | [Frozen assay and full archive](experiments/1420-native-split-use-scarcity-binding-relief-live-operator-passing-clockless-evidence-action-integration/) | Integrate genuine receipt timing with actual charged selective action. | 1420 |
 
 ## Consolidation rule
 
