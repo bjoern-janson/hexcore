@@ -1069,6 +1069,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1063 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tail-admit-contact | [Frozen assay and full archive](experiments/1063-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-tail-admit-contact/) | A single locally embodied tail contact selects a real conditional admission in a narrow shared reach. | 1063 |
 | 1064 · native-split-use-scarcity-binding-relief-live-operator-passing-travelling-payload-scope | [Frozen assay and full archive](experiments/1064-native-split-use-scarcity-binding-relief-live-operator-passing-travelling-payload-scope/) | Real travelling stock can defeat advantageous tail control even with a true source label. | 1064 |
 | 1065 · native-split-use-scarcity-binding-relief-live-operator-passing-exchange-carried-payload | [Frozen assay and full archive](experiments/1065-native-split-use-scarcity-binding-relief-live-operator-passing-exchange-carried-payload/) | Actual adjacent single-lane exchange replaces some separate travel capacity, at explicit two-piece work and scope costs. | 1065 |
+| 1066 · native-split-use-scarcity-binding-relief-live-operator-passing-moving-hold-stales-true-source | [Frozen assay and full archive](experiments/1066-native-split-use-scarcity-binding-relief-live-operator-passing-moving-hold-stales-true-source/) | Authentic earlier source identity becomes insufficient under genuine later motion, and a new read is not automatically affordable. | 1066 |
 
 ## Consolidation rule
 
