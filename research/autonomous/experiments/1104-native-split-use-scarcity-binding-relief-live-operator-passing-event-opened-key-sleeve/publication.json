@@ -1,0 +1,11 @@
+{
+  "ident": 1104,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-event-opened-key-sleeve",
+  "verdict": "Authentic claim contact can open its own protective custody.",
+  "bundle_sha256": "2d9c9f13bd2849f0a4b458e3171728d7e125efb531adf1e61d849648c65a4895",
+  "bytes": 53501,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
