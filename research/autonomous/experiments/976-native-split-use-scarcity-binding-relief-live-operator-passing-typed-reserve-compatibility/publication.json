@@ -1,0 +1,11 @@
+{
+  "ident": 976,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-typed-reserve-compatibility",
+  "verdict": "Correct early role information does not replace a real formation tick or a genuinely compatible reserve.",
+  "bundle_sha256": "83177294164b3a9fad89e9da096d6b432d1cf1fbfc25d33800332395aa1317ef",
+  "bytes": 11146,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
