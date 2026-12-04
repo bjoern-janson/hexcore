@@ -1266,6 +1266,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1260 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-alternate-entry-versus-delayed-evidence | [Frozen assay and full archive](experiments/1260-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-alternate-entry-versus-delayed-evidence/) | A paid alternate entrance can make far sensing unnecessary within its scope. | 1260 |
 | 1261 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-approximate-correction-latency | [Frozen assay and full archive](experiments/1261-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-approximate-correction-latency/) | An exact locality limit does not by itself imply poor approximate service. | 1261 |
 | 1262 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shortest-distance-versus-shortest-time | [Frozen assay and full archive](experiments/1262-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shortest-distance-versus-shortest-time/) | A minimum-distance move need not be the minimum-time move. | 1262 |
+| 1263 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-mobile-edge-actuator | [Frozen assay and full archive](experiments/1263-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-mobile-edge-actuator/) | A real push can carry the actuator but can also overshoot. | 1263 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1263,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-mobile-edge-actuator",
+  "verdict": "A real push can carry the actuator but can also overshoot.",
+  "bundle_sha256": "3e29fe7941f76d95833344f8d8d467573e5ccaed892a128178cbbfffc40ba3cb",
+  "bytes": 17239,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
