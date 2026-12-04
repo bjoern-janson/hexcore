@@ -263,3 +263,5 @@ Complete stationary request capacity identifies access multiplicities. Actual co
 A real pulse can substitute for scheduled sensing and actuation under compatible scope. Retained old access restores a conditional two-service composition but the fixed route default still loses. [Consolidation 122](consolidations/122.md).
 
 Actual temporary support and true shared-transport coupling compose with one conserved unit; the known-schedule inventory is a standard physical path cover, not an online guarantee. [Consolidation 123](consolidations/123.md).
+
+Physical real adjacency can eliminate durable latch state in a synchronous line. One extra real tick in one berth eliminates urgency selection for two jobs on a serial common actuator, but not repeated demand. [Consolidation 124](consolidations/124.md).

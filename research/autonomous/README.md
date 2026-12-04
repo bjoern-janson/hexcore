@@ -267,3 +267,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 122](consolidations/122.md) isolates the selector component that genuine pulse-to-motion coupling can eliminate and prices the surviving old-access topology.
 
 [Consolidation 123](consolidations/123.md) connects actual timed circulation, trusted forward lead, stationary load under conserved cable, and the mixed support/ride integration.
+
+[Consolidation 124](consolidations/124.md) tests live repeated contact in a microscopic lattice and identifies when actual holding time, not an urgency report, makes service feasible.

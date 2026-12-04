@@ -322,3 +322,5 @@ Static rearrangement that promises every old option is constrained by coverage i
 Native event-to-action coupling removes a distinct sensing/dispatch step only if a genuine physical act and timely observation are jointly supplied; state retention cannot repair missed opportunities or counterfeit contact. [Consolidation 122](consolidations/122.md).
 
 Conserved physical co-use can remove a distinct command or trip while retaining stock and time constraints. Late or speculative evidence cannot substitute for physically committed early lead. [Consolidation 123](consolidations/123.md).
+
+Retaining a physical option can replace an inferred urgency if the placement genuinely keeps a future act affordable. In recurrent systems the acts themselves can change future feasible deadlines. [Consolidation 124](consolidations/124.md).

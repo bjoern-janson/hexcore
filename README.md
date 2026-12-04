@@ -239,3 +239,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Event-to-action without polling](research/autonomous/consolidations/122.md) distinguishes a genuinely dispensable sensing/dispatch step from supplied physical eligibility, old reach, and the still-essential broader contingent route policy.
 
 [Physical co-use and circulating support](research/autonomous/consolidations/123.md) separates genuinely shared motion and temporary physical material from nominal stock, early forecasts and unpriced simultaneous work.
+
+[Microscopic holding and endogenous deadlines](research/autonomous/consolidations/124.md): a physically retained load can replace an urgency inference in a two-job setting. Under recurrent work, serving an existing job can change the waiting place and hence the deadline of a later arrival.

@@ -251,3 +251,5 @@ Erosion cannot safely make unrestricted static crossing scopes nested; a restric
 Timed branch refusal and storage of a late pulse do not replace missing motion; authentic truth can prematurely force an act under recurrence; remembering old reach does not preserve connectivity. [Consolidation 122](consolidations/122.md).
 
 Motion-only tether validation, automatic precursor reinforcement, peak-only stocking, unstable lead labels, and mandatory severity gating all lose their scoped controls. [Consolidation 123](consolidations/123.md).
+
+Sample-and-hold does not substitute for microscopic timely co-contact. Truthful fuse order fails under real approach variation, and fixed EDF does not account for freeing an actual scarce berth. [Consolidation 124](consolidations/124.md).
