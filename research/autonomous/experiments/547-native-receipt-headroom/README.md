@@ -1,0 +1,2 @@
+# 547. An already present particle can give the receipt a later arrival cannot
+Crossing-only seating stalls in five of thirty-five three-particle worlds; there is no free arrival through a full berth. Actual bearing contact works for all thirty-five, counting an already present particle as well as a later entrant without fabricating motion. Empty or trapped stock still defeats liveness; bad mass defeats native rearm.

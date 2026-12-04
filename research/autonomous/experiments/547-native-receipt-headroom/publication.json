@@ -1,0 +1,11 @@
+{
+  "ident": 547,
+  "slug": "native-receipt-headroom",
+  "verdict": "Actual resident bearing restores truthful seating and rearm from all three-stock starts; crossing-only stalls on a full berth, and empty/changed stock has separate deficits.",
+  "bundle_sha256": "f456ce92ec176c85f2d748d41aa23f4fd03b1804333aea0e92f6740f8c659c12",
+  "bytes": 22164,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
