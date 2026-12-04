@@ -1,0 +1,11 @@
+{
+  "ident": 952,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut",
+  "verdict": "A cut need only last through the actual acquisition frontier, not remain permanently closed.",
+  "bundle_sha256": "ae028edfe02135bbf17364cff38a4ae41243b91361ff5da2cc11897ba8acd14f",
+  "bytes": 7912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

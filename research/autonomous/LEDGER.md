@@ -955,6 +955,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 949 · native-split-use-scarcity-binding-relief-live-operator-passing-mobile-sterility-audit | [Frozen assay and full archive](experiments/949-native-split-use-scarcity-binding-relief-live-operator-passing-mobile-sterility-audit/) | A full truthful serial scan can miss one genuinely moving defect forever. | 949 |
 | 950 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-capture-integration | [Frozen assay and full archive](experiments/950-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-capture-integration/) | Real local capture composes with a real collar, while fresh omniscience cannot replace missing contact reach. | 950 |
 | 951 · native-split-use-scarcity-binding-relief-live-operator-passing-carrier-exclusion-cut | [Frozen assay and full archive](experiments/951-native-split-use-scarcity-binding-relief-live-operator-passing-carrier-exclusion-cut/) | A real moving body and a fixed cut can replace a supplied two-endpoint capture aperture. | 951 |
+| 952 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut | [Frozen assay and full archive](experiments/952-native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut/) | A cut need only last through the actual acquisition frontier, not remain permanently closed. | 952 |
 
 ## Consolidation rule
 
