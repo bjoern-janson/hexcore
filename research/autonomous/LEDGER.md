@@ -672,6 +672,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 666 · multiradius-option-envelope | [Frozen assay and full archive](experiments/666-multiradius-option-envelope/) | Minimum true radius protects larger budgets only on the same real graph; independently changed cuts reintroduce reach losses. | 666 |
 | 667 · boundary-shell-guard-width | [Frozen assay and full archive](experiments/667-boundary-shell-guard-width/) | Exact trailing shell isolates necessary evidence; a genuinely branching substrate can require arbitrarily many independent backup observations. | 667 |
 | 668 · minimum-physical-guard-lock | [Frozen assay and full archive](experiments/668-minimum-physical-guard-lock/) | True initial backup evidence needs actual persistence, while genuine jointly bounded motion can substitute for holding stock. | 668 |
+| 669 · concurrent-local-coverage-race | [Frozen assay and full archive](experiments/669-concurrent-local-coverage-race/) | True local guards can all certify separately but fail jointly when actual witnesses move simultaneously. | 669 |
 
 ## Consolidation rule
 

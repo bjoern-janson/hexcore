@@ -1,0 +1,11 @@
+{
+  "ident": 669,
+  "slug": "concurrent-local-coverage-race",
+  "verdict": "Genuinely safe individual local relocations can jointly lose cover when their proofs move at the same time.",
+  "bundle_sha256": "a096a1e477fb55a8d75b47e7247b7dde2a5624052c654340d31258cd47ad4110",
+  "bytes": 9453,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
