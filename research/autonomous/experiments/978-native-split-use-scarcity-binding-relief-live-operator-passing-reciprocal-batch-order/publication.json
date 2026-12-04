@@ -1,0 +1,11 @@
+{
+  "ident": 978,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-batch-order",
+  "verdict": "Actual reorder of reciprocal service reduces required stock only if real arrival and deadlines permit.",
+  "bundle_sha256": "3b4ee2197378a0bffea2c9a5c2f1a75963a77dc89bded737c9225238fe350150",
+  "bytes": 14135,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
