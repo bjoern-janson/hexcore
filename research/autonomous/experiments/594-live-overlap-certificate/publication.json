@@ -1,0 +1,11 @@
+{
+  "ident": 594,
+  "slug": "live-overlap-certificate",
+  "verdict": "A real cross-port hold reveals hidden overlap; reducing occupied units exactly increases the probe requirement in the ambiguous one-test family.",
+  "bundle_sha256": "3aa4bf60d48498d87faee05e0c39598dd3e14439e133d5f5fa61b51e98179797",
+  "bytes": 9321,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 594. How much actual hold is needed to discover a hidden overlap?
+
+593 shows truthful per-port capacity can double-count one shared reserve. Present a family with identical isolated capacities but varying hidden overlap. Test whether an actual reversible hold at A and a capacity probe at B while that hold physically persists can decide if joint demand is admissible. Compare free isolated observation, dry release-before-probe, exact visible total reachable stock (paid benchmark), full-demand holding, and smaller holds with larger authentic B probes. Enumerate all single two-port certificates and identify lower bounds when the possible overlap straddles the true acceptance boundary. Distinguish held material and physical probe engagements.

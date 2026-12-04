@@ -597,6 +597,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 591 · hierarchical-load-shares | [Frozen assay and full archive](experiments/591-hierarchical-load-shares/) | Divisible local sharing composes through an actually additive shared inlet with the true matched cap; same mass under a restricted inlet does not. | 591 |
 | 592 · bottleneck-exposed-conductance | [Frozen assay and full archive](experiments/592-bottleneck-exposed-conductance/) | A true downstream restriction changes usable compound capacity; re-reading raw mass at finer pulses cannot recover the missing boundary. | 592 |
 | 593 · shared-stock-capacity-alias | [Frozen assay and full archive](experiments/593-shared-stock-capacity-alias/) | Authentic branch-local capacities double-count one shared physical reserve; real contested spill preserves the full exact matched two-port option set. | 593 |
+| 594 · live-overlap-certificate | [Frozen assay and full archive](experiments/594-live-overlap-certificate/) | Live cross-port holding reveals hidden overlap; fewer held units require exactly more verified contacts under the single-certificate bound. | 594 |
 
 ## Consolidation rule
 
