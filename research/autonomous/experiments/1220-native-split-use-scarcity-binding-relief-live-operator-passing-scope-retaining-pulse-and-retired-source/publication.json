@@ -1,0 +1,11 @@
+{
+  "ident": 1220,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-pulse-and-retired-source",
+  "verdict": "A pulse replaces polling across two services if old reach is physically retained.",
+  "bundle_sha256": "2eb0203bfa82d89a10dd1fc5f46dfdbf19ccaaefc6b8cb0987c6b02a0d3f19ea",
+  "bytes": 11895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
