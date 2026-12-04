@@ -615,6 +615,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 609 · authority-frontier-by-recourse | [Frozen assay and full archive](experiments/609-authority-frontier-by-recourse/) | Real mobility can keep retirement structurally ordered under out-of-order demand, trading exception records for paid topology and movement. | 609 |
 | 610 · integrated-continuous-authority-frontier | [Frozen assay and full archive](experiments/610-integrated-continuous-authority-frontier/) | One authentic matching broadcast can preserve two live outputs during real recourse while independent scope still travels with each carrier. | 610 |
 | 611 · formed-signal-bonds | [Frozen assay and full archive](experiments/611-formed-signal-bonds/) | Real contact forms safe compatible broadcast components; stale agreement fails under differential change or environmental alias. | 611 |
+| 612 · actual-common-transform | [Frozen assay and full archive](experiments/612-actual-common-transform/) | Real shared transforms preserve old equality without rechecking; serial versions with equal endpoints can have strictly higher transient support requirements. | 612 |
 
 ## Consolidation rule
 

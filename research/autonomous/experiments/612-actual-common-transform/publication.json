@@ -1,0 +1,11 @@
+{
+  "ident": 612,
+  "slug": "actual-common-transform",
+  "verdict": "A genuinely common transform keeps existing bonds without rechecking; its same serial implementation can demand simultaneous old and new support.",
+  "bundle_sha256": "bcf192670e2b8c693e042fc80fc6a439ccd447bbedda33d2e92dde0318b200ac",
+  "bytes": 25765,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
