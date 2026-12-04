@@ -1,0 +1,11 @@
+{
+  "ident": 1501,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-affine-to-physical-nonlinearity-preflight",
+  "verdict": "Physical two-input nonlinearity expands exact achievable operations, while ordinary affine moves and implicit state-aware selection remain distinct.",
+  "bundle_sha256": "17aaa6e5f76409b2dd99d16880cbd6174a6f33febfcca14fa21eb56e7a7a785c",
+  "bytes": 304871,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
