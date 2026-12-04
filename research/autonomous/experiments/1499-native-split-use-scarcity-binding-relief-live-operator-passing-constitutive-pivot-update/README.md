@@ -1,0 +1,11 @@
+# 1499 — The actual pivot can update the same carried relation without a separate drift read
+
+A profile from actual first contact holds inverse(B1) × A. If its body stays genuinely attached to the moving pivot, the same applied motion can counter-move the profile to inverse(B2) × A. A later real signed output then gives inverse(C) × A. No separately observed drift value is needed in this scope. True global-side change must be converted through the old frame; using the raw same-angle/side convention is wrong for some noncommuting motions. This removes a separate comparison, not the physical relative-degree mechanism or movement work.
+
+In **6,615** bounded schedule contexts, continuing correct coupling guarantees **1,566** current-role outputs versus **1,050** by separate actual measured drift across all five extent regimes. Restricting to the true connected left/right movement cases gives 942 versus 420 for the separately read bridge. Correct coupled ordinary motion matches the native case exactly. The raw-side shortcut loses 157 in the connected left case. Genuine detachment or replacement defeats current correction by coupling alone; a real separately retained and measured old reference can still support an actual bridge. Rigid carry without counter-motion never fixes genuine changed cases.
+
+The cost of updating the only profile is that it no longer holds the original-anchor relation. The coupled controller gives zero guaranteed original outputs in the two moved families. Both alternatives are possible with a paid separate maintained old profile in a subset (264 each connected side), or with a genuine late measured bridge that waits for the role and preserves the earlier profile when requested (210 in each tested extent). Neither is free old information recovery. In stable scope one profile already serves both and extra machinery is not essential.
+
+This is conditional geometrical transport of actual working state, not prediction that a later request will value the current rather than earlier relation. Attempt next a real inverse pivot return: a legitimately restored orientation could restore the same physical profile without a paid saved copy, provided the old role can wait and the actual bridge truly returns.
+
+Run bash run.sh to replay immutable inputs, movement and actual output work and alias counters.
