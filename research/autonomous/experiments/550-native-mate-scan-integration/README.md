@@ -1,0 +1,2 @@
+# 550. Directed physical scan turns a complementary mate into an affordable handoff
+One traveling probe can obtain the native sender's old output without holding any additional edges. Three actual contacts suffice with the right order, including genuine blocked returns. The same three cells in a different order can fail while a mate always exists. The recipient, not the sender, must now retain the output for both readers.

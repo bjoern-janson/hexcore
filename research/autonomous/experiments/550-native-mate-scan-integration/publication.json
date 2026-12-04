@@ -1,0 +1,11 @@
+{
+  "ident": 550,
+  "slug": "native-mate-scan-integration",
+  "verdict": "A fixed ordered three-contact physical mate scan performs real handoff under arbitrary ambient movement without additional held edges; the same set can fail in a different visit order.",
+  "bundle_sha256": "76ac7fcec55f54e3e23cf803e1aaf382d11f1409646b716d7ef31c5e874a83d1",
+  "bytes": 20750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

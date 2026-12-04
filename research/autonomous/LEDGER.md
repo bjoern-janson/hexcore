@@ -553,6 +553,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 547 · native-receipt-headroom | [Frozen assay and full archive](experiments/547-native-receipt-headroom/) | Actual resident bearing restores truthful seating and rearm from all three-stock starts; crossing-only stalls on a full berth, and empty/changed stock has separate deficits. | 547 |
 | 548 · native-custody-release | [Frozen assay and full archive](experiments/548-native-custody-release/) | A genuine local read permits ordinary unprotected release and rearm, whereas ready-only or next-use-ready cannot satisfy the old output obligation. | 548 |
 | 549 · native-shared-output-custody | [Frozen assay and full archive](experiments/549-native-shared-output-custody/) | Conservative handoff releases sender before both readers finish, but one-cell swaps lose material and no fixed mate suffices; actual recipient holds the old result. | 549 |
+| 550 · native-mate-scan-integration | [Frozen assay and full archive](experiments/550-native-mate-scan-integration/) | A fixed ordered three-contact physical mate scan performs real handoff under arbitrary ambient movement without additional held edges; the same set can fail in a different visit order. | 550 |
 
 ## Consolidation rule
 
