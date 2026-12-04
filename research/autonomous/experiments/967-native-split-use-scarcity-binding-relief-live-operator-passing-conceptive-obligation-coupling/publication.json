@@ -1,0 +1,11 @@
+{
+  "ident": 967,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-conceptive-obligation-coupling",
+  "verdict": "An actual output can also finish a preparation step; observing the same event cannot.",
+  "bundle_sha256": "35fe9a114f5e03a5231b7bc3f997da574715ae63c76d68e22d393f3a58d34ee1",
+  "bytes": 38734,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

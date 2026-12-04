@@ -970,6 +970,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 964 · native-split-use-scarcity-binding-relief-live-operator-passing-compatible-blank-custody | [Frozen assay and full archive](experiments/964-native-split-use-scarcity-binding-relief-live-operator-passing-compatible-blank-custody/) | An actual compatible blank removes extra ingress only without a distinct provenance obligation. | 964 |
 | 965 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-neutral-preparation | [Frozen assay and full archive](experiments/965-native-split-use-scarcity-binding-relief-live-operator-passing-paid-neutral-preparation/) | Even charged neutral formation can preserve options when the true actuator has spare early work ticks. | 965 |
 | 966 · native-split-use-scarcity-binding-relief-live-operator-passing-congested-neutral-preparation | [Frozen assay and full archive](experiments/966-native-split-use-scarcity-binding-relief-live-operator-passing-congested-neutral-preparation/) | Two real preparation ticks lose their benefit when a different genuine obligation must share the same early actuator. | 966 |
+| 967 · native-split-use-scarcity-binding-relief-live-operator-passing-conceptive-obligation-coupling | [Frozen assay and full archive](experiments/967-native-split-use-scarcity-binding-relief-live-operator-passing-conceptive-obligation-coupling/) | An actual output can also finish a preparation step; observing the same event cannot. | 967 |
 
 ## Consolidation rule
 
