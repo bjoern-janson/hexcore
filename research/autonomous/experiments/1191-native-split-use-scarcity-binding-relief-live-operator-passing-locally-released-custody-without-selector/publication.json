@@ -1,0 +1,11 @@
+{
+  "ident": 1191,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-locally-released-custody-without-selector",
+  "verdict": "A real release contact does not justify replacing early custody.",
+  "bundle_sha256": "628f9b43e41096cd4c6919fb90003ae779057950a13af05f6b20bb608e5b2a21",
+  "bytes": 7257,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
