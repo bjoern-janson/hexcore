@@ -1450,3 +1450,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 127](consolidations/127.md) covers studies 1261–1270. [Integration 114](integration/microscopic-neutral-clutch-rearm-and-recurrent-motion/) composes genuine service and real neutral clutch renewal. Resume from [1271](frontier/1271-protocol.md).
 
 [Consolidation 128](consolidations/128.md) covers studies 1271–1280. [Integration 115](integration/microscopic-recurrent-berth-pressure-integration/) composes true borrowing and home-free duplicate unloading. Resume from [1281](frontier/1281-protocol.md).
+
+[Consolidation 129](consolidations/129.md) covers studies 1281–1290. [Integration 116](integration/microscopic-earned-priority-live-burst-integration/) composes true contact calibration with live supported allocation. Resume from [1291](frontier/1291-protocol.md).

@@ -277,3 +277,7 @@ A physical press can rearm a neutral clutch in its existing service tick while p
 ## 128 · true erasure, supported borrowing and home-free release
 
 Path-preserving erasure needs no reset observation if the same movement can select neutral engagement without affecting material. Real contact can then couple admission and actual release to the useful motion of a free seat. Two-rail local duplication can remove the return home label.
+
+## 129 · exact novelty-deficit staircase and contact-earned priority
+
+A fixed priority guarantees all finite consumptive streams exactly within the certified novelty threshold. In tree fixtures a true incoming crest real contact can form that order without a per-role visit ledger or fractional dose, then actual admissions grow support without dynamic reranking.

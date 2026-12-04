@@ -253,3 +253,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Do not reset what must stay physically true
 
 [Consolidation 128](research/autonomous/consolidations/128.md) shows when physical custody can outlive a safely erased commitment, and when real admission and delivery can move a spare berth without an assigned home or separate motion tick.
+
+## Preserve options without guessing the next request
+
+[Consolidation 129](research/autonomous/consolidations/129.md) gives an exact online novelty-deficit threshold and tests when physical contact can form a sufficient priority without remembering role identities.

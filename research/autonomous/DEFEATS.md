@@ -265,3 +265,7 @@ A real correctly docked service press beats the identical blocked mount, but mis
 ## 128 · reset may disturb custody; home geometry may constrain choice
 
 Arbitrary retuning and clearing under live support fail. An actual home label can block release of the vacated native seat while its borrowed neighbor still holds work. A third unsupported rail is not fixed by relabeling; local contention still loses some feasible schedules.
+
+## 129 · exposure and feasibility are not global authority
+
+Individual and full-knowledge burst feasibility do not imply one current online policy. A closed contour can be true yet incomplete or ordinally distorted. Losing a real supported role can invalidate an otherwise correct old priority.

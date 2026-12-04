@@ -336,3 +336,7 @@ A current real act can leave a correction option ready for an unknown future by 
 ## 128 · custody, neutral control and contact share one physical timeline
 
 Separate what must remain physically true from what may be safely unset. Assigning a home is not required where the remaining support determines a unique physically reachable alternate port. Sensing and action selection cannot be credited as eliminated where request, conditions or geometry still supply them.
+
+## 129 · learned rank, not learned future
+
+Use verified real reach to preserve affordable choices without predicting which will matter. Physical support growth makes that certificate easier; support loss and inadequate observations cannot be repaired by confidence or by listing individually possible futures.
