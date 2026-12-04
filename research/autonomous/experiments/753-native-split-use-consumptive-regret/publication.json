@@ -1,0 +1,11 @@
+{
+  "ident": 753,
+  "slug": "native-split-use-consumptive-regret",
+  "verdict": "No perfect forecast is compatible with useful worst-case performance in a bounded plant.",
+  "bundle_sha256": "3b3f2e02c8a75963d5d7bfc66e991f242a5be24253dd840fbdbf9b92b2acd872",
+  "bytes": 7174,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
