@@ -1,0 +1,11 @@
+{
+  "ident": 573,
+  "slug": "physical-window-online-cut",
+  "verdict": "Some physically affordable future requests require incompatible early actions before any genuine distinguishing contact; truthful remote deadline helps and stale guesses do not.",
+  "bundle_sha256": "3005d9b0ef866cb9f32344145ed12d5e9af3e219b6c5f5fe798b564ceb82877f",
+  "bytes": 8300,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

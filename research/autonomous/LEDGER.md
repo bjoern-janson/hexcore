@@ -576,6 +576,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 570 · physical-bounded-role-renewal | [Frozen assay and full archive](experiments/570-physical-bounded-role-renewal/) | Genuine local reformation bounds additional hops under finite change far below resetting all sites; endless actual changes still permit starvation. | 570 |
 | 571 · conserved-renewal-charge | [Frozen assay and full archive](experiments/571-conserved-renewal-charge/) | Actual consumed rewire units enforce finite growth; pooled versus fixed local placement trades affordable adaptation options against worst progress bound. | 571 |
 | 572 · physical-carried-renewal-charge | [Frozen assay and full archive](experiments/572-physical-carried-renewal-charge/) | A real carried charge removes fixed placement but cannot meet unvisited request windows; truthful holding expands options, stale memory does not. | 572 |
+| 573 · physical-window-online-cut | [Frozen assay and full archive](experiments/573-physical-window-online-cut/) | Some physically affordable future requests require incompatible early actions before any genuine distinguishing contact; truthful remote deadline helps and stale guesses do not. | 573 |
 
 ## Consolidation rule
 
