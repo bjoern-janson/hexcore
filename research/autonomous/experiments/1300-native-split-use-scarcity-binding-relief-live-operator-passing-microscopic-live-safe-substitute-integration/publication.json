@@ -1,0 +1,11 @@
+{
+  "ident": 1300,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-safe-substitute-integration",
+  "verdict": "Real substitution, positive veto and minimal live dependency compose in one trajectory.",
+  "bundle_sha256": "e7b8150e92922e2ad51af4071b745d7af3473a7fd725f35097d013fce3fc39bb",
+  "bytes": 18523,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

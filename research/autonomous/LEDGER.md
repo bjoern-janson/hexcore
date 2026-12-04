@@ -1303,6 +1303,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1297 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-veto-installation-cocut | [Frozen assay and full archive](experiments/1297-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-veto-installation-cocut/) | Characterize true co-cuts of veto and installation paths. | 1297 |
 | 1298 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-cocut-installation-tether | [Frozen assay and full archive](experiments/1298-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-cocut-installation-tether/) | Distinguish already-crossed links from live actuation dependency. | 1298 |
 | 1299 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-minimal-live-cut-tether | [Frozen assay and full archive](experiments/1299-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-minimal-live-cut-tether/) | Find the minimum physically connected live cut tether. | 1299 |
+| 1300 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-safe-substitute-integration | [Frozen assay and full archive](experiments/1300-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-live-safe-substitute-integration/) | Compose real substitute stock with a minimal live veto. | 1300 |
 
 ## Consolidation rule
 
