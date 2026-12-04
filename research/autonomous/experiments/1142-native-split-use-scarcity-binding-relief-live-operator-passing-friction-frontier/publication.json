@@ -1,0 +1,11 @@
+{
+  "ident": 1142,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-friction-frontier",
+  "verdict": "Fixed local friction can defeat plasticity under matched real wear budgets.",
+  "bundle_sha256": "ac26e9bf4a20d6e74682cb750110e6de5b520e3afa549dd938775bb9c0df1368",
+  "bytes": 154252,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
