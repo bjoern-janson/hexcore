@@ -1,0 +1,11 @@
+{
+  "ident": 630,
+  "slug": "integrated-prepared-receipt-capacity",
+  "verdict": "Actual common readiness and source-unique receipt custody compose only with genuine joint route capacity; some losses require more than prep.",
+  "bundle_sha256": "0d5ec79865b19a5efba84bbde4278a5cfcae40b3596453980977d8b9034fbfe2",
+  "bytes": 7476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

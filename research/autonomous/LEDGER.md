@@ -633,6 +633,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 627 · single-vacancy-contact-sweep | [Frozen assay and full archive](experiments/627-single-vacancy-contact-sweep/) | One real mobile contact can replace wide parallel actuation, but it pays an exact search-return deadline price. | 627 |
 | 628 · prepared-readiness-front | [Frozen assay and full archive](experiments/628-prepared-readiness-front/) | Real advance readiness supports unknown placements while shifting time and work into actual protected preparation, not predicting the source. | 628 |
 | 629 · minimum-preparation-tree | [Frozen assay and full archive](experiments/629-minimum-preparation-tree/) | Exact real preparation is a shared path-prefix union for single-request families, not a forecast of the actual request. | 629 |
+| 630 · integrated-prepared-receipt-capacity | [Frozen assay and full archive](experiments/630-integrated-prepared-receipt-capacity/) | Real shared readiness and unique receipt custody compose only with genuine joint route capacity, not individually affordable routes alone. | 630 |
 
 ## Consolidation rule
 

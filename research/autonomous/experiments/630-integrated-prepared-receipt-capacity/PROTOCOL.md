@@ -1,0 +1,3 @@
+# 630. Does source-agnostic preparation compose with genuine two-source delivery?
+
+Integrate actual source-unique receipt grains, unpredicted source-option preparation, and shared local readiness. Two independent true grains must physically reach the same collector before a common deadline. Each may be individually feasible yet share a one-grain berth/edge. Compare the minimum single-request preparation union, independently enumerated cohort-optimal physical prep, direct genuine parallel isolation, and more prep that cannot help when shipment capacity itself is short. No provenance labels or duplicated stock are credited.
