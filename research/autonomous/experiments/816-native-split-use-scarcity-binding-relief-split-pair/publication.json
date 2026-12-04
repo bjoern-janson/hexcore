@@ -1,0 +1,11 @@
+{
+  "ident": 816,
+  "slug": "native-split-use-scarcity-binding-relief-split-pair",
+  "verdict": "Split pairing restores a real waiting and custody cost even with unit wear.",
+  "bundle_sha256": "27e0a80cadd86c4bd85f48c6ae6fdb392a807333ff5ca93208366537a2e40b8a",
+  "bytes": 7895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
