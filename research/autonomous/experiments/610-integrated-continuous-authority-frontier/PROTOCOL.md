@@ -1,0 +1,3 @@
+# 610. Can one actual common signal keep an authority frontier mobile?
+
+Integrate genuine authority by moving carriers, non-rival content broadcasting, and uninterrupted existing old service. Every adjacent physical move disconnects both involved live carriers for one tick. Test whether one current true bridge can cover both outputs while preserving identity, or whether independent incompatible output conditions, segregated routes or rival obligations make that same move impossible. Maintenance must not erase a role merely because it was difficult to bridge, nor claim a common payload carries common authority.

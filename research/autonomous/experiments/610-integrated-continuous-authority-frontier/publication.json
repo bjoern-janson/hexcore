@@ -1,0 +1,11 @@
+{
+  "ident": 610,
+  "slug": "integrated-continuous-authority-frontier",
+  "verdict": "True non-rival compatible broadcast bridges some out-of-order physical authority transfers without adding a separate bridge for every live role.",
+  "bundle_sha256": "74dce492db4fa8c4594a9883da0a6c439cc6f2348bcf401c2d8af393f626a420",
+  "bytes": 10319,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
