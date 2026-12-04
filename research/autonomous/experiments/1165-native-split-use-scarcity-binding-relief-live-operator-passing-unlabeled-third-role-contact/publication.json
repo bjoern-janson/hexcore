@@ -1,0 +1,11 @@
+{
+  "ident": 1165,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-third-role-contact",
+  "verdict": "Live labels and genuine reach remain distinct once the guide is unlabeled.",
+  "bundle_sha256": "98875854d20ccdba61f8379c3eeb4d5661e9ff69611cfb41be2280f03aeffa07",
+  "bytes": 9726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
