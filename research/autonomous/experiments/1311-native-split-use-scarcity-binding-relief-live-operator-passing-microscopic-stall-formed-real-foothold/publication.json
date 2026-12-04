@@ -1,0 +1,11 @@
+{
+  "ident": 1311,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-real-foothold",
+  "verdict": "Actual underpowered contact can form a lasting foothold without a supplied preferred point.",
+  "bundle_sha256": "ad367802d436cb4f2201847c17e427ef872fcf772650771e3ae6dd6c50fcba8f",
+  "bytes": 9358,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
