@@ -847,6 +847,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 841 · native-split-use-scarcity-binding-relief-return-orbit | [Frozen assay and full archive](experiments/841-native-split-use-scarcity-binding-relief-return-orbit/) | Actual refusal drives short periodic physical search; movement alone stalls. | 841 |
 | 842 · native-split-use-scarcity-binding-relief-orbit-scaling | [Frozen assay and full archive](experiments/842-native-split-use-scarcity-binding-relief-orbit-scaling/) | Fixed blind repeat pays exponential phase geometry or loses coverage. | 842 |
 | 843 · native-split-use-scarcity-binding-relief-live-orbit-modes | [Frozen assay and full archive](experiments/843-native-split-use-scarcity-binding-relief-live-orbit-modes/) | One extra mode suffices in tested lines when full stock and compiled control are available. | 843 |
+| 844 · native-split-use-scarcity-binding-relief-live-orbit-splice | [Frozen assay and full archive](experiments/844-native-split-use-scarcity-binding-relief-live-orbit-splice/) | Boundary splicing grows a two-mode traversal without recomputing it. | 844 |
 
 ## Consolidation rule
 

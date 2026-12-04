@@ -1,0 +1,11 @@
+{
+  "ident": 844,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-splice",
+  "verdict": "Boundary splicing grows a two-mode traversal without recomputing it.",
+  "bundle_sha256": "e60817f71377b77cd82444c188992c917f8e183330cae5127241f444c4b8b073",
+  "bytes": 19616,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

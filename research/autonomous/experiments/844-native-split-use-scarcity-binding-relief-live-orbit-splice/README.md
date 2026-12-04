@@ -1,0 +1,5 @@
+# 844: Boundary splicing grows a two-mode traversal without recomputing it
+
+Starting from certified smaller adjacent-line orbits, all frozen ranks through twelve sites grew using genuine edges alone, no fallback optimization. Interior ranks used an edge exchange that leaves every visit capacity unchanged; rank-one/complement used real spare docks. In exactly one connected even-degree subgraph, removing one edge traversal cannot detach a separate component. Pair two such cuts with matching real cross edges to keep the union linked and degree-preserving. At twelve sites and six units the assembled 1,024-step orbit covers 924 distinct physical stocks with at most two visits each. This certifies the inherited construction on tested lines, not autonomous encounter or universal recursive success. The genuine mirror and choice of swap-edge pairing are still compiled.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

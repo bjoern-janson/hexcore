@@ -1,0 +1,3 @@
+# 844: Can two-mode live traversal grow by genuine boundary splicing?
+
+Study 843 certified a one-bit situational mode on each small adjacent-swap graph, but gives the controller an entire occupancy-indexed decision table. Test whether known traversals compose when one real site is added. Only actual edges of the adjacent-contact graph are allowed. Try coupling two old orbits by a true spare rendezvous or by exchanging two existing swap edges, then check whether the resulting one-bit walk can grow repeatedly without a global optimization. Distinguish an offline inferred layout from spontaneous control emergence.
