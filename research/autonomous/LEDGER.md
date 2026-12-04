@@ -994,6 +994,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 988 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-nozzle-composition | [Frozen assay and full archive](experiments/988-native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-nozzle-composition/) | Two local sensing uses can share a real read, but a charged separate read defeats tight donor service. | 988 |
 | 989 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-phase-steering | [Frozen assay and full archive](experiments/989-native-split-use-scarcity-binding-relief-live-operator-passing-actual-return-phase-steering/) | More current material observation is not automatically a more useful steering reference. | 989 |
 | 990 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-spent-reference-integration | [Frozen assay and full archive](experiments/990-native-split-use-scarcity-binding-relief-live-operator-passing-physical-spent-reference-integration/) | Earlier true action reference can protect composition without treating it as a current estimate. | 990 |
+| 991 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-true-reference | [Frozen assay and full archive](experiments/991-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-true-reference/) | In the edited chain, a fixed true turn replaces the apparently useful historical fit reference. | 991 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 991,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-true-reference",
+  "verdict": "Exhaustive truth-table checks eliminate even the useful retained read in the originally positive chain.",
+  "bundle_sha256": "549ab7ff94748cb68de686e4a89fb54e5437282a59183b81758bafaa0b0de29a",
+  "bytes": 11053,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
