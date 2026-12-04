@@ -1,0 +1,11 @@
+{
+  "ident": 1315,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-depot-fed-foothold-shuttle",
+  "verdict": "Actual depot returns can help when real carried stock is otherwise too heavy; simple shuttling loses.",
+  "bundle_sha256": "bf75f3cee99e069e8110b73d86998ae4b2941932df17dba0a23e563441a6f644",
+  "bytes": 7887,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

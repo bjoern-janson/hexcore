@@ -1,0 +1,5 @@
+# Study 1315: a real return is sometimes worth fetching another support, but not a general repair
+
+One actual carrier can leave unused inventory at its true depot, physically return after forming a shoulder, and pick up another binder. Each movement, true pickup, refill and material formation uses a real action; an actual backward cut prevents the reuse. On 432 fixtures exact controlled replenishment completes 113, versus 104 for the best allowed single upfront batch and 75 for loading everything. A real depot revisit gives nine strict gains. Fixed prepositioned supports with charged setup complete 256 but are an imported geometry rather than a self-deployed control.
+
+Neither simple local shuttle establishes a strict advantage: immediate return fails all, while the actual-liveness-margin delayed variant succeeds in three, all already possible by an upfront strategy. Returns genuinely use time and supply; triggering a revisit without planning it is strongly defeated here. The exact matched witness never receives a unit except upon actual presence at the original depot.
