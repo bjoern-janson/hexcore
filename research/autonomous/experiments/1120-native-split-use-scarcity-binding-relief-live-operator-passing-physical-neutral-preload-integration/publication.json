@@ -1,0 +1,11 @@
+{
+  "ident": 1120,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-neutral-preload-integration",
+  "verdict": "A neutral workpiece recovers real stop work, not extra functional reach.",
+  "bundle_sha256": "421123b81b1f86d040c4219015f18bbba6ac49902b3fc666205402e15fe15702",
+  "bytes": 15082,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
