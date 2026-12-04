@@ -1,0 +1,11 @@
+{
+  "ident": 848,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-asynchrony",
+  "verdict": "Even tight fair asynchrony does not certify a rendezvous.",
+  "bundle_sha256": "817241497b3519e36c421e570b2eab356092c2cec51ac7c808b6db04ad12fe07",
+  "bytes": 37977,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
