@@ -1312,6 +1312,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1306 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-peak-and-real-intermediate-hold | [Frozen assay and full archive](experiments/1306-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-peak-and-real-intermediate-hold/) | Distinguish physical intermediate footholds from reported partial motion. | 1306 |
 | 1307 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-environmental-work-store | [Frozen assay and full archive](experiments/1307-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-environmental-work-store/) | Count environmental work during real simultaneous admission. | 1307 |
 | 1308 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-structural-relief-versus-work-boost | [Frozen assay and full archive](experiments/1308-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-structural-relief-versus-work-boost/) | Preserve the negative: relief can open formerly unguarded peaks. | 1308 |
+| 1309 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-preparation-robust-work-cut | [Frozen assay and full archive](experiments/1309-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-preparation-robust-work-cut/) | Scope opposing work to jointly feasible real preparations. | 1309 |
 
 ## Consolidation rule
 
