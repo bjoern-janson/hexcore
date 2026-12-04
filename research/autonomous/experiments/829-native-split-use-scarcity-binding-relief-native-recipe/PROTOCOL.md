@@ -1,0 +1,3 @@
+# 829: Can genuine fit earn the productive outcome-to-route association?
+
+Up to 828 every useful relationship between a constructive contact and the next route was supplied. Test an exploratory minimal mutable substrate: the first actual transfer physically chooses one of two result channels without labeling its good continuation. Each channel exposes two fixed real suffix paths. The only possible reinforcement is successful stock actually entering a locally compatible output socket and leaving one returned support. Does that physical return organize route choice, beyond ordinary contextual recency, without predicting a future episode or installing a relevance estimator?

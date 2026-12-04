@@ -1,0 +1,11 @@
+{
+  "ident": 829,
+  "slug": "native-split-use-scarcity-binding-relief-native-recipe",
+  "verdict": "Actual fit learns a bounded route association, equivalent to contextual recency.",
+  "bundle_sha256": "8d5410a15cd092fa7326046392fea215e7b27eee0bee6a738dddd8bd019ad7db",
+  "bytes": 302821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
