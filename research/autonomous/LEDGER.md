@@ -966,6 +966,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 960 · native-split-use-scarcity-binding-relief-live-operator-passing-transit-drain-lock-integration | [Frozen assay and full archive](experiments/960-native-split-use-scarcity-binding-relief-live-operator-passing-transit-drain-lock-integration/) | A genuine directed drain restores service but loses to simpler continuous capture scope. | 960 |
 | 961 · native-split-use-scarcity-binding-relief-live-operator-passing-asynchronous-material-rendezvous | [Frozen assay and full archive](experiments/961-native-split-use-scarcity-binding-relief-live-operator-passing-asynchronous-material-rendezvous/) | True physical routing can replace explicit scope tags at slack clocks; identical visible roles can hide expired authority. | 961 |
 | 962 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-rendezvous-reclaim | [Frozen assay and full archive](experiments/962-native-split-use-scarcity-binding-relief-live-operator-passing-paid-rendezvous-reclaim/) | Paid reclamation makes no difference under the same controller with genuine advance timeline knowledge. | 962 |
+| 963 · native-split-use-scarcity-binding-relief-live-operator-passing-causal-rendezvous-scope | [Frozen assay and full archive](experiments/963-native-split-use-scarcity-binding-relief-live-operator-passing-causal-rendezvous-scope/) | Individually feasible service becomes impossible online when real optional work occupies the only ingress. | 963 |
 
 ## Consolidation rule
 
