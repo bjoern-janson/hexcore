@@ -1,0 +1,11 @@
+{
+  "ident": 845,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-hierarchy",
+  "verdict": "Sparse boundary exceptions compress the table, not the physical observation.",
+  "bundle_sha256": "8c97d48923d295e5e60292a9c36b01b5024064509d2de5ab3b610d732fbb5716",
+  "bytes": 14589,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

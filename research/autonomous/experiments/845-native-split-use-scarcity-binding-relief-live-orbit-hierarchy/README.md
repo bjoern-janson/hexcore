@@ -1,0 +1,5 @@
+# 845: Sparse boundary exceptions compress the table, not the physical observation
+
+Every tested forward/backward stock-and-mode lookup agrees exactly with its physically legal spliced cycle. In the 12-site, six-unit cohort, the forward/backward standalone sparse hierarchy used 4,496 declared bits versus 36,864 for the comparable flat keyed map, with at most six recursive levels and ten boundary equality tests on a step. An ordinary splice adds four directional exceptions; genuine spare-dock branches may add more. At rank one, the standalone hierarchy can cost more than a flat table. This is a true storage trade in the declared coding scheme, not removal of stock observation: the controller still knows full live occupancy, actual rank and one valid occurrence bit. A stale second mode is invalid in 824 of 924 middle-rank stocks; there is no free reset.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

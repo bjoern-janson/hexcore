@@ -1,0 +1,3 @@
+# 845: Does boundary splicing remove an exponentially big traversal table, or just compress it?
+
+The actual adjacent-swap orbits can sometimes be spliced when a site is added. Instead of storing a large completed stock-to-next-action table, build a small hierarchy of true boundary exceptions over reusable child orbits. Keep the one-bit situational mode, but count current stock/role observation, actual boundary tests and recursion/time. Test whether a controller can execute the same physical certified orbit using only stock, mode and a sparse inherited successor/predecessor description. A smaller source description is not automatically a smaller online actuator.
