@@ -1,0 +1,11 @@
+{
+  "ident": 726,
+  "slug": "native-split-trial-regenerative-rollback",
+  "verdict": "Physical regenerative return can save external work, and can still fail the next service deadline.",
+  "bundle_sha256": "47c90db73a33d151431e9b0cfdf6afad635149fbfea2a4ff2d093211d65b8b1f",
+  "bytes": 7422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
