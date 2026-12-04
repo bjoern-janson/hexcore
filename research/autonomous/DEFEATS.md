@@ -277,3 +277,7 @@ A finite quiet window is not proof after silent loss. A real shared path already
 ## 131 · the old peak may disappear under real preparation
 
 Debt in supplied work, reservoir recharge, genuine stable footholds, and an external drive contribution each defeat a guard justified only by the old nominal stroke. Prior graph cut and marking receipt do not cover mechanically enabled new routes.
+
+## 132 · observation alone and prior vacancy do not make real support
+
+Simple depot shuttling, wholly preloaded carried stock and fictitiously symmetric earned shoulders all lose bounded controls. A remembered clearance can permit harmful changes while another real load still depends on the shoulder.

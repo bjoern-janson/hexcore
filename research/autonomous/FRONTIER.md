@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1310 are published. Start after the newest completed ledger entry; study 1311 is the first planned step after this checkpoint.
-2. The first 1310 studies are consolidated. Consolidate at 1320 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1320 are published. Start after the newest completed ledger entry; study 1321 is the first planned step after this checkpoint.
+2. The first 1320 studies are consolidated. Consolidate at 1330 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -405,3 +405,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1311: can a real underpowered stroke form its own stable support?
 
 [Prospective study](frontier/1311-protocol.md). Test material rearrangement at actual stall versus observing partial motion and externally seeded footholds.
+
+## Study 1321: which real earned footholds transfer to a truly new route?
+
+[Prospective study](frontier/1321-protocol.md). Test shared-prefix and private-branch supports using actual later work, not copying a pose to a new route.

@@ -265,3 +265,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Test work and support at the level where they can actually combine
 
 [Consolidation 131](research/autonomous/consolidations/131.md) shows why a guard that looked sufficient under static geometry can fail when real material both changes the route and sustains partial progress.
+
+## Formation is not prediction
+
+[Consolidation 132](research/autonomous/consolidations/132.md) tests when paid local work creates genuine supports, how their material cost limits access, and what lets them survive a reversed load.

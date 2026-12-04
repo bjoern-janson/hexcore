@@ -1486,3 +1486,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 130](consolidations/130.md) covers studies 1291–1300. [Integration 117](integration/microscopic-live-safe-substitute-integration/) composes true substitute, positive veto and minimal live dependency. Resume from [1301](frontier/1301-protocol.md).
 
 [Consolidation 131](consolidations/131.md) covers studies 1301–1310. [Integration 118](integration/microscopic-retained-hold-work-cut-integration/) composes actual intermediate refill and local work relief. Resume from [1311](frontier/1311-protocol.md).
+
+[Consolidation 132](consolidations/132.md) covers studies 1311–1320. [Integration 119](integration/microscopic-formed-directional-support-integration/) composes true shape formation and vacancy-gated reversal. Resume from [1321](frontier/1321-protocol.md).

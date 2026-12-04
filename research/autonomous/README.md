@@ -293,3 +293,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Real work bounds under mutable geometry
 
 [Consolidation 131](consolidations/131.md) distinguishes finite work margin, actual peak paths and physical intermediate holds. [Integration 118](integration/microscopic-retained-hold-work-cut-integration/) compose-tests capacity and geometry changes.
+
+## Earned support that can actually turn
+
+[Consolidation 132](consolidations/132.md) measures real structural preparation and its costs. [Integration 119](integration/microscopic-formed-directional-support-integration/) composes paid formation with actual reversal in one retained trajectory.

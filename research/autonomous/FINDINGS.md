@@ -289,3 +289,7 @@ Per-position deficit quotas characterize common physical substitutes, and true c
 ## 131 · actual stable refills and local relief can compose
 
 Exact affordable-work cuts and constrained guide budgets characterize fixed physical protection. Real load-bearing structure can let a depleted reserve refill on the path, and actual local relief can simultaneously create a newly affordable step.
+
+## 132 · actual residual work earns directional structural memory
+
+Paid local contact can form a durable foothold without predicting a future role. Genuine current vacancy can convert the same support for reverse demand, while preserving actual other custody. Energy-accounted trajectories show both in sequence.

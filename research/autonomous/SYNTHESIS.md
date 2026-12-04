@@ -348,3 +348,7 @@ A quiet observer is not a guard. When compatibility is an actual material condit
 ## 131 · account for every physically available intermediate and source
 
 Neither battery label, nominal stroke nor unguarded sum of independent mechanism capacities captures the true cost. Preserve authentic work, holds and structure in one state graph; then assess which preparation can actually coexist.
+
+## 132 · adapt by changing durable reach, not by labeling progress
+
+Physical work can be reused as preparation only when actual material retains it. Current genuine contact can alter a signed structure without a stored reset flag. Neither mechanism removes engineering of roles, adequate source, or finite route selection.
