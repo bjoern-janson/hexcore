@@ -1,0 +1,5 @@
+# Study 1308: changing work requirements also changes which physical guards were enough
+
+A genuinely placed local guide can improve the allowed path without increasing the reserve's simultaneous power. A stored booster accesses more work everywhere it can actually release; under matched finite delta that often kills the original veto. Across 5,760 cases, common safe coverage of next-role pairs is 4,338 with a locally scoped guide, 4,190 unscoped, 3,532 untouched, and 193 with global one-use work boost. These are aggregate finite supported pair counts, not a universal ordering or proof of equivalent fabrication costs.
+
+**Preserved negative.** Even genuine disconnection of the guide at real engaged guard contacts does not guarantee safety. A baseline edge already above cap was never fitted with an active guard; lowering it can newly open the supposedly vetoed route. The initial assertion failed on exactly this case. The unchanged mechanics and final certified cause, plus the failed runner, are archived. Guarding the current feasible graph need not protect graphs reachable by allowed later preparation.
