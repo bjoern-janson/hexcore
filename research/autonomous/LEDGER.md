@@ -1125,6 +1125,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1119 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-workpiece-capture | [Frozen assay and full archive](experiments/1119-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-workpiece-capture/) | A real neutral workpiece preserves returned work across a bounded fit family. | 1119 |
 | 1120 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-neutral-preload-integration | [Frozen assay and full archive](experiments/1120-native-split-use-scarcity-binding-relief-live-operator-passing-physical-neutral-preload-integration/) | A neutral workpiece recovers real stop work, not extra functional reach. | 1120 |
 | 1121 · native-split-use-scarcity-binding-relief-live-operator-passing-individual-work-scarcity | [Frozen assay and full archive](experiments/1121-native-split-use-scarcity-binding-relief-live-operator-passing-individual-work-scarcity/) | Minimum first use preserves options only under the verified work budget structure. | 1121 |
+| 1122 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-recovery | [Frozen assay and full archive](experiments/1122-native-split-use-scarcity-binding-relief-live-operator-passing-paid-fit-recovery/) | Equal mechanical load exposes true failure of a paid novel remount. | 1122 |
 
 ## Consolidation rule
 
