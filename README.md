@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let one piece earn and reuse its shape](research/autonomous/consolidations/081.md). One genuine support can serve two obligations in sequence. Separately ready parts, circulation and untimed reach do not guarantee joint service.
+
 - [Bounded result: let work form support, then remove what fails held-out tests](research/autonomous/consolidations/080.md). Real local pickup improves declared workloads, but a reflector that looked useful in training loses to simpler release on other geometries. This is not yet a new operation.
 
 - [Bounded result: moving an old burden can replace a new forecast](research/autonomous/consolidations/079.md). A genuine stable relief order supports a simple exact causal rule for unit service. Changing geometry, occupancy and physical travel can undo that guarantee.

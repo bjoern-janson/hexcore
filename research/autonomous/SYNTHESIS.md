@@ -220,3 +220,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [079: stable and changing relief scope](consolidations/079.md) exposes the difference between safe local action and horizon-wide appropriate allocation. Real topology can eliminate the need for foresight in an exact family, but its own failure, occupancy or timing may restore the same information gap.
 
 [080: work-made support](consolidations/080.md) retains exploratory native gains and sharply rejects unnecessary return machinery. Neither established bracing patterns nor a valid action at a familiar port proves adaptivity in a newly composed role.
+
+[081: functional capture and earned mold](consolidations/081.md) separates genuinely deleted allocation in untimed functional flow from physical timing and custody costs, and verifies sequential reuse of one work-formed support without claiming joint material.

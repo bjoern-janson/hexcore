@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–800 are published. Start after the newest completed ledger entry; study 801 is the first planned step after this checkpoint.
-2. The first 800 studies are consolidated. Consolidate at 810 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–810 are published. Start after the newest completed ledger entry; study 811 is the first planned step after this checkpoint.
+2. The first 810 studies are consolidated. Consolidate at 820 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -201,3 +201,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 801, require genuine new composed work
 
 [Consolidation 080](consolidations/080.md) and [Integration 067](integration/earned-bracing-without-reflector/) stop short of emergence. [801](frontier/801-protocol.md) measures first useful composition from independently supported physical contacts.
+
+## Latest consolidation: timed reuse and genuine readiness
+
+[081](consolidations/081.md) and [integration 068](integration/earned-mold-and-movable-work/) separate exact untimed capture from real timed readiness and sequential reuse. [Frozen study 811](frontier/811-protocol.md) tests physically paid local return as a source of joint readiness under changing workloads. Check the last ledger row before resuming; after 811 use matched suppression controls before interpreting phase coupling as adaptive organization.

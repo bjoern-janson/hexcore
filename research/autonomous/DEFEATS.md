@@ -165,3 +165,5 @@ Verified entries will be appended with their backfilled evidence.
 - **781–790.** True strain as inevitable failure, observed cap as physical limit, relief as consequence-free volume, current safe headroom as future compatibility, virtual transitive closure as direct action and a live edge as a vacant receiving slot all fail controlled probes. [Consolidation 079](consolidations/079.md).
 
 - **791–800.** First-contact improvements as general discovery, current payload as free brace, remembered home as real return, no-address reflection as shared-lane win, hypothetical fungibility as actual local exchange and usual local pickup as universal reach all fail controlled probes. [Consolidation 080](consolidations/080.md).
+
+- **801–810.** Separate readiness as composition, conserved circulation as alignment, a real hold as guaranteed refill, first capture as exact timed allocation and a claimed old use as current conversion authority all fail controls. [Consolidation 081](consolidations/081.md).

@@ -181,3 +181,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 079](consolidations/079.md) traces genuine strain lead and stable ordered relief through changing berth availability. [Integration 066](integration/retained-relief-scope/) records the actual joint continuation test.
 
 [Consolidation 080](consolidations/080.md) records real work-made supports and defeat of the extra reflector. [Integration 067](integration/earned-bracing-without-reflector/) preserves simpler native placement and states its limits.
+
+[Consolidation 081](consolidations/081.md) tests exact eventual functional capture, its timed defeat and genuine sequential reuse of one work-formed support.
