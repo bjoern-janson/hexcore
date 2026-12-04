@@ -1,0 +1,11 @@
+{
+  "ident": 821,
+  "slug": "native-split-use-scarcity-binding-relief-live-rewrite",
+  "verdict": "Every four-slot safe map admits safe prefixes at any fixed selector, not necessarily safe coexecution.",
+  "bundle_sha256": "0ae84b4e21f7cc8496ace316f44448eb923e4a2db4e38b0f5d96430e99866873",
+  "bytes": 9680,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -824,6 +824,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 818 · native-split-use-scarcity-binding-relief-live-transit | [Frozen assay and full archive](experiments/818-native-split-use-scarcity-binding-relief-live-transit/) | Positive actual transit preserves safe recovery until a collision can invert advantage. | 818 |
 | 819 · native-split-use-scarcity-binding-relief-conservative-generators | [Frozen assay and full archive](experiments/819-native-split-use-scarcity-binding-relief-conservative-generators/) | A safe four-site rewrite defeats fixed pair movement even with fixed scratch. | 819 |
 | 820 · native-split-use-scarcity-binding-relief-observed-rewrite-integration | [Frozen assay and full archive](experiments/820-native-split-use-scarcity-binding-relief-observed-rewrite-integration/) | One truthful contact completes the four-slot family; interleaving breaks coexecution. | 820 |
+| 821 · native-split-use-scarcity-binding-relief-live-rewrite | [Frozen assay and full archive](experiments/821-native-split-use-scarcity-binding-relief-live-rewrite/) | Every four-slot safe map admits safe prefixes at any fixed selector, not necessarily safe coexecution. | 821 |
 
 ## Consolidation rule
 

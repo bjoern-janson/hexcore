@@ -1,0 +1,3 @@
+# 821: Is a real exclusion boundary essential for the four-slot rewrite?
+
+At the end of 820 one true occupancy contact followed by pair moves realizes all four-slot safe maps, but some interleaved jobs see unsafe prefixes. Hunt for a physically executable, one-read branch program that leaves the complete four-slot map order-preserving at every actual intermediate epoch, before paying for a blanket transaction. A positive is only a prefix guarantee before deviation by external intervening jobs. Test genuine coexecution (not just inspection) separately. A failure at some finite depth is not an impossibility unless reachable safe maps close below the cap.
