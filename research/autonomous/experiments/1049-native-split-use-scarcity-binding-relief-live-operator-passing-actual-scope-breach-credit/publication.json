@@ -1,0 +1,11 @@
+{
+  "ident": 1049,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-scope-breach-credit",
+  "verdict": "An isolated bad item and one persistent physical scope breach have different constructive consequences.",
+  "bundle_sha256": "3ff3d8098915787c7e14b68057f9eee72b7d38602186af0f2a42edace721b6e2",
+  "bytes": 87236,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
