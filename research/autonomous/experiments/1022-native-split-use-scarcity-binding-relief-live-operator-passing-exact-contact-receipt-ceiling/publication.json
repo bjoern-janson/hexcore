@@ -1,0 +1,11 @@
+{
+  "ident": 1022,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exact-contact-receipt-ceiling",
+  "verdict": "All local binary codes and the complete two-bit endpoint transcript hit the same access limit.",
+  "bundle_sha256": "714e49995b3891e2d255b369cf29856f8e05c30055413bc5c2dfee41f4687965",
+  "bytes": 105380,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
