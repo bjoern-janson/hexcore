@@ -1,0 +1,11 @@
+{
+  "ident": 697,
+  "slug": "native-bank-width-robust-cut",
+  "verdict": "A precise scalar storage law separates causal hindsight optimum from a forced last-step tradeoff for every positive stroke width up to bank size.",
+  "bundle_sha256": "b81833fc06e8c1f695a85c310df186f927a58af1e7f9af94cd4dcfe88b4afba5",
+  "bytes": 9159,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
