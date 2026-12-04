@@ -1,0 +1,7 @@
+# Study 1320: work earns the shape, then actual vacancy makes it available under reverse load
+
+One genuine moving reserve stalls, physically leaves paid local strain, forms a real signed shoulder, and uses that unchanged material to finish the first leg. Starting from the actual outlet, with its real remaining charge, it can approach a formed shoulder from the reverse side: current physical vacancy and real incoming work can turn the same old material to support the new direction. The saved witness contains all these actions in one conserved trajectory, not separate module trials.
+
+Across 4,608 paired cases, 1,000 reach the first outlet under actual formation and 32 without it. Exact finite planning with direct current-vacancy coupling allows 365 full journeys versus 80 on fixed earned supports, 325 via real release-triggered neutral shape, 468 on supplied symmetric support and 12 with no genuine shape. Actual vacancy gate has no harmful scope event; stale receipt permits such an event in 208. The simple distinct local return policy succeeds only 8 times. Physical emergence of useful support does not imply emergence of a strong route-selection policy.
+
+No universal bidirectionality or free energy. Real workpiece state, actual deformation, load direction, inherited work, geometry and current foreign occupancy remain. A reserve that never genuinely reached the first endpoint is not presumed ready to do the second job.
