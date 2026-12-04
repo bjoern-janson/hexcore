@@ -940,6 +940,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 934 · native-split-use-scarcity-binding-relief-live-operator-passing-early-hold-graph-bound | [Frozen assay and full archive](experiments/934-native-split-use-scarcity-binding-relief-live-operator-passing-early-hold-graph-bound/) | Favorable single early custody is itself strictly limiting on actual six-site graphs, and cost-weighted five-site cases already show delay. | 934 |
 | 935 · native-split-use-scarcity-binding-relief-live-operator-passing-minimum-custody-escape | [Frozen assay and full archive](experiments/935-native-split-use-scarcity-binding-relief-live-operator-passing-minimum-custody-escape/) | A paid real temporary release cures the minimal hold trap; actual bypass or vacant capacity must be correctly placed. | 935 |
 | 936 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-earned-release | [Frozen assay and full archive](experiments/936-native-split-use-scarcity-binding-relief-live-operator-passing-contact-earned-release/) | Genuine authorized crossing can defer release without losing exact paid capacity; real refusal and unspecific consumption matter. | 936 |
+| 937 · native-split-use-scarcity-binding-relief-live-operator-passing-live-interrupt-release | [Frozen assay and full archive](experiments/937-native-split-use-scarcity-binding-relief-live-operator-passing-live-interrupt-release/) | Genuine live interruptions can defeat temporary-release service that is otherwise physically reachable. | 937 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 937,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-live-interrupt-release",
+  "verdict": "A real useful temporary release can still defeat affordable service for a live interrupt; delayed availability is not persistent readiness.",
+  "bundle_sha256": "506fdabafa0a3c4d1767210b2b58a153a798315bb94ec875f880a3e066e39ca0",
+  "bytes": 16791,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
