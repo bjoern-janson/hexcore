@@ -1,0 +1,11 @@
+{
+  "ident": 1208,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-role-neutral-slack-versus-directional-prework",
+  "verdict": "A shared physical prefix prepares for an unknown role, not an arbitrary route.",
+  "bundle_sha256": "f9a910838be71dac9d5d1eb5366b5d5c2e42a1999db3f738ee15e705c6935c11",
+  "bytes": 6728,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
