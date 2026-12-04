@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: moving an old burden can replace a new forecast](research/autonomous/consolidations/079.md). A genuine stable relief order supports a simple exact causal rule for unit service. Changing geometry, occupancy and physical travel can undo that guarantee.
+
 - [Bounded result: preserve real service while replacing a failed binding](research/autonomous/consolidations/078.md). Actual bilateral access, vacancy transport and a physical compatible spare can remove some steering. Genuine contact lead and continuous overlap are still required.
 
 - [Bounded result: keep a choice within its real scope, not forever](research/autonomous/consolidations/077.md). A genuine held choice improves a finite robust task, but carrying it after observed work can make the next scope predictable. Actual resets, timing and stock matter.

@@ -1,0 +1,3 @@
+# Prospective study 791: Does actual work form useful later relief?
+
+Give each real traversing workpiece the ability to leave limited physical support only at a genuinely touched site, with real stock conservation, delay and wear. Compare conventional equally visible contact recency, random materials placement, strong static relays and no feedback. Test stable, reversal, recurrence and truly novel access, track first use separately from after training, and retain every loss. The aim is to learn whether native practice makes usable affordances or merely implements a known retention algorithm in physical terms.

@@ -161,3 +161,5 @@ Verified entries will be appended with their backfilled evidence.
 - **761–770.** Two-epoch randomized protection as horizon-universal, harmonic static threshold as general controller, raw new randomness as real persistence, and one revealed mode as safe indefinitely all fail. [Consolidation 077](consolidations/077.md).
 
 - **771–780.** Local depletion as durable optimization, authentic first hits as joint matching, independent seeds as safe globally, temporary fix as free durable vacancy, endpoints as continuous support and same spare as automatically ready for a second failure all fail matched controls. [Consolidation 078](consolidations/078.md).
+
+- **781–790.** True strain as inevitable failure, observed cap as physical limit, relief as consequence-free volume, current safe headroom as future compatibility, virtual transitive closure as direct action and a live edge as a vacant receiving slot all fail controlled probes. [Consolidation 079](consolidations/079.md).

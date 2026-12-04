@@ -940,3 +940,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 077](consolidations/077.md) covers studies 761–770. [Integration 064](integration/true-scope-mode-reset/) composes actual within-scope persistence and genuine across-scope reset. Resume from [771](frontier/771-protocol.md).
 
 [Consolidation 078](consolidations/078.md) covers studies 771–780. [Integration 065](integration/live-binding-bridge/) composes actual pre-fault warning, true independent spare custody and continuous repaired support. Resume from [781](frontier/781-protocol.md).
+
+[Consolidation 079](consolidations/079.md) covers studies 781–790. [Integration 066](integration/retained-relief-scope/) composes actual retained relief under real interposed occupancy. Resume from [791](frontier/791-protocol.md).

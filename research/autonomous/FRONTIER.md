@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–780 are published. Start after the newest completed ledger entry; study 781 is the first planned step after this checkpoint.
-2. The first 780 studies are consolidated. Consolidate at 790 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–790 are published. Start after the newest completed ledger entry; study 791 is the first planned step after this checkpoint.
+2. The first 790 studies are consolidated. Consolidate at 800 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -193,3 +193,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 781, form the lead signal from true strain
 
 [Consolidation 078](consolidations/078.md) and [Integration 065](integration/live-binding-bridge/) keep actual service while order and resources allow. [781](frontier/781-protocol.md) attacks the supplied early precursor.
+
+## Current: 791, form actual relief from use
+
+[Consolidation 079](consolidations/079.md) and [Integration 066](integration/retained-relief-scope/) expose the supplied order and real access. [791](frontier/791-protocol.md) tests whether actual work can organize a cheaper relief medium.

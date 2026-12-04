@@ -216,3 +216,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [077: persistence with real scope](consolidations/077.md) separates the information earned by executing a role from the chance behavior retained during it. Real useful randomness does not require forecasting, but needs real mode persistence, deadline, and limitations on what the future sees before it commits.
 
 [078: scarcity with genuine live repair](consolidations/078.md) retains an exploratory negative and a scoped positive. Conserved scarcity-driven rotation outperforms random but not honest strong current access; genuinely reachable spare plus independent real custody can preserve service during a directed reconfiguration.
+
+[079: stable and changing relief scope](consolidations/079.md) exposes the difference between safe local action and horizon-wide appropriate allocation. Real topology can eliminate the need for foresight in an exact family, but its own failure, occupancy or timing may restore the same information gap.

@@ -173,3 +173,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **761–770.** Actual anonymous fit and simple mode state can match full finite randomized control. Three modes are sharp in one family; genuine current boundary and real refill/reset support scoped recurring reuse. [Consolidation 077](consolidations/077.md).
 
 - **771–780.** True bilateral access, genuine seeded vacancy and continuous support overlap replace selected state or control within physical scope. Honest live motion and separate relief enable bounded durable repair. [Consolidation 078](consolidations/078.md).
+
+- **781–790.** Rate limiting grants real lead, genuine one-way relocation supports exact fixed-order unit admission, and actual additional time or a genuinely compatible berth preserves the tested expanded option. [Consolidation 079](consolidations/079.md).
