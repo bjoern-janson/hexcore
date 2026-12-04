@@ -1,0 +1,11 @@
+{
+  "ident": 1117,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-donor-in-place-provision",
+  "verdict": "Residual donor work replaces a bank only while the donor can remain in custody.",
+  "bundle_sha256": "031833a64785b43af498c2de950f6d2be4ff88031f57464ae96357bc68c12a8e",
+  "bytes": 31391,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
