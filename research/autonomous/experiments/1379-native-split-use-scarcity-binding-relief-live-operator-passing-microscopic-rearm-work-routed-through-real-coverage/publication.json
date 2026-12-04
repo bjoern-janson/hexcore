@@ -1,0 +1,11 @@
+{
+  "ident": 1379,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-rearm-work-routed-through-real-coverage",
+  "verdict": "Make actual rearm depend on the real coverage span.",
+  "bundle_sha256": "4765b72961bb7c2eb80db050d9b4a6d95e7925731e70419cd65845a3446b6539",
+  "bytes": 44772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
