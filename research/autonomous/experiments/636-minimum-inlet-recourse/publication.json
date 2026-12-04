@@ -1,0 +1,11 @@
+{
+  "ident": 636,
+  "slug": "minimum-inlet-recourse",
+  "verdict": "Most but not all one-tick fusion deficits can be repaired by one genuine access bridge; coarse local choice and separately paid setup lose.",
+  "bundle_sha256": "f8581d6e49032d4ef24379e7ce2902bbce0d5f33840e656a1a4feb42b52277c8",
+  "bytes": 19778,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
