@@ -1,0 +1,11 @@
+{
+  "ident": 1295,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-positive-contact-veto-substitute",
+  "verdict": "A real positive veto beats unsafe inference from silent late or lost contact.",
+  "bundle_sha256": "d9a4caaf766076146327b2e9a0edabe3449b98571683237e45a12a074c3d05e7",
+  "bytes": 13510,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
