@@ -1,0 +1,11 @@
+{
+  "ident": 568,
+  "slug": "physical-spent-backoff",
+  "verdict": "A genuinely expended return allowance cuts the exact twelve-rung worst case from 6143 to 90; direction-blind one-shot motion strands the job.",
+  "bundle_sha256": "bedcc6a396697b1f5ff1df86e3d0426cb7129a16459ff33107fd218d4bece50a",
+  "bytes": 45645,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

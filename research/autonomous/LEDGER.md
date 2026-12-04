@@ -571,6 +571,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 565 · physical-moving-scan-frontier | [Frozen assay and full archive](experiments/565-physical-moving-scan-frontier/) | Exact moving cut sometimes lowers peak held edges; ignoring the temporarily needed overlap underprices many real safe frontier transitions. | 565 |
 | 566 · physical-collector-fairness | [Frozen assay and full archive](experiments/566-physical-collector-fairness/) | Genuine authentic full collection replaces distributed vacancy observation, but weak-fair circulation stalls and terminal priority only fixes cycles passing through the outlet. | 566 |
 | 567 · physical-random-drain | [Frozen assay and full archive](experiments/567-physical-random-drain/) | Uniform native local arbitration drains almost surely but incurs exponential expected expense on a real backwards-reset chain, unlike authored directional movement. | 567 |
+| 568 · physical-spent-backoff | [Frozen assay and full archive](experiments/568-physical-spent-backoff/) | A genuinely expended return allowance cuts the exact twelve-rung worst case from 6143 to 90; direction-blind one-shot motion strands the job. | 568 |
 
 ## Consolidation rule
 
