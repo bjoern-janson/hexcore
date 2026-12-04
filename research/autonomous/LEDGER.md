@@ -1222,6 +1222,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1216 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling | [Frozen assay and full archive](experiments/1216-native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling/) | A real pulse can replace a poll by doing the actual hop. | 1216 |
 | 1217 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-repeated-pulse-can-prematurely-spend-option | [Frozen assay and full archive](experiments/1217-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-repeated-pulse-can-prematurely-spend-option/) | A truthful trigger can be a bad commitment when service recurs. | 1217 |
 | 1218 · native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-advance-through-recurrence | [Frozen assay and full archive](experiments/1218-native-split-use-scarcity-binding-relief-live-operator-passing-scope-retaining-advance-through-recurrence/) | Real retained access and added return energy solve different problems. | 1218 |
+| 1219 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service | [Frozen assay and full archive](experiments/1219-native-split-use-scarcity-binding-relief-live-operator-passing-stage-trigger-reuse-after-actual-service/) | Rearming and source retirement earned no extra paired case. | 1219 |
 
 ## Consolidation rule
 
