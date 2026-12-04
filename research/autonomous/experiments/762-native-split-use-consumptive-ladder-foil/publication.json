@@ -1,0 +1,11 @@
+{
+  "ident": 762,
+  "slug": "native-split-use-consumptive-ladder-foil",
+  "verdict": "Nonnested alternatives do not beat the strongest nested upper in three tested cohorts.",
+  "bundle_sha256": "82ebe6c3fa974f5e5183f2875588047752463a31503fcae4ed5bf5baa8b3da1c",
+  "bytes": 57269,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -765,6 +765,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 759 · native-split-use-consumptive-mixed-game | [Frozen assay and full archive](experiments/759-native-split-use-consumptive-mixed-game/) | Exact rational mixed causal certificates expose a lower robust value on longer futures. | 759 |
 | 760 · native-split-use-consumptive-leak-integration | [Frozen assay and full archive](experiments/760-native-split-use-consumptive-leak-integration/) | A genuine causal observation leak reduces the usefulness of randomization unless the next demand is physically committed. | 760 |
 | 761 · native-split-use-consumptive-ladder | [Frozen assay and full archive](experiments/761-native-split-use-consumptive-ladder/) | Nested true stopping points impose the inverse harmonic randomized bound. | 761 |
+| 762 · native-split-use-consumptive-ladder-foil | [Frozen assay and full archive](experiments/762-native-split-use-consumptive-ladder-foil/) | Exact rational verification attributes the full finite game bound to nested physical stopping in three cohorts. | 762 |
 
 ## Consolidation rule
 
