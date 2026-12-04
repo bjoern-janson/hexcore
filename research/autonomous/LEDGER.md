@@ -1210,6 +1210,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1204 · native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-graft-from-dormant-cassette | [Frozen assay and full archive](experiments/1204-native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-graft-from-dormant-cassette/) | Keeping real contacts uncommitted works only while transfer stays affordable. | 1204 |
 | 1205 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-claim-on-salvaged-contact | [Frozen assay and full archive](experiments/1205-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-claim-on-salvaged-contact/) | A real outstanding claim can save travel without creating a free second use. | 1205 |
 | 1206 · native-split-use-scarcity-binding-relief-live-operator-passing-claim-information-versus-constraint | [Frozen assay and full archive](experiments/1206-native-split-use-scarcity-binding-relief-live-operator-passing-claim-information-versus-constraint/) | The useful information in a restrictive claim can be separated from the restriction. | 1206 |
+| 1207 · native-split-use-scarcity-binding-relief-live-operator-passing-slack-stage-with-earned-claim-contact | [Frozen assay and full archive](experiments/1207-native-split-use-scarcity-binding-relief-live-operator-passing-slack-stage-with-earned-claim-contact/) | An earned claim report rides a real stage, but the stage does most of the work. | 1207 |
 
 ## Consolidation rule
 

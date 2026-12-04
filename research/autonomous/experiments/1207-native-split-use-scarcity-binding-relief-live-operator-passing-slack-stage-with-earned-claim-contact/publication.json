@@ -1,0 +1,11 @@
+{
+  "ident": 1207,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-slack-stage-with-earned-claim-contact",
+  "verdict": "An earned claim report rides a real stage, but the stage does most of the work.",
+  "bundle_sha256": "14b19d550e62bd41a2d5f517f8fe3759aff643f725204ce7f66b6436f22085de",
+  "bytes": 6950,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
