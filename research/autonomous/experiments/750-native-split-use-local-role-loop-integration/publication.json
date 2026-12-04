@@ -1,0 +1,11 @@
+{
+  "ident": 750,
+  "slug": "native-split-use-local-role-loop-integration",
+  "verdict": "Native parallel correction serves a joint task only while results physically overlap.",
+  "bundle_sha256": "7c53bdbfefad7fe15a2331b546ebefcd062cf8312a09ba386604416782e644b6",
+  "bytes": 7888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
