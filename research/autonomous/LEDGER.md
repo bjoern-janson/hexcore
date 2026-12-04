@@ -632,6 +632,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 626 · conserved-witness-to-service | [Frozen assay and full archive](experiments/626-conserved-witness-to-service/) | A real local exclusion sweep achieves an exact constructive deadline from aggregate stock without first observing positions. | 626 |
 | 627 · single-vacancy-contact-sweep | [Frozen assay and full archive](experiments/627-single-vacancy-contact-sweep/) | One real mobile contact can replace wide parallel actuation, but it pays an exact search-return deadline price. | 627 |
 | 628 · prepared-readiness-front | [Frozen assay and full archive](experiments/628-prepared-readiness-front/) | Real advance readiness supports unknown placements while shifting time and work into actual protected preparation, not predicting the source. | 628 |
+| 629 · minimum-preparation-tree | [Frozen assay and full archive](experiments/629-minimum-preparation-tree/) | Exact real preparation is a shared path-prefix union for single-request families, not a forecast of the actual request. | 629 |
 
 ## Consolidation rule
 

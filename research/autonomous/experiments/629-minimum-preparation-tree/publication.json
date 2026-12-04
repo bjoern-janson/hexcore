@@ -1,0 +1,11 @@
+{
+  "ident": 629,
+  "slug": "minimum-preparation-tree",
+  "verdict": "Real prefix preparation can preserve a family of unknown future sources; the exact shared union charges topology instead of forecasting which matters.",
+  "bundle_sha256": "cbbed3cb30cea1477fa455fdd81607526f5eaf25aff1da183cbb669147407d5a",
+  "bytes": 25507,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
