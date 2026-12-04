@@ -233,3 +233,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Adaptive corrective capacity](research/autonomous/consolidations/119.md) now distinguishes preserved distinctions, observations and affordable action rather than identifying adaptability with any one of them. A contingent plan must be physically executable on each possible path; successful composition remains bounded by geometry, real stock and concurrent use.
 
 [When selection is unnecessary](research/autonomous/consolidations/120.md): reliable same-contact withdrawal and nested physical affordances admit exact scoped policies without future forecasts. A physical implementation that merely walks a proposed priority order can still lose against ordinary dispatch when its motion is charged.
+
+[Static scope versus dynamic preparation](research/autonomous/consolidations/121.md): all stationary demand capacities determine access types in the one-use assay; a real relinquished contact can change the future set rather than merely renaming its links. The strongest local composition remains behind matched control.

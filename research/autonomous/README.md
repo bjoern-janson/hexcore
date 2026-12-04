@@ -261,3 +261,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 119](consolidations/119.md) joins the three intervention sites in an affordable contingent decision problem and tests conserved portable custody with honest refusal against the exact conventional policy.
 
 [Consolidation 120](consolidations/120.md) separates exact forecast-free physical selection from relocation into geometry, paid range, scope, return reliability and time.
+
+[Consolidation 121](consolidations/121.md) proves the static scope identification boundary, verifies conserved dynamic grafts and stages, and records the conventional controller defeat.

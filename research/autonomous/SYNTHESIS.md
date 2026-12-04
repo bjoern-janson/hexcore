@@ -316,3 +316,5 @@ Actual prior work can create accessible future position or work without informat
 The key invariant is real causal action feasibility across every compatible world, not a reconstruction of world identity. Held stock can remove a forecast but does not remove actuator geometry, refusal scope, competition, or contact time. [Consolidation 119](consolidations/119.md).
 
 Selection may actually disappear if a physical invariant preserves all relevant continuations. It does not disappear merely because a local mechanism moves ahead without asking; fixed reflection spends travel supplying the choice. [Consolidation 120](consolidations/120.md).
+
+Static rearrangement that promises every old option is constrained by coverage inversion. Actual use can alter the attainable future via conserved contact, adjacency, receiver and time, while control still dominates local fixed choices. [Consolidation 121](consolidations/121.md).
