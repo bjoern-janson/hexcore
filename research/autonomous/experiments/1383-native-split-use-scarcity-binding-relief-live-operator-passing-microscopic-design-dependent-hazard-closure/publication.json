@@ -1,0 +1,11 @@
+{
+  "ident": 1383,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-design-dependent-hazard-closure",
+  "verdict": "Test old safety claims under new reachable physical commitments.",
+  "bundle_sha256": "32f04042feecca77476ce10c72a12ba4affb3b558c3599333fe374e4343e0ab6",
+  "bytes": 28221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
