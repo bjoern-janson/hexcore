@@ -675,6 +675,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 669 · concurrent-local-coverage-race | [Frozen assay and full archive](experiments/669-concurrent-local-coverage-race/) | True local guards can all certify separately but fail jointly when actual witnesses move simultaneously. | 669 |
 | 670 · integrated-reciprocal-coverage-handoff | [Frozen assay and full archive](experiments/670-integrated-reciprocal-coverage-handoff/) | Real reciprocal co-motion can preserve and expand true coverage in a designed witness; small primary safe pairs did not require atomic coupling. | 670 |
 | 671 · continuous-coverage-handoff | [Frozen assay and full archive](experiments/671-continuous-coverage-handoff/) | A genuine before/after safe paired move can have a topological continuous-service gap; real increased footprint or extra reserve repairs it. | 671 |
+| 672 · coverage-synchrony-margin | [Frozen assay and full archive](experiments/672-coverage-synchrony-margin/) | Real skew bounds and extended physical footprint trade exactly in the continuous handoff, unlike average alignment. | 672 |
 
 ## Consolidation rule
 

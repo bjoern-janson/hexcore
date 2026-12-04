@@ -1,0 +1,11 @@
+{
+  "ident": 672,
+  "slug": "coverage-synchrony-margin",
+  "verdict": "Exact physical reach bound is (3+max actual relative progress difference)/2; perfect synchrony buys a lower footprint but is not free.",
+  "bundle_sha256": "3b7ad024e417453f41a5030d0bffe342e3decdcea5fd313be3c26071414f319c",
+  "bytes": 6209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
