@@ -1,0 +1,11 @@
+{
+  "ident": 728,
+  "slug": "native-split-return-order-custody",
+  "verdict": "A lone vacancy on a tree cannot change labels if actual occupancy returns.",
+  "bundle_sha256": "02b104038eef9696dc1ac0dc0adc9b8b74e64ff8098a40d149799a041435e3b1",
+  "bytes": 6453,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

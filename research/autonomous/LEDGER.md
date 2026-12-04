@@ -731,6 +731,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 725 · native-split-use-as-admission | [Frozen assay and full archive](experiments/725-native-split-use-as-admission/) | Actual reversible trials prevent false commits but still cost return work and can jam. | 725 |
 | 726 · native-split-trial-regenerative-rollback | [Frozen assay and full archive](experiments/726-native-split-trial-regenerative-rollback/) | Timely real elastic return can fund reversal, but stored energy does not create physical time. | 726 |
 | 727 · native-split-joint-rollback | [Frozen assay and full archive](experiments/727-native-split-joint-rollback/) | Individual reversal routes do not ensure one jointly affordable contingency. | 727 |
+| 728 · native-split-return-order-custody | [Frozen assay and full archive](experiments/728-native-split-return-order-custody/) | A lone vacancy on a tree restores all labels if it returns. | 728 |
 
 ## Consolidation rule
 
