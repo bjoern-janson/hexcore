@@ -1,0 +1,11 @@
+{
+  "ident": 773,
+  "slug": "native-split-use-scarcity-forced-contact",
+  "verdict": "A real local forced choice propagates on a seeded cycle, but cannot select its own orientation.",
+  "bundle_sha256": "7830557cb8551aec7254303f22f925fea848ac99b78b93faef18cf32546a26a9",
+  "bytes": 7083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

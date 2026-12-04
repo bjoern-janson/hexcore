@@ -776,6 +776,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 770 · native-split-use-consumptive-scope-seed-integration | [Frozen assay and full archive](experiments/770-native-split-use-consumptive-scope-seed-integration/) | Real scope reset restores randomized robustness after actual prior work has exposed the old mode. | 770 |
 | 771 · native-split-use-scarcity-niches | [Frozen assay and full archive](experiments/771-native-split-use-scarcity-niches/) | Conserved local depletion can redirect activity but does not yield durable niche organization against strong controls. | 771 |
 | 772 · native-split-use-scarcity-contact-choice | [Frozen assay and full archive](experiments/772-native-split-use-scarcity-contact-choice/) | Two genuine contacts replace one saved direction for solitary physical service. | 772 |
+| 773 · native-split-use-scarcity-forced-contact | [Frozen assay and full archive](experiments/773-native-split-use-scarcity-forced-contact/) | Actual one-seed vacancy propagation resolves a balanced cycle but not independent connected scopes. | 773 |
 
 ## Consolidation rule
 
