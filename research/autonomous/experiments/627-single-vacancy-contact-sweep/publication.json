@@ -1,0 +1,11 @@
+{
+  "ident": 627,
+  "slug": "single-vacancy-contact-sweep",
+  "verdict": "One real travelling vacancy contact removes broad parallel actuation, replacing it with exact paid search and return.",
+  "bundle_sha256": "7ddd0f6442f095550f6de1d384bf072c8d92ef21f52a858af7ab6453e5bff827",
+  "bytes": 8933,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

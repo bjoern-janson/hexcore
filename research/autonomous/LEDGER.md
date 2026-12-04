@@ -630,6 +630,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 624 · reusable-physical-source-witness | [Frozen assay and full archive](experiments/624-reusable-physical-source-witness/) | Real initially locked source scope allows old evidence reuse; later locks and equal endpoint observations do not authenticate the hidden interval. | 624 |
 | 625 · conserved-aggregate-witness | [Frozen assay and full archive](experiments/625-conserved-aggregate-witness/) | Real conservative dynamics can retain an aggregate witness while all individuals change, but hidden sources and position-sensitive actions remain distinct. | 625 |
 | 626 · conserved-witness-to-service | [Frozen assay and full archive](experiments/626-conserved-witness-to-service/) | A real local exclusion sweep achieves an exact constructive deadline from aggregate stock without first observing positions. | 626 |
+| 627 · single-vacancy-contact-sweep | [Frozen assay and full archive](experiments/627-single-vacancy-contact-sweep/) | One real mobile contact can replace wide parallel actuation, but it pays an exact search-return deadline price. | 627 |
 
 ## Consolidation rule
 
