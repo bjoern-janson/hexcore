@@ -1471,6 +1471,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1465 · native-split-use-scarcity-binding-relief-live-operator-passing-low-work-waveform-falsification | [Frozen assay and full archive](experiments/1465-native-split-use-scarcity-binding-relief-live-operator-passing-low-work-waveform-falsification/) | Unchanged stock defeats the formed force basis even in the tight reversal exception. | 1465 |
 | 1466 · native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-asynchronous-rendezvous | [Frozen assay and full archive](experiments/1466-native-split-use-scarcity-binding-relief-live-operator-passing-return-grown-asynchronous-rendezvous/) | Real old returns build an asynchronous join while physical side identity and contention remain. | 1466 |
 | 1467 · native-split-use-scarcity-binding-relief-live-operator-passing-joined-load-self-carriage | [Frozen assay and full archive](experiments/1467-native-split-use-scarcity-binding-relief-live-operator-passing-joined-load-self-carriage/) | Real joined input energy removes the old carriage only with independent old body custody. | 1467 |
+| 1468 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-deceleration-carriage | [Frozen assay and full archive](experiments/1468-native-split-use-scarcity-binding-relief-live-operator-passing-earned-deceleration-carriage/) | Actual braking replaces one precharge without altering the old stop under a lawful residual brake. | 1468 |
 
 ## Consolidation rule
 
