@@ -1,0 +1,11 @@
+{
+  "ident": 1033,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-dwell-replaces-handshake",
+  "verdict": "Actual dwell restores ordinary liveness without a handshake, but under a slower clock and no bypass.",
+  "bundle_sha256": "f81e5b3d941ce2c0d11c5795aa0fbf0bfde64145c5d91e71e72ab37b58acfb28",
+  "bytes": 19043,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
