@@ -1,0 +1,11 @@
+{
+  "ident": 1389,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-real-end-boundary-for-variable-arity-fold",
+  "verdict": "Replace an operand count with an actual conveyed end boundary.",
+  "bundle_sha256": "13a4f8227d15833a825f7c3ce5b3e84e19d3cff4b69569d5b0da324fa3d77a90",
+  "bytes": 461533,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
