@@ -1,0 +1,11 @@
+{
+  "ident": 1276,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-overlapping-load-neutrals",
+  "verdict": "Departure of the last real load is too late under overlapping incompatible roles.",
+  "bundle_sha256": "3d9586b43686b6ddaaa1c278a6bc25b9eb16d9c58908b8f16e082974abdb2a9a",
+  "bytes": 7174,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
