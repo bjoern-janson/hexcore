@@ -1,0 +1,11 @@
+{
+  "ident": 1255,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-local-action-information-radius",
+  "verdict": "The necessary observation depends on the physical move it supports.",
+  "bundle_sha256": "fd15abc339515277d4459dd955fd82e5051701c689ea4c5b9a8d007dfad3cb7c",
+  "bytes": 112909,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
