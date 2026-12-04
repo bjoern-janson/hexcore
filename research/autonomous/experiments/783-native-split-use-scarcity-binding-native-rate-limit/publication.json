@@ -1,0 +1,11 @@
+{
+  "ident": 783,
+  "slug": "native-split-use-scarcity-binding-native-rate-limit",
+  "verdict": "A real rate cap creates warning time by changing the physical plant.",
+  "bundle_sha256": "d37367c56edd61f226fafc2eb072092b315aea588bbf0d9ef70d0e1ecd09b31e",
+  "bytes": 6924,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
