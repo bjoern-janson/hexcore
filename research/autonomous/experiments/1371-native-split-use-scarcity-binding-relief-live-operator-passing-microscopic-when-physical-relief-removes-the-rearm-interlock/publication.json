@@ -1,0 +1,11 @@
+{
+  "ident": 1371,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-when-physical-relief-removes-the-rearm-interlock",
+  "verdict": "Find when actual relief makes a separate receiver guard redundant.",
+  "bundle_sha256": "141f219c965cbe5a22ba1e66cecd108294106129dcbc0c12344f8dd16079be16",
+  "bytes": 323741,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
