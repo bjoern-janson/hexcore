@@ -1,0 +1,11 @@
+{
+  "ident": 613,
+  "slug": "native-phase-outlet",
+  "verdict": "One real common field plus directly coupled local transfer can replace transient dual emission; a lag or independently changed local law defeats it.",
+  "bundle_sha256": "2ada9f1e9d7eac907749d8587ea5d78cabfdb88badf06f74243b31abcd923e4a",
+  "bytes": 22101,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

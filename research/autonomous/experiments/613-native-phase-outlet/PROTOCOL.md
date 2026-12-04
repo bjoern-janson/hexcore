@@ -1,0 +1,3 @@
+# 613. Can the actual phase of each outlet replace transient dual emission?
+
+612 found true sequential updates can create a temporary need for two outputs even at same final width. Instead keep one real shared input field, and let each genuine outlet's existing transition physically switch its own transfer function as it updates. The common field still reaches all, local output still changes at its actual required instant. Test whether this uses one mode without needing a separate inventoried phase vector or forecast. Compare a true local physically coupled transform, a false/stale phase guess, a fixed ordinary untransformed outlet, and exact independent output/channel accounting. No output counted merely because the final state aligns.
