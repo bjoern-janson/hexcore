@@ -1,0 +1,11 @@
+{
+  "ident": 1519,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-exact-drift-blockage-audit-bound",
+  "verdict": "Exact absence certificate requires k(B+1)+(k\u22121)S paid probes in equal-cost fixed-scope drift and obstruction model; geometry adds work or makes it impossible.",
+  "bundle_sha256": "aeb9be95375e2eeba1ad1ed2eed2478613186d424a68b3c39a61e5312a7e53cd",
+  "bytes": 12441,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
