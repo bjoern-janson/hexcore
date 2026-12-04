@@ -1,0 +1,11 @@
+{
+  "ident": 824,
+  "slug": "native-split-use-scarcity-binding-relief-observational-ports",
+  "verdict": "Exact port partitions identify when a real rewrite needs no concurrency evidence.",
+  "bundle_sha256": "b802981ffe49b6f484643277165e7aaacac9b06e10b7a2217c44e130f4be7967",
+  "bytes": 9106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

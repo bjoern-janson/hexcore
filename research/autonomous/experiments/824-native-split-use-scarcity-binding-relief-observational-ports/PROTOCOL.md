@@ -1,0 +1,3 @@
+# 824: Can a less demanding real interface remove concurrency evidence?
+
+Study 823 needed records when live service observed a distinction erased by a local rewrite. Test elimination by physical interface rather than more coding: expose only the actual simultaneous roles the medium must support. Which safe equal-stock rewrites commute with each offered local or paired use, including both its real success bit and post-use stock? Distinguish genuinely observationally equivalent ports from simply hiding real work. If every local phase commutes, verify arbitrary interleaving in the restricted interface; if only the endpoint commutes, search an intermediate failure. No universal preservation claim beyond the supplied external roles.
