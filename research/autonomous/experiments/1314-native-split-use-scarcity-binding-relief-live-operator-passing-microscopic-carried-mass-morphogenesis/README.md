@@ -1,0 +1,5 @@
+# Study 1314: carrying more real spare support can prevent its use
+
+Each unit actually carried adds work to every microstep. Formation consumes a real carried unit and changes the next stroke's mass. Across 1,620 fixtures, the nominal massless counterfactual completes 540 and all physically carried stock 253. In 72 fixtures, deliberately leaving some units at the real depot succeeds where carrying all fails; in 22 the overloaded carrier cannot take its first step. Fixed pre-distribution completes 174 and ideal known placement 787. Stored previous geometry can help a physically separate later reverse or novel task, but cannot conjure missing transport.
+
+In the uniform positive-work and unrestricted-time subcase, if the full-load first step is too expensive, reachable distance is zero. Otherwise the exact maximum is the sum of per-stock-phase affordable lengths as each actual stalled deposition lightens the remaining stock. Checked 210 closed cases. More supported options pose a real burden before any supporting site can actually be reached.

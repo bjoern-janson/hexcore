@@ -1317,6 +1317,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1311 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-real-foothold | [Frozen assay and full archive](experiments/1311-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-real-foothold/) | Test actual support formation from a real underpowered stroke. | 1311 |
 | 1312 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-retained-strain | [Frozen assay and full archive](experiments/1312-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-retained-strain/) | Spend genuine residual contact strain on structural preparation. | 1312 |
 | 1313 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-plastic-support | [Frozen assay and full archive](experiments/1313-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-plastic-support/) | Accumulate paid real stalled work into durable footholds. | 1313 |
+| 1314 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-mass-morphogenesis | [Frozen assay and full archive](experiments/1314-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-mass-morphogenesis/) | Test when real stored support mass prevents the first needed move. | 1314 |
 
 ## Consolidation rule
 
