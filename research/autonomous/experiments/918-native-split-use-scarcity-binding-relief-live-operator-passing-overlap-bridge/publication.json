@@ -1,0 +1,11 @@
+{
+  "ident": 918,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-overlap-bridge",
+  "verdict": "One real class-changing bridge removes the safe separator; a true neutral bridge adds speed without changing eventual reach.",
+  "bundle_sha256": "02b2d59f237afa4d37424c785aa050651904546114e7b3ad53443b4864b9172f",
+  "bytes": 39906,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

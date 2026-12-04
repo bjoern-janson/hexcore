@@ -921,6 +921,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 915 · native-split-use-scarcity-binding-relief-live-operator-passing-frozen-flank-certificate | [Frozen assay and full archive](experiments/915-native-split-use-scarcity-binding-relief-live-operator-passing-frozen-flank-certificate/) | Genuinely frozen exterior material can certify arbitrary interior reordering; mere flank counts and real boundary breaches can fail. | 915 |
 | 916 · native-split-use-scarcity-binding-relief-live-operator-passing-overlapping-certificate-scope | [Frozen assay and full archive](experiments/916-native-split-use-scarcity-binding-relief-live-operator-passing-overlapping-certificate-scope/) | Two individually safe physical scopes can fail at their overlap; true revalidation restores bounded composition. | 916 |
 | 917 · native-split-use-scarcity-binding-relief-live-operator-passing-reactivation-evidence | [Frozen assay and full archive](experiments/917-native-split-use-scarcity-binding-relief-live-operator-passing-reactivation-evidence/) | Honest current readiness and flank counts can fail to renew an older blanket scope after actual safe intervening work. | 917 |
+| 918 · native-split-use-scarcity-binding-relief-live-operator-passing-overlap-bridge | [Frozen assay and full archive](experiments/918-native-split-use-scarcity-binding-relief-live-operator-passing-overlap-bridge/) | One real class-changing bridge removes the safe separator; a true neutral bridge adds speed without changing eventual reach. | 918 |
 
 ## Consolidation rule
 
