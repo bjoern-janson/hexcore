@@ -1,0 +1,11 @@
+{
+  "ident": 1431,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-future-null-relevance-depth",
+  "verdict": "A physical coupling chain determines the exact minimum independent changes that can reveal relevance.",
+  "bundle_sha256": "206af7dd66b498dfb406fbf69e12b80df3508e401a010e7e70a0c907bd94fcf4",
+  "bytes": 20492,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
