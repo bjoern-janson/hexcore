@@ -1,0 +1,11 @@
+{
+  "ident": 1261,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-approximate-correction-latency",
+  "verdict": "An exact locality limit does not by itself imply poor approximate service.",
+  "bundle_sha256": "44a12126acda4b76702119dcb8ba3a1ed11f41ad2a9e8db142ac5859cdcf8076",
+  "bytes": 91517,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
