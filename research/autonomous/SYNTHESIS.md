@@ -408,3 +408,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## Useful new force directions without a separate teacher
 
 [Consolidation 146](consolidations/146.md) shows that the same incoming stock can settle into usable directions it did not arrive with, through genuine spring work and structural asymmetry. This removes a separate direction teacher within the fixture, not the physical work or prior geometry. An old operation can coexist after the new structure seats, but failed to survive through every tested one-sided training contact that produced useful new actions.
+
+## A transferred physical action is not necessarily a useful adaptive advantage
+
+[Consolidation 147](consolidations/147.md) closes the learned-force superiority claim: truly held-out jobs did use the physically formed geometry, but ordinary isotropic apparatus wins overall and unchanged stock wins the tightly priced reversal exception. What carries across substrates is a narrower principle. Genuinely coupled contact may replace separate direction selection; genuine energy capture may replace a task-specific charge; a known finite family of pressures can use one deferred physical reserve. None of those substitutions grants arbitrary future simultaneous custody, free work, or prediction.

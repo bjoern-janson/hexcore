@@ -1666,3 +1666,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 145](consolidations/145.md) covers studies 1441–1450. [Integration 132](integration/duty-formed-guard-integration/) composes authentic returned stock, actually formed local reference shapes and scoped old-load-preserving physical alteration. Resume from [1451](frontier/1451-protocol.md).
 
 [Consolidation 146](consolidations/146.md) covers studies 1451–1460. [Integration 133](integration/live-load-relative-basis-integration/) retains old function after passive orientation, but not during the tested one-sided grip. Resume from the [1461 preflight](frontier/1461-protocol.md).
+
+[Consolidation 147](consolidations/147.md) covers studies 1461–1470. [Integration 134](integration/earned-recurrent-body-integration/) tests real recharge, later pressure routing and true paid portable rearm. Resume from [1471](frontier/1471-protocol.md).
