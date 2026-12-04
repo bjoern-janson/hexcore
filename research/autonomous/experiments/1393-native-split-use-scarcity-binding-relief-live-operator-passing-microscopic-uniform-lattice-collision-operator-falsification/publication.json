@@ -1,0 +1,11 @@
+{
+  "ident": 1393,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-uniform-lattice-collision-operator-falsification",
+  "verdict": "Test learned obstruction placement in a uniform nonlinear collision medium.",
+  "bundle_sha256": "a4ff33fe0252322dcdec6ec590602e9ae33df2d2ac93100b60f93213a0bd345b",
+  "bytes": 55467,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
