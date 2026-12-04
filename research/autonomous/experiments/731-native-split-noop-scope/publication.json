@@ -1,0 +1,11 @@
+{
+  "ident": 731,
+  "slug": "native-split-noop-scope",
+  "verdict": "An observed zero does not authorize reopening under a live future operand.",
+  "bundle_sha256": "22698b2d49b684fbf1442726c3c31f441a0b94dee561ef0dfc12f0f1d5d7faa6",
+  "bytes": 6551,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
