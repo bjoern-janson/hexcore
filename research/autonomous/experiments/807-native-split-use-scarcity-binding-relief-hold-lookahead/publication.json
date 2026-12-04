@@ -1,0 +1,11 @@
+{
+  "ident": 807,
+  "slug": "native-split-use-scarcity-binding-relief-hold-lookahead",
+  "verdict": "A real berth can buy time for a genuine cue.",
+  "bundle_sha256": "768e2b7187bac16b4100504965a6547fe1fa8eef2f6dafd4fa5198402ae1ad0d",
+  "bytes": 6497,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

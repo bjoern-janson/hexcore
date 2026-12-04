@@ -1,0 +1,2 @@
+# 807: Can an actual intermediate wait replace knowing which deadline will matter?
+806 found a true timed capture cut on a single-successor path. Keep the actual active token and look for a physically neutral hold at the near site before accepting or continuing. Compare authentic cue after creation, changed slack, true borrowed buffer and nonconsumptive near work. Determine the exact physical timing margin where waiting eliminates the need for early prediction and where neither cue nor stock suffices. Charge retained lane and real reserved time.
