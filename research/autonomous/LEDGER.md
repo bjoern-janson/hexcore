@@ -1220,6 +1220,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1214 · native-split-use-scarcity-binding-relief-live-operator-passing-nondestructive-stage-onset-contact | [Frozen assay and full archive](experiments/1214-native-split-use-scarcity-binding-relief-live-operator-passing-nondestructive-stage-onset-contact/) | A real non-destructive contact can replace the information from collapse. | 1214 |
 | 1215 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-onset-asynchronous-custody | [Frozen assay and full archive](experiments/1215-native-split-use-scarcity-binding-relief-live-operator-passing-stage-onset-asynchronous-custody/) | A held pulse did not fix asynchronous readiness. | 1215 |
 | 1216 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling | [Frozen assay and full archive](experiments/1216-native-split-use-scarcity-binding-relief-live-operator-passing-stage-pulse-actuation-without-sampling/) | A real pulse can replace a poll by doing the actual hop. | 1216 |
+| 1217 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-repeated-pulse-can-prematurely-spend-option | [Frozen assay and full archive](experiments/1217-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-repeated-pulse-can-prematurely-spend-option/) | A truthful trigger can be a bad commitment when service recurs. | 1217 |
 
 ## Consolidation rule
 
