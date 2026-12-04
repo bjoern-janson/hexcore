@@ -1,0 +1,11 @@
+{
+  "ident": 1026,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-topological-motion-cut-transfer",
+  "verdict": "Real scoped holding helps a closed ring and shared overlap, but useful cardinality and fixed placement are topology-dependent.",
+  "bundle_sha256": "c3d12e6769d4c9039a883a48ba614f4d0b77500995b38a67cf145d95262e4003",
+  "bytes": 42028,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
