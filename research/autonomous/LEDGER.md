@@ -1380,6 +1380,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1374 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-demand-change-without-separate-reverse-bath | [Frozen assay and full archive](experiments/1374-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-demand-change-without-separate-reverse-bath/) | Test whether ordinary use supplies the missing reverse trigger. | 1374 |
 | 1375 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-last-real-load-versus-reverse-flow-reset | [Frozen assay and full archive](experiments/1375-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-last-real-load-versus-reverse-flow-reset/) | Use actual in-scope loads to inhibit premature reset. | 1375 |
 | 1376 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-leading-load-inhibition | [Frozen assay and full archive](experiments/1376-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-formed-leading-load-inhibition/) | Form a physical inhibitor with an earlier actual piece. | 1376 |
+| 1377 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-budgeted-leading-wave-versus-carried-inhibitor | [Frozen assay and full archive](experiments/1377-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-budgeted-leading-wave-versus-carried-inhibitor/) | Use paid wave work instead of parked guard cargo. | 1377 |
 
 ## Consolidation rule
 
