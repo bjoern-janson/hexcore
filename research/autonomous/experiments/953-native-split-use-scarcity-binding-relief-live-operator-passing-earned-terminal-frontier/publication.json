@@ -1,0 +1,11 @@
+{
+  "ident": 953,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-earned-terminal-frontier",
+  "verdict": "True terminal contact can replace a cut timer only together with real cleared scope and same-tick action.",
+  "bundle_sha256": "dea227c2f7d018684bad599fdda684e11b5c208f83032b74f2843682ff8e9f21",
+  "bytes": 12944,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

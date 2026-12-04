@@ -956,6 +956,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 950 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-capture-integration | [Frozen assay and full archive](experiments/950-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-capture-integration/) | Real local capture composes with a real collar, while fresh omniscience cannot replace missing contact reach. | 950 |
 | 951 · native-split-use-scarcity-binding-relief-live-operator-passing-carrier-exclusion-cut | [Frozen assay and full archive](experiments/951-native-split-use-scarcity-binding-relief-live-operator-passing-carrier-exclusion-cut/) | A real moving body and a fixed cut can replace a supplied two-endpoint capture aperture. | 951 |
 | 952 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut | [Frozen assay and full archive](experiments/952-native-split-use-scarcity-binding-relief-live-operator-passing-transient-exclusion-cut/) | A cut need only last through the actual acquisition frontier, not remain permanently closed. | 952 |
+| 953 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-terminal-frontier | [Frozen assay and full archive](experiments/953-native-split-use-scarcity-binding-relief-live-operator-passing-earned-terminal-frontier/) | True terminal contact can replace a cut timer only together with real cleared scope and same-tick action. | 953 |
 
 ## Consolidation rule
 
