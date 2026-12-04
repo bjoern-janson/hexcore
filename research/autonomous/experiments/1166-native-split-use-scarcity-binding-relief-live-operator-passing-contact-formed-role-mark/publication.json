@@ -1,0 +1,11 @@
+{
+  "ident": 1166,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-role-mark",
+  "verdict": "Contact-formed marks reduce repeated work but cannot discover a never-tried direction.",
+  "bundle_sha256": "ca8a2aee606d472416583e1f1cbe96e016a208c1aa5ece064278a224c030f209",
+  "bytes": 87859,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

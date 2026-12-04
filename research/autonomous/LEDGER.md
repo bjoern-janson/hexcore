@@ -1169,6 +1169,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1163 · native-split-use-scarcity-binding-relief-live-operator-passing-one-coordinate-cam-branching | [Frozen assay and full archive](experiments/1163-native-split-use-scarcity-binding-relief-live-operator-passing-one-coordinate-cam-branching/) | A one-dimensional link needs actual physical branching to serve some three-role futures. | 1163 |
 | 1164 · native-split-use-scarcity-binding-relief-live-operator-passing-role-formed-third-branch | [Frozen assay and full archive](experiments/1164-native-split-use-scarcity-binding-relief-live-operator-passing-role-formed-third-branch/) | A reachable real role guide can supply the missing branch without stored selector state. | 1164 |
 | 1165 · native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-third-role-contact | [Frozen assay and full archive](experiments/1165-native-split-use-scarcity-binding-relief-live-operator-passing-unlabeled-third-role-contact/) | Live labels and genuine reach remain distinct once the guide is unlabeled. | 1165 |
+| 1166 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-role-mark | [Frozen assay and full archive](experiments/1166-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-role-mark/) | Contact-formed marks reduce repeated work but cannot discover a never-tried direction. | 1166 |
 
 ## Consolidation rule
 
