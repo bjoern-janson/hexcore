@@ -793,6 +793,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 787 · native-split-use-scarcity-binding-oneway-theorem | [Frozen assay and full archive](experiments/787-native-split-use-scarcity-binding-oneway-theorem/) | One genuine direction removes foreknowledge throughout the fixed two-seat unit model. | 787 |
 | 788 · native-split-use-scarcity-binding-relief-order | [Frozen assay and full archive](experiments/788-native-split-use-scarcity-binding-relief-order/) | A true transitive ordered relief topology exactly supports ordinary nested first fit. | 788 |
 | 789 · native-split-use-scarcity-binding-relief-changes | [Frozen assay and full archive](experiments/789-native-split-use-scarcity-binding-relief-changes/) | Genuine changing later topology restores opposite required first moves. | 789 |
+| 790 · native-split-use-scarcity-binding-relief-scope-integration | [Frozen assay and full archive](experiments/790-native-split-use-scarcity-binding-relief-scope-integration/) | A preserved edge can still fail when an intervening operation really fills its receiving berth. | 790 |
 
 ## Consolidation rule
 
