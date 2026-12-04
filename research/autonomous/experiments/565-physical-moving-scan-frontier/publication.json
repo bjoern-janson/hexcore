@@ -1,0 +1,11 @@
+{
+  "ident": 565,
+  "slug": "physical-moving-scan-frontier",
+  "verdict": "Exact moving cut sometimes lowers peak held edges; ignoring the temporarily needed overlap underprices many real safe frontier transitions.",
+  "bundle_sha256": "e324fafa9370d07926d69928c630bf327594075e152c6b1c29e7daa4de143eef",
+  "bytes": 33148,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
