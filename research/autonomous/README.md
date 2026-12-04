@@ -189,3 +189,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 083](consolidations/083.md) records the independent work-receipt lower bound, a real intermediate coexecution test, and the negative integration of fit learning with flexible prework.
 
 [Consolidation 084](consolidations/084.md) records exact blind approximation, late correction aliases, and a real reversible search with genuine fit capture.
+
+[Consolidation 085](consolidations/085.md) compares finite periodic search, stock-dependent recursion, real rendezvous and one-medium splice search.

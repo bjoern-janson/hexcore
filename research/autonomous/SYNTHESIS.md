@@ -228,3 +228,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [083: productive scope](consolidations/083.md) unifies concrete differences between a missing record, an unavailable observation and an infeasible corrective action without claiming that the distinctions all collapse.
 
 [084: chance, fit and real orbit](consolidations/084.md) separates old evidence from current constructive capacity and distinguishes observation width from the cost of interacting sequentially.
+
+[085: actual growing orbits](consolidations/085.md) separates simultaneous medium count, retained scope, observation, time and the cost of compiling actual geometric support.

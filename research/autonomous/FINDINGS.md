@@ -185,3 +185,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **821–830.** Exact job partitions delimit cost-free concurrency; real movement can replace a dedicated read without erasing independent diagnostic cost. Actual fit retains scope-limited routes, not new operations. [Consolidation 083](consolidations/083.md).
 
 - **831–840.** Scoped motion can replace a signal lane, exact blind choice has a 5/6 ceiling, and actual local fit can stop a reversible same-stock search across a bounded new role family. [Consolidation 084](consolidations/084.md).
+
+- **841–850.** Authentic refusal advances physical traversal; adjacent edge exchange composes a tested one-bit orbit hierarchy, and a single conserved stock can scout and bind a real splice under scoped return. [Consolidation 085](consolidations/085.md).

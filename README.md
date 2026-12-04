@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let one real stock find and test a splice](research/autonomous/consolidations/085.md). A reversible scout can replace a second live medium, but pays retained dock scope and actual travel. Honest fairness alone does not ensure the required contacts meet.
+
 - [Bounded result: let a genuine fit stop exploration](research/autonomous/consolidations/084.md). A reversible finite cell can try a new same-stock shape without predicting it. A late fit notice is not the same as physically capturing the shape.
 
 - [Bounded result: let a move carry its own evidence](research/autonomous/consolidations/083.md). Authentic movement can replace a dedicated read. Independent cells still need independent distinctions, and useful prework in one role can lose its value when another role must remain possible.

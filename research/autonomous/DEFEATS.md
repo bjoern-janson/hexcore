@@ -173,3 +173,5 @@ Verified entries will be appended with their backfilled evidence.
 - **821–830.** Safe prefixes as safe continuations, full current stock as all lifetime evidence, one productive receipt as interchangeable multi-cell information, and single-role prework as useful under reversal all fail controlled probes. [Consolidation 083](consolidations/083.md).
 
 - **831–840.** Physical expiry as better than honest feasibility, present occupancy as provenance, reversible contact as automatically prefix-safe, fixed scratch as exact, sampled cross-cell sharing as guaranteed advantage and a truthful old fit as currently captured all fail controls. [Consolidation 084](consolidations/084.md).
+
+- **841–850.** Movement as a surrogate for refusal, small fixed phase circuits as universal at scale, table compression as sensor removal, fair advancement as guaranteed paired coverage and an old match as live authority all fail controls. [Consolidation 085](consolidations/085.md).
