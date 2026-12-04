@@ -1,0 +1,11 @@
+{
+  "ident": 1459,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-teacherless-passive-basis-growth",
+  "verdict": "Actual sequential passive shaping builds a useful force basis without teacher signal under real physical perturbation.",
+  "bundle_sha256": "e5800ce94d8c4175d6747116e7f6e90ea8e3eb709d43ce478bccda0b3431c3b5",
+  "bytes": 1575649,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
