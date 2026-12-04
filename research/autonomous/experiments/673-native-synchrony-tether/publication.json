@@ -1,0 +1,11 @@
+{
+  "ident": 673,
+  "slug": "native-synchrony-tether",
+  "verdict": "A true simultaneous skew clamp is earliest feasible without forecasting offers; stale independent gating can deadlock.",
+  "bundle_sha256": "58db0f253237f49d4dd965740a2fefb4ec10b52d4ac1988b3251eab2f8327544",
+  "bytes": 47020,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
