@@ -1,0 +1,11 @@
+{
+  "ident": 614,
+  "slug": "actual-side-information-code",
+  "verdict": "A conventional zero-error code prices true local side information; a common code can require extra capacity solely because real contact-loss scope is unknown.",
+  "bundle_sha256": "6df8074ece647a69e36449b99583c9af563ec27745a2884932d742d098eddcea",
+  "bytes": 7425,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

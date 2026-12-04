@@ -1,0 +1,3 @@
+# 614. Price shared drive using exact side-information bounds
+
+Relate 613's local phase outlet to conventional zero-error broadcast coding. Verify what genuine local information eliminates from the common signal and how that reduction fails when physical contacts are absent or lie. Test all three-outlet binary side-information graphs, exact nonlinear source-code symbol capacity, a strong conventional exact linear comparator, and codes robust to one real side-contact removal unknown to the sender. Distinguish true side information from an unverified physical report. Computational coding truth about fixed local discriminators is separate from ability to form those discriminators.

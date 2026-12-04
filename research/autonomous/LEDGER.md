@@ -617,6 +617,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 611 · formed-signal-bonds | [Frozen assay and full archive](experiments/611-formed-signal-bonds/) | Real contact forms safe compatible broadcast components; stale agreement fails under differential change or environmental alias. | 611 |
 | 612 · actual-common-transform | [Frozen assay and full archive](experiments/612-actual-common-transform/) | Real shared transforms preserve old equality without rechecking; serial versions with equal endpoints can have strictly higher transient support requirements. | 612 |
 | 613 · native-phase-outlet | [Frozen assay and full archive](experiments/613-native-phase-outlet/) | Real outlet phases can convert a retained common input to distinct timely outputs without transient dual emission, subject to correct physical binding. | 613 |
+| 614 · actual-side-information-code | [Frozen assay and full archive](experiments/614-actual-side-information-code/) | Classical zero-error side-information cost can rise when physical loss scope is unknown, even if every individually known loss has a smaller code. | 614 |
 
 ## Consolidation rule
 
