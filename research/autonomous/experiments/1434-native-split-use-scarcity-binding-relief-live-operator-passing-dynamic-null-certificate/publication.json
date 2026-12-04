@@ -1,0 +1,11 @@
+{
+  "ident": 1434,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-null-certificate",
+  "verdict": "Steady-state null is not a dynamic removal certificate.",
+  "bundle_sha256": "237b65e161e6190aaba54c17dc9f3a069219237f75e8168a8e67be42936bbedd",
+  "bytes": 949553,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
