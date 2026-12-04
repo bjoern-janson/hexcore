@@ -1,0 +1,11 @@
+{
+  "ident": 638,
+  "slug": "coupled-corrective-probe",
+  "verdict": "Genuinely slot-local corrective feedback matches immediate arbitrary coupling within this one-probe family; piece-local and separate work lose.",
+  "bundle_sha256": "998a6c604779290cf6beb0c73944349d5370c741ae204041e7cd41033cecf743",
+  "bytes": 10062,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

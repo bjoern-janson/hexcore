@@ -641,6 +641,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 635 · constrained-local-fusion-capacity | [Frozen assay and full archive](experiments/635-constrained-local-fusion-capacity/) | Actual inlet compatibility rather than piece or port counts bounds productive same-tick fusion. | 635 |
 | 636 · minimum-inlet-recourse | [Frozen assay and full archive](experiments/636-minimum-inlet-recourse/) | One real coupled reroute often repairs insufficient matching; coarse local selection and unavailable simultaneous actuation matter. | 636 |
 | 637 · minimum-corrective-inlet-probe | [Frozen assay and full archive](experiments/637-minimum-corrective-inlet-probe/) | Actual correction certificates are strictly weaker than graph identification in all nontrivial tested ambiguity classes; exact timing is separately needed. | 637 |
+| 638 · coupled-corrective-probe | [Frozen assay and full archive](experiments/638-coupled-corrective-probe/) | Real shared-slot feedback attains the arbitrary one-probe immediate-actuation bound in the tested family, unlike piece-local contact. | 638 |
 
 ## Consolidation rule
 
