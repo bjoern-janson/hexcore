@@ -1,0 +1,11 @@
+{
+  "ident": 1256,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-visibility-scaling-with-conserved-stock",
+  "verdict": "Necessary local view grows in tested conserved-stock rings.",
+  "bundle_sha256": "d07c1c0556fd47cebba28a72edbdf3e1e3818736c7bb784ce7fd7353f5282305",
+  "bytes": 9588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
