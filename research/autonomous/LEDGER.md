@@ -642,6 +642,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 636 · minimum-inlet-recourse | [Frozen assay and full archive](experiments/636-minimum-inlet-recourse/) | One real coupled reroute often repairs insufficient matching; coarse local selection and unavailable simultaneous actuation matter. | 636 |
 | 637 · minimum-corrective-inlet-probe | [Frozen assay and full archive](experiments/637-minimum-corrective-inlet-probe/) | Actual correction certificates are strictly weaker than graph identification in all nontrivial tested ambiguity classes; exact timing is separately needed. | 637 |
 | 638 · coupled-corrective-probe | [Frozen assay and full archive](experiments/638-coupled-corrective-probe/) | Real shared-slot feedback attains the arbitrary one-probe immediate-actuation bound in the tested family, unlike piece-local contact. | 638 |
+| 639 · multiple-local-corrective-contacts | [Frozen assay and full archive](experiments/639-multiple-local-corrective-contacts/) | Two independent true local views do not guarantee a unique physical repair; some scopes require a genuinely shared fact or authority. | 639 |
 
 ## Consolidation rule
 

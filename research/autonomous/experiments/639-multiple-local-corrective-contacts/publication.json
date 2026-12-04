@@ -1,0 +1,11 @@
+{
+  "ident": 639,
+  "slug": "multiple-local-corrective-contacts",
+  "verdict": "Exhaustive truthful local reads still cannot replace cross-slot coordination in 15 genuine ambiguity scopes.",
+  "bundle_sha256": "0458bf82b5cca89c14f4c8b789a6fc6e90dd19d6d6cc1483a62b5bf84fcb77ef",
+  "bytes": 11513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
