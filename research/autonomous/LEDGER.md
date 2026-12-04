@@ -648,6 +648,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 642 · ternary-or-two-real-receipts | [Frozen assay and full archive](experiments/642-ternary-or-two-real-receipts/) | Two actual raw bits can fail where one deliberately shaped ternary distinction suffices; useful information depends on its partition of states. | 642 |
 | 643 · formed-ternary-contact-statistic | [Frozen assay and full archive](experiments/643-formed-ternary-contact-statistic/) | Exact constructive ternary signaling needs three genuine contact dependencies; simple counts and first-contact order are defeated. | 643 |
 | 644 · native-pair-orientation-code | [Frozen assay and full archive](experiments/644-native-pair-orientation-code/) | Exact ternary correction is the physical pair-versus-complement orientation quotient, replacing a sender lookup under genuine geometry. | 644 |
+| 645 · native-pair-translation-repair | [Frozen assay and full archive](experiments/645-native-pair-translation-repair/) | Actual pair displacement and local physical translation remove both arbitrary lookup tables in the scoped three-slot geometry. | 645 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 645,
+  "slug": "native-pair-translation-repair",
+  "verdict": "Actual complement-pair geometry permits a receiver to translate its true contact to the needed partner without an arbitrary layout table.",
+  "bundle_sha256": "46e3b5d91bc0f3cc7a13ee9ad7e3afbf39f216e024493c3a68af4d76ec6ef5d9",
+  "bytes": 14262,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
