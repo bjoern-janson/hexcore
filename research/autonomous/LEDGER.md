@@ -905,6 +905,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 899 · native-split-use-scarcity-binding-relief-live-operator-passing-keep-moving | [Frozen assay and full archive](experiments/899-native-split-use-scarcity-binding-relief-live-operator-passing-keep-moving/) | A true centerward roundtrip lets certified seven-slot boards keep moving without losing tested future readiness. | 899 |
 | 900 · native-split-use-scarcity-binding-relief-live-operator-passing-autonomous-readiness-integration | [Frozen assay and full archive](experiments/900-native-split-use-scarcity-binding-relief-live-operator-passing-autonomous-readiness-integration/) | Target-free formation and actual loan recurrency compose in the bounded seven-slot line; the same certificate blocks a required role at six. | 900 |
 | 901 · native-split-use-scarcity-binding-relief-live-operator-passing-phase-scoped-certificate | [Frozen assay and full archive](experiments/901-native-split-use-scarcity-binding-relief-live-operator-passing-phase-scoped-certificate/) | Deferred certification cannot rescue an excluded material role; two real standby pockets restore some branches, not all. | 901 |
+| 902 · native-split-use-scarcity-binding-relief-live-operator-passing-return-gated-pocket | [Frozen assay and full archive](experiments/902-native-split-use-scarcity-binding-relief-live-operator-passing-return-gated-pocket/) | An actual typed return can remove pocket choice in a six-slot family, but fixed maps lose to genuine flexibility after transfer. | 902 |
 
 ## Consolidation rule
 
