@@ -1,0 +1,11 @@
+{
+  "ident": 1196,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-protected-mouth-pressure-alias",
+  "verdict": "A direct gate is not protection when destructive pressure looks the same.",
+  "bundle_sha256": "6f0c1818404e5a8113380928a8a275949bd759ba09b7437cd0fafae71a198a33",
+  "bytes": 6089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
