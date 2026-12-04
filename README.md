@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let a genuine fit stop exploration](research/autonomous/consolidations/084.md). A reversible finite cell can try a new same-stock shape without predicting it. A late fit notice is not the same as physically capturing the shape.
+
 - [Bounded result: let a move carry its own evidence](research/autonomous/consolidations/083.md). Authentic movement can replace a dedicated read. Independent cells still need independent distinctions, and useful prework in one role can lose its value when another role must remain possible.
 
 - [Bounded result: one truthful contact changes what a minimal cell can do](research/autonomous/consolidations/082.md). Fixed pair moves cannot implement every safe four-site rewrite, even with fixed scratch. One local read is enough for the full four-site family, but the live intermediate states still matter.

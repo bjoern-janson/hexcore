@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–830 are published. Start after the newest completed ledger entry; study 831 is the first planned step after this checkpoint.
-2. The first 830 studies are consolidated. Consolidate at 840 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–840 are published. Start after the newest completed ledger entry; study 841 is the first planned step after this checkpoint.
+2. The first 840 studies are consolidated. Consolidate at 850 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -213,3 +213,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: productive evidence with real delay
 
 [083](consolidations/083.md) and [integration 070](integration/productive-evidence-changing-roles/) locate the paid boundaries of real contact, independent cells and after-contact learning. [Frozen study 831](frontier/831-protocol.md) tests whether actual local expiry can correct a late recipe without a relevance estimator.
+
+## Latest consolidation: reversible orbit and real fitting
+
+[084](consolidations/084.md) and [integration 071](integration/reversible-live-orbit/) give exact blind ceilings, local fit bounds, and a neutral same-stock orbit. [Frozen study 841](frontier/841-protocol.md) tests whether actual refusal plus a short circulating port pattern can replace the prescribed global order.

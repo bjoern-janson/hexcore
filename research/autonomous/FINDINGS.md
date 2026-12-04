@@ -183,3 +183,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **811–820.** Unit-wear singleton/pair use preserves an added readiness discrepancy; first-busy recovery with real capacity waiting composes. One truthful local occupancy check suffices for every otherwise unexpressible safe four-slot rewrite. [Consolidation 082](consolidations/082.md).
 
 - **821–830.** Exact job partitions delimit cost-free concurrency; real movement can replace a dedicated read without erasing independent diagnostic cost. Actual fit retains scope-limited routes, not new operations. [Consolidation 083](consolidations/083.md).
+
+- **831–840.** Scoped motion can replace a signal lane, exact blind choice has a 5/6 ceiling, and actual local fit can stop a reversible same-stock search across a bounded new role family. [Consolidation 084](consolidations/084.md).

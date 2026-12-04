@@ -171,3 +171,5 @@ Verified entries will be appended with their backfilled evidence.
 - **811–820.** Cue-based phase claims without matched suppression, added recovery as universally safe, pair atomicity as free, true branching as equivalent to fixed stop, fixed pair moves with arbitrary constant scratch as universal, and a safe final mapping as safe live execution all fail. [Consolidation 082](consolidations/082.md).
 
 - **821–830.** Safe prefixes as safe continuations, full current stock as all lifetime evidence, one productive receipt as interchangeable multi-cell information, and single-role prework as useful under reversal all fail controlled probes. [Consolidation 083](consolidations/083.md).
+
+- **831–840.** Physical expiry as better than honest feasibility, present occupancy as provenance, reversible contact as automatically prefix-safe, fixed scratch as exact, sampled cross-cell sharing as guaranteed advantage and a truthful old fit as currently captured all fail controls. [Consolidation 084](consolidations/084.md).

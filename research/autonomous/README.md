@@ -187,3 +187,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 082](consolidations/082.md) identifies pairwise safe recovery and a sharp four-site expressivity gap restored by one honest contact.
 
 [Consolidation 083](consolidations/083.md) records the independent work-receipt lower bound, a real intermediate coexecution test, and the negative integration of fit learning with flexible prework.
+
+[Consolidation 084](consolidations/084.md) records exact blind approximation, late correction aliases, and a real reversible search with genuine fit capture.
