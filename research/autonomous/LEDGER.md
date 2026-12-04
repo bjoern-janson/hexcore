@@ -598,6 +598,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 592 · bottleneck-exposed-conductance | [Frozen assay and full archive](experiments/592-bottleneck-exposed-conductance/) | A true downstream restriction changes usable compound capacity; re-reading raw mass at finer pulses cannot recover the missing boundary. | 592 |
 | 593 · shared-stock-capacity-alias | [Frozen assay and full archive](experiments/593-shared-stock-capacity-alias/) | Authentic branch-local capacities double-count one shared physical reserve; real contested spill preserves the full exact matched two-port option set. | 593 |
 | 594 · live-overlap-certificate | [Frozen assay and full archive](experiments/594-live-overlap-certificate/) | Live cross-port holding reveals hidden overlap; fewer held units require exactly more verified contacts under the single-certificate bound. | 594 |
+| 595 · live-certificate-as-preparation | [Frozen assay and full archive](experiments/595-live-certificate-as-preparation/) | Actual binding proof avoids repeat material engagements and protects primary work but cannot increase truly joint feasibility under contention. | 595 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 595,
+  "slug": "live-certificate-as-preparation",
+  "verdict": "Binding actual verified stock avoids duplicating the probe as acquisition; it reallocates priority but cannot help incompatible joint obligations.",
+  "bundle_sha256": "0457967591a61c62a10c9e17b6988e61812ccde1aa4a8b886a2501e62017f620",
+  "bytes": 17178,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

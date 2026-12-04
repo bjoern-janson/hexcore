@@ -1,0 +1,3 @@
+# 595. When is a real overlap certificate also the constructive preparation?
+
+594's true hold and probing move cost between custody and observation. Now actual primary A,B demand must be served after a third party can claim the same unreserved material. Test whether real allocations from the successful two-port certificate can be made directly usable instead of paying a separate acquisition. Compare nonbinding true B inspection under true A hold, lighter A hold and heavier nonbinding B inspection, actual binding A then B acquisition, and explicit full-world allocation oracle. Count success for existing obligations and all obligations including the competing real request: a primary advantage bought by starving a legitimate peer is not a universal benefit.
