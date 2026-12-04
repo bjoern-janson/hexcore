@@ -1,0 +1,11 @@
+{
+  "ident": 754,
+  "slug": "native-split-use-consumptive-reservation",
+  "verdict": "Simple fixed reserves do not match exact minimax across the tested finite plants.",
+  "bundle_sha256": "479eb2063a0a37f71635868764702aad1625b39e2dc3bf0eba15635b76987b73",
+  "bytes": 7674,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
