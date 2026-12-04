@@ -1,0 +1,11 @@
+{
+  "ident": 769,
+  "slug": "native-split-use-consumptive-minimum-seed",
+  "verdict": "Three actual held modes attain the matched guarantee; two cannot in the size-rule class.",
+  "bundle_sha256": "096cc106ba4de6edac8fbc2f22f185f9c1d427404c9758fbc6f0a98e5992f26b",
+  "bytes": 8939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
