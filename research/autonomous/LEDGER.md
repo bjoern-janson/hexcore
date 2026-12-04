@@ -1119,6 +1119,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1113 · native-split-use-scarcity-binding-relief-live-operator-passing-strong-preload-envelope | [Frozen assay and full archive](experiments/1113-native-split-use-scarcity-binding-relief-live-operator-passing-strong-preload-envelope/) | A matched zero-latency active preload dominates compliant passive opening. | 1113 |
 | 1114 · native-split-use-scarcity-binding-relief-live-operator-passing-independent-calendar-envelope | [Frozen assay and full archive](experiments/1114-native-split-use-scarcity-binding-relief-live-operator-passing-independent-calendar-envelope/) | Independent absolute deadlines restore the static envelope unless physical force capacity changes. | 1114 |
 | 1115 · native-split-use-scarcity-binding-relief-live-operator-passing-matched-peak-work-envelope | [Frozen assay and full archive](experiments/1115-native-split-use-scarcity-binding-relief-live-operator-passing-matched-peak-work-envelope/) | Recovered material work cannot replace a fixed total force capacity. | 1115 |
+| 1116 · native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work | [Frozen assay and full archive](experiments/1116-native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work/) | Direct transfer cannot substitute for enough physically available work. | 1116 |
 
 ## Consolidation rule
 

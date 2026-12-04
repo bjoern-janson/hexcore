@@ -1,0 +1,11 @@
+{
+  "ident": 1116,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work",
+  "verdict": "Direct transfer cannot substitute for enough physically available work.",
+  "bundle_sha256": "fd0f2fb9473761668c2752bb55bbb4a859af4e0037408519aae035276a0ab028",
+  "bytes": 13140,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
