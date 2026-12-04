@@ -1,0 +1,11 @@
+{
+  "ident": 1387,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-held-out-operator-formation-and-physical-transfer",
+  "verdict": "Falsify native operation transfer against ordinary constraint inference.",
+  "bundle_sha256": "ddcf5ec790ac226abc18f5a82a9f0ff4c4f9a85ffee361247ad777a499e1ac8a",
+  "bytes": 1795351,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
