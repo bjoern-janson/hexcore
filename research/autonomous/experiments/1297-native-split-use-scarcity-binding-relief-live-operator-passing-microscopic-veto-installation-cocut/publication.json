@@ -1,0 +1,11 @@
+{
+  "ident": 1297,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-veto-installation-cocut",
+  "verdict": "Real shared failure can turn a silent veto loss into a blocked installation.",
+  "bundle_sha256": "b686305d19438aab0c47b4ce4370c7871fb19f372b921f6382b981d93153f604",
+  "bytes": 9705,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

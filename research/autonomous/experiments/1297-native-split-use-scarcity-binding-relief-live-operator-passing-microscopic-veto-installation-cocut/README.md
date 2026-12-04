@@ -1,0 +1,5 @@
+# Study 1297: guard and material admission should fail together, not merely share a tail
+
+A finite edge fault is unsafe iff it cuts a possibly sole actual veto off from the interlock while preserving a real installation path. Independent confirmation: fix a surviving install path, protect those edges and the mandated physical dependencies, then find a minimum veto-source-to-target cut outside the protected set. Minimizing over real install paths exactly finds the smallest bypass. Merely sharing a downstream link does not prevent failure on a veto-only upstream link.
+
+A truly attached series dependency avoids all 384 tested scope/budget geometries, admits in 13,266 no-veto fault worlds, and keeps no separate duplicated signaling substrate. Full observed ideal admits in 19,161 such worlds. Routed independent and shared-short comparators allow false placement; even genuinely redundant full-graph veto paths are fault-safe in only 153 of the 384 geometries. This is safe fail-close in exchange for some availability and real geometry. The proof is at one physical action boundary, not a proof that a dependency remains live after prior travel.
