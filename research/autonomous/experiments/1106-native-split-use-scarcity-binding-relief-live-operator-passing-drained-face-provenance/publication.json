@@ -1,0 +1,11 @@
+{
+  "ident": 1106,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-drained-face-provenance",
+  "verdict": "A drained physical phase replaces a permanently private contact face at a deadline cost.",
+  "bundle_sha256": "4ed45375bbd7445f39f5c21756f85c6ec03eb4dc14bcf4015815cf157ba30aa0",
+  "bytes": 17409,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

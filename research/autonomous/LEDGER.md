@@ -1109,6 +1109,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1103 · native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key | [Frozen assay and full archive](experiments/1103-native-split-use-scarcity-binding-relief-live-operator-passing-output-borne-key/) | A service output can carry a unique key only at genuine contact. | 1103 |
 | 1104 · native-split-use-scarcity-binding-relief-live-operator-passing-event-opened-key-sleeve | [Frozen assay and full archive](experiments/1104-native-split-use-scarcity-binding-relief-live-operator-passing-event-opened-key-sleeve/) | Authentic claim contact can open its own protective custody. | 1104 |
 | 1105 · native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence | [Frozen assay and full archive](experiments/1105-native-split-use-scarcity-binding-relief-live-operator-passing-provenance-by-incidence/) | True exclusive incidence can replace a claim pulse mark. | 1105 |
+| 1106 · native-split-use-scarcity-binding-relief-live-operator-passing-drained-face-provenance | [Frozen assay and full archive](experiments/1106-native-split-use-scarcity-binding-relief-live-operator-passing-drained-face-provenance/) | A drained physical phase replaces a permanently private contact face at a deadline cost. | 1106 |
 
 ## Consolidation rule
 
