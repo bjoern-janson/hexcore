@@ -1,0 +1,2 @@
+# 803: Can true closed circulation replace an addressed support return?
+802's downstream-only chain moves all material into an absorbing terminal. Close the physical path into a ring and let the same real wear release circulate without origin/address tracking. Compare actual synchronous physics, serial local contacts, real rotating exposure vs fixed order, and ordinary no-wear mounted supports. Exhaust finite capacity states. Check whether indefinitely conserved circulation forms reusable simultaneously available support, not merely motion or late work.

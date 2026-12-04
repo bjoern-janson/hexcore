@@ -1,0 +1,11 @@
+{
+  "ident": 803,
+  "slug": "native-split-use-scarcity-binding-relief-closed-circulation",
+  "verdict": "Circulation does not ensure adjacent support.",
+  "bundle_sha256": "58d853702e31dd4020be6a50a03c549febaed92776f7ccbfba76f6aecaf4f17c",
+  "bytes": 9646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
