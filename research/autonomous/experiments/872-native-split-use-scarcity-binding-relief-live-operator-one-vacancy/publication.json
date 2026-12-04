@@ -1,0 +1,11 @@
+{
+  "ident": 872,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-one-vacancy",
+  "verdict": "Optimal physical filling never needs more than one temporary vacancy in this plant.",
+  "bundle_sha256": "352db4a1415bef7087c68030d27346a247632ddb728627ebb0bc7d776cb9f971",
+  "bytes": 26313,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

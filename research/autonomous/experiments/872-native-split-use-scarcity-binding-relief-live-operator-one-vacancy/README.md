@@ -1,0 +1,5 @@
+# 872: Optimal physical filling never needs more than one temporary vacancy in this plant
+
+In a balanced genuine bipartite refill, minimum total legal nontrivial moves equals ordinary minimum transport assignment distance. Pick a shortest pair that belongs to any optimal assignment. A shorter interior surplus or deficit would allow an equal-cost assignment exchange, so none occurs on its shortest path. Every intermediate target is full and source empty. Work backward along that true path, temporarily vacating one target and filling its neighbor, then move the first surplus. This realizes the lower bound while falling at most one below prior service. Exact breadth-first checks agree in all tested stocks and graphs. Naive nearest pairs still achieve reach with at most one vacancy but use extra real work in 404 three-unit cases; choosing the globally optimal pair remains ordinary coordination.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

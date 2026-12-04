@@ -875,6 +875,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 869 · native-split-use-scarcity-binding-relief-live-operator-matching-options | [Frozen assay and full archive](experiments/869-native-split-use-scarcity-binding-relief-live-operator-matching-options/) | An ambiguous matching can still force useful new work. | 869 |
 | 870 · native-split-use-scarcity-binding-relief-live-operator-integration | [Frozen assay and full archive](experiments/870-native-split-use-scarcity-binding-relief-live-operator-integration/) | Real local probes repair a learned operation only within an intact edit family. | 870 |
 | 871 · native-split-use-scarcity-binding-relief-live-operator-atom-flow | [Frozen assay and full archive](experiments/871-native-split-use-scarcity-binding-relief-live-operator-atom-flow/) | A whole interchangeable class can execute without a named source pairing. | 871 |
+| 872 · native-split-use-scarcity-binding-relief-live-operator-one-vacancy | [Frozen assay and full archive](experiments/872-native-split-use-scarcity-binding-relief-live-operator-one-vacancy/) | Optimal physical filling never needs more than one temporary vacancy in this plant. | 872 |
 
 ## Consolidation rule
 
