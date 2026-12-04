@@ -1,0 +1,11 @@
+{
+  "ident": 1023,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-previous-real-return-receipt",
+  "verdict": "A genuine previous return can be fully aliased and does not replace a currently relevant remote fact.",
+  "bundle_sha256": "61e064466d870bfa358ec1331035604c8af95f7ebf312b1eec1815de2a663c40",
+  "bytes": 238442,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
