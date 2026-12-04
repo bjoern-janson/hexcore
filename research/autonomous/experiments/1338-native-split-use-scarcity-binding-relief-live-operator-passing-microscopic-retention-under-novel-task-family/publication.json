@@ -1,0 +1,11 @@
+{
+  "ident": 1338,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retention-under-novel-task-family",
+  "verdict": "Future option value is certifiable within a known task family, not unrestricted novelty.",
+  "bundle_sha256": "d4bd3bcf6363982181a108e6d606131befd488ef6a0d1981215ee1052ab26b24",
+  "bytes": 8144,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,5 @@
+# Study 1338: present usefulness does not certify value under genuinely new tasks
+
+An unchanged previous policy remains valid when a real future extension only adds usable moves with no change to the original task semantics or observation uncertainty. Every chosen old archive survives all 384 such monotone extensions. Only 149 survive one unrelated task arriving with the same old code; in 221 some old-optimal code would survive by hindsight. Making an affordable genuine extra corrective act available raises fixed-code survival to 317 in those same novel scopes, while adding a paid pose clue raises it to 179. Extra observation outcomes may instead reduce a guarantee if genuinely ambiguous.
+
+A bounded known family permits robust code selection before the particular task is announced. In the flavor of genuinely unrestricted future demands that can force a distinct real correction at every old world, full retention is necessary by construction. This is a distinction between certifying a family and predicting which future will occur.
