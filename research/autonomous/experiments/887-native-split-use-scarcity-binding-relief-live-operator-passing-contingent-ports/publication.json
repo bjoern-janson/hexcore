@@ -1,0 +1,11 @@
+{
+  "ident": 887,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contingent-ports",
+  "verdict": "Affordable contingent service can be impossible even when every full demand sequence is affordable in hindsight.",
+  "bundle_sha256": "e164b78b213b6aafa97f93a82484be8038b8c94655deec1816cf2b4b6638f144",
+  "bytes": 21801,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
