@@ -1204,6 +1204,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1198 · native-split-use-scarcity-binding-relief-live-operator-passing-tariffed-laminar-affordances | [Frozen assay and full archive](experiments/1198-native-split-use-scarcity-binding-relief-live-operator-passing-tariffed-laminar-affordances/) | Laminar physical access may preserve feasibility without preserving cost. | 1198 |
 | 1199 · native-split-use-scarcity-binding-relief-live-operator-passing-line-metric-custody-priority | [Frozen assay and full archive](experiments/1199-native-split-use-scarcity-binding-relief-live-operator-passing-line-metric-custody-priority/) | A one-sided line orders custody without making far units cheap. | 1199 |
 | 1200 · native-split-use-scarcity-binding-relief-live-operator-passing-reflection-ordered-protected-sources | [Frozen assay and full archive](experiments/1200-native-split-use-scarcity-binding-relief-live-operator-passing-reflection-ordered-protected-sources/) | A reflected physical contact composes with custody but is defeated by conventional dispatch. | 1200 |
+| 1201 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-eroded-scope-formation | [Frozen assay and full archive](experiments/1201-native-split-use-scarcity-binding-relief-live-operator-passing-locally-eroded-scope-formation/) | Repeated contact can make a graph look orderly by destroying options. | 1201 |
 
 ## Consolidation rule
 
