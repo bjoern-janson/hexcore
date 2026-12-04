@@ -1,0 +1,11 @@
+{
+  "ident": 959,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-fragmented-exposure-escrow",
+  "verdict": "Separate short openings can compose into a real leak when intermediate stock survives.",
+  "bundle_sha256": "99d4b1660f2c8f4b733b96c8398186cf2778470423fce9d5781c7fd951daf5a4",
+  "bytes": 8339,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
