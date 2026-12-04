@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -81,6 +82,34 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
                     raise ValueError(f'Scientific seal mismatch: {target}')
         return seals, replay_seals
 
+@contextmanager
+def assemble_archive(study: Path, metadata: dict):
+    """Use a normal ZIP, or verify and concatenate its explicitly ordered Git parts."""
+    pieces = metadata.get('bundle_parts')
+    if pieces is None:
+        yield study / 'evidence.zip'
+        return
+    if not isinstance(pieces, list) or not pieces:
+        raise ValueError(f'Invalid multipart definition for {study.name}')
+    with tempfile.TemporaryDirectory(prefix='hexcore-zip-parts-') as name:
+        archive = Path(name) / 'evidence.zip'
+        total = 0
+        with archive.open('wb') as out:
+            for i, spec in enumerate(pieces):
+                expected_name = f'evidence.zip.part-{i:03d}'
+                if spec.get('path') != expected_name:
+                    raise ValueError(f'Invalid archive part order at {i}')
+                part = (study / expected_name).read_bytes()
+                if len(part) != spec.get('bytes') or sha(part) != spec.get('sha256'):
+                    raise ValueError(f'Archive-part size or digest mismatch: {expected_name}')
+                total += len(part)
+                if total > LIMIT:
+                    raise ValueError(f'Multipart archive would exceed {LIMIT} bytes')
+                out.write(part)
+        if total != metadata.get('bytes'):
+            raise ValueError(f'Multipart archive size mismatch: {study.name}')
+        yield archive
+
 def study_dirs(base: Path) -> list[tuple[int, Path]]:
     """Find canonical numbered archives in numeric order, including 1000+."""
     found = []
@@ -105,18 +134,18 @@ def main() -> None:
             raise ValueError(f'duplicate canonical study number {n}')
         found.add(n)
         metadata = json.loads((study / 'publication.json').read_text())
-        archive = study/'evidence.zip'
-        seals, replay_seals = verify_zip(archive, metadata['bundle_sha256'], study=n)
-        if op.replay:
-            command = metadata.get('entrypoint', 'bash replay.sh')
-            with tempfile.TemporaryDirectory(prefix='hexcore-evidence-') as name:
-                out = Path(name)
-                with zipfile.ZipFile(archive) as z:
-                    z.extractall(out)
-                paths = sorted(out.glob('PROTOCOL.md')) + sorted(out.glob('*/PROTOCOL.md'))
-                if len(paths) != 1:
-                    raise ValueError(f'{n}: ambiguous protocol root in archive')
-                subprocess.run(['bash','-ec',command], cwd=paths[0].parent, check=True, timeout=op.timeout)
+        with assemble_archive(study, metadata) as archive:
+            seals, replay_seals = verify_zip(archive, metadata['bundle_sha256'], study=n)
+            if op.replay:
+                command = metadata.get('entrypoint', 'bash replay.sh')
+                with tempfile.TemporaryDirectory(prefix='hexcore-evidence-') as name:
+                    out = Path(name)
+                    with zipfile.ZipFile(archive) as z:
+                        z.extractall(out)
+                    paths = sorted(out.glob('PROTOCOL.md')) + sorted(out.glob('*/PROTOCOL.md'))
+                    if len(paths) != 1:
+                        raise ValueError(f'{n}: ambiguous protocol root in archive')
+                    subprocess.run(['bash','-ec',command], cwd=paths[0].parent, check=True, timeout=op.timeout)
         replay = ' and replay passed' if op.replay else ''
         deferred = f'; {len(replay_seals)} regenerated result seal(s) ' + ('passed' if op.replay else 'not checked without --replay') if replay_seals else ''
         print(f'{study.name}: archive + {len(seals)} internal seals{replay}{deferred}')

@@ -1,0 +1,44 @@
+{
+  "ident": 1465,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-low-work-waveform-falsification",
+  "verdict": "Same untouched incoming stock and ordinary fixed anisotropy defeat the formed force basis narrow work-budget result.",
+  "bundle_sha256": "3ae38f5880525cdb948dc5022635787e7cb4e4885cd4bfd00fc8a36ed063fd88",
+  "bytes": 23811364,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh",
+  "bundle_parts": [
+    {
+      "path": "evidence.zip.part-000",
+      "sha256": "7ec786d08630ad082ef9160e45ab7df114dd32d2ea046ee4e3d2066b157c7f1f",
+      "bytes": 4194304
+    },
+    {
+      "path": "evidence.zip.part-001",
+      "sha256": "be26ef62b7e37506508b19eda4e1ab9d7b357e2f9493370516fe74df5f2116f0",
+      "bytes": 4194304
+    },
+    {
+      "path": "evidence.zip.part-002",
+      "sha256": "90699dd4149ae7cc5c1c6c161ec59b925056fb894d479b3f600dafca12935108",
+      "bytes": 4194304
+    },
+    {
+      "path": "evidence.zip.part-003",
+      "sha256": "db2af17ded0da0368e203af51261bae37aeeada2de52e112a63d0e6a15ea4390",
+      "bytes": 4194304
+    },
+    {
+      "path": "evidence.zip.part-004",
+      "sha256": "00cc02932bcb0fad035e331ad754f885d1943c546f0c6c00977896f988bccab8",
+      "bytes": 4194304
+    },
+    {
+      "path": "evidence.zip.part-005",
+      "sha256": "b68b7aef912fa5fa83a6a75ec5d1fd34870c5d04bc5d9753cc55d7c1009f75fd",
+      "bytes": 2839844
+    }
+  ],
+  "delivery": "The verified original ZIP is split byte-for-byte into ordered Git blobs; concatenate them or use research/autonomous/verify.py."
+}
