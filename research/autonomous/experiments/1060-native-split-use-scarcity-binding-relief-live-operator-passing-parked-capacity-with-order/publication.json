@@ -1,0 +1,11 @@
+{
+  "ident": 1060,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-parked-capacity-with-order",
+  "verdict": "A genuine first payload can stage in the same earned slot, but after a held boundary the physical payload must move to preserve next order.",
+  "bundle_sha256": "4c73f1d92cdba942e05805207e397bfc45819d258f0a542b972bb55f7a9debd5",
+  "bytes": 39270,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
