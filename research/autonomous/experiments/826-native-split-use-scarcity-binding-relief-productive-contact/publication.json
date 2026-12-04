@@ -1,0 +1,11 @@
+{
+  "ident": 826,
+  "slug": "native-split-use-scarcity-binding-relief-productive-contact",
+  "verdict": "A true productive contact replaces the separate read on every safe four-slot map.",
+  "bundle_sha256": "4967e9086646c91d6ee800573be8ed6db380751691392c60a1d9849e16a22ca4",
+  "bytes": 39483,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

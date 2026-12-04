@@ -1,0 +1,7 @@
+# 826: The outcome of real work can replace a separate read
+
+All 7,128 safe four-slot maps, including the 864 outside the fixed pair/swap closure, can use a first real compare-move and choose one of two fixed suffixes from its truthful achieved result. The first contact reports whether it *actually moved a unit*. With that report erased, forcing a first lossy move left 6,240 maps, fewer than the 6,264 expressible when no move is forced. The gap did not come from silently installing a more general selector.
+
+For the hard witness, try moving D to A. If it succeeds, the rewrite is already complete for all such inputs. If it genuinely does not move, use C→B, B→A, D→C. That replaces the dedicated nondestructive read: worst case is four actual compare attempts, versus one read and three attempts. A false or absent movement report is not equivalent to a truthful no-move. The raw comparison includes the honest output, inverted-result output and still-mutated stock on missing result for each initial state.
+
+Across the whole finite family, charging the dedicated read as one event yields 696 maps with fewer worst-case attempted events using the productive route, 5,231 ties, and 1,201 with more. Compared only on actuator attempts it never saves work; it saves the separate read capability, not a universal cost. Two suffixes and a real pathway that exposes actual motion remain. Independently testing hypothetical “would move” also reaches the class, but inspects both ports and does not do work itself. Operation choice is still supplied, not learned.

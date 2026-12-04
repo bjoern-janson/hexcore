@@ -1,0 +1,3 @@
+# 826: Can actual productive work replace the dedicated first occupancy read?
+
+A truthful nondestructive occupancy contact completes the four-slot family, but it is a separate imposed sensor. Try instead a genuine compare-move which is part of the assembly and can route its own physical outcome (transferred or not). The real motion changes state, and the same trace bit may or may not retain what matters for the remaining write. Test whether a single actual motion outcome followed by fixed pair sequences closes the safe-map gap, in particular the hard 819 witness. Compare productive receipt to dedicated read, hypothetical motion without actual work, an erased receipt, and authentic outcome alias. No controller may inspect other stock to choose the suffix.
