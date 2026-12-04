@@ -1415,6 +1415,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1409 · native-split-use-scarcity-binding-relief-live-operator-passing-carried-correction-coordinate-fibers | [Frozen assay and full archive](experiments/1409-native-split-use-scarcity-binding-relief-live-operator-passing-carried-correction-coordinate-fibers/) | Test retained coordinate evidence and physical reach for composed operations. | 1409 |
 | 1410 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-shape-correction-composition | [Frozen assay and full archive](experiments/1410-native-split-use-scarcity-binding-relief-live-operator-passing-formed-shape-correction-composition/) | Integrate truly formed profiles and reuse the carrier height as evidence. | 1410 |
 | 1411 · native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-product-gain-preflight | [Frozen assay and full archive](experiments/1411-native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-product-gain-preflight/) | Preflight untraversed product gains and a physically legal common calibration. | 1411 |
+| 1412 · native-split-use-scarcity-binding-relief-live-operator-passing-local-detent-calibration | [Frozen assay and full archive](experiments/1412-native-split-use-scarcity-binding-relief-live-operator-passing-local-detent-calibration/) | Test local failed physical detents for calibrating an unseen product. | 1412 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1412,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-detent-calibration",
+  "verdict": "Test local failed physical detents for calibrating an unseen product.",
+  "bundle_sha256": "071f0570e4114e77a5d8f20921594d47a811389e8f0230164d7afb38062b8118",
+  "bytes": 91802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
