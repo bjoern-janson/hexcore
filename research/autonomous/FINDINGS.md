@@ -193,3 +193,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **861–870.** Truthful fits preserve signature classes, authentic anonymous batches sometimes replace sample IDs, and real matching probes can certify independently changing operator structure without predicting a future task. [Consolidation 087](consolidations/087.md).
 
 - **871–880.** Exact one-vacancy construction, genuine signed direction without parent record, and local phase retirement plus truthful fresh rescue reduce specific costs without removing real scope. [Consolidation 088](consolidations/088.md).
+
+- **881–890.** One vacancy-held passing contact removes the occupied exchange. True boundary revisit removes numeric debt, and physically keyed movement plus true scoped loan return recovers some otherwise lost branches, with actual topology, sensing, time and custody costs. [Consolidation 089](consolidations/089.md).

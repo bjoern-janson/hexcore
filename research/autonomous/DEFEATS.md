@@ -181,3 +181,5 @@ Verified entries will be appended with their backfilled evidence.
 - **861–870.** Last successful path as stable operation, FIFO as authentic correspondence, cheap heavy-probe count as low work, partial edit observation as full scope, and exact target knowledge as constructive access all fail. [Consolidation 087](consolidations/087.md).
 
 - **871–880.** One-shot matching as all reversible capacity, arrival measurement as historical causality, bare upward phase as donor proof, and phase reuse alone as robust complete service all fail. [Consolidation 088](consolidations/088.md).
+
+- **881–890.** Separate class reach as joint reach, fixed nearby mismatch as globally useful pass, one successful request as sustained viability, clairvoyant capacity as online readiness, paid diagnosis as guaranteed repair, and observed completion as safe physical return all fail. [Consolidation 089](consolidations/089.md).

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–880 are published. Start after the newest completed ledger entry; study 881 is the first planned step after this checkpoint.
-2. The first 880 studies are consolidated. Consolidate at 890 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–890 are published. Start after the newest completed ledger entry; study 891 is the first planned step after this checkpoint.
+2. The first 890 studies are consolidated. Consolidate at 900 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -233,3 +233,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: stage-free local refill and shared stock frontier
 
 [088](consolidations/088.md) and [integration 075](integration/same-stock-residue-repair/) distinguish reversible constructive reach from causal ancestry and validate real residue reuse only with an honest rescue. [Frozen study 881](frontier/881-protocol.md) tests whether the useful one-class flow survives when distinct classes share the same vacancies and topology.
+
+## Latest consolidation: affordable contingent service and real returns
+
+[089](consolidations/089.md) and [integration 076](integration/scoped-material-passing/) distinguish whole future sequences from affordable live policy, useful color discrimination from a separate read, and observed fit from conserved material return. [Frozen study 891](frontier/891-protocol.md) asks if genuinely returned material can replace a fixed key without predicting later demand.

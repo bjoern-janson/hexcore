@@ -197,3 +197,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 087](consolidations/087.md) verifies anonymous and scoped operator evidence, classic controls, and a physically limited repair integration.
 
 [Consolidation 088](consolidations/088.md) verifies one-vacancy construction, short-phase return and physically paid local refill.
+
+[Consolidation 089](consolidations/089.md) compares colored physical composition, paid observability, affordable contingent service, and material return under scoped custody.

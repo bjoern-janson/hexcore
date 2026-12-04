@@ -236,3 +236,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [087: genuine operator evidence](consolidations/087.md) relates known scope, actual observation, common useful output and physical construction without conflating them.
 
 [088: operational descent](consolidations/088.md) deletes causal history when the goal only needs a genuinely usable route, and separates true reuse from failure by omission.
+
+[089: viable contingent service](consolidations/089.md) separates honest individual access from joint action, future sequence existence from affordable online continuity, and actual discriminatory contact from the separate sensor it replaces.
