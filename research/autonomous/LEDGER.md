@@ -1257,6 +1257,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1251 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-formed-morphology-without-mold | [Frozen assay and full archive](experiments/1251-native-split-use-scarcity-binding-relief-live-operator-passing-locally-formed-morphology-without-mold/) | Real local pressure forms useful stock but loses conventional movement. | 1251 |
 | 1252 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-propagated-pressure-and-stale-shape-echo | [Frozen assay and full archive](experiments/1252-native-split-use-scarcity-binding-relief-live-operator-passing-locally-propagated-pressure-and-stale-shape-echo/) | A paid pressure echo loses blind diffusion under the same actuation cap. | 1252 |
 | 1253 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-four-context-shape-rules | [Frozen assay and full archive](experiments/1253-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-four-context-shape-rules/) | Sixteen memoryless maps lose ordinary correction on matched physical edges. | 1253 |
+| 1254 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-versus-stationary-pressure-bit | [Frozen assay and full archive](experiments/1254-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-versus-stationary-pressure-bit/) | A carried bit helps but does not restore the missing physical horizon. | 1254 |
 
 ## Consolidation rule
 

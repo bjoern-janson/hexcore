@@ -1,0 +1,11 @@
+{
+  "ident": 1254,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-versus-stationary-pressure-bit",
+  "verdict": "A carried bit helps but does not restore the missing physical horizon.",
+  "bundle_sha256": "214a23e1a3d9483872f60da8b1055cdae621338e74411d3fdfd8c405a7249738",
+  "bytes": 321075,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
