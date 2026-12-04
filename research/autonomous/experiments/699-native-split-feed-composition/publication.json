@@ -1,0 +1,11 @@
+{
+  "ident": 699,
+  "slug": "native-split-feed-composition",
+  "verdict": "Two unit-grain feeds reactivate a cooperative retention cut when they truly co-arrive on the same bank.",
+  "bundle_sha256": "b9ce374f8691a9fca86787833a33b0ba19cef7e7b4b24f41a90b1afdddcc80b5",
+  "bytes": 7933,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
