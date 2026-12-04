@@ -416,3 +416,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## What can be forgotten when live dependence changes?
 
 [Studies 1476–1480](consolidations/148.md) distinguish provenance from current causal support, a guarded read from unguarded performance, and knowing a problem from reaching a physical correction. Origin can be unnecessary after actual detachment. A temporary protector can physically change the measured path; subtracting its own power is insufficient under coupling. Some cases instead have paid common work possible without identifying which world is present. Reusing the actual old guard can earn such an action, but it does not make the same moving stock ready in two places.
+
+## A memory partition is a guarantee about allowed later work
+
+[Studies 1486–1490](consolidations/149.md) show that finite safe compression need not reconstruct world identity, yet a pairwise overlap or looser budget is not a nested quotient. Physical normalization can make an old distinction unnecessary for both future online roles without erasing any need for genuine law, budget or material. Exact past-sensitive requests still need old provenance, and late unknown role combinations can defeat full identity. [Studies 1481–1485](consolidations/149.md) make a parallel distinction between a true new constructive move and the affordable ability to choose it.

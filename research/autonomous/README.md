@@ -355,3 +355,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 147](consolidations/147.md) retires superior learned force directions and separates useful earned physical resources from hidden custody. Resume at the [1471 constitutive tether assay](frontier/1471-protocol.md).
 
 [Consolidation 148](consolidations/148.md) closes the current run of similar mechanical fixtures and separates provenance, actual support and common repair. Resume with the [1481 vacancy-rewrite preflight](frontier/1481-protocol.md).
+
+[Consolidation 149](consolidations/149.md) closes the current local-greedy claim, establishes exact scoped history guarantees, and names working decoder state as the next unpriced resource. Resume from the [1491 controller-state preflight](frontier/1491-protocol.md).
