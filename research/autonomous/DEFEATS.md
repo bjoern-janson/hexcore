@@ -269,3 +269,7 @@ Arbitrary retuning and clearing under live support fail. An actual home label ca
 ## 129 · exposure and feasibility are not global authority
 
 Individual and full-knowledge burst feasibility do not imply one current online policy. A closed contour can be true yet incomplete or ordinally distorted. Losing a real supported role can invalidate an otherwise correct old priority.
+
+## 130 · a veto record cannot replace live material impossibility
+
+A finite quiet window is not proof after silent loss. A real shared path already crossed by a reserve may fail before actuation, leaving an unsafe bypass. Holding every guard edge is safe at higher real availability cost.

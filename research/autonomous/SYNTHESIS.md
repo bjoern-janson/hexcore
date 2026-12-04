@@ -340,3 +340,7 @@ Separate what must remain physically true from what may be safely unset. Assigni
 ## 129 · learned rank, not learned future
 
 Use verified real reach to preserve affordable choices without predicting which will matter. Physical support growth makes that certificate easier; support loss and inadequate observations cannot be repaired by confidence or by listing individually possible futures.
+
+## 130 · put authority in the act only where it actually constrains it
+
+A quiet observer is not a guard. When compatibility is an actual material condition of installation, maintaining the smallest real attachment can replace separate verification while preserving service under some faults. Hidden lost engagement cannot be relabeled as guaranteed enforcement.

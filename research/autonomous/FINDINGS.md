@@ -281,3 +281,7 @@ Path-preserving erasure needs no reset observation if the same movement can sele
 ## 129 · exact novelty-deficit staircase and contact-earned priority
 
 A fixed priority guarantees all finite consumptive streams exactly within the certified novelty threshold. In tree fixtures a true incoming crest real contact can form that order without a per-role visit ledger or fractional dose, then actual admissions grow support without dynamic reranking.
+
+## 130 · common substitute and minimal connected live veto
+
+Per-position deficit quotas characterize common physical substitutes, and true connected live cuts can prevent invalid installation during the action without waiting on a separate receipt. The integration measures safe strict wins and availability losses.

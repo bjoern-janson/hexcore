@@ -285,3 +285,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## A physically formed priority for unannounced roles
 
 [Consolidation 129](consolidations/129.md) links the exact online criterion and its observation margin. [Integration 116](integration/microscopic-earned-priority-live-burst-integration/) makes that priority through true contact and uses it unchanged in the same mutable apparatus.
+
+## A common substitute with a true live veto
+
+[Consolidation 130](consolidations/130.md) distinguishes contractually safe material placement from silent or stale receipt. [Integration 117](integration/microscopic-live-safe-substitute-integration/) makes all three physical mechanisms act in one reserve trajectory.

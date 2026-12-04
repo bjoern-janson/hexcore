@@ -257,3 +257,7 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 ## Preserve options without guessing the next request
 
 [Consolidation 129](research/autonomous/consolidations/129.md) gives an exact online novelty-deficit threshold and tests when physical contact can form a sufficient priority without remembering role identities.
+
+## Make the wrong action fail physically, not just statistically
+
+[Consolidation 130](research/autonomous/consolidations/130.md) pairs common real support replacement with a live veto designed to fail closed, and records the availability cost of holding actual links.

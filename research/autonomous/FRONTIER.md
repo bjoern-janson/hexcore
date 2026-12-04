@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1290 are published. Start after the newest completed ledger entry; study 1291 is the first planned step after this checkpoint.
-2. The first 1290 studies are consolidated. Consolidate at 1300 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1300 are published. Start after the newest completed ledger entry; study 1301 is the first planned step after this checkpoint.
+2. The first 1300 studies are consolidated. Consolidate at 1310 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -397,3 +397,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1291: can a true support-boundary transition repair rank without rescanning?
 
 [Prospective study](frontier/1291-protocol.md). Test authentic and aliased arrival/departure pulses with real transport latency and loss.
+
+## Study 1301: can a real guard resist the available installation work?
+
+[Prospective study](frontier/1301-protocol.md). Test explicit transmitted energy, late engagement and a genuinely available physical stop instead of an ideal Boolean veto.
