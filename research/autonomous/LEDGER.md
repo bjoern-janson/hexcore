@@ -820,6 +820,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 814 · native-split-use-scarcity-binding-relief-recovery-order | [Frozen assay and full archive](experiments/814-native-split-use-scarcity-binding-relief-recovery-order/) | One usable pulse can reduce both kinds of service under the same greedy law. | 814 |
 | 815 · native-split-use-scarcity-binding-relief-unit-wear-arity | [Frozen assay and full archive](experiments/815-native-split-use-scarcity-binding-relief-unit-wear-arity/) | Unit wear with true paired use makes extra recovery safe; triples break it. | 815 |
 | 816 · native-split-use-scarcity-binding-relief-split-pair | [Frozen assay and full archive](experiments/816-native-split-use-scarcity-binding-relief-split-pair/) | Split pairing restores a real waiting and custody cost even with unit wear. | 816 |
+| 817 · native-split-use-scarcity-binding-relief-scan-recovery | [Frozen assay and full archive](experiments/817-native-split-use-scarcity-binding-relief-scan-recovery/) | First actual busy stop composes with safe pair service; branching breaks it. | 817 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 817,
+  "slug": "native-split-use-scarcity-binding-relief-scan-recovery",
+  "verdict": "First actual busy stop composes with safe pair service; branching breaks it.",
+  "bundle_sha256": "6606f0ef29d1ea1a1d364d31e2f8ebf0a32ab0b2644213edc594fa059396ac63",
+  "bytes": 8431,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

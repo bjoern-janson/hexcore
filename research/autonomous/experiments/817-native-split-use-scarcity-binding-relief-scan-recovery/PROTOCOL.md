@@ -1,0 +1,3 @@
+# 817: Can ready-state-dependent physical recovery preserve the unit-wear guarantee?
+
+A true surplus pulse follows one fixed material path, passes genuinely ready sites, and stops at the first site which can actually absorb a recovery input. This can reorganize destination without an explicit prediction, allocator, or memory of the path in the pulse. Test whether the resulting state-dependent topology still supports the 815 guarantee for paired work at one-pulse wear, with each scan finishing before any other event. Isolate real rerouting that changes successor in response to a passing contact instead of merely choosing where to stop. A signal emits no extra pulse, and an external clock is not credited with the learned organization.
