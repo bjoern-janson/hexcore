@@ -1122,6 +1122,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1116 · native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work | [Frozen assay and full archive](experiments/1116-native-split-use-scarcity-binding-relief-live-operator-passing-finite-rate-return-work/) | Direct transfer cannot substitute for enough physically available work. | 1116 |
 | 1117 · native-split-use-scarcity-binding-relief-live-operator-passing-donor-in-place-provision | [Frozen assay and full archive](experiments/1117-native-split-use-scarcity-binding-relief-live-operator-passing-donor-in-place-provision/) | Residual donor work replaces a bank only while the donor can remain in custody. | 1117 |
 | 1118 · native-split-use-scarcity-binding-relief-live-operator-passing-return-powered-reset-stroke | [Frozen assay and full archive](experiments/1118-native-split-use-scarcity-binding-relief-live-operator-passing-return-powered-reset-stroke/) | The measured gain from reset coupling did not require useful recapture. | 1118 |
+| 1119 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-workpiece-capture | [Frozen assay and full archive](experiments/1119-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-workpiece-capture/) | A real neutral workpiece preserves returned work across a bounded fit family. | 1119 |
 
 ## Consolidation rule
 

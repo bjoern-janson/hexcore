@@ -1,0 +1,11 @@
+{
+  "ident": 1119,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-neutral-workpiece-capture",
+  "verdict": "A real neutral workpiece preserves returned work across a bounded fit family.",
+  "bundle_sha256": "ba160fe452e34192e025b7a53f0eca615318d1ba188b53afb4a653e7fdb00e73",
+  "bytes": 19768,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
