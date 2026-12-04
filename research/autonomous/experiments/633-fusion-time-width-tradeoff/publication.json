@@ -1,0 +1,11 @@
+{
+  "ident": 633,
+  "slug": "fusion-time-width-tradeoff",
+  "verdict": "Physical slots and paid stages can substitute for larger input arity in a bounded family, but strict simultaneous deadlines retain a real width cost.",
+  "bundle_sha256": "780b7a612d25450b41b9e522497bebca6cd0cd42691dde4549d600c8074c8085",
+  "bytes": 7568,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

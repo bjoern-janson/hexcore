@@ -1,0 +1,3 @@
+# 633. Can real time and parallel slots substitute for larger fusion arity?
+
+632 found an instantaneous junction width constraint. Separate logical associativity from the allowed depth of genuine material combination. For a common diagnostic with independently issued conserved receipts, test whether real upstream waiting and a small set of parallel output slots allow fixed low-arity mergers to match high-arity hardware. Read synchronous actual arrivals only, no forecast of which input or source comes when. Every intermediate result occupies real material. Missed common deadline remains a defeat.

@@ -636,6 +636,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 630 · integrated-prepared-receipt-capacity | [Frozen assay and full archive](experiments/630-integrated-prepared-receipt-capacity/) | Real shared readiness and unique receipt custody compose only with genuine joint route capacity, not individually affordable routes alone. | 630 |
 | 631 · actual-fusion-before-bottleneck | [Frozen assay and full archive](experiments/631-actual-fusion-before-bottleneck/) | Two genuine origins can combine into one physical downstream certificate, but meeting hardware and separate stock-service semantics remain essential. | 631 |
 | 632 · arity-limited-receipt-fusion | [Frozen assay and full archive](experiments/632-arity-limited-receipt-fusion/) | Associative proof composition does not remove physical same-tick junction arity; true larger input capacity fixes the measured deadline cut. | 632 |
+| 633 · fusion-time-width-tradeoff | [Frozen assay and full archive](experiments/633-fusion-time-width-tradeoff/) | Real parallel storage and staged work reduce low-arity latency but cannot create true same-tick multi-input hardware. | 633 |
 
 ## Consolidation rule
 
