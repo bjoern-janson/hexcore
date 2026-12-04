@@ -1,0 +1,11 @@
+{
+  "ident": 876,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-residue-causality",
+  "verdict": "Knowing the live link delay need not reconstruct the past arrival.",
+  "bundle_sha256": "75b5ee4faa450ba440758d287186b87a641245f091fd97644221221ffb20e670",
+  "bytes": 57772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

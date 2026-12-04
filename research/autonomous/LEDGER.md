@@ -879,6 +879,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 873 · native-split-use-scarcity-binding-relief-live-operator-vacancy-wave | [Frozen assay and full archive](experiments/873-native-split-use-scarcity-binding-relief-live-operator-vacancy-wave/) | A real local wave finds a clean refill without computing a global assignment. | 873 |
 | 874 · native-split-use-scarcity-binding-relief-live-operator-residue-wave | [Frozen assay and full archive](experiments/874-native-split-use-scarcity-binding-relief-live-operator-residue-wave/) | A tiny true phase field replaces named parents under stationary bounded travel. | 874 |
 | 875 · native-split-use-scarcity-binding-relief-live-operator-residue-renewal | [Frozen assay and full archive](experiments/875-native-split-use-scarcity-binding-relief-live-operator-residue-renewal/) | True removals permit local retirement of stale phase without remeasuring every path. | 875 |
+| 876 · native-split-use-scarcity-binding-relief-live-operator-residue-causality | [Frozen assay and full archive](experiments/876-native-split-use-scarcity-binding-relief-live-operator-residue-causality/) | Knowing the live link delay need not reconstruct the past arrival. | 876 |
 
 ## Consolidation rule
 
