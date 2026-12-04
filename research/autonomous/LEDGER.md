@@ -1136,6 +1136,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1130 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-load-relaxation-integration | [Frozen assay and full archive](experiments/1130-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-load-relaxation-integration/) | Genuine compound motion dominates most buffer gains during recurrent material relaxation. | 1130 |
 | 1131 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-generated-order | [Frozen assay and full archive](experiments/1131-native-split-use-scarcity-binding-relief-live-operator-passing-contact-generated-order/) | Contact-generated order improves productive motion but not sterile travel. | 1131 |
 | 1132 · native-split-use-scarcity-binding-relief-live-operator-passing-work-funded-exploration | [Frozen assay and full archive](experiments/1132-native-split-use-scarcity-binding-relief-live-operator-passing-work-funded-exploration/) | Recovered mechanical work can fund exploration but not a sterile cold launch. | 1132 |
+| 1133 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-stroke-vs-credit-ledger | [Frozen assay and full archive](experiments/1133-native-split-use-scarcity-binding-relief-live-operator-passing-actual-stroke-vs-credit-ledger/) | Affordable direct action can match truthful accounting without a separate balance read. | 1133 |
 
 ## Consolidation rule
 
