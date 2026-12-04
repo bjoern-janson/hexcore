@@ -1,0 +1,11 @@
+{
+  "ident": 553,
+  "slug": "physical-donor-alias",
+  "verdict": "Even the full sender/destination frame aliases fresh donor and still-owed output; fifty real exchanges change custody without changing visible occupancy.",
+  "bundle_sha256": "f2fab15ff73029cb600639125cc74fd7a31bf0b1919a7e7a84a67b8cba6bfa05",
+  "bytes": 18762,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

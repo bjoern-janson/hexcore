@@ -556,6 +556,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 550 · native-mate-scan-integration | [Frozen assay and full archive](experiments/550-native-mate-scan-integration/) | A fixed ordered three-contact physical mate scan performs real handoff under arbitrary ambient movement without additional held edges; the same set can fail in a different visit order. | 550 |
 | 551 · physical-donor-reservation | [Frozen assay and full archive](experiments/551-physical-donor-reservation/) | Actual old recipient stock from truthful last use refills the next sender without neutralization; genuine empty dock alone does not imply available custody. | 551 |
 | 552 · physical-split-donor | [Frozen assay and full archive](experiments/552-physical-split-donor/) | Donor-first physical swap splits atomic rotation and releases sender early, but the outgoing pair in donor berth must retain actual pending custody. | 552 |
+| 553 · physical-donor-alias | [Frozen assay and full archive](experiments/553-physical-donor-alias/) | Even the full sender/destination frame aliases fresh donor and still-owed output; fifty real exchanges change custody without changing visible occupancy. | 553 |
 
 ## Consolidation rule
 
