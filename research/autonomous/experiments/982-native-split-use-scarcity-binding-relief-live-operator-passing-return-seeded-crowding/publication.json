@@ -1,0 +1,11 @@
+{
+  "ident": 982,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-return-seeded-crowding",
+  "verdict": "Actual material return can seed useful next contacts without a global rotation, with no need for exploratory service detours.",
+  "bundle_sha256": "ca177035ab42d5611a9560c3a53f9c1ad2b20b52af4f6be96ebd7bd06ccfb8b8",
+  "bytes": 173294,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

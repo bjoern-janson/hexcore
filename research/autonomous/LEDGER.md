@@ -985,6 +985,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 979 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-fit-order | [Frozen assay and full archive](experiments/979-native-split-use-scarcity-binding-relief-live-operator-passing-passive-fit-order/) | Passive fit matches optimal order in slack scopes but real urgency and sometimes true waiting are needed. | 979 |
 | 980 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-urgency-integration | [Frozen assay and full archive](experiments/980-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-urgency-integration/) | Actual upstream custody can protect a scarce counterpart, but an honest lost ingress can turn the same reserve into a failure. | 980 |
 | 981 · native-split-use-scarcity-binding-relief-live-operator-passing-crowding-formed-reserve | [Frozen assay and full archive](experiments/981-native-split-use-scarcity-binding-relief-live-operator-passing-crowding-formed-reserve/) | Target-blind local formation can sustain every tested three-site start; the same rotating contact defeats larger recurrence. | 981 |
+| 982 · native-split-use-scarcity-binding-relief-live-operator-passing-return-seeded-crowding | [Frozen assay and full archive](experiments/982-native-split-use-scarcity-binding-relief-live-operator-passing-return-seeded-crowding/) | Actual material return can seed useful next contacts without a global rotation, with no need for exploratory service detours. | 982 |
 
 ## Consolidation rule
 
