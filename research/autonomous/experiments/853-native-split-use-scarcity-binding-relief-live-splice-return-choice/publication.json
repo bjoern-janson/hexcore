@@ -1,0 +1,11 @@
+{
+  "ident": 853,
+  "slug": "native-split-use-scarcity-binding-relief-live-splice-return-choice",
+  "verdict": "Actual failed return can advance a genuine alternative without remembering the lost occurrence.",
+  "bundle_sha256": "b55ae880caef0bcc1aea4bc66fe87e166fce5f4abeb81186debf755e0922a5df",
+  "bytes": 49448,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

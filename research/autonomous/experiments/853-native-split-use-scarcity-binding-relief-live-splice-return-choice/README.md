@@ -1,0 +1,5 @@
+# 853: Actual failed return can advance a genuine alternative without remembering the lost occurrence
+
+A single carried toggle and true local per-dock toggles rescued every tested start where always resetting to the first occurrence lost coverage. A local toggle has an eventual guarantee in the idealized finite phase graph: infinite visits to a genuinely ambiguous failed dock force both possible successor occurrences; otherwise continuation advances the old phase. Therefore an infinite nonterminal run would also visit the existing successful phase, a contradiction. Independent fair selection gives almost-sure completion with no general finite deadline. Muting even a correctly scoped failure defeated some starts. An exact old phase still costs only one bit and is the strong simpler comparator; no evidence here makes per-dock state universally preferable.
+
+See the [frozen protocol](PROTOCOL.md) and sealed experiment bundle for the full verification, raw results, and physical comparator scope.

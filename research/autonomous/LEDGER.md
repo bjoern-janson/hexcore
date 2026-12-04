@@ -856,6 +856,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 850 · native-split-use-scarcity-binding-relief-live-splice-integration | [Frozen assay and full archive](experiments/850-native-split-use-scarcity-binding-relief-live-splice-integration/) | One conserved medium can discover a real splice with paid scoped return and custody. | 850 |
 | 851 · native-split-use-scarcity-binding-relief-live-splice-entry | [Frozen assay and full archive](experiments/851-native-split-use-scarcity-binding-relief-live-splice-entry/) | An intact reversible entry can replace the full left dock footprint and right lap. | 851 |
 | 852 · native-split-use-scarcity-binding-relief-live-splice-occurrence | [Frozen assay and full archive](experiments/852-native-split-use-scarcity-binding-relief-live-splice-occurrence/) | Blind resumption can strand a real splice even when stock is restored. | 852 |
+| 853 · native-split-use-scarcity-binding-relief-live-splice-return-choice | [Frozen assay and full archive](experiments/853-native-split-use-scarcity-binding-relief-live-splice-return-choice/) | Actual failed return can advance a genuine alternative without remembering the lost occurrence. | 853 |
 
 ## Consolidation rule
 
