@@ -977,6 +977,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 971 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-physical-jig | [Frozen assay and full archive](experiments/971-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-physical-jig/) | A physically successful frame can leave a state outside the exact indefinite recurrence kernel. | 971 |
 | 972 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-return-affordance | [Frozen assay and full archive](experiments/972-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-return-affordance/) | Actual return sustains matching recurring transition families, not arbitrary roles or missing physical support. | 972 |
 | 973 · native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-rearm-energy | [Frozen assay and full archive](experiments/973-native-split-use-scarcity-binding-relief-live-operator-passing-recurrent-rearm-energy/) | Rare failures do not make a finite physical reserve sustainable without actual material replenishment. | 973 |
+| 974 · native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge | [Frozen assay and full archive](experiments/974-native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge/) | Early and late true discharge tie on recurrent coverage unless postponed real capacity can leak. | 974 |
 
 ## Consolidation rule
 

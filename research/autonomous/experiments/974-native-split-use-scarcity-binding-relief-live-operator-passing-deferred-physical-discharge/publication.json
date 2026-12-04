@@ -1,0 +1,11 @@
+{
+  "ident": 974,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-deferred-physical-discharge",
+  "verdict": "Early and late true discharge tie on recurrent coverage unless postponed real capacity can leak.",
+  "bundle_sha256": "02bad1c60ac8c276e3d701c3a45de864e91427a54c80d84aa64aa9375c0d33e1",
+  "bytes": 9459,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
