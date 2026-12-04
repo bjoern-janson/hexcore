@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1150 are published. Start after the newest completed ledger entry; study 1151 is the first planned step after this checkpoint.
-2. The first 1150 studies are consolidated. Consolidate at 1160 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1160 are published. Start after the newest completed ledger entry; study 1161 is the first planned step after this checkpoint.
+2. The first 1160 studies are consolidated. Consolidate at 1170 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -341,3 +341,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: retain motion, not a guess about relevance
 
 [115](consolidations/115.md) distinguishes past-observable shape, genuinely reachable reserve and unknown loaded future fitting. [Integration 102](integration/formed-recurrent-fit/) tests two-role composition. [Frozen study 1151](frontier/1151-protocol.md) challenges fixed friction using actual local wear.
+
+## Latest consolidation: retain a real middle only if future work needs it
+
+[116](consolidations/116.md) separates true observed charge, useful physical state, and constructively reachable later service. [Integration 103](integration/composite-and-middle/) compares one exterior state to a retained physical pair. [Frozen study 1161](frontier/1161-protocol.md) tests whether the useful jaw can form by actual contact.

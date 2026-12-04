@@ -300,3 +300,7 @@ Some current distinctions affect no affordable action. A true physical threshold
 ## Physical option value without predicting a role (115)
 
 The old service record can determine which preparations are affordable but cannot infer arbitrary future relevance. Exact intersection proves when the same physical state and one remaining action can support either bounded role. Higher plasticity can spend that action prematurely. A simple material deadzone preserves a surprising portion of the future support, while an actually loaded contact and real unloading only add options within their physical envelope. [Consolidation 115](consolidations/115.md).
+
+## Physical state quotients and real intermediate options (116)
+
+The same external behavior can arise with different physically available futures. If no later role needs the intermediate stage, one physical sum replaces separate serial offsets exactly under matched authority. If a later new target is supplied, remembering the previous decomposition need not help, but actual physical transformation must be available. In exact historical restoration the old distinction can be essential, and a preserved physical geometry typically helps more than having its description while the body is absent. [Consolidation 116](consolidations/116.md).

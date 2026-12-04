@@ -251,3 +251,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 114](consolidations/114.md) asks which observations truly matter to affordable work and when the same physical old act can remove the need to identify the next route.
 
 [Consolidation 115](consolidations/115.md) compares contact-formed fit and true future action reserves without predicting which role will matter. A same-stock physical seat adds limited real support, while preserving work by not yielding proves more important in the recurrent integration.
+
+[Consolidation 116](consolidations/116.md) finds an exact state quotient for matched exterior service and a distinct failure once a real historical middle is required. Recoverable information cannot substitute for physically affordable reconstruction.

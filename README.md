@@ -223,3 +223,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 114](research/autonomous/consolidations/114.md) finds a scoped case where actual required old work changes the route and eliminates the extra sensing mechanism in a combined two-duty carrier. It does not show that the underlying route-forming geometry was learned.
 
 [Consolidation 115](research/autonomous/consolidations/115.md) shows that the same material can retain affordable future actions without predicting which role will arrive. True geometry and finite work still bound this; an ordinary fixed deadzone remains the strongest simple way to avoid prematurely spending available motion.
+
+[Consolidation 116](research/autonomous/consolidations/116.md) separates exact state reduction from future physical restoration. One aggregate matches exterior behavior under the same access contract; it does not preserve every later intermediate duty. Keeping the old description alone does not recreate a missing actuator.

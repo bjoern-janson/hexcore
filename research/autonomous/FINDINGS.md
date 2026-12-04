@@ -247,3 +247,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **1131–1140 · Physical observation and commonization.** True loaded contact can supply exactly the needed threshold; action classes can be smaller than full state. Genuine old work can make a common next action physically feasible without additional diagnostics. [Consolidation 114](consolidations/114.md).
 
 - **1141–1150 · Preserve a real future act, not a prediction.** Reaching one state with a genuine remaining motion can support multiple future roles despite lacking a universal static fit. An actually formed, wide and properly released piece composes narrowly; fixed local friction remains the strong way of preserving work. [Consolidation 115](consolidations/115.md).
+
+- **1151–1160 · Separately price recoverability, identifiability and physical reach.** A genuine state quotient preserves all histories under matched scope but can erase a future intermediate duty. Old knowledge and actual ability to construct are distinct. [Consolidation 116](consolidations/116.md).
