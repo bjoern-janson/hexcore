@@ -1,0 +1,11 @@
+{
+  "ident": 1229,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-support-rides-its-actual-request-carrier",
+  "verdict": "A real ride restores a blocked last hop, not the whole route.",
+  "bundle_sha256": "b6e294cc4ce4b538d7f54f9501e086c250a6cc5038ec4009b4cc8e37ee12a6cc",
+  "bytes": 8360,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
