@@ -1,0 +1,11 @@
+{
+  "ident": 1050,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-renewed-atomic-credit-epoch",
+  "verdict": "Actual capture can renew a finite admission scope without resetting legitimate older pending work.",
+  "bundle_sha256": "992a2004a70ca9f71d69ab43cd32eda7d29920985db255cf9569397f9a671b1c",
+  "bytes": 34833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
