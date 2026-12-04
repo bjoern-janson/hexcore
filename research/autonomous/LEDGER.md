@@ -1337,6 +1337,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1331 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-occupied-overlap-aperture | [Frozen assay and full archive](experiments/1331-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-occupied-overlap-aperture/) | Require actual body overlap at the grip and aperture. | 1331 |
 | 1332 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-departure-held-tenant-aperture | [Frozen assay and full archive](experiments/1332-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-departure-held-tenant-aperture/) | Let genuine outgoing material hold an inlet during release. | 1332 |
 | 1333 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-adversarial-exit-shadow-vacancy | [Frozen assay and full archive](experiments/1333-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-adversarial-exit-shadow-vacancy/) | Test custody against adversarial renewal timing. | 1333 |
+| 1334 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-vacancy-safe-release-prework | [Frozen assay and full archive](experiments/1334-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-vacancy-safe-release-prework/) | Preserve actual prework through scattered safe windows. | 1334 |
 
 ## Consolidation rule
 
