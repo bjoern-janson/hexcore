@@ -1022,6 +1022,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1016 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity | [Frozen assay and full archive](experiments/1016-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-policy-conflict-arity/) | Actual paid contingent repair has inclusion-minimal conflicts of three and four worlds. | 1016 |
 | 1017 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-policy-countercertificate | [Frozen assay and full archive](experiments/1017-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-policy-countercertificate/) | Under three actual ticks some impossible contingent repairs require five worlds to certify. | 1017 |
 | 1018 · native-split-use-scarcity-binding-relief-live-operator-passing-policy-history-alphabet | [Frozen assay and full archive](experiments/1018-native-split-use-scarcity-binding-relief-live-operator-passing-policy-history-alphabet/) | Pairwise compatibility incorrectly certifies no history in 320 affordable physical policy classes. | 1018 |
+| 1019 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-policy-preparation | [Frozen assay and full archive](experiments/1019-native-split-use-scarcity-binding-relief-live-operator-passing-physical-policy-preparation/) | Paid steady-preserving physical coalescence rescues three-tick classes that additional diagnosis and reversible swaps cannot. | 1019 |
 
 ## Consolidation rule
 
