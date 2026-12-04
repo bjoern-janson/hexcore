@@ -1,0 +1,11 @@
+{
+  "ident": 686,
+  "slug": "native-bank-online-cut",
+  "verdict": "A compiled causal policy exactly matches threshold storage hindsight on all four-interval fixture words.",
+  "bundle_sha256": "5d299472329065a37e46c6c20c6c2ed7e59e08af1f30f43dc101a1c0b47ef62c",
+  "bytes": 17699,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
