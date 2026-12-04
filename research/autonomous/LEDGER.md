@@ -1154,6 +1154,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1148 · native-split-use-scarcity-binding-relief-live-operator-passing-rebound-settles-next-pose | [Frozen assay and full archive](experiments/1148-native-split-use-scarcity-binding-relief-live-operator-passing-rebound-settles-next-pose/) | Actual recoil prepares a reversing role but can lose independent options. | 1148 |
 | 1149 · native-split-use-scarcity-binding-relief-live-operator-passing-load-dependent-return-law | [Frozen assay and full archive](experiments/1149-native-split-use-scarcity-binding-relief-live-operator-passing-load-dependent-return-law/) | Measured load can justify conditional recovery speed, not the sampled fixed law. | 1149 |
 | 1150 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-recurrent-fit-integration | [Frozen assay and full archive](experiments/1150-native-split-use-scarcity-binding-relief-live-operator-passing-formed-recurrent-fit-integration/) | A real formed part supports two roles while fixed friction preserves much more future work. | 1150 |
+| 1151 · native-split-use-scarcity-binding-relief-live-operator-passing-material-friction-wear | [Frozen assay and full archive](experiments/1151-native-split-use-scarcity-binding-relief-live-operator-passing-material-friction-wear/) | Local material wear trades work for service without defeating fixed friction. | 1151 |
 
 ## Consolidation rule
 

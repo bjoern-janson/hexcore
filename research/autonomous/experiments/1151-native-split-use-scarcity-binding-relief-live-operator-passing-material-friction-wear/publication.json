@@ -1,0 +1,11 @@
+{
+  "ident": 1151,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-material-friction-wear",
+  "verdict": "Local material wear trades work for service without defeating fixed friction.",
+  "bundle_sha256": "0ad12f286e5d9482e1b7742dafa3eeaf75b991e13af9b20aa359596294b85412",
+  "bytes": 95924,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
