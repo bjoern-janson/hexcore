@@ -1,0 +1,11 @@
+{
+  "ident": 780,
+  "slug": "native-split-use-scarcity-binding-live-integration",
+  "verdict": "Real warning, travel, physical vacancy repair and continuous release coexist only within an explicit timing envelope.",
+  "bundle_sha256": "30baa92e0b5fbaea4d752b63489dd4ef0ae6d8338b71b5699a54f5435e3b0267",
+  "bytes": 7884,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

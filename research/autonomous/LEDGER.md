@@ -783,6 +783,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 777 · native-split-use-scarcity-binding-spare | [Frozen assay and full archive](experiments/777-native-split-use-scarcity-binding-spare/) | A physically mobile paid spare reduces acute delay within its true reach. | 777 |
 | 778 · native-split-use-scarcity-binding-bridge | [Frozen assay and full archive](experiments/778-native-split-use-scarcity-binding-bridge/) | Availability of original repair vacancy determines whether temporary support can coexist. | 778 |
 | 779 · native-split-use-scarcity-binding-overlap | [Frozen assay and full archive](experiments/779-native-split-use-scarcity-binding-overlap/) | Actual continuous seat overlap has an exact gap bound in the declared geometry. | 779 |
+| 780 · native-split-use-scarcity-binding-live-integration | [Frozen assay and full archive](experiments/780-native-split-use-scarcity-binding-live-integration/) | Genuine warning, spare travel and continuous overlap compose only before their physical deadlines. | 780 |
 
 ## Consolidation rule
 
