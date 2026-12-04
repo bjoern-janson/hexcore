@@ -902,6 +902,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 896 · native-split-use-scarcity-binding-relief-live-operator-passing-phase-free-readiness | [Frozen assay and full archive](experiments/896-native-split-use-scarcity-binding-relief-live-operator-passing-phase-free-readiness/) | Goal-free passing can robustly self-organize at five slots; at six and seven high duty is not an all-phase guarantee. | 896 |
 | 897 · native-split-use-scarcity-binding-relief-live-operator-passing-local-parking | [Frozen assay and full archive](experiments/897-native-split-use-scarcity-binding-relief-live-operator-passing-local-parking/) | Safe genuine local parking restores phase-independent service; naive wall or center stops alias unsafe boards. | 897 |
 | 898 · native-split-use-scarcity-binding-relief-live-operator-passing-relational-stop | [Frozen assay and full archive](experiments/898-native-split-use-scarcity-binding-relief-live-operator-passing-relational-stop/) | Two actual pair relations and one real spatial exclusion replace the seven-slot safe-state table, but fail transfer for some larger or altered plants. | 898 |
+| 899 · native-split-use-scarcity-binding-relief-live-operator-passing-keep-moving | [Frozen assay and full archive](experiments/899-native-split-use-scarcity-binding-relief-live-operator-passing-keep-moving/) | A true centerward roundtrip lets certified seven-slot boards keep moving without losing tested future readiness. | 899 |
 
 ## Consolidation rule
 

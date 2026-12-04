@@ -1,0 +1,11 @@
+{
+  "ident": 899,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-keep-moving",
+  "verdict": "A true centerward roundtrip lets certified seven-slot boards keep moving without losing tested future readiness.",
+  "bundle_sha256": "2a4adeae3150f8e6fbb4658ce0f6dde1a434687656e60739e82e03f7917d3483",
+  "bytes": 30331,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
