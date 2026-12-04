@@ -1,0 +1,133 @@
+21 pinned Git blob identities match dca7d1ef1bf4ff4af2b4ce717d6674a8e7112704; main confirmed unchanged 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+Fresh isolated extraction and exact replay of all 10 published studies, not a network clone.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Actual forward/inverse strokes, common reference, withheld nonlinear law and physical reachable act verified.
+1521-native-split-use-scarcity-binding-relief-live-operator-passing-productive-loop-identifies-hidden-shear: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Same real body, withheld curvature, separate scout reachability, reciprocal stroke, and action cut verified.
+1522-native-split-use-scarcity-binding-relief-live-operator-passing-unmeasured-shear-by-physical-composition: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+AMENDMENT.md: OK
+discarded/initial_summary.json.xz: OK
+discarded/initial_run.py: OK
+discarded/initial_model.py: OK
+Real drift cut, constrained bracket, target-current law and signed branch proof verified.
+1523-native-split-use-scarcity-binding-relief-live-operator-passing-prefix-drift-constructive-scope: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Actual returned operator, real fixed plate, known calibrated channels, old work windows and topology cut verified.
+1524-native-split-use-scarcity-binding-relief-live-operator-passing-move-law-bearing-module-with-real-old-duty: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Real relative actuator, pointwise versus setwise base, independent frame alias and paid landmarks verified.
+1525-native-split-use-scarcity-binding-relief-live-operator-passing-portable-effect-without-moving-operator: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Independent literal observation bins, true sequential body, commuting and noncommuting controls verified.
+1526-native-split-use-scarcity-binding-relief-live-operator-passing-composite-effect-without-retaining-parts: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Conserved physical pilot records, late probe availability, and truly mixed target scopes verified.
+1527-native-split-use-scarcity-binding-relief-live-operator-passing-mixed-scope-composite-records: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Real old inverse, commute scope, identical-authority alias, and physically restricted side verified.
+1528-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-inverse-updates-stored-composite: archive + 2 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Actual hidden old inverses, no phantom simultaneous actuator, preparatory scoped availability, and all signed outputs verified.
+1529-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-installed-law-under-recurring-duty: archive + 3 internal seals and replay passed
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Conserved physical delta, actual inverse patch, frame alias, and real concurrent capacity verified.
+1530-native-split-use-scarcity-binding-relief-live-operator-passing-compact-actual-delta-preserves-two-capabilities: archive + 2 internal seals and replay passed
+10 verified studies
+COMPLETE: 1521–1530 all independently replayed.

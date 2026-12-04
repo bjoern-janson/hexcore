@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A physically retained small change can preserve two executable roles](research/autonomous/consolidations/153.md). Ordinary differential composition explains the gain; authentic scope, affordable adjustment and actual capacity remain.
+
 - [Productive work can preserve future options without predicting the request](research/autonomous/consolidations/152.md). The result requires authentic reachable evidence and real future means of acting; ordinary decoding still explains it.
 
 - [Exact operator audit: six paired readings rule out one nonlinear evaluation](research/autonomous/consolidations/151.md). Physical composition survived; ordinary matching tied, and cheaper static appointments won aggregate coverage.

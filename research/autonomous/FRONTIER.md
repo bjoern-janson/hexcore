@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 152, studies 001–1520 are published. Resume from the [1521 acquisition preflight](frontier/1521-protocol.md).
-2. The first 1520 studies are consolidated. Consolidate at 1530 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 153, studies 001–1530 are published. Resume from the [1531 qualification preflight](frontier/1531-protocol.md).
+2. The first 1530 studies are consolidated. Consolidate at 1540 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -471,3 +471,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1521, can old work identify a new law rather than hold its output?
 
 [Consolidation 152](consolidations/152.md) closes the current probe and retention loop. The [1521 acquisition preflight](frontier/1521-protocol.md) seeks genuinely available evidence on a previously untraversed law and independently prices interpretation and action.
+
+## Current: 1531, is the compact change family physically warranted?
+
+[Consolidation 153](consolidations/153.md) identifies bounded physical portability and correction. The [qualification preflight](frontier/1531-protocol.md) removes assumed scope by challenging unobserved late support.

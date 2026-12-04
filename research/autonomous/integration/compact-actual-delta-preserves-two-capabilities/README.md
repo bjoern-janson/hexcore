@@ -1,0 +1,3 @@
+# Integration 140: one real executable base and a physically earned difference
+
+[Study 1530](../../experiments/1530-native-split-use-scarcity-binding-relief-live-operator-passing-compact-actual-delta-preserves-two-capabilities/) integrates genuine portable pilot, authentic old inverse, same-body execution, correct side and real concurrent capacity. One narrower change family can leave a genuinely smaller retained differential next to an executable base even after original standalone components disappear. Shared valid frame, actually working receiver and no uncontrolled broader change remain necessary. The ordinary aligned same-hardware code ties. See [Consolidation 153](../../consolidations/153.md) for actual costs, comparator, and scope defeats.

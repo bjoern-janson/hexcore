@@ -363,3 +363,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 151](consolidations/151.md) isolates an exact six-setting nonlinear-work certificate and tests composition at unappointed crossings. Continue at the [1511 unclocked microscopic transfer preflight](frontier/1511-protocol.md).
 
 [Consolidation 152](consolidations/152.md) separates old work as future option memory, actual blocked evidence, the drift audit bound and recoverable physical options. Follow the [1521 acquisition preflight](frontier/1521-protocol.md).
+
+[Consolidation 153](consolidations/153.md) distinguishes an unknown law from a physically executable effect, and a compact real change from duplicate capabilities. Resume with the [1531 qualification preflight](frontier/1531-protocol.md).
