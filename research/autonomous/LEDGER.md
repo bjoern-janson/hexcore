@@ -1495,6 +1495,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1489 · native-split-use-scarcity-binding-relief-live-operator-passing-nonanticipating-two-task-quotient | [Frozen assay and full archive](experiments/1489-native-split-use-scarcity-binding-relief-live-operator-passing-nonanticipating-two-task-quotient/) | Online sequence can fail under full identity even when every announced sequence is reachable. | 1489 |
 | 1490 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-memory-sequence-integration | [Frozen assay and full archive](experiments/1490-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-memory-sequence-integration/) | Lawful real state change reduces retained bits without creating missing physical sequences. | 1490 |
 | 1491 · native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight | [Frozen assay and full archive](experiments/1491-native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight/) | Early history elimination can leave real transient control or phase state. | 1491 |
+| 1492 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit | [Frozen assay and full archive](experiments/1492-native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit/) | Real traveled line can retain a working bit but merging or timing overlap erases it. | 1492 |
 
 ## Consolidation rule
 

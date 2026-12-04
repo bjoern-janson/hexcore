@@ -1,0 +1,11 @@
+{
+  "ident": 1492,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit",
+  "verdict": "Physical line identity can store a working bit; merge, jitter and paid travel bound or defeat it.",
+  "bundle_sha256": "648f47dd1e2a989a050e4cc8f2b301a3eb249ea6537d11691c911a0917fad3cf",
+  "bytes": 65942,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
