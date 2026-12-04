@@ -1461,6 +1461,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1455 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-approach-preposition | [Frozen assay and full archive](experiments/1455-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-approach-preposition/) | A genuine keyed approach can make the causal preparatory movement before full load. | 1455 |
 | 1456 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-independent-bearing-basis | [Frozen assay and full archive](experiments/1456-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-independent-bearing-basis/) | True directional compliance forms scoped bearings but does not guarantee useful force repertoire. | 1456 |
 | 1457 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-residual-force-primitive | [Frozen assay and full archive](experiments/1457-native-split-use-scarcity-binding-relief-live-operator-passing-formed-residual-force-primitive/) | Actual residual motion can reorient real retained stock into an untraversed force primitive. | 1457 |
+| 1458 · native-split-use-scarcity-binding-relief-live-operator-passing-free-rotor-residual-formation | [Frozen assay and full archive](experiments/1458-native-split-use-scarcity-binding-relief-live-operator-passing-free-rotor-residual-formation/) | A genuinely free rotor can form new directions without a compass or teacher in the tested scope. | 1458 |
 
 ## Consolidation rule
 
