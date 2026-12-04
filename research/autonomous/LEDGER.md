@@ -763,6 +763,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 757 · native-split-use-consumptive-hyperedge | [Frozen assay and full archive](experiments/757-native-split-use-consumptive-hyperedge/) | Deterministic worst-case fraction is exactly reciprocal task width across the class. | 757 |
 | 758 · native-split-use-consumptive-random | [Frozen assay and full archive](experiments/758-native-split-use-consumptive-random/) | A real random choice improves exactly under precommitted two-step future worlds. | 758 |
 | 759 · native-split-use-consumptive-mixed-game | [Frozen assay and full archive](experiments/759-native-split-use-consumptive-mixed-game/) | Exact rational mixed causal certificates expose a lower robust value on longer futures. | 759 |
+| 760 · native-split-use-consumptive-leak-integration | [Frozen assay and full archive](experiments/760-native-split-use-consumptive-leak-integration/) | A genuine causal observation leak reduces the usefulness of randomization unless the next demand is physically committed. | 760 |
 
 ## Consolidation rule
 

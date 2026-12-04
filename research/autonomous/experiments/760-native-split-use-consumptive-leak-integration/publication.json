@@ -1,0 +1,11 @@
+{
+  "ident": 760,
+  "slug": "native-split-use-consumptive-leak-integration",
+  "verdict": "Random choice loses its robustness when the physical environment can see the choice before committing.",
+  "bundle_sha256": "fd790f0406a3e1b64d161a2271747a6bb0322c0830d47a63c13336d5e2aae146",
+  "bytes": 18791,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
