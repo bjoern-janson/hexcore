@@ -1,0 +1,11 @@
+{
+  "ident": 1367,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-real-pressure-displacement-at-a-dry-front",
+  "verdict": "Open a truly dry path with real side pressure displacement.",
+  "bundle_sha256": "ac7e978e8cab82cdbf305bd69f462a579a43a9920d6e90d71666a54289f31bc0",
+  "bytes": 1274564,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
