@@ -1,0 +1,11 @@
+{
+  "ident": 777,
+  "slug": "native-split-use-scarcity-binding-spare",
+  "verdict": "One actual mobile spare can shorten repair but has a real coverage radius and cannot serve twice.",
+  "bundle_sha256": "67fd347b7bb6e92779711ecbaa90c36a801bcd62fe4161f0437b0061512e7756",
+  "bytes": 8473,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

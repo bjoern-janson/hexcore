@@ -780,6 +780,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 774 · native-split-use-scarcity-seed-coherence | [Frozen assay and full archive](experiments/774-native-split-use-scarcity-seed-coherence/) | True noncolliding commitments can still force globally incompatible outcomes. | 774 |
 | 775 · native-split-use-scarcity-collision-consensus | [Frozen assay and full archive](experiments/775-native-split-use-scarcity-collision-consensus/) | Actual conflict-driven orientation coalesces slowly without a supplied directional bias. | 775 |
 | 776 · native-split-use-scarcity-binding-release | [Frozen assay and full archive](experiments/776-native-split-use-scarcity-binding-release/) | A real vacancy wave reconstructs all owners after one cut without a full upfront reset. | 776 |
+| 777 · native-split-use-scarcity-binding-spare | [Frozen assay and full archive](experiments/777-native-split-use-scarcity-binding-spare/) | A physically mobile paid spare reduces acute delay within its true reach. | 777 |
 
 ## Consolidation rule
 
