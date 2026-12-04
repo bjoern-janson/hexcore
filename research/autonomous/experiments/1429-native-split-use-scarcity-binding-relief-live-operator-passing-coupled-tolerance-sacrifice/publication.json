@@ -1,0 +1,11 @@
+{
+  "ident": 1429,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-coupled-tolerance-sacrifice",
+  "verdict": "Accurate stand-alone release effects do not compose under coupled tolerance.",
+  "bundle_sha256": "f9d3b6cb7df9d26064e17e6aee3b76a7190b2f80eae379d5e1ac3e7fd235bee9",
+  "bytes": 443293,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
