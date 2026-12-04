@@ -1,0 +1,11 @@
+{
+  "ident": 712,
+  "slug": "native-sink-empty-work",
+  "verdict": "Real role-local failed work breaks a cold alias but does not improve the canonical recurring service at matched dose.",
+  "bundle_sha256": "944c6af5146ead764ced6202a849e5b2b20ce135eb46444a77dce830b6cf8cb4",
+  "bytes": 11134,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
