@@ -1,0 +1,11 @@
+{
+  "ident": 913,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-permission-runway",
+  "verdict": "True local geometry can bound a multi-move approval without a countdown, but an original safe observation is not unlimited authority.",
+  "bundle_sha256": "701d8fec299da207325b45c695df787afb676df5bb6657742c20452e72f16fdf",
+  "bytes": 34851,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
