@@ -1,0 +1,11 @@
+{
+  "ident": 1347,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-physical-mark-palette-order",
+  "verdict": "Find the minimum material tag palette for ordered retrace.",
+  "bundle_sha256": "725ee6a34c986a37c7ed1f4998f9db1de874d8d886d3cc985de82c573b96ae0f",
+  "bytes": 9030,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
