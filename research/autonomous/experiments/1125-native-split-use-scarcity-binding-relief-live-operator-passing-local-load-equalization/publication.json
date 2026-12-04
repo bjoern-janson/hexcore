@@ -1,0 +1,11 @@
+{
+  "ident": 1125,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-local-load-equalization",
+  "verdict": "Real neutral neighbor moves form useful profiles that strict descent cannot reach.",
+  "bundle_sha256": "8fa4b6543acca2b7c482676479dc71ec3efea61d8773e9f1c18973cebda254e2",
+  "bytes": 31607,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
