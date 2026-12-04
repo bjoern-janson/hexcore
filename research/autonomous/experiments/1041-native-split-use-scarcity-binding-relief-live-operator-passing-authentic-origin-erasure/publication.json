@@ -1,0 +1,11 @@
+{
+  "ident": 1041,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-authentic-origin-erasure",
+  "verdict": "Fixed timing is adequate only with a true span bound; one actual landmark works without an origin address.",
+  "bundle_sha256": "f31ef51c8f8120caccdb5be3059a87ff0fc1b927da0691c90cb85e6eee8daf35",
+  "bytes": 102240,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
