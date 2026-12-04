@@ -912,6 +912,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 906 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-reverse-contact | [Frozen assay and full archive](experiments/906-native-split-use-scarcity-binding-relief-live-operator-passing-earned-reverse-contact/) | A real one-bit parity can replace the fixed reverse atlas in some graphs, but actual alignment and dense-clock limits remain. | 906 |
 | 907 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-reciprocity | [Frozen assay and full archive](experiments/907-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-reciprocity/) | Actual class-sensitive reciprocal contact can replace site phase; real neutral motion has independent timing value. | 907 |
 | 908 · native-split-use-scarcity-binding-relief-live-operator-passing-distance-accounting | [Frozen assay and full archive](experiments/908-native-split-use-scarcity-binding-relief-live-operator-passing-distance-accounting/) | Equal two-tick neutral movement is fully replaceable under true joint time and distance accounting, unlike all reverse roles. | 908 |
+| 909 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-atomic-scope | [Frozen assay and full archive](experiments/909-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-atomic-scope/) | Equal endpoint transitions differ at a real exposed midpoint; a narrow true hold can recover exact neutral substitution. | 909 |
 
 ## Consolidation rule
 

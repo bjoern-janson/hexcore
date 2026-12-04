@@ -1,0 +1,11 @@
+{
+  "ident": 909,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-neutral-atomic-scope",
+  "verdict": "Equal endpoint transitions differ at a real exposed midpoint; a narrow true hold can recover exact neutral substitution.",
+  "bundle_sha256": "415e032633a1a851219a588a8d9455fccafe5f144bb4c47369b979188ee72b78",
+  "bytes": 27759,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
