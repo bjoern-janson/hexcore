@@ -1,0 +1,3 @@
+# 827: Can common work absorb an authentic receipt delay without predicting its outcome?
+
+The actual first compare-move of 826 can carry its own one-bit result, but you cannot consume a result that has not returned. Investigate whether doing a real outcome-blind common prefix on the subsequent stock reduces completion time against exact wait-and-branch. Treat delayed positive evidence, genuine no-move, and actual link loss as different circumstances. Test true common work that does not destroy any distinction needed once the result arrives. An unobservable receipt is not a forecast of no movement.

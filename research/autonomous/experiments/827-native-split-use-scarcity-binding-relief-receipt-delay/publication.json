@@ -1,0 +1,11 @@
+{
+  "ident": 827,
+  "slug": "native-split-use-scarcity-binding-relief-receipt-delay",
+  "verdict": "Actual compatible prework absorbs receipt travel but cannot replace an authentic result.",
+  "bundle_sha256": "537ed526b97f56184b3ec3e4a296cc1b4fb17fb230a145e4edeb8274422314e6",
+  "bytes": 43112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

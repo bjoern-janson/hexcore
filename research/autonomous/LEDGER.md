@@ -830,6 +830,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 824 · native-split-use-scarcity-binding-relief-observational-ports | [Frozen assay and full archive](experiments/824-native-split-use-scarcity-binding-relief-observational-ports/) | Exact port partitions identify when a real rewrite needs no concurrency evidence. | 824 |
 | 825 · native-split-use-scarcity-binding-relief-observation-directsum | [Frozen assay and full archive](experiments/825-native-split-use-scarcity-binding-relief-observation-directsum/) | Independent safe four-slot rewrites require independent live observation. | 825 |
 | 826 · native-split-use-scarcity-binding-relief-productive-contact | [Frozen assay and full archive](experiments/826-native-split-use-scarcity-binding-relief-productive-contact/) | A true productive contact replaces the separate read on every safe four-slot map. | 826 |
+| 827 · native-split-use-scarcity-binding-relief-receipt-delay | [Frozen assay and full archive](experiments/827-native-split-use-scarcity-binding-relief-receipt-delay/) | Actual compatible prework absorbs receipt travel but cannot replace an authentic result. | 827 |
 
 ## Consolidation rule
 
