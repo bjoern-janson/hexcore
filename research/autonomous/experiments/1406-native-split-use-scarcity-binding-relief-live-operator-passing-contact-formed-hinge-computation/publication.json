@@ -1,0 +1,11 @@
+{
+  "ident": 1406,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-hinge-computation",
+  "verdict": "Test a true locally joined shape on untraversed output positions.",
+  "bundle_sha256": "4570dd5a131a2657db1fd7d5e2641b11db8db44bc7ae2dcf9d3fef5053e6e756",
+  "bytes": 517888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

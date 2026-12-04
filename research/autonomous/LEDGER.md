@@ -1409,6 +1409,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1403 · native-split-use-scarcity-binding-relief-live-operator-passing-identified-but-unconstructible-bundles | [Frozen assay and full archive](experiments/1403-native-split-use-scarcity-binding-relief-live-operator-passing-identified-but-unconstructible-bundles/) | Separate known causal effects from integer and bounded actuation. | 1403 |
 | 1404 · native-split-use-scarcity-binding-relief-live-operator-passing-refusal-formed-selective-stroke | [Frozen assay and full archive](experiments/1404-native-split-use-scarcity-binding-relief-live-operator-passing-refusal-formed-selective-stroke/) | Test a physically rejected body forming a new selective stroke. | 1404 |
 | 1405 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-chock-transfer | [Frozen assay and full archive](experiments/1405-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-chock-transfer/) | Test reciprocal transfer of the same earned physical blocker. | 1405 |
+| 1406 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-hinge-computation | [Frozen assay and full archive](experiments/1406-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-hinge-computation/) | Test a true locally joined shape on untraversed output positions. | 1406 |
 
 ## Consolidation rule
 
