@@ -772,3 +772,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 063](consolidations/063.md) covers studies 621–630. [Integration 050](integration/prepared-receipt-capacity/) composes true conserved receipt custody and prepared physical reach while exposing joint capacity. Resume from the [631 prospective protocol](frontier/631-protocol.md).
 
 [Consolidation 064](consolidations/064.md) covers studies 631–640. [Integration 051](integration/selective-correction-links/) composes true probe locality, a directed observation link and an actual unique correction. Resume from the [641 prospective protocol](frontier/641-protocol.md).
+
+[Consolidation 065](consolidations/065.md) covers studies 641–650. [Integration 052](integration/coupled-orientation-paths/) composes table-free physical correction and genuine paired route transport. Resume from the [651 prospective protocol](frontier/651-protocol.md).

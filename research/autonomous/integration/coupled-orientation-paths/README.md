@@ -1,0 +1,5 @@
+# Integration 052: Actual geometric correction over paired live paths
+
+[Study 650](../../experiments/650-integrated-coupled-orientation-paths/) composes a physically meaningful square-pair signal, recipient's local coordinate displacement and two real stages of oriented transport. Chosen independently, each stage must preserve the direction that actually arrives at it. If actual interstage coupling permits corresponding branches only, genuine changes can cancel and allow modes individually rotated during transport.
+
+Across 1,296 actual two-stage combinations, corresponding branch linkage opens at least one additional safe mode in 612, adding 864 scoped direction guarantees. Whole-frame guarantees rise from 36 to 216. Exact real three-slot pairing independently verifies that the surviving mode produces the meant physical correction. The result requires authenticated matched coordinate frames, real route coupling and actual local scope. An observed shaped signal without a real branch relation cannot assume either stage undoes the other.

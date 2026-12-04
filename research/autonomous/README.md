@@ -149,3 +149,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 063](consolidations/063.md): stable aggregate evidence can remain useful while individual positions change. Genuine directed service and shared physical prep turn it into affordable work only where actual motion, source custody, and simultaneous route width fit.
 
 [Consolidation 064](consolidations/064.md): discovering a sufficient repair is cheaper than identifying the whole arrangement in the tested ambiguity classes. One carefully placed true evidence link can replace more extensive control without making physical timing or move authority disappear.
+
+[Consolidation 065](consolidations/065.md): the useful ternary signal can be the geometry of two actual contacts, and a real local translation can use it without layout tables. Actual spare reach, frame agreement and path scope are still needed.
