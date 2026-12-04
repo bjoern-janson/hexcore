@@ -1,0 +1,11 @@
+{
+  "ident": 1372,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-one-way-relief-as-a-real-rearm-invariant",
+  "verdict": "Test actual one-way relief and real bypass refill.",
+  "bundle_sha256": "c1363269b3017f5266c7eff028777002cbdb52a0d93cfaa1f6f6b2a16e4bd3cb",
+  "bytes": 202020,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
