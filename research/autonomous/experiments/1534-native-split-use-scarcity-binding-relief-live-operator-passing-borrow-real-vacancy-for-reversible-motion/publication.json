@@ -1,0 +1,11 @@
+{
+  "ident": 1534,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion",
+  "verdict": "A real borrowed vacancy can unlock a local move, but coherent fragmented shapes may require several holes and relative restoration need not restore original address.",
+  "bundle_sha256": "56e3aaf18be8d771debf0845ecf7dd2b093d9ac7ba31655b926ab296f111092a",
+  "bytes": 18710,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
