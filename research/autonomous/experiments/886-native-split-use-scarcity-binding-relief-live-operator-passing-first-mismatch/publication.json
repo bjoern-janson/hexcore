@@ -1,0 +1,11 @@
+{
+  "ident": 886,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-first-mismatch",
+  "verdict": "Re-scanning a real boundary eliminates the numeric debt state at a significant travel cost.",
+  "bundle_sha256": "17ca5bfac2bca937f368f7e30d6095c12ad3b68ddc50e41ccf4fc3d6cefad8de",
+  "bytes": 20437,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
