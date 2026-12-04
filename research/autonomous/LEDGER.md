@@ -1319,6 +1319,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1313 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-plastic-support | [Frozen assay and full archive](experiments/1313-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-plastic-support/) | Accumulate paid real stalled work into durable footholds. | 1313 |
 | 1314 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-mass-morphogenesis | [Frozen assay and full archive](experiments/1314-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-mass-morphogenesis/) | Test when real stored support mass prevents the first needed move. | 1314 |
 | 1315 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-depot-fed-foothold-shuttle | [Frozen assay and full archive](experiments/1315-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-depot-fed-foothold-shuttle/) | Account for paid depot return under actual carried mass. | 1315 |
+| 1316 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-potential-assisted-support-mass | [Frozen assay and full archive](experiments/1316-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-potential-assisted-support-mass/) | Expose genuine downhill work and conservation in closed cycles. | 1316 |
 
 ## Consolidation rule
 

@@ -1,0 +1,5 @@
+# Study 1316: reserve mass can help downhill, but closed return does not create work
+
+Actual weight changes potential along a declared real route. Some carried reserve that overloads an uphill stroke can supply work moving down; a battery can retain only the net physical potential drop less friction, and spill remains dissipated. On 540 downhill cases actual weight with regeneration completes 458, versus 369 for the massless scaffold, and a heat-only no-retention descent already completes 457. Thus the main assistance is genuine geometry and potential conversion, not the storage technology. On uphill cases heavier geometry loses (10 vs 58); the opposite physical conditions defeat universal claims that either extra or less mass is better.
+
+Every evaluated motion includes potential of carried and deposited stock and friction/source work. Real closed crossings with unchanged stock conserve or lose energy, never gain; a constant shift of the altitude reference leaves behavior unchanged. If a later new payload starts at a higher depot, its potential must be externally supplied. A configuration that leaves matter lower is not an unchanged cycle.
