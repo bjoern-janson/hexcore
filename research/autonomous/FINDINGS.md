@@ -211,3 +211,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **One physical resource can change duties while a true boundary holds** (951–960): a continuous genuine hub lets actual locks go from protecting cleared space to isolating possible stock. Real moving rate, intermediate capture and current scope determine width; timing alone does not. [096](consolidations/096.md).
 
 - **Usable optionality is a real late operation under actual revelation** (961–970). Compatible broad stock, open physical prework, real retool and physical ingress can each support causal choice in different timing regimes; their costs and support bounds stay visible. [097](consolidations/097.md).
+
+- **A recurring option requires a physical return and replenishment law** (971–980): true reciprocal reshaping can reuse the same material under verified order; matched arbitrary timing, simultaneous need or irreversible scope can bring back the costs. [098](consolidations/098.md).

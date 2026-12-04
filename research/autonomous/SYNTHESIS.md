@@ -254,3 +254,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [096: reusable physical scope](consolidations/096.md) provides a quantitative lock-width bound, a defeat of strict monotone certainty, and a matched physical gap foil. It also retains the negative for genuine directed drainage versus a simpler unbuffered seal.
 
 - [097: causal open work](consolidations/097.md) transfers physical scope reasoning to an asynchronous queue, rejects free future knowledge and times genuine compatible stock. Comparative coverage is not synergy; future roles require an affordable contingent policy, not hidden predictions.
+
+- [098: causal recurring reserve](consolidations/098.md) ties the physical clock, material count and genuine recurrent form. Stronger passive components are conditional; full test envelopes must include late loss, actual refill and nonfungibility.

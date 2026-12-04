@@ -269,3 +269,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: true role revelation and causal open work
 
 [097](consolidations/097.md) separates individually possible futures from one genuine causal plan. [Integration 084](integration/causal-open-work/) leaves no extra jointly solved instance beyond component union. [Frozen study 971](frontier/971-protocol.md) removes the previously furnished reset between service scopes.
+
+## Latest consolidation: real recurring reserves and reciprocal order
+
+[098](consolidations/098.md) distinguishes repeated genuine service from isolated correctness, reserves from mere counts, and physical order from instantaneous parallelism. [Integration 085](integration/reciprocal-live-urgency/) retains the matched upstream-custody defeat. [981](frontier/981-protocol.md) asks whether real local interaction can form useful diversity without a supplied predictable transition.

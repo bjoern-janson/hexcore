@@ -199,3 +199,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Permanent monotone certainty and apparently harmless fragmented openings:** some paid tasks require temporarily letting real uncertainty return. In the exhibited star, dropping needless permanent certainty more than halves lock width. Real retained transit lets short openings compose. A drain does not match the simpler continuous geometry. [096](consolidations/096.md).
 
 - **Announced-role extrapolation and forced open-work synthesis:** separate strong role-conditioned plans do not imply one genuinely future-blind policy. Matched integration does not exceed component union, and physical disturbance may remove its gains, not merely hide them. [097](consolidations/097.md).
+
+- **Free recurring reset, scalar typing ignorance, unconditional prearrival reserve:** true frame exit can defeat recurrence, equal signed counts do not provide the right physical role, and a truthful early launch can still lose genuine ingress. [098](consolidations/098.md).

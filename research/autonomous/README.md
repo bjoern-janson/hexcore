@@ -215,3 +215,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 096](consolidations/096.md) follows how actual custody lets scarce locks change duties, and why short openings still compose if the intermediate material persists.
 
 [Consolidation 097](consolidations/097.md) tests genuinely hidden future roles in asynchronous material work. A late retool can preserve real options; combining real mechanisms does not imply new joint competence.
+
+[Consolidation 098](consolidations/098.md) checks repeated physical service without free reset, then follows when actual timing and counterpart exchange can replace stored reserve.
