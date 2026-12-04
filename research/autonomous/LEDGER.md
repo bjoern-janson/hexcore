@@ -701,6 +701,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 695 · native-bank-effective-potential | [Frozen assay and full archive](experiments/695-native-bank-effective-potential/) | All eight narrow-stroke non-Lipschitz survivors fail by horizon six. | 695 |
 | 696 · native-bank-teachable-custody | [Frozen assay and full archive](experiments/696-native-bank-teachable-custody/) | Paid live work creates a parametric equal-prefix retention conflict at unit width. | 696 |
 | 697 · native-bank-width-robust-cut | [Frozen assay and full archive](experiments/697-native-bank-width-robust-cut/) | Unit adjacent retention gain characterizes goal-free causal performance throughout the full-band width range. | 697 |
+| 698 · native-bank-input-granularity | [Frozen assay and full archive](experiments/698-native-bank-input-granularity/) | Actual unit-grain inflow and empty start make distant nonlinear retention states unreachable. | 698 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 698,
+  "slug": "native-bank-input-granularity",
+  "verdict": "Unit environmental grain eliminates cooperative retention transitions from empty stock; real co-arrival and precharge defeat the projection.",
+  "bundle_sha256": "0bd4232af1ce0f312a4977b421cc3aeb1f5e20d017d70dbba49e5cd61c142e5c",
+  "bytes": 9532,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
