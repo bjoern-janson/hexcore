@@ -1,0 +1,11 @@
+{
+  "ident": 720,
+  "slug": "native-split-probe-material-integration",
+  "verdict": "A real bit can arrive while its carrying unit is lost; true coevent preserves both.",
+  "bundle_sha256": "a23044150664841e64934d27fc13d434a422a556d84e2689ba457c4f51a6a9de",
+  "bytes": 8028,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -723,6 +723,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 717 · native-split-robust-center | [Frozen assay and full archive](experiments/717-native-split-robust-center/) | The directed incoming center gives the exact physical transport bound for a blind initial action. | 717 |
 | 718 · native-split-cue-cover | [Frozen assay and full archive](experiments/718-native-split-cue-cover/) | The minimum truthful cue alphabet is the physical reach cover, not full source labels. | 718 |
 | 719 · native-split-early-wave | [Frozen assay and full archive](experiments/719-native-split-early-wave/) | A real early wave supplies a useful bit without revealing full source identity. | 719 |
+| 720 · native-split-probe-material-integration | [Frozen assay and full archive](experiments/720-native-split-probe-material-integration/) | True arrival-and-motion coevent preserves both information and constructive material. | 720 |
 
 ## Consolidation rule
 
