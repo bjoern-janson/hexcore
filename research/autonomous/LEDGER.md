@@ -1517,6 +1517,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1511 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase | [Frozen assay and full archive](experiments/1511-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-bridge-local-microphase/) | An actual productive crossing can carry stage order without a separate phase bit. | 1511 |
 | 1512 · native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling | [Frozen assay and full archive](experiments/1512-native-split-use-scarcity-binding-relief-live-operator-passing-order-independent-live-coupling/) | Living coupling removes input order but not nonlinear dependence or release costs. | 1512 |
 | 1513 · native-split-use-scarcity-binding-relief-live-operator-passing-productive-side-effect-option-memory | [Frozen assay and full archive](experiments/1513-native-split-use-scarcity-binding-relief-live-operator-passing-productive-side-effect-option-memory/) | An authentic earlier effect can hold the reserve for unknown linear demands. | 1513 |
+| 1514 · native-split-use-scarcity-binding-relief-live-operator-passing-conditional-contact-affine-defeat | [Frozen assay and full archive](experiments/1514-native-split-use-scarcity-binding-relief-live-operator-passing-conditional-contact-affine-defeat/) | Authentic state-gated contacts can defeat the best affine retention. | 1514 |
 
 ## Consolidation rule
 
