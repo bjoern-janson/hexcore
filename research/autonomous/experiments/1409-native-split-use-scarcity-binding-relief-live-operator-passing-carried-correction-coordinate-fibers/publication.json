@@ -1,0 +1,11 @@
+{
+  "ident": 1409,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-carried-correction-coordinate-fibers",
+  "verdict": "Test retained coordinate evidence and physical reach for composed operations.",
+  "bundle_sha256": "6c1956f769ea87e995432e13fe28d513b062cf2c0e9d3ab49fd4d24e51a0dbce",
+  "bytes": 54958,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

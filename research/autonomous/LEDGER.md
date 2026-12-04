@@ -1412,6 +1412,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1406 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-hinge-computation | [Frozen assay and full archive](experiments/1406-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-hinge-computation/) | Test a true locally joined shape on untraversed output positions. | 1406 |
 | 1407 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-contact-correction-geometry | [Frozen assay and full archive](experiments/1407-native-split-use-scarcity-binding-relief-live-operator-passing-earned-contact-correction-geometry/) | Test a physically returned correction at genuinely untraversed output positions. | 1407 |
 | 1408 · native-split-use-scarcity-binding-relief-live-operator-passing-receipt-built-correction-template | [Frozen assay and full archive](experiments/1408-native-split-use-scarcity-binding-relief-live-operator-passing-receipt-built-correction-template/) | Test direct physical correction formation by the two actual returns. | 1408 |
+| 1409 · native-split-use-scarcity-binding-relief-live-operator-passing-carried-correction-coordinate-fibers | [Frozen assay and full archive](experiments/1409-native-split-use-scarcity-binding-relief-live-operator-passing-carried-correction-coordinate-fibers/) | Test retained coordinate evidence and physical reach for composed operations. | 1409 |
 
 ## Consolidation rule
 
