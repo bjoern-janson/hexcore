@@ -1,0 +1,5 @@
+# Study 1292: only pin real support whose loss can exceed a priority margin
+
+For berth i, a real loss can create at most min(h, the number of unpinned currently supported roles without a direct face there) additional novelty deficits. Add this to its current deficit. The fixed priority is universally valid exactly when the result is at most i for every berth; finite exhaustive allowed loss subsets confirm the closed form. Physically keeping a role consumes one actual old support unit. This is a minimum quota cover, not a future-use classifier.
+
+Among 1,980 initially viable fixtures, keeping every old support retains 6,360 units with weighted cost 19,118; exact protection for the already installed order uses 4,284 units costing 12,639. The conventional greedy marginal rule costs 12,775, narrowly over exact, while protecting high-contact old roles costs 15,632. Choosing the best static order before any loss is seen uses 3,523 units and costs 10,057. Only 107 installations guarantee the susceptible losses with no extra pins under the existing fixed order. Guarantees rely on the truly retained units actually staying, with a lasting separate physical anchor.
