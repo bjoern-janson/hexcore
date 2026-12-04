@@ -1,0 +1,11 @@
+{
+  "ident": 660,
+  "slug": "integrated-contingent-resource-conversion",
+  "verdict": "Genuine later conversion can expand exact feasible budgets without forecasting; inaccessible or opposite-direction exchanges remain real defeats.",
+  "bundle_sha256": "53b305a951b6576e08b50d6f1f9dff9f709d7de7c693a157fdabcea0de3f7219",
+  "bytes": 57257,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

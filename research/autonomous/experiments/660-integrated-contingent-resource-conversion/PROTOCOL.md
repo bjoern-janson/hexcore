@@ -1,0 +1,3 @@
+# 660. Can an actual material converter make joint affordability simpler?
+
+Integrate authentic contingent diagnosis, true time/material joint costs, and an actual physically accessible converter. One unit of waiting can obtain one real actuator unit from a supplied reserve, only while at a genuinely available port. Test conversion before the worlds can be distinguished versus actual branch-specific later conversion and no converter. Determine whether a scalar stored budget suffices, without pretending that clocks and material are freely interchangeable or that the common precharge can anticipate the branch.

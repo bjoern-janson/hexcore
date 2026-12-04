@@ -663,6 +663,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 657 · proof-becomes-service | [Frozen assay and full archive](experiments/657-proof-becomes-service/) | Real shared same-event service saves actual time; stationary prepayment does not help the measured balanced worst branches. | 657 |
 | 658 · when-bound-prepay-helps | [Frozen assay and full archive](experiments/658-when-bound-prepay-helps/) | Real prepayment changes the worst achievable branch budget iff it reduces all binding expensive continuations and beats actual common alternatives. | 658 |
 | 659 · joint-budget-policy-frontier | [Frozen assay and full archive](experiments/659-joint-budget-policy-frontier/) | Exact constructive feasibility uses joint per-branch budget frontiers, not isolated minima or only supported scalar optima. | 659 |
+| 660 · integrated-contingent-resource-conversion | [Frozen assay and full archive](experiments/660-integrated-contingent-resource-conversion/) | Genuine contingent converter access expands exact physical affordability, while scalar and assumed access can issue invalid promises. | 660 |
 
 ## Consolidation rule
 
