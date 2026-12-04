@@ -1,0 +1,11 @@
+{
+  "ident": 1141,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-unassigned-contact-shaping",
+  "verdict": "Actual contact shapes a neutral slider but consumes real movement.",
+  "bundle_sha256": "6a40f48df7ff5c0436167e9bfc79ab4e2f8075f16dbb84557cab37889139b2dc",
+  "bytes": 58990,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

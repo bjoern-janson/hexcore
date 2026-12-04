@@ -1144,6 +1144,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1138 · native-split-use-scarcity-binding-relief-live-operator-passing-neutral-commonizing-stroke | [Frozen assay and full archive](experiments/1138-native-split-use-scarcity-binding-relief-live-operator-passing-neutral-commonizing-stroke/) | A true physically commonizing action removes an observation need for some tasks. | 1138 |
 | 1139 · native-split-use-scarcity-binding-relief-live-operator-passing-service-writes-common-route | [Frozen assay and full archive](experiments/1139-native-split-use-scarcity-binding-relief-live-operator-passing-service-writes-common-route/) | A real old output sometimes commonizes the later route without a separate stroke. | 1139 |
 | 1140 · native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration | [Frozen assay and full archive](experiments/1140-native-split-use-scarcity-binding-relief-live-operator-passing-carrier-diagnostic-integration/) | Genuine old-output reconfiguration explains all integrated gain; extra sensing is unnecessary. | 1140 |
+| 1141 · native-split-use-scarcity-binding-relief-live-operator-passing-unassigned-contact-shaping | [Frozen assay and full archive](experiments/1141-native-split-use-scarcity-binding-relief-live-operator-passing-unassigned-contact-shaping/) | Actual contact shapes a neutral slider but consumes real movement. | 1141 |
 
 ## Consolidation rule
 
