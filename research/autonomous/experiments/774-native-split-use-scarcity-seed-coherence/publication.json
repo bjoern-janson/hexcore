@@ -1,0 +1,11 @@
+{
+  "ident": 774,
+  "slug": "native-split-use-scarcity-seed-coherence",
+  "verdict": "Distinct authentic seed contacts can conflict globally without colliding locally.",
+  "bundle_sha256": "b725a9d9e41d4f04fad9667bf71fe77956598a27d62336c7a3344ca64a03c420",
+  "bytes": 7845,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
