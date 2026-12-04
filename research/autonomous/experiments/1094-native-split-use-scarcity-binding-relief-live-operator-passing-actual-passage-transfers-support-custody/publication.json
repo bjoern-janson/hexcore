@@ -1,0 +1,11 @@
+{
+  "ident": 1094,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-actual-passage-transfers-support-custody",
+  "verdict": "Real passage can move support custody into reachable scope and reduce needed copies.",
+  "bundle_sha256": "f369a93e47cced4e52e8e0cb5805472131b0f7a2f849f5a207907c6f96387d33",
+  "bytes": 49995,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
