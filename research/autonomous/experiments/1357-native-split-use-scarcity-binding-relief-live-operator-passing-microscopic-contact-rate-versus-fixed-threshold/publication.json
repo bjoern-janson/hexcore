@@ -1,0 +1,11 @@
+{
+  "ident": 1357,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-rate-versus-fixed-threshold",
+  "verdict": "Distinguish relative force, binary calibration and timed contact.",
+  "bundle_sha256": "7c6ee776653e1e0ba853851b6a3e2466499da57eb29e3a7e50d25d8f73da3067",
+  "bytes": 1188114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
