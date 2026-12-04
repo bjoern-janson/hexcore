@@ -1,0 +1,11 @@
+{
+  "ident": 1043,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-physical-turn-span",
+  "verdict": "A full return is stronger than needed: a genuine n\u22121-edge sweep is the exact threshold for fixed-span reversing.",
+  "bundle_sha256": "a49001d3df13629c611163844df2d179a34ee89c4c583c3516e705efbe6a4918",
+  "bytes": 139093,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
