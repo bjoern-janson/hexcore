@@ -1,0 +1,11 @@
+{
+  "ident": 796,
+  "slug": "native-split-use-scarcity-binding-relief-counterexchange",
+  "verdict": "Actual fungible substitution can save a crossing but rarely helps at native occupancy.",
+  "bundle_sha256": "d3005f247cd1d32776a1647226c05c59bc6ae1e772d8fed4a37ef689b3fce41a",
+  "bytes": 10320,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
