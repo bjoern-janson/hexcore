@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1190 are published. Start after the newest completed ledger entry; study 1191 is the first planned step after this checkpoint.
-2. The first 1190 studies are consolidated. Consolidate at 1200 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1200 are published. Start after the newest completed ledger entry; study 1201 is the first planned step after this checkpoint.
+2. The first 1200 studies are consolidated. Consolidate at 1210 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -357,3 +357,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1191: can leftovers bind a pocket without a selector?
 
 [Prospective study](frontier/1191-protocol.md). The strongest control is the same actual actuator with context; test concurrent use and late true release.
+
+## Study 1201: can interaction form nested reach without throwing away options?
+
+[Prospective study](frontier/1201-protocol.md). Test preserved joint feasibility, worst-case transfer and physical topology costs.

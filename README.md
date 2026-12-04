@@ -231,3 +231,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [Consolidation 118](research/autonomous/consolidations/118.md) compares matched co-travel and conserved physically placed work. It verifies one setting where actual shared stock preserves future options without predicting the task or setting an extra trail.
 
 [Adaptive corrective capacity](research/autonomous/consolidations/119.md) now distinguishes preserved distinctions, observations and affordable action rather than identifying adaptability with any one of them. A contingent plan must be physically executable on each possible path; successful composition remains bounded by geometry, real stock and concurrent use.
+
+[When selection is unnecessary](research/autonomous/consolidations/120.md): reliable same-contact withdrawal and nested physical affordances admit exact scoped policies without future forecasts. A physical implementation that merely walks a proposed priority order can still lose against ordinary dispatch when its motion is charged.

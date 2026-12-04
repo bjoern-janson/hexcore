@@ -259,3 +259,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 118](consolidations/118.md) distinguishes true reusable travel and placed work from old itinerary information. A genuine common pool makes early placement unnecessary in the tested two-duty composition.
 
 [Consolidation 119](consolidations/119.md) joins the three intervention sites in an affordable contingent decision problem and tests conserved portable custody with honest refusal against the exact conventional policy.
+
+[Consolidation 120](consolidations/120.md) separates exact forecast-free physical selection from relocation into geometry, paid range, scope, return reliability and time.

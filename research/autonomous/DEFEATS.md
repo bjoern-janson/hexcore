@@ -243,3 +243,5 @@ Verified entries will be appended with their backfilled evidence.
 - **1171–1180 · Stock, location and history are not interchangeable.** Earning real work does not buy its timing, placement or prior access to a new road. Simple common pooling can beat unnecessary placement but only when physically reachable and usable. [Consolidation 118](consolidations/118.md).
 
 Fixed custody, first-stage admission, and pooled unobserved reserves are defeated by actual concurrent demand, downstream requirements and branchwise debit. See [Consolidation 119](consolidations/119.md).
+
+Forecast-free selection under actual conservation survives, but automatic custody release, instantaneous late truth, unrestricted scope exchange, and paid full-radius reflection lose under their matched tests. [Consolidation 120](consolidations/120.md).
