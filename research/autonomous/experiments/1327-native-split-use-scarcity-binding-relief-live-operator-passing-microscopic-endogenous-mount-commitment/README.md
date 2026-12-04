@@ -1,0 +1,5 @@
+# Study 1327: useful mounting can create the duty that makes it irreversible for a while
+
+Another actual job can use an exposed, genuine support as a consequence of its availability. This gives real shared work but makes removing that same binder impossible while the load remains. In 2,400 finite paired slices, shared mounting gives 2,072 pairs and 2,509 attainable joint-service cases among the role tests, against 2,076 pairs for a genuinely exclusive mount which admits no other job. Loose gives fewer overall opportunities (1,392 pairs), but it has two strict cases that exposed mounting loses once the opportunity is used by actual other work. Quiet/late external arrivals do not overturn the earlier equal-reversibility comparison in its stated scope.
+
+The narrow counterexamples are scientifically important but do not make mounting a bad default. Providing real service changes future physical obligations. Preserving an option sometimes means not offering a resource to other work, or designing a genuine release/transfer rather than relying on a prior intention.
