@@ -1466,6 +1466,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1460 · native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration | [Frozen assay and full archive](experiments/1460-native-split-use-scarcity-binding-relief-live-operator-passing-live-load-relative-basis-integration/) | Real loaded-frame orientation forms new modes but does not preserve original service during contact. | 1460 |
 | 1461 · native-split-use-scarcity-binding-relief-live-operator-passing-balanced-dual-face-basis-growth | [Frozen assay and full archive](experiments/1461-native-split-use-scarcity-binding-relief-live-operator-passing-balanced-dual-face-basis-growth/) | Balanced physical contact preserves a real central load while useful directions form. | 1461 |
 | 1462 · native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reaction-basis-growth | [Frozen assay and full archive](experiments/1462-native-split-use-scarcity-binding-relief-live-operator-passing-conserved-reaction-basis-growth/) | One internal reaction forms useful directions while an externally closed old mode stays exact. | 1462 |
+| 1463 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-basis-constitutive-transfer | [Frozen assay and full archive](experiments/1463-native-split-use-scarcity-binding-relief-live-operator-passing-formed-basis-constitutive-transfer/) | Formed directions transfer to real unseen jobs but ordinary matched isotropy wins. | 1463 |
 
 ## Consolidation rule
 
