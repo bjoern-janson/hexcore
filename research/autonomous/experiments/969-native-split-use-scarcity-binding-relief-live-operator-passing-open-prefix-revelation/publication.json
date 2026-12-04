@@ -1,0 +1,11 @@
+{
+  "ident": 969,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-open-prefix-revelation",
+  "verdict": "An open physical prefix retains options only when actual revelation leaves time to finish.",
+  "bundle_sha256": "8ea9b7d551e0d666976eb8983175b4ba51bdd41d231a176274fb7b455c6977a7",
+  "bytes": 36841,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
