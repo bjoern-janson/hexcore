@@ -1315,6 +1315,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1309 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-preparation-robust-work-cut | [Frozen assay and full archive](experiments/1309-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-preparation-robust-work-cut/) | Scope opposing work to jointly feasible real preparations. | 1309 |
 | 1310 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retained-hold-work-cut-integration | [Frozen assay and full archive](experiments/1310-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-retained-hold-work-cut-integration/) | Compose retained refill and actual local work relief under stock limits. | 1310 |
 | 1311 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-real-foothold | [Frozen assay and full archive](experiments/1311-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-formed-real-foothold/) | Test actual support formation from a real underpowered stroke. | 1311 |
+| 1312 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-retained-strain | [Frozen assay and full archive](experiments/1312-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-stall-retained-strain/) | Spend genuine residual contact strain on structural preparation. | 1312 |
 
 ## Consolidation rule
 
