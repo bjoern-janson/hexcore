@@ -1,0 +1,11 @@
+{
+  "ident": 901,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-phase-scoped-certificate",
+  "verdict": "Deferred certification cannot rescue an excluded material role; two real standby pockets restore some branches, not all.",
+  "bundle_sha256": "204574ad25a25d7b3080dfd78180a5784e2b8124b5dc91b47a96eaf65b850af0",
+  "bytes": 49866,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
