@@ -1,0 +1,11 @@
+{
+  "ident": 935,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimum-custody-escape",
+  "verdict": "A paid real temporary release cures the minimal hold trap; actual bypass or vacant capacity must be correctly placed.",
+  "bundle_sha256": "a4900c4d591186497ceb44a0b2362649f93d8f45875c0f36454ee3fd0a21c1f5",
+  "bytes": 13873,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
