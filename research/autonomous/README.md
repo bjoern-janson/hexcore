@@ -163,3 +163,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 070](consolidations/070.md) characterizes a scoped boundary for local greedy control and finds a true three-way cut for isolated holders. [Integration 057](integration/pooled-live-admission/) composes shared source custody with live motion.
 
 [Consolidation 071](consolidations/071.md) follows loss of steering from actual vacancy contacts to finite inlet and terminal pressure. [Integration 058](integration/finite-pressure-custody/) records the recurrent physical composition and its scope.
+
+[Consolidation 072](consolidations/072.md) covers joint contingency, real early cues, and the difference between a true signal and the material available to act on it. [Integration 059](integration/working-probe-handoff/) tests both in one actual event.

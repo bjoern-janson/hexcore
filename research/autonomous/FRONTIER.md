@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–710 are published. Start after the newest completed ledger entry; study 711 is the first planned step after this checkpoint.
-2. The first 710 studies are consolidated. Consolidate at 720 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–720 are published. Start after the newest completed ledger entry; study 721 is the first planned step after this checkpoint.
+2. The first 720 studies are consolidated. Consolidate at 730 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -165,3 +165,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 711, let the actual terminal demand exert pressure safely
 
 [Consolidation 071](consolidations/071.md) and [Integration 058](integration/finite-pressure-custody/) retain a scoped finite native mechanism, not universal pressure control. The [711 protocol](frontier/711-protocol.md) removes fungible common terminal roles and charges real prefills.
+
+## Current: 721, make the actual probe handoff robust to time
+
+[Consolidation 072](consolidations/072.md) and [Integration 059](integration/working-probe-handoff/) separate honest early evidence from material readiness. The [721 protocol](frontier/721-protocol.md) attacks the supplied joint event itself.

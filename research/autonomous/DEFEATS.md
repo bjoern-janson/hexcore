@@ -147,3 +147,5 @@ Verified entries will be appended with their backfilled evidence.
 - **691–700.** Finite grace as indefinite guarantee, spent residue as free work, quiescent discharge as sufficient future value, short-horizon silence as proof, per-source unit grain as aggregate grain, and pairwise compatibility as joint sufficiency all fail matched controls. [Consolidation 070](consolidations/070.md).
 
 - **701–710.** Old vacancy announcements, one-way transfer as shared pooling, correct endpoint assignments as timed motion, nearest contact as optimal matching, cancellation as general cycle routing, pressure energy as shortest edge work, and instantly settled common pressure as free storage all fail matched controls. [Consolidation 071](consolidations/071.md).
+
+- **711–720.** Empty local stock as source identity, actual completion as duplicate prevention, redundant same-route tickets as resilience, pairwise tests as joint contingency, raw cue count as any particular sensor and true arrival as constructive service all fail matched controls. [Consolidation 072](consolidations/072.md).

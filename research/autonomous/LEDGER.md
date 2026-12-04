@@ -856,3 +856,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 070](consolidations/070.md) covers studies 691–700. [Integration 057](integration/pooled-live-admission/) composes actual moving admission with physical upstream custody and exposes true three-way joint incompatibility under separated holders. Resume from [701](frontier/701-protocol.md).
 
 [Consolidation 071](consolidations/071.md) covers studies 701–710. [Integration 058](integration/finite-pressure-custody/) composes actual inlet pressure, true yield and genuinely finite shared sink custody. Next: [711](frontier/711-protocol.md).
+
+[Consolidation 072](consolidations/072.md) covers studies 711–720. [Integration 059](integration/working-probe-handoff/) composes authentic early observation and real material custody. Resume from [721](frontier/721-protocol.md).

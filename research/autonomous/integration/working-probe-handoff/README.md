@@ -1,0 +1,5 @@
+# Integration 059: A probe that must also do work
+
+[Study 720](../../experiments/720-native-split-probe-material-integration/) gives one real sparse refill unit a double role. A true early attempted contact distinguishes an affordable first slot without identifying every world. With a genuine joint event, that same unit survives the full port because the actual stroke vacates it before admission, within the same modeled physical boundary. This matches the independent marker or independent bypass controls in the four sparse worlds with no extra parked stock.
+
+An authentic positive cue can still be paired with no possible late fill if physical admission into a full port destroys the unit. This is not a misclassification: evidence and productive material have distinct custody. The native integration needs a real early arrival path, current coupled action, a temporarily held exterior offer, and later actual transport. Removing any one may cost a world. Dense no-cue exercise still requires a genuine first stroke; no simulated waiting structure is substituted.
