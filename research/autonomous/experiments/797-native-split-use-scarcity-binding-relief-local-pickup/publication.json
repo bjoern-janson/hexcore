@@ -1,0 +1,11 @@
+{
+  "ident": 797,
+  "slug": "native-split-use-scarcity-binding-relief-local-pickup",
+  "verdict": "Picking up only at a real useful edge beats carrying merely in case on this workload.",
+  "bundle_sha256": "0ff9d90ef30a81fcf8ccb28364b2ca61ecfa95226845b0cdd6db844b2eb2bc9b",
+  "bytes": 9947,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
