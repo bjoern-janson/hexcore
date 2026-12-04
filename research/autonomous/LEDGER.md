@@ -745,6 +745,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 739 · native-split-use-neutral-prefix | [Frozen assay and full archive](experiments/739-native-split-use-neutral-prefix/) | A real useful neutral prefix repairs the scoped scheduling family. | 739 |
 | 740 · native-split-use-shared-neutral-integration | [Frozen assay and full archive](experiments/740-native-split-use-shared-neutral-integration/) | A productive neutral prefix fails when its partially worked piece occupies the only useful berth. | 740 |
 | 741 · native-split-use-passive-conformation | [Frozen assay and full archive](experiments/741-native-split-use-passive-conformation/) | Conventional online constraint updates explain the tested contact driven shaping. | 741 |
+| 742 · native-split-use-local-shape-custody | [Frozen assay and full archive](experiments/742-native-split-use-local-shape-custody/) | A resident reversible bud eliminates global allocation on the binary family. | 742 |
 
 ## Consolidation rule
 
