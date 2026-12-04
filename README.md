@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: useful reference shape from genuine old duty](research/autonomous/consolidations/145.md). Physical feedback can guide which stock is retained, within a restricted old receiver scope; blind wear loses and whole-system old behavior is not preserved.
+
 - [Bounded result: the minimum changes before an idle brace becomes significant](research/autonomous/consolidations/144.md). Exact in the declared passive dynamic family; scope, sensor precision, physical ingress, and time still decide whether the result can be used.
 
 - [Bounded result: an exact old null is not a general disposal permission](research/autonomous/consolidations/143.md). One truly idle brace can be reused without harming old reactions under independent loads, while very small coupled changes or genuinely new loading can invalidate the old certificate.

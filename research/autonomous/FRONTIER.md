@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 144, studies 001–1440 are published. Start after the newest completed ledger entry; study 1441 tests whether genuine untargeted exposure can form transferable operation without supplied direction.
-2. The first 1440 studies are consolidated. Consolidate at 1450 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 145, studies 001–1450 are published. Start after the newest completed ledger entry; study 1451 tests whether genuinely returned material can form an independent force path.
+2. The first 1450 studies are consolidated. Consolidate at 1460 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -459,3 +459,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1441, can untargeted interaction form a useful unseen transfer?
 
 [Consolidation 144](consolidations/144.md) and [Integration 131](integration/wave-guided-productive-prefix-integration/) confirm a true motion-and-observation overlap under honest wave scope. The next [preflight](frontier/1441-protocol.md) asks whether local physically paid yield forms useful held-out counterflow without a target instruction, rather than mainly revealing or tuning an installed mode.
+
+## Current: 1451, make a distinct force path instead of only selecting it
+
+[Consolidation 145](consolidations/145.md) and [Integration 132](integration/duty-formed-guard-integration/) expose the supplied second-axis mechanics. The [1451 preflight](frontier/1451-protocol.md) compares whether the actual return can install a bearing so differently available old/new force genuinely becomes possible without losing recurrence.

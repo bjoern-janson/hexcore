@@ -1,0 +1,7 @@
+# Genuine old return makes a physical guard, in a bounded load family
+
+[Study 1450 and frozen archive](../../experiments/1450-native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration/) tracks the same real return stock, local actual force on three comparators in one shared teacher, each relevant old load's real acceptance or refusal, and a later true old/new mechanical measurement after physically weakening the unguarded feet. [Consolidation 145](../../consolidations/145.md) covers the physical calibration and material-selection limits.
+
+The main declared condition gives 17/20 old-receiver-preserving new deliveries against 13 equal-loss uniform and 20 structurally staged/privileged exact. None of the tested fixed-threshold controllers preserve the complete old two-source plus receiver scope; a privileged exact subset oracle can in 5/20. The comparators visibly perturb the original teaching field; honest returns depend on the genuinely finished old work. Training from the wrong physical seat or false scope does not create an equivalent result. No conventional controller advantage is claimed when it is given the same true physical interface.
+
+The architecture omits a preassigned alternating teacher schedule under true recurrent return, and embeds trained reference coefficients in actual shapes, not a general scope estimator. It still presupposes two distinct true actuation paths. That is the next explicit target.

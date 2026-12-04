@@ -400,3 +400,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## 144: Structural anticipation is not forecasting
 
 [Consolidation 144](consolidations/144.md) places an exact conditional bound on future relevance when a whole admissible alteration family is physically declared, while finite precision, scarce ingress and active timing still control constructive use. Strong exact known-family arithmetic and material policies are conventional comparators. The next frontier is to form the relevant affordance with local wear, not add another observer for a manually supplied one.
+
+## 145: Correct evidence can still arrive in motion that cannot form the learned state
+
+[Consolidation 145](consolidations/145.md) separates quantified identification from constructive physical attainment in the same trials. Event-coupled operation can remove an external staged axis selector, at the cost of true old-body return/timing and independent actuation positions. Full-system old-output preservation remains unshown in the useful augmented integration.

@@ -341,3 +341,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 144: Minimum depth to significance versus minimum affordable policy
 
 [Consolidation 144](consolidations/144.md) bounds future significance exactly for independent finite passive support changes across steady and dynamic scope. Isolated known rank, unknown future loader, physical controls and true auditable authority remain distinct. Genuine overlap of a paid useful motion and its own read can eliminate a separate query with no learned predictor.
+
+## 145: Old duty can supply the physically acquired reference, in scope
+
+[Consolidation 145](consolidations/145.md) shows actual local contact can form usable supplied scalar/two-arm reference shapes without storing prespecified numbers, and real accepted load and return custody furnish some evidence/axes. A good constrained model is not a forecast and an actually formed physical reference is not generic operation learning.

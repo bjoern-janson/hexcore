@@ -345,3 +345,7 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 ## Consolidation 144: When an apparently irrelevant part can next matter
 
 [Exact depth, real observability and constructive policy](consolidations/144.md) connects known dynamical support families to bounded future significance, with independent true ready-by-deadline measurement and action. This is scoped anticipation, not knowledge of a future task.
+
+## Consolidation 145: actual reference formation, without pretending old scope is free
+
+[Accepted old work and trained physical guards](consolidations/145.md) demonstrate a useful bounded case beyond untargeted fatigue. Ordinary same-interface learning still matches, the scalar/linear morphology is supplied, and comprehensive old-reaction preservation fails.

@@ -329,3 +329,7 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 ## 144: Measured relevance is not affordable authority
 
 [Consolidation 144](consolidations/144.md) defeats exact current silence as future dynamic protection, detectable response as action authority, mathematically possible support counts as actual reachability, free knowledge of a timely stage cue, and pulse-grade joint tests as a deterministic null certificate. Costs and all branch-specific deadlines are made explicit.
+
+## 145: Untargeted wear, rank and old scope are not interchangeable
+
+[Consolidation 145](consolidations/145.md) retires one-state blind fatigue, own-source-on absolute pose as old-use contrast, counterpart foot as a freely unloaded reference, true sign data as a guarantee of shape formation, and readout-only phase lag as independent teaching. The genuine co-loaded same-stock finite integration retains receiver-specific old competence but not the complete old operation.
