@@ -996,6 +996,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 990 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-spent-reference-integration | [Frozen assay and full archive](experiments/990-native-split-use-scarcity-binding-relief-live-operator-passing-physical-spent-reference-integration/) | Earlier true action reference can protect composition without treating it as a current estimate. | 990 |
 | 991 · native-split-use-scarcity-binding-relief-live-operator-passing-minimal-true-reference | [Frozen assay and full archive](experiments/991-native-split-use-scarcity-binding-relief-live-operator-passing-minimal-true-reference/) | In the edited chain, a fixed true turn replaces the apparently useful historical fit reference. | 991 |
 | 992 · native-split-use-scarcity-binding-relief-live-operator-passing-independent-handedness-bound | [Frozen assay and full archive](experiments/992-native-split-use-scarcity-binding-relief-live-operator-passing-independent-handedness-bound/) | Independent real handedness mostly constrains physical viability rather than requiring additional sensing. | 992 |
+| 993 · native-split-use-scarcity-binding-relief-live-operator-passing-moving-handedness-scope | [Frozen assay and full archive](experiments/993-native-split-use-scarcity-binding-relief-live-operator-passing-moving-handedness-scope/) | Individually viable assemblies may have no real transition between recurrent scopes. | 993 |
 
 ## Consolidation rule
 

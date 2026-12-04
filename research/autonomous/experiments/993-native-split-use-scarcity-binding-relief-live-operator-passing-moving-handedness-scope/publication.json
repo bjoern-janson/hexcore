@@ -1,0 +1,11 @@
+{
+  "ident": 993,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-moving-handedness-scope",
+  "verdict": "Individually viable assemblies may have no real transition between recurrent scopes.",
+  "bundle_sha256": "ccc0ac298d5186c2797df572e610aaa1621853fa4a73cf79c0ac765f1f7745f6",
+  "bytes": 13289,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
