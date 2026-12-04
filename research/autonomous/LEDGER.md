@@ -1449,6 +1449,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1443 · native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-foot-guard-without-pose-record | [Frozen assay and full archive](experiments/1443-native-split-use-scarcity-binding-relief-live-operator-passing-reciprocal-foot-guard-without-pose-record/) | A genuine replayed old force replaces stored pose values within an unchanged quiet scope. | 1443 |
 | 1444 · native-split-use-scarcity-binding-relief-live-operator-passing-running-common-mode-reference | [Frozen assay and full archive](experiments/1444-native-split-use-scarcity-binding-relief-live-operator-passing-running-common-mode-reference/) | A real running reference removes quiet replay only within its actual common-mode span. | 1444 |
 | 1445 · native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-reference-lever | [Frozen assay and full archive](experiments/1445-native-split-use-scarcity-binding-relief-live-operator-passing-contact-formed-reference-lever/) | A real signed contact forms a scoped scalar lever reference without a numeric target. | 1445 |
+| 1446 · native-split-use-scarcity-binding-relief-live-operator-passing-mixed-contact-two-arm-reference | [Frozen assay and full archive](experiments/1446-native-split-use-scarcity-binding-relief-live-operator-passing-mixed-contact-two-arm-reference/) | Enough physical evidence can coexist with a nonconstructive quantized motion cycle. | 1446 |
 
 ## Consolidation rule
 
