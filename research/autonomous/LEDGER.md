@@ -1272,6 +1272,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1266 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking | [Frozen assay and full archive](experiments/1266-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-two-face-reach-versus-earlier-parking/) | A second physical face is not equivalent to one extra parking tick. | 1266 |
 | 1267 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-clutch-versus-contact-coupling | [Frozen assay and full archive](experiments/1267-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-clutch-versus-contact-coupling/) | The ability to switch actuator modes costs a real tick. | 1267 |
 | 1268 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mode-preparation-without-future-role | [Frozen assay and full archive](experiments/1268-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-mode-preparation-without-future-role/) | Common mode readiness is distinct from knowing the actual role. | 1268 |
+| 1269 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-until-real-first-swap | [Frozen assay and full archive](experiments/1269-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-until-real-first-swap/) | One real unset mode can defer commitment until an actual swap. | 1269 |
 
 ## Consolidation rule
 

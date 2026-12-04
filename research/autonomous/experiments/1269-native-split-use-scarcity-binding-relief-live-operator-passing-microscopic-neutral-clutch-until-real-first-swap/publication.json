@@ -1,0 +1,11 @@
+{
+  "ident": 1269,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-neutral-clutch-until-real-first-swap",
+  "verdict": "One real unset mode can defer commitment until an actual swap.",
+  "bundle_sha256": "b462ef1dc372e18cff7631f3bc687b9b5ae7dcd8f081ab590966a96b7cee908f",
+  "bytes": 246185,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
