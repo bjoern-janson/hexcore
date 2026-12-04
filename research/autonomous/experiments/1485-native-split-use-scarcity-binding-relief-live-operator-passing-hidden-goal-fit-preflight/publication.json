@@ -1,0 +1,11 @@
+{
+  "ident": 1485,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hidden-goal-fit-preflight",
+  "verdict": "Exact hidden-goal test separates blocked actuation, missing information and minimalist controller failure.",
+  "bundle_sha256": "f6949f25d252886129ee0e873e2e61b6abb1fc0df20b162db7b34c864d21714f",
+  "bytes": 29802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
