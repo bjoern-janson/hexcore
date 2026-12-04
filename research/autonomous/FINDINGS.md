@@ -233,3 +233,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **A physical contact can replace operation selection without eliminating access, and real reverse movement can restore elastic scope** (1061–1070). Extreme two-ended pressure composes where vacancy paths are genuinely disjoint. [107](consolidations/107.md).
 
 - **Actual support expansion is required to add a preserved option without sacrificing the maximal original family** (1071–1080). A real chord can create additional joint policy space; a genuine cue chooses among existing affordances only when its receipt and physical use fit. [108](consolidations/108.md).
+
+- **A genuine signed material sum can replace two matched one-actuator compartments** (1081–1090). Useful earlier strain and actual opposing work survive conditions that defeat separate phase assumptions; genuine two-body exchange and paid overload response sometimes compose. [109](consolidations/109.md).

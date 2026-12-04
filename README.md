@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: one material state can replace two under a genuine additive law](research/autonomous/consolidations/109.md). Physical support and actual load can compose, but real timing, separate actuators, and useful old strain defeat broader equivalence.
+
 - [Bounded result: information redirects choices; a real affordance expands them](research/autonomous/consolidations/108.md). A guarded cue can retain a maximal original option set only when actual new scope provides extra useful policies.
 
 - [Bounded result: let actual contact choose permitted movement](research/autonomous/consolidations/107.md). Physical scope can substitute for operation selection and reverse displacement can recover genuine mobility. Real access and output clearance remain necessary.

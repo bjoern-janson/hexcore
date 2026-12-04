@@ -221,3 +221,5 @@ Verified entries will be appended with their backfilled evidence.
 - **True event identity implies current action; independently feasible local scopes always compose:** authentic releases can stale, stock may remain inaccessible, shared nested scopes can depend on one vacancy, and genuinely past outputs can block recurrence. [107](consolidations/107.md).
 
 - **Truthful older cues create new physical options, or passive phase switching is automatically beneficial:** paid prep and missing work limit attainable support. Independent and remapped cues, in-lane immobilized stock, and irreversible lost work give matched negative evidence. [108](consolidations/108.md).
+
+- **Equal net load or capacity means equal constructive options:** genuine intermediate order, actual return, hard stops, physically independent actuators, and useful prestrain defeat the shortcut. [109](consolidations/109.md).

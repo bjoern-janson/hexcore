@@ -237,3 +237,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 107](consolidations/107.md) tests authentic release, local compound contact, genuinely disjoint motion and elastic recurrence without making selection or placement free.
 
 [Consolidation 108](consolidations/108.md) prices real earlier cues, displaced preparation and independent novelty. The guarded integration keeps original role coverage, credits real geometric expansion, and pits the result against the same changed plant without a cue.
+
+[Consolidation 109](consolidations/109.md) relates real holding, route formation and signed material work. It bounds when a single additive state replaces compartments and retains the actual time/parallelism and counterstrain defeats.

@@ -276,3 +276,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [107: Physical contact, disjoint pressure, and true scope renewal](consolidations/107.md) records small self-selecting contact, exact relocation costs, and a real reversible material alternative to replenishing an abstract movement grant.
 
 - [108: Actual controllable support versus old cue value](consolidations/108.md) connects recoverability to truthful signal timing, genuine inventory, and constrained preparation. Baseline-preserving improvement is a physical-support claim, not evidence that an uncreated role was predictable.
+
+- [109: Actual held topology, signed strain and opposed exchange](consolidations/109.md) gives a scoped constructive simulation of split resources, prices genuine phase concurrency, and tests reuse of same held material instead of a separate adaptive module.

@@ -313,3 +313,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: option preservation versus conditional cue use
 
 [108](consolidations/108.md) separates old signal value from actual expansion of affordable policy support. [Integration 095](integration/guarded-physical-option-expansion/) keeps novel and matched-control defeats. [Frozen study 1081](frontier/1081-protocol.md) asks if the payload itself can make a real temporary route without a separate adapter.
+
+## Latest consolidation: additive strain, physical scope and genuine opposed exchange
+
+[109](consolidations/109.md) distinguishes additive capacity from real actuator timing and true intermediate support. [Integration 096](integration/actual-opposed-load-and-release/) records conditional composition and simpler-control deficits. [Frozen study 1091](frontier/1091-protocol.md) tests whether actual loading makes its own future route.
