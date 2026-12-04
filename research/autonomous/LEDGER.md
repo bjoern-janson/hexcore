@@ -665,6 +665,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 659 · joint-budget-policy-frontier | [Frozen assay and full archive](experiments/659-joint-budget-policy-frontier/) | Exact constructive feasibility uses joint per-branch budget frontiers, not isolated minima or only supported scalar optima. | 659 |
 | 660 · integrated-contingent-resource-conversion | [Frozen assay and full archive](experiments/660-integrated-contingent-resource-conversion/) | Genuine contingent converter access expands exact physical affordability, while scalar and assumed access can issue invalid promises. | 660 |
 | 661 · conserved-contact-refill-placement | [Frozen assay and full archive](experiments/661-conserved-contact-refill-placement/) | Leaving an actually restored grain at its genuine service contact saves repeated transport but cannot originally reach all future requests. | 661 |
+| 662 · sterile-contact-relocation | [Frozen assay and full archive](experiments/662-sterile-contact-relocation/) | Real failed contacts can fund later physically paid option repair, though directed relocation loses some novel cases to neutral movement. | 662 |
 
 ## Consolidation rule
 

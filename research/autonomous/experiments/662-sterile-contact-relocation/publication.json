@@ -1,0 +1,11 @@
+{
+  "ident": 662,
+  "slug": "sterile-contact-relocation",
+  "verdict": "True failed contact coupled to paid physical relocation can bootstrap real stock reach; it loses to neutral movement on the novel tested sequence.",
+  "bundle_sha256": "99915551ac6969a020909e982c6cf752dff7c7b919407359901be344641dbc9a",
+  "bytes": 127505,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 662. Can an authentic failed contact organize stock without inventing service?
+
+661's positive real contact can reduce return trips, but no real reach means no positive feedback and no change. Test the smallest paid intervention after a true failure: a physical negative receipt may travel to existing stock and move it one genuine edge toward today's origin, without retroactive service or any prediction. Compare no change, equally scoped neutral/unbiased current relocation, and full immediate repair with appropriately wider deadline/authority. Evaluate whether the redesign can bootstrap otherwise sterile arrival sequences and what it costs novel demands.
