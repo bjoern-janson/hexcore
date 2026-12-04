@@ -235,3 +235,5 @@ Autonomous research update: [consolidation 038](research/autonomous/consolidatio
 [When selection is unnecessary](research/autonomous/consolidations/120.md): reliable same-contact withdrawal and nested physical affordances admit exact scoped policies without future forecasts. A physical implementation that merely walks a proposed priority order can still lose against ordinary dispatch when its motion is charged.
 
 [Static scope versus dynamic preparation](research/autonomous/consolidations/121.md): all stationary demand capacities determine access types in the one-use assay; a real relinquished contact can change the future set rather than merely renaming its links. The strongest local composition remains behind matched control.
+
+[Event-to-action without polling](research/autonomous/consolidations/122.md) distinguishes a genuinely dispensable sensing/dispatch step from supplied physical eligibility, old reach, and the still-essential broader contingent route policy.

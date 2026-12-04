@@ -259,3 +259,5 @@ Affordable contingent policy reduces retention in 26/720 finite families; actual
 Lossless local withdrawal matches a know-the-schedule controller in its exact conserved fixture. Laminar access admits an exchange that needs no future schedule, but accessibility, work and time must be counted separately. [Consolidation 120](consolidations/120.md).
 
 Complete stationary request capacity identifies access multiplicities. Actual consumed-contact salvage can change options dynamically; native ready-state observation does not require the same mechanism as physical restriction. [Consolidation 121](consolidations/121.md).
+
+A real pulse can substitute for scheduled sensing and actuation under compatible scope. Retained old access restores a conditional two-service composition but the fixed route default still loses. [Consolidation 122](consolidations/122.md).

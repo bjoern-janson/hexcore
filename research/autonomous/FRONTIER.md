@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1210 are published. Start after the newest completed ledger entry; study 1211 is the first planned step after this checkpoint.
-2. The first 1210 studies are consolidated. Consolidate at 1220 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1220 are published. Start after the newest completed ledger entry; study 1221 is the first planned step after this checkpoint.
+2. The first 1220 studies are consolidated. Consolidate at 1230 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -365,3 +365,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Study 1211: can a useful occupied stage earn honest fallback?
 
 [Prospective study](frontier/1211-protocol.md). Test real reversible arm trials under matched movement, receipt and deadlines.
+
+## Study 1221: can a useful compatible extension form from finite conserved material?
+
+[Prospective study](frontier/1221-protocol.md). Price real length, assembly and retraction, rather than assuming a pre-existing compatible tether.
