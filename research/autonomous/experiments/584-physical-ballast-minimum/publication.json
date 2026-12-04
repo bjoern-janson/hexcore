@@ -1,0 +1,11 @@
+{
+  "ident": 584,
+  "slug": "physical-ballast-minimum",
+  "verdict": "Real absorber capacity offsets actual concentrated exposure only after the first service; doubling the actual field changes which ballast sizes suffice.",
+  "bundle_sha256": "47a7597d7c458fc13aa10fe678c69c8c1d74126a60fa041470f3e5e6068a4f18",
+  "bytes": 13131,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

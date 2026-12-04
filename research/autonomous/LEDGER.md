@@ -587,6 +587,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 581 · physical-minimum-live-slot-cue | [Frozen assay and full archive](experiments/581-physical-minimum-live-slot-cue/) | One truthful slot-critical relational bit is necessary and sufficient in the two-live-job ordering cut; shared lifetimes let authentic FIFO substitute. | 581 |
 | 582 · physical-validity-decay-scope | [Frozen assay and full archive](experiments/582-physical-validity-decay-scope/) | Common physical decay makes stock order truthful without predicting rate; independent drift creates identical current and past observations requiring opposite service. | 582 |
 | 583 · physical-common-decay-field | [Frozen assay and full archive](experiments/583-physical-common-decay-field/) | Actually coupling exposure removes an ordering distinction while changing workload feasibility; removing real load or paying setup changes the physical law. | 583 |
+| 584 · physical-ballast-minimum | [Frozen assay and full archive](experiments/584-physical-ballast-minimum/) | Real absorber capacity can recover second-slot service, but not the eight baseline worlds already lost before it can act. | 584 |
 
 ## Consolidation rule
 
