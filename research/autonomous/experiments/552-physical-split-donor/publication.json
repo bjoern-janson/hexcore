@@ -1,0 +1,11 @@
+{
+  "ident": 552,
+  "slug": "physical-split-donor",
+  "verdict": "Donor-first physical swap splits atomic rotation and releases sender early, but the outgoing pair in donor berth must retain actual pending custody.",
+  "bundle_sha256": "b530e35ede54c169c6cdb1ad5e229550855fe1125e53ba1984f8d49ca454d039",
+  "bytes": 17445,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
