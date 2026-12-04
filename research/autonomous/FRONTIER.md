@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–690 are published. Start after the newest completed ledger entry; study 691 is the first planned step after this checkpoint.
-2. The first 690 studies are consolidated. Consolidate at 700 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–700 are published. Start after the newest completed ledger entry; study 701 is the first planned step after this checkpoint.
+2. The first 700 studies are consolidated. Consolidate at 710 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -157,3 +157,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 691, attack the lifetime of a physical option
 
 [Consolidation 069](consolidations/069.md) and [Integration 056](integration/continuous-grace-custody/) separate moving-body safety, work residency and knowing a target. The [691 protocol](frontier/691-protocol.md) asks whether finite grace merely pushes a goal-free cut past the current horizon.
+
+## Current: 701, earn the exchangeable holder from actual local overflow
+
+[Consolidation 070](consolidations/070.md) and [Integration 057](integration/pooled-live-admission/) separate simple abundant work from real cross-source accessibility. The [701 protocol](frontier/701-protocol.md) attacks the supplied pooling interface.

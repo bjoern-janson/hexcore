@@ -832,3 +832,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 068](consolidations/068.md) covers studies 671–680. [Integration 055](integration/continuous-slack-wave/) composes authentic binary refusal, conserved scope and actual continuous co-motion. Resume from the [681 prospective protocol](frontier/681-protocol.md).
 
 [Consolidation 069](consolidations/069.md) covers studies 681–690. [Integration 056](integration/continuous-grace-custody/) composes actual stroke safety with fragment residence and exposes its target-free limit. Resume from the [691 prospective protocol](frontier/691-protocol.md).
+
+[Consolidation 070](consolidations/070.md) covers studies 691–700. [Integration 057](integration/pooled-live-admission/) composes actual moving admission with physical upstream custody and exposes true three-way joint incompatibility under separated holders. Resume from [701](frontier/701-protocol.md).

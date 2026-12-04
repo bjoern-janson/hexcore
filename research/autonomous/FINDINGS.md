@@ -155,3 +155,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **671–680 (scoped exact).** Real conserved slack and one-bit local refusal can replace absolute position readout for unit motion. Safe endpoints can still need genuine co-progress, extra footprint or live reserve. Correctly settled local evidence may require a genuine anchor, precision and time. [Consolidation 068](consolidations/068.md).
 
 - **681–690.** Physically coupled groups, real banked work and one-interval split persistence can replace numerical machinery within explicit envelopes. Known-target robust policies and target-free maximizers have different information requirements. [Consolidation 069](consolidations/069.md).
+
+- **691–700.** Exact scalar retention criterion under full-band offers; true unit feed from empty hides out-of-range nonlinear states; pooled upstream custody matches ordinary stock but equal separate slots can defeat every causal action. [Consolidation 070](consolidations/070.md).

@@ -143,3 +143,5 @@ Verified entries will be appended with their backfilled evidence.
 - **671–680.** Valid endpoints as continuous safety, fixed or stale phase as true synchrony, unissued slack credit as native permission, one local relaxation as globally executable, mutual echoes as independent proof, low-precision decay as exact permission, and independent timing as a shared actual stroke all fail matched controls. [Consolidation 068](consolidations/068.md).
 
 - **681–690.** Universal all-actor coexecution, nominal timing, accumulated offered work as real stock, conservation as sufficient dominance, failed heuristics as proof of required prediction, and a transient fragment as universal target-free retention fail matched tests. [Consolidation 069](consolidations/069.md).
+
+- **691–700.** Finite grace as indefinite guarantee, spent residue as free work, quiescent discharge as sufficient future value, short-horizon silence as proof, per-source unit grain as aggregate grain, and pairwise compatibility as joint sufficiency all fail matched controls. [Consolidation 070](consolidations/070.md).

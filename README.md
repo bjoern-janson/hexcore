@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: characterize when local greed replaces forecasts](research/autonomous/consolidations/070.md). In a specified passive bank, marginal retention determines whether a causal rule matches hindsight. The receiving boundary can suppress or reactivate this failure, and equal isolated slots are not equivalent to a real shared holder.
+
 - [Bounded result: keep both corrective options without forecasting](research/autonomous/consolidations/069.md). A real lasting fragment can reopen both branches of a cooperative storage dilemma. Finite grace does not make the system optimal without a specified goal.
 
 - [Bounded result: preserve real service during the move](research/autonomous/consolidations/068.md). Correct before/after states can hide impossible continuous motion. Conserved local slack and a true refusal wave simplify selection but do not physically synchronize actuators.
