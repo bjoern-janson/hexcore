@@ -167,3 +167,5 @@ Verified entries will be appended with their backfilled evidence.
 - **791–800.** First-contact improvements as general discovery, current payload as free brace, remembered home as real return, no-address reflection as shared-lane win, hypothetical fungibility as actual local exchange and usual local pickup as universal reach all fail controlled probes. [Consolidation 080](consolidations/080.md).
 
 - **801–810.** Separate readiness as composition, conserved circulation as alignment, a real hold as guaranteed refill, first capture as exact timed allocation and a claimed old use as current conversion authority all fail controls. [Consolidation 081](consolidations/081.md).
+
+- **811–820.** Cue-based phase claims without matched suppression, added recovery as universally safe, pair atomicity as free, true branching as equivalent to fixed stop, fixed pair moves with arbitrary constant scratch as universal, and a safe final mapping as safe live execution all fail. [Consolidation 082](consolidations/082.md).

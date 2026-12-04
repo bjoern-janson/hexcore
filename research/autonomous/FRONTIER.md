@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–810 are published. Start after the newest completed ledger entry; study 811 is the first planned step after this checkpoint.
-2. The first 810 studies are consolidated. Consolidate at 820 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–820 are published. Start after the newest completed ledger entry; study 821 is the first planned step after this checkpoint.
+2. The first 820 studies are consolidated. Consolidate at 830 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -205,3 +205,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: timed reuse and genuine readiness
 
 [081](consolidations/081.md) and [integration 068](integration/earned-mold-and-movable-work/) separate exact untimed capture from real timed readiness and sequential reuse. [Frozen study 811](frontier/811-protocol.md) tests physically paid local return as a source of joint readiness under changing workloads. Check the last ledger row before resuming; after 811 use matched suppression controls before interpreting phase coupling as adaptive organization.
+
+## Latest consolidation: honest local contact and transient safety
+
+[082](consolidations/082.md) and [integration 069](integration/honest-contact-and-live-rewrite/) show the proof for genuine unit recovery, the exact finite pair-generator boundary, and the difference between safely completed rewrites and live service. [Frozen study 821](frontier/821-protocol.md) tests whether fixed one-read branch sequences can expose only safe intermediate maps, and whether such exposure actually composes with intervening work. Check the last ledger row before resuming.

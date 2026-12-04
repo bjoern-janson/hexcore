@@ -222,3 +222,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [080: work-made support](consolidations/080.md) retains exploratory native gains and sharply rejects unnecessary return machinery. Neither established bracing patterns nor a valid action at a familiar port proves adaptivity in a newly composed role.
 
 [081: functional capture and earned mold](consolidations/081.md) separates genuinely deleted allocation in untimed functional flow from physical timing and custody costs, and verifies sequential reuse of one work-formed support without claiming joint material.
+
+[082: safe recovery and local generators](consolidations/082.md) shows where a live extra unit is provably useful without prediction, then separates reachability under fixed pair moves from realization with one truthful contact and a real completion boundary.

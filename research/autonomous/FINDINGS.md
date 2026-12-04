@@ -179,3 +179,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **791–800.** Actual work can install useful local static support; current-only pickup and true bounded side placement preserve repeated performance. Held-out results favor removing the reflector rather than preserving it. [Consolidation 080](consolidations/080.md).
 
 - **801–810.** Common functional continuation supports exact eventual capture; honest timed holding and scope conversion preserve different options. A genuinely earned mold and nonconsumptive release compose in part of the finite domain. [Consolidation 081](consolidations/081.md).
+
+- **811–820.** Unit-wear singleton/pair use preserves an added readiness discrepancy; first-busy recovery with real capacity waiting composes. One truthful local occupancy check suffices for every otherwise unexpressible safe four-slot rewrite. [Consolidation 082](consolidations/082.md).

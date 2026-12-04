@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: one truthful contact changes what a minimal cell can do](research/autonomous/consolidations/082.md). Fixed pair moves cannot implement every safe four-site rewrite, even with fixed scratch. One local read is enough for the full four-site family, but the live intermediate states still matter.
+
 - [Bounded result: let one piece earn and reuse its shape](research/autonomous/consolidations/081.md). One genuine support can serve two obligations in sequence. Separately ready parts, circulation and untimed reach do not guarantee joint service.
 
 - [Bounded result: let work form support, then remove what fails held-out tests](research/autonomous/consolidations/080.md). Real local pickup improves declared workloads, but a reflector that looked useful in training loses to simpler release on other geometries. This is not yet a new operation.

@@ -183,3 +183,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 080](consolidations/080.md) records real work-made supports and defeat of the extra reflector. [Integration 067](integration/earned-bracing-without-reflector/) preserves simpler native placement and states its limits.
 
 [Consolidation 081](consolidations/081.md) tests exact eventual functional capture, its timed defeat and genuine sequential reuse of one work-formed support.
+
+[Consolidation 082](consolidations/082.md) identifies pairwise safe recovery and a sharp four-site expressivity gap restored by one honest contact.
