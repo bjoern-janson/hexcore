@@ -1,0 +1,11 @@
+{
+  "ident": 1006,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-blind-physical-commonization",
+  "verdict": "Blind physical commonization can beat more reading in some actual timed ambiguity groups.",
+  "bundle_sha256": "9924626d955b6e8921724f4ae5519a8c38fe6aaf93a3018123b17600b550fc11",
+  "bytes": 22281,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

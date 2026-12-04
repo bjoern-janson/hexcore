@@ -1009,6 +1009,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1003 · -native-split-use-scarcity-binding-relief-live-operator-passing-paid-observation-boundary | [Frozen assay and full archive](experiments/1003-native-split-use-scarcity-binding-relief-live-operator-passing-paid-observation-boundary/) | True read-linked protection restores the full moving-evidence envelope only with physically scoped holds. | 1003 |
 | 1004 · -native-split-use-scarcity-binding-relief-live-operator-passing-paid-relative-material-contact | [Frozen assay and full archive](experiments/1004-native-split-use-scarcity-binding-relief-live-operator-passing-paid-relative-material-contact/) | One real relative contact can trim the actual query and travel work over absolute readings. | 1004 |
 | 1005 · -native-split-use-scarcity-binding-relief-live-operator-passing-physical-relation-pin | [Frozen assay and full archive](experiments/1005-native-split-use-scarcity-binding-relief-live-operator-passing-physical-relation-pin/) | A real relative pin can preserve useful evidence without immobilizing both physically movable values. | 1005 |
+| 1006 · -native-split-use-scarcity-binding-relief-live-operator-passing-blind-physical-commonization | [Frozen assay and full archive](experiments/1006-native-split-use-scarcity-binding-relief-live-operator-passing-blind-physical-commonization/) | Blind physical commonization can beat more reading in some actual timed ambiguity groups. | 1006 |
 
 ## Consolidation rule
 
