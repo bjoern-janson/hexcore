@@ -1,0 +1,11 @@
+{
+  "ident": 1414,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-network-minimum-gauge-options",
+  "verdict": "Test local least-gauge choices against all admissible fixed future options.",
+  "bundle_sha256": "718c9b24a64ffa388a3d1c43c5b730f6571f8f5dd429ea19ae041a1304f7d6e6",
+  "bytes": 19398,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
