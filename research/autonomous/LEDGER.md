@@ -894,6 +894,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 888 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-sensing | [Frozen assay and full archive](experiments/888-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-sensing/) | Real nearby sensing makes some latent options usable, but its own time can consume the available option. | 888 |
 | 889 · native-split-use-scarcity-binding-relief-live-operator-passing-keyed-contact | [Frozen assay and full archive](experiments/889-native-split-use-scarcity-binding-relief-live-operator-passing-keyed-contact/) | A fixed material key can combine truthful distinction and actual movement in one event without guaranteeing every branch. | 889 |
 | 890 · native-split-use-scarcity-binding-relief-live-operator-passing-loaned-port-integration | [Frozen assay and full archive](experiments/890-native-split-use-scarcity-binding-relief-live-operator-passing-loaned-port-integration/) | Real local return custody composes with vacancy passing and keyed observation, without freezing independent work. | 890 |
+| 891 · native-split-use-scarcity-binding-relief-live-operator-passing-return-imprint | [Frozen assay and full archive](experiments/891-native-split-use-scarcity-binding-relief-live-operator-passing-return-imprint/) | Real return imprint was an authentic history record but did not improve readiness under arbitrary demands. | 891 |
 
 ## Consolidation rule
 
