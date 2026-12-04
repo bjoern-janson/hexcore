@@ -1,0 +1,11 @@
+{
+  "ident": 1359,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-material-spill-versus-fixed-floor",
+  "verdict": "Compare real local material spill with a physically protected floor.",
+  "bundle_sha256": "7375d13a9ea9801836421df09aa627ee7a902888dbdef58cfdf4135c32d4ac25",
+  "bytes": 391421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

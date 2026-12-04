@@ -1362,6 +1362,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1356 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-hidden-drain-versus-transient-fill | [Frozen assay and full archive](experiments/1356-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-hidden-drain-versus-transient-fill/) | Audit when local flux can tell drainage from dead storage. | 1356 |
 | 1357 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-rate-versus-fixed-threshold | [Frozen assay and full archive](experiments/1357-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-contact-rate-versus-fixed-threshold/) | Distinguish relative force, binary calibration and timed contact. | 1357 |
 | 1358 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-prewetting-without-drain-forecast | [Frozen assay and full archive](experiments/1358-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-common-prewetting-without-drain-forecast/) | Prepare a real fluid path before the future drain exists. | 1358 |
+| 1359 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-material-spill-versus-fixed-floor | [Frozen assay and full archive](experiments/1359-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-reversible-material-spill-versus-fixed-floor/) | Compare real local material spill with a physically protected floor. | 1359 |
 
 ## Consolidation rule
 
