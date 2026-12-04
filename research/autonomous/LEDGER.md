@@ -1252,6 +1252,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1246 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role | [Frozen assay and full archive](experiments/1246-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-paid-shape-normalization-before-role/) | A paid early shape transform can preserve both later roles. | 1246 |
 | 1247 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice | [Frozen assay and full archive](experiments/1247-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-true-output-does-the-shape-choice/) | The true output can perform a paid shape choice directly. | 1247 |
 | 1248 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flexibility-actually-spent-by-service | [Frozen assay and full archive](experiments/1248-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-flexibility-actually-spent-by-service/) | Real service can spend the flexibility that made the first use possible. | 1248 |
+| 1249 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-return-of-usable-shape-versus-generic-stock | [Frozen assay and full archive](experiments/1249-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-return-of-usable-shape-versus-generic-stock/) | A returned usable insert can save a tick that generic stock cannot. | 1249 |
 
 ## Consolidation rule
 

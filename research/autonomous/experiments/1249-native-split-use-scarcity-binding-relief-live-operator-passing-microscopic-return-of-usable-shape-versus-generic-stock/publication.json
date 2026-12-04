@@ -1,0 +1,11 @@
+{
+  "ident": 1249,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-return-of-usable-shape-versus-generic-stock",
+  "verdict": "A returned usable insert can save a tick that generic stock cannot.",
+  "bundle_sha256": "b610d3230a89ea3917c6fd73713b1b1ac461771fc60e7671c1ed0dd0bc723751",
+  "bytes": 6949,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
