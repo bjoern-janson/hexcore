@@ -1,0 +1,11 @@
+{
+  "ident": 1533,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity",
+  "verdict": "Full actual packing can replace explicit phase links but the minimum weighted spatial coverage stays n\u22122.",
+  "bundle_sha256": "a5f4ee3faf4df480a8caa95e5d591a9ab1f36c52563fdbdad49fa7931a6cc61b",
+  "bytes": 430630,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
