@@ -1,0 +1,11 @@
+{
+  "ident": 1177,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-fused-mouth-draw",
+  "verdict": "Actual mouth crossing can consume stock without a separate withdrawal.",
+  "bundle_sha256": "a22c23a1f677a8add8d5809c3c1b523593977ce32ca366724b3f62e11025552c",
+  "bytes": 10067,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
