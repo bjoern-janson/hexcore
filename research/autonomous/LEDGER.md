@@ -1152,6 +1152,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1146 · native-split-use-scarcity-binding-relief-live-operator-passing-seat-width-material-tradeoff | [Frozen assay and full archive](experiments/1146-native-split-use-scarcity-binding-relief-live-operator-passing-seat-width-material-tradeoff/) | Genuine wide seating helps only at the corresponding physical load envelope. | 1146 |
 | 1147 · native-split-use-scarcity-binding-relief-live-operator-passing-seated-recurrent-release | [Frozen assay and full archive](experiments/1147-native-split-use-scarcity-binding-relief-live-operator-passing-seated-recurrent-release/) | Genuine unloading reuses a physical seat without pretending rebound is instant. | 1147 |
 | 1148 · native-split-use-scarcity-binding-relief-live-operator-passing-rebound-settles-next-pose | [Frozen assay and full archive](experiments/1148-native-split-use-scarcity-binding-relief-live-operator-passing-rebound-settles-next-pose/) | Actual recoil prepares a reversing role but can lose independent options. | 1148 |
+| 1149 · native-split-use-scarcity-binding-relief-live-operator-passing-load-dependent-return-law | [Frozen assay and full archive](experiments/1149-native-split-use-scarcity-binding-relief-live-operator-passing-load-dependent-return-law/) | Measured load can justify conditional recovery speed, not the sampled fixed law. | 1149 |
 
 ## Consolidation rule
 

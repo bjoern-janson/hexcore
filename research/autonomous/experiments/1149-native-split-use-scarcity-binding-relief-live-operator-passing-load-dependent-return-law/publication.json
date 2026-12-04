@@ -1,0 +1,11 @@
+{
+  "ident": 1149,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-dependent-return-law",
+  "verdict": "Measured load can justify conditional recovery speed, not the sampled fixed law.",
+  "bundle_sha256": "7ce6cc7f8e2cd26feeb306f74c0a2183453c77bac4aca60661024686e4d3b124",
+  "bytes": 25576,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
