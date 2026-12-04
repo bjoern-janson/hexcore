@@ -892,3 +892,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 073](consolidations/073.md) covers studies 721–730. [Integration 060](integration/guarded-writable-return/) composes actual mutable role transfer and true held service protection. Resume from [731](frontier/731-protocol.md).
 
 [Consolidation 074](consolidations/074.md) covers studies 731–740. [Integration 061](integration/neutral-productive-berth/) composes actual neutral production and real berth compatibility. Resume from [741](frontier/741-protocol.md).
+
+[Consolidation 075](consolidations/075.md) covers studies 741–750. [Integration 062](integration/held-local-role-composition/) composes authentic local shape response and true joint output residence. Resume from [751](frontier/751-protocol.md).

@@ -169,3 +169,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 073](consolidations/073.md) brings together contact-powered admission, real return budgets and guarded reversible roles. [Integration 060](integration/guarded-writable-return/) records the strongest scoped coexistence and its defeats.
 
 [Consolidation 074](consolidations/074.md) distinguishes harmless effects from material occupancy, and an exact old conflict from a new frontier. [Integration 061](integration/neutral-productive-berth/) composes useful mode neutrality and true berth compatibility.
+
+[Consolidation 075](consolidations/075.md) compares locally stored work, real transport and joint readiness. [Integration 062](integration/held-local-role-composition/) composes conditional local activity with genuinely held outcomes.

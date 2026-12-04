@@ -153,3 +153,5 @@ Verified entries will be appended with their backfilled evidence.
 - **721–730.** Truthful timing as actual overlap, gate energy as payload budget, held openings as a predictor, correct trial contact as useful service, separate return reach as joint safety, symmetric mixing as reversible exchange and stale completion as authentic readiness fail physically matched checks. [Consolidation 073](consolidations/073.md).
 
 - **731–740.** Live zero snapshots, acknowledged occupancy, no-net-energy reservation as free capacity, real return in the wrong scope, retained work with costly mode switching as universally preemptible, and neutral setup with an incompatible held workpiece all fail matched controls. [Consolidation 074](consolidations/074.md).
+
+- **741–750.** Local contact as a new optimizer, equal stock as reachable extra shape, remembered home as true restitution, first nearby return as optimal allocation, static reach as timed matching, broadcast as matter, and separate correct outcomes as joint service all fail controlled probes. [Consolidation 075](consolidations/075.md).

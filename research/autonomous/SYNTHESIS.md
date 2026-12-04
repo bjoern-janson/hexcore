@@ -208,3 +208,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 [073: use-induced admission and role return](consolidations/073.md) compares physical readiness with kept work on the same body. Some native contacts replace actuator commands or separate compatibility checks, but they must physically preserve future energy, time, role, and custody for the intended service.
 
 [074: useful neutrality](consolidations/074.md) separates eliminating an information requirement by making the same real act useful from relocating work into held setup, physical occupancy and backed retention. Expanded affordances can also expose conflicts absent from the old frontier.
+
+[075: achievable local shape and joint result](consolidations/075.md) distinguishes a physical process genuinely using the medium from an uncharged optimization baseline. Work can be stored over sites and invoked by a simple pulse, but neither a broadcast nor a remembered local success creates new joint material.

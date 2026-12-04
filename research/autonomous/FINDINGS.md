@@ -165,3 +165,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **721–730.** Actual contact can execute local admission, elastic custody can aid timely rollback, and mutable role exchange can substitute for some carrier movement if real guarded completion is available. Authenticated scope and paid resources still matter. [Consolidation 073](consolidations/073.md).
 
 - **731–740.** True captured zero narrows the need for guarded completion. Actual neutral productive work can repair a first-choice conflict when both its mode and real retained berth stay compatible. [Consolidation 074](consolidations/074.md).
+
+- **741–750.** Resident bud conversion, genuine physical vacancy, local mismatch and actual output overlap can eliminate selected explicit coordination in bounded families. Storage, environment, material, timing and geometry charges remain. [Consolidation 075](consolidations/075.md).
