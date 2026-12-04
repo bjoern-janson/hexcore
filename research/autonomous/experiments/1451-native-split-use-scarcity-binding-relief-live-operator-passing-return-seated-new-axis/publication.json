@@ -1,0 +1,11 @@
+{
+  "ident": 1451,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-return-seated-new-axis",
+  "verdict": "An actual returned body can create a force axis but cannot also occupy a different old location.",
+  "bundle_sha256": "8cf8ab002dc4e6088828fba9f26d017230f093eb94be045dba664013e8c1643c",
+  "bytes": 73738,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

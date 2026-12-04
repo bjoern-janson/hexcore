@@ -1454,6 +1454,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1448 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-lag-independent-contact | [Frozen assay and full archive](experiments/1448-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-lag-independent-contact/) | True teacher-side lag yields independent excitation but weak affordable shape formation. | 1448 |
 | 1449 · native-split-use-scarcity-binding-relief-live-operator-passing-received-shuttle-axis-formation | [Frozen assay and full archive](experiments/1449-native-split-use-scarcity-binding-relief-live-operator-passing-received-shuttle-axis-formation/) | One actual returned body can supply independent old excitation without prescribed axis flags. | 1449 |
 | 1450 · native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration | [Frozen assay and full archive](experiments/1450-native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration/) | Real old duty can form a useful local guard, with limited whole-system scope. | 1450 |
+| 1451 · native-split-use-scarcity-binding-relief-live-operator-passing-return-seated-new-axis | [Frozen assay and full archive](experiments/1451-native-split-use-scarcity-binding-relief-live-operator-passing-return-seated-new-axis/) | An actual returned body can create a force axis but cannot also occupy a different old location. | 1451 |
 
 ## Consolidation rule
 
