@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: bounded stock does not imply progress](research/autonomous/consolidations/105.md). Actual atomic custody can replace tracking, but critical live ingress or old binding can still block recurrence.
+
 - [Bounded result: let a genuine failed return choose the next direction](research/autonomous/consolidations/104.md). No orientation read or parked lock is needed under a real no-passing scope and bounded physical reversals.
 
 - [Bounded result: there is no universal small-subset repair test](research/autonomous/consolidations/103.md). A physical delivery star gives a constructive unbounded family; genuine contacts and motion limits change the cost without predicting demand.

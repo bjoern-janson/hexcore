@@ -229,3 +229,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 103](consolidations/103.md) proves a family of arbitrarily large physical policy conflicts and finds exact defeats of richer local encoders and actively gated motion. Genuine return can renew a scoped option if the activation order is real.
 
 [Consolidation 104](consolidations/104.md) tests actual excluded volume and private event timing against true bypasses, then shows when the last failed physical return can eliminate a parked parcel, timer, and role-orientation read.
+
+[Consolidation 105](consolidations/105.md) bounds truly necessary sweep span and transfers the no-passing principle to mutable FIFO processing. Real new ingress and still-bound credits are exact defeats of free recurrence.

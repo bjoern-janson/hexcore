@@ -213,3 +213,5 @@ Verified entries will be appended with their backfilled evidence.
 - **More local coding substitutes for access, or active collar selection for useful physical separation:** exhaustive endpoint laws hit the same finite cap; fixed placement with the same observation matches active selection. Permanent and wrapping scopes defeat honest new service. [103](consolidations/103.md).
 
 - **No passing implies timely liveness, or private stochastic timing restores any geometry:** fast interleaving defeats separate offer and advance. Cyclic matching motion is a real separation invariant against either coin result; unnecessary parameters are not a substitute for an actual boundary. [104](consolidations/104.md).
+
+- **Full return is always essential; bounded conserved stock guarantees eventual capture:** genuine shorter complete sweeps can suffice, and real critical FIFO ingress can defeat finite material and an atomic reader. An actual queue capture cannot immediately free other still-bound credits. [105](consolidations/105.md).

@@ -225,3 +225,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Policy obstruction has unbounded arity as physical scale and deadline grow** (1027–1028). Physical negative contact, actual motion exclusion and true return give bounded alternatives to prediction, but space, timing and recurrence remain real costs (1029–1030). [103](consolidations/103.md).
 
 - **Real excluded volume can replace persistent failure latches; a true failed return can replace a separate retry controller** (1031–1040). The survivors require genuine physical contact, an actual no-bypass scope, and finite role reversals for the bounded return law. [104](consolidations/104.md).
+
+- **A genuine sufficient physical span and actual monotone net drainage replace tracking** (1041–1050). Reversible material stroke realizes the former; paid atomic dequeue with authentic credit restrictions realizes the latter. Persistent scope change, weighted motion and genuinely new admission remain real costs. [105](consolidations/105.md).

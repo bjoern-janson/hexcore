@@ -297,3 +297,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: order, private timing and true directional retry
 
 [104](consolidations/104.md) separates an actual physical boundary from clock livelock and distinguishes almost-sure progress from a deadline. [Integration 091](integration/return-counterflow-without-hold/) retains the physical passing and unrestricted-motion defeats. [Frozen study 1041](frontier/1041-protocol.md) tests whether a named hub is genuinely needed.
+
+## Latest consolidation: monotone drainage and honest admission renewal
+
+[105](consolidations/105.md) separates true span from authentic but insufficient return evidence. [Integration 092](integration/renewed-atomic-admission/) keeps genuine old queue state during fresh admission. [Frozen study 1051](frontier/1051-protocol.md) finds the actual material reserve for independent immediately active jobs.
