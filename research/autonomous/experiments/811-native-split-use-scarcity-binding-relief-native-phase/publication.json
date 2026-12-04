@@ -1,0 +1,11 @@
+{
+  "ident": 811,
+  "slug": "native-split-use-scarcity-binding-relief-native-phase",
+  "verdict": "Return coupling improves coincidence by displacing local work.",
+  "bundle_sha256": "b6d7ab016246957153b8a1fe6d0efbff6c7d5103dde5fd9d94316f62e728dc05",
+  "bytes": 7772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

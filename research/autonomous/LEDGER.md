@@ -814,6 +814,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 808 · native-split-use-scarcity-binding-relief-scope-conversion | [Frozen assay and full archive](experiments/808-native-split-use-scarcity-binding-relief-scope-conversion/) | A real role conversion trades a berth for work. | 808 |
 | 809 · native-split-use-scarcity-binding-relief-earned-mold | [Frozen assay and full archive](experiments/809-native-split-use-scarcity-binding-relief-earned-mold/) | Completed work can leave a genuine conversion mold. | 809 |
 | 810 · native-split-use-scarcity-binding-relief-earned-mold-integration | [Frozen assay and full archive](experiments/810-native-split-use-scarcity-binding-relief-earned-mold-integration/) | One physical piece can compose two uses in sequence. | 810 |
+| 811 · native-split-use-scarcity-binding-relief-native-phase | [Frozen assay and full archive](experiments/811-native-split-use-scarcity-binding-relief-native-phase/) | Return coupling improves coincidence by displacing local work. | 811 |
 
 ## Consolidation rule
 
