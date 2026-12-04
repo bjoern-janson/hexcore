@@ -1497,6 +1497,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1491 · native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight | [Frozen assay and full archive](experiments/1491-native-split-use-scarcity-binding-relief-live-operator-passing-controller-state-cost-preflight/) | Early history elimination can leave real transient control or phase state. | 1491 |
 | 1492 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit | [Frozen assay and full archive](experiments/1492-native-split-use-scarcity-binding-relief-live-operator-passing-physical-line-working-bit/) | Real traveled line can retain a working bit but merging or timing overlap erases it. | 1492 |
 | 1493 · native-split-use-scarcity-binding-relief-live-operator-passing-carried-pose-working-bit | [Frozen assay and full archive](experiments/1493-native-split-use-scarcity-binding-relief-live-operator-passing-carried-pose-working-bit/) | The same carrier pose can hold a working bit on one path but true alignment erases it. | 1493 |
+| 1494 · native-split-use-scarcity-binding-relief-live-operator-passing-physical-orbit-working-code | [Frozen assay and full archive](experiments/1494-native-split-use-scarcity-binding-relief-live-operator-passing-physical-orbit-working-code/) | True observably separate physical orbit families retain a working bit under declared disturbances. | 1494 |
 
 ## Consolidation rule
 
