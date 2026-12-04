@@ -1245,6 +1245,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1239 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-deadline-order-versus-endogenous-berth | [Frozen assay and full archive](experiments/1239-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-deadline-order-versus-endogenous-berth/) | Emptying a real berth can change the next physical deadline. | 1239 |
 | 1240 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-serial-crossbar-with-a-real-berth | [Frozen assay and full archive](experiments/1240-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-serial-crossbar-with-a-real-berth/) | A serial crossbar and real berth compose in the microscopic lattice. | 1240 |
 | 1241 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-backpressure-with-original-deadlines | [Frozen assay and full archive](experiments/1241-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-backpressure-with-original-deadlines/) | A true vacancy eliminates delay, not the age of offered work. | 1241 |
+| 1242 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-vacancy-needs-real-arbitration | [Frozen assay and full archive](experiments/1242-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-vacancy-needs-real-arbitration/) | A shared vacancy can be true at both senders but authorize only one. | 1242 |
 
 ## Consolidation rule
 

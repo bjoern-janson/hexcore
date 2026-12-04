@@ -1,0 +1,11 @@
+{
+  "ident": 1242,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-shared-vacancy-needs-real-arbitration",
+  "verdict": "A shared vacancy can be true at both senders but authorize only one.",
+  "bundle_sha256": "ec423ee7a33f2db04b0106d5d2169a161a362c4dad2b5a3aaf0df4f3713dae45",
+  "bytes": 12871,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
