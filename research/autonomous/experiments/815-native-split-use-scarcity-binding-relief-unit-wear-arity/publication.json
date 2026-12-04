@@ -1,0 +1,11 @@
+{
+  "ident": 815,
+  "slug": "native-split-use-scarcity-binding-relief-unit-wear-arity",
+  "verdict": "Unit wear with true paired use makes extra recovery safe; triples break it.",
+  "bundle_sha256": "d0dc2275097b8c2bbd21a1ea602b273a3f8232126142b9894ec9e9c3092fff30",
+  "bytes": 9014,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -1,0 +1,3 @@
+# 815: Is the unit-wear pulse guarantee a consequence of pairwise work?
+
+Study 814's monotone boundary used two real sites and at most pairwise service. Test whether a single usable recovery pulse under unit wear is nonharmful for total work and paired jobs on arbitrary larger contact graphs when a shared fixed order greedily accepts feasible vertex-disjoint offers, joint pairs before local singletons. Investigate an exchange argument using the alternating symmetric difference of the two real greedy matchings after adding one ready site. Defeat any unwarranted extension to simultaneous jobs of three or more sites under the same conserved unit-wear plant. Separate physical site-work from jobs and do not infer general stochastic optimality.

@@ -818,6 +818,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 812 · native-split-use-scarcity-binding-relief-suppression-control | [Frozen assay and full archive](experiments/812-native-split-use-scarcity-binding-relief-suppression-control/) | Matched blind mixtures defeat phase coupling in expectation. | 812 |
 | 813 · native-split-use-scarcity-binding-relief-slack-stroke | [Frozen assay and full archive](experiments/813-native-split-use-scarcity-binding-relief-slack-stroke/) | Real surplus recovery improves service without a denial rule. | 813 |
 | 814 · native-split-use-scarcity-binding-relief-recovery-order | [Frozen assay and full archive](experiments/814-native-split-use-scarcity-binding-relief-recovery-order/) | One usable pulse can reduce both kinds of service under the same greedy law. | 814 |
+| 815 · native-split-use-scarcity-binding-relief-unit-wear-arity | [Frozen assay and full archive](experiments/815-native-split-use-scarcity-binding-relief-unit-wear-arity/) | Unit wear with true paired use makes extra recovery safe; triples break it. | 815 |
 
 ## Consolidation rule
 
