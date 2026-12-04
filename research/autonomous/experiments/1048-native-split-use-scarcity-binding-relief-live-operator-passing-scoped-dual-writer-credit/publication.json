@@ -1,0 +1,11 @@
+{
+  "ident": 1048,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scoped-dual-writer-credit",
+  "verdict": "Individually adequate scopes can jointly sustain evasion, and pooling true credits may remove an otherwise genuine scope guarantee.",
+  "bundle_sha256": "fa817296f11432b03b54d4c344c7c1b1679e833620f52b8cfb36d5d4db8ac50b",
+  "bytes": 42524,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
