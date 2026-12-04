@@ -929,6 +929,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 923 · native-split-use-scarcity-binding-relief-live-operator-passing-local-paired-response | [Frozen assay and full archive](experiments/923-native-split-use-scarcity-binding-relief-live-operator-passing-local-paired-response/) | A real local endpoint sweep can construct every tested pair eventually, but wastes most of the affordable clock. | 923 |
 | 924 · native-split-use-scarcity-binding-relief-live-operator-passing-output-triggered-local | [Frozen assay and full archive](experiments/924-native-split-use-scarcity-binding-relief-live-operator-passing-output-triggered-local/) | Actual current fit suppresses needless physical tours; genuine endpoint custody can safely reuse one earlier contact. | 924 |
 | 925 · native-split-use-scarcity-binding-relief-live-operator-passing-source-free-local-response | [Frozen assay and full archive](experiments/925-native-split-use-scarcity-binding-relief-live-operator-passing-source-free-local-response/) | Starting local response at the true vacancy beats needless wall resets; same-class handoff can spend its travel savings on reads. | 925 |
+| 926 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-handoff | [Frozen assay and full archive](experiments/926-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-handoff/) | Genuine material handoff can combine a useful move and its test; charging real settling restores the separate-read loss. | 926 |
 
 ## Consolidation rule
 

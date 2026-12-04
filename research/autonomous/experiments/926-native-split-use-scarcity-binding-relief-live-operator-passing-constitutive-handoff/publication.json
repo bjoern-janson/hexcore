@@ -1,0 +1,11 @@
+{
+  "ident": 926,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-handoff",
+  "verdict": "Genuine material handoff can combine a useful move and its test; charging real settling restores the separate-read loss.",
+  "bundle_sha256": "5d6497167d892cf89e32bf77b92681f78e920b38019af48fe4e01a2203fd8417",
+  "bytes": 53342,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
