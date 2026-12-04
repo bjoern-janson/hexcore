@@ -265,3 +265,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: reusable physical scope and genuine intermediate leakage
 
 [096](consolidations/096.md) separates physically occluded motion, reusable exclusion width and actual intermediate storage. [Integration 083](integration/physical-transit-drain/) preserves the negative against true continuous closing. [Frozen study 961](frontier/961-protocol.md) moves the distinction to an asynchronous service pipeline.
+
+## Latest consolidation: true role revelation and causal open work
+
+[097](consolidations/097.md) separates individually possible futures from one genuine causal plan. [Integration 084](integration/causal-open-work/) leaves no extra jointly solved instance beyond component union. [Frozen study 971](frontier/971-protocol.md) removes the previously furnished reset between service scopes.

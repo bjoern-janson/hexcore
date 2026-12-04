@@ -197,3 +197,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Local sterility and cost-free sequential surveillance:** a perfectly matching full aperture hides an actual distant winding, and one clean comparison can leave the same full uncertainty under real movement. Added observations do not replace inaccessible capture, even at full current knowledge. [095](consolidations/095.md).
 
 - **Permanent monotone certainty and apparently harmless fragmented openings:** some paid tasks require temporarily letting real uncertainty return. In the exhibited star, dropping needless permanent certainty more than halves lock width. Real retained transit lets short openings compose. A drain does not match the simpler continuous geometry. [096](consolidations/096.md).
+
+- **Announced-role extrapolation and forced open-work synthesis:** separate strong role-conditioned plans do not imply one genuinely future-blind policy. Matched integration does not exceed component union, and physical disturbance may remove its gains, not merely hide them. [097](consolidations/097.md).

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: preserve the ability to change course](research/autonomous/consolidations/097.md). Knowing each separate future role can make narrow preparation look twice as capable as one genuinely causal policy; real late retooling can bridge the gap.
+
 - [Bounded result: let the same physical locks change duties](research/autonomous/consolidations/096.md). Eight fast branches need three reusable locks under a genuine occupied hub, versus seven under permanent certainty; a real handling gap defeats the saving.
 
 - [Bounded result: an operation that does nothing today can matter tomorrow](research/autonomous/consolidations/095.md). A stable guarantee requires an invariant set of states, and a correct diagnosis still cannot replace real capture.

@@ -252,3 +252,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [095: invariant future sterility and actual capture](consolidations/095.md) gives a sufficient and necessary fixed-family test for stipulated permutations; experimenter-supplied environmental dynamics remain a cost. A conserved retained piece after contact substitutes for saved location only where the physical scope really permits capture.
 
 - [096: reusable physical scope](consolidations/096.md) provides a quantitative lock-width bound, a defeat of strict monotone certainty, and a matched physical gap foil. It also retains the negative for genuine directed drainage versus a simpler unbuffered seal.
+
+- [097: causal open work](consolidations/097.md) transfers physical scope reasoning to an asynchronous queue, rejects free future knowledge and times genuine compatible stock. Comparative coverage is not synergy; future roles require an affordable contingent policy, not hidden predictions.
