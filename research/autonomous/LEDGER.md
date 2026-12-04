@@ -1513,6 +1513,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1507 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-load-selection | [Frozen assay and full archive](experiments/1507-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-load-selection/) | Actual docked loads select outlets but ordinary local readiness ties. | 1507 |
 | 1508 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-placement | [Frozen assay and full archive](experiments/1508-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-placement/) | Earlier use leaves new genuine joint sites without beating a single appointment. | 1508 |
 | 1509 · native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate | [Frozen assay and full archive](experiments/1509-native-split-use-scarcity-binding-relief-live-operator-passing-six-setting-nonlinearity-certificate/) | Six observed settings exclude a one-evaluation explanation of the cascade. | 1509 |
+| 1510 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration | [Frozen assay and full archive](experiments/1510-native-split-use-scarcity-binding-relief-live-operator-passing-earned-crossing-cascade-integration/) | Two unappointed contacts compose but do not beat ordinary phase matching. | 1510 |
 
 ## Consolidation rule
 
@@ -1713,3 +1714,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 149](consolidations/149.md) covers studies 1481–1490. [Integration 136](integration/constitutive-memory-sequence-integration/) exercises actual lawful state normalization and genuine nonanticipating later work. Resume from [1491](frontier/1491-protocol.md).
 
 [Consolidation 150](consolidations/150.md) covers studies 1491–1500. [Integration 137](integration/reversible-relative-profile-integration/) exercises actual relative contact, physical update and genuine inverse recovery of one profile. Resume from [1501](frontier/1501-protocol.md).
+
