@@ -1,0 +1,2 @@
+# 583. Shared conditions can simplify order while changing what is feasible
+Equalizing physical exposure makes remaining stock order sufficient only while the equal exposure continues. Keeping a genuine ballast after one task leaves preserves the shared law; removing it can concentrate loss. The altered environment trades some initially affordable workloads for others, not simply fewer controls with the old task scope intact.

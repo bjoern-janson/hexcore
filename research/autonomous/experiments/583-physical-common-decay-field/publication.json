@@ -1,0 +1,11 @@
+{
+  "ident": 583,
+  "slug": "physical-common-decay-field",
+  "verdict": "Actually coupling exposure removes an ordering distinction while changing workload feasibility; removing real load or paying setup changes the physical law.",
+  "bundle_sha256": "c20f4daef5c95e117f96ba9266c9561039709d6ec57c3b72dc88b837aac8c1f7",
+  "bytes": 13159,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

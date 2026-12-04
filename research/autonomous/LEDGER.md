@@ -586,6 +586,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 580 · physical-arrival-preflight-integration | [Frozen assay and full archive](experiments/580-physical-arrival-preflight-integration/) | Coupling actual prework to needed arrival saves cases, while stopping for the same work or arriving one tick late defeats the gain. | 580 |
 | 581 · physical-minimum-live-slot-cue | [Frozen assay and full archive](experiments/581-physical-minimum-live-slot-cue/) | One truthful slot-critical relational bit is necessary and sufficient in the two-live-job ordering cut; shared lifetimes let authentic FIFO substitute. | 581 |
 | 582 · physical-validity-decay-scope | [Frozen assay and full archive](experiments/582-physical-validity-decay-scope/) | Common physical decay makes stock order truthful without predicting rate; independent drift creates identical current and past observations requiring opposite service. | 582 |
+| 583 · physical-common-decay-field | [Frozen assay and full archive](experiments/583-physical-common-decay-field/) | Actually coupling exposure removes an ordering distinction while changing workload feasibility; removing real load or paying setup changes the physical law. | 583 |
 
 ## Consolidation rule
 
