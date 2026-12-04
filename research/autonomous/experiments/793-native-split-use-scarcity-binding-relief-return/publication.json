@@ -1,0 +1,11 @@
+{
+  "ident": 793,
+  "slug": "native-split-use-scarcity-binding-relief-return",
+  "verdict": "Tracked real home return is not uniformly better than releasing locally or neutral motion.",
+  "bundle_sha256": "9ca299e3437a8fcb4499bd8145f26556344f2b54bbb4d3f116d20e4730ef83f2",
+  "bytes": 8596,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
