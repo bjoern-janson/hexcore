@@ -1,0 +1,11 @@
+{
+  "ident": 704,
+  "slug": "native-vacancy-local-claims",
+  "verdict": "True unique nearest vacancy reservation can lose to ordinary matching without stale observations or ties.",
+  "bundle_sha256": "ce4ca4b9974b12d3c4d25c75ecca2b64306e99db41d9c25fec6eb6f0daf061dd",
+  "bytes": 8285,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
