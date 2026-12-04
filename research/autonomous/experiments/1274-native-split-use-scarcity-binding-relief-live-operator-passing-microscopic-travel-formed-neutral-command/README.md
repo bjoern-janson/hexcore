@@ -1,0 +1,5 @@
+# Study 1274: actual arrival face is not a universal substitute for choosing engagement
+
+The neutral-erasure result survives only when the intended gear can be realized at the actual swap. At four ticks an explicit choice preserves all 502 nominal pass cases, against the strongest tested fixed carry default at 484, donor crossing direction 463 under either polarity, best arrival-face polarity 462, and target-contact tactile mode 444. All have identical movement and serial deadlines. Arrival is real but commits a face correlated with the route, not necessarily with the next mode. There are fixtures unique to carried face even relative to fixed carry, not global dominance.
+
+The face is extra carried physical state. Changing it via real slides or co-travel supplies no free movement; an independently paid flip on neutral does not restore universal robustness. In fact forced reversal on a blind flip can remove paths that the same flip could maintain when it left the face alone. Such a reversal is not an optional additional command and its weaker pass-set is not paradoxical. No spontaneous intent inference or universal actuation elimination is demonstrated.

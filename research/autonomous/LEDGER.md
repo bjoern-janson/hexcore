@@ -1277,6 +1277,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1271 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-transmitted-service-clutch-rearm | [Frozen assay and full archive](experiments/1271-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-transmitted-service-clutch-rearm/) | Test traveling reset pressure against a paid receipt. | 1271 |
 | 1272 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-pressure-without-site-latches | [Frozen assay and full archive](experiments/1272-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-carried-pressure-without-site-latches/) | Carry reset pressure without distributed visit latches. | 1272 |
 | 1273 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-erasure-versus-aliased-retuning | [Frozen assay and full archive](experiments/1273-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-erasure-versus-aliased-retuning/) | Prove hidden erasure preserves feasible motion without identifying its source. | 1273 |
+| 1274 · native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-travel-formed-neutral-command | [Frozen assay and full archive](experiments/1274-native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-travel-formed-neutral-command/) | Test whether actual arrival face replaces neutral mode choice. | 1274 |
 
 ## Consolidation rule
 
