@@ -1,0 +1,11 @@
+{
+  "ident": 1341,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-work-producing-pose-observation",
+  "verdict": "Test observation earned by useful physical movement.",
+  "bundle_sha256": "c87d01e35b9ee8a22b9c1560083d2d809cb4997336d85ce245a2f82d69886c38",
+  "bytes": 9606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
