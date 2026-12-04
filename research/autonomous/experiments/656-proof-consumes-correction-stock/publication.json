@@ -1,0 +1,11 @@
+{
+  "ident": 656,
+  "slug": "proof-consumes-correction-stock",
+  "verdict": "Actual truthful observation can destroy scarce corrective material while meeting the clock; conditional real refund recovers only its true branches.",
+  "bundle_sha256": "37f770d142773b4650c6ee8f1e75528d320796021c0fd2f33930cad8d4d3becd",
+  "bytes": 40699,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
