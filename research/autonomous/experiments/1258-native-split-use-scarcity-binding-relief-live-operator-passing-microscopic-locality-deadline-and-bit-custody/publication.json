@@ -1,0 +1,11 @@
+{
+  "ident": 1258,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-locality-deadline-and-bit-custody",
+  "verdict": "Keeping an already received bit helps but cannot accelerate evidence.",
+  "bundle_sha256": "2d03da0950d41f2499a1b02c6e26f07bf59d393f6ba3e975ded13c79d1f0166b",
+  "bytes": 6236,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
