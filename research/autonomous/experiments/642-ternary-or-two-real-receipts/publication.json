@@ -1,0 +1,11 @@
+{
+  "ident": 642,
+  "slug": "ternary-or-two-real-receipts",
+  "verdict": "Two raw measured bits cannot substitute for an action-relevant ternary code in the three hard scopes, regardless of tested routing.",
+  "bundle_sha256": "dc609997e2ab8fc073d105ab13bab57f7659ab04a880cae1782d0e7ef9e3c932",
+  "bytes": 10803,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
