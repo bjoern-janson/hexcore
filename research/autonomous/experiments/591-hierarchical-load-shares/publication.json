@@ -1,0 +1,11 @@
+{
+  "ident": 591,
+  "slug": "hierarchical-load-shares",
+  "verdict": "Nested local proportion composes at a genuinely additive inlet with a real matched cap; equally massive restricted geometry does not.",
+  "bundle_sha256": "194f998a24393e5ed78ef26ac291427777b74de5901daf60a9c79a03b71bd7a9",
+  "bytes": 381688,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
