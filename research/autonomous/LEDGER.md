@@ -854,6 +854,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 848 · native-split-use-scarcity-binding-relief-live-orbit-asynchrony | [Frozen assay and full archive](experiments/848-native-split-use-scarcity-binding-relief-live-orbit-asynchrony/) | Even tight fair asynchrony does not certify a rendezvous. | 848 |
 | 849 · native-split-use-scarcity-binding-relief-live-orbit-bind | [Frozen assay and full archive](experiments/849-native-split-use-scarcity-binding-relief-live-orbit-bind/) | An honest rendezvous does not itself keep a splice live. | 849 |
 | 850 · native-split-use-scarcity-binding-relief-live-splice-integration | [Frozen assay and full archive](experiments/850-native-split-use-scarcity-binding-relief-live-splice-integration/) | One conserved medium can discover a real splice with paid scoped return and custody. | 850 |
+| 851 · native-split-use-scarcity-binding-relief-live-splice-entry | [Frozen assay and full archive](experiments/851-native-split-use-scarcity-binding-relief-live-splice-entry/) | An intact reversible entry can replace the full left dock footprint and right lap. | 851 |
 
 ## Consolidation rule
 

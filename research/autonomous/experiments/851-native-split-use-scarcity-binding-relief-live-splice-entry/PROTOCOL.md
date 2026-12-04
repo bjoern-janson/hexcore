@@ -1,0 +1,3 @@
+# 851: Can an actual entry contact eliminate the saved dock footprint?
+
+The one-medium splice scout of 850 paid a physical footprint of the left stock while traversing the right orbit. Attack the need for that record. A real reversible cross from a left stock lands at its exact right counterpart. If the matching right move is an actually observable incident operation of that very stock, current stock plus the observed local move address might suffice, without storing the whole original placement or doing a right lap. Require true arrival scope and retain a short left phase/port record only. Distinguish genuine current backward/alternate-phase affordance from assuming a reversible graph makes it available online.

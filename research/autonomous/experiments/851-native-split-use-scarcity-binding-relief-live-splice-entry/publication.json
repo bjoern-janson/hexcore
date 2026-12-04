@@ -1,0 +1,11 @@
+{
+  "ident": 851,
+  "slug": "native-split-use-scarcity-binding-relief-live-splice-entry",
+  "verdict": "An intact reversible entry can replace the full left dock footprint and right lap.",
+  "bundle_sha256": "0b4fdc8f171ced6be89f2f746469ba505d344bb453f6f7398a2d86b97ef0292e",
+  "bytes": 35068,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
