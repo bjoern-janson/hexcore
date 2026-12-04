@@ -1,0 +1,11 @@
+{
+  "ident": 735,
+  "slug": "native-split-noop-borrowed-preparation",
+  "verdict": "A real compatible loan can preserve useful prep only if it returns before needed.",
+  "bundle_sha256": "27aabcf276becf215f03652f494e1ee9636ea2eda6c1cf3e9a071e8ddff90563",
+  "bytes": 7387,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
