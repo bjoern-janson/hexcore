@@ -1,0 +1,3 @@
+# Prospective study 721: Can a coevent be earned with real finite overlap rather than a shared clock?
+
+Replace 720's stipulated joint event with actual packet dwell before loss and actual motion start-to-vacancy delay. Add bounded skew, faster/lower-depth ports and a paid separate hold. Use identical early observations and physical offered contents when comparing. Test exact feasible overlap, including absent cue, authentic but expired arrivals, marginal endpoint contact and timeouts. Do not equate compatible action sets with actual phase alignment. Find the simplest design that retains the useful packet without predicting future requests, and identify costs if phase must be provided in geometry or material.
