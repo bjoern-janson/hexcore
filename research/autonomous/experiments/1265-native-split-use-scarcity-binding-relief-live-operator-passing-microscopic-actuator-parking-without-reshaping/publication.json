@@ -1,0 +1,11 @@
+{
+  "ident": 1265,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-actuator-parking-without-reshaping",
+  "verdict": "Physical parking alone changes which future roles are reachable.",
+  "bundle_sha256": "2438338586224dc68dac4322fdf17e0b91901b2ce8fed90ee86490bb48ff3f0b",
+  "bytes": 837746,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
