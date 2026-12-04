@@ -1453,6 +1453,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1447 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-coupled-slip-reference | [Frozen assay and full archive](experiments/1447-native-split-use-scarcity-binding-relief-live-operator-passing-passive-coupled-slip-reference/) | Actual proportional slip resolves mixed-contact ratchet cycles only under low stiction. | 1447 |
 | 1448 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-lag-independent-contact | [Frozen assay and full archive](experiments/1448-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-lag-independent-contact/) | True teacher-side lag yields independent excitation but weak affordable shape formation. | 1448 |
 | 1449 · native-split-use-scarcity-binding-relief-live-operator-passing-received-shuttle-axis-formation | [Frozen assay and full archive](experiments/1449-native-split-use-scarcity-binding-relief-live-operator-passing-received-shuttle-axis-formation/) | One actual returned body can supply independent old excitation without prescribed axis flags. | 1449 |
+| 1450 · native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration | [Frozen assay and full archive](experiments/1450-native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration/) | Real old duty can form a useful local guard, with limited whole-system scope. | 1450 |
 
 ## Consolidation rule
 
@@ -1641,3 +1642,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 143](consolidations/143.md) covers studies 1421–1430. [Integration 130](integration/live-null-brace-redeployment-integration/) redeploys a physically certified idle brace under true independent loads. Resume from [1431](frontier/1431-protocol.md).
 
 [Consolidation 144](consolidations/144.md) covers studies 1431–1440. [Integration 131](integration/wave-guided-productive-prefix-integration/) fits genuine dynamic authority into useful movement and actuates an actual new support chain. Resume from [1441](frontier/1441-protocol.md).
+
+[Consolidation 145](consolidations/145.md) covers studies 1441–1450. [Integration 132](integration/duty-formed-guard-integration/) composes authentic returned stock, actually formed local reference shapes and scoped old-load-preserving physical alteration. Resume from [1451](frontier/1451-protocol.md).

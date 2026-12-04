@@ -1,0 +1,11 @@
+{
+  "ident": 1450,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-duty-formed-guard-integration",
+  "verdict": "Real old duty can form a useful local guard, with limited whole-system scope.",
+  "bundle_sha256": "6f62ec1fd011b2cd93e63d330adf3b636235914c3b3408c8378a9983d2a9febd",
+  "bytes": 2068112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
