@@ -927,6 +927,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 921 · native-split-use-scarcity-binding-relief-live-operator-passing-blind-reclosure | [Frozen assay and full archive](experiments/921-native-split-use-scarcity-binding-relief-live-operator-passing-blind-reclosure/) | Free full board evidence cannot be removed blindly; honest exterior and nearby paid contacts restore a bounded subset. | 921 |
 | 922 · native-split-use-scarcity-binding-relief-live-operator-passing-authentic-exterior-evidence | [Frozen assay and full archive](experiments/922-native-split-use-scarcity-binding-relief-live-operator-passing-authentic-exterior-evidence/) | Both real prior outputs restore some affordable reclosure without a new full read, but valid history loses authority after genuine scope changes. | 922 |
 | 923 · native-split-use-scarcity-binding-relief-live-operator-passing-local-paired-response | [Frozen assay and full archive](experiments/923-native-split-use-scarcity-binding-relief-live-operator-passing-local-paired-response/) | A real local endpoint sweep can construct every tested pair eventually, but wastes most of the affordable clock. | 923 |
+| 924 · native-split-use-scarcity-binding-relief-live-operator-passing-output-triggered-local | [Frozen assay and full archive](experiments/924-native-split-use-scarcity-binding-relief-live-operator-passing-output-triggered-local/) | Actual current fit suppresses needless physical tours; genuine endpoint custody can safely reuse one earlier contact. | 924 |
 
 ## Consolidation rule
 
