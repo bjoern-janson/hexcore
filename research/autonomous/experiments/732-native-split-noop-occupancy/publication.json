@@ -1,0 +1,11 @@
+{
+  "ident": 732,
+  "slug": "native-split-noop-occupancy",
+  "verdict": "A provably harmless operation can still occupy the only path.",
+  "bundle_sha256": "916a1060e632b86f40f52f8459cc7a8e647d63df775184525dc692d87a4c1774",
+  "bytes": 6927,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
