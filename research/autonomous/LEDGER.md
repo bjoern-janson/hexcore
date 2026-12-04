@@ -1077,6 +1077,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1071 · native-split-use-scarcity-binding-relief-live-operator-passing-fatigue-alias-return | [Frozen assay and full archive](experiments/1071-native-split-use-scarcity-binding-relief-live-operator-passing-fatigue-alias-return/) | Actual equal returned geometry can conceal physically decisive remaining movement. | 1071 |
 | 1072 · native-split-use-scarcity-binding-relief-live-operator-passing-rejected-work-energy-reuse | [Frozen assay and full archive](experiments/1072-native-split-use-scarcity-binding-relief-live-operator-passing-rejected-work-energy-reuse/) | Genuinely returned work can fund an alternative but dissipation makes the second attempt physically unaffordable. | 1072 |
 | 1073 · native-split-use-scarcity-binding-relief-live-operator-passing-in-flight-work-urgent-reuse | [Frozen assay and full archive](experiments/1073-native-split-use-scarcity-binding-relief-live-operator-passing-in-flight-work-urgent-reuse/) | A physically redirectable returned packet raises coverage while time and consumed work remain irreducible. | 1073 |
+| 1074 · native-split-use-scarcity-binding-relief-live-operator-passing-standby-packet-can-obstruct | [Frozen assay and full archive](experiments/1074-native-split-use-scarcity-binding-relief-live-operator-passing-standby-packet-can-obstruct/) | A real immovable reserve can obstruct the job it protects, but the matched movable reserve defeats that negative. | 1074 |
 
 ## Consolidation rule
 

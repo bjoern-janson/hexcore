@@ -1,0 +1,11 @@
+{
+  "ident": 1074,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-standby-packet-can-obstruct",
+  "verdict": "A real immovable reserve can obstruct the job it protects, but the matched movable reserve defeats that negative.",
+  "bundle_sha256": "567e00f8ee821b862d9a2096c157d849d40cdea491caa3e5797b5dfe258dbcf4",
+  "bytes": 13016,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
