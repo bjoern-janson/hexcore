@@ -1,0 +1,11 @@
+{
+  "ident": 730,
+  "slug": "native-split-use-coupled-role-integration",
+  "verdict": "A true held shutter lets reversible role transfer and real service coexist, but loses useful access while closed.",
+  "bundle_sha256": "8344c2ded6e173e8a0f4e4778e3de56833ec68752daf7f15e712e7e13788aec4",
+  "bytes": 8084,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -733,6 +733,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 727 · native-split-joint-rollback | [Frozen assay and full archive](experiments/727-native-split-joint-rollback/) | Individual reversal routes do not ensure one jointly affordable contingency. | 727 |
 | 728 · native-split-return-order-custody | [Frozen assay and full archive](experiments/728-native-split-return-order-custody/) | A lone vacancy on a tree restores all labels if it returns. | 728 |
 | 729 · native-split-role-without-carrier | [Frozen assay and full archive](experiments/729-native-split-role-without-carrier/) | Actual reversible context can move without moving an immutable carrier. | 729 |
+| 730 · native-split-use-coupled-role-integration | [Frozen assay and full archive](experiments/730-native-split-use-coupled-role-integration/) | True shutter custody makes real sequential role exchange safe, at the cost of unavailable service. | 730 |
 
 ## Consolidation rule
 
