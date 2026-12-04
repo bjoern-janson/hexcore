@@ -1486,6 +1486,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1480 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-cycle | [Frozen assay and full archive](experiments/1480-native-split-use-scarcity-binding-relief-live-operator-passing-earned-common-guard-cycle/) | One honestly recharged common-correction guard recurs with real custody and old-service tradeoffs. | 1480 |
 | 1481 · native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight | [Frozen assay and full archive](experiments/1481-native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-vacancy-rewrite-preflight/) | An actually carried hinge creates strict new paid vacancy rewrites in finite preflight. | 1481 |
 | 1482 · native-split-use-scarcity-binding-relief-live-operator-passing-double-seam-remount | [Frozen assay and full archive](experiments/1482-native-split-use-scarcity-binding-relief-live-operator-passing-double-seam-remount/) | One physically remounted hinge creates two genuinely necessary paid vacancy rewrites. | 1482 |
+| 1483 · native-split-use-scarcity-binding-relief-live-operator-passing-local-vacancy-affordance | [Frozen assay and full archive](experiments/1483-native-split-use-scarcity-binding-relief-live-operator-passing-local-vacancy-affordance/) | Paid local target fits defeat the minimal policy despite genuine exact dual-rewrite capability. | 1483 |
 
 ## Consolidation rule
 
