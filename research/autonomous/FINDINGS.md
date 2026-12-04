@@ -153,3 +153,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **661–670 (scoped exact).** Actual contact can reorganize same material without prediction and a true trailing observation can preserve existing options under fixed geometry. Coverage width, real hold and concurrent departures remain constraints. Carefully paired same-event replacement can succeed where solo motions fail, within the tested transition-boundary contract. [Consolidation 067](consolidations/067.md).
 
 - **671–680 (scoped exact).** Real conserved slack and one-bit local refusal can replace absolute position readout for unit motion. Safe endpoints can still need genuine co-progress, extra footprint or live reserve. Correctly settled local evidence may require a genuine anchor, precision and time. [Consolidation 068](consolidations/068.md).
+
+- **681–690.** Physically coupled groups, real banked work and one-interval split persistence can replace numerical machinery within explicit envelopes. Known-target robust policies and target-free maximizers have different information requirements. [Consolidation 069](consolidations/069.md).

@@ -157,3 +157,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 067](consolidations/067.md): actual encountered material and a local trailing guard can grow fixed-scope service options without prediction. Branching backup evidence, simultaneous true departures and continuous physical timing remain open limits.
 
 [Consolidation 068](consolidations/068.md): real local slack can replace absolute position readout, but endpoint-safe corrections may lose service midway. Actual whole-trajectory overlap and time to assemble authentic evidence stay charged.
+
+[Consolidation 069](consolidations/069.md) separates useful fragment residence from knowing what should be saved. [Integration 056](integration/continuous-grace-custody/) composes real continuous stroke safety and genuinely retained work.

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–680 are published. Start after the newest completed ledger entry; study 681 is the first planned step after this checkpoint.
-2. The first 680 studies are consolidated. Consolidate at 690 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–690 are published. Start after the newest completed ledger entry; study 691 is the first planned step after this checkpoint.
+2. The first 690 studies are consolidated. Consolidate at 700 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -153,3 +153,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 681, minimize truly simultaneous physical groups
 
 [Consolidation 068](consolidations/068.md) and [Integration 055](integration/continuous-slack-wave/) bound continuously correct relative motion using real native slack. The [681 prospective protocol](frontier/681-protocol.md) attacks the supplied universal synchronous actuation assumption using actual dependency cycles and grouped motion.
+
+## Current: 691, attack the lifetime of a physical option
+
+[Consolidation 069](consolidations/069.md) and [Integration 056](integration/continuous-grace-custody/) separate moving-body safety, work residency and knowing a target. The [691 protocol](frontier/691-protocol.md) asks whether finite grace merely pushes a goal-free cut past the current horizon.

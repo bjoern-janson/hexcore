@@ -1,0 +1,5 @@
+# Integration 056: Continuous grace custody
+
+[Study 690](../../experiments/690-native-bank-continuous-integration/) composes shared linear phase from the actual stroke medium, live room under a real advancing body, and value of retaining an unused physical fragment. The follower's difference from the leader is affine over each interval; endpoints suffice only because the bodies execute the stipulated physical phase. Only a genuinely entered split pair can keep one otherwise unstable fragment. Both mechanisms work together with the same width and physical stock.
+
+The composition fails the stronger goal-free frontier: with admission grace, after (1,2), either leave an intact pair or take one step holding the residual fragment. After a truly quiet interval followed by one increment and no gain, the intact pair wins; with two subsequent energetic intervals the step and fragment win. Early target-specific policies and ordinary permanent storage are strong comparators. No global predictor emerged. The common phase, physical port, and retention kinetics are present as real requirements, not spontaneously organized mechanisms.

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: keep both corrective options without forecasting](research/autonomous/consolidations/069.md). A real lasting fragment can reopen both branches of a cooperative storage dilemma. Finite grace does not make the system optimal without a specified goal.
+
 - [Bounded result: preserve real service during the move](research/autonomous/consolidations/068.md). Correct before/after states can hide impossible continuous motion. Conserved local slack and a true refusal wave simplify selection but do not physically synchronize actuators.
 
 - [Bounded result: grow physically reachable options without forecasting](research/autonomous/consolidations/067.md). Actual material contact and a local preservation check can keep earlier service options. Scope changes and simultaneous movement can break what separately looked safe.
