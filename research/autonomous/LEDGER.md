@@ -869,6 +869,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 863 · native-split-use-scarcity-binding-relief-live-operator-anonymous-fit | [Frozen assay and full archive](experiments/863-native-split-use-scarcity-binding-relief-live-operator-anonymous-fit/) | Complete anonymous work batches can identify a stable operator. | 863 |
 | 864 · native-split-use-scarcity-binding-relief-live-operator-batch-design | [Frozen assay and full archive](experiments/864-native-split-use-scarcity-binding-relief-live-operator-batch-design/) | Repetition can break symmetry, but it costs genuine work. | 864 |
 | 865 · native-split-use-scarcity-binding-relief-live-operator-batch-anchor | [Frozen assay and full archive](experiments/865-native-split-use-scarcity-binding-relief-live-operator-batch-anchor/) | One real anchor can protect a job family while operator ambiguity remains. | 865 |
+| 866 · native-split-use-scarcity-binding-relief-live-operator-scoped-correction | [Frozen assay and full archive](experiments/866-native-split-use-scarcity-binding-relief-live-operator-scoped-correction/) | True limited edits preserve old useful structure, not a universal prior. | 866 |
 
 ## Consolidation rule
 

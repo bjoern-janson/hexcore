@@ -1,0 +1,11 @@
+{
+  "ident": 866,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-scoped-correction",
+  "verdict": "True limited edits preserve old useful structure, not a universal prior.",
+  "bundle_sha256": "9b5b8f51fbd4c0bdc8d068d92c63553a0ccaf117363fd269ca2741571074ecec",
+  "bytes": 178194,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
