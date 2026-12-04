@@ -1,0 +1,11 @@
+{
+  "ident": 548,
+  "slug": "native-custody-release",
+  "verdict": "A genuine local read permits ordinary unprotected release and rearm, whereas ready-only or next-use-ready cannot satisfy the old output obligation.",
+  "bundle_sha256": "d5c14eb50a3e0410f47a9fe6071fb3ca6e410210d2c828c24f62f6bac72fd0da",
+  "bytes": 21750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
