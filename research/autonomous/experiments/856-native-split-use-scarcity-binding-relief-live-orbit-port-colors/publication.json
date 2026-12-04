@@ -1,0 +1,11 @@
+{
+  "ident": 856,
+  "slug": "native-split-use-scarcity-binding-relief-live-orbit-port-colors",
+  "verdict": "A fixed binary wire tag cannot supply every incoming distinction.",
+  "bundle_sha256": "db7cdd35365f011d2f474c4c38a761fc3970052626f97b87566a40f40702fe6e",
+  "bytes": 25945,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
