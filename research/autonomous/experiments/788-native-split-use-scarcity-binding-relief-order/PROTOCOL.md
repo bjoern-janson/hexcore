@@ -1,0 +1,2 @@
+# 788: Does a genuine ordered relief geometry extend no-forecast unit admission?
+Generalize 787 to n seats with real directed controlled burden relocation, unit current jobs at any explicit origin, identical work score and physical one-transfer per event. Compare physically transitive ordered routes, adjacent-only chain, an incomparable two-sink fork and conventional exact hindsight. A virtual transitive closure is not a real direct transfer. Seek exact sufficient structural condition and first true failure after loosening it, while crediting every completed unit only once.

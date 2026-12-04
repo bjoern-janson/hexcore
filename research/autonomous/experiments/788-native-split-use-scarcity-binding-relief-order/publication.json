@@ -1,0 +1,11 @@
+{
+  "ident": 788,
+  "slug": "native-split-use-scarcity-binding-relief-order",
+  "verdict": "A true transitive physical order supports a standard no-forecast packing rule; a drawn path is not a direct link.",
+  "bundle_sha256": "3e821411f55aa1fe137c394ef58d8230fabbc76de35c091921b07f484d94f8fb",
+  "bytes": 7009,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
