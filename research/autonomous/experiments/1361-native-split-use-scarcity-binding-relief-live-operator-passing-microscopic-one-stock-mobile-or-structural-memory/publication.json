@@ -1,0 +1,11 @@
+{
+  "ident": 1361,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-one-stock-mobile-or-structural-memory",
+  "verdict": "Test one conserved material in mobile or structural roles.",
+  "bundle_sha256": "fb22231506c086e7fc2f161aa497c0e1eae5eb5fedd5fca177423c8f3d43cd8e",
+  "bytes": 1936172,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
