@@ -1,0 +1,11 @@
+{
+  "ident": 1128,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-passive-relative-rate",
+  "verdict": "Prepared fixed pacing outperforms tested local rules on buffered strokes.",
+  "bundle_sha256": "09c45714e479f96c3eadea4cffa08817ca675ccca9c2ee851eabb2efecea8981",
+  "bytes": 25865,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
