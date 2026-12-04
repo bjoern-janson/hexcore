@@ -1,0 +1,11 @@
+{
+  "ident": 1345,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-microscopic-origin-mark-versus-continuous-tether",
+  "verdict": "Compare a real local origin mark with a continuous tether.",
+  "bundle_sha256": "31b063010f5c081bd2aeb3acf3241427d786a525ae4d2f3de4aa3beca6ea9835",
+  "bytes": 7242,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
