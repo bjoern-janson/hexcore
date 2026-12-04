@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1130 are published. Start after the newest completed ledger entry; study 1131 is the first planned step after this checkpoint.
-2. The first 1130 studies are consolidated. Consolidate at 1140 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–1140 are published. Start after the newest completed ledger entry; study 1141 is the first planned step after this checkpoint.
+2. The first 1140 studies are consolidated. Consolidate at 1150 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -333,3 +333,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: accessible compound moves and priced intermediate work
 
 [113](consolidations/113.md) prices true trajectory work, two real mutable controls and contact. [Integration 100](integration/recurrent-load-relaxation/) tests recurrence without a free reset or cam. [Frozen study 1131](frontier/1131-protocol.md) asks if actual contact can generate useful contact order without an experimenter route.
+
+## Latest consolidation: operating on shared action possibilities, not knowing every role
+
+[114](consolidations/114.md) connects actual contact, localized diagnostics, stale scope and real commonizing motion. [Integration 101](integration/carrier-diagnostic/) eliminates added sensing within the combined fixture. [Frozen study 1141](frontier/1141-protocol.md) removes supplied write orientation.

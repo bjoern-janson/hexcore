@@ -243,3 +243,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **1111–1120 · Independent deadlines, actual force and neutral work.** Independent absolute urgency restores the static bound in both discrete scheduling and continuous aperture motion. Real returned material can still reduce external work if honestly captured and correctly compatible, without adding force capacity or anticipating arbitrary future relevance. [Consolidation 112](consolidations/112.md).
 
 - **1121–1130 · Intermediate work and actual contact schedules.** A genuine compound movement enlarges affordances without a new durable buffer in many variants. Some zero-endpoint moves still require finite intermediate work, and changing relative pace only sometimes replaces it. [Consolidation 113](consolidations/113.md).
+
+- **1131–1140 · Physical observation and commonization.** True loaded contact can supply exactly the needed threshold; action classes can be smaller than full state. Genuine old work can make a common next action physically feasible without additional diagnostics. [Consolidation 114](consolidations/114.md).

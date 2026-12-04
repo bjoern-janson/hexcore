@@ -292,3 +292,7 @@ Actual interaction can make a new useful branch available without forecasting th
 ## Whole-path feasibility and genuine compound contact (113)
 
 Endpoint equivalence does not imply an affordable physical path. For a convex quadratic physical stroke the exact within-act return equals the endpoint energy minus the intermediate minimum. Real relative pacing can trade transient memory for timing in some cases, but cannot approach an endpoint uphill in every allowed coordinate. Repeated local reconfiguration benefits more from actual compound directions than from a small reservoir in the tested integration; the remaining generation of useful contact order is still unproven. [Consolidation 113](consolidations/113.md).
+
+## Observing fewer distinctions, or removing the need for them (114)
+
+Some current distinctions affect no affordable action. A true physical threshold can separate only the decision-relevant cases, while charge-identical worlds can still demand opposite actions. Some interventions remove the need for that separation at all by changing actual route affordances without discarding earlier obligations. In the verified integrated carrier, genuine old output accounts for all additional success; supplied approach measurement adds none. The real next frontier is forming the route relation without the experimenter writing it. [Consolidation 114](consolidations/114.md).

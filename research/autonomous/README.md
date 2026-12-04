@@ -247,3 +247,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 112](consolidations/112.md) compares physical timing and work from discrete custody to exact damped motion. A genuine additional route or force capacity can create reach; recoverable work at equal peak can only substitute for its source.
 
 [Consolidation 113](consolidations/113.md) distinguishes endpoint energy from actual intermediate storage and separates accessible physical moves from spontaneously finding a useful schedule.
+
+[Consolidation 114](consolidations/114.md) asks which observations truly matter to affordable work and when the same physical old act can remove the need to identify the next route.
