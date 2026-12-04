@@ -1,0 +1,11 @@
+{
+  "ident": 1396,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-destructive-relaxation-observability",
+  "verdict": "Separate useful early evidence from a destructive observation changing the option.",
+  "bundle_sha256": "ca9e2d72401e4fb4e0c373d8a412e9daa4a2d2fbb1385fdb17a1279edd4b0cc8",
+  "bytes": 311910,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
