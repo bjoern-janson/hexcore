@@ -1,0 +1,11 @@
+{
+  "ident": 954,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-reusable-branch-pin",
+  "verdict": "A paid real fork pin restores acquisition where ghost pins and fresh known positions cannot.",
+  "bundle_sha256": "c390333501d6719098500a6a755beaf9a9b46658c91420c6606b23137f61402e",
+  "bytes": 16626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
