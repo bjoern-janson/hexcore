@@ -1,0 +1,11 @@
+{
+  "ident": 1435,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth",
+  "verdict": "Dynamic future relevance has an exact support-change depth under fixed independent scope.",
+  "bundle_sha256": "ac1c96f6e904a0a5fb45b02b22af525a5b8a0dbb607628800b85217c6dbd273b",
+  "bytes": 20588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

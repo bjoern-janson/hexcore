@@ -1438,6 +1438,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1432 · native-split-use-scarcity-binding-relief-live-operator-passing-affordable-future-relevance | [Frozen assay and full archive](experiments/1432-native-split-use-scarcity-binding-relief-live-operator-passing-affordable-future-relevance/) | True future relevance can be below affordable observation or actuation thresholds. | 1432 |
 | 1433 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-relevance-passband | [Frozen assay and full archive](experiments/1433-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-relevance-passband/) | Paid inertial propagation changes observability beyond the static affordance floor. | 1433 |
 | 1434 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-null-certificate | [Frozen assay and full archive](experiments/1434-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-null-certificate/) | Steady-state null is not a dynamic removal certificate. | 1434 |
+| 1435 · native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth | [Frozen assay and full archive](experiments/1435-native-split-use-scarcity-binding-relief-live-operator-passing-dynamic-future-relevance-depth/) | Dynamic future relevance has an exact support-change depth under fixed independent scope. | 1435 |
 
 ## Consolidation rule
 
