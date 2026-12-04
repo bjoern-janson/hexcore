@@ -1,0 +1,11 @@
+{
+  "ident": 878,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-residue-return-viability",
+  "verdict": "A real donor-backed mark can remove the return path list, not return work.",
+  "bundle_sha256": "ba2e03415824ff4fbf4dfbc30130015715ae4ae1433fa56e014bd728544b3b43",
+  "bytes": 25624,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

@@ -881,6 +881,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 875 · native-split-use-scarcity-binding-relief-live-operator-residue-renewal | [Frozen assay and full archive](experiments/875-native-split-use-scarcity-binding-relief-live-operator-residue-renewal/) | True removals permit local retirement of stale phase without remeasuring every path. | 875 |
 | 876 · native-split-use-scarcity-binding-relief-live-operator-residue-causality | [Frozen assay and full archive](experiments/876-native-split-use-scarcity-binding-relief-live-operator-residue-causality/) | Knowing the live link delay need not reconstruct the past arrival. | 876 |
 | 877 · native-split-use-scarcity-binding-relief-live-operator-residue-descent | [Frozen assay and full archive](experiments/877-native-split-use-scarcity-binding-relief-live-operator-residue-descent/) | A genuinely useful return does not need its original pulse ancestry. | 877 |
+| 878 · native-split-use-scarcity-binding-relief-live-operator-residue-return-viability | [Frozen assay and full archive](experiments/878-native-split-use-scarcity-binding-relief-live-operator-residue-return-viability/) | A real donor-backed mark can remove the return path list, not return work. | 878 |
 
 ## Consolidation rule
 
