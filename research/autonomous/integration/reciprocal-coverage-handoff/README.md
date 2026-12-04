@@ -1,0 +1,5 @@
+# Integration 054: Real paired replacement for conserved stock coverage
+
+[Study 670](../../experiments/670-integrated-reciprocal-coverage-handoff/) compares exact before/after coverage of two real moves, the same moves in any safe serial order and their separately verified local guards. Joint guard includes an actually arriving replacement, not hypothetical pending support. In the frozen small grid all jointly safe pairs also have a safe serial order, and 984 individually approved pairs lose true cover when both fire.
+
+The supplemental six-cycle is a genuine opposite witness: either solo action loses a different boundary receiver, while truly paired motion preserves both. One added authentic receiver at a newly reached destination yields strict expansion along that same coupled move. This is measured at the declared transition boundaries, not a claim of continuous support along real trajectories. Holding a dependency, overlap and a genuine timing relationship are active costs; target sets and protected scopes were supplied.

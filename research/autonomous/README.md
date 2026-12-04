@@ -153,3 +153,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 065](consolidations/065.md): the useful ternary signal can be the geometry of two actual contacts, and a real local translation can use it without layout tables. Actual spare reach, frame agreement and path scope are still needed.
 
 [Consolidation 066](consolidations/066.md): preserving a useful output is not always enough to know which real action remains affordable. Count actual contingent branches and simultaneous budgets; true later charge conversion can improve them only where the physical converter is reachable.
+
+[Consolidation 067](consolidations/067.md): actual encountered material and a local trailing guard can grow fixed-scope service options without prediction. Branching backup evidence, simultaneous true departures and continuous physical timing remain open limits.

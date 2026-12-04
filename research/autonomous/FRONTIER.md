@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–660 are published. Start after the newest completed ledger entry; study 661 is the first planned step after this checkpoint.
-2. The first 660 studies are consolidated. Consolidate at 670 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At the latest consolidation, studies 001–670 are published. Start after the newest completed ledger entry; study 671 is the first planned step after this checkpoint.
+2. The first 670 studies are consolidated. Consolidate at 680 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -145,3 +145,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 661, form the charge opportunity instead of supplying it
 
 [Consolidation 066](consolidations/066.md) and [Integration 053](integration/contingent-resource-conversion/) separate exact affordable action and genuine branch-scoped exchange. The [661 prospective protocol](frontier/661-protocol.md) returns to local emergence: use actual returned material to test whether helpful charger placement can organize itself without a global relevance signal.
+
+## Current: 671, test continuous physical co-motion
+
+[Consolidation 067](consolidations/067.md) and [Integration 054](integration/reciprocal-coverage-handoff/) show real coupled option-preserving replacement at declared transition boundaries. [671 prospective protocol](frontier/671-protocol.md) removes the indivisible movement assumption and measures actual continuous overlap.
