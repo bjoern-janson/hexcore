@@ -1,0 +1,11 @@
+{
+  "ident": 758,
+  "slug": "native-split-use-consumptive-random",
+  "verdict": "The exact two-epoch randomized ratio tends to one-half against fixed physical futures.",
+  "bundle_sha256": "6ba097f779612fbbfa8e9f59695f3fec2c66c2bfb4dd05bcaace1bdf5a0960d3",
+  "bytes": 7140,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

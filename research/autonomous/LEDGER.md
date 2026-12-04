@@ -761,6 +761,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 755 · native-split-use-consumptive-memory | [Frozen assay and full archive](experiments/755-native-split-use-consumptive-memory/) | Actual stock and time suffice for finite minimax regret without remembered rejected offers. | 755 |
 | 756 · native-split-use-consumptive-relative-reserve | [Frozen assay and full archive](experiments/756-native-split-use-consumptive-relative-reserve/) | An actual imbalance rule compresses some controllers but fails stricter schedules. | 756 |
 | 757 · native-split-use-consumptive-hyperedge | [Frozen assay and full archive](experiments/757-native-split-use-consumptive-hyperedge/) | Deterministic worst-case fraction is exactly reciprocal task width across the class. | 757 |
+| 758 · native-split-use-consumptive-random | [Frozen assay and full archive](experiments/758-native-split-use-consumptive-random/) | A real random choice improves exactly under precommitted two-step future worlds. | 758 |
 
 ## Consolidation rule
 
