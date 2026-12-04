@@ -1526,6 +1526,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1520 · native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration | [Frozen assay and full archive](experiments/1520-native-split-use-scarcity-binding-relief-live-operator-passing-retained-reference-reversible-absence-integration/) | Reversible closure and relative probing compose without a fused guide-through-reopening. | 1520 |
 | 1521 · native-split-use-scarcity-binding-relief-live-operator-passing-productive-loop-identifies-hidden-shear | [Frozen assay and full archive](experiments/1521-native-split-use-scarcity-binding-relief-live-operator-passing-productive-loop-identifies-hidden-shear/) | A productive old loop identifies unseen relative slope but not curvature. | 1521 |
 | 1522 · native-split-use-scarcity-binding-relief-live-operator-passing-unmeasured-shear-by-physical-composition | [Frozen assay and full archive](experiments/1522-native-split-use-scarcity-binding-relief-live-operator-passing-unmeasured-shear-by-physical-composition/) | Old physical strokes can enact a new unknown effect with no estimate. | 1522 |
+| 1523 · native-split-use-scarcity-binding-relief-live-operator-passing-prefix-drift-constructive-scope | [Frozen assay and full archive](experiments/1523-native-split-use-scarcity-binding-relief-live-operator-passing-prefix-drift-constructive-scope/) | Unknown drift matters exactly to the exposed prefixes of real composition. | 1523 |
 
 ## Consolidation rule
 

@@ -1,0 +1,3 @@
+# Amendment: the independent receiver foil must keep the earlier fully held work intact
+
+The first executed version treated the receiver-change foil as adding cuts throughout the earlier route as well as independently at output. That weakened an already guarded physical path beyond the frozen comparison. The corrected foil pays the same committed whole-route guard and retains that actual protected scope at all earlier strokes; only the independent late change at receiver is added. Orthogonal targets can then still succeed with the same work as a full guard, while a nonorthogonal final task remains impossible in the foil. All other mode rows are unchanged. Preserve both raw runs and sources.
