@@ -1,0 +1,11 @@
+{
+  "ident": 574,
+  "slug": "physical-admission-scope",
+  "verdict": "A real prebooked commitment suffices to wait causally; a physical admission cutoff narrows scope and rejects actual originally feasible requests.",
+  "bundle_sha256": "7a4bedcb97d17b9c8f675919255e3ed9a94dc0d6bbf7c26de3280ae93e19251e",
+  "bytes": 9112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
