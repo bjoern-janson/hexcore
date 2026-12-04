@@ -690,6 +690,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 684 · capacity-bank-behind-live-stop | [Frozen assay and full archive](experiments/684-capacity-bank-behind-live-stop/) | A true finite bank converts otherwise lost early work into optional later motion by exact real state dominance. | 684 |
 | 685 · native-bank-retention-dominance | [Frozen assay and full archive](experiments/685-native-bank-retention-dominance/) | Real passive Lipschitz retention preserves greedy performance, but conserved cooperative threshold storage defeats both tested priorities. | 685 |
 | 686 · native-bank-online-cut | [Frozen assay and full archive](experiments/686-native-bank-online-cut/) | Exact causal contingent policy matches threshold storage hindsight on all four-interval words; priority defeats do not imply foresight. | 686 |
+| 687 · native-bank-state-dominance | [Frozen assay and full archive](experiments/687-native-bank-state-dominance/) | Two indistinguishable future branches defeat all causal retention rules at target five despite matching hindsight at target four. | 687 |
 
 ## Consolidation rule
 
