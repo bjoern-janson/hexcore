@@ -1492,6 +1492,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1486 · native-split-use-scarcity-binding-relief-live-operator-passing-affordable-policy-memory-quotient | [Frozen assay and full archive](experiments/1486-native-split-use-scarcity-binding-relief-live-operator-passing-affordable-policy-memory-quotient/) | Exact affordable policy classes show pairwise and nested retention can fail. | 1486 |
 | 1487 · native-split-use-scarcity-binding-relief-live-operator-passing-exact-memory-migration | [Frozen assay and full archive](experiments/1487-native-split-use-scarcity-binding-relief-live-operator-passing-exact-memory-migration/) | Paid recoding can recover revised labels without recovering the entire history. | 1487 |
 | 1488 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-quotient-repair | [Frozen assay and full archive](experiments/1488-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-quotient-repair/) | Actual compatible normalization can replace reacquiring the old distinction. | 1488 |
+| 1489 · native-split-use-scarcity-binding-relief-live-operator-passing-nonanticipating-two-task-quotient | [Frozen assay and full archive](experiments/1489-native-split-use-scarcity-binding-relief-live-operator-passing-nonanticipating-two-task-quotient/) | Online sequence can fail under full identity even when every announced sequence is reachable. | 1489 |
 
 ## Consolidation rule
 
