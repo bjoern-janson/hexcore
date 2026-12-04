@@ -1,0 +1,11 @@
+{
+  "ident": 555,
+  "slug": "physical-closed-recovery",
+  "verdict": "Closed exclusion can be safe yet unrecoverable after operator interruption; genuine reversals keep the latent committed/uncommitted alias unless durable physical phase is available.",
+  "bundle_sha256": "7499a16dde94a297742853af5f0f1e10bfa5a7c4207daf6df102d537d2247d89",
+  "bytes": 8826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

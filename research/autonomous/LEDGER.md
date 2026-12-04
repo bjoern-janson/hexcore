@@ -558,6 +558,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 552 · physical-split-donor | [Frozen assay and full archive](experiments/552-physical-split-donor/) | Donor-first physical swap splits atomic rotation and releases sender early, but the outgoing pair in donor berth must retain actual pending custody. | 552 |
 | 553 · physical-donor-alias | [Frozen assay and full archive](experiments/553-physical-donor-alias/) | Even the full sender/destination frame aliases fresh donor and still-owed output; fifty real exchanges change custody without changing visible occupancy. | 553 |
 | 554 · physical-donor-aperture | [Frozen assay and full archive](experiments/554-physical-donor-aperture/) | Either non-atomic movement order leaks the wrong role with two live headings; one truly closed aperture phase or physical owner restores safety. | 554 |
+| 555 · physical-closed-recovery | [Frozen assay and full archive](experiments/555-physical-closed-recovery/) | Closed exclusion can be safe yet unrecoverable after operator interruption; genuine reversals keep the latent committed/uncommitted alias unless durable physical phase is available. | 555 |
 
 ## Consolidation rule
 
