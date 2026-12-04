@@ -1,0 +1,11 @@
+{
+  "ident": 957,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hub-active-width",
+  "verdict": "The same parked locks can be physically reassigned at an occupied hub, halving the conjectured width.",
+  "bundle_sha256": "fe40455bb87405db7fd10491f1db68efccac52440bd18e83e7d3a65ea17e11de",
+  "bytes": 9321,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
