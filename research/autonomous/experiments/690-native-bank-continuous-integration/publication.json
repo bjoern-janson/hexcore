@@ -1,0 +1,11 @@
+{
+  "ident": 690,
+  "slug": "native-bank-continuous-integration",
+  "verdict": "Real stroke safety and split grace compose, but admission grace still loses target-free hindsight by three intervals.",
+  "bundle_sha256": "324a161b73e3b2bf02f92c05de44097fdc42eafd27208f5d6db667880bf3a2de",
+  "bytes": 9921,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
