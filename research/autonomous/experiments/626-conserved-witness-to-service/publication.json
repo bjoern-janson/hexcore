@@ -1,0 +1,11 @@
+{
+  "ident": 626,
+  "slug": "conserved-witness-to-service",
+  "verdict": "A truly rightward contact sweep makes a total-only witness constructively sufficient for a sharp deadline, with motion, contact and topology still charged.",
+  "bundle_sha256": "9147c37ea3e65334cf6fe668f1598665816a7ffa307b0bc2aa568b944c874ade",
+  "bytes": 13597,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

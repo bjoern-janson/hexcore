@@ -629,6 +629,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 623 · minimum-live-receipt-lanes | [Frozen assay and full archive](experiments/623-minimum-live-receipt-lanes/) | Real clearance allows minimum simultaneous lane width, while fixed temporal reuse can violate documented scope even when enough lanes exist. | 623 |
 | 624 · reusable-physical-source-witness | [Frozen assay and full archive](experiments/624-reusable-physical-source-witness/) | Real initially locked source scope allows old evidence reuse; later locks and equal endpoint observations do not authenticate the hidden interval. | 624 |
 | 625 · conserved-aggregate-witness | [Frozen assay and full archive](experiments/625-conserved-aggregate-witness/) | Real conservative dynamics can retain an aggregate witness while all individuals change, but hidden sources and position-sensitive actions remain distinct. | 625 |
+| 626 · conserved-witness-to-service | [Frozen assay and full archive](experiments/626-conserved-witness-to-service/) | A real local exclusion sweep achieves an exact constructive deadline from aggregate stock without first observing positions. | 626 |
 
 ## Consolidation rule
 
