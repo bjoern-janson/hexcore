@@ -1,0 +1,5 @@
+# 587. Does local conductance implement exposure sharing without measurement?
+
+Test two actual parallel absorbers under a common field, when local conductance is part of the same wearing material. At each delivered exposure pulse, each surface's real existing residual stock sets its local conductance; the field divides by parallel conductance. No central device reads either stock. Test proportional conductance against equal unit conductance and a generous digitally selected optimum on the same mass. Contrast one material law at equal gain, independent gain mismatch, and an old-branch cap of half, both actually absent and physically hard-enforced. Tally serving both, enforcing the cap, and the joint outcome; a policy that exceeds the cap, even fleetingly, has not matched the original constraint.
+
+Freeze defeat: if proportional conductance needs a global read, or an uncapped passive field violates the required interface, credit only the structural scope that actually works. Distinguish genuine finite material from a cap asserted by a controller. The hard cap here is a supplied ideal constitutive consequence, not a prototype.

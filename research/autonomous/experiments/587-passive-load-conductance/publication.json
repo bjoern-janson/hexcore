@@ -1,0 +1,11 @@
+{
+  "ident": 587,
+  "slug": "passive-load-conductance",
+  "verdict": "Equal wear-dependent surface gains implement optimal scalar load sharing without a readout or controller; gain mismatch defeats the interface.",
+  "bundle_sha256": "53e43b8a7076b587ce22855a83f25f08b6f254347af4dfbb6c0005fd3b25086f",
+  "bytes": 121686,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
