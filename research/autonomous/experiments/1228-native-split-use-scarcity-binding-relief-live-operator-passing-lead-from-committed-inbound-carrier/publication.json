@@ -1,0 +1,11 @@
+{
+  "ident": 1228,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-lead-from-committed-inbound-carrier",
+  "verdict": "An early contact reports useful lead only when it is actually committed.",
+  "bundle_sha256": "28ffae056cee5cc435dc3fa6da76d118f129a434cd909d8f93a80b38ec0547c5",
+  "bytes": 7354,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

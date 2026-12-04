@@ -1231,6 +1231,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1225 · native-split-use-scarcity-binding-relief-live-operator-passing-minimum-circulating-support-path-cover | [Frozen assay and full archive](experiments/1225-native-split-use-scarcity-binding-relief-live-operator-passing-minimum-circulating-support-path-cover/) | Minimum circulating support is a physical path cover, not a simultaneous peak. | 1225 |
 | 1226 · native-split-use-scarcity-binding-relief-live-operator-passing-online-circulating-stock-versus-known-path-cover | [Frozen assay and full archive](experiments/1226-native-split-use-scarcity-binding-relief-live-operator-passing-online-circulating-stock-versus-known-path-cover/) | A fixed-schedule path cover can underestimate the actual online inventory. | 1226 |
 | 1227 · native-split-use-scarcity-binding-relief-live-operator-passing-lead-time-versus-range-in-circulating-stock | [Frozen assay and full archive](experiments/1227-native-split-use-scarcity-binding-relief-live-operator-passing-lead-time-versus-range-in-circulating-stock/) | An accurate location notice substitutes for stock only if it arrives early enough. | 1227 |
+| 1228 · native-split-use-scarcity-binding-relief-live-operator-passing-lead-from-committed-inbound-carrier | [Frozen assay and full archive](experiments/1228-native-split-use-scarcity-binding-relief-live-operator-passing-lead-from-committed-inbound-carrier/) | An early contact reports useful lead only when it is actually committed. | 1228 |
 
 ## Consolidation rule
 
