@@ -1,0 +1,11 @@
+{
+  "ident": 1000,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-minimal-edit-medium-integration",
+  "verdict": "A locally observed medium suffices for one shared overlap but cannot select distant repair without distributed current evidence.",
+  "bundle_sha256": "aa5805624deee0b4bc8bd25b609fdfda4be83b805f2b60bece210d00c4d65590",
+  "bytes": 17279,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
