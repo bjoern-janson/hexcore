@@ -1,0 +1,5 @@
+# Study 1313: repeated real stalled work can make a durable support without selecting a future role
+
+All intermediate sites initially supply the same physically deformable opportunity. Conversion consumes one genuine opportunity plus sufficient accumulated local work; it does not mark a known useful position. With 2,160 fixtures, nonleaking material completes 179, passive leakage 164, ephemeral stroke strain 154, and no physical mutation 7. A real earlier reachable sampled deposit completes only 71. A single middle foothold chosen conventionally completes 295 and exact known-layout placement 770. Thus true unplanned local concentration matters but does not displace simple planned geometry.
+
+The formed shapes enable 220 repeat, 200 opposite-direction and 108 novel work-profile trials, with 7, 7 and 6 respectively on fresh shapes; real shoulder removal erases the measured repeat gain in this sweep. Deposit is paid from the contacted step, unfinished strain leaks with real dwell, and the distributed material plus conversion budget are supplied. This is not a claim of free memory or universal route construction.
