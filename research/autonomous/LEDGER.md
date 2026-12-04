@@ -1130,6 +1130,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1124 · native-split-use-scarcity-binding-relief-live-operator-passing-equalized-cam-headroom | [Frozen assay and full archive](experiments/1124-native-split-use-scarcity-binding-relief-live-operator-passing-equalized-cam-headroom/) | Equalizing physical headroom reduces time at the same remount work. | 1124 |
 | 1125 · native-split-use-scarcity-binding-relief-live-operator-passing-local-load-equalization | [Frozen assay and full archive](experiments/1125-native-split-use-scarcity-binding-relief-live-operator-passing-local-load-equalization/) | Real neutral neighbor moves form useful profiles that strict descent cannot reach. | 1125 |
 | 1126 · native-split-use-scarcity-binding-relief-live-operator-passing-transient-load-exchange | [Frozen assay and full archive](experiments/1126-native-split-use-scarcity-binding-relief-live-operator-passing-transient-load-exchange/) | Net-neutral physical moves can need transient energy storage. | 1126 |
+| 1127 · native-split-use-scarcity-binding-relief-live-operator-passing-relative-stroke-pacing | [Frozen assay and full archive](experiments/1127-native-split-use-scarcity-binding-relief-live-operator-passing-relative-stroke-pacing/) | Relative physical pacing replaces transient retention only on a bounded subset. | 1127 |
 
 ## Consolidation rule
 

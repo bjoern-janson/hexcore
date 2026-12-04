@@ -1,0 +1,11 @@
+{
+  "ident": 1127,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-relative-stroke-pacing",
+  "verdict": "Relative physical pacing replaces transient retention only on a bounded subset.",
+  "bundle_sha256": "554f8e8dcf61ad210323d3b1c77c6032b02215bc12e25b5fdec1c74388c829b5",
+  "bytes": 23284,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
