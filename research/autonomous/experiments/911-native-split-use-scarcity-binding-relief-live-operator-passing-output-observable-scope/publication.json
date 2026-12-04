@@ -1,0 +1,11 @@
+{
+  "ident": 911,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-output-observable-scope",
+  "verdict": "Real endpoint-only correctness can allow independent motion, but keeping future options can require more scope.",
+  "bundle_sha256": "dbf52ffd50706b673e75f54bc9d587696480c56830d073ee15a8abdb6e7535ec",
+  "bytes": 230723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
