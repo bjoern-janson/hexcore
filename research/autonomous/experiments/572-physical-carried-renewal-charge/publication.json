@@ -1,0 +1,11 @@
+{
+  "ident": 572,
+  "slug": "physical-carried-renewal-charge",
+  "verdict": "A real carried charge removes fixed placement but cannot meet unvisited request windows; truthful holding expands options, stale memory does not.",
+  "bundle_sha256": "7781f37f79744b7f04d832a6cae8fe38e6f856cf3e206a473ff7715855c5cf4f",
+  "bytes": 8952,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

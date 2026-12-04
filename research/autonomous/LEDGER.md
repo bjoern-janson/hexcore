@@ -575,6 +575,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 569 · physical-return-role-reversal | [Frozen assay and full archive](experiments/569-physical-return-role-reversal/) | Spent gates can strand the only newly advancing path; actual scoped local rewire restores progress without resetting unrelated history, but hidden downstream changes defeat it. | 569 |
 | 570 · physical-bounded-role-renewal | [Frozen assay and full archive](experiments/570-physical-bounded-role-renewal/) | Genuine local reformation bounds additional hops under finite change far below resetting all sites; endless actual changes still permit starvation. | 570 |
 | 571 · conserved-renewal-charge | [Frozen assay and full archive](experiments/571-conserved-renewal-charge/) | Actual consumed rewire units enforce finite growth; pooled versus fixed local placement trades affordable adaptation options against worst progress bound. | 571 |
+| 572 · physical-carried-renewal-charge | [Frozen assay and full archive](experiments/572-physical-carried-renewal-charge/) | A real carried charge removes fixed placement but cannot meet unvisited request windows; truthful holding expands options, stale memory does not. | 572 |
 
 ## Consolidation rule
 
