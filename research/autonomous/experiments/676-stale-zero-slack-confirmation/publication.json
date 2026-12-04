@@ -1,0 +1,11 @@
+{
+  "ident": 676,
+  "slug": "stale-zero-slack-confirmation",
+  "verdict": "True local feedback can remain stuck in self-supporting zero-delay constraints; actual source anchoring or physical component fusion restores scope.",
+  "bundle_sha256": "e6cb2d81a5ad370f839357aa3c88691031e1ea19da4bf6cd3f5fb5bdd6ea5efa",
+  "bytes": 26005,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

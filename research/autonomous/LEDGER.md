@@ -679,6 +679,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 673 · native-synchrony-tether | [Frozen assay and full archive](experiments/673-native-synchrony-tether/) | Real joint skew limits can attain earliest feasible progress without forecasts; independent old-state checks can prevent any completion. | 673 |
 | 674 · conserved-slack-stroke-credit | [Frozen assay and full archive](experiments/674-conserved-slack-stroke-credit/) | Real conservative slack balance replaces absolute partner readout but needs authentic timely transfer or paired physical authorization. | 674 |
 | 675 · native-multigrain-skew-closure | [Frozen assay and full archive](experiments/675-native-multigrain-skew-closure/) | Real local graph bounds compose via min propagation, with actual transmission rounds determining whether greatest simultaneous progress is constructible. | 675 |
+| 676 · stale-zero-slack-confirmation | [Frozen assay and full archive](experiments/676-stale-zero-slack-confirmation/) | Independent honest echo can hold a false zero-slack fixed point after actual permission returns; genuinely common constraints eliminate that loop. | 676 |
 
 ## Consolidation rule
 

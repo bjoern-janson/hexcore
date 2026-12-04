@@ -1,0 +1,3 @@
+# 676. Can mutually truthful local checks retain a bound that no real source still imposes?
+
+675 let real constraints propagate downward from supplied current caps. A previously limiting cap can actually rise later. Test an otherwise ordinary repeated local relaxation that recomputes from each node's genuine present cap and actual neighbors; can a stale circulation survive no current source? Compare strictly positive constraints, genuine zero-slack cycles, independently correct fresh closure, and physical quotient of true zero groups. No per-site fake certainty if a lower bound is only an echo of another node.
