@@ -677,6 +677,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 671 · continuous-coverage-handoff | [Frozen assay and full archive](experiments/671-continuous-coverage-handoff/) | A genuine before/after safe paired move can have a topological continuous-service gap; real increased footprint or extra reserve repairs it. | 671 |
 | 672 · coverage-synchrony-margin | [Frozen assay and full archive](experiments/672-coverage-synchrony-margin/) | Real skew bounds and extended physical footprint trade exactly in the continuous handoff, unlike average alignment. | 672 |
 | 673 · native-synchrony-tether | [Frozen assay and full archive](experiments/673-native-synchrony-tether/) | Real joint skew limits can attain earliest feasible progress without forecasts; independent old-state checks can prevent any completion. | 673 |
+| 674 · conserved-slack-stroke-credit | [Frozen assay and full archive](experiments/674-conserved-slack-stroke-credit/) | Real conservative slack balance replaces absolute partner readout but needs authentic timely transfer or paired physical authorization. | 674 |
 
 ## Consolidation rule
 

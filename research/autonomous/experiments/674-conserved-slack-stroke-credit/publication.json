@@ -1,0 +1,11 @@
+{
+  "ident": 674,
+  "slug": "conserved-slack-stroke-credit",
+  "verdict": "Conserved real slack credit replaces numerical position sensing, leaving physical coupling and genuine receipt timing essential.",
+  "bundle_sha256": "0fecabe0ffd9b5f9d2c72f808b50884552c7cf700e3eb47ed9ce5705206c323d",
+  "bytes": 78022,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
