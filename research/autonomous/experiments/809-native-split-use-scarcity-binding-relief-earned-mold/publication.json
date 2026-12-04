@@ -1,0 +1,11 @@
+{
+  "ident": 809,
+  "slug": "native-split-use-scarcity-binding-relief-earned-mold",
+  "verdict": "Completed work can leave a genuine conversion mold.",
+  "bundle_sha256": "0fc23055b380b0184235fba02044250b2942e60aa3a20824e041cbd48ec0942f",
+  "bytes": 6114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
