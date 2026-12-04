@@ -1,0 +1,11 @@
+{
+  "ident": 767,
+  "slug": "native-split-use-consumptive-persistent-coin",
+  "verdict": "Fresh independent draws cannot generally stand in for one persistent operational choice.",
+  "bundle_sha256": "74eab0d1625fec07c2bf57ce9d1a47a7dd151f649dc082a63e53258ccb0f28e1",
+  "bytes": 8586,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

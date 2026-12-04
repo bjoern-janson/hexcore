@@ -1,0 +1,2 @@
+# 767: Is revealing fresh randomness equivalent to keeping one physical choice?
+765–766 compact policies use a persistent private randomized policy seed. Remove that held state: a truly fresh independent draw depends only on current real fit, current task size and one true terminal marker. Compare an actual reusable seed, fresh independent draws, and a real one-bit prior refusal/duplicate witness. Seek a strict certifiable separation at four roles and three intervals without predicting demand. Do not equate any source of random energy with a persistent common choice.

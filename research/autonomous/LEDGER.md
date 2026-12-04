@@ -770,6 +770,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 764 · native-split-use-consumptive-coarse-policy | [Frozen assay and full archive](experiments/764-native-split-use-consumptive-coarse-policy/) | Anonymous physical fit, size, inventory count and phase suffice for the tested randomized decision. | 764 |
 | 765 · native-split-use-consumptive-instrument-cut | [Frozen assay and full archive](experiments/765-native-split-use-consumptive-instrument-cut/) | One real terminal event removes the full clock and total stock reader in the tested case. | 765 |
 | 766 · native-split-use-consumptive-boundary-marker | [Frozen assay and full archive](experiments/766-native-split-use-consumptive-boundary-marker/) | Marker loss can defeat a useful policy even though exact marker timing need not. | 766 |
+| 767 · native-split-use-consumptive-persistent-coin | [Frozen assay and full archive](experiments/767-native-split-use-consumptive-persistent-coin/) | Fresh draws lose a test guarantee restored by true persistent random state. | 767 |
 
 ## Consolidation rule
 
