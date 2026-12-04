@@ -1,0 +1,11 @@
+{
+  "ident": 1442,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-restraint-formation",
+  "verdict": "True accepted old load directs scoped selective wear, but retains a reference and feedback.",
+  "bundle_sha256": "7cf04b322d64de7f0d4b6e8d22475cc9a71d252f1673a8d24c86b332ce2cd423",
+  "bytes": 274968,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

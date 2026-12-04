@@ -1445,6 +1445,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1439 · native-split-use-scarcity-binding-relief-live-operator-passing-live-wave-cue-ambiguity | [Frozen assay and full archive](experiments/1439-native-split-use-scarcity-binding-relief-live-operator-passing-live-wave-cue-ambiguity/) | A live mechanical echo does not authenticate downstream permission. | 1439 |
 | 1440 · native-split-use-scarcity-binding-relief-live-operator-passing-wave-guided-productive-prefix-integration | [Frozen assay and full archive](experiments/1440-native-split-use-scarcity-binding-relief-live-operator-passing-wave-guided-productive-prefix-integration/) | Real damped authority can fit within productive stock movement and activate a new physical chain. | 1440 |
 | 1441 · native-split-use-scarcity-binding-relief-live-operator-passing-passive-fatigue-transfer-preflight | [Frozen assay and full archive](experiments/1441-native-split-use-scarcity-binding-relief-live-operator-passing-passive-fatigue-transfer-preflight/) | Untargeted mechanical fatigue is defeated by uniform weakening and loses old response. | 1441 |
+| 1442 · native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-restraint-formation | [Frozen assay and full archive](experiments/1442-native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-restraint-formation/) | True accepted old load directs scoped selective wear, but retains a reference and feedback. | 1442 |
 
 ## Consolidation rule
 
