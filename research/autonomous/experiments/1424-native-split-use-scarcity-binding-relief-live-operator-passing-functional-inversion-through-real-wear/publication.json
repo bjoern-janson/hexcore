@@ -1,0 +1,11 @@
+{
+  "ident": 1424,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-functional-inversion-through-real-wear",
+  "verdict": "Irreversible wear is compatible with reversible service only at preserved scope.",
+  "bundle_sha256": "dd80c3d6f61654f538d9659792426194e0a883cc7d98b2018f872023572f49b7",
+  "bytes": 656242,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

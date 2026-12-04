@@ -1427,6 +1427,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1421 · native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-noncommuting-composites | [Frozen assay and full archive](experiments/1421-native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-noncommuting-composites/) | Untraversed noncommuting pairs require actual executable returns. | 1421 |
 | 1422 · native-split-use-scarcity-binding-relief-live-operator-passing-closed-return-orbit-inversion | [Frozen assay and full archive](experiments/1422-native-split-use-scarcity-binding-relief-live-operator-passing-closed-return-orbit-inversion/) | Real closed orbits invert an operation without return calibration. | 1422 |
 | 1423 · native-split-use-scarcity-binding-relief-live-operator-passing-coupled-orbit-ready-capture | [Frozen assay and full archive](experiments/1423-native-split-use-scarcity-binding-relief-live-operator-passing-coupled-orbit-ready-capture/) | Actual inverse capture need not preserve future material readiness. | 1423 |
+| 1424 · native-split-use-scarcity-binding-relief-live-operator-passing-functional-inversion-through-real-wear | [Frozen assay and full archive](experiments/1424-native-split-use-scarcity-binding-relief-live-operator-passing-functional-inversion-through-real-wear/) | Irreversible wear is compatible with reversible service only at preserved scope. | 1424 |
 
 ## Consolidation rule
 
