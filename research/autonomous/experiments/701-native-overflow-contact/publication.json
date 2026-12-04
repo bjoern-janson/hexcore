@@ -1,0 +1,11 @@
+{
+  "ident": 701,
+  "slug": "native-overflow-contact",
+  "verdict": "Actual post-stroke bidirectional overflow contact exactly replaces shared capacity at two pockets; stale or one-way contact does not.",
+  "bundle_sha256": "effed7a137f2221302552d21e5802d12063b30d7c18c2a22898db33129b2108a",
+  "bytes": 9665,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
