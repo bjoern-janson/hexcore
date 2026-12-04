@@ -811,6 +811,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 805 · native-split-use-scarcity-binding-relief-functional-capture | [Frozen assay and full archive](experiments/805-native-split-use-scarcity-binding-relief-functional-capture/) | A functional flow can dispense with allocation for eventual capacity. | 805 |
 | 806 · native-split-use-scarcity-binding-relief-functional-deadline | [Frozen assay and full archive](experiments/806-native-split-use-scarcity-binding-relief-functional-deadline/) | True deadlines defeat untimed functional capture. | 806 |
 | 807 · native-split-use-scarcity-binding-relief-hold-lookahead | [Frozen assay and full archive](experiments/807-native-split-use-scarcity-binding-relief-hold-lookahead/) | A real berth can buy time for a genuine cue. | 807 |
+| 808 · native-split-use-scarcity-binding-relief-scope-conversion | [Frozen assay and full archive](experiments/808-native-split-use-scarcity-binding-relief-scope-conversion/) | A real role conversion trades a berth for work. | 808 |
 
 ## Consolidation rule
 

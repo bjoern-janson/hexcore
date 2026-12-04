@@ -1,0 +1,11 @@
+{
+  "ident": 808,
+  "slug": "native-split-use-scarcity-binding-relief-scope-conversion",
+  "verdict": "A real role conversion trades a berth for work.",
+  "bundle_sha256": "5ef81d8859174d86732c4b124645749d32dd8bc91b73da1441e03ff91010763c",
+  "bytes": 6337,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
