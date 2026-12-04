@@ -1,0 +1,3 @@
+# 597. How much true recourse can repair crossing entitlement?
+
+596 showed opposite required first actions when choices are physically irreversible. Here assignments may be changed only by authentic transfer into a currently unoccupied stock berth. Test whether one authentic vacancy, fixed local recourse depth, or one genuinely added shortcut can retain full local service. Compare the known exact shortest assignment-state path against actual vacancy transfer along a chain. Separate a feasible final assignment from safe intermediate construction when old outputs cannot drop and transfer acts are unavailable or take time. No physical quantum may be assigned twice.

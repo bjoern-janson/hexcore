@@ -1,0 +1,11 @@
+{
+  "ident": 597,
+  "slug": "vacancy-recourse-depth",
+  "verdict": "One actual vacancy repairs a chain only with sufficient real moves and uninterrupted handoff when live service is mandatory.",
+  "bundle_sha256": "d6ce61bf327c26c834195e96ce8790818b52550227b53813a4a42bae0c7db1fc",
+  "bytes": 9219,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
