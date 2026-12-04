@@ -1,0 +1,11 @@
+{
+  "ident": 757,
+  "slug": "native-split-use-consumptive-hyperedge",
+  "verdict": "Worst deterministic fraction scales as the reciprocal of actual task width.",
+  "bundle_sha256": "36be7fe8a83ef6b3ad7c431e355d10f7d492b761a0859a8bfbe66fc2fe4609c7",
+  "bytes": 7637,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
