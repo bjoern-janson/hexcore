@@ -1,0 +1,11 @@
+{
+  "ident": 1490,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-memory-sequence-integration",
+  "verdict": "Actual safe normalization saves retained bits across an online sequence without adding physically feasible schedules.",
+  "bundle_sha256": "cd49a066c89f34b809d6c4f1c11c48dc3dfc6083ec33b6334f60fb34572ef4b2",
+  "bytes": 47297,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
