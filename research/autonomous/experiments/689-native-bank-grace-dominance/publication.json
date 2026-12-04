@@ -1,0 +1,11 @@
+{
+  "ident": 689,
+  "slug": "native-bank-grace-dominance",
+  "verdict": "Admission grace matches hindsight under exact causal target-known synthesis; four proposed simpler priorities fail.",
+  "bundle_sha256": "8020987426e7ac9a625eb64affeab84738de28115901c6775fb0a7ac36477288",
+  "bytes": 9576,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
