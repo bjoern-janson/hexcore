@@ -1,0 +1,11 @@
+{
+  "ident": 1034,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-private-turn-breaks-phase-livelock",
+  "verdict": "Private fresh action timing breaks deterministic phase livelock only probabilistically and only before leakage or bypass.",
+  "bundle_sha256": "e7ec198faf7bc36b1d97ac8e352cf24005592b715ab611b4919a22ecaa96dfaa",
+  "bytes": 16748,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
