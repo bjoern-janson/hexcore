@@ -1,0 +1,11 @@
+{
+  "ident": 1081,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-payload-as-temporary-affordance",
+  "verdict": "A real payload can supply a temporary connection, but one actual extra tick matches its measured gains.",
+  "bundle_sha256": "f366394bf89d436e6dc3074363046b86fd69967eb348d8cff84b15833c85a0c0",
+  "bytes": 20451,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
