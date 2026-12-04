@@ -1,0 +1,11 @@
+{
+  "ident": 1025,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-contingent-motion-collar",
+  "verdict": "Fixed placement with a real priced read matches actively selected collars; modest blind preparation does better.",
+  "bundle_sha256": "f33f8b128d8255e3dda8a002ddf065a33f7c35bbecfb19142e3a2c1f4f971f3c",
+  "bytes": 89408,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
