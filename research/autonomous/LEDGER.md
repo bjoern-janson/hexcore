@@ -1520,6 +1520,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1514 · native-split-use-scarcity-binding-relief-live-operator-passing-conditional-contact-affine-defeat | [Frozen assay and full archive](experiments/1514-native-split-use-scarcity-binding-relief-live-operator-passing-conditional-contact-affine-defeat/) | Authentic state-gated contacts can defeat the best affine retention. | 1514 |
 | 1515 · native-split-use-scarcity-binding-relief-live-operator-passing-productive-mux-without-ghost-source | [Frozen assay and full archive](experiments/1515-native-split-use-scarcity-binding-relief-live-operator-passing-productive-mux-without-ghost-source/) | Earlier useful switch output can preserve later options without a new record. | 1515 |
 | 1516 · native-split-use-scarcity-binding-relief-live-operator-passing-reversible-probe-after-refusal | [Frozen assay and full archive](experiments/1516-native-split-use-scarcity-binding-relief-live-operator-passing-reversible-probe-after-refusal/) | Opposite contacts price unknown calibration and reveal genuine missing stock. | 1516 |
+| 1517 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-absence-versus-real-availability | [Frozen assay and full archive](experiments/1517-native-split-use-scarcity-binding-relief-live-operator-passing-earned-absence-versus-real-availability/) | Reversible closure can retain a diagnostic difference and later constructive access. | 1517 |
 
 ## Consolidation rule
 
