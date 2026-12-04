@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Bounded result: let a genuine failed return choose the next direction](research/autonomous/consolidations/104.md). No orientation read or parked lock is needed under a real no-passing scope and bounded physical reversals.
+
 - [Bounded result: there is no universal small-subset repair test](research/autonomous/consolidations/103.md). A physical delivery star gives a constructive unbounded family; genuine contacts and motion limits change the cost without predicting demand.
 
 - [Bounded result: every small set can admit a repair plan while the whole set cannot](research/autonomous/consolidations/102.md). Exact five-world policy conflict, and a test of physical preparation against real late motion.

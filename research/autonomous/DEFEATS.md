@@ -211,3 +211,5 @@ Verified entries will be appended with their backfilled evidence.
 - **Pairwise affordable plans imply global affordable plans; physically merged stock needs no memory:** exact five-world minimal failures overcome every proper subset; new genuine motion restores a role for history and defeats the still-medium guarantee. [102](consolidations/102.md).
 
 - **More local coding substitutes for access, or active collar selection for useful physical separation:** exhaustive endpoint laws hit the same finite cap; fixed placement with the same observation matches active selection. Permanent and wrapping scopes defeat honest new service. [103](consolidations/103.md).
+
+- **No passing implies timely liveness, or private stochastic timing restores any geometry:** fast interleaving defeats separate offer and advance. Cyclic matching motion is a real separation invariant against either coin result; unnecessary parameters are not a substitute for an actual boundary. [104](consolidations/104.md).

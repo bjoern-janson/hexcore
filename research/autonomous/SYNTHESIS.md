@@ -266,3 +266,5 @@ The bounded [native cascade integration](experiments/510-endogenous-cascade-inte
 - [102: Paid contingent policies, physical merging and genuine history](consolidations/102.md) establishes nonpairwise obstruction in a real small mutable medium, and distinguishes destroying uncertainty in the medium from retaining distinctions in a code. The two can compose under constrained change, at visible selection, motion and storage costs.
 
 - [103: Actual motion restriction and unbounded policy conflicts](consolidations/103.md) transfers the feasibility distinction from the mutable stock chain to real parcel custody and proves an unbounded star family. Local encoding, phase order, authentic observation, and actual environmental rearrangement are separate resources.
+
+- [104: Boundaries, private timing and real failed return](consolidations/104.md) separates order from liveness and probability from deadlines. A real physical return can replace prediction and a stationary lock on a bounded direction-moving ring; actual topology and the environmental motion law remain essential.

@@ -293,3 +293,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Latest consolidation: restricting motion versus storing evidence
 
 [103](consolidations/103.md) verifies unbounded affordable-policy obstruction across physical geometries. [Integration 090](integration/real-return-motion-aperture/) tests true scope renewal and keeps the failed immediate activation and wrapping cases. [Frozen study 1031](frontier/1031-protocol.md) tests actual moving instead of dispersed closures.
+
+## Latest consolidation: order, private timing and true directional retry
+
+[104](consolidations/104.md) separates an actual physical boundary from clock livelock and distinguishes almost-sure progress from a deadline. [Integration 091](integration/return-counterflow-without-hold/) retains the physical passing and unrestricted-motion defeats. [Frozen study 1041](frontier/1041-protocol.md) tests whether a named hub is genuinely needed.

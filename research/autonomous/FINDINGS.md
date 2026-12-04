@@ -223,3 +223,5 @@ For each finding record what was removed, what was already supplied, and where t
 - **Actual policy conflict can require five worlds**, not a failed pair (1016–1018). Real prework can physically remove the relevant distinctions in quiet stock (1019), and can still combine with authentic history under movement without removing its general need (1020). [102](consolidations/102.md).
 
 - **Policy obstruction has unbounded arity as physical scale and deadline grow** (1027–1028). Physical negative contact, actual motion exclusion and true return give bounded alternatives to prediction, but space, timing and recurrence remain real costs (1029–1030). [103](consolidations/103.md).
+
+- **Real excluded volume can replace persistent failure latches; a true failed return can replace a separate retry controller** (1031–1040). The survivors require genuine physical contact, an actual no-bypass scope, and finite role reversals for the bounded return law. [104](consolidations/104.md).

@@ -227,3 +227,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 102](consolidations/102.md) exhibits a five-world minimal failure of real affordable contingent adaptation and tests whether paid physical prework and genuine retained evidence can coexist during subsequent motion.
 
 [Consolidation 103](consolidations/103.md) proves a family of arbitrarily large physical policy conflicts and finds exact defeats of richer local encoders and actively gated motion. Genuine return can renew a scoped option if the activation order is real.
+
+[Consolidation 104](consolidations/104.md) tests actual excluded volume and private event timing against true bypasses, then shows when the last failed physical return can eliminate a parked parcel, timer, and role-orientation read.
