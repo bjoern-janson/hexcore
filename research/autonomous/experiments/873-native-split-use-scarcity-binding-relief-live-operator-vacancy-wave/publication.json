@@ -1,0 +1,11 @@
+{
+  "ident": 873,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-vacancy-wave",
+  "verdict": "A real local wave finds a clean refill without computing a global assignment.",
+  "bundle_sha256": "5bf0b136f613a3829678b8ce43783db60d000a79abbbf558b4ec0e6c9c7d2c1d",
+  "bytes": 22824,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
