@@ -1,0 +1,11 @@
+{
+  "ident": 1188,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-load-bearing-pull-as-affordance",
+  "verdict": "A failed real pull exposes usable alternatives only when failure is cheap.",
+  "bundle_sha256": "273bc14fbce2eedbb9b6f3c5f17a79503fb09401802f93be95a6cac27e2a7d1c",
+  "bytes": 10059,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
