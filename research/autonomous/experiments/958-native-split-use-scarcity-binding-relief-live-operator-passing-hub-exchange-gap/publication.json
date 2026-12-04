@@ -1,0 +1,11 @@
+{
+  "ident": 958,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-hub-exchange-gap",
+  "verdict": "A real exposing gap increases required locks; a longer truly sealed act does not.",
+  "bundle_sha256": "32e9a28a8112bb34bb241f5f7ed99c07e98d192610332810aac9b37914236800",
+  "bytes": 13223,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

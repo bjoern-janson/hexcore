@@ -961,6 +961,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 955 · native-split-use-scarcity-binding-relief-live-operator-passing-occupied-pin-crossing | [Frozen assay and full archive](experiments/955-native-split-use-scarcity-binding-relief-live-operator-passing-occupied-pin-crossing/) | A real occluded crossing removes a reinstall only when no genuine intermediate gap opens. | 955 |
 | 956 · native-split-use-scarcity-binding-relief-live-operator-passing-paid-recontamination-bound | [Frozen assay and full archive](experiments/956-native-split-use-scarcity-binding-relief-live-operator-passing-paid-recontamination-bound/) | Temporary loss of real clearance enables or accelerates paid capture under the bounded internal model. | 956 |
 | 957 · native-split-use-scarcity-binding-relief-live-operator-passing-hub-active-width | [Frozen assay and full archive](experiments/957-native-split-use-scarcity-binding-relief-live-operator-passing-hub-active-width/) | The same parked locks can be physically reassigned at an occupied hub, halving the conjectured width. | 957 |
+| 958 · native-split-use-scarcity-binding-relief-live-operator-passing-hub-exchange-gap | [Frozen assay and full archive](experiments/958-native-split-use-scarcity-binding-relief-live-operator-passing-hub-exchange-gap/) | A real exposing gap increases required locks; a longer truly sealed act does not. | 958 |
 
 ## Consolidation rule
 
