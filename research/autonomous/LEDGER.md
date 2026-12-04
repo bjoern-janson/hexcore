@@ -1509,6 +1509,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1503 · native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-closed-empty-nonlinearity | [Frozen assay and full archive](experiments/1503-native-split-use-scarcity-binding-relief-live-operator-passing-constitutive-closed-empty-nonlinearity/) | Authentic closed empty can replace a sent zero but needs paid contact and later scope. | 1503 |
 | 1504 · native-split-use-scarcity-binding-relief-live-operator-passing-formed-nonlinear-cascade | [Frozen assay and full archive](experiments/1504-native-split-use-scarcity-binding-relief-live-operator-passing-formed-nonlinear-cascade/) | Two genuinely formed nonlinear gates compose through an authentic carried intermediate. | 1504 |
 | 1505 · native-split-use-scarcity-binding-relief-live-operator-passing-actual-cascade-return-pacing | [Frozen assay and full archive](experiments/1505-native-split-use-scarcity-binding-relief-live-operator-passing-actual-cascade-return-pacing/) | Actual driver returns match an ordinary elastic acknowledgement. | 1505 |
+| 1506 · native-split-use-scarcity-binding-relief-live-operator-passing-unary-cross-coupling-closure | [Frozen assay and full archive](experiments/1506-native-split-use-scarcity-binding-relief-live-operator-passing-unary-cross-coupling-closure/) | Earned unary rails cannot certify the mixed law. | 1506 |
 
 ## Consolidation rule
 
