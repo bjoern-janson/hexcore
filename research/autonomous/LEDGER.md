@@ -1481,6 +1481,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1475 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation | [Frozen assay and full archive](experiments/1475-native-split-use-scarcity-binding-relief-live-operator-passing-earned-complement-orientation/) | Real same-source clips can form complementary geometry without creating independent provenance. | 1475 |
 | 1476 · native-split-use-scarcity-binding-relief-live-operator-passing-live-dependence-not-provenance | [Frozen assay and full archive](experiments/1476-native-split-use-scarcity-binding-relief-live-operator-passing-live-dependence-not-provenance/) | Detached structure can forget origin while same history hides different live fault dependence. | 1476 |
 | 1477 · native-split-use-scarcity-binding-relief-live-operator-passing-guarded-fault-certificate | [Frozen assay and full archive](experiments/1477-native-split-use-scarcity-binding-relief-live-operator-passing-guarded-fault-certificate/) | Temporary physical guards can produce false clean fault tests and invalidate subtraction. | 1477 |
+| 1478 · native-split-use-scarcity-binding-relief-live-operator-passing-earned-safe-probe-window | [Frozen assay and full archive](experiments/1478-native-split-use-scarcity-binding-relief-live-operator-passing-earned-safe-probe-window/) | Authentic completion earns some safe test windows while common work replaces diagnosis. | 1478 |
 
 ## Consolidation rule
 
