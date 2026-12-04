@@ -1214,6 +1214,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1208 · native-split-use-scarcity-binding-relief-live-operator-passing-role-neutral-slack-versus-directional-prework | [Frozen assay and full archive](experiments/1208-native-split-use-scarcity-binding-relief-live-operator-passing-role-neutral-slack-versus-directional-prework/) | A shared physical prefix prepares for an unknown role, not an arbitrary route. | 1208 |
 | 1209 · native-split-use-scarcity-binding-relief-live-operator-passing-emergent-attachment-to-actual-prework | [Frozen assay and full archive](experiments/1209-native-split-use-scarcity-binding-relief-live-operator-passing-emergent-attachment-to-actual-prework/) | A novel route can find real prework, but attraction can create a bottleneck. | 1209 |
 | 1210 · native-split-use-scarcity-binding-relief-live-operator-passing-stage-graft-with-live-attachment | [Frozen assay and full archive](experiments/1210-native-split-use-scarcity-binding-relief-live-operator-passing-stage-graft-with-live-attachment/) | The medium can earn and use a later door; fixed staging still loses. | 1210 |
+| 1211 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-earned-branch-refusal | [Frozen assay and full archive](experiments/1211-native-split-use-scarcity-binding-relief-live-operator-passing-locally-earned-branch-refusal/) | A local refusal replaces little of the global door cue. | 1211 |
 
 ## Consolidation rule
 

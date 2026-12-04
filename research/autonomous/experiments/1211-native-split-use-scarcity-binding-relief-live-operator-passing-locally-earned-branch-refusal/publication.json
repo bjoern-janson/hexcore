@@ -1,0 +1,11 @@
+{
+  "ident": 1211,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-locally-earned-branch-refusal",
+  "verdict": "A local refusal replaces little of the global door cue.",
+  "bundle_sha256": "fd495a5aa94d5ddeda1952f16036d6b117fdb263cc44803191b39a0dd95e7b07",
+  "bytes": 7583,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
