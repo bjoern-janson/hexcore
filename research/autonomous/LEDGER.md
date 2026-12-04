@@ -948,6 +948,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 942 · native-split-use-scarcity-binding-relief-live-operator-passing-count-free-vacancy-return | [Frozen assay and full archive](experiments/942-native-split-use-scarcity-binding-relief-live-operator-passing-count-free-vacancy-return/) | Actual scoped vacancy return replaces a lap counter without replacing travel or contact. | 942 |
 | 943 · native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-face-excursion | [Frozen assay and full archive](experiments/943-native-split-use-scarcity-binding-relief-live-operator-passing-vacancy-face-excursion/) | A true branch return can preserve the entire board yet consume the useful winding window. | 943 |
 | 944 · native-split-use-scarcity-binding-relief-live-operator-passing-face-switch-role-contact | [Frozen assay and full archive](experiments/944-native-split-use-scarcity-binding-relief-live-operator-passing-face-switch-role-contact/) | Already-paid mismatch yields a narrow face switch gain but shifts held-out cases without expanding readiness. | 944 |
+| 945 · native-split-use-scarcity-binding-relief-live-operator-passing-sterile-return-alias | [Frozen assay and full archive](experiments/945-native-split-use-scarcity-binding-relief-live-operator-passing-sterile-return-alias/) | Identical complete aperture returns can hide useful remote material changes. | 945 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 945,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-sterile-return-alias",
+  "verdict": "Identical complete aperture returns can hide useful remote material changes.",
+  "bundle_sha256": "8417f0339165e22c86e4a9b8440d893ae29ec87eaa084b5ded2f5447c37e252a",
+  "bytes": 12225,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
