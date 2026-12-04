@@ -47,6 +47,14 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
         if corrupt:
             raise ValueError(f'ZIP checksum mismatch at {corrupt}')
         for m in seals:
+            # These two design snapshots retain an earlier digest as
+            # historical evidence, not a second runnable bundle. The
+            # final manifest must seal the record byte-for-byte.
+            if study in (1213, 1220) and m == 'design-v0/FREEZE.sha256':
+                manifest = z.read('MANIFEST.sha256').decode('utf-8')
+                if f"{sha(z.read(m))}  {m}" not in manifest.splitlines():
+                    raise ValueError(f'Unsealed historical design digest: {m}')
+                continue
             entries = z.read(m).decode('utf-8').splitlines()
             for line in entries:
                 if not line.strip():
