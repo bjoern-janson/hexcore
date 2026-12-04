@@ -1,0 +1,11 @@
+{
+  "ident": 1421,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-untraversed-noncommuting-composites",
+  "verdict": "Untraversed noncommuting pairs require actual executable returns.",
+  "bundle_sha256": "48eda8b02b8b73f1b1d3a0f85552f4eeade177b587dc4cf7e69fe9dfe66f1f7f",
+  "bytes": 85619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
