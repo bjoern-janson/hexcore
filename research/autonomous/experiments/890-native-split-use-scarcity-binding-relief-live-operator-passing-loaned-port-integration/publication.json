@@ -1,0 +1,11 @@
+{
+  "ident": 890,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-loaned-port-integration",
+  "verdict": "Real local return custody composes with vacancy passing and keyed observation, without freezing independent work.",
+  "bundle_sha256": "242b9bcaba030eb798b29543bd03f297d5766a31d97249b6247deaa0c23e1266",
+  "bytes": 55504,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
