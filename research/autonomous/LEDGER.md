@@ -1229,6 +1229,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1223 · native-split-use-scarcity-binding-relief-live-operator-passing-locally-triggered-load-bearing-collar | [Frozen assay and full archive](experiments/1223-native-split-use-scarcity-binding-relief-live-operator-passing-locally-triggered-load-bearing-collar/) | A truthful precursor does not justify auto-spending reinforcement. | 1223 |
 | 1224 · native-split-use-scarcity-binding-relief-live-operator-passing-load-coupled-temporary-support | [Frozen assay and full archive](experiments/1224-native-split-use-scarcity-binding-relief-live-operator-passing-load-coupled-temporary-support/) | The actual load can borrow local slack without earlier mounting. | 1224 |
 | 1225 · native-split-use-scarcity-binding-relief-live-operator-passing-minimum-circulating-support-path-cover | [Frozen assay and full archive](experiments/1225-native-split-use-scarcity-binding-relief-live-operator-passing-minimum-circulating-support-path-cover/) | Minimum circulating support is a physical path cover, not a simultaneous peak. | 1225 |
+| 1226 · native-split-use-scarcity-binding-relief-live-operator-passing-online-circulating-stock-versus-known-path-cover | [Frozen assay and full archive](experiments/1226-native-split-use-scarcity-binding-relief-live-operator-passing-online-circulating-stock-versus-known-path-cover/) | A fixed-schedule path cover can underestimate the actual online inventory. | 1226 |
 
 ## Consolidation rule
 

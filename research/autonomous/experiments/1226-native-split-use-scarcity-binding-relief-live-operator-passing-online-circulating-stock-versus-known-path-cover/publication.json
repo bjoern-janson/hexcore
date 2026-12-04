@@ -1,0 +1,11 @@
+{
+  "ident": 1226,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-online-circulating-stock-versus-known-path-cover",
+  "verdict": "A fixed-schedule path cover can underestimate the actual online inventory.",
+  "bundle_sha256": "0b8883e46f9b703c8d2a7c1e4e1add3837275b1898c77aabdb0b9e606aa563e7",
+  "bytes": 7075,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
