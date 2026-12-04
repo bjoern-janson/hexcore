@@ -1,0 +1,11 @@
+{
+  "ident": 615,
+  "slug": "minimum-need-to-probe-scope",
+  "verdict": "A real group diagnostic can restore a smaller code when its choice is mutually known, but sender-private one-bit diagnosis fails in some scopes.",
+  "bundle_sha256": "f21c87113a1ed87cd879c2a13074d871b02f92faacea0e09399f0493918afe04",
+  "bytes": 8056,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

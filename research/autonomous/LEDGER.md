@@ -618,6 +618,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 612 · actual-common-transform | [Frozen assay and full archive](experiments/612-actual-common-transform/) | Real shared transforms preserve old equality without rechecking; serial versions with equal endpoints can have strictly higher transient support requirements. | 612 |
 | 613 · native-phase-outlet | [Frozen assay and full archive](experiments/613-native-phase-outlet/) | Real outlet phases can convert a retained common input to distinct timely outputs without transient dual emission, subject to correct physical binding. | 613 |
 | 614 · actual-side-information-code | [Frozen assay and full archive](experiments/614-actual-side-information-code/) | Classical zero-error side-information cost can rise when physical loss scope is unknown, even if every individually known loss has a smaller code. | 614 |
+| 615 · minimum-need-to-probe-scope | [Frozen assay and full archive](experiments/615-minimum-need-to-probe-scope/) | Minimal physical diagnosis depends on where diagnostic evidence is usable; a private one-bit sender result need not restore the small common code. | 615 |
 
 ## Consolidation rule
 
