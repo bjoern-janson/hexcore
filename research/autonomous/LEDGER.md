@@ -1443,6 +1443,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1437 · native-split-use-scarcity-binding-relief-live-operator-passing-constructive-future-relevance | [Frozen assay and full archive](experiments/1437-native-split-use-scarcity-binding-relief-live-operator-passing-constructive-future-relevance/) | Potential relevance can be constructively unavailable even with enough conserved material. | 1437 |
 | 1438 · native-split-use-scarcity-binding-relief-live-operator-passing-contingent-future-relevance | [Frozen assay and full archive](experiments/1438-native-split-use-scarcity-binding-relief-live-operator-passing-contingent-future-relevance/) | A genuine productive prefix replaces a separate prospective query within physical scope. | 1438 |
 | 1439 · native-split-use-scarcity-binding-relief-live-operator-passing-live-wave-cue-ambiguity | [Frozen assay and full archive](experiments/1439-native-split-use-scarcity-binding-relief-live-operator-passing-live-wave-cue-ambiguity/) | A live mechanical echo does not authenticate downstream permission. | 1439 |
+| 1440 · native-split-use-scarcity-binding-relief-live-operator-passing-wave-guided-productive-prefix-integration | [Frozen assay and full archive](experiments/1440-native-split-use-scarcity-binding-relief-live-operator-passing-wave-guided-productive-prefix-integration/) | Real damped authority can fit within productive stock movement and activate a new physical chain. | 1440 |
 
 ## Consolidation rule
 
@@ -1629,3 +1630,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 142](consolidations/142.md) covers studies 1411–1420. [Integration 129](integration/clockless-evidence-action-integration/) integrates physical receipts, existing age state and an actual affordable selected act. Resume from the [1421 preflight](frontier/1421-protocol.md).
 
 [Consolidation 143](consolidations/143.md) covers studies 1421–1430. [Integration 130](integration/live-null-brace-redeployment-integration/) redeploys a physically certified idle brace under true independent loads. Resume from [1431](frontier/1431-protocol.md).
+
+[Consolidation 144](consolidations/144.md) covers studies 1431–1440. [Integration 131](integration/wave-guided-productive-prefix-integration/) fits genuine dynamic authority into useful movement and actuates an actual new support chain. Resume from [1441](frontier/1441-protocol.md).
