@@ -1,0 +1,11 @@
+{
+  "ident": 643,
+  "slug": "formed-ternary-contact-statistic",
+  "verdict": "The hard three-symbol correction needs three real input observations; counts, signed sums and first contact do not realize it.",
+  "bundle_sha256": "f1c84c5fd88c315f4d01b4cd502aa93fa3aa42edd4559dfd4ff5c0c2d620c675",
+  "bytes": 11245,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
