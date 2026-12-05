@@ -1,0 +1,11 @@
+{
+  "ident": 1807,
+  "slug": "native-live-circuit-local-witness",
+  "verdict": "One actual early pending pin can select safe serial routing in a scoped family, while later real transitions or deadlines can defeat even complete pending state.",
+  "bundle_sha256": "11260f8a38e99576a935dbaa2e1783eb7c64cd02b0a7da7584dfdf755a8731d0",
+  "bytes": 40479,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
