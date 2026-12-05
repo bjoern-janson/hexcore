@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Identical live circuits can have different ability to change](research/autonomous/consolidations/181.md). In finite matched hardware, target representability, affordable edits and holding old service through the edits are distinct. Genuine concurrency, live logic or honest source scope can trade for one another at different real costs.
+
 - [A useful first move can harm the other future](research/autonomous/consolidations/180.md). Doing work while observing pays only when the real alternative has enough slack to withdraw. A true time gain need not save work, and a future deposit does not pay an earlier bill.
 
 - [A real greatest safe step can eliminate advance scheduling](research/autonomous/consolidations/179.md). Independent current motion and genuine shared force constraints can support every future reachable prefix without forecasting. Real shared peak power or lost intermediate support can break this even when more stored work is available.

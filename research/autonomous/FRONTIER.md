@@ -547,3 +547,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1801, equally cheap Boolean circuits and actual retrofit reach
 
 [Consolidation 180](consolidations/180.md) verified that paying work while learning is not generally advantageous and that timing and residual energy must each be checked over all actual branches. The [frozen finite circuit assay](frontier/1801-protocol.md) tests whether actual graph layout supplies different affordable cold retrofits even when current function, allocated circuitry and measured price match.
+
+## Current: 1811, can genuine existing source duty supply a valid scoped hold?
+
+[Consolidation 181](consolidations/181.md) verified that exact legal action width may move between simultaneous writing, real guard logic and constrained external input. The [frozen next test](frontier/1811-protocol.md) asks whether a real hold produced while doing already necessary source service can finance such scope without a separately installed controller, and when real release timing defeats it.

@@ -1,0 +1,116 @@
+Authenticated autonomous-research commit: 59b5894b85aba920d9ad50120f9b624cdb1b2b2e
+Authenticated untouched main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+All 31 exact Git blob hashes checked before replay.
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1801-native-circuit-residual-rewrite: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+original1801.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1802-native-lut-addressing-residual: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+original1801.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1803-native-cofactor-rewrite-frontier: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+original1801.py: OK
+original1803.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1804-native-live-circuit-paired-edit: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+original1801.py: OK
+pinned1804.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1805-native-live-circuit-antiskew-guard: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+pinned1804.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1806-native-live-circuit-input-scope: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+pinned1804.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1807-native-live-circuit-local-witness: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+pinned1804.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1808-native-live-circuit-event-commit: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+optimized.py: OK
+original1801.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1809-native-circuit-embodied-provenance: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+original1801.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1810-native-live-configuration-residual-integration: archive + 2 internal seals and replay passed
+10 verified studies

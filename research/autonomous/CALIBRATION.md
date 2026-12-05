@@ -55,3 +55,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 179 paired comparison](calibration/paired-179/RESULT.md): retrospective safe prefixes reveal genuine join dominance, including prefixes not selected to finish. A scoped prospective power-window holdout has 57 causal gaps; early information closes all, a real peak recovers 48, and more cumulative stock none. No permanent effort allocation change.
 
 [Consolidation 180 pair](calibration/paired-180/RESULT.md): prior actual contact traces distinguish fast branch time from worst movement work; prospective equal-net work histories distinguish expected balance from actual prefix funds under real posting times. No ongoing allocation change.
+
+[Consolidation 181 pair](calibration/paired-181/RESULT.md): retrospective actual error masks admit honest single-pin scope in named half-spaces. Genuine wider NOR permutation families require actual cycle-width writes under directed retargets or real source constraints/physical swaps with priced distinct capacity. No permanent research allocation change.
