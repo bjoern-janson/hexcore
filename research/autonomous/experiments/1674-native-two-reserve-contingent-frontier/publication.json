@@ -1,0 +1,11 @@
+{
+  "ident": 1674,
+  "slug": "native-two-reserve-contingent-frontier",
+  "verdict": "There are 3,893 genuine two-request starts for which every linear price misses a hard carried-reserve violation.",
+  "bundle_sha256": "af134fdcff54c0ebeda7955152559c564471371090da55c9162d08eaa001dc13",
+  "bytes": 14110,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
