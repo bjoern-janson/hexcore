@@ -1,0 +1,7 @@
+# One mobile old-output support cannot stand in for two genuinely concurrent supports
+
+At the tight eight-tick next limit, two simultaneous true output widenings cover 403 menus. One movable widening, correctly first placed after seeing the old board but not the next role, covers **382**. Even teleporting that one aperture between terminals while both old bodies actually rest at their assigned seats still gives 382. Thus the remaining **21** cases do not fail because the connector takes time: they need both independent live old supports before either can be removed or reallocated under this interface. The analogous joint gaps are 12 and 2 at later limits 12 and 16.
+
+Real mobility still helps a fixed wrong initial placement: moveable starting at A improves the tight count from 361 to 368 and starting at B from 334 to 340. This is cheaper than two concurrent supports but cannot replace their full service. The real aperture must travel along the declared track without falsely keeping an old output live off its holder. Decisions are made from true old board support, not foreknowledge of which later branch matters.
+
+This is a distinct negative from [the one spare berth](../1722-native-one-seat-two-addresses/README.md), where both addresses were never needed simultaneously for one particular repair. Here the physically maintained two old obligations can be concurrent. Independent weighting replays actual travel and no-shared-support cases. `bash replay.sh` preserves both controls.

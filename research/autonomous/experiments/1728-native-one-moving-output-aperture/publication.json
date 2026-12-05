@@ -1,0 +1,11 @@
+{
+  "ident": 1728,
+  "slug": "native-one-moving-output-aperture",
+  "verdict": "A truly mobile single output support cannot cover 21 tight joint cases, even with zero transfer delay, despite helping a given wrong initial alignment.",
+  "bundle_sha256": "91a43ef0a240d8a724080c642f318b59fbceb26cf08ac8cc967218606116d293",
+  "bytes": 40675,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
