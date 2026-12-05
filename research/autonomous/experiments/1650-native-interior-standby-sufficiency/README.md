@@ -1,0 +1,7 @@
+# The current physical medium can certify standby without a contact register
+
+For the two frozen empty 4×4 geometries, the direct observation “all three crates are still interior” certifies that **every one of the three named roles can be served after the cue** at the 50-work bound. Across the 104 possible all-interior starting placements and avatar poses, exact worst-role work spans **15–23**. The all-interior indicator is not sufficient for a tighter deadline: 22 already fails some tested states. The independent forward oracle agrees with every reverse-distance value and preserves each positive route.
+
+On both archived pairs, all three choices are available at step zero. **The very first paid action**, not the later corner deposit, sends a crate to the boundary and removes full standby permanently under ordinary pushes. The current uncolored occupancy reveals the loss; neither early-contact storage nor a stored one-bit alarm adds information to this specific all-roles dichotomy. A true old closure still requires losing some role because it needs a crate at the corner. No identity choice, prediction of the requested role, or controller has been demonstrated. This is a finite exact sufficiency result for the stated layouts, one of three future roles at a time, and explicit budget; do not extend to different topology, a privileged role subset, concurrent demand, or arbitrary later elapsed work.
+
+Run `bash replay.sh` for the reverse menus plus separately verified forward witness paths.

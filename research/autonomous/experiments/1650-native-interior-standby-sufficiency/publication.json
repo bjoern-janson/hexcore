@@ -1,0 +1,11 @@
+{
+  "ident": 1650,
+  "slug": "native-interior-standby-sufficiency",
+  "verdict": "All-interior occupancy alone certifies all-role standby at 50 in 104 exact states; no contact memory adds information to this fixture.",
+  "bundle_sha256": "3a73594c5424b1bbbf7825a4fe58593e02ffc554f229d305497a7d89b3037e6a",
+  "bytes": 11001,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
