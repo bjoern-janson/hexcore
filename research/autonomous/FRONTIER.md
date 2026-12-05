@@ -615,3 +615,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1971, can genuine work measurement replace selected history?
 
 [Consolidation 197](consolidations/197.md) separates exact success, scoped truth and physically affordable continuation. The [next frozen protocol](frontier/1971-protocol.md) tests a live work reservoir as evidence, versus separately paid instrumentation, actual background flux and true inverse and backup operations.
+
+## Current: 1981, can old useful work form actual shared future access?
+
+[Consolidation 198](consolidations/198.md) distinguishes scoped truth from strong, affordable subsequent action. The [next frozen fixture](frontier/1981-protocol.md) changes substrate to literal old material placement and physical walking, with a changed released demand and equal conventional floor controls.

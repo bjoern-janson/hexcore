@@ -522,3 +522,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Visible success and identical paid work do not imply next-action legality. Contact closure leaves midpoint and can erase old order; copying the final state cannot restore old order. A physical side clip ties conventional location-matched access and costs a real clearance stroke.
 - Not writing a historical register can work by keeping displacement, but the result does not survive a real crossing, tight uninterrupted support, or restoration past rated reach.
 - Two selected comparator receipts certify one source-scope query, not universal undo. The claim that all three receipts are necessary for undo is defeated if an independently accessible present counter and one receipt provide equivalent information.
+
+## 1971–1980 · Conditional physical evidence and paid use
+- Nominal offered work is not real uniquely accepted work. Wrong acknowledgments, real repeated actuation, denied events, uncompensated asynchronous motion and actual closed seams defeat the guessed invariant.
+- Independent clipping can delete a true difference. Real paired refusal preserves it but consumes actual background service and/or later power; a truly cyclic path can instead preserve it in a different medium whose return remains charged.
+- A demanded pulse can be undone between slot boundaries, but neither an exact net displacement nor a continuously held phase can be silently substituted for that pulse. Gear-coded authority survives only the specified motion family.
+- Free stock alone ignores live pending pieces; serially read stock and phase can alias even when each exact reading is correct. Two independent live witnesses can conflict with identical full endpoint and stock.
+- Compensating a stock crossing by actual marker motion excludes simultaneous marker hold. A boundary parity token can retain identity yet lose real timing and affordability discrimination. Individual future destinations or static costs do not guarantee a joint contingent plan.

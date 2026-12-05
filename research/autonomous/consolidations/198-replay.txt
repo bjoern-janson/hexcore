@@ -1,0 +1,138 @@
+Authenticated 41 source blobs at e79fadeb974b9c8a6dc5b8c8d987b7a11cdad2f3 against exact Git object hashes.
+Verified main unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+IMPLEMENTATION.md: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1971-native-meter-as-retained-history: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1972-native-differential-reservoir-route-memory: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1973-native-conservative-common-flux-limiter: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1974-native-wrapping-differential-state: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1975-native-towed-phase-with-true-duty: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+HORIZONS.md: OK
+HORIZONS-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+horizons.py: OK
+raw.json: OK
+horizons.json: OK
+verification.json: OK
+replay.sh: OK
+1976-native-geared-relative-invariant: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+IMPLEMENTATION.md: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1977-native-act-completion-as-observed-horizon: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+AMENDMENT.md: OK
+README.md: OK
+run.py: OK
+certify.py: OK
+check.py: OK
+raw.json: OK
+certificates.json: OK
+verification.json: OK
+replay.sh: OK
+1978-native-act-material-balance-instead-of-ledger: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1979-native-gears-and-stock-compose: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1980-native-material-transfer-actuates-witness: archive + 4 internal seals and replay passed
+10 verified studies
