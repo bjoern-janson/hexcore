@@ -1,0 +1,11 @@
+{
+  "ident": 1862,
+  "slug": "native-functional-grain-redeployment",
+  "verdict": "The same real old stock can be repurposed, but local reachability does not certify simultaneous old service and ordinary screening matches.",
+  "bundle_sha256": "08684f0c19c98706f1a9bbd40e6159357d71de104ae6c599421b54859d0c234b",
+  "bytes": 102806,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
