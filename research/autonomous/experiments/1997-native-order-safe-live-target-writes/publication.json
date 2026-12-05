@@ -1,0 +1,11 @@
+{
+  "ident": 1997,
+  "slug": "native-order-safe-live-target-writes",
+  "verdict": "bounded guard elimination under truthful ordering and scope",
+  "bundle_sha256": "82cea20d0d0927da03964066987fff0ccc36a38292123198333c8c7db0ef28a7",
+  "bytes": 518074,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

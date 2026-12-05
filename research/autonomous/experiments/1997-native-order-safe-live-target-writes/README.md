@@ -1,0 +1,12 @@
+# 1997 · Write order can remove a guard for some live questions, not all of them
+
+A live reader should see the truth about the **current body**, not simply a reserved word or the old phase. With exact fixed total and cyclic carry encoding, every true distinct n-item set sits at a word of Hamming weight n; all other canonical committed words have smaller weight. When both old and new states are genuinely non-distinct, doing actual clears before sets stays below that layer. It keeps all declared set-equality answers false throughout without a separate pending guard. A fixed arbitrary order can temporarily display the wrong target.
+
+In the n=4, six-position fixture with genuine body/write synchronization and no missing bit, among 2,016 weighted endpoint histories:
+- For one fixed current target, low-order staged writes serve 1,980; clear-first serves 2,016.
+- For the coarser all-distinct question, clear-first single-bit service covers 1,896; actual linked adjacent two-bit updates permit all 2,016.
+- For any exact subset label supplied at read time, optimal single-bit still covers 1,896 and truly adjacent linked pairs 1,936. A separately rated all-pairs linked actuator serves all 2,016. Coarse distinctness allows actual temporary movement along other valid target words; an exact unchanged old/new identity does not.
+
+**The obstruction is an actual semantic boundary.** If the old and new lists are different valid subsets connected by one real replacement, their fixed-weight words differ in exactly two bits. A continuous exact read of arbitrary target equality must literally display the old word up through old body authority and the new word afterward. A single physical bit cannot carry the whole transition then; a truly synchronized paired write, a separate actual shadow display, or a real withheld read is needed. A truthful label used by only one current query can be much easier. A permanently inaccessible required bit can prevent rearm despite any amount of safely hidden intermediate state.
+
+A fixed clear-before-set rule and ordinary scheduler do not need a relevance forecast to protect the broad negative scope. Group authority, extra copied bits, and real lost live availability remain separate measured resources. Independent reverse scheduling and physical controls reproduce 219,024 weighted endpoint histories, 2,376,576 exact priced checks, and 1,808 paired-commit impossibilities in the finite family. Replay `./replay.sh` (Python 3 standard library).
