@@ -1955,3 +1955,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1698 · Exact passive lower bound from old boundary flow | [Frozen assay and full archive](experiments/1698-native-static-boundary-flow-residue/) | One live operating point certifies all 4,972 single and 12,928 joint weighted-grid positives; separately safe lifts need not compose. | 1698 |
 | 1699 · Local standby on common and distinct feeds | [Frozen assay and full archive](experiments/1699-native-shared-supply-standby/) | Raw pair protection remains safe under shared passive droop, but even calibration cannot rescue it when a transfer changes two feeds. | 1699 |
 | 1700 · No-trial split transfer with verified standby scope | [Frozen assay and full archive](experiments/1700-native-split-safe-standby-integration/) | Physical removal and post-deposit gates compose at same feed; the tighter 95% guard approves no joint moves, and cross-feed composition is unsafe. | 1700 |
+
+[Consolidation 170](consolidations/170.md) covers studies 1691–1700 and the [paired calibrated lower-bound comparison](calibration/paired-170/RESULT.md). Resume from [1701](frontier/1701-protocol.md).

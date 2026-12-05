@@ -393,3 +393,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **A prepared option can be paid physical placement rather than a forecast.** A marked alternate interlock and real closed walking compose without a new push, but do not save total work; they move it into the earlier time and walking reserves. Permanent-body identity can be discarded only when its occupied footprint is kept. [Consolidation 168](consolidations/168.md).
 
 - **Current service can furnish its own evidence under a physical model.** Retaining a real connection, rather than its first path, can preserve more contingent options. Exact positive inflow can certify old reach without a path record, while useful remaining conductance and instrument resolution remain separate. [Consolidation 169](consolidations/169.md).
+
+- **Enough to act can be weaker than exact identification.** Existing live boundary flow can certify a residual service floor without probing; even an inexact independent-feed model can yield a tight safe lower bound after physical live calibration while bridge topology remains unknown. [Consolidation 170](consolidations/170.md).

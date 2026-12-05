@@ -503,3 +503,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1691, which site releases reduce to a single adjustable edge?
 
 [Consolidation 169](consolidations/169.md) finds a whole-site connectivity readout but only a single-edge quantitative model. The [frozen follow-on](frontier/1691-protocol.md) tests literal degree, rank and real nonweakening probe budgets.
+
+## Current: 1701, can sequence replace spare release capacity?
+
+[Consolidation 170](consolidations/170.md) composes static release and local standby gates within actual shared scope. The [frozen follow-on](frontier/1701-protocol.md) tests whether doing and depositing one real transfer before the next saves the old floor with unchanged total stock.
