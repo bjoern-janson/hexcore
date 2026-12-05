@@ -638,3 +638,6 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 
 ## Current: 2031, an exact frontier for passive ordinal cues
 The latest verified [Consolidation 203](consolidations/203.md) ends at Study 2030. Resume the [frozen 2031 protocol](frontier/2031-protocol.md), exact passive three-spring ordinal identification with independently paid pressure and physical reachable correction. Test non-midpoint laws and true loaded alternatives before another sweep; retain exact finite witness for defeat and a separate calibrated comparator. Next ten-study consolidation is 204 at Study 2040; do not count archival replay or documentation. External size-32 coefficient certificate remains unresolved.
+
+## Current: 2041, can ongoing physical service form a reusable material relation?
+Latest verified [Consolidation 204](consolidations/204.md) ends at 2040. Resume the [frozen 2041 protocol](frontier/2041-protocol.md): strict independent held-out work on a genuinely conserved mutable mesh, not a controller built around advance knowledge of the target. Reject if pressure law or conventional matched evidence entirely explains gain. Next consolidation at 2050 (code replay and documentation do not count). External global map question still open.

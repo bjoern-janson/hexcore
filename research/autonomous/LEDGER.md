@@ -2353,3 +2353,5 @@ Consolidation 203 verified 2021–2030 and separated whole service from retained
 | 2038 | [Flow versus ordinal sensing topology](experiments/2038-native-spring-flow-route-composition/) | Genuinely slotted guide can preserve actual service while removing one misleading coupling; physical jam/shut require independently verified redundancy. |
 | 2039 | [Actual traffic-dependent mechanical engagement](experiments/2039-native-spring-flow-conditional-contact/) | Real load automatically releases misleading idle coupling and restores joint availability, while old engagement and simultaneous work defeat. |
 | 2040 | [True causal transport handoff](experiments/2040-native-spring-flow-causal-handoff/) | Honest pilot can resolve the dependency only with timely receipt and actual duty authority. Real reserve, path and active cue are separate. |
+
+Consolidation 204 verified 2031–2040 and separated exact order, real observability, and causal ability to release; see [paired archived and new material replay](calibration/paired-204/RESULT.md). Resume from [2041](frontier/2041-protocol.md).
