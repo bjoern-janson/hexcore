@@ -1,0 +1,11 @@
+{
+  "ident": 1971,
+  "slug": "native-meter-as-retained-history",
+  "verdict": "bounded conventional gauge can replace a separate old-route register",
+  "bundle_sha256": "37c1076f4e9e346f2e90ec097e7d2eabd61c61f862bb16dddd9db1bd43014285",
+  "bytes": 43592,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
