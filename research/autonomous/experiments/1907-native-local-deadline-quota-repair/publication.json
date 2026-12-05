@@ -1,0 +1,11 @@
+{
+  "ident": 1907,
+  "slug": "native-local-deadline-quota-repair",
+  "verdict": "Actual mandatory local work explains old greedy failures; nested/disjoint quota repair is exact, but a fresh crossing defeats every locally best next stroke.",
+  "bundle_sha256": "ffe82fb4a08a62817f6acf3c0c1abb8608346d59636958ecaaa1156e3e3f7530",
+  "bytes": 82874,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
