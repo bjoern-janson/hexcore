@@ -1,0 +1,11 @@
+{
+  "ident": 1955,
+  "slug": "native-local-invalidity-selective-repair",
+  "verdict": "Bounded scoped invalidation preserves some unaffordable coarse options; actual marker and address authority remain.",
+  "bundle_sha256": "d99f996b9991693fbe6d64fb3325688a600a9b1adddb12bc25ef0ae79e833450",
+  "bytes": 688934,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
