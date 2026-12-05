@@ -2367,3 +2367,4 @@ Consolidation 204 verified 2031–2040 and separated exact order, real observabi
 | 2050 | [Earned gate hysteresis](experiments/2050-native-spring-flow-earned-hysteresis/) | Genuine repeated demanded crossings can form true spare clearance, but a useful reversal or relaxation can erase it without any false service report. |
 
 Consolidation 205 verified 2041–2050 and distinguished truthful passage, formed capacity and long-lived reserve; see [paired authentic traces and real new transport](calibration/paired-205/RESULT.md). Resume from [2051](frontier/2051-protocol.md).
+| 2051 | [Real reverse reinforcement](experiments/2051-native-spring-flow-rectified-wear/) | Actual mirror normal geometry can form clearance from necessary reverse work; slipping already preserves previously formed state, and real load and reach can defeat formation. |

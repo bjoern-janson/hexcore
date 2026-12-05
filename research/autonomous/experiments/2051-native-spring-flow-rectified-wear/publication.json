@@ -1,0 +1,11 @@
+{
+  "ident": 2051,
+  "slug": "native-spring-flow-rectified-wear",
+  "verdict": "True mirror geometry makes reverse required work reinforce rather than erase useful shape, but slip suffices to preserve existing formation and actual force variation defeats.",
+  "bundle_sha256": "4965b471f778360c72c8cbb974d3f54cbf4f8700f2aa28161beef73924561f67",
+  "bytes": 620620,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
