@@ -1,0 +1,11 @@
+{
+  "ident": 2023,
+  "slug": "native-working-dock-exclusion-learning",
+  "verdict": "real occupied dock sites supply scoped exclusion, not generalization beyond genuine closure",
+  "bundle_sha256": "407d1e5465bff06eb6a042a19bd342ae69be302f91c57d1bb563c20e2c99d78e",
+  "bytes": 22865,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
