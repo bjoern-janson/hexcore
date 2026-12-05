@@ -1,0 +1,11 @@
+{
+  "ident": 1694,
+  "slug": "native-fixed-route-margin",
+  "verdict": "Existing fixed paths provide the spectral margin without installed shunts in the held-out geometry; ignoring concurrent loads spoils the proof.",
+  "bundle_sha256": "3b517d6f3490f7234ca6cd62747aad7596b34c1a7ffdb9d09b9cb12a60bb1ebc",
+  "bytes": 13370,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
