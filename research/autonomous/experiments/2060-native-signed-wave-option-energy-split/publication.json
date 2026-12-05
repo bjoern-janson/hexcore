@@ -1,0 +1,11 @@
+{
+  "ident": 2060,
+  "slug": "native-signed-wave-option-energy-split",
+  "verdict": "Sharp per-state energy frontier for retaining either feasible future; independent old waveforms can each be feasible yet no common continuous real setup exists.",
+  "bundle_sha256": "6259019fca4c1a41fed34df70694fbfae0efd666e7cb12010fb3da3ab36bbce4",
+  "bytes": 17063,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
