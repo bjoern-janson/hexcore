@@ -491,3 +491,7 @@ The independently replayed [fresh-box draw](frontier/1641-fresh-screen/RESULT.md
 ## Current: 1661, can real walking access remove work that only disappeared under a tariff?
 
 The [166 consolidation](consolidations/166.md) isolated the price of getting the actor to compatible stances. [Next frozen experiment](frontier/1661-protocol.md) opens a single genuine walking cell without any new crate or pushing stance and charges every step normally.
+
+## Current: 1671, can an ordinary first finish preserve a real subsequent contingency?
+
+[Consolidation 167](consolidations/167.md) measured one-shot cue and timing value. The [next frozen assay](frontier/1671-protocol.md) tests whether an actual previous completion preserves two later affordable possibilities without being told which arrives first.

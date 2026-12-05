@@ -25,3 +25,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 165 paired comparison](calibration/paired-165/RESULT.md): retrospective work compressed a repeated parity update to one causal arrival record; prospective geometry defeated the no-record occupancy heuristic outside the empty room. No durable allocation shift is justified yet.
 
 [Consolidation 166 paired comparison](calibration/paired-166/RESULT.md) checks the compatibility of exact component-cost optima in the earlier traces and in two previously untested goal families. Neither arm justifies a durable budget reallocation.
+
+[Consolidation 167 paired comparison](calibration/paired-167/RESULT.md): a partially informed source schedule reaches the old receiver result retrospectively but falls short on new physical destinations. The relocation and actual runtime asymmetry are recorded; no permanent reallocation.

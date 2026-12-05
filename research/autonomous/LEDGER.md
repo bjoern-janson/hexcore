@@ -1919,3 +1919,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1668 · True direct signal/actor overlap | [Frozen assay and full archive](experiments/1668-native-signal-walk-overlap/) | Charged one-bit cue opportunities increase from 4 stationary to 22 through real overlap and 38 with a waiting receipt. | 1668 |
 | 1669 · Sender delay versus one-bit receipt | [Frozen assay and full archive](experiments/1669-native-sender-delay-versus-receipt/) | Common delay recovers 31 windows vs 38 for one receiver bit; role-specific sender timing matches only by relocating the dependency. | 1669 |
 | 1670 · Delay and receipt on the far-goal holdout | [Frozen assay and full archive](experiments/1670-native-signal-delay-holdout/) | Among 260 new opportunities, common delay reaches 37 versus 41 with one waiting bit, and role-specific timed launch matches only by relocating the dependency. | 1670 |
+
+[Consolidation 167](consolidations/167.md) covers studies 1661–1670 and the [paired row-delay comparison](calibration/paired-167/RESULT.md). Resume from [1671](frontier/1671-protocol.md).
