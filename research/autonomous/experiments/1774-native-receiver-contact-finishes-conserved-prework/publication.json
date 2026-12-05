@@ -1,0 +1,11 @@
+{
+  "ident": 1774,
+  "slug": "native-receiver-contact-finishes-conserved-prework",
+  "verdict": "A real new receiver can finish common retained work during actual docking; irreversible shape can lose subsequent mode and paid reset has its own cost.",
+  "bundle_sha256": "73bfab86cf91d687ef7dd107db9f55570caecdfca967d1721cb3905a4e98b52e",
+  "bytes": 21752,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
