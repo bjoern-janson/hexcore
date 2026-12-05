@@ -2175,3 +2175,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1880 · Honest causal output and situated residue coexist, but ordinary closure is stronger | [Frozen assay and full archive](experiments/1880-native-composed-causal-residue-operator/) | 48 wins over actual home return, no unique gain over separately priced ordinary closure and record. | 1880 |
 
 [Consolidation 188](consolidations/188.md) covers 1871–1880. [Matched timed-closure audit](calibration/paired-188/RESULT.md); resume at the [frozen 1881 protocol](frontier/1881-protocol.md).
+| 1881 · A genuine new outlet exposes previously irrelevant physical state | [Frozen assay and full archive](experiments/1881-native-hidden-pose-new-role-contact/) | 98 static families split; no passive wins beyond exact matched physical timing. | 1881 |

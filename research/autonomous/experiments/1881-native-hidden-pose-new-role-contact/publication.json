@@ -1,0 +1,11 @@
+{
+  "ident": 1881,
+  "slug": "native-hidden-pose-new-role-contact",
+  "verdict": "A new actual outlet makes previously output-and-time-equivalent states diverge; matched ordinary physical timing covers every passive success.",
+  "bundle_sha256": "46e546eb8c61f5cdc983dee71ca51bd2fa4873cf3ed0cf2338d51849aeea5a5f",
+  "bytes": 71839,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
