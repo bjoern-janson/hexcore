@@ -1,0 +1,11 @@
+{
+  "ident": 1624,
+  "slug": "native-boxoban-incumbent-vacancy",
+  "verdict": "Continuing old goals can require physically distributed vacancies; protecting all vacancies in one component forbids known cross-component repairs.",
+  "bundle_sha256": "68024c0337576023bbc22d2f54728e5a524c8e90b98cb1fa1b0c8bc3e128230d",
+  "bytes": 17157,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
