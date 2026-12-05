@@ -2127,3 +2127,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1840 · Optional local capture removes hub strokes, but forced capture can fail | [Frozen assay and full archive](experiments/1840-native-local-bypass-keyed-integration/) | 75,813 paired exact gains and 22,410 lowered crossing costs; fixed keyed local rules lose. | 1840 |
 
 [Consolidation 184](consolidations/184.md) covers 1831–1840. The [matched latent/forward pair](calibration/paired-184/RESULT.md) checks joint capacity and post-commitment cue scope. Resume at the [frozen 1841 protocol](frontier/1841-protocol.md).
+| 1841 · Physically matching local material is not a safe capture certificate | [Frozen assay and full archive](experiments/1841-native-eager-capture-certificate/) | 54 exact-controllable cases defeat eager matching; one adjacent occupancy bit certifies nine additional cases. | 1841 |

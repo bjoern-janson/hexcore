@@ -1,0 +1,11 @@
+{
+  "ident": 1841,
+  "slug": "native-eager-capture-certificate",
+  "verdict": "A genuinely matching local piece does not guarantee safe capture; timing and residual reachable shape must compose.",
+  "bundle_sha256": "b215ae6b5e35cc71b2692ed75a715ffc5372e8ae25e57e54ac3655bbb4d9d89d",
+  "bytes": 70989,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
