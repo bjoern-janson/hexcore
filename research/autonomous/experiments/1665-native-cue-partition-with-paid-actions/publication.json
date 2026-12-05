@@ -1,0 +1,11 @@
+{
+  "ident": 1665,
+  "slug": "native-cue-partition-with-paid-actions",
+  "verdict": "An ideal one-bit action partition matches full reveal; one charge removes 133 of 181 zero-price cue opportunities.",
+  "bundle_sha256": "b32c0ca4badefe03d4662b13d463653dc00c575ed9222d08723dec0999f34ae7",
+  "bytes": 41887,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
