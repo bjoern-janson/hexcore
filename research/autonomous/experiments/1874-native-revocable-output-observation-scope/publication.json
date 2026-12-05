@@ -1,0 +1,11 @@
+{
+  "ident": 1874,
+  "slug": "native-revocable-output-observation-scope",
+  "verdict": "Actual reversible output can improve final service but cannot undo a genuinely permitted earlier read; read gating changes the contract.",
+  "bundle_sha256": "3048b39c01083ae55cc6faed58ad7d2cc247194e951de20a926d3bdc4bf0ef9a",
+  "bytes": 11308,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
