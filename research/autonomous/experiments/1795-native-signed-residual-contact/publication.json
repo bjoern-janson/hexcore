@@ -1,0 +1,11 @@
+{
+  "ident": 1795,
+  "slug": "native-signed-residual-contact",
+  "verdict": "Physical contact can identify a retained sign while spending its first corrective step, but genuine access, available force and time separate identification from useful reach.",
+  "bundle_sha256": "450dad914b0df4f2b2baa6e1ebc8cbfbb27b31b58ca528620e9ae41f89a61024",
+  "bytes": 12002,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
