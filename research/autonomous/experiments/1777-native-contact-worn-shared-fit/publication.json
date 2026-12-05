@@ -1,0 +1,11 @@
+{
+  "ident": 1777,
+  "slug": "native-contact-worn-shared-fit",
+  "verdict": "Honest physical contact wear can form bounded shared upper fit without relevance estimation, but destroys genuine lower-height scope.",
+  "bundle_sha256": "4d0502fa8984399684270101160dea48e0e96003f1f12eeb26bc3b7e438e3c6a",
+  "bytes": 19218,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
