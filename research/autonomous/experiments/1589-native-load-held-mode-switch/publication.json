@@ -1,0 +1,11 @@
+{
+  "ident": 1589,
+  "slug": "native-load-held-mode-switch",
+  "verdict": "One real priced switch is not equivalent to actual coavailable actuating modes.",
+  "bundle_sha256": "7feee4a5a3b027f8304de33873738f7c08ab6af22e587fae9b4d9806e35d1564",
+  "bytes": 11696,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
