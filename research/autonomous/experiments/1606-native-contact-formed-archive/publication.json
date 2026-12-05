@@ -1,0 +1,11 @@
+{
+  "ident": 1606,
+  "slug": "native-contact-formed-archive",
+  "verdict": "True seat occupancy yields the useful scope bit but ties a matched ordinary hardware OR and remains latency/cut/stale limited.",
+  "bundle_sha256": "6aa8f790dca27ffa08819348b6ee9633d74c1cee85c8164f3980d3c1918fd8ce",
+  "bytes": 15007,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
