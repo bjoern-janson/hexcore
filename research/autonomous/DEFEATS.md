@@ -364,3 +364,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1581–1590 · Rearrangement and compatibility are distinct.** A compatible final assignment does not assure a physically passing path, a safe intermediate old role, or useful knowledge for selecting a control mode. Extra vacancy and nominal switching do not supply real transport. [Defeats and costs](consolidations/159.md).
 
 - **1591–1600 · Safety at endpoints and nominal reach do not certify live service.** Required overlap cannot be produced by serial control in the same scope; best passive reserve laws fail beyond their physical envelopes; a fast shortcut can fail even with correct useful endpoints. [Scoped defeats](consolidations/160.md).
+
+- **1601–1610 · A useful old bit does not provide free future observation, delivery authority, or motion.** Ordinary ticket custody and hardware combining match physical mechanisms; a third possible name defeats one-bit optimization in the full placement family. Phase loss, true cut, vacancy-only reach, and disjoint hotspots defeat different parts of the composed policy. [Defeats and costs](consolidations/161.md).

@@ -375,3 +375,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **1581–1590 · True neutral transit can remove intermediate fit tests; usable capacity still depends on ongoing duties.** A genuine moving standby can substitute for some duplicate support when it can be reparked during actual coverage overlap. [Bounded findings](consolidations/159.md).
 
 - **1591–1600 · Real neutral preparation and local reserve only compose with actual intermediate support.** No forecast is needed within the verified envelope; co-handoff, true rate, paid stock and alternate topology can substitute conditionally. [Bounded findings](consolidations/160.md).
+
+- **1601–1610 · Future work can be bounded without forecasting the future request.** On authentic outlet-only weighted swap graphs, exact motor work is the candidate-distance sum. A known two-name menu and common high-distance pair can make a truthful one-bit archive useful across genuine graph changes; named scope, proof of delivery and actual motion are essential. [Bounded findings](consolidations/161.md).

@@ -1,0 +1,5 @@
+# Integration 148: fixed contact memory across changing physical geometry
+
+[Study 1610](../../experiments/1610-native-weighted-scope-integration/) integrates explicit two-role retention with priced contact formation and exact delivery on future weighted exchange topologies. A single fixed pair may be robust even where neither geometry's individually best pair transfers. In the middle fork one paid storage read leaves a five-tick post-request benefit relative to the same revealed baseline, before charging pre-request carrier travel. When different geometries have disjoint hotspots the one-bit saving can exactly match its read price, and a genuine lost return removes the hard advantage. Conventional hardware OR and an ordinary exact arbitrary one-bit encoder are not beaten. The strongest contribution is the constrained feasibility boundary, not the physical novelty of a latch.
+
+This is model integration, not autonomous formation of roles or contact predicates. Next test actual post-acquisition slot movement without giving the encoder new history or free phase repair. Keep unchanged archived bits and genuinely accessed replacement/sampling paths separate.

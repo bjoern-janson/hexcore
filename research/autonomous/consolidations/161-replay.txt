@@ -1,0 +1,187 @@
+Exact independent replay of canonically pinned studies 1601–1610.
+Pinned historical branch commit: 7c967e05b53491c9beba3a1c3b12ab7a0fddc37a
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+The authenticated GitHub connector read the exact commit-specific file object IDs. This clean reconstructed tree contains local files with the same Git blob IDs; it is not a network git clone. Before extraction, exact archive checks are validated again from publication metadata.
+Verified blob pins:
+216742d276120bcec8194e2364b30ca50eeef6e9 research/autonomous/experiments/1604-native-outlet-decision-lower-bound/evidence.zip
+25cd4bc6ec158e3c9089528f6473efa433c5c3a7 research/autonomous/experiments/1609-native-weighted-motion-information/evidence.zip
+29ea0e93b36df9c1ff322c61138426c3a40f4916 research/autonomous/experiments/1609-native-weighted-motion-information/publication.json
+3a257f9abc3a135e8819e1536066d9b8ddfe7fa4 research/autonomous/experiments/1607-native-return-certified-scope-bit/evidence.zip
+3e7740e609e61ccaf93aeaf0daf3fcd7dbeca69e research/autonomous/experiments/1601-native-shared-slack-untuned/publication.json
+523944e17f17aee3084325f8eb682492702d100e research/autonomous/experiments/1608-native-in-place-correction-affordance/publication.json
+5ebbaf57c94f428eb2c84ceca1fd45752ca85e13 research/autonomous/experiments/1606-native-contact-formed-archive/publication.json
+6b0e400b39d5930d3f4647499cc08fda34fc2752 research/autonomous/experiments/1602-native-live-queue-head-ownership/evidence.zip
+7f34f52f67bca2058b213f3276eab670755a87a8 research/autonomous/experiments/1610-native-weighted-scope-integration/publication.json
+8831d7a953f8ebd2963c8d79f04dca2e87cc983c research/autonomous/experiments/1601-native-shared-slack-untuned/evidence.zip
+8b5ce2964c986a069448d85546b757ce293063db research/autonomous/verify.py
+96eda8d9ab79c31e3802548fb4074852bbda705d research/autonomous/experiments/1604-native-outlet-decision-lower-bound/publication.json
+9e917d93ccadd1164c9412f5325d281ca68f5711 research/autonomous/experiments/1607-native-return-certified-scope-bit/publication.json
+9f01b349708cea717fed4b386fa91bfaa97cb353 research/autonomous/experiments/1605-native-scope-sensitive-retention/publication.json
+a052772262baa360296632f430c66d8b3e00bab2 research/autonomous/experiments/1603-native-dormant-correction-portability/publication.json
+aad9051cae766f8886438b5a2a9e844af6c9b5bd research/autonomous/experiments/1605-native-scope-sensitive-retention/evidence.zip
+c33c8f9cb32564e1403d23d7f988ac8aedae7dcc research/autonomous/experiments/1608-native-in-place-correction-affordance/evidence.zip
+cf0f947b4ef0174aa48b723cf1e1ce6d3b1b9ae5 research/autonomous/experiments/1606-native-contact-formed-archive/evidence.zip
+e078934e29167dd64df91ddd068c1296e7dca32d research/autonomous/experiments/1602-native-live-queue-head-ownership/publication.json
+e4e1ed051824625a57cbec42421bbba4deb6cc6c research/autonomous/experiments/1610-native-weighted-scope-integration/evidence.zip
+f70072d6c983c464cfb6278e1f80cf0de4a7712f research/autonomous/experiments/1603-native-dormant-correction-portability/evidence.zip
+Replay command: python3 verify.py --replay 1601 1602 1603 1604 1605 1606 1607 1608 1609 1610
+check.py: OK
+run.py: OK
+IMPLEMENTATION.md: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json.xz: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+IMPLEMENTATION.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+3240 independent worker path/deadline replays passed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+README.md: OK
+check.py: OK
+replay.sh: OK
+100000 independent trace checks: transport, deadlines, ownership, real cuts and output totals passed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+run-initial.py: OK
+SOURCE-FIRST.sha256: OK
+IMPLEMENTATION-ERRATUM.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+SOURCE-FIRST.sha256: OK
+IMPLEMENTATION-ERRATUM.md: OK
+run.py: OK
+run-initial.py: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+raw.json.xz: OK
+raw-initial.json.xz: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+3456 result rows independently checked, 2448 concrete encoded worlds checked; full-information physical reach and held-out six-slot adaptive results independently solved
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+raw.json: OK
+50 literal outlet games independently verified; code minima proved separately with brute and capacity certificates
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+check_three.cpp: OK
+replay.sh: OK
+README.md: OK
+15 frozen menu results replayed; all witnesses and independent compatible-placement check passed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+343392 independent observation cases checked, including cut, collisions, late stale pulses and physical drain
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+211680 independent arrival and uncertainty cases checked across 288 fixtures
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+20160 literal fixture outcomes checked; all informed physical paths and every width-four contingent policy independently validated
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+22589 support-distance results checked, 451 independent literal identity/blank state-space replays passed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+156 real carrier-motion/phase witness replays, all robust intersection thresholds and four brute arbitrary-code minima independently verified
+1601-native-shared-slack-untuned: archive + 5 internal seals and replay passed
+1602-native-live-queue-head-ownership: archive + 4 internal seals and replay passed
+1603-native-dormant-correction-portability: archive + 3 internal seals and replay passed
+1604-native-outlet-decision-lower-bound: archive + 3 internal seals and replay passed
+1605-native-scope-sensitive-retention: archive + 3 internal seals and replay passed
+1606-native-contact-formed-archive: archive + 3 internal seals and replay passed
+1607-native-return-certified-scope-bit: archive + 3 internal seals and replay passed
+1608-native-in-place-correction-affordance: archive + 3 internal seals and replay passed
+1609-native-weighted-motion-information: archive + 3 internal seals and replay passed
+1610-native-weighted-scope-integration: archive + 3 internal seals and replay passed
+10 verified studies
