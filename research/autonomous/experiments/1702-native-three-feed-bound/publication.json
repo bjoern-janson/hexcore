@@ -1,0 +1,11 @@
+{
+  "ident": 1702,
+  "slug": "native-three-feed-bound",
+  "verdict": "Unknown fixed passive bridges preserve calibrated action bounds; physically removing the bridge itself invalidates the shortcut and causes many false approvals.",
+  "bundle_sha256": "9e62eadbb04fea8109252a8a15a492943298413fac5d19ed4ad8b76f33832cd8",
+  "bytes": 13145,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
