@@ -1,0 +1,5 @@
+# Disjoint cost accounting is valid, but it does not help at this threshold
+
+Both fixed partitions of real actor actions, horizontal/vertical and center-line crossing/other, are well-defined additive lower bounds within one common assignment. They avoid double-charging different shadows for the same steps by taking a maximum only within each disjoint category. Across all **16,967 physically reachable** roles in the sealed wider-room cohort, neither partition nor their combination with ordinary pair cost catches a new price failure: each rejects exactly the original **105 of 547** and retains all affordable cases. This result is about threshold detection on this workload, not numerical equality of all lower bounds or a claim that disjoint partitioning is never useful. The prior two actual pushes still reject 164.
+
+Each additional projected metric expands 146,868 states across the cohort, so obtaining no new rejection is a concrete adverse cost result. The independent forward oracle checks the literal histories and exact weighted minima for every stored representative. `bash replay.sh` preserves the replay.

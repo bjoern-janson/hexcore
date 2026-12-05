@@ -1,0 +1,11 @@
+{
+  "ident": 1659,
+  "slug": "native-split-work-shadow-bounds",
+  "verdict": "Two disjoint action partitions are sound but detect no new 50-work failure in the fixed wide-room cohort.",
+  "bundle_sha256": "791572743863e6209dd1e7b924b2b93240fa3c94b5d1be5bf2188c38d310f65f",
+  "bytes": 14697,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
