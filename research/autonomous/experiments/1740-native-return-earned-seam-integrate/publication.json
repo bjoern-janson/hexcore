@@ -1,0 +1,11 @@
+{
+  "ident": 1740,
+  "slug": "native-return-earned-seam-integrate",
+  "verdict": "True live return and scoped arrival eliminate a second gate credit only for compatible movement; two outbound roles defeat the substitution.",
+  "bundle_sha256": "8210fd7c832ba0e4757fbd29cfc887b6df65daa429ab095f85fe9de5acafef30",
+  "bytes": 25457,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
