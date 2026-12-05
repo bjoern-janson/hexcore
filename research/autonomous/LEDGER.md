@@ -1558,6 +1558,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1552 · Correlation-backed reversible reset | [Frozen assay and full archive](experiments/1552-native-correlation-backed-reversible-reset/) | Warm correlated support can reset; unknown changed relation exceeds output capacity, and physical cuts matter. | 1552 |
 | 1553 · Partial reset under unknown correlation | [Frozen assay and full archive](experiments/1553-native-partial-reset-relation-uncertainty/) | Real nonlinear gates reach cardinality-feasible supports, but paid access and unreset state matter. | 1553 |
 | 1554 · Conserved particle reset | [Frozen assay and full archive](experiments/1554-native-conserved-particle-reset/) | Real occupancy sectors limit reset; an actual vacancy or extra encoding restores only priced capacity. | 1554 |
+| 1555 · Equal spectator catalysis | [Frozen assay and full archive](experiments/1555-native-equal-spectator-catalysis/) | Real warm equality supports AND-controlled motion without a known blank or merged control, under priced routing. | 1555 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1555,
+  "slug": "native-equal-spectator-catalysis",
+  "verdict": "Two genuinely equal, individually unknown marks can replace a blank scratch under fixed controls.",
+  "bundle_sha256": "286e8e0b10a2353f7db4b6113fd1713ac481992d617a5b4b79a2aa5ecc477d41",
+  "bytes": 7156,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
