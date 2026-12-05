@@ -1,0 +1,11 @@
+{
+  "ident": 1749,
+  "slug": "native-extremal-guard-kernel",
+  "verdict": "Physical shared-coordinate extrema replace many whole-aperture restoration contacts without shrinking the true admitted motion set; split coupling defeats it.",
+  "bundle_sha256": "6b245805b281bea9f60ca3898e0cc8adbd2dfbf3be4468310a033c99c796aea7",
+  "bytes": 10422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
