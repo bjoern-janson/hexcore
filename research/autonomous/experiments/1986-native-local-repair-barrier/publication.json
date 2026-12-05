@@ -1,0 +1,11 @@
+{
+  "ident": 1986,
+  "slug": "native-local-repair-barrier",
+  "verdict": "bounded live-service barrier and synchronized authority; local rule defeated",
+  "bundle_sha256": "2a61c73356eaf90bc97efbac8eb0e8e6a1df8d12deee618480cc95fb6fc2d2e7",
+  "bytes": 19122,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
