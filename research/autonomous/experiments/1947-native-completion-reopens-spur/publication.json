@@ -1,0 +1,11 @@
+{
+  "ident": 1947,
+  "slug": "native-completion-reopens-spur",
+  "verdict": "Bounded physical forgetting at true completion reopens future roles; serialized and classical controls still dominate.",
+  "bundle_sha256": "dc8670b7c2ab77764b529edb85247d9cd113a66ea61723f487c04db4091edd84",
+  "bytes": 23121,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
