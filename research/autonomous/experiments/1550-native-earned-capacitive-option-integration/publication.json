@@ -1,0 +1,11 @@
+{
+  "ident": 1550,
+  "slug": "native-earned-capacitive-option-integration",
+  "verdict": "Earned movable charge handles either eligible outlet, not simultaneous service or leaked transfer.",
+  "bundle_sha256": "b1c82847707ee6982abca6592f7f31e0100eae030988962b7dc76cff0b18984f",
+  "bytes": 88575,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
