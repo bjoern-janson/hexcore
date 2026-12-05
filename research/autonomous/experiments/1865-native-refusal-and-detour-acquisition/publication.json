@@ -1,0 +1,11 @@
+{
+  "ident": 1865,
+  "slug": "native-refusal-and-detour-acquisition",
+  "verdict": "A genuine bounded move-or-refuse contact can replace a separate observation stroke; strong early actual receipts and lawful later scope remain independent constraints.",
+  "bundle_sha256": "6409f9cbca3dba2e8653ff306a0f14b399a12b3918d5c476401679ebcf942373",
+  "bytes": 23749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
