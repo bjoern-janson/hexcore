@@ -1,0 +1,11 @@
+{
+  "ident": 1886,
+  "slug": "native-completion-bootstrapped-outlet-exploration",
+  "verdict": "An actual completed failure can seed one legal exploration step; the search lost overall to same-gate random steps and never beat truthful ordinary role control.",
+  "bundle_sha256": "ad2a59f123a0baa22a84045dc5aeee88c4791099302914b0395b465970dea27b",
+  "bytes": 191049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
