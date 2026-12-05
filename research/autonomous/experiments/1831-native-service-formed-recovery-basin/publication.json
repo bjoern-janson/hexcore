@@ -1,0 +1,11 @@
+{
+  "ident": 1831,
+  "slug": "native-service-formed-recovery-basin",
+  "verdict": "The tested simple outcome-coupled return does not beat ordinary balancing in the verified proper readiness target; maximal-basin diagnostic preserved.",
+  "bundle_sha256": "f1f31f83256e1caa396c3e58af461ce6370eb6d58b12d3e0ba4d142a69d2d976",
+  "bytes": 27544,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
