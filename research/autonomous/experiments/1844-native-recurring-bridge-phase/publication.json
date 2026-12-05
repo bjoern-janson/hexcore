@@ -1,0 +1,11 @@
+{
+  "ident": 1844,
+  "slug": "native-recurring-bridge-phase",
+  "verdict": "Actual return renewal recurs under an exact finite dwell and lag constraint. A cold separate-berth bootstrap diagnostic is retained and corrected prospectively.",
+  "bundle_sha256": "9568801f5c8386172e4257eff6382c535d0d59476736ff05ca089658b145f778",
+  "bytes": 29184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
