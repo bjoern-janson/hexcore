@@ -1,0 +1,11 @@
+{
+  "ident": 1604,
+  "slug": "native-outlet-decision-lower-bound",
+  "verdict": "Exact terminal-only search costs the sum of candidate distances; one archival bit cannot help all late labels in complete permutation families n>=3.",
+  "bundle_sha256": "ad0fd7958473c19e381fe425dee18285448c3879bdba02e33e2c62737332407c",
+  "bytes": 10247,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1831,3 +1831,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | --- | --- | --- | --- |
 | 1602 · Live queue head ownership | [Frozen assay and full archive](experiments/1602-native-live-queue-head-ownership/) | Physical custody ties ordinary reservation; less travel trades against exclusive assignment and cut loss. | 1602 |
 | 1603 · Dormant correction portability | [Frozen assay and full archive](experiments/1603-native-dormant-correction-portability/) | Retained identities plus coupled contact restore all tested long-budget slip cases; an actual cut defeats all arms. Ordinary indexing ties retention. | 1603 |
+| 1604 · Outlet decision lower bound | [Frozen assay and full archive](experiments/1604-native-outlet-decision-lower-bound/) | Terminal-only motion costs the sum of candidate distances; one bit cannot help all late labels, while priced two-bit encoding helps on four parcels. Real upstream sensing or bypass changes bounds. | 1604 |
