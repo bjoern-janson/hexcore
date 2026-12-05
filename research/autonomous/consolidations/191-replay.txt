@@ -1,0 +1,102 @@
+Canonical autonomous branch 378f50e633200129b913d6909b75a04f9b1e7498
+41 Git blob identities authenticated against GitHub; isolated archive extraction.
+Main independently unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1901-native-neutral-reservoir-return: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1902-native-signed-return-minimality: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1903-native-signed-return-coupling: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1903.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1904-native-signed-return-deadline-notice: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1905-native-symmetric-return-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1906-native-sparse-deadline-contract: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1906.json: OK
+original1906.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1907-native-local-deadline-quota-repair: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1908-native-physical-quota-tree: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1908.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1909-native-live-quota-tree-handoff: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1909.json: OK
+original1908.py: OK
+original1909.py: OK
+verify1909.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1910-native-contact-exchange-quota-integration: archive + 2 internal seals and replay passed
+10 verified studies

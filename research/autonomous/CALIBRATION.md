@@ -75,3 +75,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 189 pair](calibration/paired-189/RESULT.md): retrospective earlier timing is present in all 1,174 named archived delivery distinctions; independent forward work shows genuine receipt timing can still be too late to matter. Matched caps, prior-art boundary, no permanent allocation change.
 
 [Consolidation 190 pair](calibration/paired-190/RESULT.md): retrospective actual regime transforms identify which physical track rules out each of 17 early-informed poses. A fresh conserved two-reservoir family keeps its constant-mode intersection viable even while one-job service can fail to persist. This bounds transfer of the earlier counterexample; matched native caps and no permanent allocation change.
+
+[Consolidation 191 pair](calibration/paired-191/RESULT.md): retrospective actual tree work is exactly recovered from physical leaf eligibility and nested deficits. New weighted routes preserve the simplification in statically unblocked serial service, but a real old hold causes deadline failures while leaving the work bound sound. Matched caps, no standing allocation change.

@@ -482,3 +482,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 190 · Preserve an invariant of the actual transitions, not a catalog of individually good states
 
 [Consolidation 190](consolidations/190.md) and [paired replay](calibration/paired-190/RESULT.md). One genuine turn-time movement sufficed for fixed-scope head readiness in every tested case, not under actual switches. In a separate conserved stock substrate, single-job feasibility still failed to compose, but the specified constant-mode invariants already intersected safely. The transferable test is whether every legal job leaves a state ready for every admissible next regime; individual feasibility, even with exact earlier information, is not that test.
+
+## 191 · The physical conditions under which one-step or local work really composes
+
+[Consolidation 191](consolidations/191.md) and [paired replay](calibration/paired-191/RESULT.md). Actual signed follow-back removes a separate sign decision in the one-lane interval model; exchangeable later due assignments let balancing replace predicting the labels. Supplied nested route structure reduces exact static evacuation to weighted quota work. Each simplification has independently demonstrated defeats from genuine crossing scopes, unavailable return movement, finite live timing or concurrent ownership.

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 190, studies 001–1900 are published. Resume from the [1901 frozen neutral reservoir assay](frontier/1901-protocol.md).
-2. The first 1900 studies are consolidated. Consolidate at 1910 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 191, studies 001–1910 are published. Resume from the [1911 frozen material-earned quota tree](frontier/1911-protocol.md).
+2. The first 1910 studies are consolidated. Consolidate at 1920 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -587,3 +587,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1901, can the actually spent flow restore neutral standby without a controller?
 
 [Consolidation 190](consolidations/190.md) defeats receipt-mounted support under the tested ordinary same-actuator baseline. The [next frozen assay](frontier/1901-protocol.md) pivots to conserved material redistribution with protected old stock. It tests whether real released work can leave a sufficiently neutral reserve in time, not whether a predictor can select the next job.
+
+## Current: 1911, can old returned work form a useful quota tree?
+
+[Consolidation 191](consolidations/191.md) finds an exact stock-work expression for the supplied nested tree and defeats its unconditional transfer to crossings and live old traffic. The [next frozen protocol](frontier/1911-protocol.md) removes preassigned leaf scopes and asks whether genuine returned material can form shared physical membership useful on a later independent task.
