@@ -1,0 +1,11 @@
+{
+  "ident": 1688,
+  "slug": "native-unbounded-receipt-scope",
+  "verdict": "An honest route receipt and any fixed local view alias safe and unsafe lift after a real distant move;lost original witness can also coexist with safe physical release.",
+  "bundle_sha256": "782522fe9758ab768f805ef29ad46d2fe8952c2166b4328e079e79d45dab1733",
+  "bytes": 38773,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
