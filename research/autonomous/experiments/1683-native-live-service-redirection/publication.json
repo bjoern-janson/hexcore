@@ -1,0 +1,11 @@
+{
+  "ident": 1683,
+  "slug": "native-live-service-redirection",
+  "verdict": "True old connectivity replaces the fixed first path in 121 starts; 106 survive literal split transfer when spare material exists.",
+  "bundle_sha256": "5a7b23c1144b6981c6c48377242601262c5c9e44c892dd807b9bdac59cfb028f",
+  "bytes": 11443,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

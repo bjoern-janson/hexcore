@@ -1,0 +1,7 @@
+# Holding actual service can be cheaper than permanently pinning its first path
+
+Across 1,820 old-connected configurations on small conductive grids, keeping a real source-to-old-terminal path throughout every legal step retains future ability for both alternate roles in **967**, versus **846** if every site of the first shortest old route is pinned. In **106** of the 121 gains, every transfer can even be split into release then deposit without an old service break. The other **15** genuinely need an atomic handoff in this model or lose the guarantee at the declared deadlines. Endpoint-only certification falsely credits **513** starts with a plan that cannot preserve service between its checkpoints.
+
+All 121 gains occur with five movable bodies. Four support 174 tested contingent policies, but none needs unpinning; with three, no continuous old-plus-contingent policy fits the timers. This bounds claims about removing machinery: the known physical connectivity guard can replace an unnecessary positional requirement, but useful route redundancy requires real material. The old terminal does not relay any later signal, and future requests are not used in common preparatory choices. The two individual early-clairvoyant paths matched the common atomic guarantee count on this grid family; the study does not demonstrate a learned route or a general online theorem.
+
+Independent forward enumeration agreed on all 1,820 starts, including walls, matched stock and both phases. Literal paths replay on `bash replay.sh`.
