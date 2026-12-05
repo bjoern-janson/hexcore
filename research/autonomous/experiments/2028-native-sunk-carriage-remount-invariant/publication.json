@@ -1,0 +1,11 @@
+{
+  "ident": 2028,
+  "slug": "native-sunk-carriage-remount-invariant",
+  "verdict": "One stable arbitrary true remount preserves equality pattern; genuine compulsory anchor can replace paid pilot in scope, but real no-repeat and independent remount defeat.",
+  "bundle_sha256": "98f82545125e6a8d69c95edfdee8d9758f80ca0d42b1250f3eb4628ba5b4a550",
+  "bytes": 10533,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
