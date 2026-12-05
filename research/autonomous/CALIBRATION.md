@@ -27,3 +27,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 166 paired comparison](calibration/paired-166/RESULT.md) checks the compatibility of exact component-cost optima in the earlier traces and in two previously untested goal families. Neither arm justifies a durable budget reallocation.
 
 [Consolidation 167 paired comparison](calibration/paired-167/RESULT.md): a partially informed source schedule reaches the old receiver result retrospectively but falls short on new physical destinations. The relocation and actual runtime asymmetry are recorded; no permanent reallocation.
+
+[Separate physical reserves control](calibration/2026-12-05/separate-reserves/README.md): a literal tagged-room witness defeats every linear scalar conversion of two independent work caps, even with exact search and true identities. This does not revise the prior total-work conclusions.
