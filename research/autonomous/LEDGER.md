@@ -1909,3 +1909,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1660 · Real walking and incompatible cost minima | [Frozen assay and full archive](experiments/1660-native-walking-price-separation/) | Half-priced walks clear all finite-work failures without changing reach; independent push/walk minima fail to compose in 3,688 reachable cases. | 1660 |
 
 [Consolidation 166](consolidations/166.md) covers studies 1651–1660. [Paired calibration](calibration/paired-166/RESULT.md) checks unscored component-optimum data against genuinely new goal families. Resume from [1661](frontier/1661-protocol.md).
+| 1661 · Genuine walker-only access | [Frozen assay and full archive](experiments/1661-native-walking-access-without-push/) | Some single placement rescues 352 of 547 missed deadlines, but neither placement enables any new unbounded repair. | 1661 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1661,
+  "slug": "native-walking-access-without-push",
+  "verdict": "Either of two real walkway positions can rescue 352 price-only roles without granting an unbounded repair or pushing authority.",
+  "bundle_sha256": "2f403ab37dc99f41a83d1d21cd4c974d6397cc3e1523ef831b5dc0341a8984e4",
+  "bytes": 12506,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

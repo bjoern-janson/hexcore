@@ -1,0 +1,5 @@
+# A real walking-only passage rescues some deadlines without opening new roles
+
+With one physical wall cell available for **walking only**, allowing no crate entry and no push from that cell, **352 of 547** old work-only failures become affordable for at least one of the two tested passage placements. Opening the first row-major wall rescues 339, the second rescues 246, and 233 are rescued by either. Another 195 are rescued by neither under normal paid movement. The known half-walking tariff was a counterfactual and would clear all 547; an actual passage is more constrained. None of the **17,233 physically impossible roles** become reachable, and no existing affordable role is lost.
+
+The 352 figure is an upper bound if placement can follow the known role and state. It is not a single prospective placement that preserves all options. New floor is a real topology expense, not better memory, changed work pricing, or a new operation on crates. Independent primitive shortest routes verify every retained category; routes that improve really visit the added walking cell. `bash replay.sh` preserves the replay.
