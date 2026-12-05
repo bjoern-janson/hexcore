@@ -1,0 +1,11 @@
+{
+  "ident": 1782,
+  "slug": "native-motion-coupled-balance",
+  "verdict": "Live opposed linkage beats an assumed clock on a delayed balanced witness, while unequal progress, real brace shocks, and permanent stalls remain defeats.",
+  "bundle_sha256": "d553222c893eb4781ee5afc34fdce8a649eabd4a79bf3743015fc19e0cc3064d",
+  "bytes": 10424,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
