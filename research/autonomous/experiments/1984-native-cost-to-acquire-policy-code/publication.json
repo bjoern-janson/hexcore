@@ -1,0 +1,11 @@
+{
+  "ident": 1984,
+  "slug": "native-cost-to-acquire-policy-code",
+  "verdict": "negative retention objective when real late sensors are cheap",
+  "bundle_sha256": "75e5a3319a2ee39c62f274c85c1b3e818bb625c15cd5c7937597454da258797c",
+  "bytes": 40788,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
