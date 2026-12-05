@@ -1,0 +1,11 @@
+{
+  "ident": 1868,
+  "slug": "native-opposed-contact-shared-prefix",
+  "verdict": "Opposed physical contacts provide the same side memory as an explicit matched record, but holding the wedges consumes working stock and loses broad readiness.",
+  "bundle_sha256": "e4a3b51004833d91bc1ace8ad57ef83ad3384e4457d236f7d52d898cf5e67a00",
+  "bytes": 44311,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

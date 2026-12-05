@@ -1,0 +1,9 @@
+# 1868 · Physical side history can replace a separate label, but a lodged wedge consumes a real reserve
+
+A true aligned returned body may lodge a finite real wedge. Only a genuine opposite-side contact can fasten it to support both named directions; two accepted same-side encounters can fasten the smaller untyped shape but do not physically create the opposite contact. A third, previously untouched direction benefits only when the socket already provides a genuinely compatible geometric surface. All held wedges, missing returns, attachment strokes and future old-body reserve are counted.
+
+Across 2,592 cases, genuine opposed contact creates 904 both-side mount states versus 570 untyped. It matches the conventional explicit side-history control on every physical trajectory and held-out result. This supports substituting the wedge's actual retained orientation for a separate direction label under the matched construction, not a discovery of a better policy. Nominal contact observations match genuine outcomes in 2,439 cases, but differ in the rest because actual pressure/availability is sometimes absent.
+
+Opposed contact adds 2,410 individual later feasible uses unavailable without mounting and loses 33,011 formerly reachable uses, largely because an installed unit is no longer a ready body. The simplest untouched baseline has 78,624 feasible role/budget checks versus 48,023 with opposed mounting. Nominal held behavior has an even larger total scope despite forming fewer both-side mounts, because some would-be material expenditures fail to happen. Untyped has more raw new pair gains but loses still more prior scope. None of these factored counts is a claim of overall useful improvement. The next elimination should test physically reclaiming an unused wedge before a real competing need, without removing old support that still depends on it.
+
+Independent verification covers 12,960 genuine stock/attachment traces and 699,840 held-out scope checks.
