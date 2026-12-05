@@ -1,0 +1,11 @@
+{
+  "ident": 1797,
+  "slug": "native-wake-carried-residual",
+  "verdict": "An existing real return can preserve sign and a reusable part without a dedicated write, with cost relocated to external berth capacity, reach and provenance.",
+  "bundle_sha256": "7bea54c24bf5bbf359b4a0d4fd245d1776805dc92a2f9abb2b292e78fd3e70fe",
+  "bytes": 21710,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
