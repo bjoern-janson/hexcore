@@ -1,0 +1,11 @@
+{
+  "ident": 1700,
+  "slug": "native-split-safe-standby-integration",
+  "verdict": "Static removal bound and local no-trial pair guard safely compose for declared same-feed moves, but tight old-service floor and cross-feed coupling defeat coverage.",
+  "bundle_sha256": "0633e179978734f1738f649ece847386368e321f1b00a7e9bacb6a5374c7e6e9",
+  "bytes": 12927,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
