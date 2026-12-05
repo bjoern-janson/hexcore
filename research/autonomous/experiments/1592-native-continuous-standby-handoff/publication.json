@@ -1,0 +1,11 @@
+{
+  "ident": 1592,
+  "slug": "native-continuous-standby-handoff",
+  "verdict": "Equal real support trajectories can hand off divisible work; endpoint synchrony is not sufficient.",
+  "bundle_sha256": "987eb83b3f2c5e2e3e23607bef285af5618026cc814cb33e01f28318339c56e7",
+  "bytes": 9063,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
