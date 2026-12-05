@@ -1,0 +1,11 @@
+{
+  "ident": 1593,
+  "slug": "native-compliant-common-drive-handoff",
+  "verdict": "Finite real stiffness under independent loads does not supply exact matched handoff.",
+  "bundle_sha256": "188d7a2911053584e9129a0b4167969cf52282a985e4336e8697a5e0887a58ce",
+  "bytes": 12439,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

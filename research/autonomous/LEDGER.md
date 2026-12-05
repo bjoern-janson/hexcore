@@ -1596,6 +1596,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1590 · Loaded carriage and mobile standby integration | [Frozen assay and full archive](experiments/1590-native-loaded-neutral-standby-integration/) | Actual mobile backup and loaded neutral transit compose under true continuous old scope. | 1590 |
 | 1591 · Vacancy-standby handoff | [Frozen assay and full archive](experiments/1591-native-vacancy-standby-handoff/) | Four exact serial no-go fixtures are recovered by true coordinated transfer, not by knowing a better matching. | 1591 |
 | 1592 · Continuous standby handoff | [Frozen assay and full archive](experiments/1592-native-continuous-standby-handoff/) | Real intermediate service matching or paid reserve is necessary; stopped endpoints alone mislead. | 1592 |
+| 1593 · Compliant common-drive handoff | [Frozen assay and full archive](experiments/1593-native-compliant-common-drive-handoff/) | Shared physical command trades synchronization into true link force, stiffness and available work. | 1593 |
 
 ## Consolidation rule
 
