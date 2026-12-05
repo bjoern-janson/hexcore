@@ -1,0 +1,11 @@
+{
+  "ident": 1882,
+  "slug": "native-novel-outlet-standby-scope",
+  "verdict": "A real old-safe standby pose preserves some new role families, but individually serviceable outlets need not share an affordable early preparation.",
+  "bundle_sha256": "4e10e939a5cae4b914bf8a19eb30c85c947045c9bae26377b6c7466a3d77bee5",
+  "bytes": 93833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
