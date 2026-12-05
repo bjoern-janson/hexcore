@@ -1,0 +1,11 @@
+{
+  "ident": 1715,
+  "slug": "native-signed-receipt-between-probes",
+  "verdict": "Same signed local receipt at three real sampled stages can hide two physical zero crossings while total service holds.",
+  "bundle_sha256": "174ea34356f2e500442d040723aa68def4b2ac645a41a0a1aca6434d2757af41",
+  "bytes": 10222,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
