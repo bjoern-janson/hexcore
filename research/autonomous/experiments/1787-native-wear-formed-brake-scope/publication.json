@@ -1,0 +1,11 @@
+{
+  "ident": 1787,
+  "slug": "native-wear-formed-brake-scope",
+  "verdict": "Actual safe stopping travel can form a movable guard face; the broad fixed guard dominates overall and larger unseen pulses or obsolete maxima defeat the mechanism.",
+  "bundle_sha256": "7aeaf7369263734cef964e1ce2346cc3ee1c9a19890c48feec2502856427bcbf",
+  "bytes": 16653,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
