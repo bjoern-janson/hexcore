@@ -1,0 +1,11 @@
+{
+  "ident": 1780,
+  "slug": "native-direct-contact-material-transfer",
+  "verdict": "Direct authentic high-to-low transfer can preserve actual old support with suitable brace geometry; endpoints and farther scope remain separate conditions.",
+  "bundle_sha256": "f5a71f756eb064d0ebecc190f023fa0a1a7e22ebc9ce66da82c01c5aa4e7dd1c",
+  "bytes": 20328,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
