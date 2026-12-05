@@ -1,0 +1,11 @@
+{
+  "ident": 2004,
+  "slug": "native-split-reaction-observation-rank",
+  "verdict": "actual hinge introduces a scoped independent mode; moved supports don't",
+  "bundle_sha256": "44be2247acfa2f802b7974c0893a4b7c8d1d803d0bc18267e326851d662f2ee8",
+  "bytes": 32802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
