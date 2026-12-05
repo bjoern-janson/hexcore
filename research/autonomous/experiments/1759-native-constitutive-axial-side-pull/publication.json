@@ -1,0 +1,11 @@
+{
+  "ident": 1759,
+  "slug": "native-constitutive-axial-side-pull",
+  "verdict": "A real open physical contact can perform side movement, saving a separate report; true attached lease protects only its actual scoped port.",
+  "bundle_sha256": "8b05edfc8205d7dc7a4ef0dbe1c0cc869e30c334a689ccbc1be48885ef5dc6b1",
+  "bytes": 13803,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
