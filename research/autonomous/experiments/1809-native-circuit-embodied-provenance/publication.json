@@ -1,0 +1,11 @@
+{
+  "ident": 1809,
+  "slug": "native-circuit-embodied-provenance",
+  "verdict": "Real prior paid writes can embody role history and enable affordable later actions without an extra bit, but canonical storage sometimes wins and read access remains.",
+  "bundle_sha256": "ef4edcfdd699b58fafc1f88c1710a926cca6fe6e6f48c15dc33b68bc297ee931",
+  "bytes": 14115,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
