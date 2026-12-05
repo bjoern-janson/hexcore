@@ -1,0 +1,5 @@
+# The same actual remaining reserves are not the same physical capacity
+
+In 340 known tied-shortest first completions, 238 admit equal push/walk counts between a later-viable and a later-impossible history, 164 admit the same exact avatar cell, and **14 admit both together**. No root search cap was hit. The true first request is served in both histories, with the same exact initial tagged state and final visible occupied goals. In a retained closed-room example both first routes take **36** steps (10 pushes, 26 walks) and end at the same actor cell. The alternate can then be delivered in **24** steps in one, but is physically trapped at the corner in the other. The same-role repeat remains done in either.
+
+Thus neither one price nor exact remaining separate budgets plus the visible closure can replace the missing physical identity distinction. This does not imply a more expensive history would fail or that a hidden-state monitor can restore the path after loss. A separate exact forward replay verifies the shortest first costs and literal next outcomes. Run `bash replay.sh`.

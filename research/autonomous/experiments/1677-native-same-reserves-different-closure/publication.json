@@ -1,0 +1,11 @@
+{
+  "ident": 1677,
+  "slug": "native-same-reserves-different-closure",
+  "verdict": "Fourteen true shortest pairs share exact component costs, avatar and visible closure but differ in physical next reach.",
+  "bundle_sha256": "a20e84a3e3d3288b5a835d10130a396eb1256315caffb3561515c9b9542d79af",
+  "bytes": 14606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
