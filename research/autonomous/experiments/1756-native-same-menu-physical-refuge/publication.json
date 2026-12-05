@@ -1,0 +1,11 @@
+{
+  "ident": 1756,
+  "slug": "native-same-menu-physical-refuge",
+  "verdict": "An exact in-scope contingent menu can recognize genuine cheaper early refuge, but does not preserve unverified role interfaces.",
+  "bundle_sha256": "22fbc5b49491cddc75d613868c5047068d84caa878ebf74f32f8ca5bb0e862ea",
+  "bytes": 20319,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
