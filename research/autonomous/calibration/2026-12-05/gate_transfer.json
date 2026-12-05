@@ -1,0 +1,19 @@
+{
+  "counts": [
+    {
+      "topology": "distinct_consumers",
+      "truth_values_checked": 16384,
+      "accepting": 8192
+    },
+    {
+      "topology": "repeated_input",
+      "truth_values_checked": 16384,
+      "accepting": 8192
+    }
+  ],
+  "fields": [
+    "GF(2)",
+    "GF(3)"
+  ],
+  "scope": "exact contraction on two three-gate templates; not the geometric bound"
+}
