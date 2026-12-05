@@ -1,0 +1,11 @@
+{
+  "ident": 2053,
+  "slug": "native-ed-tagged-permutation-audit",
+  "verdict": "The first test in the printed two-query tagged-permutation construction is redundant because the signed payload test cancels every missing address. Exact local proof and finite exhaustive audit; no exponent claim.",
+  "bundle_sha256": "2fca0c9748a024c23c6f06e72ff0f1773487702579846a92397b9bcac8352593",
+  "bytes": 10024,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
