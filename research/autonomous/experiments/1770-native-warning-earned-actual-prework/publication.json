@@ -1,0 +1,11 @@
+{
+  "ident": 1770,
+  "slug": "native-warning-earned-actual-prework",
+  "verdict": "Same physical warning contact can safely seat compatible material, but genuine common work needs no warning, and unrelated later roles defeat orientation guesses.",
+  "bundle_sha256": "a9b5ff76d264ce5d7bbf7d539a426aa874d69830100c018ae905983216400b20",
+  "bytes": 27047,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
