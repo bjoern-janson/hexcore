@@ -1,0 +1,11 @@
+{
+  "ident": 1929,
+  "slug": "native-earned-reflection-custody-bit",
+  "verdict": "Physical parity generated at a single real reflection site plus the old exit face recovers custody across the full observed nonlinear family without a preattached source label.",
+  "bundle_sha256": "f8031df9b869cbfc57ea1341b98d3d9eab7fc4d85eb29d39d3e017a59a2e6b0a",
+  "bytes": 193012,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
