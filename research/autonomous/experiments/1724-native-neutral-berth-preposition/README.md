@@ -1,0 +1,7 @@
+# An empty spare can wait partway and preserve choices neither endpoint preserves
+
+With a later 16-tick window on the 2×4 signed-service cohort, one empty berth initially left covers both requests in 1,460 request pairs without earlier motion. Prepositioning it along a **real** six-step outside track before the true cue raises this to **1,624**, against 1,633 with two permanent berths. No request identity is used for parking. In **18** of the regained pairs, a genuine intermediate parking position works while **neither initial endpoint** can meet both later possibilities. Nine pairs still cannot be covered from any one starting location in that window. Full coverage of the available menu rises from 28 to 30 layouts, not to the paired benchmark's 34.
+
+Earlier travel is paid travel. At an interior track position the same empty berth is disconnected from the token board and cannot store any active material. Before the first use at a corner, active-only movements commute with its missing contact. This gives an exact cheapest late route of the two actual corner approach costs plus their true continuations, or a genuine bare-board alternative. It does not erase the earlier travel, invent a second carrier, or predict the cue. A true preset exterior path and compatible old duty are essential.
+
+Independent search on the fully expanded track verifies representative recoveries and pairs for which no parking point works. `bash replay.sh` preserves both analyses.
