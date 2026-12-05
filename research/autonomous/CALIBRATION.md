@@ -49,3 +49,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 176 paired comparison](calibration/paired-176/RESULT.md): retrospective actual gate windows reveal unused need for separate protection under declared clockwise motion; prospective true independent opposite rotation defeats this natural reserve in all matched zero-hold cases. No permanent effort allocation change.
 
 [Consolidation 177 paired comparison](calibration/paired-177/RESULT.md): retrospective common prep positive understood as a truly timed occupancy interval; a genuinely independent named old fixture makes content-compatible early storage unsafe, and one real extra pocket does not recover the bounded guarantee under its retrieval time. No permanent allocation change.
+
+[Consolidation 178 paired comparison](calibration/paired-178/RESULT.md): reconstruct genuine old load during direct transfer and hold out real weighted leverage with midspan weakening. Same material endpoints need not preserve old force. No standing allocation change.

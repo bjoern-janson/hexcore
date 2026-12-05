@@ -428,3 +428,9 @@ A genuine monotone least state can preserve a union of options without predictin
 - One physical carrier can lay real reusable coupling during necessary movement in the tested light case, and a real taut geometry may keep one old function serving throughout, at retained geometry/load assumptions.
 - True upstream contact and hard movement bounds can supply conditional safe time without predicting which branch will occur. Authentic current headroom alone does not grant future capacity.
 - A genuinely common physical preparatory action can remove the need for a warning, but actual occupied time can erase the advantage even when the piece is unquestionably compatible with future roles. [Consolidation](consolidations/177.md)
+
+## 178 · Local material change can form a real shared fit, with retained limits
+- A capped authentic return can carry temporarily unnecessary work without new fixed storage; physical treatment and future contact still determine its usefulness.
+- Real receiver contact can finish retained shape, and safely elastic unload can reuse prior work for neutral recovery. Neither makes irreversible changes or unfavorable future scope disappear.
+- Genuine repeated collision copies physically realized common ceiling constraints without a global objective in the tested conserved-stock model. Genuine reachable recycled stock gives partial late correction with no route record.
+- Direct transport preserves a shared load only when the moving piece is still physically contributing as required. Tested old endpoint/total agreement leaves midspan room for loss. [Consolidation](consolidations/178.md)

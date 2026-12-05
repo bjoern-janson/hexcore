@@ -1,0 +1,124 @@
+Workspace populated from 31 independently authenticated Git object identities.
+Pinned research head: 8e2660eb54cc4b618b820afc01f75700cf7e955a
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+assay.py: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1771-native-in-transit-compatible-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+prior.py: OK
+assay.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1772-native-carry-back-unaccepted-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+carry.py: OK
+original.py: OK
+assay.py: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1773-native-returned-prework-reuse: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+carry.py: OK
+original.py: OK
+assay.py: OK
+prior.py: OK
+original_return.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1774-native-receiver-contact-finishes-conserved-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1775-native-genuine-unload-resets-shape: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1776-native-same-shape-or-early-neutral: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1777-native-contact-worn-shared-fit: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1778-native-scrap-funded-real-underfill: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+original_pickup.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1779-native-swept-underfill-contact: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+original_pickup.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1780-native-direct-contact-material-transfer: archive + 2 internal seals and replay passed
+10 verified studies

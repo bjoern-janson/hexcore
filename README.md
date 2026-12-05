@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A shared physical fit can form from real local wear](research/autonomous/consolidations/178.md). Genuine contacts reshape retained material without a future relevance estimator in the upper-bound model. The same change can erase a different real use; partial reclamation still requires available material, contact geometry and actual live support.
+
 - [Compatible early work still needs a place to wait](research/autonomous/consolidations/177.md). An actual common step can be worth more than a warning about later demand, but physical occupancy and real handoff time determine whether doing that work early preserves or eliminates options.
 
 - [A correctable machine may have to take a worse next step](research/autonomous/consolidations/176.md). Some genuinely convex physical jobs have no affordable or even unpriced monotone route to the best actual contact; a paid genuine return can make local exploration safer only while its scope remains alive.

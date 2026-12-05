@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 177, studies 001–1770 are published. Resume from the [1771 frozen actual transit assay](frontier/1771-protocol.md).
-2. The first 1770 studies are consolidated. Consolidate at 1780 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 178, studies 001–1780 are published. Resume from the [1781 frozen paired live force assay](frontier/1781-protocol.md).
+2. The first 1780 studies are consolidated. Consolidate at 1790 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -535,3 +535,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1771, can actual motion replace a reserved static staging seat?
 
 [Consolidation 177](consolidations/177.md) separates physically common downstream work from the path and occupancy interval it still requires. [Frozen next study](frontier/1771-protocol.md) attempts to reuse actual necessary transit without supplying an uncoupled fixed pocket or silently stealing old possession.
+
+## Current: 1781, can actual coupled motion preserve an old force band that single moves cannot?
+
+[Consolidation 178](consolidations/178.md) retains a bounded positive for material shape formation by local collisions, with authentic shape-loss and return limits. The [frozen follow-on](frontier/1781-protocol.md) introduces actual multi-contact movement while charging genuine old weighted support and physical timing.

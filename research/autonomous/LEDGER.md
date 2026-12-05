@@ -2053,3 +2053,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1778 · Real underfill can reclaim worn material | [Frozen assay and full archive](experiments/1778-native-scrap-funded-real-underfill/) | Real scrap pickup restores some actual late supports; old safe holds/timing defeat universal benefit. | 1778 |
 | 1779 · Physical sweep makes genuine short underfill contact possible | [Frozen assay and full archive](experiments/1779-native-swept-underfill-contact/) | Short sweep restores deep-gap cases at real travel cost; authored geometric cut destroys the cue. | 1779 |
 | 1780 · Direct material transfer composes true high/low contacts | [Frozen assay and full archive](experiments/1780-native-direct-contact-material-transfer/) | Real bracing retains old live support, endpoint-only fails144; ordinary exact current-scope planning still wins. | 1780 |
+
+[Consolidation 178](consolidations/178.md) covers 1771–1780, including [actual continuous force under material transfer](calibration/paired-178/RESULT.md). Resume from [1781](frontier/1781-protocol.md).

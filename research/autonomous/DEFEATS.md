@@ -422,3 +422,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Genuine dual faces on one body remain bounded by peak sum, independent cuts, physical withdrawal rights, and continuity through real transport (1764–1766).
 - True instantaneous spare pressure cannot certify continued contention-free coexistence; hidden source, real shortcut/warning delay and changing physical scope defeat previously correct reports (1767–1769).
 - Correctly reading old path does not choose next independent role. Common compatible prework removes the warning requirement only if it can occupy the relevant physical setup space at the right time (1770 and paired 177).
+
+## 1771–1780 · Material shape is useful only at actual contact
+- Genuine transit removes a static waiting place only if optional preparation can be truthfully refused without forcing late physical admission; actual empty old return may buy that option, but occupied/blocked/late return cannot (1771–1772).
+- An authentic unused return is not proof of a later fit or an intact shape. An irreversible successful mold can erase the next real orientation (1773–1774).
+- Real unloading must occur and physically retain neutral; stored work cannot always overcome obstruction, and early reset can mar an already correct repeating state (1775–1776).
+- Repeated true high-face contact can physically optimize upper fit while eroding actual lower support needed by a new or continuing role. Genuine retained scrap does not imply reachable repair (1777–1778).
+- Bare silence cannot select a missing fit. Physical short sweep only works through existing unobstructed geometry. Transfer endpoints and material count do not prove continuous weighted old support (1779–1780 and paired 178).
