@@ -1,0 +1,11 @@
+{
+  "ident": 1641,
+  "slug": "native-contact-sufficiency",
+  "verdict": "Ordinary push topology fixes boundary identities at restored closure; all screened wrong boundary roles are irreversible.",
+  "bundle_sha256": "4e2706772ca43162dbc30f9084ae0de98105e7ae7c51bd214b0ea31eaed28d0e",
+  "bytes": 7935,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1885,3 +1885,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1640 · Boxoban branching preparation | [Frozen assay and full archive](experiments/1640-native-boxoban-branching-preparation/) | Two common preparations tie in minimax at 55 but only one preserves the other branch at its 51-work optimum. | 1640 |
 
 [Consolidation 164](consolidations/164.md) covers studies 1631–1640. It includes the [first matched rediscovery comparison](calibration/paired-164/RESULT.md); no allocation change. Resume from [1641](frontier/1641-protocol.md).
+| 1641 · Boundary identity and physical sufficiency | [Frozen assay and full archive](experiments/1641-native-contact-sufficiency/) | Push-only rectangular boundary order prevents all wrong boundary roles at exact closure in the four frozen layouts; no contact policy was tested. | 1641 |
