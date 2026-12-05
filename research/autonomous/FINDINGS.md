@@ -474,3 +474,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 188 · Genuine current output is compatible with several different next-operation contracts
 
 [Consolidation 188](consolidations/188.md) and [paired replay](calibration/paired-188/RESULT.md). Within the fixed, verified reflected-output family, even actual subsequent ready time cannot distinguish many physical poses, so retaining their identities is unnecessary there. An independently exposed later operation can require a new distinction. Achieving today's output with an absorbing operand does not manufacture evidence about a hidden old value; real closure and scoped material access change what can be done.
+
+## 189 · Recognition does not restore options by itself
+
+[Consolidation 189](consolidations/189.md) and [paired replay](calibration/paired-189/RESULT.md). In finite replayed moving-body and spring-carriage substrates, present output equivalence, early observable differences and affordable future service are separate. A real repair may recover the entire tested service contract without recovering the same physical pose. Ordinary matched material/time controls still bound or defeat the integrated local mechanisms.

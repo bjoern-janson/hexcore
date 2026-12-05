@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 178, studies 001–1780 are published. Resume from the [1781 frozen paired live force assay](frontier/1781-protocol.md).
-2. The first 1780 studies are consolidated. Consolidate at 1790 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 189, studies 001–1890 are published. Resume from the [1891 frozen physical return race](frontier/1891-protocol.md).
+2. The first 1890 studies are consolidated. Consolidate at 1900 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -579,3 +579,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1881, can a genuinely new physical outlet make a hidden pose useful?
 
 [Consolidation 188](consolidations/188.md) checks output/time equivalence of real old closures without promising unrestricted future equivalence. The [next frozen test](frontier/1881-protocol.md) exposes a truly new route and tests whether an unanticipated use can exploit previously irrelevant physical state with matched old service, ordinary local probing and actual work.
+
+## Current: 1891, can an actual return race replace timing measurement?
+
+[Consolidation 189](consolidations/189.md) finds a verified early timing witness in archived traces but real action can still be unaffordable. The [next frozen protocol](frontier/1891-protocol.md) challenges observer-supplied time: a genuinely competing reference pulse may replace measured timestamps only while its independently priced physical ordering and control arrival remain adequate. Stop retuning the tested hinge exploration; its stronger ordinary baselines survived.

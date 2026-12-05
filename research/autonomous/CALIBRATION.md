@@ -71,3 +71,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 187 pair](calibration/paired-187/RESULT.md): archived material preparations sometimes add and remove different future roles at once. New physically installed truth gates show a comparable early deadline advantage with separately demonstrable loss of ready spare, then lose the advantage at longer checked horizons. No standing allocation changed.
 
 [Consolidation 188 pair](calibration/paired-188/RESULT.md): archival full timed quotient finds no extra relevance of the hidden pose in that verified scope. Fresh independently changed route opportunities do make same-old-output worlds differ in time-bound constructive choices; a genuine probe often arrives too late. No permanent allocation adjustment.
+
+[Consolidation 189 pair](calibration/paired-189/RESULT.md): retrospective earlier timing is present in all 1,174 named archived delivery distinctions; independent forward work shows genuine receipt timing can still be too late to matter. Matched caps, prior-art boundary, no permanent allocation change.

@@ -1,0 +1,140 @@
+Canonical autonomous branch 4ac5914ce74aa1fe850fff7441d29db2826f800c
+41 Git blob identities authenticated against GitHub; isolated archive extraction.
+Main independently unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+MATCHED-CONTROL.md: OK
+MATCHED-CONTROL.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+closing1872.py: OK
+source188-poses.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1881-native-hidden-pose-new-role-contact: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+EXOGENOUS-CUE-CORRECTION.md: OK
+EXOGENOUS-CUE-CORRECTION.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+closing1872.py: OK
+outlet1881.py: OK
+source188-poses.json: OK
+raw.json: OK
+check.py: OK
+verify1872.py: OK
+verify1881.py: OK
+verification.json: OK
+replay.sh: OK
+diagnostic-delayed-cue.py: OK
+diagnostic-delayed-cue.json: OK
+1882-native-novel-outlet-standby-scope: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+outlet1881.py: OK
+source1882-selected.json: OK
+raw.json: OK
+check.py: OK
+verify1881.py: OK
+verification.json: OK
+replay.sh: OK
+1883-native-outlet-coupled-activation: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+closing1872.py: OK
+outlet1881.py: OK
+posed188.json: OK
+raw.json: OK
+check.py: OK
+verify1881.py: OK
+verify1872.py: OK
+verification.json: OK
+replay.sh: OK
+1884-native-swept-outlet-standby: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+posed188.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1885-native-outlet-contact-recovery: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+collision1871.py: OK
+contact1885.py: OK
+posed188.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1886-native-completion-bootstrapped-outlet-exploration: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+collision1871.py: OK
+contact1885.py: OK
+posed188.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1887-native-mixed-role-observability: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+collision1871.py: OK
+contact1885.py: OK
+posed188.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1888-native-silent-stroke-latent-readout: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+collision1871.py: OK
+original1888.py: OK
+posed188.json: OK
+readout1888.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1889-native-recognition-residual-contract: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+collision1871.py: OK
+original1888.py: OK
+original1889.py: OK
+posed188.json: OK
+readout1888.json: OK
+readout1889.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1890-native-same-stroke-residual-repair: archive + 2 internal seals and replay passed
+10 verified studies
