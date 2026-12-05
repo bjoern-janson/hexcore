@@ -1,0 +1,11 @@
+{
+  "ident": 1816,
+  "slug": "native-routing-temporary-bypass",
+  "verdict": "A genuinely separate auxiliary route creates constructive reach only by carrying essential old service; its same-slot alias, true cut and insufficient fan-out defeat.",
+  "bundle_sha256": "797728a482ae880522470f4be58264c7e3512d1667d4a9901e7e339ed4964153",
+  "bytes": 8026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
