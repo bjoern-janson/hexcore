@@ -1,0 +1,11 @@
+{
+  "ident": 1810,
+  "slug": "native-live-configuration-residual-integration",
+  "verdict": "Genuinely embodied configuration can preserve useful live repair options but ordinary matched normalization and paid storage wins overall; actual scope and access remain decisive.",
+  "bundle_sha256": "174f069ed1687722831111ca3bcab82bf7e50b0c4cc5754c90537dc3d0db2cb3",
+  "bytes": 17739,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
