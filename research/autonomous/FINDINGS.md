@@ -373,3 +373,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **1571–1580 · Real emitted action and actual receipt differ.** True protected exploratory reach, authentic local refusal and independently valid current authority can combine under real time/custody constraints. [Bounded findings](consolidations/158.md).
 
 - **1581–1590 · True neutral transit can remove intermediate fit tests; usable capacity still depends on ongoing duties.** A genuine moving standby can substitute for some duplicate support when it can be reparked during actual coverage overlap. [Bounded findings](consolidations/159.md).
+
+- **1591–1600 · Real neutral preparation and local reserve only compose with actual intermediate support.** No forecast is needed within the verified envelope; co-handoff, true rate, paid stock and alternate topology can substitute conditionally. [Bounded findings](consolidations/160.md).

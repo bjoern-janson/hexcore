@@ -1823,3 +1823,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 158](consolidations/158.md) covers studies 1571–1580. [Integration 145](integration/scope-safe-result/) tests physical exploratory bridge, retry stock and qualified role. Resume from [1581](frontier/1581-protocol.md).
 
 [Consolidation 159](consolidations/159.md) covers studies 1581–1590. [Integration 146](integration/loaded-neutral-standby/) tests genuine moving standby and loaded transit under both incumbent duties. Resume from [1591](frontier/1591-protocol.md).
+
+[Consolidation 160](consolidations/160.md) covers studies 1591–1600. [Integration 147](integration/scope-safe-neutral-reserve/) tests real neutral preparation and safe physical reserve. Resume from [1601](frontier/1601-protocol.md).

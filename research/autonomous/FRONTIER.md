@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 159, studies 001–1590 are published. Resume from the [1591 continuous standby conflict preflight](frontier/1591-protocol.md).
-2. The first 1590 studies are consolidated. Consolidate at 1600 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 160, studies 001–1600 are published. Resume from the [1601 untuned physical constraint preflight](frontier/1601-protocol.md).
+2. The first 1600 studies are consolidated. Consolidate at 1610 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline

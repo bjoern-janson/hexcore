@@ -1,0 +1,2 @@
+# Integration 147: scope-safe neutral reserve
+[Study 1600](../../experiments/1600-native-scope-safe-neutral-reserve-integration/) integrates real reserve limits, fixed old tenure, neutral prepositioning and genuine possible future cuts. Speedful bypass can defeat the reserve assumption; a real slower profile or different paid stock recovers the scoped calculation. [Consolidation 160](../../consolidations/160.md).

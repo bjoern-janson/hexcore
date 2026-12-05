@@ -377,3 +377,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 158](consolidations/158.md) separates honest outcome, genuine availability, actual commitment and scoped authority in physical feedback.
 
 [Consolidation 159](consolidations/159.md) prices real neutral transit and transferable incumbent capacity separately from static compatibility.
+
+[Consolidation 160](consolidations/160.md) tests continuous physical handoff, bounded disturbance, true obligations and neutral route preparation.

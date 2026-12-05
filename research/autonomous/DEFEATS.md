@@ -362,3 +362,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1571–1580 · Feedback is not authority, support or feasibility.** Conventional positive table beats new additive contact; historically missing physical cases do not become observed by repeated feedback; unique unused return does not certify receiver scope. [Defeats and work](consolidations/158.md).
 
 - **1581–1590 · Rearrangement and compatibility are distinct.** A compatible final assignment does not assure a physically passing path, a safe intermediate old role, or useful knowledge for selecting a control mode. Extra vacancy and nominal switching do not supply real transport. [Defeats and costs](consolidations/159.md).
+
+- **1591–1600 · Safety at endpoints and nominal reach do not certify live service.** Required overlap cannot be produced by serial control in the same scope; best passive reserve laws fail beyond their physical envelopes; a fast shortcut can fail even with correct useful endpoints. [Scoped defeats](consolidations/160.md).
