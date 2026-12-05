@@ -1578,6 +1578,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1572 · Silent failure learning scope | [Frozen assay and full archive](experiments/1572-native-silent-failure-learning-scope/) | Real typed refusal can restore safe contingent handling; absent and dangerous actuators remain constraints. | 1572 |
 | 1573 · Feedback censorship and transfer | [Frozen assay and full archive](experiments/1573-native-feedback-censoring-transfer/) | Real availability can mask opposed future preferences indefinitely; conditional support is the relevant premise. | 1573 |
 | 1574 · Real opening for feedback support | [Frozen assay and full archive](experiments/1574-native-real-opening-for-feedback-support/) | Real movement makes blocked evidence possible, while branch service, hold and return remain distinct. | 1574 |
+| 1575 · Authentic exploration support design | [Frozen assay and full archive](experiments/1575-native-authentic-exploration-support-design/) | Real spread of exploration lowers risk before bounding every hidden completion; true inaccessible support remains. | 1575 |
 
 ## Consolidation rule
 

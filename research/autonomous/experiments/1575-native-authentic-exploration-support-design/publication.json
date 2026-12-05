@@ -1,0 +1,11 @@
+{
+  "ident": 1575,
+  "slug": "native-authentic-exploration-support-design",
+  "verdict": "Physically opening more useful cohorts can lower expected regret; exact certainty is a different decision requirement.",
+  "bundle_sha256": "c5186a869a89dfa769286b44b44367a2e89ba90dda3b3dcf8774e6fb6e026b1a",
+  "bytes": 8378,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
