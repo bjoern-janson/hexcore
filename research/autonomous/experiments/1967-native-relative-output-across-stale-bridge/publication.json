@@ -1,0 +1,11 @@
+{
+  "ident": 1967,
+  "slug": "native-relative-output-across-stale-bridge",
+  "verdict": "bounded mechanism elimination, matched conventional control ties",
+  "bundle_sha256": "7a775859832a282c0782d4ee3e2c15c0fec01de2b9b181f8852c6bba78df5c33",
+  "bytes": 12717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
