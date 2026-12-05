@@ -1,0 +1,11 @@
+{
+  "ident": 1764,
+  "slug": "native-same-seat-two-live-b-interfaces",
+  "verdict": "True co-mounting can eliminate a separately occupied support seat but retains two physical faces, sum capacity and shared commitment.",
+  "bundle_sha256": "4302c9184a29b07f950141dd76fca145035769dfc8ccd52c268ce0f49643f8f4",
+  "bytes": 14597,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

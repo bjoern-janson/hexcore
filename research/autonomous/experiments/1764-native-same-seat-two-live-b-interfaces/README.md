@@ -1,0 +1,12 @@
+# 1764 · One real body can supply two live faces if the interface actually changes
+
+**Conditional integration with fixed material.** The 230 pinned 1762 preparations place four real support bodies, including one in a genuinely independent B socket and three around the protected primary. The ordinary original layout cannot maintain that B socket and also staff the physically separate old B seat with four. This assay instead physically moves the reconnectable old receiver to a real second face of the actual branch body. It does not declare the old ring seat satisfied remotely without a coupling. The new layer has genuine separate receiver paths and a common upper load, so one body's genuine contact geometry can provide both duties only below its actual demand limit.
+
+- With true available force capacity **2**, one co-mounted body serves both receivers only for the (1,1) joint load: all 230 prepared layouts once the connector can actually arrive.
+- At capacity **3**, it also passes (1,2), giving 460 successes across the two eligible profiles; it cannot provide (2,2). A separate fifth piece supports all 690 profile/layout combinations in the unchanged arm.
+- The direct physical mouth completes that real connecting movement in one step; the adjacent-mouth version cannot do so until its second real step. Either independent receiving-path cut defeats important overlapping support. A matching site label or a body physically near the connector does not create its missing old line.
+- When the original away job truly ends, an ordinary separate old receiver permits branch-body withdrawal. The co-mounted piece must remain if it is still serving old B. Thus capacity donated to actual simultaneous support can consume a later movement option.
+
+Same material count differs from same supported geometry, physical load capacity or later ownership. The original honest old and away roles remain distinct and continuously active after joining; no new material or hidden service path is supplied in the co-mount arm other than the explicit physical moving connector and its genuinely rated two faces. This is a bounded fixture and not claim that retaining a cut service can always be replaced by merging supports.
+
+**Replay.** Frozen protocol, pinned actually prepared source cases, real connector motion and separate new-load and actual receiver-cut controls, plus independent physical path and active-receiver accounting. Run `bash replay.sh` (Python 3).
