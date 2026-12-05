@@ -1,0 +1,11 @@
+{
+  "ident": 1668,
+  "slug": "native-signal-walk-overlap",
+  "verdict": "Authentic shared walking overlaps incoming direct cue, restoring 22 one-bit windows without retention and 38 with one waiting bit.",
+  "bundle_sha256": "469ba7417a6d792198c9037065a88ed53b06e5a6b6fcbfce9d4e34ded59791d5",
+  "bytes": 18248,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
