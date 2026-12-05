@@ -1,0 +1,11 @@
+{
+  "ident": 1840,
+  "slug": "native-local-bypass-keyed-integration",
+  "verdict": "A genuinely optional direct branch removes hub crossings; automatic local capture can break real service when roles differ.",
+  "bundle_sha256": "e9ea751b70ea6869c9f62663aa732bc9e88d800b0ada66db9bc3295ca3291520",
+  "bytes": 107626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
