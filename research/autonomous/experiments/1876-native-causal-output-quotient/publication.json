@@ -1,0 +1,11 @@
+{
+  "ident": 1876,
+  "slug": "native-causal-output-quotient",
+  "verdict": "Current correct action may not identify the hidden input, but later actual correction can need the distinction or an affordable fresh callback.",
+  "bundle_sha256": "5b76242751f7667880d335294c86086a388247133c1ea8d0662f889e787a7f3f",
+  "bytes": 27004,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
