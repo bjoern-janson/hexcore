@@ -1,0 +1,11 @@
+{
+  "ident": 1897,
+  "slug": "native-residual-head-viability",
+  "verdict": "With one optional real turnaround step, the entire one-job safe set is already invariant in all tested fixed scopes. Actual independent geometry and menus still bind.",
+  "bundle_sha256": "f30fdeaa947989a8b077919ac525681122a96d36c22c7d5f72d9c09f27b551ed",
+  "bytes": 25933,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
