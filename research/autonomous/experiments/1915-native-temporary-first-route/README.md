@@ -1,0 +1,7 @@
+# 1915 · Temporary first passage did not buy a unique option in this pore family
+
+Across 4,860 finite first-route/later-menu fixtures, paying a first old delivery through unformed pores and deferring all physical commitment yields 78 robust next-menu guarantees when old service may truly pause between jobs. Exact paid retention yields 504 in the same 2,430 scopes and covers every temporary success. With a continuously live old-route requirement, the temporary tactic is ineligible; retaining the actual route still guarantees 504. Pay-as-you-go make-before-break overlap yields no additional guarantee in this particular finite menu, despite having actual safe intermediate stock and separately charged remounting.
+
+In each old-obligation arm, ordinary shortest first formation gives 488 guarantees, losing 16 to exact common first-route selection. But no case in this declared menu can be solved with precisely known future branch while lacking a common feasible first choice. The test did not expose a strong commitment trap. This is a genuine bounded failure to find that counterexample, not an unrestricted claim that future relevance is always predictable or that physical commitment never removes options.
+
+Real path costs charge formed build plus traversal, slower raw traversal, and actual edge changes and peak stock during overlap. The later goal is real disjoint service of both old and new endpoints, not their separate reach. A separate path enumerator and cost check validated all 4,860 families and 1,695 distinct suffix geometry keys. Run `sh replay.sh`.
