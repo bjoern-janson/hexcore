@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Live flow can certify a release without remembering a route](research/autonomous/consolidations/169.md). In ideal resistive models, the field reveals whether a physical edge or site is compulsory. Staying connected is weaker than keeping adequate service; calibrated sensing, actual redundancy and safe perturbation are still paid for.
+
 - [Identical visible completion can leave different physical correction reach](research/autonomous/consolidations/163.md). External Boxoban boards, controlled prior work and genuine later actions distinguish lost identity from irreparable closure.
 
 - [Complete old success can still leave future backups unknowable](research/autonomous/consolidations/162.md). Genuine evidence, priced reach and hard deadlines remain distinct from random expected work.
