@@ -1,0 +1,11 @@
+{
+  "ident": 1660,
+  "slug": "native-walking-price-separation",
+  "verdict": "Half walking tariff clears all 547 finite-work failures; independently minimized walks and pushes are incompatible in 3,688 reachable cases.",
+  "bundle_sha256": "d0f10a3d4cdc705fb3390ce92711d20106a938c68752f9ddaaf9c20f9611d230",
+  "bytes": 14200,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
