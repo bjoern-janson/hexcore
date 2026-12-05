@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Evidence can be enough to act without recovering the world](research/autonomous/consolidations/201.md). A common affordable observation is stronger than “some reading distinguishes every pair”; useful physical traces can replace stored data only where the actual next distinction survives.
+
 - [Correct now does not imply correctable later](research/autonomous/consolidations/200.md). A compact exact certificate can pass today and fail every tested revised question in the same domain. Paying for a richer record can preserve future recognition, but not the physical capacity to act.
 
 - [A stable state is not a way back to stability](research/autonomous/consolidations/183.md). A device can keep operating once it is in a good region yet be unable to return after disturbance without missing a real job, even when it knows its starting state.

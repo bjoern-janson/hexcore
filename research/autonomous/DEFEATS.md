@@ -542,3 +542,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Exact original-target residues cannot certify all future targets. Population-scope violations and true delayed material updates defeat even some wider constructions; silent total, empty queue or agreeing endpoints are not sufficient live provenance.
 - Next role reachable after a cut does not imply the old canonical home is reachable. Partial layout evidence beats full recovery only within real probe authority; do not score imaginary short movement.
 - Individually feasible modes and actual completed matching can hide shared preparation and reset infeasibility. No one-pulse sequential substitution for a simultaneous two-act obligation.
+
+## 2001–2010 · Truthful histories require the right physical evidence
+- Distinguishability by a query chosen with knowledge of the pair does not guarantee a legal one-query decision. Scope-sensitive fingerprints with false total or extra cut allow exact aliases.
+- Multiple accurate readings of a single original equilibrium need not bring independent observations. Unchanged supporting duty and visibly powered sensors do not guarantee useful response at a new actual load.
+- A strength saving at both endpoints does not pay for the route between them. Real make-before-break needs independently real concurrent supports or measured physical capacity to carry both.
+- Thermal snapshot, absolute time, meaningful event origin and actual paid correction cannot be substituted for each other. True continuous sensing can respond to the wrong real disturbance. Paid latching and correct semantics are not general passive inference.

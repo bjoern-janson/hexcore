@@ -525,3 +525,8 @@ A carried relative key can replace some central locking limits, but requires phy
 - Actual negative transitions can perform a counter's job only when the physical multiplicity and action remain available. Truthful current observations, costed motion and reset are distinct.
 - Current exactness and transferable exactness separate on literal changed targets in the same alphabet (3 archived old successes, 0/12 alternates for fixed prime). Untuned cyclic carrying passes these 15 scoped targets, at higher unit-dial work. This is coverage across a known family, not prediction.
 - A physical handoff can require common paid preparation that is invisible in all per-caller scores and in ideal knowledge of a future request. Legitimate broader topology can avoid a mount preparation while the actual second actuator and power remain.
+
+## 2001–2010 · Matched local physics and evidence
+- Paid late count authority cuts the minimum retained distinctions, but the selected observation must work for all states in each information cell. A true scalar can certify an exact narrow predicate even if it cannot recover state.
+- Ordinary two-bearing load paths yield a live first moment with no updating register under exact mass/geometry. A real hinge supplies extra response only where installed. Overlap can genuinely remove high intermediate beam strength, preserving duty by paying for actual independent supports.
+- Symmetric positive transport has a provable signed relative trace under equal opposite events. It removes explicit clock from that narrow question; old absolute duty may require the preserved timer or a real old receipt. An armed finite latch does not itself learn the truth of local signal provenance.
