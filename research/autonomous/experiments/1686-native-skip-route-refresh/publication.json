@@ -1,0 +1,11 @@
+{
+  "ident": 1686,
+  "slug": "native-skip-route-refresh",
+  "verdict": "Exact live support survives real interventions; present occupancies recover 36 restored routes an invalidate-only receipt loses.",
+  "bundle_sha256": "f53dd376342a92f4b30652b2232aa7ce0bc7dca58f89ef702a371f2c9353e207",
+  "bytes": 14579,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
