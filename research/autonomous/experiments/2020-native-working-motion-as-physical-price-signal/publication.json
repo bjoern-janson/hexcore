@@ -1,0 +1,11 @@
+{
+  "ident": 2020,
+  "slug": "native-working-motion-as-physical-price-signal",
+  "verdict": "true current mechanical coupling or retained physical constraint replaces paid phase read",
+  "bundle_sha256": "db45eb153a0a48aeace2503ef045c280b0000103c95ed12d2ba66bff3bac08bc",
+  "bytes": 70397,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
