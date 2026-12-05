@@ -1,0 +1,11 @@
+{
+  "ident": 1867,
+  "slug": "native-common-live-detour-prework",
+  "verdict": "An authentic common prefix can move a real route stroke earlier, but old occupancy and genuine early ordinary cues define stronger bounds.",
+  "bundle_sha256": "4c51dfa268c0ccc5f4323f07866d202dd2487b83e2d7b59b90064da6cca1b6e9",
+  "bytes": 17663,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
