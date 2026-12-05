@@ -1,0 +1,7 @@
+# An actual neutral rearrangement can prepare the next work after the first delivery
+
+At the tight eight-tick next limit, a shortest real first completion covers both later requests in 215 cases; merely parking the empty berth after that lifts coverage to 233. Allowing paid placement of other material, while **never moving either completed A/B body** and physically restoring the ordinary footprint before the cue, raises coverage to **301**. That is 68 beyond berth positioning alone. A fixed-berth version reaches 277. No earlier route or old delivered output has been undone in the successful cases.
+
+Exact unrestricted first-route choice still reaches 608. Among the 307 remaining gaps, 61 have a compatible fixed-delivery preparation outside the original first 16-tick budget, while 246 do not have one within the tested extra 16 prep ticks. The remaining cases are not declared unbounded impossibilities. At later budgets 12 and 16, joint neutral prep covers 708 and 946, versus exact 970 and 1,001. Holding *every* ordinary footprint position fixed at every step prevents genuine token movement into vacancies, leaving only actual empty-berth travel; holding just the two real delivered bodies is a different scope.
+
+The help is physical preparatory work before a cue, not another stored role prediction. This is a true unchanged-service mechanism within the declared signed receipt and body scope, not a learned chooser. Independent weighted search validates literal preparations, incompatible holds and time-only failures. `bash replay.sh` preserves the replay.

@@ -1,0 +1,11 @@
+{
+  "ident": 1726,
+  "slug": "native-neutral-postcompletion-prep",
+  "verdict": "Real ordinary-body preparation restores 68 more later choice menus after the same first success without moving its delivered bodies.",
+  "bundle_sha256": "766b2e942408bcc8a8efdaaca4678add0c77d73073ed43951aafbcab34304136",
+  "bytes": 41736,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
