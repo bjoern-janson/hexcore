@@ -1,0 +1,11 @@
+{
+  "ident": 1657,
+  "slug": "native-wide-room-live-certificate-transfer",
+  "verdict": "The 4\u00d76 held-out cohort retains exact unbounded classification but 547 physically viable roles exceed the work cap.",
+  "bundle_sha256": "9cad60ab52f7c526f57f7b838929e529f26aaea3c00dbefc90645722dafa49e2",
+  "bytes": 18940,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
