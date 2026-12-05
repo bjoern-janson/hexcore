@@ -1,0 +1,21 @@
+{
+  "active_Y_leading_monomials": 9,
+  "competing_integer_lower_bound": 2436,
+  "invertible_row_subsets": 7,
+  "matrix_cycles": 32768,
+  "missing_support_negative_control": 256,
+  "scope": "local source and target checks only; no source-to-target global coefficient",
+  "source_bound": 2400,
+  "source_rank_one_counts": [
+    4,
+    5
+  ],
+  "two_chart_cases": 256,
+  "zero_defect": {
+    "000": 1954,
+    "001": 31,
+    "010": 31,
+    "100": 31,
+    "111": 1
+  }
+}
