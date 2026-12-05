@@ -1,0 +1,11 @@
+{
+  "ident": 1856,
+  "slug": "native-moving-boundary-guard-width",
+  "verdict": "No transition stock penalty or straddle benefit appears in the named one-patch family; static compatible guard placements already achieve the bound.",
+  "bundle_sha256": "a36059c1cc7dbb5eb0d453148d9d5bc6a344717c0d2db6cb053724a17c1e7965",
+  "bytes": 16877,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
