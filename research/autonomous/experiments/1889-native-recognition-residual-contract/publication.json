@@ -1,0 +1,11 @@
+{
+  "ident": 1889,
+  "slug": "native-recognition-residual-contract",
+  "verdict": "One-slot restoration preserves original contracts beyond exact geometric undo; contingent over shared repair adds none in this bounded family.",
+  "bundle_sha256": "83e154a97fe4b0d247bd709152667aa1615b85cba932fbc93c6b7e72bf977bd5",
+  "bytes": 210678,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
