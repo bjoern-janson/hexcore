@@ -1,0 +1,11 @@
+# 1941 · A real return rail can replace the inverse only if the emitted body is the whole missing displacement
+
+All 798 clockless nonlinear locality cases from 1940 were tested. The actual output body is withdrawn before any reset. A direct rail may replace that body in a genuine vacant socket only; the original particles and admission mouths must be restored before the next job.
+
+**Physical result.** A single calibrated physical destination would restore exact custody in 660 of the 798 cases before timing or mounting limits. In the other 138, at least one other body remains displaced; even true knowledge of the emitted body’s home does not fix that. If the restored socket may not be an input mouth, fewer fixed rails can help. A real uniquely empty adjacent socket is not generally equivalent to the correct socket, and visiting more available sockets doesn't solve residual displacement.
+
+**Frozen deadline table.** Across 7,182 geometry/mount/deadline families, ordinary return plus paid inverse succeeds on all 16 two-job words in 3,645; best fixed direct rail succeeds in 2,030, a truthful paid origin-only probe in 681, one unlabelled near-vacancy return in 245, and the withheld-return foil in zero. No direct strategy uniquely wins on the frozen even budgets. The ordinary inverse needs no extra return rail mount; fixed rails use one and the vacancy and paid probe interfaces need two. The fixed rail is a calibrated ordinary comparator, not a local inference policy.
+
+**Post-hoc sensitivity, clearly separate.** In 217 physical cases a capable fixed direct rail saves a full worst-case movement by genuinely replacing the extra step. These all fit an odd budget of 7 where ordinary inverse requires 8; the frozen 4/6/8 sampling cannot see that advantage. This is branchwise exact under the priced geometry, not a new held-out result or a reason to discard the original negative. The inverse selection is removed only if its restoration work is already in the genuine physical path; no open-ended learning or self-routing is implied.
+
+An independent tagged-vector checker restores the same actual particles, and verifies all 804,384 two-job policy words. It separately records the odd-threshold sensitivity. Run `sh replay.sh` (Python standard library, POSIX shell and sha256sum).

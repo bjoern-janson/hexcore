@@ -2247,3 +2247,4 @@ Consolidation 193 verified studies 1921–1930 and checked latent fault margin o
 | 1940 · Pore locality escape | [Frozen assay and full archive](experiments/1940-native-pore-locality-escape/) | Real priority output computes robust nonlinearity only when both inputs physically enter the productive footprint; paid restoration and native output authority remain. | 1940 |
 
 Consolidation 194 verified studies 1931–1940 and compared latent schedule support with independently tested physical directional progress. See [consolidation](consolidations/194.md) and [paired replay](calibration/paired-194/RESULT.md).
+| 1941 · Constitutive pore recapture | [Frozen assay and full archive](experiments/1941-native-pore-constitutive-recapture/) | Real direct recapture can replace a separate inverse when no second body must be restored; even budgets tie or favor the ordinary control. | 1941 |

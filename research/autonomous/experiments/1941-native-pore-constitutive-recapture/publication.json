@@ -1,0 +1,11 @@
+{
+  "ident": 1941,
+  "slug": "native-pore-constitutive-recapture",
+  "verdict": "Bounded physical direct restoration, structural residual displacement, and separately marked odd deadline sensitivity.",
+  "bundle_sha256": "302d63c7ab07cba880087afc9a185a13306e1ce1127e90ccb26233c58b745e5f",
+  "bytes": 181027,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
