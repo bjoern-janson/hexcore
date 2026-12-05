@@ -1,0 +1,11 @@
+{
+  "ident": 1951,
+  "slug": "native-walking-agreement-probe",
+  "verdict": "Bounded mobile role-independent probing; removes explicit address in scope but adds ordered travel and true freshness requirements.",
+  "bundle_sha256": "7a057c78ae3a9e12622e0e201a19b567a924a05b52e14f8fae81864a89e1a5a2",
+  "bytes": 17511,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

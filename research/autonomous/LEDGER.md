@@ -2259,3 +2259,4 @@ Consolidation 194 verified studies 1931–1940 and compared latent schedule supp
 | 1950 · Relative contact custody | [Frozen assay and full archive](experiments/1950-native-relative-contact-custody/) | Old relative contacts plus one ambiguous actual probe can recover roles on an accessible odd cycle; a path, even ring, or hidden local change defeats the tested guarantee. | 1950 |
 
 Consolidation 195 verified studies 1941–1950 and compared latent adaptive probing with independently generated real probe graphs and cuts. See [consolidation](consolidations/195.md) and [paired replay](calibration/paired-195/RESULT.md).
+| 1951 · Walking agreement probe | [Frozen assay and full archive](experiments/1951-native-walking-agreement-probe/) | Actual walking parity replaces a stored address in scope; twin fresh contacts recover some hidden local flips at real cost. | 1951 |
