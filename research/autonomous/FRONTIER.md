@@ -611,3 +611,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1961, can a real held contact serve two actual owners without duplicating read work?
 
 [Consolidation 196](consolidations/196.md) locates a retrospective read-sharing dependency in most archived concurrent local gains. The [next frozen protocol](frontier/1961-protocol.md) tries to realize a genuinely held same-access witness without obscuring ownership, change or shared service bottlenecks.
+
+## Current: 1971, can genuine work measurement replace selected history?
+
+[Consolidation 197](consolidations/197.md) separates exact success, scoped truth and physically affordable continuation. The [next frozen protocol](frontier/1971-protocol.md) tests a live work reservoir as evidence, versus separately paid instrumentation, actual background flux and true inverse and backup operations.

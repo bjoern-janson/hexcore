@@ -1,0 +1,113 @@
+Authenticated 41 source blobs at 47453155f7281e3917bfc1f93be074bdba3e9103 against exact Git object hashes.
+Verified main unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1961-native-same-contact-shared-witness: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1962-native-scoped-witness-through-unrelated-change: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1963-native-executed-dependency-receipt: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1964-native-recycled-receipt-generation: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1965-native-receipt-held-generation-palette: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1966-native-scoped-stale-edge-recovery: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1967-native-relative-output-across-stale-bridge: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1968-native-symmetry-of-actual-coupled-repair: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1969-native-relative-repair-historical-service: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1970-native-live-geometry-instead-of-order-memory: archive + 4 internal seals and replay passed
+10 verified studies

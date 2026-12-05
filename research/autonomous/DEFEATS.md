@@ -514,3 +514,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Real local invalidation can leave unaffected edges ready, while an unknown missed update can make an apparently ready record false. An information-only receipt does not complete an action (1955–1956).
 - Literal same-body receipt does not guarantee same usable relative face or neutralization. Common motion, true local seat priming, and per-owner transfer are physically different resources. Shared exclusive capacity is not unlimited (1957–1960).
 - The old local-read comparison did not realize a single measurement that is physically shareable across arbitrary concurrent actors. On removing that grant, 1,419 of 1,488 old concurrent strict gains disappear (paired check).
+
+## 1961–1970 · Stale authority, relative scope and surviving geometry
+
+- A correct receipt before commit does not certify the physical authorization at commit; same values and small wrapping tags leave real wrong-release aliases. A true held resource can consume independent service.
+- Globally decoding all signs is unnecessary for some individual or relative tasks, but a one-bit current observation cannot guarantee two unconstrained absolute outputs. Independent real observations, routes, or redundant geometry are not free.
+- Visible success and identical paid work do not imply next-action legality. Contact closure leaves midpoint and can erase old order; copying the final state cannot restore old order. A physical side clip ties conventional location-matched access and costs a real clearance stroke.
+- Not writing a historical register can work by keeping displacement, but the result does not survive a real crossing, tight uninterrupted support, or restoration past rated reach.
+- Two selected comparator receipts certify one source-scope query, not universal undo. The claim that all three receipts are necessary for undo is defeated if an independently accessible present counter and one receipt provide equivalent information.
