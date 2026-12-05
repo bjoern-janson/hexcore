@@ -1,0 +1,11 @@
+{
+  "ident": 1616,
+  "slug": "native-veto-complement-memory",
+  "verdict": "Two true cheaply witnessed vetoes select their complement on a four-socket frame; wider or mutable scope defeats guaranteed geometry.",
+  "bundle_sha256": "b0d199bd7d609cb19f4a8f72b868a5e3516d29257a2932b76137edd16ced12b0",
+  "bytes": 55990,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
