@@ -1,0 +1,11 @@
+{
+  "ident": 1737,
+  "slug": "native-contact-armed-residual-seam",
+  "verdict": "An authentic first arrival can arm a later stock-only seam for most two-request rescues, but does not support recurrence generally.",
+  "bundle_sha256": "30afd04abdaab8c596e4d242aac5749f8042d6b19ba842832e2bb74291e367ac",
+  "bytes": 30132,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
