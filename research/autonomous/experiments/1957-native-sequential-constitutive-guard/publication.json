@@ -1,0 +1,11 @@
+{
+  "ident": 1957,
+  "slug": "native-sequential-constitutive-guard",
+  "verdict": "Bounded two-stage constitutive composition; orientation and actual rearm survive as requirements.",
+  "bundle_sha256": "45465c06cb79c16acc0094a2f8cca4aa55feca23e50aa204245d9fa737ce7883",
+  "bytes": 15174,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
