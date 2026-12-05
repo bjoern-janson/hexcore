@@ -1,0 +1,11 @@
+{
+  "ident": 1561,
+  "slug": "native-lived-return-linear-affordance",
+  "verdict": "Authentic returned linear affordances may shrink held-out reachable operators when they displace a useful graph.",
+  "bundle_sha256": "7c282312ee769c554f84f9f9a65881911bc757cac42723b9ba82809c17ee83e8",
+  "bytes": 12927,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

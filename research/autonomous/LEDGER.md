@@ -1564,6 +1564,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1558 · Temporal spectator contact cover | [Frozen assay and full archive](experiments/1558-native-temporal-spectator-contact-cover/) | Real timing and distinct tick assignment break static opportunity guarantees; paid pins/width can recover some. | 1558 |
 | 1559 · Spectator pair role option | [Frozen assay and full archive](experiments/1559-native-spectator-pair-role-option/) | Real earlier matching needs qualified later reach; paid true mobility or wider interfaces preserves more options. | 1559 |
 | 1560 · Earned catalyst scope integration | [Frozen assay and full archive](experiments/1560-native-earned-catalyst-scope-integration/) | Real capture, unknown role and gate coexist only with qualified reach and enough old scope. | 1560 |
+| 1561 · Lived linear affordances | [Frozen assay and full archive](experiments/1561-native-lived-return-linear-affordance/) | True extra local returns can make a finite gate basis less expressive; ordinary receipt selection ties. | 1561 |
 
 ## Consolidation rule
 
