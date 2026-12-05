@@ -1554,6 +1554,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1548 · Passive threshold under finite slope | [Frozen assay and full archive](experiments/1548-native-slope-limited-passive-clamp/) | Real threshold lowers dissipation without reducing sharp necessary response slope; tolerance has its own cost. | 1548 |
 | 1549 · Finite capacitive load service | [Frozen assay and full archive](experiments/1549-native-finite-capacitive-loaded-service/) | DC threshold at the cold limit never completes; paid precharge or safe source headroom can help. | 1549 |
 | 1550 · Earned capacitive option integration | [Frozen assay and full archive](experiments/1550-native-earned-capacitive-option-integration/) | Real productive precharge, protected old clamp and movable new service coexist under finite transfer scope. | 1550 |
+| 1551 · Reversible exhaust option | [Frozen assay and full archive](experiments/1551-native-reversible-exhaust-option/) | Reset can export recoverable options, but source ordering, joint access and cold marks still constrain them. | 1551 |
 
 ## Consolidation rule
 

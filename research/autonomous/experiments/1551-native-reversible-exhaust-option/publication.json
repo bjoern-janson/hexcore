@@ -1,0 +1,11 @@
+{
+  "ident": 1551,
+  "slug": "native-reversible-exhaust-option",
+  "verdict": "Physically reversible reset moves information; real cold collector and permitted exhaust access determine any recoverable role.",
+  "bundle_sha256": "2fb90d3c67f6f5e013a5eda9991e337c9d1ab89335f7393a6477778e174d332b",
+  "bytes": 7908,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
