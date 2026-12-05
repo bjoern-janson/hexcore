@@ -1,0 +1,11 @@
+{
+  "ident": 1961,
+  "slug": "native-same-contact-shared-witness",
+  "verdict": "Bounded genuinely shared held read, with actual contention and release costs and matched ordinary reuse.",
+  "bundle_sha256": "e272aeb8bb954853e4e92d5fe968897bd25abb9f46be5ea5ec0c97c106489e99",
+  "bytes": 9784,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
