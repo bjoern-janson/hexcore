@@ -1,0 +1,11 @@
+{
+  "ident": 1814,
+  "slug": "native-live-routing-overlap-capacity",
+  "verdict": "Two real independent make-before-break contacts replace a whole cycle's simultaneous retargeting at priced extra topology; one serial overlap fails under independent inputs.",
+  "bundle_sha256": "3e8bdd0827523756aca388df4d398f43e5191f17256def95ce781240d2990240",
+  "bytes": 18632,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
