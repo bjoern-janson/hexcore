@@ -1,0 +1,11 @@
+{
+  "ident": 1556,
+  "slug": "native-spectator-duty-window",
+  "verdict": "Equal spectators cannot keep uninterrupted incumbent equality while reused; finite outage buys more reach.",
+  "bundle_sha256": "96685fade1f8c503f5686eedf3ab25283ad1df7563d15edd0491c083bc65eed7",
+  "bytes": 7472,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
