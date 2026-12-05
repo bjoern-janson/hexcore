@@ -1,0 +1,11 @@
+{
+  "ident": 1609,
+  "slug": "native-weighted-motion-information",
+  "verdict": "Real positive weighted graph distances give exact outlet-only motor work under unrestricted serial transpositions; vacancy restrictions and upstream sensing defeat extrapolation.",
+  "bundle_sha256": "cb7137d477efa54772fefe456395c2b4725fb1d208d7a0f6638c115725b6747c",
+  "bytes": 36536,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
