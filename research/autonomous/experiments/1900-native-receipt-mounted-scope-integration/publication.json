@@ -1,0 +1,11 @@
+{
+  "ident": 1900,
+  "slug": "native-receipt-mounted-scope-integration",
+  "verdict": "True contact-mounted shim fails to add any recurrent service with paid actuator and demounting; conventional early access or committed permanent brace are stronger.",
+  "bundle_sha256": "bf32db99940741a4f2b80fef5d7cd3725fb91d5ef1d619028a8371d9001250b4",
+  "bytes": 80886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
