@@ -1,0 +1,7 @@
+# Physical recurrence defeats fixed early and late contact windows together
+
+Both previous visible aliases admit the same exact **10-work, two-push initial return cycle**. Their verified terminal return cycles cost **14** and **10** work respectively and also produce two real pushes each. On both ends the avatar and each individual crate return exactly. No body, sensor, identity evidence or control operation is added or silently reset. The original middle histories still have equal actual elapsed work and push counts, and the same final visible board. One correction still costs 16 steps; the other is physically unreachable under ordinary pushes.
+
+For any fixed finite count m of initial contacts and n of latest contacts, prepend ceil(m/2) initial cycles and append ceil(n/2) terminal cycles, identically in both histories. All retained observations then come from shared physical cycles; the middle divergence is invisible to that pair of windows. Unlike passive forgetting by clock, a real sequence of observed interactions advances the two windows. The proof uses exact return states; independent forward stepping checks several repetition combinations and the fixed late repair. It does not rule out a selective earlier record, full-stream aggregate statistics, or a method that exploits distinct topology or bounded lifetime. It is not a classification result or evidence of spontaneous learning.
+
+Run `bash replay.sh` to reproduce both cycles and checks.
