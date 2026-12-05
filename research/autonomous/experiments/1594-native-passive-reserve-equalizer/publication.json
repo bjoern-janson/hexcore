@@ -1,0 +1,11 @@
+{
+  "ident": 1594,
+  "slug": "native-passive-reserve-equalizer",
+  "verdict": "Finite real reserve equalization handles slow shifts but can be worse than fixed split on abrupt reversal.",
+  "bundle_sha256": "aa3819c010870d0102063cd33ee1e815e40f20add2b80336afd1ce77cd1e5835",
+  "bytes": 7565,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
