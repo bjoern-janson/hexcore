@@ -1,0 +1,11 @@
+{
+  "ident": 1879,
+  "slug": "native-situated-residue-reuse",
+  "verdict": "Reading the same physical receipt at its actual new port can remove a return journey; mixed ports and independent sensing bound generalization.",
+  "bundle_sha256": "2058e9c4b51a6d66b81db3f2c1d5b23531e1f5374a39a64432b52d9047106ede",
+  "bytes": 9998,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
