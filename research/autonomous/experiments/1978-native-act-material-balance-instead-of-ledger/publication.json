@@ -1,0 +1,11 @@
+{
+  "ident": 1978,
+  "slug": "native-act-material-balance-instead-of-ledger",
+  "verdict": "bounded actual stock audit replaces extra execution register under strict stock-flow authority",
+  "bundle_sha256": "d6e3c2fc5f75d4afd78fd302d0bbc86647ff54fa514a3a764b2721dbc54cb833",
+  "bytes": 139079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
