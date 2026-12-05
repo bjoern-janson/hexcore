@@ -1,0 +1,11 @@
+{
+  "ident": 1543,
+  "slug": "native-common-drive-passive-load",
+  "verdict": "Equal real drive meets the minimum physical work without identifying the weights for a scoped scalar load.",
+  "bundle_sha256": "0cc4534d9bfca57ab438745603c0b5c5791264a5ce7d89247b4f26bb6da12db1",
+  "bytes": 12654,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
