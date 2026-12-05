@@ -1855,3 +1855,7 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1620 · Shared reference scope integration | [Frozen assay and full archive](experiments/1620-native-shared-seed-scope-integration/) | Authentic retained half plus a shared hidden role draw can help expected work, but uses more than one total bit; priced access, phase loss and true across-half moves can defeat. | 1620 |
 
 [Consolidation 162](consolidations/162.md) covers studies 1611–1620. [Integration 149](integration/shared-seed-scope/) tests an authentic retained bit and a genuinely shared random reference on physical motion. Resume from [1621](frontier/1621-protocol.md).
+
+| Study | Evidence | Bounded finding | Number |
+| --- | --- | --- | --- |
+| 1621 · Incumbent flow-built exchange | [Frozen assay and full archive](experiments/1621-native-incumbent-flow-built-exchange/) | Ongoing old work creates a real lateral act but competing actuator deadlines remain; actual independent motion, not inference, fixes some cases. | 1621 |

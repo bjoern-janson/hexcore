@@ -1,0 +1,11 @@
+{
+  "ident": 1621,
+  "slug": "native-incumbent-flow-built-exchange",
+  "verdict": "Actual old service residue creates a useful physical exchange across continued duty but can leave no actuator time; fixed placement wins held-out.",
+  "bundle_sha256": "166f2f954b302e37548b34f0dea61850da8273af25330457cce2e78392d40262",
+  "bytes": 13691,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
