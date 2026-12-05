@@ -2365,3 +2365,5 @@ Consolidation 204 verified 2031–2040 and separated exact order, real observabi
 | 2048 | [Honest echo and hidden faults](experiments/2048-native-spring-flow-echo-identifiability/) | Actual calibrated return can name first fault without individual reading, but later faults are physically unseen behind real blockages. |
 | 2049 | [Actual passage versus reserve](experiments/2049-native-spring-flow-traversal-vs-reserve/) | Loaded productive crossing can measure and clear a gate, but actual later return or continuous readiness requires physical state that the end receipt doesn't report. |
 | 2050 | [Earned gate hysteresis](experiments/2050-native-spring-flow-earned-hysteresis/) | Genuine repeated demanded crossings can form true spare clearance, but a useful reversal or relaxation can erase it without any false service report. |
+
+Consolidation 205 verified 2041–2050 and distinguished truthful passage, formed capacity and long-lived reserve; see [paired authentic traces and real new transport](calibration/paired-205/RESULT.md). Resume from [2051](frontier/2051-protocol.md).

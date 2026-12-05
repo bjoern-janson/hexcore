@@ -641,3 +641,6 @@ The latest verified [Consolidation 203](consolidations/203.md) ends at Study 203
 
 ## Current: 2041, can ongoing physical service form a reusable material relation?
 Latest verified [Consolidation 204](consolidations/204.md) ends at 2040. Resume the [frozen 2041 protocol](frontier/2041-protocol.md): strict independent held-out work on a genuinely conserved mutable mesh, not a controller built around advance knowledge of the target. Reject if pressure law or conventional matched evidence entirely explains gain. Next consolidation at 2050 (code replay and documentation do not count). External global map question still open.
+
+## Current: 2051, can genuine reverse work reinforce formed rather than erase capacity?
+Latest verified [Consolidation 205](consolidations/205.md) ends at 2050. Resume the [frozen 2051 protocol](frontier/2051-protocol.md). Test literal compressive contact and actual support geometry instead of granting absolute-value updating as an abstract rule; old/new load and retained capacity must both be actual. Next consolidation at 2060; routine replay is not a study. External global coefficient verification remains unresolved.

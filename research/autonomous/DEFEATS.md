@@ -567,3 +567,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A true ground-reaction comparator cannot simply read total force instead. A single fixed old raw projection can hide distinctions required by a different exact threshold; detector gain, integer detents and real old hold defeat broad tuning.
 - Nominally released transport couplings, held legacy engagement, false slip interfaces and premature closure without authentic service each remove a separate guarantee. Order on single episodes does not establish a safe physical overlap.
 - At real delayed/lost pilot receipts, authorization cannot be inferred. Apparent state-ready but out-of-path action still fails. [Consolidation 204](consolidations/204.md).
+
+## 205 · Defeated substitutions
+- Early flow-reinforcement writes do not establish new pairing transfer; they worsen genuine new work under matched budget while ordinary same-authority ties. Storage shelf is unnecessary for old upper-only needs or one capped common-source branch, but not generally for two strict coupled duties.
+- A true old load used once does not prove a neutral site for other independently legal loads. Exact response can be too small to observe; combined pulses may cancel or require more real peak/time.
+- Honest end transfer or strongest time-domain echo does not report later hidden shape or an executable repair path; losing true orientation can defeat common preparation despite all named worlds individually feasible.
+- Immediate real open passage does not imply true clear standby, and a successfully returned load may erase the very state that made it possible. [Evidence](consolidations/205.md).

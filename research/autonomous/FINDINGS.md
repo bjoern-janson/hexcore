@@ -548,3 +548,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - A physically grounded force–displacement functional can eliminate a separate specialized read, and a scoped calibrated physically tuned reference supports multiple late choices. Direct ordinary controls tie or are faster. It does not eliminate genuine input authority, timed tuning, material persistence or corrective stroke.
 - Load-dependent true disengagement can replace a separate mechanical switch and preserve more route/measurement combinations. Actual simultaneous load and old stuck coupling break it; verified partial rather than full release can suffice without creating flow capacity.
 - A real useful transfer may eliminate a separate disposal stroke, and verified pilot can remove a separate release stroke under authentic immediate old-duty coverage. Real custody, boundary order, late stage information and resource accounting still matter. [Evidence](consolidations/204.md).
+
+## 205 · Surviving scopes
+- A genuinely neutral storage geometry rather than a relevance estimator preserves a physical reserve while strict competing old duties stay within real limits. A good already-existing bridge can substitute for shelf hardware only under actual equivalent pressures.
+- Reusable physical cues belong to admitted work, true observability and rated paths. Exact terminal AND and calibrated nearest echo remove separate measurements only where the actual query does not need lost distinctions.
+- Productive real passage may form usable material clearance without retaining an external clip. Actual compliant constitutive law, powered work and later lifetime remain; true reverse can consume it without any false status report.
+- Pre-late honest count may fail where site-specific knowledge is essential. True shared cargo can remove a second trip only with correct ordered physical pickup, capacity and timing. [Consolidation 205](consolidations/205.md).
