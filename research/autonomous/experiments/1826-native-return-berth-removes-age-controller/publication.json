@@ -1,0 +1,11 @@
+{
+  "ident": 1826,
+  "slug": "native-return-berth-removes-age-controller",
+  "verdict": "An actual one-slot receiving berth can replace some timing information; paid unloading, ownership, real cut and separate-port superiority remain.",
+  "bundle_sha256": "04ecad5010763d9fdb4e1d30dfc1b7a47158455968bf9033a6232cc7b08389e9",
+  "bytes": 10433,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
