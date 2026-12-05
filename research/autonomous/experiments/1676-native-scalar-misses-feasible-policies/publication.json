@@ -1,0 +1,11 @@
+{
+  "ident": 1676,
+  "slug": "native-scalar-misses-feasible-policies",
+  "verdict": "All scalar prices miss five genuinely efficient policies on closed floors; a walker-only slot eliminates this particular miss but not false price acceptance.",
+  "bundle_sha256": "28d2e689deda45b05bea6a27510a695ee3c4c730bc926277ccfd226c41fd44be",
+  "bytes": 11396,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
