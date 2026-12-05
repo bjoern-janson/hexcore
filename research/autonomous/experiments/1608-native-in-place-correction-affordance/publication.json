@@ -1,0 +1,11 @@
+{
+  "ident": 1608,
+  "slug": "native-in-place-correction-affordance",
+  "verdict": "Local install can bypass a return delay under scope shift, but the best static comparator still has more actual reachable opportunities.",
+  "bundle_sha256": "6dfab34de86ce06eca7dd585f697b40a2280ad8696aa620114b6ad4f0611add7",
+  "bytes": 9886,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
