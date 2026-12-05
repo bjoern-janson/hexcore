@@ -1,0 +1,11 @@
+{
+  "ident": 2034,
+  "slug": "native-spring-shared-physical-reference",
+  "verdict": "A real directional force-balance update forms one reusable threshold reference in scope. Ordinary proportional dynamics tie and exact direct acquisition can win time. True hold, gain and detent defeat.",
+  "bundle_sha256": "8bdd0a227b7126ba7d8b9bb4c095c13fe4e118ef27756aa6f626756c50ab0ea3",
+  "bytes": 97379,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
