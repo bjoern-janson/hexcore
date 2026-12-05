@@ -1,0 +1,11 @@
+{
+  "ident": 1875,
+  "slug": "native-material-zero-handoff",
+  "verdict": "An actual canceled body can carry scoped true zero, but the all-absent world and stronger closure baselines defeat general substitution.",
+  "bundle_sha256": "eaa8bc9dbf56e69fd86b70e5d41f68f194f71d70ebdc0a686fdfbd067567e812",
+  "bytes": 12605,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
