@@ -1,0 +1,11 @@
+{
+  "ident": 1690,
+  "slug": "native-strengthen-only-residual",
+  "verdict": "One safe strengthening plus one local current observation matches third-setting residue inference; two terminal-only readings can alias opposite service-floor decisions.",
+  "bundle_sha256": "c79300fff692b9802f76816c5c131318d3f74d046ee329a1f6af2acd267be3dc",
+  "bytes": 11163,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
