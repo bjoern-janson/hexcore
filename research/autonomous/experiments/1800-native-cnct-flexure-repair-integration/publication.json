@@ -1,0 +1,11 @@
+{
+  "ident": 1800,
+  "slug": "native-cnct-flexure-repair-integration",
+  "verdict": "The same flexural body can use critical-path contact and wrong-way work recovery in scoped pairs; true old support, rearm and simpler ordinary modes remain decisive.",
+  "bundle_sha256": "4808d75249d0502b12ab43abce50686476ec65e3921fe8afed804f0975d5ac7a",
+  "bytes": 14992,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
