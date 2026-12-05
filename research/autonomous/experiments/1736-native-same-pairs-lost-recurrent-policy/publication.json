@@ -1,0 +1,11 @@
+{
+  "ident": 1736,
+  "slug": "native-same-pairs-lost-recurrent-policy",
+  "verdict": "Identical prices and all ordered-pair successes do not preserve a two-request contingent guarantee; genuine same-part linkage can repair it.",
+  "bundle_sha256": "733c85abcc456955fa3e71745a3809189264c5c62f37b12b998253cf0cdd6ce2",
+  "bytes": 30303,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
