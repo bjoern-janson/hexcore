@@ -1751,3 +1751,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 152](consolidations/152.md) covers studies 1511–1520. [Integration 139](integration/retained-reference-reversible-absence/) tests actual old evidence and constructive reopening. Resume from [1521](frontier/1521-protocol.md).
 
 [Consolidation 153](consolidations/153.md) covers studies 1521–1530. [Integration 140](integration/compact-actual-delta-preserves-two-capabilities/) retains actual base and bounded physical change. Resume from [1531](frontier/1531-protocol.md).
+
+[Consolidation 154](consolidations/154.md) covers studies 1531–1540. [Integration 141](integration/authentic-shared-dock/) tests actual scoped read and sequential reclosure without a retained sign. Resume from [1541](frontier/1541-protocol.md).

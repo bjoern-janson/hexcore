@@ -365,3 +365,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 152](consolidations/152.md) separates old work as future option memory, actual blocked evidence, the drift audit bound and recoverable physical options. Follow the [1521 acquisition preflight](frontier/1521-protocol.md).
 
 [Consolidation 153](consolidations/153.md) distinguishes an unknown law from a physically executable effect, and a compact real change from duplicate capabilities. Resume with the [1531 qualification preflight](frontier/1531-protocol.md).
+
+[Consolidation 154](consolidations/154.md) tests when a physical task can avoid preserving a whole pose or an extra stored sign, and prices the surviving late contact and topology.

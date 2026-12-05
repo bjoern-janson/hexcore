@@ -1,0 +1,185 @@
+20 evidence Git blob identities match canonical commit 5463c818d6d40dfb63c1bf42027e384aaf831cb6.
+Verifier pinned to 6ea663f99c625e58748a8406839d0853d0e2719f; only the verifier, its tests and amendment were added/changed at that direct successor.
+Main verified unchanged 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+Fresh reconstructed tree from exact matching bytes, not a network clone.
+An initial replay reported a relocated historical runner seal for 1539; both runner digests now verify without modifying any experiment bundle.
+8468055b58b8a7150c543f1970801911b85e9909 experiments/1531-native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support/publication.json
+4aa13aef2802731f56b960599b2440e862f6fe24 experiments/1531-native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support/evidence.zip
+09c6fff34abb47ace3f511edabe85fece91c525a experiments/1532-native-split-use-scarcity-binding-relief-live-operator-passing-task-specific-conjugate-repair-memory/publication.json
+dd36bb9726904845a3a7470ad6fb0edc87e6d79f experiments/1532-native-split-use-scarcity-binding-relief-live-operator-passing-task-specific-conjugate-repair-memory/evidence.zip
+4e52448c92690faa17168978b0808bc764e1d39b experiments/1533-native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity/publication.json
+20cee5022f91d5c937bf34d08038b8c03d8a87f5 experiments/1533-native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity/evidence.zip
+307d25064a28a0d0b35d6dd97d74c1e83c548307 experiments/1534-native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion/publication.json
+bdca02b404061f80d83b0f36558049c2b2c36d8a experiments/1534-native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion/evidence.zip
+1ce9774b51e491ec2699cc23ada94cf9edd258ed experiments/1535-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-real-release-trades-links-for-vacancy/publication.json
+92869422e321a9390e049ac9e433d51fe50e35c0 experiments/1535-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-real-release-trades-links-for-vacancy/evidence.zip
+bdcfce192989b284b4722a3e7bc9dec7fecdea1a experiments/1536-native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment/publication.json
+88acadc291ab59f654f0ac7d30630e17710e46ea experiments/1536-native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment/evidence.zip
+d947b0c5ac4643c3c95260b1deb54468da7b5f8f experiments/1537-native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure/publication.json
+4d3d702113134ca664d048a25a0f30e3b6eae524 experiments/1537-native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure/evidence.zip
+a32e1a39492fcb6f89d557fa9191342fc7441642 experiments/1538-native-split-use-scarcity-binding-relief-live-operator-passing-donor-face-carries-authentic-interim/publication.json
+e01d4cc5443ee437cc5d2f6409915fe276e63224 experiments/1538-native-split-use-scarcity-binding-relief-live-operator-passing-donor-face-carries-authentic-interim/evidence.zip
+07a21bd08d9f4e830e2315ccd7c2c19aa9af0f8b experiments/1539-native-signed-face-late-scope/publication.json
+a3e04bc95bc452cf4abd66762484ebda2fa7b1df experiments/1539-native-signed-face-late-scope/evidence.zip
+a9fa71a6df2ac7ffd512b1709e819e1e2ec63824 experiments/1540-native-authentic-shared-dock-integration/publication.json
+aa81249d45ebf9e18c215466ea28bd820132f37e experiments/1540-native-authentic-shared-dock-integration/evidence.zip
+8b5ce2964c986a069448d85546b757ce293063db verify.py
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Literal vertex-cover certificate, scoped old anchor, diagnostic gap and independent late slip verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Actual two endpoint correction, full-old vs task knowledge, square handedness and downstream constructive line verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+CLARIFICATION.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Independent full packing, labeled periodic hidden motion, real spare slot and overlap foils verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Rigid shape vacancy threshold, literal occupied slots, conserved physical return and actual act verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+PRIOR-ART.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Real open-edge graph, intact old actuator, held component conservation and coherent terminal act verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+PRIOR-ART.md: OK
+SCORING.md: OK
+shape1535.py: OK
+cascade1504.py: OK
+check1509.py: OK
+FILE-NOTE.md: OK
+README.md: OK
+run.py: OK
+model.py: OK
+test_model.py: OK
+run.sh: OK
+summary.json.xz: OK
+Local tour restoration, real signed intermediate, physical order, full nonlinear words and missing whole act verified.
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+shape1535.py: OK
+cascade1504.py: OK
+check1509.py: OK
+README.md: OK
+run.py: OK
+model.py: OK
+run.sh: OK
+summary.json: OK
+PROGRAM-PROTOCOL.md: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+handoff1537.py: OK
+shape1535.py: OK
+cascade1504.py: OK
+check1509.py: OK
+README.md: OK
+run.py: OK
+model.py: OK
+run.sh: OK
+summary.json: OK
+cascade1504.py: OK
+check1509.py: OK
+handoff1537.py: OK
+late.py: OK
+run-initial.py: OK
+run.py: OK
+shape1535.py: OK
+CLARIFICATION.md: OK
+IMPLEMENTATION-ERRATUM.md: OK
+PROTOCOL.md: OK
+README.md: OK
+summary.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+CLARIFICATION.sha256: OK
+ERRATUM.sha256: OK
+PROTOCOL.md: OK
+CLARIFICATION.md: OK
+IMPLEMENTATION-ERRATUM.md: OK
+run.py: OK
+PROTOCOL.md: OK
+CLARIFICATION.md: OK
+run.py: OK
+late.py: OK
+shape1535.py: OK
+handoff1537.py: OK
+cascade1504.py: OK
+check1509.py: OK
+cascade1504.py: OK
+check1509.py: OK
+handoff1537.py: OK
+late.py: OK
+run.py: OK
+scope1539.py: OK
+shape1535.py: OK
+shared.py: OK
+PROTOCOL.md: OK
+README.md: OK
+summary.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+PROTOCOL.md: OK
+cascade1504.py: OK
+check1509.py: OK
+handoff1537.py: OK
+late.py: OK
+run.py: OK
+scope1539.py: OK
+shape1535.py: OK
+shared.py: OK
+PROTOCOL.md: OK
+1531-native-split-use-scarcity-binding-relief-live-operator-passing-qualifying-compact-delta-swap-support: archive + 3 internal seals and replay passed
+1532-native-split-use-scarcity-binding-relief-live-operator-passing-task-specific-conjugate-repair-memory: archive + 2 internal seals and replay passed
+1533-native-split-use-scarcity-binding-relief-live-operator-passing-packing-substitutes-for-connectivity: archive + 3 internal seals and replay passed
+1534-native-split-use-scarcity-binding-relief-live-operator-passing-borrow-real-vacancy-for-reversible-motion: archive + 2 internal seals and replay passed
+1535-native-split-use-scarcity-binding-relief-live-operator-passing-temporary-real-release-trades-links-for-vacancy: archive + 2 internal seals and replay passed
+1536-native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment: archive + 3 internal seals and replay passed
+1537-native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure: archive + 2 internal seals and replay passed
+1538-native-split-use-scarcity-binding-relief-live-operator-passing-donor-face-carries-authentic-interim: archive + 2 internal seals and replay passed
+1539-native-signed-face-late-scope: archive + 5 internal seals and replay passed
+1540-native-authentic-shared-dock-integration: archive + 3 internal seals and replay passed
+10 verified studies
+COMPLETE: 1531–1540 all independently replayed.

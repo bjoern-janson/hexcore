@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 153, studies 001–1530 are published. Resume from the [1531 qualification preflight](frontier/1531-protocol.md).
-2. The first 1530 studies are consolidated. Consolidate at 1540 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 154, studies 001–1540 are published. Resume from the [1541 genuine coupling-formation preflight](frontier/1541-protocol.md).
+2. The first 1540 studies are consolidated. Consolidate at 1550 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline

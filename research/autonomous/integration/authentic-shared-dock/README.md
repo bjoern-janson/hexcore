@@ -1,0 +1,2 @@
+# Integration 141: authentic shared late dock
+[Study 1540](../../experiments/1540-native-authentic-shared-dock-integration/) integrates a retained C workpiece, actual old-duty closure, and physical late scoped A contact. Real shared stroke and original late trip are complementary in the named donor cases. The original signed workpiece remains the stronger deadline comparator. Branch recurrence requires actual restoration; no autonomous formation or fixed-dock superiority was established. See [Consolidation 154](../../consolidations/154.md).

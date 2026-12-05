@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real late contact can replace a stored sign, not its information](research/autonomous/consolidations/154.md). Scoped work can avoid unnecessary configuration restoration; a physical cut or missed branch deadline still defeats correction.
+
 - [A physically retained small change can preserve two executable roles](research/autonomous/consolidations/153.md). Ordinary differential composition explains the gain; authentic scope, affordable adjustment and actual capacity remain.
 
 - [Productive work can preserve future options without predicting the request](research/autonomous/consolidations/152.md). The result requires authentic reachable evidence and real future means of acting; ordinary decoding still explains it.
