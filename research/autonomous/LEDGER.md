@@ -1572,6 +1572,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1566 · Invasive evidence comparison | [Frozen assay and full archive](experiments/1566-native-invasive-evidence-comparison/) | Real sensor scope can defeat service despite more useful information; true reversible re-seat can restore. | 1566 |
 | 1567 · Locality-budgeted encoding | [Frozen assay and full archive](experiments/1567-native-locality-budgeted-encoding/) | Global partition sufficiency does not grant physical joint encoding, remote access, or time. | 1567 |
 | 1568 · Joint action operator minimum | [Frozen assay and full archive](experiments/1568-native-joint-action-operator-minimum/) | Real two-input rotation computes AND at width three; genuine order-independent reset is a stricter task. | 1568 |
+| 1569 · Result-carried rearm | [Frozen assay and full archive](experiments/1569-native-result-carried-rearm/) | Real rich output capacity can house reset distinctions; merging them or dirty independent stock defeats the same construction. | 1569 |
 
 ## Consolidation rule
 

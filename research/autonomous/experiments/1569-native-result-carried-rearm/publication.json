@@ -1,0 +1,11 @@
+{
+  "ident": 1569,
+  "slug": "native-result-carried-rearm",
+  "verdict": "Physically distinguishable actual results can bear reversible rearm information; coarse results and dirty receivers cannot by fiat.",
+  "bundle_sha256": "d46b175fb210b4affcbfbebd5d7bc9ab5883db6857aa289dcce57510b6712bd9",
+  "bytes": 7362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
