@@ -1,0 +1,11 @@
+{
+  "ident": 1887,
+  "slug": "native-mixed-role-observability",
+  "verdict": "No paired hidden pose was distinguishable by mixed outlet words alone after all isolated repetitions were allowed; finite exact observation result.",
+  "bundle_sha256": "5f0086350fa1eb802c6258c388f2a20eecc1970cdec730069905a4f073764eac",
+  "bytes": 424138,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
