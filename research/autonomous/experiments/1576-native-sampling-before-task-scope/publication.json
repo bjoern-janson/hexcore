@@ -1,0 +1,11 @@
+{
+  "ident": 1576,
+  "slug": "native-sampling-before-task-scope",
+  "verdict": "Physically observable training can preserve action for unknown task sets only within a known possibility and resource scope.",
+  "bundle_sha256": "74b11ce7a055e0d45f42ba10e3f8651aa56a2ab8d75fee01d8fc631cd0f11e99",
+  "bytes": 7595,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
