@@ -1,0 +1,11 @@
+{
+  "ident": 1708,
+  "slug": "native-online-commutative-memory",
+  "verdict": "Eight reachable states and a passive ignored third recipient suffice; additive four-bit cost was not intrinsic. Independent partition lower bound excludes six global labels.",
+  "bundle_sha256": "50a59fdcabfeb9f92573754fd384af27ee63b0dd71c26fe03b46992bc3ea1e90",
+  "bytes": 13233,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
