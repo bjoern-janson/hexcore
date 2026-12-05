@@ -2188,3 +2188,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 Consolidation 189 validated studies 1881–1890 from authenticated archive identities, and paired archival rediscovery with independent prospective work. See [consolidation](consolidations/189.md) and [evidence](calibration/paired-189/RESULT.md).
 | 1891 · Physical return race | [Frozen assay and full archive](experiments/1891-native-relational-return-race/) | A genuine relative arrival can replace timestamp access in selected scopes; matched ordinary control ties and the one-contact actuator loses most guarantees. | 1891 |
+| 1892 · Earned old-service reference | [Frozen assay and full archive](experiments/1892-native-earned-legacy-reference/) | An actual old delivery supplies relative timing without a third body; same-observation ordinary control ties, and real paid correlated reference is stronger. | 1892 |

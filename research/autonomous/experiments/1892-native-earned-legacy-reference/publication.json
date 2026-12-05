@@ -1,0 +1,11 @@
+{
+  "ident": 1892,
+  "slug": "native-earned-legacy-reference",
+  "verdict": "One genuinely necessary second old body substitutes an added reference pulse in scoped schedules, but not for observation, installed topology or ordinary control.",
+  "bundle_sha256": "701cffa9d98f11ae2783da5ad0dc1bbb1e11d32249f8f876588a61eacc16a955",
+  "bytes": 216422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
