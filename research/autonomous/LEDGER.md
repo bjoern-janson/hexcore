@@ -1967,3 +1967,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1708 · Clockless saturating receipt memory | [Frozen assay and full archive](experiments/1708-native-online-commutative-memory/) | An eight-state commutative register ignores one real receiver and preserves all required held-out choices; seven global labels are necessary even with phase. | 1708 |
 | 1709 · First true overflow of three-bit contact memory | [Frozen assay and full archive](experiments/1709-native-saturating-contact-counters/) | A fourth true contact can reach an unrepresented physical state; more arrivals also defeat capped semantics even with ninth state enabled. | 1709 |
 | 1710 · The actual deposited body is its receipt | [Frozen assay and full archive](experiments/1710-native-deposit-is-receipt/) | Four literal dedicated sockets eliminate the separate record write within the proved scope; real body reseating breaks the hidden decisive evidence. | 1710 |
+
+[Consolidation 171](consolidations/171.md) covers studies 1701–1710 and the [paired socket-scope comparison](calibration/paired-171/RESULT.md). Resume from [1711](frontier/1711-protocol.md).

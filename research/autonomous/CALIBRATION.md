@@ -35,3 +35,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 169 paired comparison](calibration/paired-169/RESULT.md): reuse the exact binary layouts as analog conductive geometry, hold out weighted longer networks, and bound when local positive flow plus total old flow certifies a whole-site lift. The matched comparison does not imply a permanent allocation change.
 
 [Consolidation 170 paired comparison](calibration/paired-170/RESULT.md): retrospective static calibration is exact on independent true feeds; a crossed physical holdout falsifies exactness but exposes a conservative surrogate, with a retained post-comparison matrix-order proof and independent current replay. No permanent allocation adjustment.
+
+[Consolidation 171 paired comparison](calibration/paired-171/RESULT.md): reuse actual deposited-body evidence under one known reseat and test genuinely distinct load conditions under one and two. Independent path checks show a conservative one-coordinate saving in some contexts, with joint failures when exposed scopes cannot be combined. No permanent allocation change.

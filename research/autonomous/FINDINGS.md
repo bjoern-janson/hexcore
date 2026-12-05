@@ -395,3 +395,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **Current service can furnish its own evidence under a physical model.** Retaining a real connection, rather than its first path, can preserve more contingent options. Exact positive inflow can certify old reach without a path record, while useful remaining conductance and instrument resolution remain separate. [Consolidation 169](consolidations/169.md).
 
 - **Enough to act can be weaker than exact identification.** Existing live boundary flow can certify a residual service floor without probing; even an inexact independent-feed model can yield a tight safe lower bound after physical live calibration while bridge topology remains unknown. [Consolidation 170](consolidations/170.md).
+
+- **An actual productive body can act as its own completed receipt.** The same true deposit can maintain conduction and encode a bounded result without a separate write or marker. Scope is paid in real sockets and their custody; exact current service does not tell which stored distinctions were moved. [Consolidation 171](consolidations/171.md).

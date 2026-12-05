@@ -1,0 +1,16 @@
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+FREEZE.sha256: OK
+assay.py: OK
+constraints.py: OK
+fixtures.py: OK
+forward.py: OK
+retro.py: OK
+check.py: OK
+measure.py: OK
+replay.sh: OK
+retrospective.json: OK
+forward.json: OK
+retrospective.time: OK
+forward.time: OK
+verification.json: OK

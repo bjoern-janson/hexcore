@@ -507,3 +507,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1701, can sequence replace spare release capacity?
 
 [Consolidation 170](consolidations/170.md) composes static release and local standby gates within actual shared scope. The [frozen follow-on](frontier/1701-protocol.md) tests whether doing and depositing one real transfer before the next saves the old floor with unchanged total stock.
+
+## Current: 1711, can genuine seat handoffs preserve an embodied receipt?
+
+[Consolidation 171](consolidations/171.md) joins physical service and evidence at real contact, but restricting the holder can spend useful rearrangement. The [frozen follow-on](frontier/1711-protocol.md) tests actual substitute occupancy, physical standbys and future observation during the swap.
