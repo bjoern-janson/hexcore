@@ -1,0 +1,13 @@
+# 1991 · Actual reversible contact replaces the register, not the work
+
+A truthful accepted collision receipt can directly energize a real two-seat shuttle. In a bounded intact fixture, its live seat is the result of parity without a separate symbolic bit. One powered transition and genuine reversal are still physical operations. A conventional equally coupled shuttle ties. The arithmetic result remains a separate evaluator observation, not a free report the shuttle can trust.
+
+For the literal valid four-label witness, fused full sweep delivers at 32 ticks/49 work and actually rearms at 34/51, compared with a scratch bit and separately actuated selector at 35/51 and 38/54. A local integration can thus remove the separate scratch register/setup and selectively overlap real work. It does **not** make a full sweep competitive: actual short collision-only adaptive is 14/19 to deliver and 16/21 to rearm; direct physically labeled reads 10/14 and 15/19 (the latter has explicitly stronger sensing). Direct final placement also needs an actual powered selector.
+
+Defeats for the four-label workload:
+- The honest intact involution puts every input in the correct seat. Positive pooling instead falsely accepts 96 genuine distinct outsider lists.
+- An actual one-way return gate preserves the evaluator's parity for every input, yet the fused body makes 96 wrong physical decisions and fails to rearm in 120 cases. The later-act comparators only fail final rearm on the 24 truly accepted bodies. No changed validity label can recover body position.
+- A single missed or extra true powered move on the directly coupled carrier leaves its mathematical receipt history correct and gives 120 wrong physical decisions. Those faults do not change a separately observed digital register driving later, independently, which is an actual separate authority.
+- Even an ultimately correct return cannot preserve continuous home service if the sole live body ever leaves. Independent real backup or avoiding that excursion and its true act is required. The fixture keeps physical acceptance/denial, arithmetic history, and rearm as different queries.
+
+The genuine removal is a separate scratch/control action under intact reversible contact. Storage of the parity distinction has moved into position and requires real mechanical authority each time. Cheap receipt arithmetic does not underwrite setup, useful output, timing, power, or continuous standby. Independent replay checks 17,450 world/controller trajectories, 3,972 actual selector impulse records, and 31,500 coverage cells. Run `./replay.sh` (Python 3 standard library).

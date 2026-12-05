@@ -1,0 +1,11 @@
+{
+  "ident": 1991,
+  "slug": "native-active-receipts-as-physical-involution",
+  "verdict": "bounded physical parity replaces extra scratch but whole sweep loses",
+  "bundle_sha256": "12209223c3c429ed8a6676d93b9737892fa0a8dc6366f204b35538634a29821d",
+  "bytes": 81775,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
