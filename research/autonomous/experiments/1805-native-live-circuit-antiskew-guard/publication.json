@@ -1,0 +1,11 @@
+{
+  "ident": 1805,
+  "slug": "native-live-circuit-antiskew-guard",
+  "verdict": "A small bounded live guard can trade tight simultaneous phase for real extra gates and time without duplicating stored truth, if true input access remains.",
+  "bundle_sha256": "621cbcb2351d2a6070b3090f693dcfa0ca59dd26e26d3afd06741aa8b7cbff50",
+  "bytes": 52429,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
