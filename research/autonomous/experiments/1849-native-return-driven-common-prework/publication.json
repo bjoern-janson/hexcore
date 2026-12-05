@@ -1,0 +1,11 @@
+{
+  "ident": 1849,
+  "slug": "native-return-driven-common-prework",
+  "verdict": "Actual arrival drives some preparation without forecasting, but ongoing stock pressure and tuned ordinary timing have non-nested scopes.",
+  "bundle_sha256": "1db6eff1444ae23280a482e1799b9c289a27e5174380f0aa030c480848458c5f",
+  "bytes": 15095,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
