@@ -1,0 +1,11 @@
+{
+  "ident": 1965,
+  "slug": "native-receipt-held-generation-palette",
+  "verdict": "Bounded omission of numeric order through actual finite key custody; false return and supply pressure remain.",
+  "bundle_sha256": "bac25a4e7419ba873722a90ed37c53a786eec3fb297cd6305970305a34d06ed0",
+  "bytes": 8861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
