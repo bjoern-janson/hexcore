@@ -1,0 +1,11 @@
+{
+  "ident": 1735,
+  "slug": "native-same-cost-lost-standby",
+  "verdict": "Same actual old price and installed physical endpoint can conceal lost contingent standby and repeat service.",
+  "bundle_sha256": "b5345b0e869d1cab0f8550762db7e84969d2fcb24e8805b311852689f7c5b263",
+  "bytes": 15315,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
