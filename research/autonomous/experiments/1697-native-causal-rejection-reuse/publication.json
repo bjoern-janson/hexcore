@@ -1,0 +1,11 @@
+{
+  "ident": 1697,
+  "slug": "native-causal-rejection-reuse",
+  "verdict": "Authentic endpoint invalidation retains the old path; conventional local exact inference eliminates every rejected move while preserving the original output.",
+  "bundle_sha256": "a6ebb66ec4d2af6b8fff298e710037f8e43276af345db6d4e872d86ada693d09",
+  "bytes": 10486,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
