@@ -1,0 +1,11 @@
+{
+  "ident": 1962,
+  "slug": "native-scoped-witness-through-unrelated-change",
+  "verdict": "Bounded dependency-scoped reuse under actual independent change; same ordinary watch ties and false cues can hurt.",
+  "bundle_sha256": "a0b07937d47b39564aa09652bc82e1ba89b15226966b5971cdeac92d0e50d799",
+  "bytes": 14079,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
