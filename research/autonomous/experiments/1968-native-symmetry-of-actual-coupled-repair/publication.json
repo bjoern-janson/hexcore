@@ -1,0 +1,11 @@
+{
+  "ident": 1968,
+  "slug": "native-symmetry-of-actual-coupled-repair",
+  "verdict": "bounded relative mechanical repair, conventional equal-authority tie",
+  "bundle_sha256": "a39fb45ed3ba3dfba0904fd82f0e77bda9b1c95ee92716cac5ba87531cc33098",
+  "bytes": 28982,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
