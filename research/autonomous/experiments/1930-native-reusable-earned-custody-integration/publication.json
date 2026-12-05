@@ -1,0 +1,11 @@
+{
+  "ident": 1930,
+  "slug": "native-reusable-earned-custody-integration",
+  "verdict": "Bounded integration; removal of physical facet reset defeats repeated strict nonlinear service.",
+  "bundle_sha256": "f6757c7893764b88aa88a316497822431ce0c3691853f67697c597097285ba55",
+  "bytes": 215009,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
