@@ -1,0 +1,11 @@
+{
+  "ident": 1768,
+  "slug": "native-physical-warning-distance-lease",
+  "verdict": "A genuine scoped minimum arrival bound supports safe leases without predicting actual old pressure; actual hidden inputs and changed physical paths defeat old scope.",
+  "bundle_sha256": "ea49c2b0bfc4303f9004500cfeef5b0688bff908a46105fd84e7b4a5c906ab16",
+  "bytes": 13761,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
