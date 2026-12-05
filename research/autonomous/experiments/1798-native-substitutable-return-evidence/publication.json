@@ -1,0 +1,11 @@
+{
+  "ident": 1798,
+  "slug": "native-substitutable-return-evidence",
+  "verdict": "Original identity is unnecessary for genuinely interchangeable outputs, but productive first touch had no paired gains in the bounded family when rerouting and load scope were paid.",
+  "bundle_sha256": "4ae6c7a47de359fcfb5f4bbe47602f5adf14d3e37c855955f7488b3d7b36810e",
+  "bytes": 19143,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
