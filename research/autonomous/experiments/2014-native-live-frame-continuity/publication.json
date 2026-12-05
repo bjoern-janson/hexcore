@@ -1,0 +1,11 @@
+{
+  "ident": 2014,
+  "slug": "native-live-frame-continuity",
+  "verdict": "truthful temporal evidence can cross spent epochs; actual motion cannot",
+  "bundle_sha256": "7e6e52acb41b97b0cdb679793c17a88341ca054180daed4ef44bb1ec79becdcd",
+  "bytes": 60883,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
