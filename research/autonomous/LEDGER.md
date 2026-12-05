@@ -2149,3 +2149,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1858 · True common custody certifies release, but fixed deadlines favor the valid time bound | [Frozen assay and full archive](experiments/1858-native-completion-constituted-guard-release/) | 438 custody wins over ACK-only, none over true bound; 180 truthful local aliases. | 1858 |
 | 1859 · Authentic completion helps when a real deadline varies with old completion | [Frozen assay and full archive](experiments/1859-native-causal-release-varying-deadline/) | Physical release beats timer in 288; versus strong genuine cues wins 48 and loses 108. | 1859 |
 | 1860 · True overlap and completion coexist without a unique combined advantage | [Frozen assay and full archive](experiments/1860-native-custody-and-overlap-integration/) | Combined plus 240 over custody alone, zero unique gains beyond ordinary rated cue/comparators. | 1860 |
+
+[Consolidation 186](consolidations/186.md) covers 1851–1860. [Matched scope/recourse audit](calibration/paired-186/RESULT.md); resume at the [frozen 1861 protocol](frontier/1861-protocol.md).

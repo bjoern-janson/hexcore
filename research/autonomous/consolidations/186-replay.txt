@@ -1,0 +1,102 @@
+Authenticated research commit: 0837252fa3caa64950b26744ccb32433be1a7c81
+Verified 41 canonical blobs against the isolated replay tree (pins companion).
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1851-native-cue-free-shunt-growth: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1852-native-live-shunt-move-ablation: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1853-native-local-shunt-boundary-signature: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+routing1853.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1854-native-live-reserved-boundary-certificate: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+routing1853.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1855-native-minimal-physical-boundary-guard: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+routing1853.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1856-native-moving-boundary-guard-width: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+routing1853.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1857-native-independent-guard-overlap: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1858-native-completion-constituted-guard-release: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1859-native-causal-release-varying-deadline: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1860-native-custody-and-overlap-integration: archive + 2 internal seals and replay passed
+10 verified studies
+Separately verified unchanged main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7

@@ -462,3 +462,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 185 · Work genuinely made shareable in advance can preserve options without forecasting
 
 [Consolidation 185](consolidations/185.md) and [paired replay](calibration/paired-185/RESULT.md). Exact feasibility under each recurring calendar can fail under any unannounced mixture of the same legal gaps. A real, compatible before-cue pre-stroke repairs a minimal instance without predicting the arrival. Shape-specific motion and consumed hold margins expose distinct defeaters. Real anchor renewal and true common work sometimes coexist, but the simpler no-prep actual rule outperforms the tested combined trigger globally in its frozen family.
+
+## 186 · A retained operation needs its actual scope, motion phase, and old context
+
+[Consolidation 186](consolidations/186.md) and [paired replay](calibration/paired-186/RESULT.md). In the finite vertex-exclusive patch, disjoint labeled boundary matchings with externally forbidden mouths form an exact one-phase contextual routing signature. A physical reservation may reduce the domain, but preserving every old job somewhere does not keep every original feasible exterior/job combination. Actual buffer recourse can preserve these world-specific obligations rather than exclude the hard worlds. Old and new independently active guards remain real concurrent duties unless actual shared position or genuine completion changes the geometry.

@@ -567,3 +567,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1851, can real old loading form a new useful physical shunt without a future-target gradient?
 
 [Consolidation 185](consolidations/185.md) fixes the distinction between life, return order and compatible common work. The [next frozen assay](frontier/1851-protocol.md) changes substrate to a finite conductive pore lattice. It tests local material redistribution under genuine old service against simple matched exchange and exact placement, with newly presented outlets and no supplied future gradient. Next consolidation at 1860.
+
+## Current: 1861, can symmetric ordinary contacts form a reusable routing relation?
+
+[Consolidation 186](consolidations/186.md) closes the current boundary-work line with a one-phase certificate and priced actual overlap. The [next frozen experiment](frontier/1861-protocol.md) tests locally formed real connections, physical disturbance, and a genuinely novel pair of later jobs. Compare strong ordinary local flow and geometry under the same observations and paid movements. Next consolidation at 1870.
