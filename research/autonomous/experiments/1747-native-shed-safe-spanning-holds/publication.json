@@ -1,0 +1,11 @@
+{
+  "ident": 1747,
+  "slug": "native-shed-safe-spanning-holds",
+  "verdict": "True still-mounted physical bounds eliminate redundant rod contacts pathwise; later physical breach defeats old certifications.",
+  "bundle_sha256": "0b7e2dc58bf9245f83287d0b7407833a23c61dfc12922f013a83793212d0b5bf",
+  "bytes": 16919,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
