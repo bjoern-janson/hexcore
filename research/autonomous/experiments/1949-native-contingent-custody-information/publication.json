@@ -1,0 +1,11 @@
+{
+  "ident": 1949,
+  "slug": "native-contingent-custody-information",
+  "verdict": "Exact finite contingent coding under aliased observation; no novelty claim for classical INDEX bounds.",
+  "bundle_sha256": "a3d152d535e5c40cfeb4c90a820c02a581495cb449ccc45c9be27e85c577d25e",
+  "bytes": 15485,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
