@@ -1,0 +1,11 @@
+{
+  "ident": 1783,
+  "slug": "native-live-slack-guide",
+  "verdict": "A real affine load aperture matches exact advance knowledge via join closure on all no-shock cases; hidden intermediate support loss defeats it.",
+  "bundle_sha256": "833b67ed5239d03bae11fc23416271c48d680739556458f5c127efb41e25b9aa",
+  "bytes": 13064,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
