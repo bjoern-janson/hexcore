@@ -1,0 +1,11 @@
+{
+  "ident": 1883,
+  "slug": "native-outlet-coupled-activation",
+  "verdict": "A true rated paired outlet activation buys no new joint guarantees over the stronger ordinary serial timing control.",
+  "bundle_sha256": "bd5575aba01c7a9358d068e317c5b827861ab7ccb719724f7c901119d6fd65d2",
+  "bytes": 25014,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
