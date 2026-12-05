@@ -1,0 +1,11 @@
+{
+  "ident": 1602,
+  "slug": "native-live-queue-head-ownership",
+  "verdict": "Physical ownership exactly matches ordinary reservation; less travel trades off against exclusivity and cut loss.",
+  "bundle_sha256": "742b11c7e520552ce377dd3a2a2f1bc531d08f08027726a54cfed6eecfc04c4b",
+  "bytes": 200080,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
