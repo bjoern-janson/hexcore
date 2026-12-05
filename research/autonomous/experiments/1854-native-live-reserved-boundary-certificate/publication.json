@@ -1,0 +1,11 @@
+{
+  "ident": 1854,
+  "slug": "native-live-reserved-boundary-certificate",
+  "verdict": "A physically held reservation can narrow a real obligation; authentic same-count observations cannot certify updates if the exterior can legally change.",
+  "bundle_sha256": "bcbc445370139a04af156f6f51a22a050c69d134d3c1f21563bb4e0cf48466bf",
+  "bytes": 51077,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
