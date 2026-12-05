@@ -1604,6 +1604,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1598 · Slew-aware obligation order | [Frozen assay and full archive](experiments/1598-native-slew-aware-obligation-order/) | Real neutral prepositioning can preserve next-demand options, not authorize silent omission. | 1598 |
 | 1599 · Neutral preparation under cuts | [Frozen assay and full archive](experiments/1599-native-neutral-preposition-under-cuts/) | Real future corridor cuts beat a nominal midpoint; genuine bypass may restore a shared state. | 1599 |
 | 1600 · Scope-safe neutral reserve integration | [Frozen assay and full archive](experiments/1600-native-scope-safe-neutral-reserve-integration/) | Real ready set must include both path geometry and safe intermediate reserve trajectory. | 1600 |
+| 1601 · Untuned shared slack | [Frozen assay and full archive](experiments/1601-native-shared-slack-untuned/) | Real feedback flags tie ordinary dispatch and do not close held-out timed workload gap. | 1601 |
 
 ## Consolidation rule
 

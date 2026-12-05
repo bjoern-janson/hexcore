@@ -1,0 +1,11 @@
+{
+  "ident": 1601,
+  "slug": "native-shared-slack-untuned",
+  "verdict": "A true persistent material demand flag does not beat conventional matched dispatch across the tested shifts.",
+  "bundle_sha256": "b0b53d2c689940456e39960b0330d0d20f98cd54d856e7679c70c6629b3e59dc",
+  "bytes": 88286,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
