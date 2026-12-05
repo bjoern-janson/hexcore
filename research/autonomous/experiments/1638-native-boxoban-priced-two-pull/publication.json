@@ -1,0 +1,11 @@
+{
+  "ident": 1638,
+  "slug": "native-boxoban-priced-two-pull",
+  "verdict": "Exact real costs 55 and 51, so both fixed two-pull repairs meet the old 100-work limit.",
+  "bundle_sha256": "dc8ecd4920fbf34ef45bf74533106a3d083fb6f2db1cede2f4d50836aea8f80e",
+  "bytes": 13819,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
