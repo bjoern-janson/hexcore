@@ -1,0 +1,3 @@
+# A one-number optimum hides real loss of standby
+
+After the forced first push, all three legal choices and waiting were tested before the role cue. Waiting costs (56,52) for the two subsequent requests, up costs (55,53), down (55,51), and left (57,53). Foreknowledge costs (55,51). **Up and down tie on minimax work at 55, but only down keeps both role-specific optima.** At a 51-work deadline for the second role, the minimax tie conceals a real lost option. All four protocol alternatives still meet the original common bound of 100. No rule selecting down without oracle analysis has been shown. The solver uses only actual actions, paid movement and physical label traces; replay checks all branches. This is a fixed-board witness, not an emergence claim.

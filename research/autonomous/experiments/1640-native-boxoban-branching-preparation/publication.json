@@ -1,0 +1,11 @@
+{
+  "ident": 1640,
+  "slug": "native-boxoban-branching-preparation",
+  "verdict": "Two shared choices tie on minimax cost but differ in their residual role-specific deadline menus.",
+  "bundle_sha256": "e96bb411f976c834a055988563cc9500d4d79e27f73b1188a71107faa0e653a4",
+  "bytes": 13518,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
