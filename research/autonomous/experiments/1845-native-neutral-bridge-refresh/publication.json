@@ -1,0 +1,11 @@
+{
+  "ident": 1845,
+  "slug": "native-neutral-bridge-refresh",
+  "verdict": "A real between-job exchange extends physical support without fixed structure, but simple wear thresholds do not outperform a tuned ordinary timer.",
+  "bundle_sha256": "545368b2aa0178895a372fdff7ce578c2195fd6da3a8af658a414ea1ce87b138",
+  "bytes": 27906,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
