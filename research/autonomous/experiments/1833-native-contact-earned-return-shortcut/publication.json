@@ -1,0 +1,11 @@
+{
+  "ident": 1833,
+  "slug": "native-contact-earned-return-shortcut",
+  "verdict": "True early return buys readiness at matched structure, but an unconditional service-earned path buys it from actual operating stock and fails recovery.",
+  "bundle_sha256": "39be923fe18686d1949f3fdd1e7fb3c6e5c20ad36b0f086db7b9680e1c148afc",
+  "bytes": 43897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
