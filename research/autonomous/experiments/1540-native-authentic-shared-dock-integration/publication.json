@@ -1,0 +1,11 @@
+{
+  "ident": 1540,
+  "slug": "native-authentic-shared-dock-integration",
+  "verdict": "Bounded authentic co-contact replaces some paid trips, not the general retained sign.",
+  "bundle_sha256": "1a5e5008c09c158b82fd1ab27d7d9f63edf83de00c444fdc56fcdb82f038b826",
+  "bytes": 28485,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
