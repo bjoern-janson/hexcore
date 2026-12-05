@@ -1,0 +1,11 @@
+{
+  "ident": 1935,
+  "slug": "native-contact-formed-neutral-cradle",
+  "verdict": "Negative mechanism continuation: local formed seats bias future service toward old contacts and lose to a simple fixed bed.",
+  "bundle_sha256": "676f60c7fd71b85a7490e224dc2255720056a542fcf1923e22b2471b10884da3",
+  "bytes": 47936,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
