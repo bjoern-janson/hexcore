@@ -1,0 +1,11 @@
+{
+  "ident": 1794,
+  "slug": "native-same-body-flexural-standby",
+  "verdict": "A single flexural body can serve both roles without a second collar, but the deformation, true old reaction, paid work and release scope remain.",
+  "bundle_sha256": "6340972dd0d0efed4fb8b54b60d232e147a62889a733d6561de5978768100692",
+  "bytes": 18919,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
