@@ -1,0 +1,7 @@
+# A fixed closed alignment can intrinsically add work
+
+The 1680 far-interior cohort still has 3,453 true earlier-walk repairs with unchanged total work. In the two middle-interior families, 3,039 of 3,706 recoveries also have unchanged total work. But the remaining **667** necessarily add exactly **two actions** when the guarded first completion is fixed and its original goals must stay occupied during the early walk. All 667 share the same closed-floor wall/target geometry; these are distinct starts, not 667 independent layouts.
+
+This is not a poor tie-break or an early budget shortage. Searching every honestly reachable closed stance, even granting unlimited first-phase walking, reveals no stance giving a 30-action continuation on an original shortest route. One literal case costs 33 late actions if no work is moved early. To meet late 30 while holding every original goal occupied during preparation, the best possible path spends five before the cue and thirty after, totaling 35. Original-room phase freedom allows a preparatory push earlier along the shorter late route; the guarantee to retain old occupancy excludes that prefix.
+
+The result does not say all first plans need extra work. It fixes the concrete guarded first finish and isolates the cost of the old-service invariant. The independent physical checker enumerates closed reach and then genuine forward continuations on the preserved examples. `bash replay.sh` reproduces all 120 settings.

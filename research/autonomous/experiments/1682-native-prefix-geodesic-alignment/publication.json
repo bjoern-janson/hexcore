@@ -1,0 +1,11 @@
+{
+  "ident": 1682,
+  "slug": "native-prefix-geodesic-alignment",
+  "verdict": "Every honest closed stance still adds two actions in 667 middle-goal starts under a fixed first finish; the far-goal conservation was not generic.",
+  "bundle_sha256": "20524c0559422dfe81215692b64ca0398b9475a8707a9b1341aba7f0e056bfc5",
+  "bytes": 15144,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
