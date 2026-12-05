@@ -1,0 +1,11 @@
+{
+  "ident": 1913,
+  "slug": "native-scope-reparenting",
+  "verdict": "The requested crossing geometry is impossible in the entire supplied monotone lattice, not just under old duties or a short reparenting budget.",
+  "bundle_sha256": "3039edeea8a1bf1a3180a926b66c8743b862ed891a32de8e6e5f5a81b313b3b4",
+  "bytes": 50357,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
