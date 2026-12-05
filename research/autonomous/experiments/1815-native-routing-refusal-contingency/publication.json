@@ -1,0 +1,11 @@
+{
+  "ident": 1815,
+  "slug": "native-routing-refusal-contingency",
+  "verdict": "Actual refusal-triggered retreat changes neither exact constructive reach nor local wins in the named permutation family.",
+  "bundle_sha256": "479d4d773a6b2b738e5f4ff65382aeee461ca54db3edb9330ce0caee82331e67",
+  "bytes": 12184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
