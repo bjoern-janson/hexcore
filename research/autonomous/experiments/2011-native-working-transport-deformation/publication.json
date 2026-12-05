@@ -1,0 +1,11 @@
+{
+  "ident": 2011,
+  "slug": "native-working-transport-deformation",
+  "verdict": "productive crease preserves scoped origin, mirrored mounting and actual future bay defeat",
+  "bundle_sha256": "d31c46322ad3797ae4b236be122c24188dcc7da9a9408479655c8c9b5d130144",
+  "bytes": 230619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
