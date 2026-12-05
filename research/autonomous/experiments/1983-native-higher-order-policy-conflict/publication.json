@@ -1,0 +1,11 @@
+{
+  "ident": 1983,
+  "slug": "native-higher-order-policy-conflict",
+  "verdict": "finite established hypergraph calibration with paid contingent policy witness",
+  "bundle_sha256": "dbe1f0a70591fb5f543e5f1bda201c17b917090df8afb249ac6784cba2d20a46",
+  "bytes": 16052,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
