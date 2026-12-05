@@ -1,0 +1,11 @@
+{
+  "ident": 1758,
+  "slug": "native-refused-axial-escape",
+  "verdict": "Real refusal can distinguish blocked from open but not which mirrored affordable branch needs action; physical probe/hold can alter timing and capacity.",
+  "bundle_sha256": "40d225792b1ad73bb442d592ae4e60984cb38296662a5e64ab8721f6d1ebc757",
+  "bytes": 10381,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
