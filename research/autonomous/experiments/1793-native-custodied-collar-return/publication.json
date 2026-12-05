@@ -1,0 +1,11 @@
+{
+  "ident": 1793,
+  "slug": "native-custodied-collar-return",
+  "verdict": "One genuine refusal can trigger the return of the same shaped collar and preserve stable fit otherwise; genuine custody, access and concurrent positions remain defeats.",
+  "bundle_sha256": "8c66027df8b042b19154c64ee391675e151d020f88396a17fa219433725573e5",
+  "bytes": 11556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
