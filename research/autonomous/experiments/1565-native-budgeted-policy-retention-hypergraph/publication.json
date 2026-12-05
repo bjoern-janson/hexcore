@@ -1,0 +1,11 @@
+{
+  "ident": 1565,
+  "slug": "native-budgeted-policy-retention-hypergraph",
+  "verdict": "Finite memory sufficiency is budgeted shared contingent policy, generally stricter than pairwise compatibility.",
+  "bundle_sha256": "d9298037ffa6f135076546d5c36fd0389f21fd1a76ee850ecf53e13407d8cf58",
+  "bytes": 83571,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
