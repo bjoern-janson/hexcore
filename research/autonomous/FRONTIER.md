@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 191, studies 001–1910 are published. Resume from the [1911 frozen material-earned quota tree](frontier/1911-protocol.md).
-2. The first 1910 studies are consolidated. Consolidate at 1920 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 192, studies 001–1920 are published. Resume from the [1921 frozen earned contact operator](frontier/1921-protocol.md).
+2. The first 1920 studies are consolidated. Consolidate at 1930 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -591,3 +591,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1911, can old returned work form a useful quota tree?
 
 [Consolidation 191](consolidations/191.md) finds an exact stock-work expression for the supplied nested tree and defeats its unconditional transfer to crossings and live old traffic. The [next frozen protocol](frontier/1911-protocol.md) removes preassigned leaf scopes and asks whether genuine returned material can form shared physical membership useful on a later independent task.
+
+## Current: 1921, can old returned work form a reusable contact operator?
+
+[Consolidation 192](consolidations/192.md) separates old formation and future eligibility and captures what the degree of mechanical freedom buys. The [next frozen protocol](frontier/1921-protocol.md) returns to actual computation: can a real old contact form an operation that passes complete later truth and recurrent closure without a supplied truth table?

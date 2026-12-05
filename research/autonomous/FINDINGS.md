@@ -486,3 +486,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 191 · The physical conditions under which one-step or local work really composes
 
 [Consolidation 191](consolidations/191.md) and [paired replay](calibration/paired-191/RESULT.md). Actual signed follow-back removes a separate sign decision in the one-lane interval model; exchangeable later due assignments let balancing replace predicting the labels. Supplied nested route structure reduces exact static evacuation to weighted quota work. Each simplification has independently demonstrated defeats from genuine crossing scopes, unavailable return movement, finite live timing or concurrent ownership.
+
+## 192 · Constrain the actual future family, not just the observer's uncertainty
+
+[Consolidation 192](consolidations/192.md) and [paired replay](calibration/paired-192/RESULT.md). Removing an imposed descent creates genuine new structural possibilities without requiring additional pores, but does not learn grouping. Legal release and bounded guard movement can preserve options without predicting the selected role. Real topology changes are not bounded timing jitter; both the actual residual set and what future changes are admitted matter.

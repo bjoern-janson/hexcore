@@ -1,0 +1,102 @@
+Canonical autonomous branch fd34f52ed7218b34adc0b476da1a0d5a410a277f
+41 Git blob identities authenticated against GitHub; isolated archive extraction.
+Main independently unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1911-native-earned-route-quota-group: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1911.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1912-native-covered-ports-held-out-scope: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1912.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1913-native-scope-reparenting: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+solve.cpp: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1914-native-scope-gradient-removal: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1915-native-temporary-first-route: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1916-native-scope-fork-commitment: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1917-native-signed-neutral-route-return: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1917.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1918-native-sleeve-asymmetric-anchor: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+IMPLEMENTATION-AUDIT.txt: OK
+source1918.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1919-native-lived-boundary-probe-anchor: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1918.json: OK
+original1919.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1920-native-lived-old-return-band-integration: archive + 2 internal seals and replay passed
+10 verified studies
