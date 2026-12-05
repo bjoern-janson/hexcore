@@ -1,0 +1,170 @@
+Exact independent replay of canonically pinned studies 1611–1620.
+Pinned historical branch commit: f291cd0f4a565da388788765c5fc22a31f0a7c38
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+The authenticated GitHub connector read the exact commit-specific file object IDs. This clean reconstructed tree contains local files with the same Git blob IDs; it is not a network git clone. Before extraction, exact archive checks are validated again from publication metadata.
+Verified blob pins:
+07e87dbf0961a95b2488b5c75054bb955b4cf19b research/autonomous/experiments/1612-native-covariant-memory-contact/publication.json
+10747cded0cb9ed6d3c1362a62e29d5542651fbe research/autonomous/experiments/1620-native-shared-seed-scope-integration/publication.json
+2a480596a5820daf90f6eea0b067c06b4d61d25d research/autonomous/experiments/1619-native-randomized-physical-search/evidence.zip
+6104b34aeb888729a5f101e2fb7dd9bac79b1578 research/autonomous/experiments/1616-native-veto-complement-memory/evidence.zip
+69abbceaa36c3b271e199de0b2a83b0b2d0e2ee7 research/autonomous/experiments/1614-native-hidden-backup-landmark/publication.json
+715075b132e6baa4bbc351ae6150de70d1095ab3 research/autonomous/experiments/1615-native-earned-backup-evidence/evidence.zip
+7868d166002139c2d681b8582a339b42348098f3 research/autonomous/experiments/1617-native-lived-decay-veto/evidence.zip
+7b938b5e9c216aa1f0c60ef17a5d417d681125ac research/autonomous/experiments/1611-native-scope-bit-real-slip/evidence.zip
+80f4d08f6b130713692ba9f4a5f6c4d2c8ce681e research/autonomous/experiments/1612-native-covariant-memory-contact/evidence.zip
+8b5ce2964c986a069448d85546b757ce293063db research/autonomous/verify.py
+8f488fe8acac890618c467a2649b520a0cafcb30 research/autonomous/experiments/1613-native-traffic-formed-landmarks/publication.json
+9d2585b5a042e72fc9276a1d78ef83addb36675e research/autonomous/experiments/1615-native-earned-backup-evidence/publication.json
+aae1869bdd8b8e8d27c092658bad4e4350bc6d32 research/autonomous/experiments/1611-native-scope-bit-real-slip/publication.json
+bd5fcb8347a986c8f53dbb6e9a194149c6d23228 research/autonomous/experiments/1620-native-shared-seed-scope-integration/evidence.zip
+d66d323bd19ddf201031e282c7e03e0b294be47e research/autonomous/experiments/1617-native-lived-decay-veto/publication.json
+d956a2aeb279b634a4b8108207f3ed2f74f7f36a research/autonomous/experiments/1618-native-residual-alias-veto/publication.json
+f06ef70cde21b8186b1bcbe6683c3fea50f00642 research/autonomous/experiments/1618-native-residual-alias-veto/evidence.zip
+f25ab9e4c72a1eeceaf266b5912a9eba914f869d research/autonomous/experiments/1613-native-traffic-formed-landmarks/evidence.zip
+f2c3e720576bfc849312a826e3855ffa8e4973ee research/autonomous/experiments/1616-native-veto-complement-memory/publication.json
+f62836d009841d8282293d1c4fe544b013ead1e7 research/autonomous/experiments/1614-native-hidden-backup-landmark/evidence.zip
+f66bbf80d26ee40ec5bd18054fc5ffd2e25cbc77 research/autonomous/experiments/1619-native-randomized-physical-search/publication.json
+Replay command: python3 verify.py --replay 1611 1612 1613 1614 1615 1616 1617 1618 1619 1620
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+4020 concrete identity/swap/predicate cases independently replayed across every recorded policy
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+1728 literal preparation and belief states checked; independent action game verified in three families
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+18432 literal productive routes independently replayed; landmark conservation, physical costs and exact oracle checked
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+352 literal unique old paths and postcut paths verified; closed-form robust bounds and all probe policies replayed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+6144 literal legitimate cargo cases and all modeled retention traces verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+5376 independent physical veto/capacity/state checks, plus all recorded work endpoints
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+40320 literal object-custody and charge trajectories independently checked, including lost carriers and elapsed-work aliases
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+51840 independent ledger/occupancy checks, with literal energy balance and observation ambiguity verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+261 literal nondominated traces, exact minimax certificates, independent two-role enumeration and exact star mixtures verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+physical1619.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+physical1619.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+244 literal motor trajectories and 48 exact acquisition/inspection minimax certificates verified
+1611-native-scope-bit-real-slip: archive + 3 internal seals and replay passed
+1612-native-covariant-memory-contact: archive + 3 internal seals and replay passed
+1613-native-traffic-formed-landmarks: archive + 3 internal seals and replay passed
+1614-native-hidden-backup-landmark: archive + 3 internal seals and replay passed
+1615-native-earned-backup-evidence: archive + 3 internal seals and replay passed
+1616-native-veto-complement-memory: archive + 3 internal seals and replay passed
+1617-native-lived-decay-veto: archive + 3 internal seals and replay passed
+1618-native-residual-alias-veto: archive + 3 internal seals and replay passed
+1619-native-randomized-physical-search: archive + 3 internal seals and replay passed
+1620-native-shared-seed-scope-integration: archive + 3 internal seals and replay passed
+10 verified studies

@@ -4,6 +4,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current exact result: physical work of a later correction](consolidations/161.md). A known family of future roles and available paths can make a dormant distinction valuable without predicting the future input. Real loss, unavailable action and paid probe interfaces still matter.
 
+[Current limits on productive evidence and random access](consolidations/162.md). No amount of complete old success identifies a genuinely unused backup in the declared interface. Hidden random draws may lower expected work, not a hard deadline.
+
 ## Evidence standard
 
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
@@ -44,7 +46,7 @@ Run each study in an isolated copy using its own documented entry point. Do not 
 
 ## Reproduce from a fresh clone
 
-Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C compiler and study 001 requires PyYAML. Consult embedded README and publication.json for individual prerequisites.
+Check out the `autonomous-research` branch. Run `python3 research/autonomous/verify.py` to validate all archive and active internal checksums; use `python3 research/autonomous/verify.py --replay 1 36 86 98` to execute selected study replays in disposable directories. Replays execute the committed study code; the checksum-only default does not. Typical replays require Python 3, Bash, sha256sum and flock; some require a C or C++ compiler, study 001 requires PyYAML, and Studies 1619–1620 use SciPy/HiGHS for proposing weights which are independently checked in exact rational arithmetic. Consult embedded README and publication.json for individual prerequisites.
 
 [Cross-study synthesis](SYNTHESIS.md) · [Full inventory](INVENTORY.md) · [Current frontier](FRONTIER.md). Backfill is complete through study 134. Consolidations 001–032 cover the first 320; the historical backfill boundary remains study 134.
 
