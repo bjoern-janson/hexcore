@@ -1,0 +1,11 @@
+{
+  "ident": 1739,
+  "slug": "native-seam-consumption-reach-limit",
+  "verdict": "Broad two-role holdout is a floor null; controlled same-tag relocation proves the next seam traversal may require a second beyond-scope credit.",
+  "bundle_sha256": "abfd3231b488c47ce9d0d9d78ece4a378fead2cc44880fed0c0bf8165c654685",
+  "bytes": 25676,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
