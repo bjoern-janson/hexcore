@@ -1,0 +1,11 @@
+{
+  "ident": 1988,
+  "slug": "native-synchronized-support-handoff",
+  "verdict": "bounded genuine atomic relay saves stock but actual overlap kills success",
+  "bundle_sha256": "919f2c97eb4c8425e020fbec72586ae92e3bfa7099342e44b0b5ec66d203bc3d",
+  "bytes": 14071,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
