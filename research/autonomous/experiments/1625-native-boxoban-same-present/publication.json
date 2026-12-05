@@ -1,0 +1,11 @@
+{
+  "ident": 1625,
+  "slug": "native-boxoban-same-present",
+  "verdict": "Same genuinely solved external board, avatar, elapsed work and pushes can leave different physical correction reach even under perfect late identity.",
+  "bundle_sha256": "3848e9c3ae74f6578874e68e6fb98bc6a6c406e6466b5ef1fcc28585b9a99a8b",
+  "bytes": 26221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

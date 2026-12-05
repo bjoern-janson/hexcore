@@ -1,0 +1,15 @@
+# 1625: Identical present success and work can conceal irreversibly different correction choices
+
+Two actual legal histories on an independently sourced Boxoban board can have the same avatar cell, all four visible goals identically occupied, and the same prior elapsed work and number of pushes. Yet under the same known late request their real constructive options differ. The tagged-side objective is a research overlay on the original unchanged board, not a result on the official benchmark.
+
+## Direct witness
+
+On **level 36**, the two fully verified histories each take **45 actual steps and 10 pushes** (elapsed equalization was real legal walking) and end at the same avatar in the same solved visible board. Neither history already has the desired original crate on the named goal. After revealing exactly which original crate is required, one endpoint allows correction in **18 actual steps** while permitting at most one old goal vacancy. From the other endpoint there is **no legal correction even if all four old goals may be vacated**, no matter how long the task is allowed. A separate unpruned exhaustive search of 210 physically reachable labeled push states confirms the latter. The witness is not merely “one had already got the right one.”
+
+Across the frozen inputs there are **99** paired cases with matched solved board and elapsed work, and **1,124** verified literal recovery paths across the declared comparison regimes. Level 35 yields no differently tagged pair and is not discarded. Some histories cannot be brought to a common true avatar location at the allowed cost; these cases are explicitly retained. Multiple policies/requests may reuse a board, so these counts are not statistical replicates. Both-wrong cases with different finite lengths or an actual impossible contrast survive. Equal pushing effort was reported as its own accounting class, not established by pretending that a walking loop was a push.
+
+## What changes in the old inference
+
+The observation at the completion boundary is identical on the declared channel; recorded full identity would break that alias. But supplying exact full identity after this boundary still does not make the bad endpoint correctable. The distinction is thus not just forgetting the past or failing to diagnose it. A completed ordinary job can genuinely contract later physical policy space. Preventing that requires an earlier action, new physical authority or a different protected-duty promise, not merely a better later classifier.
+
+Original level layouts are from [Google DeepMind's Boxoban test set](https://github.com/google-deepmind/boxoban-levels/blob/78011d8c86ad423bfb2e1005012393b4c3c24409/unfiltered/test/000.txt), Apache-2.0; source and license preserved. Parent conventional solutions and primitive traces are retained. The independent verification source had a variable-shadowing failure and a failed intermediate rename; original scopes and both failed checkers are preserved by checksum and replay. The scientific runner/input/output did not change.
