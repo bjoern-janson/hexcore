@@ -1,0 +1,11 @@
+{
+  "ident": 1999,
+  "slug": "native-redundant-live-code-rearm-under-cuts",
+  "verdict": "bounded two-exit robust transition differs from neutral physical home",
+  "bundle_sha256": "aec3252854f0900c5adaa77e98c1494d5052236d7f39cbb36d563cd6ff14f8a5",
+  "bytes": 12546,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
