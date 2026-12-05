@@ -1,0 +1,11 @@
+{
+  "ident": 1779,
+  "slug": "native-swept-underfill-contact",
+  "verdict": "True motion can turn a local confined physical contact into an accessible low cue; actual intermediate clearance substitutes for sensing range.",
+  "bundle_sha256": "db5e1d7a967623e29cd551bef2265451281468d7f14caf4d13a4486a20012e29",
+  "bytes": 16061,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
