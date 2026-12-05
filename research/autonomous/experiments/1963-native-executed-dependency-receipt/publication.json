@@ -1,0 +1,11 @@
+{
+  "ident": 1963,
+  "slug": "native-executed-dependency-receipt",
+  "verdict": "Bounded dynamic dependency and actual commit authority; existing literature and timing caveat recorded.",
+  "bundle_sha256": "716940c1b3fd634f818b7b68fdab112bebe6b8f2b69087a853f569beb56eab4e",
+  "bytes": 81436,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
