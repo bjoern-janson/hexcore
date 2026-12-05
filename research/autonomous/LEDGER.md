@@ -1599,6 +1599,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1593 · Compliant common-drive handoff | [Frozen assay and full archive](experiments/1593-native-compliant-common-drive-handoff/) | Shared physical command trades synchronization into true link force, stiffness and available work. | 1593 |
 | 1594 · Passive reserve equalizer | [Frozen assay and full archive](experiments/1594-native-passive-reserve-equalizer/) | Real pressure routing trades stock against safe speed and fails unknown abrupt reversal. | 1594 |
 | 1595 · Envelope-guarded reserve | [Frozen assay and full archive](experiments/1595-native-envelope-guarded-reserve/) | Real shift bounds can reduce stock without prediction; myopic guard is not always invariant. | 1595 |
+| 1596 · Reserve stops and deadband | [Frozen assay and full archive](experiments/1596-native-reserve-stops-deadband/) | Real static guard laws match exact stock within calibrated envelopes, not arbitrary widening. | 1596 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1596,
+  "slug": "native-reserve-stops-deadband",
+  "verdict": "Simple fixed physical gain/deadband/stop matches exact stock on every known finite envelope, then can fail transfer.",
+  "bundle_sha256": "9e925e09d11898a56fff504c0f865f208489944fd863f58f14ab56a6c7752c18",
+  "bytes": 8195,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
