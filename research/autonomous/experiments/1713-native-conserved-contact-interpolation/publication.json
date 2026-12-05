@@ -1,0 +1,11 @@
+{
+  "ident": 1713,
+  "slug": "native-conserved-contact-interpolation",
+  "verdict": "One conserved reader can transfer to a compatible face; exact error and slack delimit genuinely safe diagnosis of unfamiliar roles.",
+  "bundle_sha256": "765b9a4d598c0a891426e80c96cc9caf370a8c2a9d88f16b77db3f44565ad375",
+  "bytes": 44918,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
