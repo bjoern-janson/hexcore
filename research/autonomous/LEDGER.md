@@ -1567,6 +1567,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1561 · Lived linear affordances | [Frozen assay and full archive](experiments/1561-native-lived-return-linear-affordance/) | True extra local returns can make a finite gate basis less expressive; ordinary receipt selection ties. | 1561 |
 | 1562 · Balanced local gate reservation | [Frozen assay and full archive](experiments/1562-native-balanced-local-gate-reservation/) | Real balanced slots can remain disconnected; component exchange needs actual qualification and old duty. | 1562 |
 | 1563 · Temporal gate slot affordance | [Frozen assay and full archive](experiments/1563-native-temporal-gate-slot-affordance/) | Real switched seat restores repertoire with fewer installed gates, only when duty and finite access permit. | 1563 |
+| 1564 · Return-driven selector | [Frozen assay and full archive](experiments/1564-native-return-driven-selector/) | Real co-motion fits some tight scopes, but conditional or compulsory turns lose controllability. | 1564 |
 
 ## Consolidation rule
 

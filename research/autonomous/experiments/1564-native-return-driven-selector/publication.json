@@ -1,0 +1,11 @@
+{
+  "ident": 1564,
+  "slug": "native-return-driven-selector",
+  "verdict": "Physically coupling actual gate stroke to selector turn removes an action but loses independent choice.",
+  "bundle_sha256": "d0e93b9a463e2596e4d62bdcf714dae8ea95b8e480416e51e3d0cb33500b8f96",
+  "bytes": 11172,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
