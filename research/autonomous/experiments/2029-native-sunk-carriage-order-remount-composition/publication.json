@@ -1,0 +1,11 @@
+{
+  "ident": 2029,
+  "slug": "native-sunk-carriage-order-remount-composition",
+  "verdict": "Two individually tolerable real nuisances defeat the four-role guarantee despite intact service. A tracked mandatory body restores four at a real component cost; anonymous anchor fails.",
+  "bundle_sha256": "03ef5c797e37634ad63762c5fcfd7e7e8d5fe07925abb97a2854c2fc60e4a19b",
+  "bytes": 11152,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
