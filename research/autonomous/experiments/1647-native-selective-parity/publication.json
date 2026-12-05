@@ -1,0 +1,11 @@
+{
+  "ident": 1647,
+  "slug": "native-selective-parity",
+  "verdict": "One local edge bit resists true recurrence but the fixed viable-bit meaning reverses on the second fixture.",
+  "bundle_sha256": "89a363c5c7a12cb22c2c7d201fcee2488ad19c0790d6c1e572ca97f0b01b5968",
+  "bytes": 6679,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
