@@ -1,0 +1,11 @@
+{
+  "ident": 1679,
+  "slug": "native-interlock-next-deadline-transfer",
+  "verdict": "On held-out far geometry the narrow guard matches late work 50, but misses 3,525 genuinely affordable next policies at 30.",
+  "bundle_sha256": "f770f23f58841d5054a354a4d00b115bb3f6159f33ab91f0a4a6af0a2623c3e6",
+  "bytes": 21941,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
