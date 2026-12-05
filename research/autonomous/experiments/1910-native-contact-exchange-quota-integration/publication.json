@@ -1,0 +1,11 @@
+{
+  "ident": 1910,
+  "slug": "native-contact-exchange-quota-integration",
+  "verdict": "A physically valid full-berth exchange composes and adds scope beyond disjoint peak slots, while same-interface ordinary control beats the contact priority rule.",
+  "bundle_sha256": "4039d0033ad1d6f63ab1f8168b6a3cd4684bad0b9ceab56de784bfc4c8633176",
+  "bytes": 46971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
