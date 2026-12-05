@@ -1,0 +1,11 @@
+{
+  "ident": 1581,
+  "slug": "native-local-exclusion-role-matching",
+  "verdict": "Physically possible matching is stricter than complete bipartite fit absent real motion and old scope.",
+  "bundle_sha256": "11f910318055770661741ef5069f72f3fcbd914e5165b8ec9587c26d79cf2c10",
+  "bytes": 51656,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

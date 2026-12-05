@@ -1584,6 +1584,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1578 · Unique result token retry | [Frozen assay and full archive](experiments/1578-native-unique-result-token-retry/) | Real returned authorized material can replace a separate retry inference, not physical reach or provenance. | 1578 |
 | 1579 · Authentic return role reuse | [Frozen assay and full archive](experiments/1579-native-authentic-return-role-reuse/) | Real unique stock does not certify which physically pending role is entitled to consume it. | 1579 |
 | 1580 · Scope-safe result integration | [Frozen assay and full archive](experiments/1580-native-scope-safe-result-integration/) | Real exploratory bridge, conserved retry material and true new role coexist under sufficient old window. | 1580 |
+| 1581 · Local exclusion role matching | [Frozen assay and full archive](experiments/1581-native-local-exclusion-role-matching/) | Real local vacancy search ties ordinary augmentation; moving objects and genuine old service constrain actual reach. | 1581 |
 
 ## Consolidation rule
 
