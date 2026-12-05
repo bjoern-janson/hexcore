@@ -1,0 +1,11 @@
+{
+  "ident": 1959,
+  "slug": "native-return-formed-receiver-gauge",
+  "verdict": "A real head contact can form a local gauge without a shaft, but stale occupancy and ordinary control coverage bound the gain.",
+  "bundle_sha256": "816273514a8afa4fdc929b4838d8a50ea9b14b0197b8e1aa58114aba1fa33472",
+  "bytes": 9588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
