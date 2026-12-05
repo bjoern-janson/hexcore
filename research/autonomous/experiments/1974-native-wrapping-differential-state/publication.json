@@ -1,0 +1,11 @@
+{
+  "ident": 1974,
+  "slug": "native-wrapping-differential-state",
+  "verdict": "bounded real wrap preserves differential history and common service",
+  "bundle_sha256": "b4b9124567657ade36144a83448fc8668a93301e4b0a3b02d5d338e109486230",
+  "bytes": 96376,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
