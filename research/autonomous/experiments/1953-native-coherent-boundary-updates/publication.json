@@ -1,0 +1,11 @@
+{
+  "ident": 1953,
+  "slug": "native-coherent-boundary-updates",
+  "verdict": "Bounded locality accounting: boundary contact removes cancelling incidences but hidden partial movement and freshness bounds remain.",
+  "bundle_sha256": "4f7c5d6f585bb82c28f41169da2dcd399bbcd70805ea4b96b958c6a20aa08df1",
+  "bytes": 53755,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
