@@ -1,0 +1,11 @@
+{
+  "ident": 1695,
+  "slug": "native-contact-grown-reserve",
+  "verdict": "Local voltage stress improves current service but loses to equal-count standby on all eight phase/size aggregate comparisons.",
+  "bundle_sha256": "8b76535e29569a10fc63040754a87f5c04675da628dc3d65e3aadf3248d0afb3",
+  "bytes": 16258,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
