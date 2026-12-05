@@ -1,0 +1,11 @@
+{
+  "ident": 1767,
+  "slug": "native-slack-earned-dual-contact",
+  "verdict": "Authentic instantaneous spare force cannot certify continuous acceptance against a true later old rush; an actual exhausted source can still certify a useful lease.",
+  "bundle_sha256": "ceb741186aa1a201f17f4d64a65c889a98ad50f349f465da58d6e5a616586c2e",
+  "bytes": 15829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
