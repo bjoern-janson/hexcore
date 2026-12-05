@@ -1,0 +1,11 @@
+{
+  "ident": 1603,
+  "slug": "native-dormant-correction-portability",
+  "verdict": "Corrective value depends jointly on retained identity fidelity, affordable later observation and true physical reach.",
+  "bundle_sha256": "d50eb91ce9a42981bac9a266c41405ecda62ec3a98fbc3ca8237135e6db2eb1b",
+  "bytes": 22353,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

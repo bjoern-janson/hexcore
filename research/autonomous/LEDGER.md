@@ -1830,3 +1830,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | Study | Evidence | Bounded finding | Number |
 | --- | --- | --- | --- |
 | 1602 · Live queue head ownership | [Frozen assay and full archive](experiments/1602-native-live-queue-head-ownership/) | Physical custody ties ordinary reservation; less travel trades against exclusive assignment and cut loss. | 1602 |
+| 1603 · Dormant correction portability | [Frozen assay and full archive](experiments/1603-native-dormant-correction-portability/) | Retained identities plus coupled contact restore all tested long-budget slip cases; an actual cut defeats all arms. Ordinary indexing ties retention. | 1603 |
