@@ -1,0 +1,11 @@
+{
+  "ident": 2049,
+  "slug": "native-spring-flow-traversal-vs-reserve",
+  "verdict": "An actual crossing can replace a separate probe. Equal success receipts conceal different late return and continuous standby capability; real early clip stock may be needed.",
+  "bundle_sha256": "c8d45da8baba33042807ac11d50c68eb12b28e5adac888c927ec9e74d109f2fb",
+  "bytes": 131108,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
