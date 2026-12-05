@@ -1,0 +1,11 @@
+{
+  "ident": 1812,
+  "slug": "native-migrating-input-omission",
+  "verdict": "Actual overlaps can hand off a missing-source obligation with neither hold whole; aggregate hold time and local choice do not guarantee live completion.",
+  "bundle_sha256": "083d40aece4b2e0d8cb535d5f2948526221920cd07c0d765030385c0203f30d6",
+  "bytes": 12169,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

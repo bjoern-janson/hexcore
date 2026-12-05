@@ -2092,3 +2092,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 181](consolidations/181.md) covers 1801–1810. The [matched latent/forward pair](calibration/paired-181/RESULT.md) compares physical source constraints, true commit width and real paired exchange. Resume at the [frozen 1811 protocol](frontier/1811-protocol.md).
 | 1811 · Existing source work can pay for temporary live update scope | [Frozen assay and full archive](experiments/1811-native-existing-lease-rewrite/) | 6,172 paired borrowed-hold wins; snapshot before true release fails 109,440 and ordinary mechanisms remain stronger across mix. | 1811 |
+| 1812 · Genuine overlapping holds can carry a live missing-source obligation | [Frozen assay and full archive](experiments/1812-native-migrating-input-omission/) | 109 exact no-whole-hold rescues, local bridge 61; actual expiry and placement still defeat. | 1812 |
