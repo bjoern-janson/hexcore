@@ -1,0 +1,11 @@
+{
+  "ident": 1945,
+  "slug": "native-carried-caster-seam",
+  "verdict": "Bounded removal of continuous guide under actual hinge; branch choice, clearance and genuine rearm remain.",
+  "bundle_sha256": "c3aaa3832d2f303cb9f1661d353ceadaa7f76c2ae00a2eb95eb6fc20ae6bb3bd",
+  "bytes": 41432,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
