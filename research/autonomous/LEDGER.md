@@ -1898,3 +1898,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 165](consolidations/165.md) covers studies 1641–1650. [Paired calibration](calibration/paired-165/RESULT.md) records the one-shot port reinterpretation and the independent geometric defeat. Resume from [1651](frontier/1651-protocol.md).
 | 1651 · Directed one-body stance certificate | [Frozen assay and full archive](experiments/1651-native-directed-stance-certificate/) | Static true-stance reach plus injective target assignment rejects zero of 736 exact dead roles or 416 lost menus. | 1651 |
+| 1652 · Shared allocation across physical pairs | [Frozen assay and full archive](experiments/1652-native-common-pair-certificate/) | Shared allocation detects 320 impossible roles where loose pairs detect none; 416 impossible roles still pass all pair projections. | 1652 |

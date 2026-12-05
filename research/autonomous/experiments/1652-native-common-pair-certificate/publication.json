@@ -1,0 +1,11 @@
+{
+  "ident": 1652,
+  "slug": "native-common-pair-certificate",
+  "verdict": "A common assignment across all physical pair projections detects 320 impossible roles but misses 416 more.",
+  "bundle_sha256": "03920bb0b466434e8e1f538a9dc91c4ece15f719e3d7fc89cabbffd9a82fd1bf",
+  "bytes": 10267,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
