@@ -1982,3 +1982,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 172](consolidations/172.md) covers studies 1711–1720 and the [paired capacity-placement comparison](calibration/paired-172/RESULT.md). Resume from [1721](frontier/1721-protocol.md).
 | 1721 · Same seats in a different transport substrate | [Frozen assay and full archive](experiments/1721-native-temporary-seat-transport/) | With equal neutral space and actual old signed service, two spread seats reach 348 strict swaps versus 326 clustered and 272 bare. | 1721 |
+| 1722 · One real berth at two physical addresses | [Frozen assay and full archive](experiments/1722-native-one-seat-two-addresses/) | Known correct preplacement reproduces two seats; real relocation from a fixed corner loses otherwise affordable options. | 1722 |
