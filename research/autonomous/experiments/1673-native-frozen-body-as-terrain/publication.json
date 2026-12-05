@@ -1,0 +1,11 @@
+{
+  "ident": 1673,
+  "slug": "native-frozen-body-as-terrain",
+  "verdict": "Removing a permanently fixed body from dynamic state preserves all costs if its occupancy remains; freeing its cell changes 214 prices.",
+  "bundle_sha256": "d2fb324958635c81fb85d371d883de9d2322c61090fde39ae6aa63b3f5700611",
+  "bytes": 13298,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

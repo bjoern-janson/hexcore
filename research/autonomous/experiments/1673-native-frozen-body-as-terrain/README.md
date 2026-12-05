@@ -1,0 +1,5 @@
+# Remove the immovable body from dynamic state, not from physical occupancy
+
+At every one of **1,170** matched closure poses, the literal three-body solver and the solver with the excluded corner modeled as occupied fixed terrain agree on both reachability and exact ordinary work. The cube at a real corner has no valid pushing stance for any outward movement; it cannot change, and every remaining primitive sees it as a blocker. This gives a state-representation reduction with no need to observe or update that excluded body after closure.
+
+Incorrectly removing its **occupancy** shortens paths in **214** already viable cases. The other 488 viable cases and all 468 physically absent cases are unchanged; no deadline classification flips at 50 here. The false deletion changes physical actor routes, not just memory. Neither the valid reduction nor the no-flip finding licenses deletion if the cube can be evacuated, move under new rules, or become the subject of a later task. An independent forward checker validates literal shortest and absent representatives. `bash replay.sh` preserves the check.
