@@ -1550,6 +1550,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1544 · Two simultaneous loaded goals | [Frozen assay and full archive](experiments/1544-native-split-loaded-goal/) | Equal loaded exterior maps hide opposite viable actions; authentic role-local probe restores contingent service. | 1544 |
 | 1545 · Real load-onset evidence | [Frozen assay and full archive](experiments/1545-native-load-onset-observation/) | Real paired load-onset differencing exports role evidence conditionally, not with missing or arbitrary prior samples. | 1545 |
 | 1546 · Catalogue-free load evidence | [Frozen assay and full archive](experiments/1546-native-scope-free-load-evidence/) | Even complete knowledge of the new role leaves an exact old-duty feasibility conflict. | 1546 |
+| 1547 · Local conductance relief | [Frozen assay and full archive](experiments/1547-native-scope-local-conductance-relief/) | Real old-local parallel load permits common blind service in bounded fixtures; wrong attachment and endurance fail. | 1547 |
 
 ## Consolidation rule
 

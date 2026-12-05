@@ -1,0 +1,11 @@
+{
+  "ident": 1547,
+  "slug": "native-scope-local-conductance-relief",
+  "verdict": "Physically local parallel conductance can replace role diagnosis by changing what a real common drive can do.",
+  "bundle_sha256": "a43bcbda12b3cb04608502b828694df67492f73e621e73b4684160f5d0bd3695",
+  "bytes": 21020,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
