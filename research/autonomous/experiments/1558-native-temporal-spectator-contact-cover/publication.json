@@ -1,0 +1,11 @@
+{
+  "ident": 1558,
+  "slug": "native-temporal-spectator-contact-cover",
+  "verdict": "Time-matched actual odd cycles not snapshot or union guarantee real pair contact.",
+  "bundle_sha256": "4b78bd03ed894ba497d0074378ce4bb40b531a099c9bb77f14251f581ba9b90d",
+  "bytes": 7538,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
