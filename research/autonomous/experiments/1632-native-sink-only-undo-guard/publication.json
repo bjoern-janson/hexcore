@@ -1,0 +1,11 @@
+{
+  "ident": 1632,
+  "slug": "native-sink-only-undo-guard",
+  "verdict": "Only exempting immovable goals leaves necessary other nonundoable acts; broad goal exception still fails some literal old work.",
+  "bundle_sha256": "f87690f56898bb823d9645c3549a52ed94edc60332d6531106f73578b566d9e1",
+  "bytes": 19406,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
