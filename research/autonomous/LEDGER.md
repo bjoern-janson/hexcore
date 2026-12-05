@@ -1969,3 +1969,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1710 · The actual deposited body is its receipt | [Frozen assay and full archive](experiments/1710-native-deposit-is-receipt/) | Four literal dedicated sockets eliminate the separate record write within the proved scope; real body reseating breaks the hidden decisive evidence. | 1710 |
 
 [Consolidation 171](consolidations/171.md) covers studies 1701–1710 and the [paired socket-scope comparison](calibration/paired-171/RESULT.md). Resume from [1711](frontier/1711-protocol.md).
+| 1711 · Literal receipt holder replacement | [Frozen assay and full archive](experiments/1711-native-socket-handoff/) | A genuine redundant either-face contact can replace the holder without changing the receipt, at the cost of real overlap and service margin. | 1711 |

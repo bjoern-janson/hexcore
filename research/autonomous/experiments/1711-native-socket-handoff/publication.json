@@ -1,0 +1,11 @@
+{
+  "ident": 1711,
+  "slug": "native-socket-handoff",
+  "verdict": "A redundant live either-face contact can physically replace the receipt holder; a generic buffer or endpoint check cannot.",
+  "bundle_sha256": "9e19325bfd81dee7a3a7cea5e79cbe87d67602a8a9794d11e3e236a4be762f36",
+  "bytes": 11595,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
