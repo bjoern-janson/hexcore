@@ -1,0 +1,11 @@
+{
+  "ident": 1615,
+  "slug": "native-earned-backup-evidence",
+  "verdict": "True postcut requests earn useful evidence under stable scope but acquiring it through traffic does not sustain benefit under selective use and changed graphs.",
+  "bundle_sha256": "350e1ab1780642795bf280c83b4f1e80a2bf9ed904a928b66019b995c57739ef",
+  "bytes": 53820,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
