@@ -1,0 +1,11 @@
+{
+  "ident": 1559,
+  "slug": "native-spectator-pair-role-option",
+  "verdict": "A true equal pair may not preserve both unknown future roles without real motion or independent interface scope.",
+  "bundle_sha256": "a60c95185257e9e0993b58dcee0f46a6fd0b992055fd780dae4db244fcfe6052",
+  "bytes": 13857,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
