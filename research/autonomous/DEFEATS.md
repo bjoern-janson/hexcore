@@ -356,3 +356,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1541–1550 · Same exterior behaviour, finite old service and shared work.** Ordinary local fastening ties; complete observed new effects need not certify incumbent feasibility; static DC at the goal cannot serve cold in finite time; a leaking or simultaneously demanded single carrier cannot be treated as independent capacity. [Limits](consolidations/155.md).
 
 - **1551–1560 · Microscopic reversibility, return and equal state do not certify reusable scope.** Full reset under hidden changed warm relation exceeds capacity; conservation and real cuts defeat a logical gate; accepted pairs need distinct physical ticks and real old-duty slack. [Verified limits](consolidations/156.md).
+
+- **1561–1570 · Truthful information and shared computation are insufficient on their own.** Local return receipts can shrink reachable scope, fine sensing can close the needed actuator, and order-independent output can leave unavoidable reset distinctions. [Defeats and costs](consolidations/157.md).

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A shared physical act can replace a combined encoder](research/autonomous/consolidations/157.md). Exact output and genuine repeatable rearm still require separate scope and capacity checks.
+
 - [A real joint correlation can replace a separately prepared mark](research/autonomous/consolidations/156.md). Genuine contact, conservation, and incumbent service still constrain it.
 
 - [A real common act can make diagnosis unnecessary](research/autonomous/consolidations/155.md). When incumbent duties conflict, honest evidence, reachable actuation, finite charge and deadlines still matter.

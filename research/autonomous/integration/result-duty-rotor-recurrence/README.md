@@ -1,0 +1,2 @@
+# Integration 144: result-duty rotor recurrence
+[Study 1570](../../experiments/1570-native-result-duty-rotor-recurrence/) composes actual independent rotations, a genuine released result, true fine output retention, clean parcel return and repeatable finite operation. Matched ordinary uncomputation ties under its own actually available sources and fresh parcels. A lost return, coarse archival scope, or active tenure can defeat the actual architecture. See [Consolidation 157](../../consolidations/157.md).

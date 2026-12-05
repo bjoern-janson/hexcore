@@ -371,3 +371,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 155](consolidations/155.md) separates removable diagnosis from actual old-duty scope, finite-time charge, and shared actuation.
 
 [Consolidation 156](consolidations/156.md) prices correlated warm resources, exact reachable gates and the incumbent windows of genuinely earned pairs.
+
+[Consolidation 157](consolidations/157.md) distinguishes genuine joint action and shared policy from physical reset output and unpriced control.
