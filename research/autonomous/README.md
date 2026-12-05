@@ -369,3 +369,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 154](consolidations/154.md) tests when a physical task can avoid preserving a whole pose or an extra stored sign, and prices the surviving late contact and topology.
 
 [Consolidation 155](consolidations/155.md) separates removable diagnosis from actual old-duty scope, finite-time charge, and shared actuation.
+
+[Consolidation 156](consolidations/156.md) prices correlated warm resources, exact reachable gates and the incumbent windows of genuinely earned pairs.

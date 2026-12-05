@@ -1,0 +1,2 @@
+# Integration 143: earned catalyst and real incumbent scope
+[Study 1560](../../experiments/1560-native-earned-catalyst-scope-integration/) integrates physical equality capture, real optional relocation and true fixed-control conditional motion under an incumbent occupation. Continuous competing equality prevents the same physical pair from doing both; finite windows and actual spare interfaces buy measurable scope. See [Consolidation 156](../../consolidations/156.md).

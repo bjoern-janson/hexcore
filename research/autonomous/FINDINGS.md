@@ -365,3 +365,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **1531–1540 · Preserve what the next action needs, not a reconstruction it never uses.** Finite old-map equivalence and exact physical task scope reward eliminating irrelevant restoration or readings. Where a needed sign is deferred, charge the real late contact, access, and branch budget. [Surviving controls](consolidations/154.md).
 
 - **1541–1550 · Change the feasible action set instead of making a better estimator.** A genuine common act or local physical clamp can remove weight diagnosis if actual simultaneous scope and energy remain. Finite previously earned charge preserves an option only while physical access and deadlines permit it. [Compared controls](consolidations/155.md).
+
+- **1551–1560 · A real joint correlation can replace an individually prepared value.** The resource lives in actual support, reserved physical sites and control reach; selectively retained future options require genuine access and incumbent compatibility. [Strongest comparisons](consolidations/156.md).

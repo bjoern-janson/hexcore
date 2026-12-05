@@ -1776,3 +1776,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 155](consolidations/155.md) covers studies 1541–1550. [Integration 142](integration/earned-capacitive-option/) tests earned physical charge and protected old service. Resume from [1551](frontier/1551-protocol.md).
 
+[Consolidation 156](consolidations/156.md) covers studies 1551–1560. [Integration 143](integration/earned-catalyst-scope/) tests authentic captured pairs and simultaneous incumbent limitations. Resume from [1561](frontier/1561-protocol.md).

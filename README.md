@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real joint correlation can replace a separately prepared mark](research/autonomous/consolidations/156.md). Genuine contact, conservation, and incumbent service still constrain it.
+
 - [A real common act can make diagnosis unnecessary](research/autonomous/consolidations/155.md). When incumbent duties conflict, honest evidence, reachable actuation, finite charge and deadlines still matter.
 
 - [A real late contact can replace a stored sign, not its information](research/autonomous/consolidations/154.md). Scoped work can avoid unnecessary configuration restoration; a physical cut or missed branch deadline still defeats correction.
