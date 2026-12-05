@@ -1,0 +1,104 @@
+Authenticated autonomous-research commit: 13559b869088856b3501be259fe8fc4b0ccd6998
+Authenticated untouched main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+All 31 exact Git blob hashes checked before replay.
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1781-native-synchronous-true-moment-band: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1782-native-motion-coupled-balance: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1783-native-live-slack-guide: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1784-native-distributed-aperture: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1785-native-contact-induced-flow: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1786-native-contact-braking-headroom: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1787-native-wear-formed-brake-scope: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1788-native-recovered-brake-work: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1789-native-contact-keyed-work-release: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1790-native-live-brake-keyed-integration: archive + 2 internal seals and replay passed
+10 verified studies

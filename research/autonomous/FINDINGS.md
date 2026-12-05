@@ -434,3 +434,7 @@ A genuine monotone least state can preserve a union of options without predictin
 - Real receiver contact can finish retained shape, and safely elastic unload can reuse prior work for neutral recovery. Neither makes irreversible changes or unfavorable future scope disappear.
 - Genuine repeated collision copies physically realized common ceiling constraints without a global objective in the tested conserved-stock model. Genuine reachable recycled stock gives partial late correction with no route record.
 - Direct transport preserves a shared load only when the moving piece is still physically contributing as required. Tested old endpoint/total agreement leaves midspan room for loss. [Consolidation](consolidations/178.md)
+
+## 179 · Join-closed progress and paid physical coordination
+
+[Consolidation 179](consolidations/179.md) and [paired replay](calibration/paired-179/RESULT.md). For monotone independent increment bounds and static physically realized affine difference constraints, the feasible prefix order has a greatest member at each time, reached using only current contact. An actual concurrent act and true intermediate support are material premises. Shared peak power breaks the option union even when total energy is adequate. Finite braking and authentic returned work show where coordination cost can migrate into support clearance, transmission rate, reuse topology or real old custody. The conventional broader guard, separate regear and mounted alternate path remain stronger on the wider tested mixtures.

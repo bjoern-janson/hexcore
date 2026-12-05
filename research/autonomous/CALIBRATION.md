@@ -51,3 +51,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 177 paired comparison](calibration/paired-177/RESULT.md): retrospective common prep positive understood as a truly timed occupancy interval; a genuinely independent named old fixture makes content-compatible early storage unsafe, and one real extra pocket does not recover the bounded guarantee under its retrieval time. No permanent allocation change.
 
 [Consolidation 178 paired comparison](calibration/paired-178/RESULT.md): reconstruct genuine old load during direct transfer and hold out real weighted leverage with midspan weakening. Same material endpoints need not preserve old force. No standing allocation change.
+
+[Consolidation 179 paired comparison](calibration/paired-179/RESULT.md): retrospective safe prefixes reveal genuine join dominance, including prefixes not selected to finish. A scoped prospective power-window holdout has 57 causal gaps; early information closes all, a real peak recovers 48, and more cumulative stock none. No permanent effort allocation change.

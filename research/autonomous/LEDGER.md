@@ -2065,3 +2065,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1788 · Real stop work can supply a matching next stroke | [Frozen assay and full archive](experiments/1788-native-recovered-brake-work/) | 519 fully served like matched external stock; real reversal, unavailable outlet and indivisible power defeat reuse. | 1788 |
 | 1789 · Real demand contact can set the actual work-release route | [Frozen assay and full archive](experiments/1789-native-contact-keyed-work-release/) | 471 paired timing rescues, 641 losses to separate regear; contact shape, genuine held support and power remain. | 1789 |
 | 1790 · Safe stop work can power a physically compatible next stroke | [Frozen assay and full archive](experiments/1790-native-live-brake-keyed-integration/) | 224 paired rescues, matched external exactly ties, simpler ordinary regear wins overall. | 1790 |
+
+[Consolidation 179](consolidations/179.md) covers 1781–1790; [latent/forward pair](calibration/paired-179/RESULT.md) tests true joint actions, peak power and branch availability. Resume at the [frozen 1791 protocol](frontier/1791-protocol.md).

@@ -539,3 +539,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1781, can actual coupled motion preserve an old force band that single moves cannot?
 
 [Consolidation 178](consolidations/178.md) retains a bounded positive for material shape formation by local collisions, with authentic shape-loss and return limits. The [frozen follow-on](frontier/1781-protocol.md) introduces actual multi-contact movement while charging genuine old weighted support and physical timing.
+
+## Current: 1791, can a real common stroke restore the lost peak without extra power?
+
+[Consolidation 179](consolidations/179.md) verifies that an exact greatest-prefix theorem requires actually usable joint movement, not more cumulative stock. The [frozen next assay](frontier/1791-protocol.md) compares genuine shared work at one stroke against independent releases, ordinary preknowledge and fake output alias under physical peak contention.

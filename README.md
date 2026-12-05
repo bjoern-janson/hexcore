@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real greatest safe step can eliminate advance scheduling](research/autonomous/consolidations/179.md). Independent current motion and genuine shared force constraints can support every future reachable prefix without forecasting. Real shared peak power or lost intermediate support can break this even when more stored work is available.
+
 - [A shared physical fit can form from real local wear](research/autonomous/consolidations/178.md). Genuine contacts reshape retained material without a future relevance estimator in the upper-bound model. The same change can erase a different real use; partial reclamation still requires available material, contact geometry and actual live support.
 
 - [Compatible early work still needs a place to wait](research/autonomous/consolidations/177.md). An actual common step can be worth more than a warning about later demand, but physical occupancy and real handoff time determine whether doing that work early preserves or eliminates options.
