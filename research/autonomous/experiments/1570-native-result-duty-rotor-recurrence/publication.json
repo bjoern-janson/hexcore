@@ -1,0 +1,11 @@
+{
+  "ident": 1570,
+  "slug": "native-result-duty-rotor-recurrence",
+  "verdict": "Physically rich output storage can preserve actual result and return a reusable rotor parcel under finite custody.",
+  "bundle_sha256": "54e35a029d11afbe7da207a0930d1540d4d1bbc7d670db8e9e89929592d37469",
+  "bytes": 38465,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
