@@ -1,0 +1,11 @@
+{
+  "ident": 1753,
+  "slug": "native-stall-earned-one-return",
+  "verdict": "An actual local stall can justify safe retreat geometrically, but does not recognize whether retreat is worthwhile; a strong ordinary negative survives.",
+  "bundle_sha256": "62188a7e3eb0526a47b6c9a17a47387494b6c50b460b5d110fc3b82cd6716f8b",
+  "bytes": 24285,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
