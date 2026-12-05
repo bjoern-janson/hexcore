@@ -1,0 +1,11 @@
+{
+  "ident": 1775,
+  "slug": "native-genuine-unload-resets-shape",
+  "verdict": "Real unload can reset material without a separate action only while sufficient prior energy, time and genuine neutral capture remain.",
+  "bundle_sha256": "14571119707d06d53c602ffd741e4453fb4cd7805507ff3cbd83583a880668fb",
+  "bytes": 9248,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
