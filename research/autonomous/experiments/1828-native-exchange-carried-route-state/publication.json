@@ -1,0 +1,11 @@
+{
+  "ident": 1828,
+  "slug": "native-exchange-carried-route-state",
+  "verdict": "The actual exchanged body can carry useful orientation without a separate write, but physical rotations, typed compatibility and conventional paid state defeat broad adoption.",
+  "bundle_sha256": "c703f6e8d88a5745a726f521aa17a29480a7226b57436ff1a6e61574a225043b",
+  "bytes": 11106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
