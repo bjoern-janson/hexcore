@@ -1,0 +1,5 @@
+# A walk-only opening fixes most old reserve traps and exposes different ones
+
+Across 18,240 matched ordered starting choices, the real access cell leaves unbounded policy reach unchanged: **5,928** settings remain viable and **12,312** remain absent. It reduces the minimum possible walks in **5,549** settings and reduces the minimum number of pushes in none. At individual hard-budget points, it rescues **3,361 of 3,362** old infeasible midpoint claims. Each rescued budget is met by a literal new path through the added walking cell; no new pushing stance or crate cell is available.
+
+The new augmented Pareto frontiers expose **1,033** other infeasible integer midpoint points. No previously feasible budget is lost. Rather, new individually useful routes also produce new scalar promises that no joint hard-budget execution can honor. Sites with at least one currently exposed midpoint drop from 2,903 to 990. This separates genuine reduction of one resource from curing scalarization. Independent actual-state searches verify old and newly exposed negative controls, and forward route replay verifies the real openings and costs. `bash replay.sh` preserves exact data.

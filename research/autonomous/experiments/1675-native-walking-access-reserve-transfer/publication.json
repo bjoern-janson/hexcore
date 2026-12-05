@@ -1,0 +1,11 @@
+{
+  "ident": 1675,
+  "slug": "native-walking-access-reserve-transfer",
+  "verdict": "Actual new walking access rescues nearly every old midpoint but generates 1,033 other exposed impossible reserve promises.",
+  "bundle_sha256": "c7248acf8fdb8867e874f87fb8c18ce9c466e39f53cc79e54cd9672f951e203f",
+  "bytes": 10711,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
