@@ -1991,3 +1991,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1728 · True mobility versus concurrent old support | [Frozen assay and full archive](experiments/1728-native-one-moving-output-aperture/) | A mobile single support, even if it teleports while safe to detach, cannot reproduce 21 tight scopes that must coexist. | 1728 |
 | 1729 · One shared mount with actual dual contacts | [Frozen assay and full archive](experiments/1729-native-shared-old-aperture/) | One shared object with real independent contacts retains 394 of 403 eligible tight menus; sidewalk occupancy and geometric scope remain essential. | 1729 |
 | 1730 · Real contact-earned shared aperture | [Frozen assay and full archive](experiments/1730-native-contact-earned-shared-mount/) | True positive contacts form a valid shared mount, but paid discovery loses badly to leaving the already mounted old support in place. | 1730 |
+
+[Consolidation 173](consolidations/173.md) covers studies 1721–1730 and the [paired actual setup comparison](calibration/paired-173/RESULT.md). Resume from [1731](frontier/1731-protocol.md).

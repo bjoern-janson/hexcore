@@ -515,3 +515,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1721, does temporary capacity placement matter in discrete token transport?
 
 [Consolidation 172](consolidations/172.md) finds equal capacity can differ by contact in one exact physical circuit family. The [frozen follow-on](frontier/1721-protocol.md) independently tests clustered versus spread pockets with literal mobile tokens and an actual ongoing receipt.
+
+## Current: 1731, can real old-task motion carry its own future support?
+
+[Consolidation 173](consolidations/173.md) found the wait can shrink when independent setup travel overlaps the old task. The [frozen follow-on](frontier/1731-protocol.md) tests whether real old body motion can supply the same transport without adding that independent mover.

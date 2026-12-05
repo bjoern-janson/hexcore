@@ -388,3 +388,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1701–1710 · Measuring perfect current state or retaining scalar old success is not enough to recover every named option.** Aggregate aliases can forbid a common affordable path; excessive true arrivals or hidden body reseating invalidate otherwise useful compact memory. Individually adequate scope pins can fail jointly. [Details](consolidations/171.md).
 
 - **1711–1720 · Preserved terminal service does not preserve a named receipt or afford a locally discoverable route.** Actual gap/overlap, signed hidden reversals, a removal-only lower bound and a one-grain buffer each defeat a cheaper broad claim. [Details](consolidations/172.md).
+
+- **1721–1730 · Knowing the old board is not knowing the future request; one live support is not always two.** Static correct address selection can overstate adaptable scope, while actual setup trials and occupied mounting spots can undo benefits. Zero-time time-sharing still fails genuinely concurrent old obligations. [Details](consolidations/173.md).

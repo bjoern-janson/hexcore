@@ -399,3 +399,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **An actual productive body can act as its own completed receipt.** The same true deposit can maintain conduction and encode a bounded result without a separate write or marker. Scope is paid in real sockets and their custody; exact current service does not tell which stored distinctions were moved. [Consolidation 171](consolidations/171.md).
 
 - **Real temporary holding may be a spatial, not scalar, constraint.** Continuous compatible physical handoff can save a duplicate marker, but the live named receipt and old service are distinct constraints. Two actual spaces can support different routes depending on which contacts house them. [Consolidation 172](consolidations/172.md).
+
+- **Physical addresses can be real standby capacity.** One spot can suffice after the request is known without being enough before it. Other old duties need actual concurrent contacts even when those contacts share one physical object. Independent mounting travel can improve timing without eliminating work. [Consolidation 173](consolidations/173.md).

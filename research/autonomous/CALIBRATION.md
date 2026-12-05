@@ -39,3 +39,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 171 paired comparison](calibration/paired-171/RESULT.md): reuse actual deposited-body evidence under one known reseat and test genuinely distinct load conditions under one and two. Independent path checks show a conservative one-coordinate saving in some contexts, with joint failures when exposed scopes cannot be combined. No permanent allocation change.
 
 [Consolidation 172 paired comparison](calibration/paired-172/RESULT.md): a limited live bound leaves matched placement choices tied, while exact retrospective checks identify cases that need separate holding contacts; a real five-node holdout has no corresponding advantage. No permanent allocation change.
+
+[Consolidation 173 paired comparison](calibration/paired-173/RESULT.md): reuse exact old mounting table and test literal overhead blocked geometry; independent real setup movement moves some cost earlier but not the old completion contact or remaining choice. No allocation change.
