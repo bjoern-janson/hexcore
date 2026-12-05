@@ -1,0 +1,11 @@
+{
+  "ident": 1633,
+  "slug": "native-boxoban-physical-deadlock-certificates",
+  "verdict": "Physical immutable-state certificates lower some proof work but do not add detection beyond ordinary wall matching on the fixed geometry cases.",
+  "bundle_sha256": "30ab2aa759225c55e17d617393121c165ce01912077c679427355caf26318c68",
+  "bytes": 20213,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

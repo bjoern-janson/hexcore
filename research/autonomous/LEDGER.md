@@ -1875,3 +1875,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | --- | --- | --- | --- |
 | 1631 · Boxoban undo guard | [Frozen assay and full archive](experiments/1631-native-boxoban-undo-guard/) | Requiring real immediate undo prevents ordinary closure on fourteen structurally forced layouts; local nonundo and true immutable goals are different. | 1631 |
 | 1632 · Sink-only undo guard | [Frozen assay and full archive](experiments/1632-native-sink-only-undo-guard/) | Authorizing true immutable destination locks alone cannot preserve ordinary work; a wider actual goal exception helps but still closes known task options. | 1632 |
+| 1633 · Boxoban physical deadlock certificates | [Frozen assay and full archive](experiments/1633-native-boxoban-physical-deadlock-certificates/) | Actual fixed obstacles reduce certificate work without extra classified failures; stronger local scope contributes no detection, and some joint deadlocks remain. | 1633 |
