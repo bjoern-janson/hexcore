@@ -1,0 +1,7 @@
+# 1904 · A real one-tick notice restores most, not all, of the missing return guarantees
+
+Two old followers have fixed strain and physical release times. Either one can face the earlier next-job deadline, with the opposite assignment also admitted. In 3,456 finite scopes, ordinary shared actuation can serve both if told the real assignment early in 1,216. Without notice until the urgent deadline itself, only 864 admit an affordable common prefix. A real one-tick notice restores 296 of the lost scopes but leaves 56 known-feasible scopes too late. A two-tick notice restores all but eight.
+
+Before a one-tick notice, simply working on the largest available remaining strain, then following the real due times after notice, matched exact contingent policy feasibility in all 3,456 cases. This is specific to the tested two-lane swapped-deadline family, not a proof that greedy force always replaces scheduling. A correctly rated same-direction tandem with no advance notice restores possibilities where one-tick notice alone is insufficient in 56 scopes; independent physical capacity adds 408 relative to unannounced serial capacity. Notice and actuator headroom are different resources.
+
+The early contact carries only the identity of the earlier need. It says nothing about a particular hidden history, does not alter older stock, and cannot order a stroke before it arrives. Optional residual tolerance is an actual locked hold, not a claim of exact reset. Independent enumeration of real shared slot assignments reproduced all 24,192 checks. Run `sh replay.sh`.
