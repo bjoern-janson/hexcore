@@ -1,0 +1,11 @@
+{
+  "ident": 1655,
+  "slug": "native-prefix-cycle-defeat",
+  "verdict": "Static viable two-push cycles recur despite full impossibility; rebuilding the common pair check after each real push produces a two-state finite cut.",
+  "bundle_sha256": "44242148b4bf859d1346757f3e87f5c5f825738190fbd93ef51e89fa545f077a",
+  "bytes": 13355,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
