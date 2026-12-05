@@ -1,0 +1,11 @@
+{
+  "ident": 2041,
+  "slug": "native-conserved-mesh-contact",
+  "verdict": "Actual locally redistributed material moves but does not improve the genuinely new family versus no write. Identically informed ordinary baseline ties each trace.",
+  "bundle_sha256": "b638e99ac2965b0ea622da6260b56223857590763d35c6e17c6f24d06598d2db",
+  "bytes": 20851,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

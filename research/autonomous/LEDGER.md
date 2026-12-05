@@ -2355,3 +2355,4 @@ Consolidation 203 verified 2021–2030 and separated whole service from retained
 | 2040 | [True causal transport handoff](experiments/2040-native-spring-flow-causal-handoff/) | Honest pilot can resolve the dependency only with timely receipt and actual duty authority. Real reserve, path and active cue are separate. |
 
 Consolidation 204 verified 2031–2040 and separated exact order, real observability, and causal ability to release; see [paired archived and new material replay](calibration/paired-204/RESULT.md). Resume from [2041](frontier/2041-protocol.md).
+| 2041 | [Conserved flow-formed mesh](experiments/2041-native-conserved-mesh-contact/) | Actual flux writes move real stock, but novel task aggregate energy worsens and ordinary exact same authority ties. |
