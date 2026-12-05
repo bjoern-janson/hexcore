@@ -1859,3 +1859,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | Study | Evidence | Bounded finding | Number |
 | --- | --- | --- | --- |
 | 1621 · Incumbent flow-built exchange | [Frozen assay and full archive](experiments/1621-native-incumbent-flow-built-exchange/) | Ongoing old work creates a real lateral act but competing actuator deadlines remain; actual independent motion, not inference, fixes some cases. | 1621 |
+| 1622 · Coupled incumbent stroke | [Frozen assay and full archive](experiments/1622-native-coupled-incumbent-stroke/) | Genuine available co-motion can replace a separate slot; peak cap, new-edge timing, friction and ordinary controls bound the result. | 1622 |
