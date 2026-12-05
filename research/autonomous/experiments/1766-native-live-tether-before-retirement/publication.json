@@ -1,0 +1,11 @@
+{
+  "ident": 1766,
+  "slug": "native-live-tether-before-retirement",
+  "verdict": "Genuine continuous old support can survive in the movement itself, but terminal contact snapshots do not certify its transient load or scope.",
+  "bundle_sha256": "997aeec2c643829acebba74d7e4de4a876fb40a4d82acc2a4314be545fdd03da",
+  "bytes": 15327,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
