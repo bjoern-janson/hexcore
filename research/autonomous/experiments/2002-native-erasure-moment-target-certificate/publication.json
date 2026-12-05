@@ -1,0 +1,11 @@
+{
+  "ident": 2002,
+  "slug": "native-erasure-moment-target-certificate",
+  "verdict": "exact target-certificate optimum at two hidden labels; full recovery defeated",
+  "bundle_sha256": "ed039151c7dba4cb08f929cbc673b167f15a1eb9e1f719050b797a6e7a3a76b1",
+  "bytes": 28144,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
