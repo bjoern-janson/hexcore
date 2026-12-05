@@ -2245,3 +2245,5 @@ Consolidation 193 verified studies 1921–1930 and checked latent fault margin o
 | 1938 · Minimal pore grammar break | [Frozen assay and full archive](experiments/1938-native-minimal-pore-grammar-break/) | A second uniform exchange or separate installed rules expose clock-sensitive signatures; all tested order-robust nonlinear-change cases remain negative. | 1938 |
 | 1939 · Pore genuine-event closure | [Frozen assay and full archive](experiments/1939-native-pore-genuine-event-closure/) | Real outlet priority removes some cycles but all guaranteed finite maps are constant; clocked apparent nonlinearity does not survive. | 1939 |
 | 1940 · Pore locality escape | [Frozen assay and full archive](experiments/1940-native-pore-locality-escape/) | Real priority output computes robust nonlinearity only when both inputs physically enter the productive footprint; paid restoration and native output authority remain. | 1940 |
+
+Consolidation 194 verified studies 1931–1940 and compared latent schedule support with independently tested physical directional progress. See [consolidation](consolidations/194.md) and [paired replay](calibration/paired-194/RESULT.md).

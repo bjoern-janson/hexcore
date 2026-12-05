@@ -492,3 +492,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Anonymous merged return cannot recover origin when observables coincide; assuming the correct original body identity skips a real operation (1928).
 - Nominally exact one-bit conditioned receipt is not a redundant code; in the analyzed family even the whole archived parity vector has an opposite-origin one-coordinate witness (1929 rediscovery). More facets on the same vulnerable contact do not create independent evidence (fresh cart test).
 - Leaving the correct route bit uncleared, or removing one genuine receiving cam, defeats repeated nonlinear service despite unchanged current-operation logic and longer interval (1930). More time is not a substitute for rearm.
+
+## 194 · Defeated shortcuts for live routes and local computation
+
+- A correct endpoint map and per-lane support do not guarantee simultaneous return through one real shared throat (1933). Sharing one stroke does not remove total instantaneous payload capacity or ordered seating (1934).
+- Physically real old contacts can reorganize pins without preparing a better unseen pairing; fixed stock beats the tested reshape and untouched stock wins on new ports (1935).
+- More old motion or real alternate outlets do not expose distinct responses inside any tested legal single-exchange pore orbit (1936–1937). Some richer grammars split clocked histories but give no schedule-robust changed nonlinear function (1938).
+- Actual output capture cannot preserve arbitrary distributed nonlinear behavior after the separate clock vanishes (1939). Involutive pre-output loops defeat unconditional finite stop. Moving both inputs into the genuine productive footprint permits bounded direct function, not learned logic or automatic rearm (1940).

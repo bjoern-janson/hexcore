@@ -599,3 +599,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1931, can pre-merge contact itself start a correct return?
 
 [Consolidation 193](consolidations/193.md) shows that the exact interaction-written receipt has no old observation fault margin and needs physical reset. The [next frozen protocol](frontier/1931-protocol.md) tests early move-or-refuse on the real approach, with genuine return delivery, a post-merge probe comparator, and physical crossings that can alias approach and origin.
+
+## Current: 1941, can actual output return perform the inverse stroke?
+
+[Consolidation 194](consolidations/194.md) finds a physical no-clock escape for bounded local nonlinearity but no direct rearm. The [next frozen protocol](frontier/1941-protocol.md) tests actual socket recapture of the emitted body, including occupied alternatives, missing identity, broader particle displacement and matched conventional rails.
