@@ -1,0 +1,11 @@
+{
+  "ident": 1918,
+  "slug": "native-sleeve-asymmetric-anchor",
+  "verdict": "Real asymmetric windows defeat geometric centering; a current-scope physical anchor ties exact ordinary, while reversed historical calibration loses otherwise feasible commitments.",
+  "bundle_sha256": "1698514ba8197a67ee0146a589716636656c2350d1ee2e51b093db1e3f51fe4f",
+  "bytes": 89518,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
