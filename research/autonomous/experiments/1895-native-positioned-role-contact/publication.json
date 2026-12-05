@@ -1,0 +1,11 @@
+{
+  "ident": 1895,
+  "slug": "native-positioned-role-contact",
+  "verdict": "Real admission anchors can substitute for transmitting the pair in selected cases; autonomous dragging loses to ordinary shared-actuator control using the same physical cue.",
+  "bundle_sha256": "279af7d1400b3cba55afa4c47409d4cd54af08e79f27134aa1fb3b5c116a737e",
+  "bytes": 155728,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
