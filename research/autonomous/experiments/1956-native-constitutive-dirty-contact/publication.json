@@ -1,0 +1,11 @@
+{
+  "ident": 1956,
+  "slug": "native-constitutive-dirty-contact",
+  "verdict": "Bounded constitutive action under real truthful refusal and independently protected old service.",
+  "bundle_sha256": "d180e1ae6af613c34ce85a4be2c8116c0346015ef0cb0bf2ace5393a3914ad2c",
+  "bytes": 23358,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
