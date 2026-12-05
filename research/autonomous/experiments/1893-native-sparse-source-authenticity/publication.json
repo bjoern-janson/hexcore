@@ -1,0 +1,11 @@
+{
+  "ident": 1893,
+  "slug": "native-sparse-source-authenticity",
+  "verdict": "Count plus one reliable physical mark exactly reconstructs two source channels; true remapping can defeat sparse marks, and the particular three-body foil did not change service.",
+  "bundle_sha256": "a2ff509567557f399d3a7673fe1b6db65be623cd29e7e78d315f6b2b873b73c6",
+  "bytes": 503080,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
