@@ -1,0 +1,11 @@
+{
+  "ident": 1864,
+  "slug": "native-reassigned-route-witness",
+  "verdict": "A true old snapshot loses its diagnostic meaning when a legally changing old route claims the needed future detour.",
+  "bundle_sha256": "c0947b9fa021a6a2c0c30e9808ba97c798bf974e94c7eee6e2963989f458e30e",
+  "bytes": 9422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
