@@ -1,0 +1,11 @@
+{
+  "ident": 1813,
+  "slug": "native-contingent-omission-handoff",
+  "verdict": "Complete current authentic lease information need not determine a causal handoff across genuine later worlds; early source commitment, possible dual lane or direct short real hold can help.",
+  "bundle_sha256": "07706648fa814fa6411b877e444518ce4bcbfa0b2cdb25c25893d5d60973d2d7",
+  "bytes": 11359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
