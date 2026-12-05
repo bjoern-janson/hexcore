@@ -1,0 +1,11 @@
+{
+  "ident": 1658,
+  "slug": "native-priced-projection-certificate",
+  "verdict": "Paid pair lower bounds plus two actual prefixes detect 164 of 547 price-only negatives, not most.",
+  "bundle_sha256": "84932d864750b5321b09ce8a6eeb6ab3eb8b76535304c4fab6bc303468e97998",
+  "bytes": 12813,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
