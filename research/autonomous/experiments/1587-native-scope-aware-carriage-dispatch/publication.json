@@ -1,0 +1,11 @@
+{
+  "ident": 1587,
+  "slug": "native-scope-aware-carriage-dispatch",
+  "verdict": "Extra genuine shallow observation does not beat a fixed-mode contingent plan under narrow ambiguity.",
+  "bundle_sha256": "1a54cecc961776112d65c38c1cd983827422e0e327e55e4ebb162090a7e36b93",
+  "bytes": 10910,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
