@@ -1,0 +1,9 @@
+# 1906 · Knowing which roles can co-occur matters even when every lane can be urgent
+
+Across 10,606 after-notice scheduling/prework scopes with identical physical slots for every lane, largest-first used avoidable prep strokes in 1,699. This includes 1,285 genuinely ambiguous future menus, and 286 in which *every lane* appears as the earliest need in some admitted world. Which **sets** can share an early cutoff matters; marginal urgency does not determine it. This is a stricter prospective foil than the one restricted menu that tied in 1905.
+
+For every admitted deadline assignment, take each prefix's actual set of due lanes and its physically usable slot count. All resulting inequalities of the form “remaining work in that set ≤ usable slots” together exactly characterize post-notice service. Equal sets need only their tightest bound; a subset is redundant if an admitted superset has an equal or tighter bound. This safe reduction removed constraints in 1,801 scopes. Conversely, requiring each lane's earliest possible deadline as though they can all occur together overpays in 8,705 scopes.
+
+Greedy reduction of the largest actual contracted deficits improves on raw largest-first in 1,691 scopes, but itself pays at least one extra stroke in eight. Minimal example: workload (2,2,2) and possible due assignments (3,1,5) or (3,5,1). Lanes 1 and 2 (zero-indexed) each require one prep unit before notice, but local largest-work or deficit tie-breaking can repay lane 0 first; optimal uses two, not three. The example uses no asymmetric rail access. A scope-aware rule has read the admissible family; that is a real information/control cost, not predicted future demand.
+
+Independent earliest-due movement replay checked 295,782 explicit residual assignments and all prework optima. Every unit is a real physical returned work packet; time and positive authorized stock remain priced. Run `sh replay.sh`.

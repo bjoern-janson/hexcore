@@ -1,0 +1,11 @@
+{
+  "ident": 1906,
+  "slug": "native-sparse-deadline-contract",
+  "verdict": "Exact allowed simultaneous prefix sets govern prework under role asymmetries; greedy prefix repair is strong but fails and marginal earliest envelopes overpay.",
+  "bundle_sha256": "e7c69bdebbc342afdfd507b2bacfd49701a95977a026e9aff3cfacecf729cd79",
+  "bytes": 67823,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
