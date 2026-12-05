@@ -1,0 +1,11 @@
+{
+  "ident": 1574,
+  "slug": "native-real-opening-for-feedback-support",
+  "verdict": "A true structural trial opens feedback but still needs real subsequent branch service, return and incumbent time.",
+  "bundle_sha256": "77b2ce971e22d5012e191d594a373d642ba6f88405f72f5b5a5e23744f5d8479",
+  "bytes": 9505,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
