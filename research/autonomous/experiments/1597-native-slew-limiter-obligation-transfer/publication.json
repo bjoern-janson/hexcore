@@ -1,0 +1,11 @@
+{
+  "ident": 1597,
+  "slug": "native-slew-limiter-obligation-transfer",
+  "verdict": "Physically limiting shifts can halve reserve while moving the uncovered requirement into actual delay or canceled jobs.",
+  "bundle_sha256": "bb30ac0b210f66d5dc25251f362a7bc81881b7ca44348da55e1417cb30178a51",
+  "bytes": 18693,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
