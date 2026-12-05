@@ -1,0 +1,11 @@
+{
+  "ident": 1936,
+  "slug": "native-conservative-pore-rule-screen",
+  "verdict": "Negative independent substrate: real old motion changes legal stock but cannot change the measured truth map in the declared finite contact screen.",
+  "bundle_sha256": "d5bb244fffb8f5c7fb9c09ada48c82edcc337c8e1b56c2d5f4c45710f83b27f0",
+  "bytes": 27456,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
