@@ -1,0 +1,11 @@
+{
+  "ident": 1822,
+  "slug": "native-contingent-correction-state-cover",
+  "verdict": "Minimum bounded memory changes when histories need one common contingent action rather than exact reports; physically informative work can save or consume the needed resource.",
+  "bundle_sha256": "27cf41c03e64c8e45ec6fee97ddf068c5cb14b8f7022763e328b23c206b7c205",
+  "bytes": 9354,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
