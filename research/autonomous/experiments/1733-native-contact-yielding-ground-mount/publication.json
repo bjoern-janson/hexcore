@@ -1,0 +1,11 @@
+{
+  "ident": 1733,
+  "slug": "native-contact-yielding-ground-mount",
+  "verdict": "Actual seams rescue old service without providing novel late coverage; the last contact can move the device out of scope.",
+  "bundle_sha256": "b1f8ca7f43aa8b7fe53ac7512ccb107f41156a3f4b0c620920b9b9444af9679e",
+  "bytes": 79066,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
