@@ -1,0 +1,11 @@
+{
+  "ident": 1619,
+  "slug": "native-randomized-physical-search",
+  "verdict": "Known random weighted box guarantee stays a lower bound but need not be physically attainable when testing displaces later candidates.",
+  "bundle_sha256": "e26283456bc2e24651c26ced71fb3b99651e4f71c752b92626818bb67de626cd",
+  "bytes": 11241,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
