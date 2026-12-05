@@ -1,0 +1,11 @@
+{
+  "ident": 1921,
+  "slug": "native-earned-branched-contact-operator",
+  "verdict": "Actual returned contact forms some reusable non-affine tables, but reversed/random and stronger matched ordinary selectors defeat unique acquired operator claims.",
+  "bundle_sha256": "4a0e9c9ddbd4c17dd209dba8d710110095c2708df24c7a513711cbf7f37ce8cb",
+  "bytes": 149150,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

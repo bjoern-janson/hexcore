@@ -2223,3 +2223,4 @@ Consolidation 191 validated studies 1901–1910 from authenticated archives, pai
 | 1920 · Lived old return and anchor integration | [Frozen assay and full archive](experiments/1920-native-lived-old-return-band-integration/) | Actual old receipts can avoid additional measuring trips under stable scope; genuine replacement and same-resource ordinary controls bound the effect. | 1920 |
 
 Consolidation 192 verified studies 1911–1920, paired true guard-band rediscovery with independently generated ring cuts, and preserved the distinction between removing a directional constraint and learning a useful operation. See [consolidation](consolidations/192.md) and [paired replay](calibration/paired-192/RESULT.md).
+| 1921 · Branched contact operator | [Frozen assay and full archive](experiments/1921-native-earned-branched-contact-operator/) | Actual old returns form reusable non-affine tables, not new capacity beyond physically fixed/ordinary controls. | 1921 |
