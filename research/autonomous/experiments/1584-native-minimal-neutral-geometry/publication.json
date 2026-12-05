@@ -1,0 +1,11 @@
+{
+  "ident": 1584,
+  "slug": "native-minimal-neutral-geometry",
+  "verdict": "Finite neutral geometry minimizes space, degree, physical reach and deadline on different faces of a tradeoff.",
+  "bundle_sha256": "7cca0ccee6b853707bd58a93edd947e9099049c5e7a94c3ea13726b1ab54d019",
+  "bytes": 14276,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
