@@ -358,3 +358,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1551–1560 · Microscopic reversibility, return and equal state do not certify reusable scope.** Full reset under hidden changed warm relation exceeds capacity; conservation and real cuts defeat a logical gate; accepted pairs need distinct physical ticks and real old-duty slack. [Verified limits](consolidations/156.md).
 
 - **1561–1570 · Truthful information and shared computation are insufficient on their own.** Local return receipts can shrink reachable scope, fine sensing can close the needed actuator, and order-independent output can leave unavoidable reset distinctions. [Defeats and costs](consolidations/157.md).
+
+- **1571–1580 · Feedback is not authority, support or feasibility.** Conventional positive table beats new additive contact; historically missing physical cases do not become observed by repeated feedback; unique unused return does not certify receiver scope. [Defeats and work](consolidations/158.md).

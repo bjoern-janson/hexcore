@@ -1,0 +1,203 @@
+All 21 Git blob identities match canonical commit 871a1b8b07c7eb1d9068a9357390c34c812e510d; verified main remains 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+Fresh reconstructed tree from exact matching bytes, not a network clone.
+fc571f1fd0ec8fc9c6dd3069d75d3052be68e709 experiments/1571-native-return-formed-feedback-feature/publication.json
+583f2067f68db9e46be01a0b15e0f3c8110d5bf0 experiments/1571-native-return-formed-feedback-feature/evidence.zip
+03984d4e1e5f766eb678426974e3c5568c17196a experiments/1572-native-silent-failure-learning-scope/publication.json
+ac3561a0191b11b32addf59a5669d19634d8cf23 experiments/1572-native-silent-failure-learning-scope/evidence.zip
+76016920e13605e2d5286fa76e6807d8234e69f6 experiments/1573-native-feedback-censoring-transfer/publication.json
+99ec0807d13bed3ba55441ca988ef4d2f031b23e experiments/1573-native-feedback-censoring-transfer/evidence.zip
+41634530d8d580b9f4c31f32b5d8e9b39d3786f8 experiments/1574-native-real-opening-for-feedback-support/publication.json
+e795fcebb944bf5cd9d3b3043dd00d3b003dd58f experiments/1574-native-real-opening-for-feedback-support/evidence.zip
+5d6eaf88a23507444209b1691fd2a2074008ce15 experiments/1575-native-authentic-exploration-support-design/publication.json
+8b343b3be23cd2058d5a211e36b8fc68edc9cdce experiments/1575-native-authentic-exploration-support-design/evidence.zip
+a5b3dd1f534cbd6e29b54ef8d619e6c0e2362a69 experiments/1576-native-sampling-before-task-scope/publication.json
+7d4bedab0e8f294bdaddee531c02e75dcd1ceb21 experiments/1576-native-sampling-before-task-scope/evidence.zip
+22c05b2e4adf5ee4aa75f2a4c398fcf788859ed3 experiments/1577-native-silent-pending-feedback/publication.json
+42db171801dfcd8a23f1538859d6ddac763815d5 experiments/1577-native-silent-pending-feedback/evidence.zip
+c2f008462c34cb08d037ded818966cf45b4faf79 experiments/1578-native-unique-result-token-retry/publication.json
+960099d6e2393e994ecf035cb3d016ff61b8b77f experiments/1578-native-unique-result-token-retry/evidence.zip
+b31556f10b56dc4559735468ec8dc222973ecc98 experiments/1579-native-authentic-return-role-reuse/publication.json
+a4aa0a8b2be38bc9ee1fb7c80f5032927b30b209 experiments/1579-native-authentic-return-role-reuse/evidence.zip
+04c484613872fa8420b8a8e073eaa242f158f5d3 experiments/1580-native-scope-safe-result-integration/publication.json
+7633797b9bb97f80eb0c378f2ce63a406976afb6 experiments/1580-native-scope-safe-result-integration/evidence.zip
+8b5ce2964c986a069448d85546b757ce293063db verify.py
+check.py: OK
+run.py: OK
+CHECKS.md: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json.xz: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+CHECKS.md: OK
+check.py: OK
+Genuine temporal overlap and paired indistinguishable histories checked independently.
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json.xz: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+Genuine branch travel cut, exact repark, and parallel installed upper bound checked.
+check.py: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+Seven-opening exact decision and true inaccessible-stratum ambiguity independently checked.
+check.py: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+Independent completion oracle agreed for every target scope and actual partial observation.
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+Genuine single-material authorization, wrong-return duplicate, and true loss checked.
+check.py: OK
+run.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+CHECK.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+check.py: OK
+Independent finite expiry guarantee and matching stale-scope witness checked.
+run.py: OK
+scope1574.py: OK
+PROTOCOL.md: OK
+README.md: OK
+SCORING.md: OK
+raw.json.xz: OK
+run.sh: OK
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+scope1574.py: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+1571-native-return-formed-feedback-feature: archive + 5 internal seals and replay passed
+1572-native-silent-failure-learning-scope: archive + 4 internal seals and replay passed
+1573-native-feedback-censoring-transfer: archive + 4 internal seals and replay passed
+1574-native-real-opening-for-feedback-support: archive + 5 internal seals and replay passed
+1575-native-authentic-exploration-support-design: archive + 5 internal seals and replay passed
+1576-native-sampling-before-task-scope: archive + 5 internal seals and replay passed
+1577-native-silent-pending-feedback: archive + 4 internal seals and replay passed
+1578-native-unique-result-token-retry: archive + 5 internal seals and replay passed
+1579-native-authentic-return-role-reuse: archive + 5 internal seals and replay passed
+1580-native-scope-safe-result-integration: archive + 4 internal seals and replay passed
+10 verified studies
+COMPLETE: 1571–1580 all independently replayed.

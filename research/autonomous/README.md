@@ -373,3 +373,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 156](consolidations/156.md) prices correlated warm resources, exact reachable gates and the incumbent windows of genuinely earned pairs.
 
 [Consolidation 157](consolidations/157.md) distinguishes genuine joint action and shared policy from physical reset output and unpriced control.
+
+[Consolidation 158](consolidations/158.md) separates honest outcome, genuine availability, actual commitment and scoped authority in physical feedback.

@@ -369,3 +369,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **1551–1560 · A real joint correlation can replace an individually prepared value.** The resource lives in actual support, reserved physical sites and control reach; selectively retained future options require genuine access and incumbent compatibility. [Strongest comparisons](consolidations/156.md).
 
 - **1561–1570 · Shared actions can replace a separate encoder where genuine co-action is affordable.** Exact future-sufficient memory requires feasible observation/action fibres; actual enriched output can carry rearm residue at real output capacity and access. [Strongest bounded findings](consolidations/157.md).
+
+- **1571–1580 · Real emitted action and actual receipt differ.** True protected exploratory reach, authentic local refusal and independently valid current authority can combine under real time/custody constraints. [Bounded findings](consolidations/158.md).
