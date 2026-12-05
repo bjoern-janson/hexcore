@@ -1,0 +1,97 @@
+Authenticated research commit: 5f174461479607c5abedf1255244bd73beb6b842
+Verified 41 canonical blobs against the isolated replay tree (pins companion).
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1871-native-symmetric-collision-operator: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+collision1871.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1872-native-return-timed-collision-closure: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1873-native-symmetric-junction-operator: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1874-native-revocable-output-observation-scope: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1875-native-material-zero-handoff: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1876-native-causal-output-quotient: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1877-native-erasure-scoped-residue: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1878-native-destructive-residue-reuse: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1879-native-situated-residue-reuse: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+ABSORBING-SCOPE.md: OK
+ABSORBING-SCOPE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1880-native-composed-causal-residue-operator: archive + 3 internal seals and replay passed
+10 verified studies
+Separately verified unchanged main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7

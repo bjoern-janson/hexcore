@@ -575,3 +575,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1871, can symmetric ordinary material collision form a reusable operator?
 
 [Consolidation 187](consolidations/187.md) closes the current formation/reclaim line with the stronger ordinary ready-stock comparison. The [next frozen assay](frontier/1871-protocol.md) changes substrate to local moving-body collision and contact; evaluate actual generated truth tables, recurrence, held-out composition and minimal supplied clock/tie-break structure. Next consolidation at 1880.
+
+## Current: 1881, can a genuinely new physical outlet make a hidden pose useful?
+
+[Consolidation 188](consolidations/188.md) checks output/time equivalence of real old closures without promising unrestricted future equivalence. The [next frozen test](frontier/1881-protocol.md) exposes a truly new route and tests whether an unanticipated use can exploit previously irrelevant physical state with matched old service, ordinary local probing and actual work.

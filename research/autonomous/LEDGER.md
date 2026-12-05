@@ -2173,3 +2173,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1878 · Individually readable residue is not necessarily recurrently usable | [Frozen assay and full archive](experiments/1878-native-destructive-residue-reuse/) | 192 isolated cases; genuine return 115 paired versus 97 triple guarantees. | 1878 |
 | 1879 · Situated witness reuse trades home return for actual port access | [Frozen assay and full archive](experiments/1879-native-situated-residue-reuse/) | 92 situated wins, 24 reverse and zero gains beyond fixed custody union from the flexible rule. | 1879 |
 | 1880 · Honest causal output and situated residue coexist, but ordinary closure is stronger | [Frozen assay and full archive](experiments/1880-native-composed-causal-residue-operator/) | 48 wins over actual home return, no unique gain over separately priced ordinary closure and record. | 1880 |
+
+[Consolidation 188](consolidations/188.md) covers 1871–1880. [Matched timed-closure audit](calibration/paired-188/RESULT.md); resume at the [frozen 1881 protocol](frontier/1881-protocol.md).

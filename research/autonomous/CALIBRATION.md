@@ -69,3 +69,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 186 pair](calibration/paired-186/RESULT.md): retrospective complete labeled catalogs hide loss of feasible original exterior/job combinations. Fresh actuator cases distinguish physically deferring a real accepted payload from blocking an admitted early world. Measured budgets matched, with no change to permanent retrospective investment.
 
 [Consolidation 187 pair](calibration/paired-187/RESULT.md): archived material preparations sometimes add and remove different future roles at once. New physically installed truth gates show a comparable early deadline advantage with separately demonstrable loss of ready spare, then lose the advantage at longer checked horizons. No standing allocation changed.
+
+[Consolidation 188 pair](calibration/paired-188/RESULT.md): archival full timed quotient finds no extra relevance of the hidden pose in that verified scope. Fresh independently changed route opportunities do make same-old-output worlds differ in time-bound constructive choices; a genuine probe often arrives too late. No permanent allocation adjustment.
