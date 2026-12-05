@@ -1575,6 +1575,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1569 · Result-carried rearm | [Frozen assay and full archive](experiments/1569-native-result-carried-rearm/) | Real rich output capacity can house reset distinctions; merging them or dirty independent stock defeats the same construction. | 1569 |
 | 1570 · Result-duty rotor recurrence | [Frozen assay and full archive](experiments/1570-native-result-duty-rotor-recurrence/) | Real rich output storage and custody can rearm an actual jointly driven rotor; dirty/late/limited reservoirs defeat recurrence. | 1570 |
 | 1571 · Return-formed feedback feature | [Frozen assay and full archive](experiments/1571-native-return-formed-feedback-feature/) | Real coincident return can expose a stock feature; stronger ordinary positive table wins withheld nonlinear behavior. | 1571 |
+| 1572 · Silent failure learning scope | [Frozen assay and full archive](experiments/1572-native-silent-failure-learning-scope/) | Real typed refusal can restore safe contingent handling; absent and dangerous actuators remain constraints. | 1572 |
 
 ## Consolidation rule
 

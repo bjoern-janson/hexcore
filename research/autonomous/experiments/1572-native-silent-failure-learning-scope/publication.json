@@ -1,0 +1,11 @@
+{
+  "ident": 1572,
+  "slug": "native-silent-failure-learning-scope",
+  "verdict": "Physically typed failure can separate beliefs that merged nulls cannot, but not create safe reach.",
+  "bundle_sha256": "884ac91cbbc068e65f8d56cd65ea45c1e022dae387ec4cb0f7f78846eabe4f4c",
+  "bytes": 13688,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
