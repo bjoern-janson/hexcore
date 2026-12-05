@@ -1,0 +1,11 @@
+{
+  "ident": 1940,
+  "slug": "native-pore-locality-escape",
+  "verdict": "Exact finite involution criterion and bounded nonaffine escape through physical locality, not acquired scheduling.",
+  "bundle_sha256": "2f9305307fbb7bafa6872ad8f66c190b87da1e6ea649d5a98ca731b7338b04ff",
+  "bytes": 115405,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
