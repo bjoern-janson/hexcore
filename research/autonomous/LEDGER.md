@@ -1895,3 +1895,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1648 · Contact cycle-space accounting | [Frozen assay and full archive](experiments/1648-native-contact-cycle-space/) | Initial and current occupancy fix tree-edge parity from chord bits; true bridge latches add no same-closure information. | 1648 |
 | 1649 · Actual first duty cut | [Frozen assay and full archive](experiments/1649-native-corner-duty-cue/) | The affordable menu shrinks before the visible corner milestone on four actual paths; a desired crate is already boundary-trapped. | 1649 |
 | 1650 · Direct occupancy and all-role standby | [Frozen assay and full archive](experiments/1650-native-interior-standby-sufficiency/) | Current all-interior occupancy suffices at 50 in 104 exact starts; the first real boundary push, not the corner closure, removes the guarantee. | 1650 |
+
+[Consolidation 165](consolidations/165.md) covers studies 1641–1650. [Paired calibration](calibration/paired-165/RESULT.md) records the one-shot port reinterpretation and the independent geometric defeat. Resume from [1651](frontier/1651-protocol.md).

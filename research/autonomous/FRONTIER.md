@@ -483,3 +483,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 The archived holdout screen admitted no matched pair under the predeclared conditions. No transfer result was scored. Preserve [the failed availability screen](frontier/1641-screen/RESULT.md) and proceed to [a genuinely new frozen board family](frontier/1641-screen/FIXTURE-AMENDMENT.md) rather than reusing the discovery pair.
 
 The independently replayed [fresh-box draw](frontier/1641-fresh-screen/RESULT.md) also supplied no eligible opposite future outcomes under the predeclared cap. Retire this sampling path without interpreting it as a tested mechanism. [Separate, bounded physical sufficiency study](frontier/1641-microscopic-protocol.md).
+
+## Current: 1651, can genuine local stance constraints certify loss without path memory?
+
+[Consolidation 165](consolidations/165.md) showed where history can be eliminated, and where a new wall physically destroys the option. The [next frozen experiment](frontier/1651-protocol.md) tests a simple geometry-based obstruction against trusted physical reach before considering a bigger record.
