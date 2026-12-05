@@ -490,3 +490,9 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 192 · Constrain the actual future family, not just the observer's uncertainty
 
 [Consolidation 192](consolidations/192.md) and [paired replay](calibration/paired-192/RESULT.md). Removing an imposed descent creates genuine new structural possibilities without requiring additional pores, but does not learn grouping. Legal release and bounded guard movement can preserve options without predicting the selected role. Real topology changes are not bounded timing jitter; both the actual residual set and what future changes are admitted matter.
+
+## 193 · What survives for reusable nonlinear composition
+
+Genuine terminal handoff can compose two locally formed operations on one body while still meeting the original first output. One qualified real reflection plus the actual terminal face can write the physical distinction return dispatch needs. Actual home reset then extends the construction to every two-job word in the chosen strict scopes, tying paid fixed alternatives rather than beating them. The requirement for truthful origin survives and is moved into geometry, the retained facet and correct rearm.
+
+In a scope with unobservable role until after the old state, common compatible preparation can still make both contingent corrections reachable. A real diagnostic can move the necessary material, but only where the actual interface grants that stroke soon enough. Cross-origin separation and affordable return remain distinct assets. See [consolidation 193](consolidations/193.md).

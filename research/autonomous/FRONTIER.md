@@ -595,3 +595,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1921, can old returned work form a reusable contact operator?
 
 [Consolidation 192](consolidations/192.md) separates old formation and future eligibility and captures what the degree of mechanical freedom buys. The [next frozen protocol](frontier/1921-protocol.md) returns to actual computation: can a real old contact form an operation that passes complete later truth and recurrent closure without a supplied truth table?
+
+## Current: 1931, can pre-merge contact itself start a correct return?
+
+[Consolidation 193](consolidations/193.md) shows that the exact interaction-written receipt has no old observation fault margin and needs physical reset. The [next frozen protocol](frontier/1931-protocol.md) tests early move-or-refuse on the real approach, with genuine return delivery, a post-merge probe comparator, and physical crossings that can alias approach and origin.

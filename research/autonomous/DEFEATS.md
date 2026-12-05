@@ -485,3 +485,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1911–1914 / old wear or additional stock suffices to form the next role family:** full physical port exposure yields the wrong named grouping in many genuine trees. The enforced descent rule forbids true crossings even with unlimited rearrangement; removal helps but not every target is planar.
 - **1915–1918 / temporary release or a geometrically centered anchor as universally better:** flexible timing can rescue a real fork, not where old service must stay live. Return to zero ties only under its actual old support/window assumptions; a changed role can move the viable interval.
 - **1919–1920 / a measured past band as automatic new preparedness:** probing spends real prep time. Older bodies can substitute real probe travel only when old and new constraints actually align; physical cuts and inconsistent historical calibrations defeat the substitution.
+
+## 193 · Defeated shortcuts for composing the same body
+
+- Early handoff before the genuine old output does not preserve the old contract, even when the new truth table and rearm pass (1926). A single fixed dock also fails the tested strict nonlinear family (1927).
+- Anonymous merged return cannot recover origin when observables coincide; assuming the correct original body identity skips a real operation (1928).
+- Nominally exact one-bit conditioned receipt is not a redundant code; in the analyzed family even the whole archived parity vector has an opposite-origin one-coordinate witness (1929 rediscovery). More facets on the same vulnerable contact do not create independent evidence (fresh cart test).
+- Leaving the correct route bit uncleared, or removing one genuine receiving cam, defeats repeated nonlinear service despite unchanged current-operation logic and longer interval (1930). More time is not a substitute for rearm.
