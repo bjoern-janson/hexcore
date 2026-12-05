@@ -1,0 +1,11 @@
+{
+  "ident": 1719,
+  "slug": "native-local-safe-detour-exploration",
+  "verdict": "Certified safe actions alone did not give effective local navigation; no-immediate-undo helps random exploration but direct still dominates these means.",
+  "bundle_sha256": "cda1ea8dbe95537acee2a2a5e0d7a0c42772d390fb67ab9787afe6e32ff4ea1f",
+  "bytes": 19802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
