@@ -2235,3 +2235,4 @@ Consolidation 192 verified studies 1911–1920, paired true guard-band rediscove
 | 1930 · Reusable earned custody integration | [Frozen assay and full archive](experiments/1930-native-reusable-earned-custody-integration/) | Physical facet rearm preserves repeated strict nonlinear service; cam loss defeats all nonlinear scopes, and paid ordinary alternatives tie coverage. | 1930 |
 
 Consolidation 193 verified studies 1921–1930 and checked latent fault margin on archived physical receipts against a separate prospective cart fixture. See [consolidation](consolidations/193.md) and [paired replay](calibration/paired-193/RESULT.md).
+| 1931 · Constitutive pre-merge return | [Frozen assay and full archive](experiments/1931-native-premerge-constitutive-return/) | Actual approach can start the right stroke before a later probe; a hidden crossing aliases origin, while matched conventional control ties. | 1931 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1931,
+  "slug": "native-premerge-constitutive-return",
+  "verdict": "Bounded constitutive approach timing; quietly different source at the same inlet defeats guaranteed return.",
+  "bundle_sha256": "c2e453fbb434f3ee61af209699597e44a52fb0b7d6e7e0f304f7f19134608b44",
+  "bytes": 35833,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
