@@ -1,0 +1,11 @@
+{
+  "ident": 1664,
+  "slug": "native-paid-passage-actuation",
+  "verdict": "Real stance and actuation costs shift cue usefulness from 30 to 122 starts with just 11 overlapping; no advantage at 50.",
+  "bundle_sha256": "f96212d48ed65a9270b0e7be44e57c14e023b24cd816507dd5189a1c1a9c12ec",
+  "bytes": 39109,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
