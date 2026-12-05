@@ -1,0 +1,11 @@
+{
+  "ident": 1916,
+  "slug": "native-scope-fork-commitment",
+  "verdict": "A true two-way fork makes individually foreseeable futures jointly incompatible; temporary first passage preserves bounded options without predicting actual role.",
+  "bundle_sha256": "89c15a8693d22dc26516bc601178376948513d6585ad29a9904174a115813ff2",
+  "bytes": 10209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
