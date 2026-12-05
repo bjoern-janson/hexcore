@@ -1,0 +1,11 @@
+{
+  "ident": 1630,
+  "slug": "native-boxoban-physical-deferred-correction-integration",
+  "verdict": "True optional closure and paid actual probe compose on independent held-out geometry only when distributed slack and deadlines permit.",
+  "bundle_sha256": "f58aa80542c2138840e1fc7216bd684519c0a491666c95b817666dd8f5fc1682",
+  "bytes": 25057,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
