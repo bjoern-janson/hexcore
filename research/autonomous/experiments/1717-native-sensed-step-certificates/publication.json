@@ -1,0 +1,11 @@
+{
+  "ident": 1717,
+  "slug": "native-sensed-step-certificates",
+  "verdict": "A valid limited-measurement sign and removal floor guard certifies many steps but constructs zero whole detours despite plentiful exact paths.",
+  "bundle_sha256": "db4240de764deba48a0aa72e25d67cf12e43c9460d0697a1d4d6c95b58bd9a5a",
+  "bytes": 14574,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
