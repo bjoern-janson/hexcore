@@ -1,0 +1,11 @@
+{
+  "ident": 2006,
+  "slug": "native-live-overlap-with-two-real-seats",
+  "verdict": "true two-load-path overlap avoids full closed strength; carrier force/pitch/base-moment priced",
+  "bundle_sha256": "43feea3132e4583b1135f75405b1330e78ea87f6fcb494469e5ac0a0e7aa2639",
+  "bytes": 46087,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
