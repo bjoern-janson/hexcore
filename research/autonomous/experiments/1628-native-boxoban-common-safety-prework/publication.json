@@ -1,0 +1,11 @@
+{
+  "ident": 1628,
+  "slug": "native-boxoban-common-safety-prework",
+  "verdict": "One true blind noncandidate push can reduce some later cost, but does not rescue the previously unsafe first-probe scopes.",
+  "bundle_sha256": "488d859b25be36fe53b7ca76d645e0c3082415d15b79c748bbd0134bbf7e363d",
+  "bytes": 21570,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
