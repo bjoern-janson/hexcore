@@ -1,0 +1,11 @@
+{
+  "ident": 1995,
+  "slug": "native-cyclic-carry-exact-target",
+  "verdict": "elementary exact additive construction within one bit of scoped lower bound",
+  "bundle_sha256": "d4076101edaaac5cd8560cd63668ca2ca35f241c4d1a8673985f4f0e3e60b131",
+  "bytes": 26296,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
