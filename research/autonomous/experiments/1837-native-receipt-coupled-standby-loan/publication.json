@@ -1,0 +1,11 @@
+{
+  "ident": 1837,
+  "slug": "native-receipt-coupled-standby-loan",
+  "verdict": "Real receipt-before-transfer replaces a physical spare in tested cases, but a single actual late contact often restores the bill.",
+  "bundle_sha256": "ebcea51e361fd66f92f6ac9e7c86cdd54ec5357d265334fdbf4b3f5081d256db",
+  "bytes": 29426,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
