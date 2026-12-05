@@ -1,0 +1,11 @@
+{
+  "ident": 1605,
+  "slug": "native-scope-sensitive-retention",
+  "verdict": "One bit optimally saves n-1 swaps for two possible late identities and nothing for three or more, without predicting the request.",
+  "bundle_sha256": "88ffa7a9c3c216359bd573e0fe7274a833993eb0bd35d54cd9e89b33b3cca783",
+  "bytes": 9751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
