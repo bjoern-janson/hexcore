@@ -1,0 +1,11 @@
+{
+  "ident": 2012,
+  "slug": "native-live-reference-with-unmarked-orientation",
+  "verdict": "true new reference can replace old orienting bit only under actual stable connection or invariant semantics",
+  "bundle_sha256": "555e04497f95eae0b33d7809b94f7ec3257f8222ddd7fd76d1b6f727e79d8552",
+  "bytes": 41713,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
