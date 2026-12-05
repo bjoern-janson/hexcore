@@ -1,0 +1,11 @@
+{
+  "ident": 1611,
+  "slug": "native-scope-bit-real-slip",
+  "verdict": "A sparse authentic mark receipt retains scope only if relevant exclusions have consistent weighted images; matched storage often loses after observing.",
+  "bundle_sha256": "0dae906a94eb402813d56a19e0b6275e06183b0cd9f459e6c162346ba0b19cf8",
+  "bytes": 8682,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

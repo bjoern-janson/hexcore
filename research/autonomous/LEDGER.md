@@ -1840,3 +1840,7 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1610 · Weighted scope integration | [Frozen assay and full archive](experiments/1610-native-weighted-scope-integration/) | Robust common expensive sites support a truthful one-bit repair archive before actual future geometry; missing return, disjoint hotspots and prices limit the result. | 1610 |
 
 [Consolidation 161](consolidations/161.md) covers studies 1601–1610. [Integration 148](integration/weighted-scope-bit/) tests exact robust retention with weighted topology, real contact costs and a shared two-role scope. Resume from [1611](frontier/1611-protocol.md).
+
+| Study | Evidence | Bounded finding | Number |
+| --- | --- | --- | --- |
+| 1611 · Scope bit under real slip | [Frozen assay and full archive](experiments/1611-native-scope-bit-real-slip/) | Authentic marks can identify relevant exclusion images without a whole swap map; unknown displacement defeats an archive unless those images survive. | 1611 |
