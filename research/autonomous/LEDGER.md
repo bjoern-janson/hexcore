@@ -2067,3 +2067,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1790 · Safe stop work can power a physically compatible next stroke | [Frozen assay and full archive](experiments/1790-native-live-brake-keyed-integration/) | 224 paired rescues, matched external exactly ties, simpler ordinary regear wins overall. | 1790 |
 
 [Consolidation 179](consolidations/179.md) covers 1781–1790; [latent/forward pair](calibration/paired-179/RESULT.md) tests true joint actions, peak power and branch availability. Resume at the [frozen 1791 protocol](frontier/1791-protocol.md).
+| 1791 · Genuine common work restores a lost power peak in scoped roles | [Frozen assay and full archive](experiments/1791-native-constitutive-peak-coaction/) | 162 online gaps restored without higher peak by genuine shared drag; 3,876 label-only aliases and old midstroke support defeat. | 1791 |
