@@ -1,0 +1,11 @@
+{
+  "ident": 1835,
+  "slug": "native-stock-latency-readiness-frontier",
+  "verdict": "Bidirectional throughput reduces local working stock, but cannot spend stock still in flight; structure and latency have separately matched prices.",
+  "bundle_sha256": "9a38fb6cfa92fb2b23aa8fb373e298215af006d18ce4c37aab49522933fddd89",
+  "bytes": 12089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
