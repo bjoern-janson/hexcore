@@ -1593,6 +1593,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1587 · Scope-aware carriage dispatch | [Frozen assay and full archive](experiments/1587-native-scope-aware-carriage-dispatch/) | Real bounded typed execution dominates separate shallow mode selection in this narrow family. | 1587 |
 | 1588 · Deferred carriage mode | [Frozen assay and full archive](experiments/1588-native-deferred-carriage-mode/) | Genuine common prefix and one truthful probe leave some broader fixture-family gaps. | 1588 |
 | 1589 · Load-held mode switch | [Frozen assay and full archive](experiments/1589-native-load-held-mode-switch/) | Real single switched actuation is not equivalent to actual coavailable mode hardware under finite work. | 1589 |
+| 1590 · Loaded carriage and mobile standby integration | [Frozen assay and full archive](experiments/1590-native-loaded-neutral-standby-integration/) | Actual mobile backup and loaded neutral transit compose under true continuous old scope. | 1590 |
 
 ## Consolidation rule
 

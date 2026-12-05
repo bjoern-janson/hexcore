@@ -1,0 +1,11 @@
+{
+  "ident": 1590,
+  "slug": "native-loaded-neutral-standby-integration",
+  "verdict": "One real mobile incumbent standby plus a neutral carriage replaces some separately supported paths.",
+  "bundle_sha256": "e428c5734eba9ed216302ee94ce71a31e53a372ede14e406bf993e8e06b02ed2",
+  "bytes": 9151,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
