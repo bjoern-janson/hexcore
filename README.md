@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A useful first move can harm the other future](research/autonomous/consolidations/180.md). Doing work while observing pays only when the real alternative has enough slack to withdraw. A true time gain need not save work, and a future deposit does not pay an earlier bill.
+
 - [A real greatest safe step can eliminate advance scheduling](research/autonomous/consolidations/179.md). Independent current motion and genuine shared force constraints can support every future reachable prefix without forecasting. Real shared peak power or lost intermediate support can break this even when more stored work is available.
 
 - [A shared physical fit can form from real local wear](research/autonomous/consolidations/178.md). Genuine contacts reshape retained material without a future relevance estimator in the upper-bound model. The same change can erase a different real use; partial reclamation still requires available material, contact geometry and actual live support.

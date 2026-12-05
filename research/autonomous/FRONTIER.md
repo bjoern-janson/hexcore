@@ -543,3 +543,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1791, can a real common stroke restore the lost peak without extra power?
 
 [Consolidation 179](consolidations/179.md) verifies that an exact greatest-prefix theorem requires actually usable joint movement, not more cumulative stock. The [frozen next assay](frontier/1791-protocol.md) compares genuine shared work at one stroke against independent releases, ordinary preknowledge and fake output alias under physical peak contention.
+
+## Current: 1801, equally cheap Boolean circuits and actual retrofit reach
+
+[Consolidation 180](consolidations/180.md) verified that paying work while learning is not generally advantageous and that timing and residual energy must each be checked over all actual branches. The [frozen finite circuit assay](frontier/1801-protocol.md) tests whether actual graph layout supplies different affordable cold retrofits even when current function, allocated circuitry and measured price match.
