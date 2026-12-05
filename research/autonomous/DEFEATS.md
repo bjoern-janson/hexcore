@@ -506,3 +506,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Real instantaneous support matters; delayed settling and detached reseating reopen an actual reverse move. A movable or swivel support carries local direction but does not choose a newly accessible true fork (1943–1945).
 - Blind return, correctly scoped completion and a future role are different events. A genuinely earned global exclusion can deny another still-live carrier; local retained state needs real scope (1946–1948).
 - Exact saved coordinates are not an optimum under every affordable observation interface. A fixed per-demand probe fails 40 archived strict coding cases even after repartitioning (1949 paired re-read). A retained relative code needs actual surviving observation/construction; odd topology without connected comparisons, usable probes or time is insufficient (1950 paired forward work).
+
+## 196 · Defeated shortcuts for scoped truth and live gauge custody
+
+- A remembered valid pair address is not free, but neither a fixed address nor an unordered loop reliably replaces a paid directed scan. A single invisible flip can defeat old comparisons (1951–1952).
+- A physically true transient shear can cancel; its first result is not a final certificate. Even genuine coherent boundary work does not cover hidden inner slip (1953–1954).
+- Real local invalidation can leave unaffected edges ready, while an unknown missed update can make an apparently ready record false. An information-only receipt does not complete an action (1955–1956).
+- Literal same-body receipt does not guarantee same usable relative face or neutralization. Common motion, true local seat priming, and per-owner transfer are physically different resources. Shared exclusive capacity is not unlimited (1957–1960).
+- The old local-read comparison did not realize a single measurement that is physically shareable across arbitrary concurrent actors. On removing that grant, 1,419 of 1,488 old concurrent strict gains disappear (paired check).

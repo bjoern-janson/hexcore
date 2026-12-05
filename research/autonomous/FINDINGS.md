@@ -508,3 +508,9 @@ Under unrestricted involutive contacts, an actual priority outlet can stop nonli
 A true attached hinge replaces a stationary array/guide in narrow declared scopes by writing one genuine local orientation. A real own-body closure can retain a failed route without denying another's live ingress, and genuine successful release can remove that restriction before the next unknown role.
 
 Independent old bits retain an INDEX-like lower bound if the later selection is arbitrary and there are no other affordances. Relational coding and a real affordable measurement can preserve the option with less absolute state. A probe graph offers an agreeing edge for every coloring exactly when it is non-bipartite, but the useful graph must be the one that survives physically and fits the action window. Relative comparison connectivity and current probe capability remain separate resources.
+
+## 196 · Genuine local scope still needs time and authority
+
+Real coherent motion can avoid cancelling updates; a naturally occurring transient relation is not proof of persistent arrangement. Invalidation preserves still-valid options if its actual locality and later observation path survive. A move-or-refuse contact can combine some observation and action, but accepts only a genuine receipt and a presently afforded movement. Unlabeled acks are not universally reusable.
+
+A carried relative key can replace some central locking limits, but requires physically scoped stable support, adequate movement and true reset. Leasing the old physical material is not a free parallel channel, and separated conventional controls remain stronger overall. See [consolidation 196](consolidations/196.md).

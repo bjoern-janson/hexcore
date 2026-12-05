@@ -607,3 +607,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1951, can a real moving probe avoid a retained safe address?
 
 [Consolidation 195](consolidations/195.md) relates physically scoped brakes, relative contact memory and affordable contingent choice. The [next frozen protocol](frontier/1951-protocol.md) compares paid walking search with a stored address and a co-located test-and-transfer stroke.
+
+## Current: 1961, can a real held contact serve two actual owners without duplicating read work?
+
+[Consolidation 196](consolidations/196.md) locates a retrospective read-sharing dependency in most archived concurrent local gains. The [next frozen protocol](frontier/1961-protocol.md) tries to realize a genuinely held same-access witness without obscuring ownership, change or shared service bottlenecks.
