@@ -2055,3 +2055,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1780 · Direct material transfer composes true high/low contacts | [Frozen assay and full archive](experiments/1780-native-direct-contact-material-transfer/) | Real bracing retains old live support, endpoint-only fails144; ordinary exact current-scope planning still wins. | 1780 |
 
 [Consolidation 178](consolidations/178.md) covers 1771–1780, including [actual continuous force under material transfer](calibration/paired-178/RESULT.md). Resume from [1781](frontier/1781-protocol.md).
+| 1781 · True synchronous balance preserves an old force band | [Frozen assay and full archive](experiments/1781-native-synchronous-true-moment-band/) | Two true paired witnesses fail serially at exact band; genuine phase loss and wider old tolerance matter. | 1781 |
