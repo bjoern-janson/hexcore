@@ -2197,3 +2197,5 @@ Consolidation 189 validated studies 1881–1890 from authenticated archive ident
 | 1898 · Changing-track viability | [Frozen assay and full archive](experiments/1898-native-changing-track-viability/) | Independent fixed-track guarantees overstate actual switching service, sometimes even with an early true track cue. | 1898 |
 | 1899 · Returned-body track brace | [Frozen assay and full archive](experiments/1899-native-returned-body-track-brace/) | A genuine support restores recurrent service beyond early information; reusing an old body can spend its delivery window. | 1899 |
 | 1900 · Receipt-mounted scope integration | [Frozen assay and full archive](experiments/1900-native-receipt-mounted-scope-integration/) | Actual receipt mounting gives no unique recurrent service; earlier physical installation or permanent stock remains stronger. | 1900 |
+
+Consolidation 190 verified studies 1891–1900, matched retrospective and independent prospective work on actual viability, and preserves the defeat of receipt-mounted support against ordinary timing. See [consolidation](consolidations/190.md) and [paired replay](calibration/paired-190/RESULT.md).

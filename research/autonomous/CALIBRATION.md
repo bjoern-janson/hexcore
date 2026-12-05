@@ -73,3 +73,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 188 pair](calibration/paired-188/RESULT.md): archival full timed quotient finds no extra relevance of the hidden pose in that verified scope. Fresh independently changed route opportunities do make same-old-output worlds differ in time-bound constructive choices; a genuine probe often arrives too late. No permanent allocation adjustment.
 
 [Consolidation 189 pair](calibration/paired-189/RESULT.md): retrospective earlier timing is present in all 1,174 named archived delivery distinctions; independent forward work shows genuine receipt timing can still be too late to matter. Matched caps, prior-art boundary, no permanent allocation change.
+
+[Consolidation 190 pair](calibration/paired-190/RESULT.md): retrospective actual regime transforms identify which physical track rules out each of 17 early-informed poses. A fresh conserved two-reservoir family keeps its constant-mode intersection viable even while one-job service can fail to persist. This bounds transfer of the earlier counterexample; matched native caps and no permanent allocation change.

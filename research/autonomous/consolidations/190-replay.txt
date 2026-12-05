@@ -1,0 +1,103 @@
+Canonical autonomous branch 2e3125b73dec0f30790885037102e630da7f0f4d
+41 Git blob identities authenticated against GitHub; isolated archive extraction.
+Main independently unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1891-native-relational-return-race: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1891.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1892-native-earned-legacy-reference: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+legacy1892.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1893-native-sparse-source-authenticity: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1894-native-movable-authentication-cover: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1894.py: OK
+source1894.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1895-native-positioned-role-contact: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1896-native-recurring-situated-source-head: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1896.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1897-native-residual-head-viability: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original1896.py: OK
+original1897.py: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1898-native-changing-track-viability: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1898.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1899-native-returned-body-track-brace: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+source1898.json: OK
+raw.json: OK
+run.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1900-native-receipt-mounted-scope-integration: archive + 2 internal seals and replay passed
+10 verified studies

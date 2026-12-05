@@ -478,3 +478,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 189 · Recognition does not restore options by itself
 
 [Consolidation 189](consolidations/189.md) and [paired replay](calibration/paired-189/RESULT.md). In finite replayed moving-body and spring-carriage substrates, present output equivalence, early observable differences and affordable future service are separate. A real repair may recover the entire tested service contract without recovering the same physical pose. Ordinary matched material/time controls still bound or defeat the integrated local mechanisms.
+
+## 190 · Preserve an invariant of the actual transitions, not a catalog of individually good states
+
+[Consolidation 190](consolidations/190.md) and [paired replay](calibration/paired-190/RESULT.md). One genuine turn-time movement sufficed for fixed-scope head readiness in every tested case, not under actual switches. In a separate conserved stock substrate, single-job feasibility still failed to compose, but the specified constant-mode invariants already intersected safely. The transferable test is whether every legal job leaves a state ready for every admissible next regime; individual feasibility, even with exact earlier information, is not that test.

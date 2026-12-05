@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 189, studies 001–1890 are published. Resume from the [1891 frozen physical return race](frontier/1891-protocol.md).
-2. The first 1890 studies are consolidated. Consolidate at 1900 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 190, studies 001–1900 are published. Resume from the [1901 frozen neutral reservoir assay](frontier/1901-protocol.md).
+2. The first 1900 studies are consolidated. Consolidate at 1910 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -583,3 +583,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1891, can an actual return race replace timing measurement?
 
 [Consolidation 189](consolidations/189.md) finds a verified early timing witness in archived traces but real action can still be unaffordable. The [next frozen protocol](frontier/1891-protocol.md) challenges observer-supplied time: a genuinely competing reference pulse may replace measured timestamps only while its independently priced physical ordering and control arrival remain adequate. Stop retuning the tested hinge exploration; its stronger ordinary baselines survived.
+
+## Current: 1901, can the actually spent flow restore neutral standby without a controller?
+
+[Consolidation 190](consolidations/190.md) defeats receipt-mounted support under the tested ordinary same-actuator baseline. The [next frozen assay](frontier/1901-protocol.md) pivots to conserved material redistribution with protected old stock. It tests whether real released work can leave a sufficiently neutral reserve in time, not whether a predictor can select the next job.
