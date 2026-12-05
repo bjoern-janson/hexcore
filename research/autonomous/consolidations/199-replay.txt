@@ -1,0 +1,136 @@
+Authenticated 41 source blobs at 198464c5cd13e00c7fb9a427f52cae07a728f9f5 against exact Git object hashes.
+Verified main unchanged at 2b63078b7d8a38b4da88db5df9b66e44b81d57b7.
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1981-native-working-movement-forms-a-return-front: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1982-native-old-object-settles-by-actual-contact: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1983-native-higher-order-policy-conflict: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1984-native-cost-to-acquire-policy-code: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1985-native-observer-loss-makes-acquisition-binding: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+AMENDMENT.md: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1986-native-local-repair-barrier: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+HANDOFF.md: OK
+HANDOFF-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1987-native-mobile-support-crosses-local-repair-barrier: archive + 5 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1988-native-synchronized-support-handoff: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1989-native-dual-face-load-sharing-handoff: archive + 4 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+CASES.md: OK
+CASES-FREEZE.sha256: OK
+SCORING.md: OK
+SCORING-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1990-native-passive-local-load-response: archive + 4 internal seals and replay passed
+10 verified studies

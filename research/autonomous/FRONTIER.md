@@ -619,3 +619,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1981, can old useful work form actual shared future access?
 
 [Consolidation 198](consolidations/198.md) distinguishes scoped truth from strong, affordable subsequent action. The [next frozen fixture](frontier/1981-protocol.md) changes substrate to literal old material placement and physical walking, with a changed released demand and equal conventional floor controls.
+
+## Current: 1991, can actual productive contact serve as a true involution?
+
+[Consolidation 199](consolidations/199.md) prices charged support recovery and imported finite flag observations without claiming a general complexity transfer. The [next frozen fixture](frontier/1991-protocol.md) tests a physically reversible output stroke with honest missing receipts, paid reset and matched ordinary finite mechanisms.

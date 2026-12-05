@@ -529,3 +529,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A demanded pulse can be undone between slot boundaries, but neither an exact net displacement nor a continuously held phase can be silently substituted for that pulse. Gear-coded authority survives only the specified motion family.
 - Free stock alone ignores live pending pieces; serially read stock and phase can alias even when each exact reading is correct. Two independent live witnesses can conflict with identical full endpoint and stock.
 - Compensating a stock crossing by actual marker motion excludes simultaneous marker hold. A boundary parity token can retain identity yet lose real timing and affordability discrimination. Individual future destinations or static costs do not guarantee a joint contingent plan.
+
+## 1981–1990 · Physical acquisition and real handoff
+- Old traffic selecting a true useful seat under stable demand is not future relevance; new terrain, reversing targets, ordinary same-seat and true discard controls defeat broader claims.
+- Graph-only pairwise agreement can understate actual memory needs for shared contingent control; bare structural alphabet ignores physical acquire/read access. Equal cheap late observation can remove even ideal retention value. An old bit that is useful after observer loss may still be inaccessible or undersized.
+- Monotone local contact edits cannot necessarily cross a physical live-service barrier. A single moved body must cover actual old/new union during a serialized stroke; an apparently simultaneous command cannot safely relay positive overlapping loads or unknown skew.
+- A true dual face can share load but not duplicate cap or motion. Zero-delay response removes preview only at its actual authority; positive delay, slew, reserve, and charged rearm can defeat it.
+- Authentic flag receipts do not make safe signed/parity combination or actual rearm free. Nonnegative fixed pooling fails under the controlled tagged-list readout, while accessible ordinary membership can beat exhaustive flag sweeps.
