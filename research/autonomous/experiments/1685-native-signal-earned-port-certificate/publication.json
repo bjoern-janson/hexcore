@@ -1,0 +1,11 @@
+{
+  "ident": 1685,
+  "slug": "native-signal-earned-port-certificate",
+  "verdict": "A completed path avoiding the candidate supplies all 13 missing release-safe outcomes, but metered flow collapses coverage, and a single real move can stale it.",
+  "bundle_sha256": "b7fc192453b72dc77ad65236e06e301e3de6991c7b430e0297ebdbc30744e90d",
+  "bytes": 11336,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

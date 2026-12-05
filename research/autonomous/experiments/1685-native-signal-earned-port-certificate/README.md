@@ -1,0 +1,7 @@
+# A completed clean route, not its positive contacts, explains the remaining benefit
+
+Treating the two real ports on a completed old route as the relevant neighborhood changed **zero** outcomes relative to testing all local incident neighbors: both keep 939 contingency menus and certify the same 5,668 safe moves. But a genuinely completed route that **never touched the candidate** is a safety witness for lifting it while the route stays put. Including this complete negative receipt matches all **5,938** exact releases and **952** menus in the tested snapshots. This is not a timeout or absence of reply.
+
+Neither certificate is time-free. Serializing even the forward carrier alone with real motion under five ticks reduces the strict 939 to 382 and the completion-aware 952 to 395; no extra completed-route wins over the unpaid local 939 survive that deadline. The route estimator was supplied, and return or acknowledgment transit could only add time to this charged lower bound. The original move-only comparison did not meter that time.
+
+One separate release-safe physical move can destroy a truthful old receipt. In the enumerated races, reusing either stale policy permits **48** unsafe actions after the intervening move. Fresh tests give no false safe outcome. We independently reproduced all results on 1,820 starts, including three positive extension examples and fourteen stale-case traces. See `bash replay.sh`.
