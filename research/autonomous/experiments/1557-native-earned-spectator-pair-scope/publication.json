@@ -1,0 +1,11 @@
+{
+  "ident": 1557,
+  "slug": "native-earned-spectator-pair-scope",
+  "verdict": "Physically accepted same-face contact can allocate equal spectators, only with true non-bipartite active graph guarantee.",
+  "bundle_sha256": "3e79c02fba1e046f208b13bb588a151d7e6a6ecf55fb01758c68c9cb214abb77",
+  "bytes": 14958,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

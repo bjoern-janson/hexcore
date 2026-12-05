@@ -1560,6 +1560,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1554 · Conserved particle reset | [Frozen assay and full archive](experiments/1554-native-conserved-particle-reset/) | Real occupancy sectors limit reset; an actual vacancy or extra encoding restores only priced capacity. | 1554 |
 | 1555 · Equal spectator catalysis | [Frozen assay and full archive](experiments/1555-native-equal-spectator-catalysis/) | Real warm equality supports AND-controlled motion without a known blank or merged control, under priced routing. | 1555 |
 | 1556 · Spectator duty window | [Frozen assay and full archive](experiments/1556-native-spectator-duty-window/) | Real warm pair can return unchanged only after paid old outage; exact bound depends on actual topology and scope. | 1556 |
+| 1557 · Earned spectator pair scope | [Frozen assay and full archive](experiments/1557-native-earned-spectator-pair-scope/) | Authentic accepted pairing has an exact odd-cycle scope and fails absent active zero faces. | 1557 |
 
 ## Consolidation rule
 
