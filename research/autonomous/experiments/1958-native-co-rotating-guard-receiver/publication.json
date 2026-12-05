@@ -1,0 +1,11 @@
+{
+  "ident": 1958,
+  "slug": "native-co-rotating-guard-receiver",
+  "verdict": "Bounded true physical co-rotation removes absolute twist while actual lag and differential slip remain.",
+  "bundle_sha256": "45479d1c438ae03610e98bb4d472e0c998a2a34b1c465361c4c012432177a2df",
+  "bytes": 10635,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
