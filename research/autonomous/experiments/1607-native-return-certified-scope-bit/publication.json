@@ -1,0 +1,11 @@
+{
+  "ident": 1607,
+  "slug": "native-return-certified-scope-bit",
+  "verdict": "A true negative return helps timely conditional repair but fails hard guarantees under real refusal or carrier loss.",
+  "bundle_sha256": "7613c1b6c8aa38bca66d2141293b1f0e0725147a64f3caedf19e5cbd4e82a3c9",
+  "bytes": 18290,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
