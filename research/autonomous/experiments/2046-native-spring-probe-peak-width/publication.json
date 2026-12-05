@@ -1,0 +1,11 @@
+{
+  "ident": 2046,
+  "slug": "native-spring-probe-peak-width",
+  "verdict": "Exact positive reach does not imply measurable old-duty certificate. Cost migrates to genuine concurrent peak, extra rounds and actual perturbation for quadratic energy read.",
+  "bundle_sha256": "a54bf6c246414b7476597f923863b1323cc474edd4346308d94520753715e82b",
+  "bytes": 234375,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
