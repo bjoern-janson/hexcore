@@ -1,0 +1,11 @@
+{
+  "ident": 1863,
+  "slug": "native-simultaneous-route-witness",
+  "verdict": "Actual held-other-route geometry supports many localized moves; ignoring occupied path produces eight false old-safety witnesses.",
+  "bundle_sha256": "3c66c13bdff841594ffe79dd99047abfa9b7ecd842aee95d9c58264d13c54808",
+  "bytes": 28171,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
