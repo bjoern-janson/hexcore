@@ -1,0 +1,11 @@
+{
+  "ident": 1635,
+  "slug": "native-boxoban-minimal-obstruction-arity",
+  "verdict": "Certified residual Boxoban movement failures need three and four retained bodies respectively in the exact optimistic deletion hierarchy.",
+  "bundle_sha256": "277770fea692d63dee19e7bd1ba24aa16773c34ca895dc3e9febe706c316fe9c",
+  "bytes": 16322,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
