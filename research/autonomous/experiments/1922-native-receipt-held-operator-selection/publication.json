@@ -1,0 +1,11 @@
+{
+  "ident": 1922,
+  "slug": "native-receipt-held-operator-selection",
+  "verdict": "Genuine received material sometimes holds a setting, but matched sham ties and a conventional feedback-controlled version space is stronger.",
+  "bundle_sha256": "369e80dd4c142fe8e92cb5de5ba18bc3eec4278e3409cfb73c6193fd541811e1",
+  "bytes": 291323,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
