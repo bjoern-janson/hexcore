@@ -1,0 +1,11 @@
+{
+  "ident": 1866,
+  "slug": "native-reciprocal-detour-acquisition",
+  "verdict": "A rated real reciprocal contact can co-act without refusing old service, but early truth and actual geometry impose different constraints.",
+  "bundle_sha256": "e0769a369af933b1b55b183111d44efb61d4accb35bf6978a983a52c318e462e",
+  "bytes": 10231,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

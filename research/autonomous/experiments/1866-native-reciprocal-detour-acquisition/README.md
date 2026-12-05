@@ -1,0 +1,7 @@
+# 1866 · A reciprocal detour stroke can co-act without refusing the other job
+
+One real current outside route occupies the inner donor's preferred detour. The other body can yield only to an actually allowed free compatible slot. A rated compound contact moves that outside body and puts the first route into the newly vacated site in the same actuation epoch. Both pieces actually move and their simultaneous work must fit peak rating two. A refusal leaves both prior services unchanged and spends one slot. Both old promises, including any genuine admitted later compatibility change, remain in force through the final donor step. No move grants authority to drop the other demand.
+
+Across 576 factored cases, the basic free-route control serves 288, exact ordinary separate query and routing 360, strongly informed ordinary serial routing 392, and the rated reciprocal candidate 384. The rated move gains 36 over separate query and wins 28 against early true receipts while losing 36 to them. A phantom insufficient-peak compound adds 48 otherwise unaffordable cases; one actual scope change defeats 24 otherwise serviceable examples. These non-nested scopes distinguish earlier real knowledge from a real coupled operation. Neither is a free replacement for the other.
+
+The genuine operation removes a separately scheduled action in the named cases, not the underlying two-body work, actual available other position, or lawful preservation of that old route. All 2,880 mode/fixture schedules and 150 named counterexample mode outcomes were independently checked.
