@@ -1,0 +1,11 @@
+{
+  "ident": 1964,
+  "slug": "native-recycled-receipt-generation",
+  "verdict": "Finite causal reuse audit; actual identity and same-value semantics differ, with classical ABA credited.",
+  "bundle_sha256": "e9ec6fb25541d57a636904c1334682c920cb1f3250c7da524c7b896c66e98f9c",
+  "bytes": 26548,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
