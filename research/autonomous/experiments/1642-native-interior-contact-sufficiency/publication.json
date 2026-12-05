@@ -1,0 +1,11 @@
+{
+  "ident": 1642,
+  "slug": "native-interior-contact-sufficiency",
+  "verdict": "Interior roles restore physical options at 52 closures, but none within the frozen 12-work bound.",
+  "bundle_sha256": "e36637c148c6cbbb47ed75a8ba16b92318d67e687c9d15e87b35db35b5442d95",
+  "bytes": 7731,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
