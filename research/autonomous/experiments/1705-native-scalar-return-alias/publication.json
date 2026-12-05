@@ -1,0 +1,11 @@
+{
+  "ident": 1705,
+  "slug": "native-scalar-return-alias",
+  "verdict": "Actual identical present state plus exact old scalar and worst name can leave individually affordable but mutually incompatible repairs.",
+  "bundle_sha256": "b1c4bfb1b1c5eb87a22a1481af574d7efb4a0a90e1f3d7893dd60e54f6d51e89",
+  "bytes": 14201,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
