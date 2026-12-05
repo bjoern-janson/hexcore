@@ -1,0 +1,11 @@
+{
+  "ident": 1806,
+  "slug": "native-live-circuit-input-scope",
+  "verdict": "Genuine locked input scope can replace a circuit guard in bounded cases; same-sample safety does not survive possible next input histories or mandatory environmental work.",
+  "bundle_sha256": "90c99ffd3888ad683c3c002761a20d49b114cc5e593dfdf29e74588e3713546e",
+  "bytes": 30672,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
