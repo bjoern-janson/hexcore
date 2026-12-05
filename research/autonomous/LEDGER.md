@@ -2212,3 +2212,4 @@ Consolidation 190 verified studies 1891–1900, matched retrospective and indepe
 
 Consolidation 191 validated studies 1901–1910 from authenticated archives, paired latent weighted-work rediscovery with a differently timed prospective substrate, and retained the ordinary same-interface comparison for the atomic exchange. See [consolidation](consolidations/191.md) and [paired work](calibration/paired-191/RESULT.md).
 | 1911 · Earned route quota group | [Frozen assay and full archive](experiments/1911-native-earned-route-quota-group/) | Physical old returns leave real material but did not form a verified future quota scope; both interior sites were outside the actual trained coverage. | 1911 |
+| 1912 · Held-out grouping after old coverage | [Frozen assay and full archive](experiments/1912-native-covered-ports-held-out-scope/) | Authentic all-port wear creates some trees; it does not identify later scope, and paid ordinary route layouts are stronger. | 1912 |

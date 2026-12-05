@@ -1,0 +1,11 @@
+{
+  "ident": 1912,
+  "slug": "native-covered-ports-held-out-scope",
+  "verdict": "Actual all-port coverage can form a uniquely routed tree without learning the future grouping; matched conventional trees are stronger for the named transfer.",
+  "bundle_sha256": "ea6e03d3681178194f29c5ab0c0bd5fa0b253da4334517d88da756dfc79b4c69",
+  "bytes": 43870,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
