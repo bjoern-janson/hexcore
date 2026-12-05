@@ -495,3 +495,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1671, can an ordinary first finish preserve a real subsequent contingency?
 
 [Consolidation 167](consolidations/167.md) measured one-shot cue and timing value. The [next frozen assay](frontier/1671-protocol.md) tests whether an actual previous completion preserves two later affordable possibilities without being told which arrives first.
+
+## Current: 1681, can the exact physical policy still fit separate first-phase reserves?
+
+[Consolidation 168](consolidations/168.md) found unchanged total work can arrive earlier. The [frozen follow-on](frontier/1681-protocol.md) tests exact typed policies against deterministic guarded finishes and separates impossible budgets from poor witnesses.
