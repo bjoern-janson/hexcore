@@ -1,0 +1,11 @@
+{
+  "ident": 1636,
+  "slug": "native-boxoban-minimal-reopen-operator",
+  "verdict": "No affordable one-pull repair within measured work; larger action variants capped, so broader feasibility remains unresolved.",
+  "bundle_sha256": "cd730f4495f8ece917e4b1ede9232ffdb97125ab4544970f5b7b96ce40b83918",
+  "bytes": 12242,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
