@@ -1,0 +1,11 @@
+{
+  "ident": 2036,
+  "slug": "native-sun-crossed-phase-literal-audit",
+  "verdict": "The printed phase composition admits a literal double-phase reading with an exactly verified residual. Correct one-phase reading matches local pairing; no global or exponent verdict.",
+  "bundle_sha256": "2a6b82721515fe71dbe712c07abea62e41e99e7d7a50c9a152de75c03d4d2059",
+  "bytes": 28716,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
