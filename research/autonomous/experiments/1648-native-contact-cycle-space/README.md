@@ -1,0 +1,7 @@
+# Which contact memory does geometry make redundant?
+
+Each real push changes occupancy parity at exactly the endpoints of its contact edge. XOR these local equations across the history: the boundary of the edge-memory vector is initial occupancy XOR current occupancy. Fix a spanning forest of the actual stance-permitted push graph. Once its chord parities and that boundary vector are known, each tree-edge parity is forced, leaf by leaf. A true bridge parity is forced by the occupancy change on one side of its cut; it cannot distinguish histories with the same initial and final occupancy.
+
+Exact checked reductions in stored edge bits: **24→9** on 4×4, **17→6** on 3×4 and **26→8** in the bridged rooms. Both prior recurrence-resistant distinctions retain two different chord bits. All legal two-crate primitive pushes and all abstract chord vectors in these three graphs passed; a separate GF(2) rank calculation checks dimensions and bridge identification. Abstract vectors are not claimed physically realizable. This is a standard graph-cycle identity applied to actual paid contacts, not new mathematics.
+
+The eliminated bits are redundant at the interface, not a free implementation win: the forest needs real topology, recovery requires trustworthy start/present occupancy and tree inference, and local decisions might require routing. A small or full parity record still need not carry invariant meaning about a future task. Run `bash replay.sh`.

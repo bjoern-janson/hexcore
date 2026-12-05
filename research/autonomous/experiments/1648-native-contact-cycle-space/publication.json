@@ -1,0 +1,11 @@
+{
+  "ident": 1648,
+  "slug": "native-contact-cycle-space",
+  "verdict": "Chord latches reconstruct full contact parity from occupancy change; bridges cannot distinguish identical closures.",
+  "bundle_sha256": "24234642a3beb02c2efd65c46c8bd848db523d24ae1306657b71542302a24ddb",
+  "bytes": 7189,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
