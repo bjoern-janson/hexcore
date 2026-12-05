@@ -1,0 +1,12 @@
+# 1992 · Unique physical coverage can replace flag cancellation
+
+When a reference socket is genuinely keyed, starts empty, and accepts at most one occupied record, a full socket bank certifies the required permutation without a flag sweep. A list of n inputs that fills all n distinct real sockets necessarily used each reference key once. Counting all elastic contact impulses instead does not work: repeated inputs can give the same total. This removes counterfactual tests by using a **different, physically richer observation**, which comes with actual per-reference occupancy. An ordinary equally keyed bitset/fixture ties.
+
+On the clean four-reference fixture, real latch coverage distinguishes all 625 inputs; raw multiplicity has 232 wrong decisions and cannot certify a valid list. With installed parallel aggregate readout, actual valid latch delivery is 6 ticks/17 work and recovery 10/25. Ordinary physically labeled dictionary is 9/13 and 13/17; ordinary adaptive Boolean collision test is 13/18 and 14/19. Thus lower response time did not mean lower work. A serial coverage read loses most of the time saving. An independent distinctness check restores multiplicity's logical exactness but pays its separate observations and resets.
+
+Real faults identify where the old machinery went:
+- A missing receiver, genuine outsider aperture alias, stale occupied socket, or clipped count each makes some full logical input classes indistinguishable and prevents certifying any valid list in the corresponding simple latch control. The honest preclear or independently authorized quarantine can cure their specific known faults; neither magically repairs a clipped read or an actual locked occupied site.
+- Even clean latch occupancy consumes the old site's continuous service: only 256/625 scopes preserve unbacked site-0 standby at broad caps, versus 625 for separate dictionary/flag interfaces in this setup. A reset that eventually clears cannot retroactively preserve standby; an actual initial stale seat already violated it.
+- Repeating ready requires physically clearing and replenishing every occupied latch; raw correctness is not a recovered stock guarantee.
+
+Literal independent socket traversal checks cover 33,504 trajectories and 36,864 observed-class/deadline cells, including naïve failures and separate safe partitions. The finite proof concerns a physically authorized unique-coverage interface, not a way of implementing exact permutation with only the old Boolean collision receipts. Run `./replay.sh` (Python 3 standard library).

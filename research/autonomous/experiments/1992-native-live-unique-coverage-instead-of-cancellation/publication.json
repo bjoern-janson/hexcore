@@ -1,0 +1,11 @@
+{
+  "ident": 1992,
+  "slug": "native-live-unique-coverage-instead-of-cancellation",
+  "verdict": "bounded richer physical occupancy beats flag sweep but relocates role and storage",
+  "bundle_sha256": "75cf88cf8e1090aea74c73fb80ba859d1d4a9d474faa6b8fcf40e3b58946b389",
+  "bytes": 247792,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
