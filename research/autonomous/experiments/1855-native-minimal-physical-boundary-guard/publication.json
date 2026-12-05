@@ -1,0 +1,11 @@
+{
+  "ident": 1855,
+  "slug": "native-minimal-physical-boundary-guard",
+  "verdict": "Minimum actual guard width is an unsafe-world cover. Scope rescues rarely preserve even the unrestricted union of labeled old matches.",
+  "bundle_sha256": "8e374479b7c671ff77000886a46a40ca659be295202c6b39b15f1ef746ec63d1",
+  "bytes": 52335,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
