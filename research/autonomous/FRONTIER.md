@@ -635,3 +635,6 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 2021, can genuine working contact produce part of an operator?
 
 [Consolidation 202](consolidations/202.md) separates old relation cost, physically maintained route, and new action. The [frozen new fixture](frontier/2021-protocol.md) tests productive formation of a reusable real transition under withheld original pose and actual actuation, with ordinary finite operator inference as the best matched control. Do not equate predicting a correctly labeled output with acquiring its physically affordable implementation.
+
+## Current: 2031, an exact frontier for passive ordinal cues
+The latest verified [Consolidation 203](consolidations/203.md) ends at Study 2030. Resume the [frozen 2031 protocol](frontier/2031-protocol.md), exact passive three-spring ordinal identification with independently paid pressure and physical reachable correction. Test non-midpoint laws and true loaded alternatives before another sweep; retain exact finite witness for defeat and a separate calibrated comparator. Next ten-study consolidation is 204 at Study 2040; do not count archival replay or documentation. External size-32 coefficient certificate remains unresolved.

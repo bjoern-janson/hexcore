@@ -536,3 +536,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - Ordinary fault-domain distance describes exactly the scope of robust relative evidence. Genuine continuity bridges carry selected relationships across changing frames. They do not authorize a physically nonmonotone trip.
 - A true returned failure can be the necessary measurement and drive a no-inter-call-state branch. A genuinely reserved or live coupled slot preserves the option by changing physical premises, not predicting them. A related release can be a paid action's actual side effect.
 - Correct fixed-cost linear parity probes need no worst-case adaptive controller; old acquisition, decoding and actual execution are separate costs. Under true mode-dependent later prices a real mechanical follower or held detent can replace preparation diagnosis while the chosen physical path actually exists.
+
+## 203 · Surviving scopes
+- Old physical plates can perform a known-scope live action without reporting absolute position; genuine mapped interface, product relation and actual actuator remain.
+- Genuinely mandatory routes sometimes provide a safely writable observable bit. This eliminates a separate operation rather than the information transfer. Rotational/equality invariants work only for a common mounting and actual admissible repeated contacts.
+- Actual order and location-specific attribution are not conserved when service outcome is. A real tracked structure or natural wear cue can defend some lost options; plate, ordinary latch, ordinary rank and relay tie at same physical authority.
+- Scoped exact spring midpoint identity survives all nonnegative couplings at true equal force. It needs actual displacement sensing, true assumptions and corrective access; increasing previously uncharged differential force defeats inference. [Results and bounds](consolidations/203.md).

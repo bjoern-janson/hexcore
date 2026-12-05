@@ -2341,3 +2341,5 @@ Consolidation 196 verified studies 1951–1960 and found latent physical read-sh
 | 2028 | [Mandatory receipts under remount](experiments/2028-native-sunk-carriage-remount-invariant/) | Stable unknown mounting preserves true receipt equality; real stock constraints and independent remount destroy it, while scoped true anchor can remove dedicated calibration. |
 | 2029 | [Actual remount and overtake compose](experiments/2029-native-sunk-carriage-order-remount-composition/) | Individually tolerable real nuisances jointly defeat four-role correction; genuine tracked body restores it at real component cost. |
 | 2030 | [An earned marker without a sleeve](experiments/2030-native-sunk-carriage-earned-marker/) | Actual old workload may generate the needed marker without dedicated tag hardware. Independent prior wear and coarse readers defeat; simple conventional reading ties. |
+
+Consolidation 203 verified 2021–2030 and separated whole service from retained corrective evidence; see [paired archived and new physics replay](calibration/paired-203/RESULT.md). Resume from [2031](frontier/2031-protocol.md).
