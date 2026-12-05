@@ -2005,3 +2005,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 **Correction to 1739 ledger summary:** The three-request near-target diagnostic sums to 128 held-open and two-credit successes over all four width/cap rows (18 + 18 + 44 + 48), and zero with one credit. The four rows are matched comparisons, not distinct physical starting states. The earlier index count of 110 omitted the second length-three budget; the experiment table and raw data were correct.
 | 1740 · Integrated live return and authentic target recharge | [Frozen assay and full archive](experiments/1740-native-return-earned-seam-integrate/) | One-bit real return restores all 128 alternating diagnostics but misses 8 of 70 two-outbound held-open cases; extra tick and stock-only defeat more. | 1740 |
+
+[Consolidation 174](consolidations/174.md) covers 1731–1740, including [paired residual closure evidence](calibration/paired-174/RESULT.md). Resume from [1741](frontier/1741-protocol.md).

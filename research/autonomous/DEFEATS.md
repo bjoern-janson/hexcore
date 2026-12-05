@@ -390,3 +390,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1711–1720 · Preserved terminal service does not preserve a named receipt or afford a locally discoverable route.** Actual gap/overlap, signed hidden reversals, a removal-only lower bound and a one-grain buffer each defeat a cheaper broad claim. [Details](consolidations/172.md).
 
 - **1721–1730 · Knowing the old board is not knowing the future request; one live support is not always two.** Static correct address selection can overstate adaptable scope, while actual setup trials and occupied mounting spots can undo benefits. Zero-time time-sharing still fails genuinely concurrent old obligations. [Details](consolidations/173.md).
+
+## 1731–1740 · Closed paths and recurrent permissions
+- A genuinely vacant, compatible site is not a lasting berth. All 794 first-fit occurrences subsequently obstruct real work; 256 are purely itinerary-defined (1732).
+- An actual yielding side seam restores old progress but does not restore lost downstream options by itself (1733).
+- A true departure, even combined with complete known source exhaustion, does not certify unobserved external ingress (1734).
+- Same paid shortest old completion and the same final bay exclusion do not preserve old terminal possibilities, and every separately replayed sequence does not certify one causal policy (1735–1736).
+- Closing on nominal phase, relying on exact endpoint-only activation, and substituting ordinary-stock-only access outside its basin all lose (1737–1739).
+- One real return-armed credit cannot serve repeated outward claims with no true intervening rearm; physical reverse availability and paid actuation are different resources (1740).

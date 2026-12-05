@@ -1,0 +1,126 @@
+Workspace populated from 31 independently authenticated Git object identities.
+Pinned research head: b55c0a635943d17bd87f015ebfaf736b3f554b41
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+first.cpp: OK
+table.cpp: OK
+cohort.txt: OK
+source.csv: OK
+table.csv: OK
+paths.csv: OK
+score.py: OK
+physical.py: OK
+check.py: OK
+raw.json: OK
+verification.json: OK
+replay.sh: OK
+1731-native-old-carried-mount: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+cohort.txt: OK
+table.csv: OK
+paths.csv: OK
+first.cpp: OK
+residual.cpp: OK
+costs.csv: OK
+score.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1732-native-ground-carried-mount: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+paths.csv: OK
+costs.csv: OK
+table.csv: OK
+ground-1732.json: OK
+run.py: OK
+raw.json: OK
+physical.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1733-native-contact-yielding-ground-mount: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1734-native-exhausted-ingress-lease: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1735-native-same-cost-lost-standby: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1736-native-same-pairs-lost-recurrent-policy: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1737-native-contact-armed-residual-seam: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1738-native-stationary-contact-armed-seam: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1739-native-seam-consumption-reach-limit: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1740-native-return-earned-seam-integrate: archive + 2 internal seals and replay passed
+10 verified studies

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 163, studies 001–1630 are published. Resume from the [1631 local undo-guard preflight](frontier/1631-protocol.md).
-2. The first 1630 studies are consolidated. Consolidate at 1640 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 174, studies 001–1740 are published. Resume from the [1741 frozen ordinary-stock contact assay](frontier/1741-protocol.md).
+2. The first 1740 studies are consolidated. Consolidate at 1750 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -519,3 +519,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1731, can real old-task motion carry its own future support?
 
 [Consolidation 173](consolidations/173.md) found the wait can shrink when independent setup travel overlaps the old task. The [frozen follow-on](frontier/1731-protocol.md) tests whether real old body motion can supply the same transport without adding that independent mover.
+
+## Current: 1741, do two independent ordinary stock bodies invalidate the sampled pair-conflict bound?
+
+[Consolidation 174](consolidations/174.md) separates individually replayable sequences from affordable contingent action, and physical support from a stored credit. Its matched sample found only pairwise incompatibilities in two narrow geometry families. [Frozen next study](frontier/1741-protocol.md) changes the substrate with a genuinely conserved second piece rather than assuming higher-order obstructions are absent.

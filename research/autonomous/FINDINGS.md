@@ -401,3 +401,10 @@ A genuine monotone least state can preserve a union of options without predictin
 - **Real temporary holding may be a spatial, not scalar, constraint.** Continuous compatible physical handoff can save a duplicate marker, but the live named receipt and old service are distinct constraints. Two actual spaces can support different routes depending on which contacts house them. [Consolidation 172](consolidations/172.md).
 
 - **Physical addresses can be real standby capacity.** One spot can suffice after the request is known without being enough before it. Other old duties need actual concurrent contacts even when those contacts share one physical object. Independent mounting travel can improve timing without eliminating work. [Consolidation 173](consolidations/173.md).
+
+## 174 · A residual must survive the actual commitment
+- Actual old work can transport useful future support under favorable material placement; real floor occupancy and path demand distinguish free volume from a separate actuator.
+- True exhausted complete ingress is a stationary release certificate in the tested finite directed sources, not under unknown additional entry.
+- Test the entire offline map of individual sequences separately from online policies: for every next demand, some paid closure must leave the subsequent admissible branches available. That distinction has exact physical witnesses, independently verified.
+- Stationary genuine return can replace a second stored credit on alternating uses, with both anchored scope and timing. It does not compose with unconstrained twice-outward traffic.
+- Matched rediscovery found a pair obstruction for every observed incompatible next-choice set in the two sampled families; this remains a bounded empirical/finite statement, not a transfer rule. [Consolidation](consolidations/174.md)
