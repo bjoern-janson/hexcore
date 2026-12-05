@@ -1,0 +1,11 @@
+{
+  "ident": 1754,
+  "slug": "native-reserved-physical-rollback",
+  "verdict": "Paid genuine return makes exploratory retreat non-destructive in unchanged geometry but sacrifices reachable upside; different real cuts defeat different fallback shapes.",
+  "bundle_sha256": "357dd52b8a1c49a5835aa817f447690eb860a146fb120e1a358fbaf0e7f36d25",
+  "bytes": 18531,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
