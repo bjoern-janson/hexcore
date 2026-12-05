@@ -1,0 +1,11 @@
+{
+  "ident": 1898,
+  "slug": "native-changing-track-viability",
+  "verdict": "Fixed-scope readiness fails under real switching; separately safe scopes can lack persistent continuation even with a true track cue.",
+  "bundle_sha256": "e28aecb3e3860762755afdae2a2bd596fdc8f6ad3ebf6a147ae36c8e1c22877c",
+  "bytes": 23619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
