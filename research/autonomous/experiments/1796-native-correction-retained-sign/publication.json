@@ -1,0 +1,11 @@
+{
+  "ident": 1796,
+  "slug": "native-correction-retained-sign",
+  "verdict": "Useful correction can erase a previously real distinction; marker placement yields scoped wins but old load, lack of identifiable access, and real constructive reach are distinct defeats.",
+  "bundle_sha256": "d2d6f05f35376f4624df033fea0ce3c05157b740c2ae4569faceac7c52449c81",
+  "bytes": 16636,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
