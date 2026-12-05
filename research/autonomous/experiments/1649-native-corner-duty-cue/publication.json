@@ -1,0 +1,11 @@
+{
+  "ident": 1649,
+  "slug": "native-corner-duty-cue",
+  "verdict": "Physical entry to the boundary, not the visible corner deposit, already removes an interior option despite perfect knowledge.",
+  "bundle_sha256": "5723de0676dc6836e6ec9cdd3fb986cccd23036159f238d97a478d3a48f60b5e",
+  "bytes": 7450,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
