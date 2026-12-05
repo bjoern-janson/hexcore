@@ -1,0 +1,11 @@
+{
+  "ident": 1626,
+  "slug": "native-boxoban-before-commitment",
+  "verdict": "Leaving one real incumbent goal unsettled can preserve known later correction options at a disclosed old-service cost.",
+  "bundle_sha256": "51b8a91f54548bdfa34bdc2e4bcd4204940497da729a8d191e4cb4a555caa6eb",
+  "bytes": 16913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
