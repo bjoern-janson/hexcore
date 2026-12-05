@@ -2343,3 +2343,4 @@ Consolidation 196 verified studies 1951–1960 and found latent physical read-sh
 | 2030 | [An earned marker without a sleeve](experiments/2030-native-sunk-carriage-earned-marker/) | Actual old workload may generate the needed marker without dedicated tag hardware. Independent prior wear and coarse readers defeat; simple conventional reading ties. |
 
 Consolidation 203 verified 2021–2030 and separated whole service from retained corrective evidence; see [paired archived and new physics replay](calibration/paired-203/RESULT.md). Resume from [2031](frontier/2031-protocol.md).
+| 2031 | [Exact passive spring ordering frontier](experiments/2031-native-spring-switching-ordinal-frontier/) | Strict relative displacement survives every independent lateral stiffness iff actual admissible connected group load/anchor ratios do not reverse its baseline order. |

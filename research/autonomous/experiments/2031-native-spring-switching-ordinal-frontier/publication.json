@@ -1,0 +1,11 @@
+{
+  "ident": 2031,
+  "slug": "native-spring-switching-ordinal-frontier",
+  "verdict": "Exact design-time criterion for robust ordinal identification in a positive-ground passive spring model; true connected group load ratios and actual actuator remain.",
+  "bundle_sha256": "2f9a0a7be7851fad0beb9ec302caca7136ec13620fe2c1f186ea80a7651cc188",
+  "bytes": 102116,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
