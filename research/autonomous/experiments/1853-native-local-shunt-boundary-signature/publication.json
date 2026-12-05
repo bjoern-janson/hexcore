@@ -1,0 +1,11 @@
+{
+  "ident": 1853,
+  "slug": "native-local-shunt-boundary-signature",
+  "verdict": "Joint disjoint segments and physically reserved boundary mouths give an exact one-phase contextual certificate; weaker profiles demonstrably alias.",
+  "bundle_sha256": "60cbbcc29382562ca4be9230e94a1752220723385fc25abd696eda034e3f105d",
+  "bytes": 65470,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
