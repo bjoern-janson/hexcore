@@ -1993,3 +1993,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1730 · Real contact-earned shared aperture | [Frozen assay and full archive](experiments/1730-native-contact-earned-shared-mount/) | True positive contacts form a valid shared mount, but paid discovery loses badly to leaving the already mounted old support in place. | 1730 |
 
 [Consolidation 173](consolidations/173.md) covers studies 1721–1730 and the [paired actual setup comparison](calibration/paired-173/RESULT.md). Resume from [1731](frontier/1731-protocol.md).
+| 1731 · Existing old motion carries one later support | [Frozen assay and full archive](experiments/1731-native-old-carried-mount/) | Carriage matches the separate geometric mover and adds two tight cases, but pays load and loses to already installed home overall. | 1731 |

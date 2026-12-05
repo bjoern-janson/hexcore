@@ -1,0 +1,11 @@
+{
+  "ident": 1731,
+  "slug": "native-old-carried-mount",
+  "verdict": "Real existing motion replaces the separate geometric actuator if carry is light; installed home remains stronger overall.",
+  "bundle_sha256": "c7f32e7bb503af2bf9adc28570cbe5fccc49518f15760da4e6c3b5c0d008f241",
+  "bytes": 70056,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
