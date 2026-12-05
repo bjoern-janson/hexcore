@@ -1,0 +1,11 @@
+{
+  "ident": 1653,
+  "slug": "native-solid-first-push-certificate",
+  "verdict": "A genuine first-push viability test and common pair allocation agree on only 64 failures; their union certifies all 736 in this fixture.",
+  "bundle_sha256": "b8f18923d12d61e7d630f8982c31290a3b52a750aca47de6d14ce403e58c1b91",
+  "bytes": 14943,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
