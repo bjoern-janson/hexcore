@@ -1565,6 +1565,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1559 · Spectator pair role option | [Frozen assay and full archive](experiments/1559-native-spectator-pair-role-option/) | Real earlier matching needs qualified later reach; paid true mobility or wider interfaces preserves more options. | 1559 |
 | 1560 · Earned catalyst scope integration | [Frozen assay and full archive](experiments/1560-native-earned-catalyst-scope-integration/) | Real capture, unknown role and gate coexist only with qualified reach and enough old scope. | 1560 |
 | 1561 · Lived linear affordances | [Frozen assay and full archive](experiments/1561-native-lived-return-linear-affordance/) | True extra local returns can make a finite gate basis less expressive; ordinary receipt selection ties. | 1561 |
+| 1562 · Balanced local gate reservation | [Frozen assay and full archive](experiments/1562-native-balanced-local-gate-reservation/) | Real balanced slots can remain disconnected; component exchange needs actual qualification and old duty. | 1562 |
 
 ## Consolidation rule
 

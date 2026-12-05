@@ -1,0 +1,11 @@
+{
+  "ident": 1562,
+  "slug": "native-balanced-local-gate-reservation",
+  "verdict": "Equal local degree does not guarantee reach; true component circulation can qualify an otherwise risky exchange.",
+  "bundle_sha256": "e3e3c21766d0280c0abd143b94da58819693e9bf02724cb9631bf35f0809cf66",
+  "bytes": 16740,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
