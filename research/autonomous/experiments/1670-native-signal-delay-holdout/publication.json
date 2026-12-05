@@ -1,0 +1,11 @@
+{
+  "ident": 1670,
+  "slug": "native-signal-delay-holdout",
+  "verdict": "On 260 genuine new cue opportunities the direct one-bit receipt beats common delay 41 to 37; role-specific oracle matches the receipt.",
+  "bundle_sha256": "bbd62eae46c88b4fbbb1c14dc3730575013794909b6cff2e40ae02f50b4357a4",
+  "bytes": 20441,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
