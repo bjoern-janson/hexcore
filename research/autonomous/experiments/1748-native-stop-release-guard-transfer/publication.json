@@ -1,0 +1,11 @@
+{
+  "ident": 1748,
+  "slug": "native-stop-release-guard-transfer",
+  "verdict": "Physical guard transfer before opening preserves scope conditionally; a real multi-contact handover cannot be inferred from one handle.",
+  "bundle_sha256": "748dbd42f864bbdb42d975d3180bb0e48d229a4727494b4d69a9f19823a8c5b1",
+  "bytes": 18383,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
