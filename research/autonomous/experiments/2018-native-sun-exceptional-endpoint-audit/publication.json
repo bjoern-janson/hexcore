@@ -1,0 +1,11 @@
+{
+  "ident": 2018,
+  "slug": "native-sun-exceptional-endpoint-audit",
+  "verdict": "exceptional endpoint identities independently validate; full dense maps still unresolved",
+  "bundle_sha256": "0dc6501ede06fdcec0e5dc7237164ed95aaf1404210d18c349064861fb8c801b",
+  "bytes": 10997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
