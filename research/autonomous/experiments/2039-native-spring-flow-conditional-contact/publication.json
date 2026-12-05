@@ -1,0 +1,11 @@
+{
+  "ident": 2039,
+  "slug": "native-spring-flow-conditional-contact",
+  "verdict": "Actual traffic-dependent mechanical load can replace an explicit switch and restore 26 real two-route scopes. Stuck occupancy or required real overlap defeats.",
+  "bundle_sha256": "410f518f9c13b30534cb72d0520afd6d424ec1b2cd5e73b349e9cd7adb3bc571",
+  "bytes": 17988,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
