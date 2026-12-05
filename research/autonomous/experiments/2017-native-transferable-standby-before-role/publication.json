@@ -1,0 +1,11 @@
+{
+  "ident": 2017,
+  "slug": "native-transferable-standby-before-role",
+  "verdict": "one physically interchangeable held reserve covers exclusive late requests, never magically two",
+  "bundle_sha256": "02d3e5f0d851ddd000e70212c55365a326c2f2ebeec5a286f5739f12a8ee1b07",
+  "bytes": 147008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
