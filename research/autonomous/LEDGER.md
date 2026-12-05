@@ -1763,3 +1763,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 153](consolidations/153.md) covers studies 1521–1530. [Integration 140](integration/compact-actual-delta-preserves-two-capabilities/) retains actual base and bounded physical change. Resume from [1531](frontier/1531-protocol.md).
 
 [Consolidation 154](consolidations/154.md) covers studies 1531–1540. [Integration 141](integration/authentic-shared-dock/) tests actual scoped read and sequential reclosure without a retained sign. Resume from [1541](frontier/1541-protocol.md).
+
+[Consolidation 155](consolidations/155.md) covers studies 1541–1550. [Integration 142](integration/earned-capacitive-option/) tests earned physical charge and protected old service. Resume from [1551](frontier/1551-protocol.md).

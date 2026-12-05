@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real common act can make diagnosis unnecessary](research/autonomous/consolidations/155.md). When incumbent duties conflict, honest evidence, reachable actuation, finite charge and deadlines still matter.
+
 - [A real late contact can replace a stored sign, not its information](research/autonomous/consolidations/154.md). Scoped work can avoid unnecessary configuration restoration; a physical cut or missed branch deadline still defeats correction.
 
 - [A physically retained small change can preserve two executable roles](research/autonomous/consolidations/153.md). Ordinary differential composition explains the gain; authentic scope, affordable adjustment and actual capacity remain.

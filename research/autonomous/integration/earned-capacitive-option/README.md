@@ -1,0 +1,2 @@
+# Integration 142: earned capacitive option
+[Study 1550](../../experiments/1550-native-earned-capacitive-option-integration/) integrates a genuine old clamp and original service, productive neutral charge, real movement and true finite new service for a disclosed eligible outlet. Protection, no-copy charge conservation, transport and timing coexist in this fixture. Actual simultaneous requests, dissipative relocation and a real cold resident foil defeat universal reuse; exact conventional dynamics explain the result. [Consolidation 155](../../consolidations/155.md).

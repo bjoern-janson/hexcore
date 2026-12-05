@@ -363,3 +363,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **1521–1530 · Actual scoped composition can substitute for measuring a hidden law.** A genuine retained difference can preserve both roles under a known change family without a complete second raw map; conventional exact synthesis/representation match and actual output capacity remains. [Consolidation 153](consolidations/153.md).
 
 - **1531–1540 · Preserve what the next action needs, not a reconstruction it never uses.** Finite old-map equivalence and exact physical task scope reward eliminating irrelevant restoration or readings. Where a needed sign is deferred, charge the real late contact, access, and branch budget. [Surviving controls](consolidations/154.md).
+
+- **1541–1550 · Change the feasible action set instead of making a better estimator.** A genuine common act or local physical clamp can remove weight diagnosis if actual simultaneous scope and energy remain. Finite previously earned charge preserves an option only while physical access and deadlines permit it. [Compared controls](consolidations/155.md).
