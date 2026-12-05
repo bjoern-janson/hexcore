@@ -1,0 +1,11 @@
+{
+  "ident": 1928,
+  "slug": "native-common-dock-return-custody",
+  "verdict": "A common handoff does not automatically preserve which original body must return; truthful port/face/timing replace tags only within verified scope.",
+  "bundle_sha256": "1aa5f7bc9b9bc5f81f9bacbe3ba04ca63565362864d631efdfdc944b8f099fc2",
+  "bytes": 282155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
