@@ -631,3 +631,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 2011, can genuine execution create a useful receipt for a changed next task?
 
 [Consolidation 201](consolidations/201.md) bounds past duty, retained evidence and real observed control. The [frozen new fixture](frontier/2011-protocol.md) changes substrate again to a shared transport medium with ambiguous role and ordinary same-authority baselines.
+
+## Current: 2021, can genuine working contact produce part of an operator?
+
+[Consolidation 202](consolidations/202.md) separates old relation cost, physically maintained route, and new action. The [frozen new fixture](frontier/2021-protocol.md) tests productive formation of a reusable real transition under withheld original pose and actual actuation, with ordinary finite operator inference as the best matched control. Do not equate predicting a correctly labeled output with acquiring its physically affordable implementation.

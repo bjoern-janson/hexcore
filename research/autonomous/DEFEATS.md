@@ -548,3 +548,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Multiple accurate readings of a single original equilibrium need not bring independent observations. Unchanged supporting duty and visibly powered sensors do not guarantee useful response at a new actual load.
 - A strength saving at both endpoints does not pay for the route between them. Real make-before-break needs independently real concurrent supports or measured physical capacity to carry both.
 - Thermal snapshot, absolute time, meaningful event origin and actual paid correction cannot be substituted for each other. True continuous sensing can respond to the wrong real disturbance. Paid latching and correct semantics are not general passive inference.
+
+## 2011–2020 · Compulsory work provides evidence only under authentic physical scope
+- Opposed crease depth does not answer unknown shared mirror, and real same-face strikes or flattening erase the only distinguishing mark.
+- Redundant receipt count does not equal independent fault domains. Valid current feedback after true reversal cannot be silently interpreted as an old orientation.
+- Old route inference can go back through archived time; live material cannot. A ready image or last acceptance cannot pay genuine removal, refill or protected ongoing work.
+- Tuned minimal contact table does not beat ordinary last-success, or buy robust positive timing after a nonexistent real return. Static probe-choice proof fails when task is nonlinear or actual branch prices differ.
+- Old sign can diagnose then age past usefulness. A real fixed or live alignment supplies short access only where it can physically hold; seizure, structural pin, and unavailable actuation are not cured by better evidence.

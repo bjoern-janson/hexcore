@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Correct evidence does not preserve the path to use it](research/autonomous/consolidations/202.md). Working contact can preserve a real route or write a useful trace. Which distinction survives, how the evidence is reached and whether an actual correction can be made are different tests.
+
 - [Evidence can be enough to act without recovering the world](research/autonomous/consolidations/201.md). A common affordable observation is stronger than “some reading distinguishes every pair”; useful physical traces can replace stored data only where the actual next distinction survives.
 
 - [Correct now does not imply correctable later](research/autonomous/consolidations/200.md). A compact exact certificate can pass today and fail every tested revised question in the same domain. Paying for a richer record can preserve future recognition, but not the physical capacity to act.
