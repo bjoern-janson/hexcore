@@ -1,0 +1,11 @@
+{
+  "ident": 1755,
+  "slug": "native-compatible-return-instead-of-rewind",
+  "verdict": "A genuine scalar-compatible refuge can replace full rewind at lower cost, but does not preserve independently meaningful hidden alignment.",
+  "bundle_sha256": "00514c5e7562a16e1dbc468d6cdaf9ceaa956d95cc88cff16c5e16d34b59d557",
+  "bytes": 20874,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
