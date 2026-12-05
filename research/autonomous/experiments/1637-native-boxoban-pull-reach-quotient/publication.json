@@ -1,0 +1,11 @@
+{
+  "ident": 1637,
+  "slug": "native-boxoban-pull-reach-quotient",
+  "verdict": "Two genuine pulls restore unbounded physical reach in both exact failures; measured paths do not certify affordability.",
+  "bundle_sha256": "d1d51b4e2c7f3230ea9f7a2e46eaa13dae91d7a915160f640bedddc606b3e308",
+  "bytes": 14610,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
