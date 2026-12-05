@@ -1933,3 +1933,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1680 · Genuine closed-boundary walking alignment | [Frozen assay and full archive](experiments/1680-native-paid-closed-alignment/) | True post-closure walks recover 3,453 of 3,525 tighter options with no new pushes or total work reduction; first budget blocks the last 72. | 1680 |
 
 [Consolidation 168](consolidations/168.md) covers studies 1671–1680 and the [paired typed-slack comparison](calibration/paired-168/RESULT.md). Resume from [1681](frontier/1681-protocol.md).
+| 1681 · Exact first-phase typed closure | [Frozen assay and full archive](experiments/1681-native-exact-typed-closure/) | 849 scalar policies are truly impossible under independent old walks; 103 exact feasible starts defeat both deterministic guarded old-route selectors. | 1681 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1681,
+  "slug": "native-exact-typed-closure",
+  "verdict": "Separate first walking reserve excludes 849 scalar-feasible policies and two deterministic baselines miss 103 still exactly feasible.",
+  "bundle_sha256": "e18b96f98ee5b254f351ad14c7b46ff74254b2b07a82804126a558096b22c506",
+  "bytes": 27513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
