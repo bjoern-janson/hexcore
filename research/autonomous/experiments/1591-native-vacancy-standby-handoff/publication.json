@@ -1,0 +1,11 @@
+{
+  "ident": 1591,
+  "slug": "native-vacancy-standby-handoff",
+  "verdict": "A true paid overlapping handoff replaces the duplicate standby in four serially impossible fixtures.",
+  "bundle_sha256": "651881069a23e67fceb576814abd2833d188705cc97274df4621dccae6e2e3ed",
+  "bytes": 10029,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

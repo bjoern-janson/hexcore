@@ -1594,6 +1594,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1588 · Deferred carriage mode | [Frozen assay and full archive](experiments/1588-native-deferred-carriage-mode/) | Genuine common prefix and one truthful probe leave some broader fixture-family gaps. | 1588 |
 | 1589 · Load-held mode switch | [Frozen assay and full archive](experiments/1589-native-load-held-mode-switch/) | Real single switched actuation is not equivalent to actual coavailable mode hardware under finite work. | 1589 |
 | 1590 · Loaded carriage and mobile standby integration | [Frozen assay and full archive](experiments/1590-native-loaded-neutral-standby-integration/) | Actual mobile backup and loaded neutral transit compose under true continuous old scope. | 1590 |
+| 1591 · Vacancy-standby handoff | [Frozen assay and full archive](experiments/1591-native-vacancy-standby-handoff/) | Four exact serial no-go fixtures are recovered by true coordinated transfer, not by knowing a better matching. | 1591 |
 
 ## Consolidation rule
 
