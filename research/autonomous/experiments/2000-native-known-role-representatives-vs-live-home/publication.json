@@ -1,0 +1,11 @@
+{
+  "ident": 2000,
+  "slug": "native-known-role-representatives-vs-live-home",
+  "verdict": "bounded actual partial routing knowledge useful for scope, not full home",
+  "bundle_sha256": "318d6db072388e35f61bdf76f5c2a3449648e7a90e69d7af5a93778674ed4f95",
+  "bytes": 16892,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
