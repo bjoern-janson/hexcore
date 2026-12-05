@@ -2163,3 +2163,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1870 · Formation and real reclaim compose but lose to ordinary loose stock | [Frozen assay and full archive](experiments/1870-native-lived-wedge-formation-reclaim-integration/) | 76 gains over held formation; ordinary loose stock wins 25 against one reverse case. | 1870 |
 
 [Consolidation 187](consolidations/187.md) covers 1861–1870. [Matched future-option audit](calibration/paired-187/RESULT.md); resume at the [frozen 1871 protocol](frontier/1871-protocol.md).
+| 1871 · Collision can alter a single-shot truth table without producing a reusable operator | [Frozen assay and full archive](experiments/1871-native-symmetric-collision-operator/) | 240 changed tables, no recurrent shaped operator; all actual movement controls match. | 1871 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1871,
+  "slug": "native-symmetric-collision-operator",
+  "verdict": "The true collision field alters many single-shot tables but forms no reusable operator; all actual local movement controls coincide.",
+  "bundle_sha256": "9f58bddc05b5d2b83ed90aa0ce1d445ebaf0be08e3810340b009c35cc00c266e",
+  "bytes": 16164,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
