@@ -1,0 +1,11 @@
+{
+  "ident": 1769,
+  "slug": "native-warning-before-load",
+  "verdict": "A real earlier contact can restore coordination when signal travels ahead, but genuine hidden pressure and ordinary compatible prework can defeat its value.",
+  "bundle_sha256": "2a0a9910393ddfee62b9316b5bf5f431afae2b12354f1985c3db2e9535ad9a07",
+  "bytes": 11992,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
