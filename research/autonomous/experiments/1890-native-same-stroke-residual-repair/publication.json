@@ -1,0 +1,11 @@
+{
+  "ident": 1890,
+  "slug": "native-same-stroke-residual-repair",
+  "verdict": "Actual local coupling preserves recognition and restores 500 more contract families without a spare slot, but no unique gain survives ordinary matched timing.",
+  "bundle_sha256": "09232198f03baacbf521e0eac90f0b0e6e78e89e11d8fad410cbab0c85822849",
+  "bytes": 451932,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
