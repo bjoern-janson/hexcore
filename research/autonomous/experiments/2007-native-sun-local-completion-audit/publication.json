@@ -1,0 +1,11 @@
+{
+  "ident": 2007,
+  "slug": "native-sun-local-completion-audit",
+  "verdict": "literal local normalization error; uniform correction and local Laurent identities verified; global certificate unresolved",
+  "bundle_sha256": "fb54a77e513c154be2e7320eb905014837fe3337b6cba810acac74b57fe80ea1",
+  "bytes": 12522,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
