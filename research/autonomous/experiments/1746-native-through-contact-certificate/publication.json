@@ -1,0 +1,11 @@
+{
+  "ident": 1746,
+  "slug": "native-through-contact-certificate",
+  "verdict": "A spanning physical probe certifies a simultaneous state but refuses some genuine environmental motion; past passage without hold is not a certificate.",
+  "bundle_sha256": "434f83d38580653158e7950c51a5c113ecfb3812bc0125df6ee1374440eea654",
+  "bytes": 16677,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
