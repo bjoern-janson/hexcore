@@ -1,0 +1,11 @@
+{
+  "ident": 1927,
+  "slug": "native-terminal-receipt-cascade",
+  "verdict": "Genuine terminal handoff with both installed ports preserves old outputs and lawful rearm in 1,008 three-input nonaffine compositions without a forward-body copy.",
+  "bundle_sha256": "c21e0414e9e30a18e40d591129517163b225a910f8d9dfed5459192cd113b74c",
+  "bytes": 254355,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
