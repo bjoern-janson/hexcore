@@ -1,0 +1,11 @@
+{
+  "ident": 2003,
+  "slug": "native-working-moment-as-late-evidence",
+  "verdict": "bounded physical information from an existing reaction; ordinary statics tie",
+  "bundle_sha256": "a0c12a0faf7635bc74a58a3e75b9e574a0ead2219cba60f5d4474be474baac35",
+  "bytes": 68447,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
