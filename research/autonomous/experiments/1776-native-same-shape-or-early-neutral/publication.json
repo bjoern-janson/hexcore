@@ -1,0 +1,11 @@
+{
+  "ident": 1776,
+  "slug": "native-same-shape-or-early-neutral",
+  "verdict": "Genuine early elastic reset preserves alternating roles but destroys already useful repeated shapes; physically nested fit can remove the reset choice.",
+  "bundle_sha256": "8170111194c2365bef0609b860dd8261e42d9c921464f21efd766f5d704ba531",
+  "bytes": 16106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
