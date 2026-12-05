@@ -1,0 +1,11 @@
+{
+  "ident": 1860,
+  "slug": "native-custody-and-overlap-integration",
+  "verdict": "Real custody and rated overlap sometimes compose, but no combined case uniquely beats the stronger truthful-cue and single-mechanism comparisons.",
+  "bundle_sha256": "9a7435055e52ace8e9b550e69553ffb0ca039ffb703e98ed2cdfdd77588aa636",
+  "bytes": 28589,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
