@@ -1,0 +1,11 @@
+{
+  "ident": 1689,
+  "slug": "native-live-resistor-release",
+  "verdict": "Actual live normalized current detects whether release cuts service exactly; two nondestructive resistance readings detect connectivity and three recover exact remaining conductance.",
+  "bundle_sha256": "14c31e53d2ca6df17231a0984ef71394c6c4ad299a6b25144f5f8346b3f86aa5",
+  "bytes": 8604,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
