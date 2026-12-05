@@ -1,0 +1,11 @@
+{
+  "ident": 1617,
+  "slug": "native-lived-decay-veto",
+  "verdict": "Fading avoids a separate read only when physically coupled to the relevant cost; elapsed, local and total work need not coincide.",
+  "bundle_sha256": "3bf360fd3bd7f7ab77683a94703f30e2a108cd6d1b6b5e458db334604a616fc1",
+  "bytes": 57551,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
