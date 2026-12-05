@@ -1,0 +1,197 @@
+Exact independent replay of canonically pinned studies 1631–1640.
+Pinned historical branch commit: 8da0d66f7ec757f691c9a49496bffc8e95bcb263
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+Commit-specific GitHub file object IDs were independently compared with the clean reconstructed local files. This is not a network git clone.
+0f31f8c915f834febc58d28c8284f06de401d9ff research/autonomous/experiments/1640-native-boxoban-branching-preparation/evidence.zip
+1c509ac014113f10d0a4a151719491db54fb5c26 research/autonomous/experiments/1639-native-boxoban-common-prefix-work/publication.json
+1f32e50818bc24e4287c4eeb0f0911224ef75ee6 research/autonomous/experiments/1638-native-boxoban-priced-two-pull/publication.json
+26b35f64deec5bcddbd5fd583834d8a09d56bf1b research/autonomous/experiments/1637-native-boxoban-pull-reach-quotient/publication.json
+31913f6fc296a2e5dddf30543454571e2ae12475 research/autonomous/experiments/1635-native-boxoban-minimal-obstruction-arity/publication.json
+35b3c5b4d82c060e9bb5eb4ca81c8ab5ae43025f research/autonomous/experiments/1636-native-boxoban-minimal-reopen-operator/publication.json
+3b7e93e6152bb2c7b1210aa19489dc998082e545 research/autonomous/experiments/1631-native-boxoban-undo-guard/evidence.zip
+51d7c58c5aebd3036850858fd21419b13d5cca8e research/autonomous/experiments/1637-native-boxoban-pull-reach-quotient/evidence.zip
+59ed6ed817c02d9782cef1dbb8534111ec5b8674 research/autonomous/experiments/1640-native-boxoban-branching-preparation/publication.json
+67c909a86d5ae01350258d81fbf6be17dff79e13 research/autonomous/experiments/1633-native-boxoban-physical-deadlock-certificates/evidence.zip
+75a54149f30ac034ebf5c12fcc5b98dd45405b1d research/autonomous/experiments/1639-native-boxoban-common-prefix-work/evidence.zip
+78bf4a0966eaaf9146539b92f773ce7e85e9f9fa research/autonomous/experiments/1632-native-sink-only-undo-guard/publication.json
+80066b5176e800d716485c271729e6d58456dcd4 research/autonomous/experiments/1635-native-boxoban-minimal-obstruction-arity/evidence.zip
+8b5ce2964c986a069448d85546b757ce293063db research/autonomous/verify.py
+a306f4d81404254b2920a2842321e6465619e29c research/autonomous/experiments/1636-native-boxoban-minimal-reopen-operator/evidence.zip
+ab0c3f776cd2e86ea6c93fff200254572e7b3678 research/autonomous/experiments/1632-native-sink-only-undo-guard/evidence.zip
+adaf2b2a452e6dcb816654147579d34b33fe8573 research/autonomous/experiments/1631-native-boxoban-undo-guard/publication.json
+c54c1862c83dfd0769e42921c1d7e0cf6455e5eb research/autonomous/experiments/1638-native-boxoban-priced-two-pull/evidence.zip
+d9794c7e1b917d73bbd4df7f3224aae46f5162c7 research/autonomous/experiments/1633-native-boxoban-physical-deadlock-certificates/publication.json
+e753a326791fe6a8b1dde562916ba5c117fdde04 research/autonomous/experiments/1634-native-boxoban-projected-interaction-proof/evidence.zip
+edefc312b310ac30d99cc6af3bebbe624b78cba5 research/autonomous/experiments/1634-native-boxoban-projected-interaction-proof/publication.json
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1623.json: OK
+source-1629.json: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+CODE-PREFLIGHT.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1623.json: OK
+source-1629.json: OK
+206 actual ordinary push/undo interfaces audited plus structural goal certificates
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+physical1624.py: OK
+check.py: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+source-1631.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+CODE-PREFLIGHT.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+physical1624.py: OK
+replay.sh: OK
+README.md: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1631.json: OK
+24 genuine ordinary guarded and unguarded completions, 36 literal late paths, and all real goal exceptions checked
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+source-1623.json: OK
+source-1624.json: OK
+source-1629.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+CODE-PREFLIGHT.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1623.json: OK
+source-1624.json: OK
+source-1629.json: OK
+512 independent typed freeze/matching proof decisions and solved-reference safety verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+source-1633.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1633.json: OK
+128 scope references checked; 10 incremental projection proofs replayed as exact primitive paths (9131 states)
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+source-1634.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards-32-39.txt: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1634.json: OK
+27 literal projection witnesses verified; 531338 primitive states independently exhausted; 0 verifier-cap cases
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards-64-71.txt: OK
+source-1635.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards-64-71.txt: OK
+UPSTREAM-LICENSE: OK
+source-1635.json: OK
+0 genuine modified-operator routes independently replayed, with ordinary push-only impossibility pinned
+FREEZE.sha256: OK
+PROTOCOL-FREEZE.sha256: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+UPSTREAM-LICENSE: OK
+boards-64-71.txt: OK
+check.py: OK
+raw.json: OK
+reach.cpp: OK
+run.py: OK
+source-1635.json: OK
+source-1636.json: OK
+README.md: OK
+replay.sh: OK
+Independently checked every literal pulled witness, prior zero-act deadlocks and work-budget consistency.
+1631-native-boxoban-undo-guard: archive + 4 internal seals and replay passed
+1632-native-sink-only-undo-guard: archive + 4 internal seals and replay passed
+1633-native-boxoban-physical-deadlock-certificates: archive + 4 internal seals and replay passed
+1634-native-boxoban-projected-interaction-proof: archive + 3 internal seals and replay passed
+1635-native-boxoban-minimal-obstruction-arity: archive + 3 internal seals and replay passed
+1636-native-boxoban-minimal-reopen-operator: archive + 3 internal seals and replay passed
+1637-native-boxoban-pull-reach-quotient: archive + 3 internal seals and replay passed
+Traceback (most recent call last):
+  File "research/autonomous/verify.py", line 164, in <module>
+    main()
+  File "research/autonomous/verify.py", line 144, in main
+    seals, replay_seals = verify_zip(archive, metadata['bundle_sha256'], study=n)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/autonomous/verify.py", line 88, in verify_zip
+    raise ValueError(f'Scientific seal mismatch: {target}')
+ValueError: Scientific seal mismatch: hexcore-native-boxoban-priced-two-pull-v1/run.py

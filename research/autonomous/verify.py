@@ -70,6 +70,11 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
                 if (study == 1539 and m == 'hexcore-native-signed-face-late-scope-v1/FREEZE.sha256'
                     and mt.group(2).strip() == 'run.py'):
                     target = target.with_name('run-initial.py')
+                # Study 1638 kept the parser from the failed first startup in
+                # a separate file. Its historical seal is checked, not waived.
+                if (study == 1638 and m == 'hexcore-native-boxoban-priced-two-pull-v1/FIRST-ATTEMPT-FREEZE.sha256'
+                    and mt.group(2).strip() == 'run.py'):
+                    target = target.with_name('first-attempt-run.py')
                 if target.is_absolute() or '..' in target.parts:
                     raise ValueError(f'Unsafe sealed target: {target}')
                 if target.as_posix() not in names:
