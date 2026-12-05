@@ -1,0 +1,11 @@
+{
+  "ident": 1857,
+  "slug": "native-independent-guard-overlap",
+  "verdict": "Independent live patch duties require simultaneous guard stock unless actual compatible shared shape or retirement removes the overlap.",
+  "bundle_sha256": "f4bd987f50a753f1cd26f6d8f3cd406a2549df096bda891434ab44da21b5267d",
+  "bytes": 17295,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
