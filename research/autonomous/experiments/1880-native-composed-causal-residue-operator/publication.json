@@ -1,0 +1,11 @@
+{
+  "ident": 1880,
+  "slug": "native-composed-causal-residue-operator",
+  "verdict": "Composed physical retention and current safe action sometimes work; independently priced closure and record dominate the matched cumulative scope.",
+  "bundle_sha256": "6ab5ab6c8df7c93e78a3606c51cf766baf524eff8cdabafa70d3ec64609f0e6d",
+  "bytes": 17644,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
