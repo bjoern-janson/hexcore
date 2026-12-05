@@ -1,0 +1,11 @@
+{
+  "ident": 1976,
+  "slug": "native-geared-relative-invariant",
+  "verdict": "bounded standard modular invariant; physical service and accepted horizon matter",
+  "bundle_sha256": "34c272a338e413522255b940d7a823196a740ee3e6c5e5320aaeb41a14d88d9a",
+  "bytes": 48720,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
