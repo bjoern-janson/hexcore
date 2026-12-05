@@ -1,0 +1,11 @@
+{
+  "ident": 1646,
+  "slug": "native-unordered-contact-alias",
+  "verdict": "Whole-stream unordered counts survive exact 22-action and 10-push foil search; not a universal bound.",
+  "bundle_sha256": "a2b5bb45be575c27c80f9360725f6c03b2cebbf94d1bcb1697ec90d8c77edf9a",
+  "bytes": 7075,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

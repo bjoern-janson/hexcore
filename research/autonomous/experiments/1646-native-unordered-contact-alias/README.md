@@ -1,0 +1,5 @@
+# The full unordered contact multiset survives this bounded alias test
+
+None of the four sealed opposite-capacity closure pairs admits physically matched traces with identical full unordered contact multisets up to 22 old primitives and ten genuine pushes. Both reverse summaries exhaust the declared horizon without hitting the insertion cap. The exact labeled starting state, elapsed work and push count are matched, and already-solved starts are excluded. This does **not** show that arbitrary ordering can be discarded. It establishes a boundary for this attack; the prior first-and-last window defeat does not imply a defeat for whole-stream aggregation.
+
+The independent checker reconstructs all legal primitive edges by forward stepping over the complete finite physical state space and checks exact agreement with the reverse enumerator. The scientific run retains sorted multiplicities, not a set of unique sites. Treat full unbounded counts as a costly baseline, not a minimal memory mechanism. Run `bash replay.sh` to reproduce.
