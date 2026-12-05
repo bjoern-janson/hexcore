@@ -1,0 +1,11 @@
+{
+  "ident": 1634,
+  "slug": "native-boxoban-projected-interaction-proof",
+  "verdict": "Physical pair reach adds some real deadlock certificates but cannot explain two genuine whole-board failures with all pairs feasible.",
+  "bundle_sha256": "6622f1fc7b3aca8fc6f9cbee02292907b7faf02c52436f12a4c958973358d2e0",
+  "bytes": 18055,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
