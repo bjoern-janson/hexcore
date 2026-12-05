@@ -1,0 +1,11 @@
+{
+  "ident": 1784,
+  "slug": "native-distributed-aperture",
+  "verdict": "Local withdrawal finds the largest legal joint stroke once actual contacts settle; limited propagation, missing contact and atomic release are not eliminated.",
+  "bundle_sha256": "37e19d4908ee5aaaaa7a7389201b576653ca3b6663eebe3d3e9650d5b533adf1",
+  "bytes": 11985,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
