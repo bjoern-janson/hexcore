@@ -1,0 +1,11 @@
+{
+  "ident": 1654,
+  "slug": "native-double-wall-certificate-transfer",
+  "verdict": "The combined cut detects all dead menus but misses 30 individual dead roles on the genuinely held-out two-wall family.",
+  "bundle_sha256": "9d28fadeffe246e7c7faf5c8fbcac703cebcc7d78cf96e71e48031635f0d8e63",
+  "bytes": 15077,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
