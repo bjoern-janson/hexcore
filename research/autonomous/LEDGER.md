@@ -2125,3 +2125,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1838 · A true common return replaces the mesh, not its physical strokes | [Frozen assay and full archive](experiments/1838-native-return-hub-capacity/) | Full hub matches complete access in all 888 pairs; two-stroke shared conduit fails 122 two-task pairs. | 1838 |
 | 1839 · A real exit stroke can carry retool work, not erase it | [Frozen assay and full archive](experiments/1839-native-receipt-keyed-retool/) | 923 matched wins over serial setting, zero wins over independently priced setting. | 1839 |
 | 1840 · Optional local capture removes hub strokes, but forced capture can fail | [Frozen assay and full archive](experiments/1840-native-local-bypass-keyed-integration/) | 75,813 paired exact gains and 22,410 lowered crossing costs; fixed keyed local rules lose. | 1840 |
+
+[Consolidation 184](consolidations/184.md) covers 1831–1840. The [matched latent/forward pair](calibration/paired-184/RESULT.md) checks joint capacity and post-commitment cue scope. Resume at the [frozen 1841 protocol](frontier/1841-protocol.md).

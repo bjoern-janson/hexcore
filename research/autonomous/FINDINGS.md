@@ -454,3 +454,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 183 · A reusable operating region is not a recovery path
 
 [Consolidation 183](consolidations/183.md) and [paired replay](calibration/paired-183/RESULT.md). Under actual bounded physical updates, enough information to perform today's legal correction need not yield closed recurrent reach. A physically possible stable region may lie outside the affordable safe recovery set from real disturbed counts, even with exact initial knowledge. Genuine return or productive contact can open that set in scoped cases, but pending transit stock and past body identity do not become presently usable without actual access and payment.
+
+## 184 · A physical resource reduction must survive actual joint demand
+
+[Consolidation 184](consolidations/184.md) and [paired replay](calibration/paired-184/RESULT.md). True arrival timing can replace active spare stock; a paid hub can replace a dense intersite mesh; an optional real local branch can genuinely remove two crossings. These statements require different resource and timing contracts. Serial retool work moves into a shaped exit interaction rather than disappearing, and an independent ordinary setter matches that integration. Current readiness, each independent resource budget, and each separately feasible future role are all weaker than one physically affordable contingent policy.

@@ -1,0 +1,103 @@
+Authenticated research commit: 2d090c403859b62797d7dd08167d0715a502d8a8
+Verified 41 canonical blobs against the isolated replay tree (pins companion).
+PROTOCOL.md: OK
+REGENERATION-DESIGN.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+REGENERATION-DESIGN.md: OK
+REGENERATION-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+diagnostic-maximal-basin.py: OK
+diagnostic-maximal-basin.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1831-native-service-formed-recovery-basin: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1832-native-late-bound-return-basin: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1833-native-contact-earned-return-shortcut: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1834-native-overflow-formed-service-link: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1835-native-stock-latency-readiness-frontier: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1836-native-sparse-transfer-standby: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1837-native-receipt-coupled-standby-loan: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1838-native-return-hub-capacity: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1839-native-receipt-keyed-retool: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1840-native-local-bypass-keyed-integration: archive + 2 internal seals and replay passed
+10 verified studies
+Separately verified unchanged main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7

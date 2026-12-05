@@ -559,3 +559,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1831, can genuine ordinary service locally regenerate a reusable region?
 
 [Consolidation 183](consolidations/183.md) verified the distinction between physically residing in a valid recurring regime and being able to reach it under live demand. The [frozen next experiment](frontier/1831-protocol.md) tests outcome-coupled material return versus ordinary passive balancing and a checked exact reference.
+
+## Current: 1841, can the first actual mouth recognize safe direct commitment?
+
+[Consolidation 184](consolidations/184.md) establishes genuine lower-cost bypasses when a late physical branch remains optional, not under unconditional capture. The [frozen next experiment](frontier/1841-protocol.md) prices observation of actual local slack and compatibility against exact contingent choices, known-later-role reference and ordinary buffering. Next consolidation at 1850. No synthesis without conserving material and retaining old service.
