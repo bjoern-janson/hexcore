@@ -1,0 +1,11 @@
+{
+  "ident": 2059,
+  "slug": "native-signed-wave-after-service-reserve",
+  "verdict": "Exact old energy plus dark remainder may preserve order but fail pair reconstruction or real actuation. An actual spent bright output cannot be used even by an omniscient policy.",
+  "bundle_sha256": "0ee01ee92558ca488969b4a6a788b5c25cddf8280a276aa0504b4e94aa6324cc",
+  "bytes": 12707,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
