@@ -6,6 +6,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current limits on productive evidence and random access](consolidations/162.md). No amount of complete old success identifies a genuinely unused backup in the declared interface. Hidden random draws may lower expected work, not a hard deadline.
 
+[Externally fixed same-present finding](consolidations/163.md). Identically solved, equal-cost visible Boxoban histories can differ in whether a known later assignment is physically repairable. Some closures erase options even if all old goals can later be reopened.
+
 ## Evidence standard
 
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.

@@ -368,3 +368,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1601–1610 · A useful old bit does not provide free future observation, delivery authority, or motion.** Ordinary ticket custody and hardware combining match physical mechanisms; a third possible name defeats one-bit optimization in the full placement family. Phase loss, true cut, vacancy-only reach, and disjoint hotspots defeat different parts of the composed policy. [Defeats and costs](consolidations/161.md).
 
 - **1611–1620 · Productive success, charge and motion are not generally sufficient statistics.** Exact old paths can alias hidden backups; equal net return/time can hide gross effort; cheap veto complements need real scope; expected random work does not substitute for a hard cap. [Defeats and costs](consolidations/162.md).
+
+- **1621–1630 · Correct diagnosis, visible completion and spare count are not enough.** Identical solved geometry can close distinct pathways; clustered slack cannot substitute for distributed vacancy; constituent acts consume peak capability and first informative actions can destroy continuations. [Defeats and costs](consolidations/163.md).

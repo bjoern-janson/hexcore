@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 162, studies 001–1620 are published. Resume from the [1621 productive transverse-flow preflight](frontier/1621-protocol.md).
-2. The first 1620 studies are consolidated. Consolidate at 1630 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 163, studies 001–1630 are published. Resume from the [1631 local undo-guard preflight](frontier/1631-protocol.md).
+2. The first 1630 studies are consolidated. Consolidate at 1640 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline

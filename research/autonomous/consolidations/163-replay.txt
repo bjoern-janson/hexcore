@@ -1,0 +1,249 @@
+Exact independent replay of canonically pinned studies 1621–1630.
+Pinned historical branch commit: 6ce4799e38b05de5706b4f9f7599dab938290604
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+The authenticated GitHub connector read the exact commit-specific file object IDs. This clean reconstructed tree contains local files with the same Git blob IDs; it is not a network git clone. Before extraction, exact archive checks are validated again from publication metadata.
+Verified blob pins:
+01ffecad40b3e8570d5c9825a6a6c45d188b3e86 research/autonomous/experiments/1627-native-boxoban-constitutive-read/publication.json
+08cdd1369e05a0c9ca56ee2a4e97a63ac65dd683 research/autonomous/experiments/1629-native-boxoban-independent-closure-holdout/evidence.zip
+209da6a6339000a7a4d18c8711f07f3a65d99425 research/autonomous/experiments/1625-native-boxoban-same-present/publication.json
+2ca6508523e2155023e238ad0487f6f5a7698da3 research/autonomous/experiments/1626-native-boxoban-before-commitment/publication.json
+30bb4418382669efb2ccd3059506fce6a4c69bde research/autonomous/experiments/1629-native-boxoban-independent-closure-holdout/publication.json
+4577acb92d8bf72898e8b833e0d3d7cad4845ed6 research/autonomous/experiments/1621-native-incumbent-flow-built-exchange/publication.json
+4aae88cfb6cb416c9e6bf54a57da2363752b0a6f research/autonomous/experiments/1621-native-incumbent-flow-built-exchange/evidence.zip
+599775af3f9230cffcc55b2d7cba58488291b4cc research/autonomous/experiments/1630-native-boxoban-physical-deferred-correction-integration/publication.json
+5b09e5b45df5a71fae60e2b7976d9c37192a1fa2 research/autonomous/experiments/1630-native-boxoban-physical-deferred-correction-integration/evidence.zip
+6d4b8b4f9b235b8eb75c19ed9c0af46858e750a9 research/autonomous/experiments/1628-native-boxoban-common-safety-prework/publication.json
+72487f037a5e8ca4974692793e30d15e5e20a11f research/autonomous/experiments/1627-native-boxoban-constitutive-read/evidence.zip
+7f50818c1e72a8a36d6e4c51ad0ff680c3d0ddea research/autonomous/experiments/1625-native-boxoban-same-present/evidence.zip
+8005034c348ecc2739bb50fbe7fd366ce545ead3 research/autonomous/experiments/1626-native-boxoban-before-commitment/evidence.zip
+839e54da5013ad07bf9c473c34ce71636f714830 research/autonomous/experiments/1623-native-boxoban-assignment-reach/publication.json
+8b5ce2964c986a069448d85546b757ce293063db research/autonomous/verify.py
+90b9c1f7b83cb28fd13f21fc9d2f40dcaa1ea1a0 research/autonomous/experiments/1622-native-coupled-incumbent-stroke/evidence.zip
+93bf884662fe4eabc6854283df25c6af782adf2b research/autonomous/experiments/1624-native-boxoban-incumbent-vacancy/publication.json
+a3eea5aeca32e980bd4a42f94ba4a2915a7ad70a research/autonomous/experiments/1622-native-coupled-incumbent-stroke/publication.json
+d7dc06c2e3af92afa619eed25d14988a83e9487f research/autonomous/experiments/1628-native-boxoban-common-safety-prework/evidence.zip
+d87a139c8acc23871c8fbf30f8ef7f34decc8caa research/autonomous/experiments/1624-native-boxoban-incumbent-vacancy/evidence.zip
+f5686ddc7878eedc89fad0da0aa089ec95e4979b research/autonomous/experiments/1623-native-boxoban-assignment-reach/evidence.zip
+Replay command: python3 verify.py --replay 1621 1622 1623 1624 1625 1626 1627 1628 1629 1630
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+1080 distinct input envelopes vetted, 448 independent physical two-duty policies checked
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+11664 force/capacity cases audited and 408 independent typed-state policy solves agreed
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+boards.txt: OK
+UPSTREAM-LICENSE: OK
+check.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+CHECKER.sha256: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+UPSTREAM-LICENSE: OK
+64 literal movement witnesses, 8 independent physical deadlock certificates, 8 noncertified budget endpoints
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+CODE-PREFLIGHT.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+104 literal recovery witnesses and 89 overapproximate physical vacancy patterns checked; 8 certified cross-component outcomes use distributed slack
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+check-initial.py: OK
+check-partial-rename.py: OK
+vacancy1624.py: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+SOURCE-FIRST.sha256: OK
+CHECKER-ERRATUM.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+SOURCE-FIRST.sha256: OK
+CHECKER-ERRATUM.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+check-initial.py: OK
+check-partial-rename.py: OK
+spotlight-check.py: OK
+replay.sh: OK
+README.md: OK
+vacancy1624.py: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+vacancy1624.py: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+99 matched visible board and elapsed-step history pairs; 1124 downstream actual correction paths independently replayed
+Level 36: independent unlimited physical search exhausts 210 reachable labeled push states without the required assignment
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+check.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+CHECKER.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+source-1623.json: OK
+UPSTREAM-LICENSE: OK
+45 genuine waiting states and 150 literal late correction paths verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+boards.txt: OK
+source-1626.json: OK
+UPSTREAM-LICENSE: OK
+check.py: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+source-1626.json: OK
+UPSTREAM-LICENSE: OK
+242 literal response branches and 46 real informative probe paths independently verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards.txt: OK
+source-1626.json: OK
+source-1627.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+source-1626.json: OK
+source-1627.json: OK
+UPSTREAM-LICENSE: OK
+252 literal response branches, 126 real prep/probe traces and every prior no-prep result independently verified
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+boards.txt: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+UPSTREAM-LICENSE: OK
+52 literal held-out paths independently verified; unrestricted physical dead-state spotlights: [(64, 1, 5955), (64, 2, 5725)]
+PROTOCOL.md: OK
+SCORING.md: OK
+run.py: OK
+check.py: OK
+summarize.py: OK
+boards.txt: OK
+source-1629.json: OK
+UPSTREAM-LICENSE: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+SCORING.md: OK
+CODE-PREFLIGHT.sha256: OK
+FREEZE.sha256: OK
+run.py: OK
+raw.json.xz: OK
+check.py: OK
+summarize.py: OK
+summary.json: OK
+replay.sh: OK
+README.md: OK
+boards.txt: OK
+source-1629.json: OK
+UPSTREAM-LICENSE: OK
+814 literal response branches and 152 real probe paths verified; every genuine waiting-state deficit checked
+1621-native-incumbent-flow-built-exchange: archive + 3 internal seals and replay passed
+1622-native-coupled-incumbent-stroke: archive + 3 internal seals and replay passed
+1623-native-boxoban-assignment-reach: archive + 4 internal seals and replay passed
+1624-native-boxoban-incumbent-vacancy: archive + 4 internal seals and replay passed
+1625-native-boxoban-same-present: archive + 3 internal seals and replay passed
+1626-native-boxoban-before-commitment: archive + 4 internal seals and replay passed
+1627-native-boxoban-constitutive-read: archive + 3 internal seals and replay passed
+1628-native-boxoban-common-safety-prework: archive + 3 internal seals and replay passed
+1629-native-boxoban-independent-closure-holdout: archive + 3 internal seals and replay passed
+1630-native-boxoban-physical-deferred-correction-integration: archive + 4 internal seals and replay passed
+10 verified studies

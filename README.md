@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Identical visible completion can leave different physical correction reach](research/autonomous/consolidations/163.md). External Boxoban boards, controlled prior work and genuine later actions distinguish lost identity from irreparable closure.
+
 - [Complete old success can still leave future backups unknowable](research/autonomous/consolidations/162.md). Genuine evidence, priced reach and hard deadlines remain distinct from random expected work.
 
 - [A future correction can have exact predictable work without predicting its target](research/autonomous/consolidations/161.md). Tested two-role retention composes only when true motion, authentic phase and a shared useful topology are present.
