@@ -1,0 +1,11 @@
+{
+  "ident": 1891,
+  "slug": "native-relational-return-race",
+  "verdict": "A physical relative receipt buys real options in some timing scopes; paid ordinary matched control ties and contact-only action loses most guarantees.",
+  "bundle_sha256": "15921a3036fcff35d84ac81e7a03e5c0b8e28a117223eff20879fd4232733315",
+  "bytes": 228390,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

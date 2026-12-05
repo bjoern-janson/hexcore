@@ -2187,3 +2187,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1890 · Same-stroke residual repair | [Frozen assay and full archive](experiments/1890-native-same-stroke-residual-repair/) | One genuine coupling restores 500 extra contracts without a spare slot; simpler ordinary matched timing covers every success and more. | 1890 |
 
 Consolidation 189 validated studies 1881–1890 from authenticated archive identities, and paired archival rediscovery with independent prospective work. See [consolidation](consolidations/189.md) and [evidence](calibration/paired-189/RESULT.md).
+| 1891 · Physical return race | [Frozen assay and full archive](experiments/1891-native-relational-return-race/) | A genuine relative arrival can replace timestamp access in selected scopes; matched ordinary control ties and the one-contact actuator loses most guarantees. | 1891 |
