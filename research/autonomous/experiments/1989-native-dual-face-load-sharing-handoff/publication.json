@@ -1,0 +1,11 @@
+{
+  "ident": 1989,
+  "slug": "native-dual-face-load-sharing-handoff",
+  "verdict": "bounded rated real concurrent load sharing",
+  "bundle_sha256": "165dbf313e42457fe68ac65694068b9732f0ef4a3d1623c2d19e4268e8b188cf",
+  "bytes": 17720,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
