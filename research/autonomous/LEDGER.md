@@ -1979,3 +1979,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1718 · Balanced observed-field energy lower bound | [Frozen assay and full archive](experiments/1718-native-balanced-step-energy/) | Crediting actual new conductance yields 22 complete certified routes without a destructive test; the exact scope still offers many more. | 1718 |
 | 1719 · Local exploration under safe true contact | [Frozen assay and full archive](experiments/1719-native-local-safe-detour-exploration/) | Certified trials remain safe, but ordinary direct contact outperforms most local search; skipping immediate reverse helps without ensuring arrival. | 1719 |
 | 1720 · Genuine neutral occupancy and simple safe choice | [Frozen assay and full archive](experiments/1720-native-single-grain-detour/) | One buffer grain adds no route; two real positions improve exact reach and unrestricted local occupancy gains four actual completions. | 1720 |
+
+[Consolidation 172](consolidations/172.md) covers studies 1711–1720 and the [paired capacity-placement comparison](calibration/paired-172/RESULT.md). Resume from [1721](frontier/1721-protocol.md).

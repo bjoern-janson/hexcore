@@ -37,3 +37,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 170 paired comparison](calibration/paired-170/RESULT.md): retrospective static calibration is exact on independent true feeds; a crossed physical holdout falsifies exactness but exposes a conservative surrogate, with a retained post-comparison matrix-order proof and independent current replay. No permanent allocation adjustment.
 
 [Consolidation 171 paired comparison](calibration/paired-171/RESULT.md): reuse actual deposited-body evidence under one known reseat and test genuinely distinct load conditions under one and two. Independent path checks show a conservative one-coordinate saving in some contexts, with joint failures when exposed scopes cannot be combined. No permanent allocation change.
+
+[Consolidation 172 paired comparison](calibration/paired-172/RESULT.md): a limited live bound leaves matched placement choices tied, while exact retrospective checks identify cases that need separate holding contacts; a real five-node holdout has no corresponding advantage. No permanent allocation change.

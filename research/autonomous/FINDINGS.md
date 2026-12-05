@@ -397,3 +397,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **Enough to act can be weaker than exact identification.** Existing live boundary flow can certify a residual service floor without probing; even an inexact independent-feed model can yield a tight safe lower bound after physical live calibration while bridge topology remains unknown. [Consolidation 170](consolidations/170.md).
 
 - **An actual productive body can act as its own completed receipt.** The same true deposit can maintain conduction and encode a bounded result without a separate write or marker. Scope is paid in real sockets and their custody; exact current service does not tell which stored distinctions were moved. [Consolidation 171](consolidations/171.md).
+
+- **Real temporary holding may be a spatial, not scalar, constraint.** Continuous compatible physical handoff can save a duplicate marker, but the live named receipt and old service are distinct constraints. Two actual spaces can support different routes depending on which contacts house them. [Consolidation 172](consolidations/172.md).

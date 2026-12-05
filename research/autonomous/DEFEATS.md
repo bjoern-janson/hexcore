@@ -386,3 +386,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **1691–1700 · More current, more probes and more calibration do not automatically preserve standby.** Assuming one mode can understate actual response order; finite-precision safe probes cannot replace an absent physical margin. Local throughput, separately safe release and cross-feed pair normalization are each defeated at their claimed scope. [Details](consolidations/170.md).
 
 - **1701–1710 · Measuring perfect current state or retaining scalar old success is not enough to recover every named option.** Aggregate aliases can forbid a common affordable path; excessive true arrivals or hidden body reseating invalidate otherwise useful compact memory. Individually adequate scope pins can fail jointly. [Details](consolidations/171.md).
+
+- **1711–1720 · Preserved terminal service does not preserve a named receipt or afford a locally discoverable route.** Actual gap/overlap, signed hidden reversals, a removal-only lower bound and a one-grain buffer each defeat a cheaper broad claim. [Details](consolidations/172.md).

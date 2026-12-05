@@ -511,3 +511,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1711, can genuine seat handoffs preserve an embodied receipt?
 
 [Consolidation 171](consolidations/171.md) joins physical service and evidence at real contact, but restricting the holder can spend useful rearrangement. The [frozen follow-on](frontier/1711-protocol.md) tests actual substitute occupancy, physical standbys and future observation during the swap.
+
+## Current: 1721, does temporary capacity placement matter in discrete token transport?
+
+[Consolidation 172](consolidations/172.md) finds equal capacity can differ by contact in one exact physical circuit family. The [frozen follow-on](frontier/1721-protocol.md) independently tests clustered versus spread pockets with literal mobile tokens and an actual ongoing receipt.
