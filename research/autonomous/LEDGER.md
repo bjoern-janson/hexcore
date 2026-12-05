@@ -2020,3 +2020,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 175](consolidations/175.md) covers 1741–1750 and [paired continuous choice preservation](calibration/paired-175/RESULT.md). Resume from [1751](frontier/1751-protocol.md).
 | 1751 · Oblique physical support is not necessarily reached | [Frozen assay and full archive](experiments/1751-native-oblique-constructive-probe/) | Same-work two-coordinate motion improves 492 cases; exact continuum, lattice reach, and local discovery are separate. | 1751 |
+| 1752 · Genuine corrective motion can first reduce margin | [Frozen assay and full archive](experiments/1752-native-monotone-physical-route-holdout/) | 93 real convex held-out routes require a decrement under existing actions even with unpriced monotic time; a new paid direction can restore. | 1752 |

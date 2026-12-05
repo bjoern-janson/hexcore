@@ -1,0 +1,11 @@
+{
+  "ident": 1752,
+  "slug": "native-monotone-physical-route-holdout",
+  "verdict": "Actual convex service geometry can require a locally decreasing correction step; genuine extra motion, not time alone, can remove it.",
+  "bundle_sha256": "db267278cb67347c3249dd8df74d42b693ce9e377fb68f96614afef70a346afa",
+  "bytes": 11670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
