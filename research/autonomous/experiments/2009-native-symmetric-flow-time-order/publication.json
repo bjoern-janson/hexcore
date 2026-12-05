@@ -1,0 +1,11 @@
+{
+  "ident": 2009,
+  "slug": "native-symmetric-flow-time-order",
+  "verdict": "exact symmetry-backed relative order; real finite offsets defeat",
+  "bundle_sha256": "a0dc3d2e67b62c3e8fe9555f2e6129342efdb85292186ed5497a7dc205522d3c",
+  "bytes": 68922,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
