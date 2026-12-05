@@ -1,0 +1,11 @@
+{
+  "ident": 1817,
+  "slug": "native-routing-borrowed-auxiliary",
+  "verdict": "Ordinary source flow can be a reused physically relevant bypass without dedicated setup, yet independently occupied paths and finite continuation defeat snapshots.",
+  "bundle_sha256": "bdc09d9e34fb8fda30926f4eb787235733516cc02fdb3d1f8abbc721ac6f6c12",
+  "bytes": 9265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
