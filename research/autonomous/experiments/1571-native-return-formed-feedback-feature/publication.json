@@ -1,0 +1,11 @@
+{
+  "ident": 1571,
+  "slug": "native-return-formed-feedback-feature",
+  "verdict": "Accepted true coincidence does not form a stronger withheld nonlinear learner; ordinary positive memo wins.",
+  "bundle_sha256": "50f6d8b13373823edb9573fdde8b03ae08b9b914cf7dcd4252d223e3007cd06b",
+  "bytes": 391782,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
