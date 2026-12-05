@@ -1,0 +1,11 @@
+{
+  "ident": 1778,
+  "slug": "native-scrap-funded-real-underfill",
+  "verdict": "A real missing support can reclaim real worn material without plan storage, but range, timing and incompatible live roles still matter.",
+  "bundle_sha256": "3d177546d265ea134c139bf66ccc4249be686d0a326dd0bccef7d76f796c79ec",
+  "bytes": 14970,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
