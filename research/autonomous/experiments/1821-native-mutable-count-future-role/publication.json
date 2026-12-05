@@ -1,0 +1,11 @@
+{
+  "ident": 1821,
+  "slug": "native-mutable-count-future-role",
+  "verdict": "Exact future-context classes show where physical update topology permits forgetting real multiplicity, and dated genuine observation can trade for its retention.",
+  "bundle_sha256": "0ec9523a483054503c2008200f4fac02c9e2c63303de466b9f9f3ee9c79e4dcf",
+  "bytes": 22030,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
