@@ -1,0 +1,11 @@
+{
+  "ident": 1858,
+  "slug": "native-completion-constituted-guard-release",
+  "verdict": "Authentic common custody can retire a guard without ACKs but cannot beat a valid worst-case bound for a branch-invariant deadline.",
+  "bundle_sha256": "98428fe8c330897ac2cd10de9c1197fbfc563faee4d055a9d3c6b37a4cdf31de",
+  "bytes": 16111,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
