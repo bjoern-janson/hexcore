@@ -1,0 +1,11 @@
+{
+  "ident": 1954,
+  "slug": "native-shear-formed-boundary",
+  "verdict": "Exact dynamic boundary defeat: true early shear can cancel; held certainty trades maintenance against later affordable read.",
+  "bundle_sha256": "7e2faa4dda43e752bddceb780805401d53ad7e6038002a86326c0ea9a4093782",
+  "bytes": 193029,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
