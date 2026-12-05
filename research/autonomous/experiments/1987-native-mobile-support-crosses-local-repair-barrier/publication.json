@@ -1,0 +1,11 @@
+{
+  "ident": 1987,
+  "slug": "native-mobile-support-crosses-local-repair-barrier",
+  "verdict": "bounded in-stroke capacity requirement; physical staging and recovery",
+  "bundle_sha256": "7f3743c90fd4b56d3e01f0ec6fd62c370f2e057dbf003567d65263dc57676da9",
+  "bytes": 13793,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
