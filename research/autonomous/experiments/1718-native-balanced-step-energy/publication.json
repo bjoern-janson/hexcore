@@ -1,0 +1,11 @@
+{
+  "ident": 1718,
+  "slug": "native-balanced-step-energy",
+  "verdict": "Credit genuine conserved installation using present observed energy; this yields 22 complete certified paths while the removal-only gate yields zero.",
+  "bundle_sha256": "33643e519cc02e994d999188f59000ffd460aba08065b55c96d0ff07702f47d8",
+  "bytes": 17027,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
