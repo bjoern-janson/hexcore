@@ -1,0 +1,11 @@
+{
+  "ident": 1639,
+  "slug": "native-boxoban-common-prefix-work",
+  "verdict": "One pre-cue push preserves both exact branch optima, but geometry forced the only available move.",
+  "bundle_sha256": "2a89ff6bc4952938f4630e368ba65cc819ec543545b867a7c4889708a218df51",
+  "bytes": 14174,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

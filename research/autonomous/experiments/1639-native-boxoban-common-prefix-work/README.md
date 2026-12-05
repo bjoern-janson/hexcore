@@ -1,0 +1,3 @@
+# A forced corridor push absorbs one tick of cue delay
+
+The initial avatar has exactly one genuine first move, a push right. That move belongs to an optimal repair for either future tagged request and yields total completion times 55 and 51, exactly the foreknowledge baselines; waiting yields 56 and 52. This is a real causal benefit of work before the cue, but it does not demonstrate emergent preparation or choosing among meaningful alternatives: the unchanged corridor had already selected the move. No old-duty concurrency was required. The recorded branch histories replay literally, preserve all four crates, use two pulls and satisfy their respective tag requests.
