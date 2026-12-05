@@ -1,0 +1,11 @@
+{
+  "ident": 1663,
+  "slug": "native-open-passage-foreknowledge",
+  "verdict": "Foreknowledge lowers the first affordable all-role threshold on 30 states, 1\u20134 physical steps, only deadlines 20\u201328.",
+  "bundle_sha256": "4df878a59d222de09f3f5e08ee2080fb8aca8b1833de27e6f020dcec8e033b35",
+  "bytes": 19274,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

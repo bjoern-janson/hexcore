@@ -1,0 +1,5 @@
+# Foreknowledge is useful at a narrow physical deadline, not at every price
+
+At 50 work there was no advantage to learning the role before choosing an opening. Across all integral work thresholds, **30** of the 4,294 physically all-role-viable states contradict a broader claim. Choosing the walking-only opening after the actual role cue lowers the earliest full-role deadline by **1–4 paid steps**. Such states occur only at deadlines 20 through 28; the maximum number at one deadline is 16 (at work 24). The other 4,264 all-role-viable states have no earliest-deadline difference. The 7,106 states that physically cannot preserve an all-role menu remain separate.
+
+In every strict example, genuine individually affordable routes exist, but no single fixed opening meets that tighter deadline for every role. Exact independent forward routes verify the four observed gap sizes. This is the **value of seeing the cue** under the specified free-installation-position comparison, not a way to predict an unknown future or a demonstration that physical actuation itself is cheap. Both-open is a different physical resource. `bash replay.sh` preserves finite tables and routes.
