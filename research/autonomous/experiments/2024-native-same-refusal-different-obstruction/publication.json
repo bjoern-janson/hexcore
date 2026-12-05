@@ -1,0 +1,11 @@
+{
+  "ident": 2024,
+  "slug": "native-same-refusal-different-obstruction",
+  "verdict": "Equal truthful refusal can hide wrong fit or occupied fitting dock. Genuine backup and concurrent drive can integrate actual transfer with delivery; ordinary same-authority control ties and repairs need not report the cause.",
+  "bundle_sha256": "e7f18a7566849627619dfafc549cc44b534fb30f179994fdfcd2475561b36d7c",
+  "bytes": 14855,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
