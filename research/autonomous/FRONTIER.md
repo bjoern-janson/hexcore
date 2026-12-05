@@ -499,3 +499,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1681, can the exact physical policy still fit separate first-phase reserves?
 
 [Consolidation 168](consolidations/168.md) found unchanged total work can arrive earlier. The [frozen follow-on](frontier/1681-protocol.md) tests exact typed policies against deterministic guarded finishes and separates impossible budgets from poor witnesses.
+
+## Current: 1691, which site releases reduce to a single adjustable edge?
+
+[Consolidation 169](consolidations/169.md) finds a whole-site connectivity readout but only a single-edge quantitative model. The [frozen follow-on](frontier/1691-protocol.md) tests literal degree, rank and real nonweakening probe budgets.

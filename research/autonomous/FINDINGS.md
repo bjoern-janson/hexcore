@@ -391,3 +391,5 @@ A genuine monotone least state can preserve a union of options without predictin
 - **The value of a cue belongs to the physical continuation problem, not to the evidence alone.** Action price changes which starts benefit from the same truthful cue. A source schedule based on the same row bit can replace waiting state in many cases, but loses to actual retention in held-out timing cases. [Consolidation 167](consolidations/167.md).
 
 - **A prepared option can be paid physical placement rather than a forecast.** A marked alternate interlock and real closed walking compose without a new push, but do not save total work; they move it into the earlier time and walking reserves. Permanent-body identity can be discarded only when its occupied footprint is kept. [Consolidation 168](consolidations/168.md).
+
+- **Current service can furnish its own evidence under a physical model.** Retaining a real connection, rather than its first path, can preserve more contingent options. Exact positive inflow can certify old reach without a path record, while useful remaining conductance and instrument resolution remain separate. [Consolidation 169](consolidations/169.md).

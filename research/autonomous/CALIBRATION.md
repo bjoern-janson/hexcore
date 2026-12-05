@@ -31,3 +31,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Separate physical reserves control](calibration/2026-12-05/separate-reserves/README.md): a literal tagged-room witness defeats every linear scalar conversion of two independent work caps, even with exact search and true identities. This does not revise the prior total-work conclusions.
 
 [Consolidation 168 paired comparison](calibration/paired-168/RESULT.md): reconstruct a separate walking reserve from existing witnesses, then test the fixed account on distinct role placements without refitting. Exact typed-policy impossibility remains separate. No allocation change from this pair.
+
+[Consolidation 169 paired comparison](calibration/paired-169/RESULT.md): reuse the exact binary layouts as analog conductive geometry, hold out weighted longer networks, and bound when local positive flow plus total old flow certifies a whole-site lift. The matched comparison does not imply a permanent allocation change.
