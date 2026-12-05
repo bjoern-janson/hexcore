@@ -1,0 +1,11 @@
+{
+  "ident": 1760,
+  "slug": "native-double-axial-lease-integration",
+  "verdict": "Two physically pulled stages compose with one lease only if old service genuinely ends; a shared widened object can still require two live contacts.",
+  "bundle_sha256": "de346af9bf07786504ad9b8f4481986c501e38e9187f60709c5140d89a53d042",
+  "bytes": 16533,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
