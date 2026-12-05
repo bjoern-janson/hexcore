@@ -2007,3 +2007,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1740 · Integrated live return and authentic target recharge | [Frozen assay and full archive](experiments/1740-native-return-earned-seam-integrate/) | One-bit real return restores all 128 alternating diagnostics but misses 8 of 70 two-outbound held-open cases; extra tick and stock-only defeat more. | 1740 |
 
 [Consolidation 174](consolidations/174.md) covers 1731–1740, including [paired residual closure evidence](calibration/paired-174/RESULT.md). Resume from [1741](frontier/1741-protocol.md).
+| 1741 · Three-way residual closure obstruction | [Frozen assay and full archive](experiments/1741-native-double-stock-residual-width/) | Every next-request pair can share a first closure, while three have no common stance. One ordinary body suffices. | 1741 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1741,
+  "slug": "native-double-stock-residual-width",
+  "verdict": "A genuine three-way common-closure conflict appears in the conventional one-stock arm, even while every pair can be supported.",
+  "bundle_sha256": "17269aff0f5fdc25ccb428eee2d8a1f4caf2a7961ac8fa43935514035bb2bb3f",
+  "bytes": 15136,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
