@@ -1,0 +1,11 @@
+{
+  "ident": 2001,
+  "slug": "native-reference-retention-with-paid-inspection",
+  "verdict": "bounded exact one-probe partition separation; scope-sensitive compression defeated",
+  "bundle_sha256": "07e692c4f0cfd59320744dc7af5a06289dec11008ff2147b849061d47b6f1db3",
+  "bytes": 28017,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
