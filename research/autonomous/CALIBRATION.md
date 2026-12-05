@@ -19,3 +19,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 ## External evidence
 
 [December 5 audit and replay](calibration/2026-12-05/AUDIT.md). The tensor result and the circuit bridge do not currently constrain Hexcore: a candidate reduction must preserve input/exterior ports, allowed operations, field or bit semantics, actual size overhead, observation access and live duties before importing a cost lower bound. Matching a diagram or sharing a name is not a reduction.
+
+[Size-32 external follow-up](calibration/2026-12-05/SUN32.md): exact local checks identify a smaller unresolved border-rank conflict, not a resolution. The [first paired comparison](calibration/paired-164/RESULT.md) is archived with its clock and compute asymmetry; it does not justify a standing budget split.

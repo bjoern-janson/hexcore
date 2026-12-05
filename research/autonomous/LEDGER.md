@@ -1883,3 +1883,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1638 · Boxoban priced two-pull repair | [Frozen assay and full archive](experiments/1638-native-boxoban-priced-two-pull/) | Literal exact minima 55 and 51 show both fixed two-pull repairs fit the old 100-work budget; unpriced paths understated affordability. | 1638 |
 | 1639 · Boxoban common prefix work | [Frozen assay and full archive](experiments/1639-native-boxoban-common-prefix-work/) | Real pre-cue movement preserves both branch optima, but there is only one possible first move: the corridor supplies the choice. | 1639 |
 | 1640 · Boxoban branching preparation | [Frozen assay and full archive](experiments/1640-native-boxoban-branching-preparation/) | Two common preparations tie in minimax at 55 but only one preserves the other branch at its 51-work optimum. | 1640 |
+
+[Consolidation 164](consolidations/164.md) covers studies 1631–1640. It includes the [first matched rediscovery comparison](calibration/paired-164/RESULT.md); no allocation change. Resume from [1641](frontier/1641-protocol.md).

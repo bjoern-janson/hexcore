@@ -475,3 +475,7 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 ## Current: 1531, is the compact change family physically warranted?
 
 [Consolidation 153](consolidations/153.md) identifies bounded physical portability and correction. The [qualification preflight](frontier/1531-protocol.md) removes assumed scope by challenging unobserved late support.
+
+## Current: 1641, does already-paid contact permit a safe choice in a new fixture?
+
+[Consolidation 164](consolidations/164.md) separated the time at which traces become distinguishable from the time at which the physical option disappears. [Next frozen question](frontier/1641-protocol.md): can a predeclared contact feature lower paid or unavailable future work outside the pair where it was noticed?
