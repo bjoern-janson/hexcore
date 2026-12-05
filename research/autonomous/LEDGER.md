@@ -2080,3 +2080,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 180](consolidations/180.md) covers 1791–1800. [Latent/forward work pair](calibration/paired-180/RESULT.md) tests worst-time vs actual work and the prefix effect of genuine recovered work. Resume at the [frozen 1801 protocol](frontier/1801-protocol.md).
 | 1801 · Equivalent current circuits can retain different rewrite options | [Frozen assay and full archive](experiments/1801-native-circuit-residual-rewrite/) | 162 equal-cost groups differ in future menus; 2,112 layouts lose some jointly affordable preparations. | 1801 |
+| 1802 · Equal truth-bit storage buys different actual addressing and edits | [Frozen assay and full archive](experiments/1802-native-lut-addressing-residual/) | Direct LUT3 covers eight row edits; all tested cascades trade some for real multi-row edits; fixed selector is not a richer routed action. | 1802 |
