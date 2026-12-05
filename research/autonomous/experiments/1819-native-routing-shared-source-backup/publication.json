@@ -1,0 +1,11 @@
+{
+  "ident": 1819,
+  "slug": "native-routing-shared-source-backup",
+  "verdict": "A true common source can back two actual overlapping rewrites at one inventory, but distinct old sources, real fan-out and cuts defeat the ordinary shared topology.",
+  "bundle_sha256": "2c8d97045c9e491a1a3d6465fae03977a70db2120185bc6c6ba10050c48272db",
+  "bytes": 11736,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
