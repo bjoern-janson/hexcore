@@ -2356,3 +2356,4 @@ Consolidation 203 verified 2021–2030 and separated whole service from retained
 
 Consolidation 204 verified 2031–2040 and separated exact order, real observability, and causal ability to release; see [paired archived and new material replay](calibration/paired-204/RESULT.md). Resume from [2041](frontier/2041-protocol.md).
 | 2041 | [Conserved flow-formed mesh](experiments/2041-native-conserved-mesh-contact/) | Actual flux writes move real stock, but novel task aggregate energy worsens and ordinary exact same authority ties. |
+| 2042 | [True reserve without a shelf](experiments/2042-native-mesh-real-reserve/) | Separate shelf adds hardware but no robust allocation or coverage improvement here. A real paid post-cue move survives. |

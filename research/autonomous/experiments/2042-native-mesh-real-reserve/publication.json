@@ -1,0 +1,11 @@
+{
+  "ident": 2042,
+  "slug": "native-mesh-real-reserve",
+  "verdict": "A parked deposit adds a component but not a better robust setup in three exact fixtures. A genuine late adjacent move helps 21/24 matched cases; monotonicity explains scope.",
+  "bundle_sha256": "e341a6301966c3371b3b0b05df6266272e73c3452b4bc0aa7412cb4252e0af8e",
+  "bytes": 19923,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
