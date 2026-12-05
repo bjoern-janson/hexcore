@@ -1,0 +1,11 @@
+{
+  "ident": 1843,
+  "slug": "native-lived-bridge-handoff",
+  "verdict": "An actual aligned second body renews support in scoped paired cases; the physical overlap and prior approach remain necessary.",
+  "bundle_sha256": "8b04a20f3ed3c7f4d7ebf235095ea02923721b3f713442836c2c3674b7913015",
+  "bytes": 57471,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
