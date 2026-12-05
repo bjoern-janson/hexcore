@@ -1,0 +1,11 @@
+{
+  "ident": 1644,
+  "slug": "native-suffix-eraser",
+  "verdict": "Real returning cycles defeat every fixed recent-contact suffix at growing paid work while repairability still differs.",
+  "bundle_sha256": "312a6810057af690efb5dc7244e328ebbd272c302fe2cf37f50bc4b2bca513ef",
+  "bytes": 6748,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

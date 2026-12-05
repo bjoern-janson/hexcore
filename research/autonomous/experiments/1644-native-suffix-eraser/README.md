@@ -1,0 +1,7 @@
+# A repeatable physical cycle defeats every fixed recent-contact window
+
+Each of the two opposite-outcome closures from 1643 has a genuine reusable cycle. The shortest cycles with two real pushes have work **14** and **10**. Each returns the avatar and each original crate to its exact position, whatever the checked history. A walk-only return cannot create the effect. The shared two-push contact stream is the same in both worlds. In one world the tagged role is still 16 steps away; in the other the tagged crate is corner-trapped, with no ordinary correction at any price.
+
+For any finite window of k recent contacts, append at least ceil(k/2) copies of the same real cycle in both histories. All k retained contacts then lie in the common suffix, the displayed states still agree, and both elapsed work and push counts agree. Future feasibility still differs. The same argument applies to a fixed suffix of ordinary action events. Independent literal replays check up to six copies, and the exact tagged state return proves iteration rather than extrapolating from those six. This eliminates fixed recency as a universal correction certificate **in this physical setting with a repeatable common suffix**, not all finite memory. Synchronization spends real time and motion; a fixed lifetime can block it, a semantic witness or longer earlier record may survive, and no controller is inferred. No change to current geometry, operator set or visibility is assumed.
+
+Run `bash replay.sh` for the shortest-cycle enumeration and independent forward witnesses.
