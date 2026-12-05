@@ -1,0 +1,11 @@
+{
+  "ident": 1785,
+  "slug": "native-contact-induced-flow",
+  "verdict": "Ideal hard stops remove sampled release for monotone true co-movement, while physically compliant or late engagement can break old duty even at identical final endpoints.",
+  "bundle_sha256": "127a52e6266ec9e47a385faaca7bff70e1f2d984ca1e4727f81808db19191959",
+  "bytes": 13511,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
