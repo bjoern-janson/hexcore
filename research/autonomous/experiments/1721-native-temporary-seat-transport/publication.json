@@ -1,0 +1,11 @@
+{
+  "ident": 1721,
+  "slug": "native-temporary-seat-transport",
+  "verdict": "Same spare capacity at separated physical locations preserves new real exchange opportunities in a distinct discrete substrate.",
+  "bundle_sha256": "dbd47460449a9870e2b165a778b107738ddf1364e2e313e16ffe180b58043246",
+  "bytes": 35953,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

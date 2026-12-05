@@ -1981,3 +1981,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1720 · Genuine neutral occupancy and simple safe choice | [Frozen assay and full archive](experiments/1720-native-single-grain-detour/) | One buffer grain adds no route; two real positions improve exact reach and unrestricted local occupancy gains four actual completions. | 1720 |
 
 [Consolidation 172](consolidations/172.md) covers studies 1711–1720 and the [paired capacity-placement comparison](calibration/paired-172/RESULT.md). Resume from [1721](frontier/1721-protocol.md).
+| 1721 · Same seats in a different transport substrate | [Frozen assay and full archive](experiments/1721-native-temporary-seat-transport/) | With equal neutral space and actual old signed service, two spread seats reach 348 strict swaps versus 326 clustered and 272 bare. | 1721 |
