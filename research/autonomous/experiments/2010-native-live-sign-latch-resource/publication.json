@@ -1,0 +1,11 @@
+{
+  "ident": 2010,
+  "slug": "native-live-sign-latch-resource",
+  "verdict": "local latch needs proper authority; actual heat work and wrong-signal contamination defeat",
+  "bundle_sha256": "bb0464d3d62370614defc8236ba1059a78ac1abe58fac6f2fc45cfcc5db97a89",
+  "bytes": 130670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
