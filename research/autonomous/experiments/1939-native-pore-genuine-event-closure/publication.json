@@ -1,0 +1,11 @@
+{
+  "ident": 1939,
+  "slug": "native-pore-genuine-event-closure",
+  "verdict": "Negative schedule ablation: true output priority stops only constant guaranteed maps in the declared pore interface.",
+  "bundle_sha256": "315a2a9f3a1528fc4da420290b90eea9c1c99ea2ee107366a779b941fd1f64dd",
+  "bytes": 29986,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
