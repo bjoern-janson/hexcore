@@ -1,0 +1,11 @@
+{
+  "ident": 1801,
+  "slug": "native-circuit-residual-rewrite",
+  "verdict": "Equal current truth, port usage, LUT storage and depth do not imply equal real local rewrite reach or common prior preparation.",
+  "bundle_sha256": "5e92590c83ee5cecd7c520c71edc284d3411e14beb18cb48fc362f9c8d948e3e",
+  "bytes": 10735,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

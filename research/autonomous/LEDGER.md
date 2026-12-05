@@ -2079,3 +2079,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1800 · Loaded flexural body can probe and repair on the same stroke | [Frozen assay and full archive](experiments/1800-native-cnct-flexure-repair-integration/) | 264 matched integration wins; overall ordinary separate probe wins, real load, released work, and rearm constrain. | 1800 |
 
 [Consolidation 180](consolidations/180.md) covers 1791–1800. [Latent/forward work pair](calibration/paired-180/RESULT.md) tests worst-time vs actual work and the prefix effect of genuine recovered work. Resume at the [frozen 1801 protocol](frontier/1801-protocol.md).
+| 1801 · Equivalent current circuits can retain different rewrite options | [Frozen assay and full archive](experiments/1801-native-circuit-residual-rewrite/) | 162 equal-cost groups differ in future menus; 2,112 layouts lose some jointly affordable preparations. | 1801 |
