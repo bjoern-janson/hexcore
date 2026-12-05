@@ -1,0 +1,11 @@
+{
+  "ident": 1934,
+  "slug": "native-tandem-throat-transfer",
+  "verdict": "Bounded tandem payload transfer reduces strokes only with real simultaneous load capacity.",
+  "bundle_sha256": "944dea4a54e95b9698ec6ad3cb1bfa5f8fa99806b142a80e068c6bc825849dbe",
+  "bytes": 34294,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
