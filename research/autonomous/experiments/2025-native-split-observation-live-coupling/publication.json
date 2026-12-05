@@ -1,0 +1,11 @@
+{
+  "ident": 2025,
+  "slug": "native-split-observation-live-coupling",
+  "verdict": "Established CHSH calibration; independently mandatory cargo eliminates separate transmission only if an actual independent payload degree reaches the movable receiving station.",
+  "bundle_sha256": "de4e30fd85e7f240a2657bbd51988f0f4663b6b03795ac83d911b86de96851c4",
+  "bytes": 10538,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
