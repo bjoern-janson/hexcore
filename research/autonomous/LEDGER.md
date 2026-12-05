@@ -1545,6 +1545,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1539 · Signed face vs authentic later access | [Frozen assay and full archive](experiments/1539-native-signed-face-late-scope/) | Restore exactness without the extra aperture only where real late contact and return are affordable. | 1539 |
 | 1540 · Authentic shared-dock integration | [Frozen assay and full archive](experiments/1540-native-authentic-shared-dock-integration/) | A bounded co-contact expands the lossless no-sign policy beyond round trips on some deadlines; ordinary coupled measurement ties. | 1540 |
 | 1541 · Use-formed authentic coupling | [Frozen assay and full archive](experiments/1541-native-use-formed-authentic-coupling/) | Ordinary receipt-controlled fastening ties passive coupling pathwise; close signed-dock branch. | 1541 |
+| 1542 · Loaded response correction | [Frozen assay and full archive](experiments/1542-native-loaded-response-correction/) | Real new load makes an otherwise hidden corrective choice distinguishable under budget; passive terminal history alone fails. | 1542 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1542,
+  "slug": "native-loaded-response-correction",
+  "verdict": "Equal full unloaded terminal maps can hide opposite allowable loaded corrections; ordinary active probing resolves them.",
+  "bundle_sha256": "dcf34132ff8e7cd54fcf0325781299e74c5c0e4d3e865627a88c1d3973678e7b",
+  "bytes": 12966,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
