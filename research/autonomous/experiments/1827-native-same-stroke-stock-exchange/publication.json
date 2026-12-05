@@ -1,0 +1,11 @@
+{
+  "ident": 1827,
+  "slug": "native-same-stroke-stock-exchange",
+  "verdict": "Genuine reciprocal movement replaces a separate receiving place only within a true compatible joint stroke; both transfer work, peak and independent duties remain.",
+  "bundle_sha256": "865cd20b72c5390c6991f71575bc0a6a093b11699c3b5a04cb698bad2870b6c3",
+  "bytes": 11839,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
