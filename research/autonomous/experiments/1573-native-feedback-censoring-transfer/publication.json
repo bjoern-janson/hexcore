@@ -1,0 +1,11 @@
+{
+  "ident": 1573,
+  "slug": "native-feedback-censoring-transfer",
+  "verdict": "Unlimited honest attempts cannot reveal latent demands in physically unavailable strata without a true support premise.",
+  "bundle_sha256": "3af880844eef3de5143af815cac54517514f549f2efd7612a9fc8054df0daf42",
+  "bytes": 6908,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
