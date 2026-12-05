@@ -1,0 +1,11 @@
+{
+  "ident": 1786,
+  "slug": "native-contact-braking-headroom",
+  "verdict": "True early contact can restore old-load safety at finite response speed, but genuine pulses and lost reachable work defeat fixed headroom.",
+  "bundle_sha256": "d9724546107702bec1c37c00aaf3df80d8e871b0a2a7f4b6059a25f81838c6ea",
+  "bytes": 10621,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
