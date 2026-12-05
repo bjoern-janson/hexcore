@@ -1,0 +1,11 @@
+{
+  "ident": 1811,
+  "slug": "native-existing-lease-rewrite",
+  "verdict": "Actual existing source work lends a safe scoped interval only with a real remaining-duration certificate; sample-only, interference and ordinary priced baselines remain distinct.",
+  "bundle_sha256": "3d4e506a4ce2cd9730fe554318fc36093019207d7b5ce05c26cb62875b7cce46",
+  "bytes": 13909,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

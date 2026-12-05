@@ -2091,3 +2091,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1810 · The installed layout can carry useful old provenance into live repair | [Frozen assay and full archive](experiments/1810-native-live-configuration-residual-integration/) | Embodied state has 6,534 paired wins; ordinary best overall, real cut and independent true input still defeat. | 1810 |
 
 [Consolidation 181](consolidations/181.md) covers 1801–1810. The [matched latent/forward pair](calibration/paired-181/RESULT.md) compares physical source constraints, true commit width and real paired exchange. Resume at the [frozen 1811 protocol](frontier/1811-protocol.md).
+| 1811 · Existing source work can pay for temporary live update scope | [Frozen assay and full archive](experiments/1811-native-existing-lease-rewrite/) | 6,172 paired borrowed-hold wins; snapshot before true release fails 109,440 and ordinary mechanisms remain stronger across mix. | 1811 |
