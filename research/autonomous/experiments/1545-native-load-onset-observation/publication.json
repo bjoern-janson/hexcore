@@ -1,0 +1,11 @@
+{
+  "ident": 1545,
+  "slug": "native-load-onset-observation",
+  "verdict": "Paired because of the actual onset can replace some role-local reads; ordinary differencing ties.",
+  "bundle_sha256": "3be44c2aec03739ec387a93a54deed004976362f43080f3b38ea5c0708cdef2c",
+  "bytes": 27419,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
