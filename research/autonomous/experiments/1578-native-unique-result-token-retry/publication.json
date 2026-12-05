@@ -1,0 +1,11 @@
+{
+  "ident": 1578,
+  "slug": "native-unique-result-token-retry",
+  "verdict": "A true unspent returned piece bounds authorization without inferring commitment, with real loss and scope limits.",
+  "bundle_sha256": "98bdfd9647939c12a36cc476d462b653cb2008247cc50cb5ab7fcbe22182423f",
+  "bytes": 9045,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
