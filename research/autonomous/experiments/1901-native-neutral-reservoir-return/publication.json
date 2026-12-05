@@ -1,0 +1,11 @@
+{
+  "ident": 1901,
+  "slug": "native-neutral-reservoir-return",
+  "verdict": "Passive equalization buys real standby in bounded old-floor scopes and loses to ordinary feasible control on a larger set; extra conserved stock is a separate resource.",
+  "bundle_sha256": "31c7485495187d67bee5dc0d1fc95f825a6ea99cbecdc6f84a109df63d2ab8f6",
+  "bytes": 12919,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
