@@ -1,0 +1,11 @@
+{
+  "ident": 1568,
+  "slug": "native-joint-action-operator-minimum",
+  "verdict": "Two local physical actions need three distinguishable states for AND; order-independent rearm can require both original contexts.",
+  "bundle_sha256": "45740f7d787e34aeb4263a56636bd09436cfa676227c7965b86fc08bf0fdad6d",
+  "bytes": 9188,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
