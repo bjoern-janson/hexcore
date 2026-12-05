@@ -2151,3 +2151,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1860 · True overlap and completion coexist without a unique combined advantage | [Frozen assay and full archive](experiments/1860-native-custody-and-overlap-integration/) | Combined plus 240 over custody alone, zero unique gains beyond ordinary rated cue/comparators. | 1860 |
 
 [Consolidation 186](consolidations/186.md) covers 1851–1860. [Matched scope/recourse audit](calibration/paired-186/RESULT.md); resume at the [frozen 1861 protocol](frontier/1861-protocol.md).
+| 1861 · Real spare grains form relationships, but true return loses to geometry | [Frozen assay and full archive](experiments/1861-native-symmetric-contact-born-router/) | Geometry and sham win over genuine field; the monotone training gate was vacuous. | 1861 |
