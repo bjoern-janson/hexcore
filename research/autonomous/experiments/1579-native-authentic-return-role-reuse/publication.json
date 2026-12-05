@@ -1,0 +1,11 @@
+{
+  "ident": 1579,
+  "slug": "native-authentic-return-role-reuse",
+  "verdict": "Authentic unspent return does not certify reuse into a new role if the matching old latch remains live.",
+  "bundle_sha256": "03773e896293bd3364c6ee115ab773cd379dc8442a168b42f539d554e885ae50",
+  "bytes": 10115,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
