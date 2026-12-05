@@ -1,0 +1,11 @@
+{
+  "ident": 1846,
+  "slug": "native-unannounced-bridge-renewal",
+  "verdict": "Every fixed schedule can be viable while arbitrary unannounced switching defeats even the exact contingent policy.",
+  "bundle_sha256": "453927567bbe3a7666ca1260189cee881d9fbae3c4a87027e226c0c112f42b81",
+  "bytes": 18564,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
