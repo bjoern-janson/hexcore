@@ -1,0 +1,11 @@
+{
+  "ident": 1662,
+  "slug": "native-walking-access-menu-composition",
+  "verdict": "At work 50 role foreknowledge adds no full start menu beyond preselection; two genuine passages add 114 more.",
+  "bundle_sha256": "0a3b69b3f55647e3f131d595a6ddaefc30f3b7fd0571d1be5f3ff233ebdacaf8",
+  "bytes": 18821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
