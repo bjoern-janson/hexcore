@@ -1,0 +1,11 @@
+{
+  "ident": 1829,
+  "slug": "native-live-body-signed-route",
+  "verdict": "True old evidence can refer to an object already replaced; direct live contact wins scoped cases, but actual history, independently required turnover and real hold constraints remain.",
+  "bundle_sha256": "5b6b8ffde030cb6bd7ad594d22354fc03d64362518bf701de464bf8527cee8be",
+  "bytes": 27835,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
