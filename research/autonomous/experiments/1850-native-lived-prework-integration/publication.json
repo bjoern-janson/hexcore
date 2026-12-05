@@ -1,0 +1,11 @@
+{
+  "ident": 1850,
+  "slug": "native-lived-prework-integration",
+  "verdict": "Paid neutral prework can coexist with body-supported service, but shared live margin defeats automatic composition and the simpler no-prep trigger wins overall.",
+  "bundle_sha256": "e9fb2bf159ea8bf7f991729c64b6901627ee677da99c5145e0a6956e904ff904",
+  "bytes": 25562,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
