@@ -1566,6 +1566,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1560 · Earned catalyst scope integration | [Frozen assay and full archive](experiments/1560-native-earned-catalyst-scope-integration/) | Real capture, unknown role and gate coexist only with qualified reach and enough old scope. | 1560 |
 | 1561 · Lived linear affordances | [Frozen assay and full archive](experiments/1561-native-lived-return-linear-affordance/) | True extra local returns can make a finite gate basis less expressive; ordinary receipt selection ties. | 1561 |
 | 1562 · Balanced local gate reservation | [Frozen assay and full archive](experiments/1562-native-balanced-local-gate-reservation/) | Real balanced slots can remain disconnected; component exchange needs actual qualification and old duty. | 1562 |
+| 1563 · Temporal gate slot affordance | [Frozen assay and full archive](experiments/1563-native-temporal-gate-slot-affordance/) | Real switched seat restores repertoire with fewer installed gates, only when duty and finite access permit. | 1563 |
 
 ## Consolidation rule
 

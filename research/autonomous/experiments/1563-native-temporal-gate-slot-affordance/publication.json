@@ -1,0 +1,11 @@
+{
+  "ident": 1563,
+  "slug": "native-temporal-gate-slot-affordance",
+  "verdict": "Physically movable gate seat trades installed repertoire for true re-seat work and old outage.",
+  "bundle_sha256": "f29b0f6799acbc60fd26329247c434cb4434094cedfad16f97c159f821c3cd0a",
+  "bytes": 10192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
