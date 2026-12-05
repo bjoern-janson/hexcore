@@ -1589,6 +1589,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1583 · Neutral transit and role separation | [Frozen assay and full archive](experiments/1583-native-neutral-transit-role-separation/) | Real neutral reach eliminates intermediate fit, not final role nor incumbent service. | 1583 |
 | 1584 · Minimal neutral geometry | [Frozen assay and full archive](experiments/1584-native-minimal-neutral-geometry/) | Real slot count, degree, weighted reach and concurrent capacity are separate costs. | 1584 |
 | 1585 · Mobile neutral hub throughput | [Frozen assay and full archive](experiments/1585-native-mobile-neutral-hub-throughput/) | Real loaded mobility can replace installed degree, at physical routing and finite incumbent cost. | 1585 |
+| 1586 · Loading-driven carriage | [Frozen assay and full archive](experiments/1586-native-loading-driven-carriage/) | Real compound motion removes separate slide on some branches but defeats general role coverage. | 1586 |
 
 ## Consolidation rule
 

@@ -1,0 +1,11 @@
+{
+  "ident": 1586,
+  "slug": "native-loading-driven-carriage",
+  "verdict": "Physically compounded loading helps some scopes and loses other possible assignments.",
+  "bundle_sha256": "b3b2d325f71fd44050fc8149885e2083f7ee702e8fb645ca6f3576b83b8c5c53",
+  "bytes": 8581,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
