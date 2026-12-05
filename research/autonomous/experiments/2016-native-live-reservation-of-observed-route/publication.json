@@ -1,0 +1,11 @@
+{
+  "ident": 2016,
+  "slug": "native-live-reservation-of-observed-route",
+  "verdict": "true reserve is causal, stale receipt not; productive release preserves real old duty",
+  "bundle_sha256": "4d1e13bcb832cde953010eb30d5d894fb0aa09355ce03616a4af269fdbe8109a",
+  "bytes": 62876,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
