@@ -1,0 +1,11 @@
+{
+  "ident": 1981,
+  "slug": "native-working-movement-forms-a-return-front",
+  "verdict": "bounded usable returned material; ordinary same floor ties",
+  "bundle_sha256": "15d606e73851407face4ac51dbfcc0f2e2da8d3783b703dc03f379a985f339ad",
+  "bytes": 453737,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
