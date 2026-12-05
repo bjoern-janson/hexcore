@@ -1,0 +1,11 @@
+{
+  "ident": 1824,
+  "slug": "native-recurrent-physical-restitution",
+  "verdict": "A true paid return of the actual probe unit can restore finite loop viability in scoped branches; speculative refunds and late/blocked genuine returns are not equivalent.",
+  "bundle_sha256": "bd83efa75c60c0e4273f95f93ecfd7d4bd0a3d73ade25c5073535aa7bb3e7e95",
+  "bytes": 10074,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
