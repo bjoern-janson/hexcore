@@ -1,0 +1,11 @@
+{
+  "ident": 1631,
+  "slug": "native-boxoban-undo-guard",
+  "verdict": "A mandatory local undo guard structurally prevents required ordinary closure on most of these fixed boards; distinguish immediate inverse and actual permanent sink.",
+  "bundle_sha256": "9f3adce1907511637593618d3ca2fae724256996e77da6b9ea820addecb43f4b",
+  "bytes": 19093,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

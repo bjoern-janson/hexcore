@@ -1870,3 +1870,7 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1630 · Boxoban physical deferred correction integration | [Frozen assay and full archive](experiments/1630-native-boxoban-physical-deferred-correction-integration/) | Authentic pre-closure slack and paid contingent reading compose on fresh geometry at larger budget; true upfront old due requirements or tight response defeat it. | 1630 |
 
 [Consolidation 163](consolidations/163.md) covers studies 1621–1630. [Integration 150](integration/physical-deferred-correction/) integrates genuine partial closure, physical probing and exact contingent repair on independent benchmark layouts. Resume from [1631](frontier/1631-protocol.md).
+
+| Study | Evidence | Bounded finding | Number |
+| --- | --- | --- | --- |
+| 1631 · Boxoban undo guard | [Frozen assay and full archive](experiments/1631-native-boxoban-undo-guard/) | Requiring real immediate undo prevents ordinary closure on fourteen structurally forced layouts; local nonundo and true immutable goals are different. | 1631 |
