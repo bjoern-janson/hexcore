@@ -1,0 +1,11 @@
+{
+  "ident": 1757,
+  "slug": "native-symmetry-certified-refuge",
+  "verdict": "A physically valid transition quotient can certify safe alternate refuge without future search; true axial or interface coupling defeats it.",
+  "bundle_sha256": "7e1ecbd0e83baa6e2fd7eadb813813d64e7df68268b2757bbe0a21e2cfd54204",
+  "bytes": 10723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
