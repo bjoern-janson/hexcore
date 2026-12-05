@@ -43,3 +43,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 173 paired comparison](calibration/paired-173/RESULT.md): reuse exact old mounting table and test literal overhead blocked geometry; independent real setup movement moves some cost earlier but not the old completion contact or remaining choice. No allocation change.
 
 [Consolidation 174 paired comparison](calibration/paired-174/RESULT.md): retrospectively extract the incompatibility width of actual affordable first-closure sets and prospectively test a genuine seven-site alternate path. Both recorded only two-request obstructions. This does not justify a general width bound, heuristic shortcut, or standing allocation change.
+
+[Consolidation 175 paired comparison](calibration/paired-175/RESULT.md): reconstruct exact continuous scope from 777 actual scalar proof contexts, then test a genuine second oriented coordinate on the same context pattern. Independent physical counterexamples defeat projection-only motion preservation; no permanent allocation change.

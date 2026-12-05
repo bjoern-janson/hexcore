@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [The same visible limits can still conceal different physical choices](research/autonomous/consolidations/175.md). Some real guard contacts are redundant on a genuinely shared coordinate; a nominally equivalent two-coordinate system can admit the wrong joint motion. A true local attachment and actual scope, not a stored summary alone, carry the surviving guarantee.
+
 - [A perfect pair replay can hide an impossible live policy](research/autonomous/consolidations/174.md). Equal immediate prices and successful isolated request sequences can still leave no single affordable first action that handles either follow-up. A real return contact can restore an option without predicting it, but only within physical timing and direction.
 
 - [A real deposited body can perform service and act as its own receipt](research/autonomous/consolidations/171.md). A bounded contact memory can omit a separate write and marker, at the cost of live socket placement and custody. Equal apparent service does not tell which useful distinction moved.

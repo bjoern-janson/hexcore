@@ -2017,3 +2017,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1748 · True stop-to-holder handover | [Frozen assay and full archive](experiments/1748-native-stop-release-guard-transfer/) | Real legal transfer keeps all certificates; delaying or bypassing guard install yields false claims and extra old motion. | 1748 |
 | 1749 · Real extremal guards replace redundant pins | [Frozen assay and full archive](experiments/1749-native-extremal-guard-kernel/) | Exact same true legal motions with 159 instead of 312 replacement contacts on the shared drive; independent scope does not reduce. | 1749 |
 | 1750 · One real common unlock stroke carries the scan | [Frozen assay and full archive](experiments/1750-native-same-stroke-guard-kernel/) | Linked cam matches separately powered search at identical prices, but tight deadlines, physical lanes and changed coupling remain decisive. | 1750 |
+
+[Consolidation 175](consolidations/175.md) covers 1741–1750 and [paired continuous choice preservation](calibration/paired-175/RESULT.md). Resume from [1751](frontier/1751-protocol.md).

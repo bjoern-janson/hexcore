@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 174, studies 001–1740 are published. Resume from the [1741 frozen ordinary-stock contact assay](frontier/1741-protocol.md).
-2. The first 1740 studies are consolidated. Consolidate at 1750 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 175, studies 001–1750 are published. Resume from the [1751 frozen oblique-support assay](frontier/1751-protocol.md).
+2. The first 1750 studies are consolidated. Consolidate at 1760 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -523,3 +523,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1741, do two independent ordinary stock bodies invalidate the sampled pair-conflict bound?
 
 [Consolidation 174](consolidations/174.md) separates individually replayable sequences from affordable contingent action, and physical support from a stored credit. Its matched sample found only pairwise incompatibilities in two narrow geometry families. [Frozen next study](frontier/1741-protocol.md) changes the substrate with a genuinely conserved second piece rather than assuming higher-order obstructions are absent.
+
+## Current: 1751, can genuine constrained contact reach an oblique target without a stored envelope?
+
+[Consolidation 175](consolidations/175.md) separates exact geometric admissibility from which individual bounds are observed. [Next frozen assay](frontier/1751-protocol.md) compares exact possible physical movement with actual elementary local responses in a distinctly rotated/multiply constrained setting.

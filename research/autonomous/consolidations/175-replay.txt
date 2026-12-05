@@ -1,0 +1,114 @@
+Workspace populated from 31 independently authenticated Git object identities.
+Pinned research head: fe279ba6950055d8656a20554d5c86634028b3e9
+Main checked unchanged: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1741-native-double-stock-residual-width: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+prior.py: OK
+source.json: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1742-native-residual-triple-minimal: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1743-native-scalar-support-topology: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1744-native-signed-contact-rail: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+original.py: OK
+original_signed.py: OK
+run.py: OK
+raw.json: OK
+continuum.py: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1745-native-asynchronous-truthful-rail: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1746-native-through-contact-certificate: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1747-native-shed-safe-spanning-holds: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1748-native-stop-release-guard-transfer: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+prior.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1749-native-extremal-guard-kernel: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+prior.py: OK
+kernel.py: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1750-native-same-stroke-guard-kernel: archive + 2 internal seals and replay passed
+10 verified studies

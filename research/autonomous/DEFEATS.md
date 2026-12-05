@@ -398,3 +398,12 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Same paid shortest old completion and the same final bay exclusion do not preserve old terminal possibilities, and every separately replayed sequence does not certify one causal policy (1735–1736).
 - Closing on nominal phase, relying on exact endpoint-only activation, and substituting ordinary-stock-only access outside its basin all lose (1737–1739).
 - One real return-armed credit cannot serve repeated outward claims with no true intervening rearm; physical reverse availability and paid actuation are different resources (1740).
+
+## 1741–1750 · Physical convexity, genuine proof and guard load
+- Pairwise co-support can miss a jointly impossible triple even with one ordinary stock; deleting the unused body can restore scope without prediction (1741–1742).
+- One real coordinate does not imply one interval; true multiple faces and ring motion defeat the interval certificate. Clipping evades rather than fixes lost options (1743).
+- A paused/zero-force mechanism does not prove complete acceptance; truthfully clipped signs, asynchronous lateness and genuinely stale attached messages can fail physically (1744–1745).
+- Genuine time-separated positive contacts do not establish present joint acceptance. True spanning geometry works, but occupies and may inhibit old positions (1746).
+- Old safe topology reports cannot protect physically reopened stops; actual bounded shell can release redundancy only while maintained (1747).
+- Late physical reattachment leaves a real gap, and an exact old shared kernel fails after independent coupling loss (1748–1750).
+- Identical coordinate extrema can conceal lost physical conjunctions; two-direction labels do not imply two truly effective replacement guards suffice beyond a scalar (paired 175).
