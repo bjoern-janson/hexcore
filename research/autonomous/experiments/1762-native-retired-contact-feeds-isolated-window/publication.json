@@ -1,0 +1,11 @@
+{
+  "ident": 1762,
+  "slug": "native-retired-contact-feeds-isolated-window",
+  "verdict": "Actual old service completion can release conserved stock for an independent new scope; unilateral clocks or genuine branch loss defeat it.",
+  "bundle_sha256": "f1b7a47832fef1e9052f79cd6433a236550bb7abfd551f89ab7212bd530b974c",
+  "bytes": 12821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
