@@ -1,0 +1,11 @@
+{
+  "ident": 1938,
+  "slug": "native-minimal-pore-grammar-break",
+  "verdict": "Bounded break of the finite observation quotient, but no robust nonlinearity or local rearm under admitted orders.",
+  "bundle_sha256": "047716bfdc112485ce49d67a0014d90613064ae867472a770f331f2c0ce65c9e",
+  "bytes": 52487,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
