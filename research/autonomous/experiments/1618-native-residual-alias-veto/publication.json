@@ -1,0 +1,11 @@
+{
+  "ident": 1618,
+  "slug": "native-residual-alias-veto",
+  "verdict": "Actual productive energy can serve two jobs on a monotone process, but equal net residue/time do not identify gross work under regenerative or external transfers.",
+  "bundle_sha256": "5c53b85ab3b858defea7b2e52edd7f7577f58303c5d498d57eda8af8fa58b496",
+  "bytes": 44939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
