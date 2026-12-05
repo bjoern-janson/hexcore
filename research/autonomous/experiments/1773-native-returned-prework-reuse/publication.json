@@ -1,0 +1,11 @@
+{
+  "ident": 1773,
+  "slug": "native-returned-prework-reuse",
+  "verdict": "Authentic declined return preserves same physical work, not necessarily fit after actual environment/cargo changes.",
+  "bundle_sha256": "a7a543d17f798c12b0eade8860790dccab14629350adc4052eb5190d13e258ea",
+  "bytes": 17558,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
