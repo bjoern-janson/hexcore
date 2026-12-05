@@ -1,0 +1,11 @@
+{
+  "ident": 2027,
+  "slug": "native-sunk-carriage-order-robustness",
+  "verdict": "Intact mandatory cargo service can erase the order needed for later action; one real overtake reduces six usable order codes to two, true pre-crossing reader and actual topology provide separate costly repairs.",
+  "bundle_sha256": "ac4c346ab32b2c12a42cde0f3b229fd8de8e791783ab66557842ffa04ff77826",
+  "bytes": 14232,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
