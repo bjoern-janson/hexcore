@@ -1,0 +1,11 @@
+{
+  "ident": 1703,
+  "slug": "native-loss-releases-reserve",
+  "verdict": "A true failure exposes reusable stock with no predictor, but latency bounds correction and actual reallocation weakens standby after return.",
+  "bundle_sha256": "d366b071fedee36b38027068e666e5d1f31a8d860c667d7591672d4fc1ef5bcd",
+  "bytes": 73472,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
