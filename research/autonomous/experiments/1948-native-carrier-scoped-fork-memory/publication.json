@@ -1,0 +1,11 @@
+{
+  "ident": 1948,
+  "slug": "native-carrier-scoped-fork-memory",
+  "verdict": "Bounded carrier-owned physical refusal preserves independent live arms; matched hatch ties, no claim of storage elimination.",
+  "bundle_sha256": "4a66ab885e188d3d510712f831f2447a26af1650f6fc96e2047fff88fc0fb676",
+  "bytes": 10661,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
