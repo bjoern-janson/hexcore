@@ -1,0 +1,11 @@
+{
+  "ident": 1699,
+  "slug": "native-shared-supply-standby",
+  "verdict": "The exact local standby invariant survives one common passive feed, while split-feed transfers admit nominal and contingent losses despite calibrated reads.",
+  "bundle_sha256": "0dc74a880ec8ac3bd01b80d6f75e3fdd00ace87048344640bb01cbf2edd4dd24",
+  "bytes": 13613,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
