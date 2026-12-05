@@ -1,0 +1,11 @@
+{
+  "ident": 1651,
+  "slug": "native-directed-stance-certificate",
+  "verdict": "Directed stance and injective single-body allocation reject none of 736 physically impossible roles across the frozen wall geometry.",
+  "bundle_sha256": "17ec7cca39c75a265ef111573417828620e21cac8018fdb2bcb667438125dc2a",
+  "bytes": 11318,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
