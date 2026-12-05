@@ -1,0 +1,11 @@
+{
+  "ident": 2043,
+  "slug": "native-mesh-duty-constrained-reserve",
+  "verdict": "Actual flow cap defeats energy-only safety but still does not justify shelf where an unprotected common-source outlet substitutes for it.",
+  "bundle_sha256": "a5362708803ffb64b7319fc0d3cd961478db8a8254adc1112ce27a8b25163511",
+  "bytes": 18217,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
