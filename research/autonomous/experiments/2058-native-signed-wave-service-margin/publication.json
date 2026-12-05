@@ -1,0 +1,11 @@
+{
+  "ident": 2058,
+  "slug": "native-signed-wave-service-margin",
+  "verdict": "Exact diagnostic floor and true old-service upper bound can be disjoint; binary accepted receipt certifies no positive spendable slack where target-floor world possible.",
+  "bundle_sha256": "e73551077948cad469d6e65290d781f18dbe0ca78c692889854354ed2a140c7c",
+  "bytes": 13924,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
