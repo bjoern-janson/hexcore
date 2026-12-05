@@ -1,0 +1,11 @@
+{
+  "ident": 1554,
+  "slug": "native-conserved-particle-reset",
+  "verdict": "Conserved sectors largely defeat bare nonlinear partial reset; a true vacancy or dual encoding relocates work.",
+  "bundle_sha256": "b10ccf296c76f07c8974b276abeb5d6c3c1695414d88a23d74f835c5e8b516b4",
+  "bytes": 22711,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
