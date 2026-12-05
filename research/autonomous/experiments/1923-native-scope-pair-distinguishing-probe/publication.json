@@ -1,0 +1,11 @@
+{
+  "ident": 1923,
+  "slug": "native-scope-pair-distinguishing-probe",
+  "verdict": "Incomplete old interfaces cannot identify a genuinely unoffered later requirement; preserving affordable correction can be possible even when a real diagnostic would be too late.",
+  "bundle_sha256": "9ffdd6ff5c1ec397e2e59e31b7909604458d4611c9fb19809d9dde447bf4fa85",
+  "bytes": 132286,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
