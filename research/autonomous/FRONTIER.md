@@ -481,3 +481,5 @@ Through [consolidation 038](consolidations/038.md), common effective action can 
 [Consolidation 164](consolidations/164.md) separated the time at which traces become distinguishable from the time at which the physical option disappears. [Next frozen question](frontier/1641-protocol.md): can a predeclared contact feature lower paid or unavailable future work outside the pair where it was noticed?
 
 The archived holdout screen admitted no matched pair under the predeclared conditions. No transfer result was scored. Preserve [the failed availability screen](frontier/1641-screen/RESULT.md) and proceed to [a genuinely new frozen board family](frontier/1641-screen/FIXTURE-AMENDMENT.md) rather than reusing the discovery pair.
+
+The independently replayed [fresh-box draw](frontier/1641-fresh-screen/RESULT.md) also supplied no eligible opposite future outcomes under the predeclared cap. Retire this sampling path without interpreting it as a tested mechanism. [Separate, bounded physical sufficiency study](frontier/1641-microscopic-protocol.md).
