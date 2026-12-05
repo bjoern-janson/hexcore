@@ -1,0 +1,11 @@
+{
+  "ident": 1620,
+  "slug": "native-shared-seed-scope-integration",
+  "verdict": "A true shared hidden reference and earned bit can reduce expected work, but not without real capture, phase, synchronization and effect on hard limits.",
+  "bundle_sha256": "eaac6bc86c0894e1e8945c71a65848ed5837578259728f87b666bf87f49e2b30",
+  "bytes": 18137,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
