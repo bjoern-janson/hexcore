@@ -1,0 +1,11 @@
+{
+  "ident": 1712,
+  "slug": "native-moving-receipt-aperture",
+  "verdict": "Actual overlap carries receipt without moving conducting stock; held display or stale role qualification may not reflect real service.",
+  "bundle_sha256": "d8a62563c32912d93332c23ca151586993a24a69fb5591a1e15f32de5d3913f5",
+  "bytes": 11178,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
