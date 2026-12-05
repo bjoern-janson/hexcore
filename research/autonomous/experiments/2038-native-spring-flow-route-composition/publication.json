@@ -1,0 +1,11 @@
+{
+  "ident": 2038,
+  "slug": "native-spring-flow-route-composition",
+  "verdict": "Some true transport and robust order requirements cannot compose over normal edges. One real guide can remove misleading coupling while preserving service; real faults transfer cost to redundancy.",
+  "bundle_sha256": "bd47af28cf9a0d1afa06b6b4979cd8cc9dc1c2f99be7c6c823b0305766a22153",
+  "bytes": 12971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
