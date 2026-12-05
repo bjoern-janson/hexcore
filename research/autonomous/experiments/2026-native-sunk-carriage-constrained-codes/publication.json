@@ -1,0 +1,11 @@
+{
+  "ident": 2026,
+  "slug": "native-sunk-carriage-constrained-codes",
+  "verdict": "Genuine multiple carrier detents and feasible pairs need not provide a joint valid code. Actual context or a separately paid alphabet can restore correction, and ordinary constrained signaling ties.",
+  "bundle_sha256": "fe01d5ef6fd61cbdf37e040e036b2377ee23ca9f3edc542ed9577bad38766998",
+  "bytes": 22518,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
