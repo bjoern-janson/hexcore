@@ -1,0 +1,11 @@
+{
+  "ident": 1979,
+  "slug": "native-gears-and-stock-compose",
+  "verdict": "negative synthesis: complementary physical histories can be jointly aliased",
+  "bundle_sha256": "7e2845e63f9589a99291cad972328c31d08c9f8f57e5a845ead2c0411d46c83c",
+  "bytes": 28751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
