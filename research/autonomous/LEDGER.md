@@ -2019,3 +2019,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1750 · One real common unlock stroke carries the scan | [Frozen assay and full archive](experiments/1750-native-same-stroke-guard-kernel/) | Linked cam matches separately powered search at identical prices, but tight deadlines, physical lanes and changed coupling remain decisive. | 1750 |
 
 [Consolidation 175](consolidations/175.md) covers 1741–1750 and [paired continuous choice preservation](calibration/paired-175/RESULT.md). Resume from [1751](frontier/1751-protocol.md).
+| 1751 · Oblique physical support is not necessarily reached | [Frozen assay and full archive](experiments/1751-native-oblique-constructive-probe/) | Same-work two-coordinate motion improves 492 cases; exact continuum, lattice reach, and local discovery are separate. | 1751 |

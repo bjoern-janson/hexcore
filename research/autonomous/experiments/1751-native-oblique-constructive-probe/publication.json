@@ -1,0 +1,11 @@
+{
+  "ident": 1751,
+  "slug": "native-oblique-constructive-probe",
+  "verdict": "Exact real continuous support, physically reachable lattice support and a locally found contact separate; coupled motion has genuine geometric value.",
+  "bundle_sha256": "2e46565660eb5d4cc7b1a2437ca12190f4b5a83de2d48e0009bcb18dc2a4f230",
+  "bytes": 12424,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
