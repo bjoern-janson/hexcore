@@ -1,0 +1,11 @@
+{
+  "ident": 1878,
+  "slug": "native-destructive-residue-reuse",
+  "verdict": "Individual actual readings need not compose under physical extraction; authentic return, separate sensing and copied records have nonnested timings.",
+  "bundle_sha256": "0cdf92b72b65a63098f2ea823048e56e2bf5141267054b65035a29a8ed9cca1a",
+  "bytes": 8484,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
