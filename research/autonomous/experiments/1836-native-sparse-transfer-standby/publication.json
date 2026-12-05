@@ -1,0 +1,11 @@
+{
+  "ident": 1836,
+  "slug": "native-sparse-transfer-standby",
+  "verdict": "Protected stock and genuine sparse one-hop routes defeat the aggregate inventory bound; exact preparation can beat both local donor orders.",
+  "bundle_sha256": "e9e035baa64e4e96020e3aeb4534ce3b96f9585a4d1bf231df453854cb5477c5",
+  "bytes": 29799,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
