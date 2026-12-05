@@ -1,0 +1,11 @@
+{
+  "ident": 1803,
+  "slug": "native-cofactor-rewrite-frontier",
+  "verdict": "Unrepresentable targets, insufficient edit budgets, and genuine serial live-service barriers are independently verified in one matched Boolean substrate.",
+  "bundle_sha256": "5f191db6185e75d80781baaadf9c63781bb77ec88437db6e7278206239f9afae",
+  "bytes": 11050,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
