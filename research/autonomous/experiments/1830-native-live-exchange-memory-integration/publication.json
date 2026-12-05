@@ -1,0 +1,11 @@
+{
+  "ident": 1830,
+  "slug": "native-live-exchange-memory-integration",
+  "verdict": "Real reciprocal geometry can carry role state and serve two bounded requests in some pairs, but strongest traditional port/record alternatives dominate all current wins.",
+  "bundle_sha256": "d8d7e1e9dcbe4ae810cdfcaf8396a04a37270d20d94311ad7cdb79f1dfc4d4a5",
+  "bytes": 22443,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
