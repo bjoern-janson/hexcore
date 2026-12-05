@@ -1,0 +1,11 @@
+{
+  "ident": 1613,
+  "slug": "native-traffic-formed-landmarks",
+  "verdict": "Useful old transport physically forms landmarks but first-contact selection loses to matched simple held-out references.",
+  "bundle_sha256": "131756513c7ad7ffc168d1065fc55c5a14e9317f7d1acf04d52ad1e665d01c31",
+  "bytes": 76625,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
