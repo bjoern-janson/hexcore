@@ -1,0 +1,11 @@
+{
+  "ident": 1950,
+  "slug": "native-relative-contact-custody",
+  "verdict": "Bounded physical differential retention: odd accessible probe cycle, paid relay, and fault-dependent defeat.",
+  "bundle_sha256": "eb3e07022252bae2fd2f9bd54e94de0caa620b837f729782c188223beabb7ff1",
+  "bytes": 14767,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
