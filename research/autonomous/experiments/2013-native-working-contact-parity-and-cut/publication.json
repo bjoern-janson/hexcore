@@ -1,0 +1,11 @@
+{
+  "ident": 2013,
+  "slug": "native-working-contact-parity-and-cut",
+  "verdict": "ordinary signed contacts form frames only within true independent cut and epoch",
+  "bundle_sha256": "b3164467db5b698a5b6bff542ad82cf520cd551a13a25857db66037c41df6d2e",
+  "bytes": 34283,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
