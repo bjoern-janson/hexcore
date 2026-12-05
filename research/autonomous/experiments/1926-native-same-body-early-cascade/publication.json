@@ -1,0 +1,11 @@
+{
+  "ident": 1926,
+  "slug": "native-same-body-early-cascade",
+  "verdict": "A rated early same-body tap realizes genuinely non-affine three-input composition with rearm, but none retains the strict older output duty.",
+  "bundle_sha256": "5f597d388848ead6df6144468dc070d15ff4b580211c34c60eec723e14f559e4",
+  "bytes": 498429,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
