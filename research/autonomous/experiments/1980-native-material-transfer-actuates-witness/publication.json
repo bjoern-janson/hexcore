@@ -1,0 +1,11 @@
+{
+  "ident": 1980,
+  "slug": "native-material-transfer-actuates-witness",
+  "verdict": "bounded physical integration; clean parity with explicit movement and holding defeat",
+  "bundle_sha256": "6648958ba3dd3a5d3d3a5fbf958b01ff4cdee4710de54acf5bb466a6dc803d34",
+  "bytes": 253221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
