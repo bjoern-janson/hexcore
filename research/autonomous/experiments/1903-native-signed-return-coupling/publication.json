@@ -1,0 +1,11 @@
+{
+  "ident": 1903,
+  "slug": "native-signed-return-coupling",
+  "verdict": "A rated two-packet aligned stroke restores a subset of serial failures; scalar-force arbitration or cancellation does not restore independent stock.",
+  "bundle_sha256": "d0e75d62e422dc7bc366939c3f95bcd49c9b9577ae5cd048fecb7d6542c59a67",
+  "bytes": 115296,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
