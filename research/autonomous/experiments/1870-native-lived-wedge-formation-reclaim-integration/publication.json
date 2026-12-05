@@ -1,0 +1,11 @@
+{
+  "ident": 1870,
+  "slug": "native-lived-wedge-formation-reclaim-integration",
+  "verdict": "Formation and real reclaim compose without copy, but conventional loose-stock installation wins the wider comparison.",
+  "bundle_sha256": "9fb6ebd99cd80ca14e27b6461c7962a8efac8483e4d34efb3af6b84ff2dcb6a6",
+  "bytes": 20159,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
