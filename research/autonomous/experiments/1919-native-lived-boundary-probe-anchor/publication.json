@@ -1,0 +1,11 @@
+{
+  "ident": 1919,
+  "slug": "native-lived-boundary-probe-anchor",
+  "verdict": "Genuine pre-notice pilot paths correctly certify a supported band in fixed scopes, but measurement often spends the actual deadline and stale clips do not survive new constraints.",
+  "bundle_sha256": "0aea543daf1707e8cf440ccc4300a8a300ad7497971da095b89bab20a0da6e6f",
+  "bytes": 261557,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
