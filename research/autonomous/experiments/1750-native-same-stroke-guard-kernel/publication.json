@@ -1,0 +1,11 @@
+{
+  "ident": 1750,
+  "slug": "native-same-stroke-guard-kernel",
+  "verdict": "One physical unlock stroke can carry genuine dual-track recognition; maintained lanes, true shared scope and simultaneous install limits remain.",
+  "bundle_sha256": "80e6e725abce6737b2181b27ec9d50086d476074ea465f957635c1e596510269",
+  "bytes": 26354,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
