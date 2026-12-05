@@ -1,0 +1,11 @@
+{
+  "ident": 1909,
+  "slug": "native-live-quota-tree-handoff",
+  "verdict": "A genuinely shared old shipment breaks the nested evacuation simplification despite matched standing stock; 460 combined losses survive early full knowledge.",
+  "bundle_sha256": "c809cceb9a4db6997eca960fa904a6b1bfaa02c26f475b5c758ee6ac567b6ca0",
+  "bytes": 27802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

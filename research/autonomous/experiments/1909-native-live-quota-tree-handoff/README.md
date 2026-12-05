@@ -1,0 +1,7 @@
+# 1909 · Nesting makes the quota easy, not the simultaneous old shipment
+
+In 3,888 finite track/buffer/deadline scopes, adding a genuine concurrent old shipment breaks the 1908 local simplification without changing the nesting of the quota groups. In 487, both old shipment and quota service are individually possible, but no joint causal policy works. In 460 of those, even knowing the real old branch before any shared stroke cannot make the job set jointly feasible. Earlier true branch information does restore 27 causal failures, but it does not pay for missing physical slots.
+
+The exact same-resource causal controller guarantees 1,109 scopes. Real-body-first guarantees 1,088, bottom-up quota-first 636, and the simple latest-contact urgency rule 1,002. A true extra berth on one preselected branch restores 43 of the missed causal scopes; rated two-stroke peak with physically disjoint moves restores 447. A berth and another independently executable stroke are not interchangeable. Old shipment uses real branch-buffer space while in flight and reaches its correct independent destination; a quota packet may not impersonate it.
+
+The study checks acknowledged old source ingress before branching, a physical cut, and separate old/new service deadlines. Scope membership of counted packets is still supplied; total occupancy always includes both sorts of actual matter. An independent forward common-prefix construction and real suffix transport search checked all 3,888 cases and 22,184 separate physical search instances. Run `sh replay.sh`.
