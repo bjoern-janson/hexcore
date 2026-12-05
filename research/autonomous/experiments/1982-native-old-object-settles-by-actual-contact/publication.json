@@ -1,0 +1,11 @@
+{
+  "ident": 1982,
+  "slug": "native-old-object-settles-by-actual-contact",
+  "verdict": "negative general placement transfer; bounded actual floor and zero extra read",
+  "bundle_sha256": "feb8ea936b90759e15227530d3f4258346570daa125298079207075fbccdd58d",
+  "bytes": 15559,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
