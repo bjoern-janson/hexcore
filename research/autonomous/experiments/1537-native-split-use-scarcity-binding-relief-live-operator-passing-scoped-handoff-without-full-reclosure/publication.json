@@ -1,0 +1,11 @@
+{
+  "ident": 1537,
+  "slug": "native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure",
+  "verdict": "Real scoped old service can permit skipping redundant intermediate reclosure.",
+  "bundle_sha256": "17ec1af3c0fc4c10d1fcdf56b6708c1f7b8f4dc53a7fac068d05ec71280496f9",
+  "bytes": 15954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
