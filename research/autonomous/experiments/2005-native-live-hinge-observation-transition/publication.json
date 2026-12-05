@@ -1,0 +1,11 @@
+{
+  "ident": 2005,
+  "slug": "native-live-hinge-observation-transition",
+  "verdict": "settled stress benefit does not survive reconfiguration through closed span",
+  "bundle_sha256": "7acb6ba2e4bb5ef1e5d161b2bf48c6dc69a14862a9a9f6df4e2098a36003a161",
+  "bytes": 40135,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
