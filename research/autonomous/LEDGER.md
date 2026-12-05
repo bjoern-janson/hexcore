@@ -2200,3 +2200,4 @@ Consolidation 189 validated studies 1881–1890 from authenticated archive ident
 
 Consolidation 190 verified studies 1891–1900, matched retrospective and independent prospective work on actual viability, and preserves the defeat of receipt-mounted support against ordinary timing. See [consolidation](consolidations/190.md) and [paired replay](calibration/paired-190/RESULT.md).
 | 1901 · Neutral reservoir return | [Frozen assay and full archive](experiments/1901-native-neutral-reservoir-return/) | Actual paid equalization sustains some future roles without forecast; exact ordinary feasible movement and real extra stock are stronger. | 1901 |
+| 1902 · Signed return minimality | [Frozen assay and full archive](experiments/1902-native-signed-return-minimality/) | Moving one real stroke from before to after service restores the shared viable pose; a signed physical follower ties ordinary after-only control within the exact stated criterion. | 1902 |
