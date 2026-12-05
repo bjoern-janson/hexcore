@@ -1,0 +1,11 @@
+{
+  "ident": 1548,
+  "slug": "native-slope-limited-passive-clamp",
+  "verdict": "Threshold feedback can cut real power but cannot evade the necessary slope and tolerance.",
+  "bundle_sha256": "03f241f040224d06314cff2f77b07db16598f8d9d6fcf7a53c03127ca90e5456",
+  "bytes": 13307,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
