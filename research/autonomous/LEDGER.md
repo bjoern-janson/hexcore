@@ -1844,3 +1844,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | Study | Evidence | Bounded finding | Number |
 | --- | --- | --- | --- |
 | 1611 · Scope bit under real slip | [Frozen assay and full archive](experiments/1611-native-scope-bit-real-slip/) | Authentic marks can identify relevant exclusion images without a whole swap map; unknown displacement defeats an archive unless those images survive. | 1611 |
+| 1612 · Covariant memory contact | [Frozen assay and full archive](experiments/1612-native-covariant-memory-contact/) | Actual co-moving marks remove a separate localization read on one fixture; held-out topology, load and incumbent duty defeat a net win. | 1612 |

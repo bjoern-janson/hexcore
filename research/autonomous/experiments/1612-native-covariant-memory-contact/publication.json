@@ -1,0 +1,11 @@
+{
+  "ident": 1612,
+  "slug": "native-covariant-memory-contact",
+  "verdict": "Real co-motion can replace a separate read on a developed fixture, but fails to beat ordinary no archive under held-out topology, weight, or duties.",
+  "bundle_sha256": "17a07fd2241595603fbacc743e7933ee1b246fe74d6cf7d6eaa50ce92fa7b72a",
+  "bytes": 8834,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
