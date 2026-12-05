@@ -502,3 +502,9 @@ In a scope with unobservable role until after the old state, common compatible p
 The correct current endpoint map can preserve original custody through reverse motion without a body label, but only while every actual reverse passage and moving throughput remain. Total instantaneous work and actual stock still constrain a common stroke. Readiness in each separate lane need not compose under coincident traffic.
 
 Under unrestricted involutive contacts, an actual priority outlet can stop nonlinear computation without a clock only when required distinctions can reach the imminently productive footprint. A real separate directed-progress spine can lift the restriction and incurs real release/reset costs; recipe, timing and retained correction are still distinct. See [consolidation 194](consolidations/194.md).
+
+## 195 · Distinctions may be preserved by actual topology or contingent policy
+
+A true attached hinge replaces a stationary array/guide in narrow declared scopes by writing one genuine local orientation. A real own-body closure can retain a failed route without denying another's live ingress, and genuine successful release can remove that restriction before the next unknown role.
+
+Independent old bits retain an INDEX-like lower bound if the later selection is arbitrary and there are no other affordances. Relational coding and a real affordable measurement can preserve the option with less absolute state. A probe graph offers an agreeing edge for every coloring exactly when it is non-bipartite, but the useful graph must be the one that survives physically and fits the action window. Relative comparison connectivity and current probe capability remain separate resources.

@@ -499,3 +499,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Physically real old contacts can reorganize pins without preparing a better unseen pairing; fixed stock beats the tested reshape and untouched stock wins on new ports (1935).
 - More old motion or real alternate outlets do not expose distinct responses inside any tested legal single-exchange pore orbit (1936–1937). Some richer grammars split clocked histories but give no schedule-robust changed nonlinear function (1938).
 - Actual output capture cannot preserve arbitrary distributed nonlinear behavior after the separate clock vanishes (1939). Involutive pre-output loops defeat unconditional finite stop. Moving both inputs into the genuine productive footprint permits bounded direct function, not learned logic or automatic rearm (1940).
+
+## 195 · Defeated shortcuts for retaining workable future options
+
+- Returning the emitted particle does not restore a genuinely displaced second body. A real linkage may restore both; identical occupancy with crossed return custody defeats a blindly calibrated action (1941–1942).
+- Real instantaneous support matters; delayed settling and detached reseating reopen an actual reverse move. A movable or swivel support carries local direction but does not choose a newly accessible true fork (1943–1945).
+- Blind return, correctly scoped completion and a future role are different events. A genuinely earned global exclusion can deny another still-live carrier; local retained state needs real scope (1946–1948).
+- Exact saved coordinates are not an optimum under every affordable observation interface. A fixed per-demand probe fails 40 archived strict coding cases even after repartitioning (1949 paired re-read). A retained relative code needs actual surviving observation/construction; odd topology without connected comparisons, usable probes or time is insufficient (1950 paired forward work).

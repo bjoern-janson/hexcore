@@ -1,0 +1,105 @@
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+source1940.json: OK
+1941-native-pore-constitutive-recapture: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+FOIL.md: OK
+FOIL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+source1940.json: OK
+1942-native-pore-linked-return-stroke: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1943-native-return-stock-forms-progress: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1944-native-mobile-seam-brake: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1945-native-carried-caster-seam: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1946-native-return-formed-spur-closure: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1947-native-completion-reopens-spur: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1948-native-carrier-scoped-fork-memory: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1949-native-contingent-custody-information: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+CASES.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+check.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+1950-native-relative-contact-custody: archive + 2 internal seals and replay passed
+10 verified studies

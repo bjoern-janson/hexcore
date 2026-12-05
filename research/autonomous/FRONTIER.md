@@ -603,3 +603,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1941, can actual output return perform the inverse stroke?
 
 [Consolidation 194](consolidations/194.md) finds a physical no-clock escape for bounded local nonlinearity but no direct rearm. The [next frozen protocol](frontier/1941-protocol.md) tests actual socket recapture of the emitted body, including occupied alternatives, missing identity, broader particle displacement and matched conventional rails.
+
+## Current: 1951, can a real moving probe avoid a retained safe address?
+
+[Consolidation 195](consolidations/195.md) relates physically scoped brakes, relative contact memory and affordable contingent choice. The [next frozen protocol](frontier/1951-protocol.md) compares paid walking search with a stored address and a co-located test-and-transfer stroke.
