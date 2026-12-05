@@ -1,0 +1,11 @@
+{
+  "ident": 1696,
+  "slug": "native-local-safe-standby",
+  "verdict": "A two-number local gate gives zero steady losses but loses to uniform retention and pays repeated split-transfer trials.",
+  "bundle_sha256": "9b0d34d7c182324ca48552ce782fc5cb68d294f037f547500e26449401e8fdb4",
+  "bytes": 15874,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
