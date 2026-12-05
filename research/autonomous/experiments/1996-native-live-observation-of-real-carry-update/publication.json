@@ -1,0 +1,11 @@
+{
+  "ident": 1996,
+  "slug": "native-live-observation-of-real-carry-update",
+  "verdict": "bounded cardinality not live coherent read; actual authority stocks",
+  "bundle_sha256": "0574e9d71139b0c7d37479e27dd0a0630b5c858ad8eb45b64f95219251819497",
+  "bytes": 119825,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
