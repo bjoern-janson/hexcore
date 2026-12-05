@@ -1,0 +1,11 @@
+{
+  "ident": 2047,
+  "slug": "native-spring-flow-logical-series",
+  "verdict": "Actual series conjunction can remove separate polls but loses diagnostic useful freedom; real bypass/leak can cause exact opposite-origin alias. Ordinary adaptive named decision trees match.",
+  "bundle_sha256": "6cbbe30bc70c9f8e56e02e509b9116b77da057afa8b06c0923fc53414a545f3b",
+  "bytes": 23219,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
