@@ -1,0 +1,5 @@
+# A real local push does not guarantee that the two roles can swap
+
+All **312** exact closure poses retain the same eligible-interior role placement and excluded corner occupant in their respective geometry. Exact second execution succeeds on **117**. The cheap “there is a legal accessible interior-preserving push” criterion admits all 117 successes but also **117 physical impossibilities**. Requiring a real eligible push for both bodies admits the 117 successes and still falsely admits **78** impossible closures. No future case was merely a price-limited error in this cohort.
+
+Different actual actor start cells change work but did not change unbounded feasibility within any one of these 16 checked layouts. Thus neither preserving eligible identity position nor checking a real opening move is a universal continuation certificate, and a sharper claim that the actor component caused the failure here was not supported. An independent forward primitive graph checks all closure poses and actual stances. `bash replay.sh` preserves it.

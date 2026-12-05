@@ -1,0 +1,11 @@
+{
+  "ident": 1672,
+  "slug": "native-closure-stance-certificate",
+  "verdict": "Even both actual eligible crates having a genuine initial interior motion leaves 78 impossible closures; no actor-only qualitative difference in tested models.",
+  "bundle_sha256": "84c3a2e1d4f296bf4dd6e426c8c1a36f0be85b092b35ff7e9c3c5159b1385e6a",
+  "bytes": 16912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1922,3 +1922,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 167](consolidations/167.md) covers studies 1661–1670 and the [paired row-delay comparison](calibration/paired-167/RESULT.md). Resume from [1671](frontier/1671-protocol.md).
 | 1671 · Two actual contingent requests | [Frozen assay and full archive](experiments/1671-native-two-request-contingent-corner/) | Preserving the later physical choice requires dearer first work in 2,353 closed-room cases, and some same-cost first finishes leave different options. | 1671 |
+| 1672 · Real accessible stance at prior closure | [Frozen assay and full archive](experiments/1672-native-closure-stance-certificate/) | Real accessible pushes for each eligible body still admit 78 physical impossibilities; current actor position did not split reach per layout here. | 1672 |
