@@ -1,0 +1,11 @@
+{
+  "ident": 1684,
+  "slug": "native-local-bypass-certificate",
+  "verdict": "Radius-two bypass keeps 939/952 physically safe shared policies, improves on pinning in 96 starts and misses three pinning wins.",
+  "bundle_sha256": "610dea13d1c1de01710166a779aef4942d5ac2b97b3d3120945d546d174629c8",
+  "bytes": 10805,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
