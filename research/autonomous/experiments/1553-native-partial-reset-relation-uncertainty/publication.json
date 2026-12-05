@@ -1,0 +1,11 @@
+{
+  "ident": 1553,
+  "slug": "native-partial-reset-relation-uncertainty",
+  "verdict": "Unknown correlations can permit partial reset, but affine shape, true nonlinear gate access and cost limit reachable scope.",
+  "bundle_sha256": "42c975486009509b7943e1a9f6308ddea6163e638f4f195601845ac963d1b686",
+  "bytes": 24375,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

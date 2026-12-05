@@ -1556,6 +1556,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1550 · Earned capacitive option integration | [Frozen assay and full archive](experiments/1550-native-earned-capacitive-option-integration/) | Real productive precharge, protected old clamp and movable new service coexist under finite transfer scope. | 1550 |
 | 1551 · Reversible exhaust option | [Frozen assay and full archive](experiments/1551-native-reversible-exhaust-option/) | Reset can export recoverable options, but source ordering, joint access and cold marks still constrain them. | 1551 |
 | 1552 · Correlation-backed reversible reset | [Frozen assay and full archive](experiments/1552-native-correlation-backed-reversible-reset/) | Warm correlated support can reset; unknown changed relation exceeds output capacity, and physical cuts matter. | 1552 |
+| 1553 · Partial reset under unknown correlation | [Frozen assay and full archive](experiments/1553-native-partial-reset-relation-uncertainty/) | Real nonlinear gates reach cardinality-feasible supports, but paid access and unreset state matter. | 1553 |
 
 ## Consolidation rule
 
