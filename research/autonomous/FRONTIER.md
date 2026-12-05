@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 175, studies 001–1750 are published. Resume from the [1751 frozen oblique-support assay](frontier/1751-protocol.md).
-2. The first 1750 studies are consolidated. Consolidate at 1760 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
+1. Read the [chronological ledger](LEDGER.md). At consolidation 176, studies 001–1760 are published. Resume from the [1761 frozen physical width assay](frontier/1761-protocol.md).
+2. The first 1760 studies are consolidated. Consolidate at 1770 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
 3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
 
 ## Permission and branch discipline
@@ -527,3 +527,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1751, can genuine constrained contact reach an oblique target without a stored envelope?
 
 [Consolidation 175](consolidations/175.md) separates exact geometric admissibility from which individual bounds are observed. [Next frozen assay](frontier/1751-protocol.md) compares exact possible physical movement with actual elementary local responses in a distinctly rotated/multiply constrained setting.
+
+## Current: 1761, can conserved actual contact form a rotation-safe window?
+
+[Consolidation 176](consolidations/176.md) showed which fallback and continuity resources stay physical, and which outlet windows could cover a known motion without a separate lease. The [frozen follow-on](frontier/1761-protocol.md) tests when genuinely retasked old stock can create that width without turning another old service off.

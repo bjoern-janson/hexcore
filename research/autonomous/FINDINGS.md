@@ -415,3 +415,10 @@ A genuine monotone least state can preserve a union of options without predictin
 - Real spanning existence can do work and certify it at once, but loses applicability if real holders let go or relevant stops change without real replacement.
 - On a genuinely shared scalar drive, geometrically binding faces reproduce the exact whole allowed shape with fewer held replacements. Actual measured contact, reaction scope, time, and multiple physical lanes still carry the removed workload.
 - More dimensions can defeat an exact projected extrema report. [Consolidation](consolidations/175.md)
+
+## 176 · Genuine return and remaining scope
+- On a bounded genuine convex lattice, true local setbacks can be necessary for a stronger physically reachable setting. A true extra movement can replace the necessary dip; elapsed time alone cannot.
+- Reserved genuine fallback protects the actual earlier contact within unchanged physical authority, at measurable opportunity cost; returning a known functional role is not always restoring the same coordinates.
+- A real structural projection with identical available projected transitions and request contacts can replace expensive forecast/behavior lookup for the named scope. A true axial cut or different mounted role breaks it.
+- Authentic contact can carry actual motion and reattach support in the same step, but a separately future-influenced aperture remains unconstrained by an old receipt.
+- A true same outlet width sometimes covers broader possible movement without any extra lease; broadened physical disturbance scope tests defeat assuming that mere prior success proves standby. [Consolidation](consolidations/176.md)

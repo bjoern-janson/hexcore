@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A correctable machine may have to take a worse next step](research/autonomous/consolidations/176.md). Some genuinely convex physical jobs have no affordable or even unpriced monotone route to the best actual contact; a paid genuine return can make local exploration safer only while its scope remains alive.
+
 - [The same visible limits can still conceal different physical choices](research/autonomous/consolidations/175.md). Some real guard contacts are redundant on a genuinely shared coordinate; a nominally equivalent two-coordinate system can admit the wrong joint motion. A true local attachment and actual scope, not a stored summary alone, carry the surviving guarantee.
 
 - [A perfect pair replay can hide an impossible live policy](research/autonomous/consolidations/174.md). Equal immediate prices and successful isolated request sequences can still leave no single affordable first action that handles either follow-up. A real return contact can restore an option without predicting it, but only within physical timing and direction.

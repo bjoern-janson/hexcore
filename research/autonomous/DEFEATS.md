@@ -407,3 +407,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Old safe topology reports cannot protect physically reopened stops; actual bounded shell can release redundancy only while maintained (1747).
 - Late physical reattachment leaves a real gap, and an exact old shared kernel fails after independent coupling loss (1748–1750).
 - Identical coordinate extrema can conceal lost physical conjunctions; two-direction labels do not imply two truly effective replacement guards suffice beyond a scalar (paired 175).
+
+## 1751–1760 · Genuine return and continuation failure
+- Convex admissibility and exact current support do not imply physically reachable paid contact or monotonically improving actual history (1751–1752). Longer budget does not restore unreachable improving directions in the bounded negative cohort.
+- An authentic stall cannot distinguish a useful retreat from overshooting already correct current scope. Real reserve protects unchanged aftermath only as long as a paid actual return route survives; trail and tether cuts differ (1753–1754).
+- Same scalar output can erase a hidden later physical interface, and even in-scope exact future menus can leave out a new role (1755–1756).
+- Literal symmetry removal is not necessarily a meaningful behavior change, but a true axial edge or independently oriented contact invalidates the old quotient (1757).
+- Real refusal alone does not choose among opposite next choices; truthful prior reading can become stale, and a real transferred lease does not attach to an independent aperture (1758–1759).
+- One reusable actual holder and even a same-location coupled holder cannot implement all old/new placements that need simultaneously live independent contacts (1760).
