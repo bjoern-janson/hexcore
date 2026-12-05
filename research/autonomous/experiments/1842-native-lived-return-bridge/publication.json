@@ -1,0 +1,11 @@
+{
+  "ident": 1842,
+  "slug": "native-lived-return-bridge",
+  "verdict": "An actual anchored returning body can replace separately installed support for some single jobs, but pair deadlines defeat the tested lived medium.",
+  "bundle_sha256": "025c26cf86b71931058939586186ebf5dab6b553a277387ca119f5a30afe46ec",
+  "bytes": 34419,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

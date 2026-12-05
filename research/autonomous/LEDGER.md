@@ -2128,3 +2128,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 184](consolidations/184.md) covers 1831–1840. The [matched latent/forward pair](calibration/paired-184/RESULT.md) checks joint capacity and post-commitment cue scope. Resume at the [frozen 1841 protocol](frontier/1841-protocol.md).
 | 1841 · Physically matching local material is not a safe capture certificate | [Frozen assay and full archive](experiments/1841-native-eager-capture-certificate/) | 54 exact-controllable cases defeat eager matching; one adjacent occupancy bit certifies nine additional cases. | 1841 |
+| 1842 · A returning body can supply its own physical span, not independent simultaneous support | [Frozen assay and full archive](experiments/1842-native-lived-return-bridge/) | 244 sole successes at no extra structure and no bypass, zero paired successes. | 1842 |
