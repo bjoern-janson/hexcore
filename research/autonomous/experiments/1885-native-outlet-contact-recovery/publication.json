@@ -1,0 +1,11 @@
+{
+  "ident": 1885,
+  "slug": "native-outlet-contact-recovery",
+  "verdict": "Real failed contact can improve a repeated task but is sterile without true encounter, and stronger ordinary early routing wins all paired role families.",
+  "bundle_sha256": "3be73596f5993ac22c8fb412dbb5d094e56a3fd98ca2bdb2e9dbfab8dce004ba",
+  "bytes": 51937,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
