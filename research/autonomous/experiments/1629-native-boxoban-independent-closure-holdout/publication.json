@@ -1,0 +1,11 @@
+{
+  "ident": 1629,
+  "slug": "native-boxoban-independent-closure-holdout",
+  "verdict": "An independent externally fixed holdout corroborates irreversible lost correction choices after ordinary closure, while other cases remain unchanged.",
+  "bundle_sha256": "947d159722ab1996ed7fc5fb42531a342b109588d5c6399419a112377671e97f",
+  "bytes": 13821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
