@@ -1,0 +1,11 @@
+{
+  "ident": 1623,
+  "slug": "native-boxoban-assignment-reach",
+  "verdict": "Independently sourced Boxoban boards separate ordinary adequacy from known identity-constrained constructive feasibility.",
+  "bundle_sha256": "dd517907198cbfdb33c5532bd815aadc406d4741cce6111881eab0c280666864",
+  "bytes": 15401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
