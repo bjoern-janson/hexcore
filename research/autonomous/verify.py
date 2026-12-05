@@ -64,6 +64,12 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
                 if mt is None:
                     raise ValueError(f'Invalid seal line in {m}: {line}')
                 target = PurePosixPath(m).parent / mt.group(2).strip()
+                # Study 1539 preserved its original frozen runner under the
+                # explicit historical name. Check its original digest rather
+                # than skipping the seal; the corrected runner has a new seal.
+                if (study == 1539 and m == 'hexcore-native-signed-face-late-scope-v1/FREEZE.sha256'
+                    and mt.group(2).strip() == 'run.py'):
+                    target = target.with_name('run-initial.py')
                 if target.is_absolute() or '..' in target.parts:
                     raise ValueError(f'Unsafe sealed target: {target}')
                 if target.as_posix() not in names:

@@ -35,6 +35,25 @@ class CanonicalNumberingTest(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     verify_zip(path, compressed, study=1221)
 
+    def test_1539_both_original_and_corrected_runner_are_sealed(self):
+        top = 'hexcore-native-signed-face-late-scope-v1/'
+        digest = lambda b: hashlib.sha256(b).hexdigest()
+        with tempfile.TemporaryDirectory() as d:
+            for initial, corrected in ((b'original', b'corrected'), (b'tampered', b'corrected'), (b'original', b'tampered')):
+                p = Path(d) / 'pair.zip'
+                with zipfile.ZipFile(p, 'w') as archive:
+                    archive.writestr(top + 'FREEZE.sha256', digest(b'original') + '  run.py\n')
+                    archive.writestr(top + 'ERRATUM.sha256', digest(b'corrected') + '  run.py\n')
+                    archive.writestr(top + 'run-initial.py', initial)
+                    archive.writestr(top + 'run.py', corrected)
+                if (initial, corrected) == (b'original', b'corrected'):
+                    verify_zip(p, digest(p.read_bytes()), study=1539)
+                    with self.assertRaises(ValueError):
+                        verify_zip(p, digest(p.read_bytes()), study=1538)
+                else:
+                    with self.assertRaises(ValueError):
+                        verify_zip(p, digest(p.read_bytes()), study=1539)
+
 
 if __name__ == '__main__':
     unittest.main()

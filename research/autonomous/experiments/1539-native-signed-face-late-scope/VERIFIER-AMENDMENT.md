@@ -1,0 +1,3 @@
+# Verification amendment for Study 1539
+The archived replay passed byte-for-byte, including reproduction of the rejected initial row assertion. The repository-wide verifier correctly flagged that the frozen checksum originally names the script run.py, while the original frozen script was preserved as run-initial.py and the corrected script took its old name.
+The original archive and every scientific byte remain unchanged. The repository verifier now resolves that one historical frozen member to its archived original name; ERRATUM.sha256 and MANIFEST.sha256 still check the corrected run.py. Replaying the original failure and the corrected results remains required. This is a verification packaging fix, not a second scientific experiment and not a change of interpretation.
