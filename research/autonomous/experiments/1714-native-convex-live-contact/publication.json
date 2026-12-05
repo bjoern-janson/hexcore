@@ -1,0 +1,11 @@
+{
+  "ident": 1714,
+  "slug": "native-convex-live-contact",
+  "verdict": "Actual conserved interpolation protects total passive flow while a named local receipt can vanish even as total service increases.",
+  "bundle_sha256": "3f199f55e38dbb73b32767a88be9927376ed7661671a1bbb3a226d6909ccde75",
+  "bytes": 9433,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

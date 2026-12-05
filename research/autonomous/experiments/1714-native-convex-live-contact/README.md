@@ -1,0 +1,7 @@
+# Conserved nonlinear handoff keeps the overall service while a real local receipt can vanish
+
+Across **1,036** endpoint-connected passive networks, genuine conserved interpolation between the two edge placements never drops total conductance below the fixed endpoints. It even exceeds both end values at an interior allocation in **424** cases. This is the standard Dirichlet variational concavity, not new electrical theory: for fixed terminal values, steady conductance minimizes an affine energy over interior potentials, giving a concave result along the real interpolation.
+
+The conditions cannot be chosen by appearance. Actually releasing a finite stock unit before depositing it (instead of count-conserved interpolation) permits a total service drop below the endpoint floor in **698** fixtures. Even if the stock is perfectly conserved and nominal service improves, a named receipt from an ordinary fixed edge can fall: **320** such opportunities do so. In a literal foil, terminal current rises from 12/11 to 4/3 at the middle while the bridge-edge current falls from 4/11 to **zero**. Preserving useful old service is not the same as preserving the channel that distinguished roles. A total measurement cannot certify that specific local receipt.
+
+The bound assumes actually realized simultaneous conservation, a passive fixed resistor model and unchanged terminal conditions. Ledger and independent physical repeat include both nonlinear successes and the two distinct defeats. `bash replay.sh` preserves the replay.
