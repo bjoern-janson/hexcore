@@ -1,0 +1,11 @@
+{
+  "ident": 1692,
+  "slug": "native-spectral-release-certificate",
+  "verdict": "A two-state exact power equality recognizes when physical rank collapses; it rejects all 444 dangerous model mismatches without receiving topology.",
+  "bundle_sha256": "95d880e2d03b2a8c18fd932cab6d06b78457b2c5c382a8460cc859cc014a45a9",
+  "bytes": 16021,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

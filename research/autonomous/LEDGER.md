@@ -1946,3 +1946,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 169](consolidations/169.md) covers studies 1681–1690 and the [whole-site paired comparison](calibration/paired-169/RESULT.md). Resume from [1691](frontier/1691-protocol.md).
 | 1691 · True multi-edge site release | [Frozen assay and full archive](experiments/1691-native-multiedge-star-release/) | Two conducting ports reduce exactly, but the rank-one formula fails on 444 higher-degree sites; rank-aware estimates agree with literal deletion. | 1691 |
+| 1692 · Exact live certificate for effective single-mode release | [Frozen assay and full archive](experiments/1692-native-spectral-release-certificate/) | Two calibrated states certify 2,258 safe simple inferences and reject all 444 higher-order mismatches without stored graph state. | 1692 |
