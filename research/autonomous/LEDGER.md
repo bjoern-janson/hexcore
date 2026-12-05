@@ -2043,3 +2043,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1770 · Real early contact can strand or prepare a workpiece | [Frozen assay and full archive](experiments/1770-native-warning-earned-actual-prework/) | True source-bound scope can earn compatible prep; ordinary common prep needs no warning and independent future roles defeat source-only mapping. | 1770 |
 
 [Consolidation 177](consolidations/177.md) covers 1761–1770, including [paid dwell and independent occupancy](calibration/paired-177/RESULT.md). Resume from [1771](frontier/1771-protocol.md).
+| 1771 · Common prework in actual ordinary transit | [Frozen assay and full archive](experiments/1771-native-in-transit-compatible-prework/) | Mandatory later delivery can destroy options; authentic alternate path can keep 213 or pay to drop to141. | 1771 |

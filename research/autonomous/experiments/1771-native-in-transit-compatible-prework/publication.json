@@ -1,0 +1,11 @@
+{
+  "ident": 1771,
+  "slug": "native-in-transit-compatible-prework",
+  "verdict": "Travel can hold an actual common workpiece but mandatory docking can preclude lawful service; a real selective diversion can preserve the option.",
+  "bundle_sha256": "5cdebd96ce0ef634f6f52adc207fb2658fee0c68768ef5f277d175e1319eef11",
+  "bytes": 23450,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
