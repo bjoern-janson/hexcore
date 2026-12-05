@@ -466,3 +466,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 186 · A retained operation needs its actual scope, motion phase, and old context
 
 [Consolidation 186](consolidations/186.md) and [paired replay](calibration/paired-186/RESULT.md). In the finite vertex-exclusive patch, disjoint labeled boundary matchings with externally forbidden mouths form an exact one-phase contextual routing signature. A physical reservation may reduce the domain, but preserving every old job somewhere does not keep every original feasible exterior/job combination. Actual buffer recourse can preserve these world-specific obligations rather than exclude the hard worlds. Old and new independently active guards remain real concurrent duties unless actual shared position or genuine completion changes the geometry.
+
+## 187 · Rank which future options remain after installing a real capability
+
+[Consolidation 187](consolidations/187.md) and [paired replay](calibration/paired-187/RESULT.md). In two distinct finite substrates an actual early usable format increases tightly timed options while losing independent readiness. A real reclaim path can retain conditional choice over future role without making simultaneous uses possible. Demonstrated deadline-specific benefits do not transfer to longer times or a new type merely because the same body was previously useful.

@@ -1,0 +1,109 @@
+Authenticated research commit: ca6e9db3d6fdc306a12893306146b86c8e00c8bd
+Verified 41 canonical blobs against the isolated replay tree (pins companion).
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1861-native-symmetric-contact-born-router: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+pores1861.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1862-native-functional-grain-redeployment: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+pores1861.py: OK
+redeploy1862.py: OK
+raw.json: OK
+check.py: OK
+verify1853.py: OK
+verification.json: OK
+replay.sh: OK
+1863-native-simultaneous-route-witness: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1864-native-reassigned-route-witness: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+PHYSICAL-COMPLETION.md: OK
+PHYSICAL-COMPLETION.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+diagnostic-readiness-only.py: OK
+diagnostic-readiness-only.json: OK
+1865-native-refusal-and-detour-acquisition: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1866-native-reciprocal-detour-acquisition: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1867-native-common-live-detour-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1868-native-opposed-contact-shared-prefix: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+RATED-CONTACT-CORRECTION.md: OK
+RATED-CONTACT-CORRECTION.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+diagnostic-rated-clock.py: OK
+diagnostic-rated-clock.json: OK
+1869-native-reclaimable-formed-prefix: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+formation1868.py: OK
+source1868-poses.json: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1870-native-lived-wedge-formation-reclaim-integration: archive + 2 internal seals and replay passed
+10 verified studies
+Separately verified unchanged main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7

@@ -67,3 +67,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 185 pair](calibration/paired-185/RESULT.md): retrospective sham wins mostly disappear against a cheaper actual control. Fresh held-out geometries show real additional selection opportunities but no tested simple fitted gate captures them. Physical extra hold or rated reversal is a different remedy from finding a predictor. No permanent allocation change.
 
 [Consolidation 186 pair](calibration/paired-186/RESULT.md): retrospective complete labeled catalogs hide loss of feasible original exterior/job combinations. Fresh actuator cases distinguish physically deferring a real accepted payload from blocking an admitted early world. Measured budgets matched, with no change to permanent retrospective investment.
+
+[Consolidation 187 pair](calibration/paired-187/RESULT.md): archived material preparations sometimes add and remove different future roles at once. New physically installed truth gates show a comparable early deadline advantage with separately demonstrable loss of ready spare, then lose the advantage at longer checked horizons. No standing allocation changed.

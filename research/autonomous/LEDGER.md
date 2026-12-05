@@ -2161,3 +2161,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1868 · Actual opposing contacts can carry side history, but immobilize real stock | [Frozen assay and full archive](experiments/1868-native-opposed-contact-shared-prefix/) | Both-side mounts form; explicit ordinary ties, untouched stock preserves much more scope. | 1868 |
 | 1869 · Reclaimable material can preserve contingent, not independent simultaneous, options | [Frozen assay and full archive](experiments/1869-native-reclaimable-formed-prefix/) | Truthful conditional equals ordinary; reversible real prep adds 192; one body cannot cover both roles at once. | 1869 |
 | 1870 · Formation and real reclaim compose but lose to ordinary loose stock | [Frozen assay and full archive](experiments/1870-native-lived-wedge-formation-reclaim-integration/) | 76 gains over held formation; ordinary loose stock wins 25 against one reverse case. | 1870 |
+
+[Consolidation 187](consolidations/187.md) covers 1861–1870. [Matched future-option audit](calibration/paired-187/RESULT.md); resume at the [frozen 1871 protocol](frontier/1871-protocol.md).

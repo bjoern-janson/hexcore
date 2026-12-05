@@ -571,3 +571,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1861, can symmetric ordinary contacts form a reusable routing relation?
 
 [Consolidation 186](consolidations/186.md) closes the current boundary-work line with a one-phase certificate and priced actual overlap. The [next frozen experiment](frontier/1861-protocol.md) tests locally formed real connections, physical disturbance, and a genuinely novel pair of later jobs. Compare strong ordinary local flow and geometry under the same observations and paid movements. Next consolidation at 1870.
+
+## Current: 1871, can symmetric ordinary material collision form a reusable operator?
+
+[Consolidation 187](consolidations/187.md) closes the current formation/reclaim line with the stronger ordinary ready-stock comparison. The [next frozen assay](frontier/1871-protocol.md) changes substrate to local moving-body collision and contact; evaluate actual generated truth tables, recurrence, held-out composition and minimal supplied clock/tie-break structure. Next consolidation at 1880.
