@@ -1,0 +1,11 @@
+{
+  "ident": 1946,
+  "slug": "native-return-formed-spur-closure",
+  "verdict": "Bounded passive physical closure after scoped blind return; changed roles and conventional paid marker dominate overall.",
+  "bundle_sha256": "46f14a39c5dac7314ae6f4053ffe267798e9e36ca42efbf9fd128b08fe220ab8",
+  "bytes": 19602,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
