@@ -1,0 +1,3 @@
+# Fixture amendment before new generation
+
+The exact upstream path `unfiltered/test/001.txt` returned not found at the frozen Boxoban commit. No search began. Use the first eight board IDs of `unfiltered/train/001.txt` (0–7) instead, same repository commit and parser. These are fresh to this Hexcore protocol, not a claim that the broad Boxoban train distribution is a benchmark holdout. The previously unavailable path remains in the archived prospective protocol. Source Git blob: `ba4d4a01f14903159444fd6b5b9c64113aabd430`; the selected slice is preserved byte-for-byte as supplied by the connector. Do not select or replace a board based on solved outcomes.
