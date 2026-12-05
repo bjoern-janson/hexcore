@@ -1,0 +1,7 @@
+# A real one-grain detour may not have enough room to work
+
+Within the same 38 complete observed-field-certified configurations, direct transfer succeeds in 30. A real third contact that may temporarily hold only **one** grain gives no additional complete solution, even to the exact monotone planner. Holding **two** grains makes 33 reachable, and unbounded intermediate occupancy recovers all 38. This is a physical staging requirement under the declared proof-conditioned action menu, not an information deficit an electrolytic sensor or selection rule could solve alone.
+
+A plain present-state rule with reachable third occupancy, preferring to clear the third contact, completes **34** versus direct 30 by deadline 16. One forward order on the same unlimited stock also completes 34. No persistent move history is needed for either constructive positive, because each allowed actual change strictly decreases the remaining physical transport potential (2 x_{source}+x_{third}). However, the local order still misses four actual feasible paths; the bounded occupancy guard does not show general autonomous choice.
+
+The positive integration uses an existing real conducting contact; additional **temporary occupancy** there, not extra units or foresight, supplies the critical affordance. Old nominal and named receipt are certified through each conserved physical transition, not through an unspecified pause with a missing unit. Independent real resistance replay verifies the retained completion and stall paths. `bash replay.sh` preserves the replay.

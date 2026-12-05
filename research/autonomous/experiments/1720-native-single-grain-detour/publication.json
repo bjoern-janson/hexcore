@@ -1,0 +1,11 @@
+{
+  "ident": 1720,
+  "slug": "native-single-grain-detour",
+  "verdict": "A single real detour grain cannot add any certified solutions here; two or more provide new constructive capacity and a present-only rule exploits part of it.",
+  "bundle_sha256": "353e5d700c87b50426b214b2b832da47a1928ee774e193da30a9947a4fbedf2d",
+  "bytes": 20026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
