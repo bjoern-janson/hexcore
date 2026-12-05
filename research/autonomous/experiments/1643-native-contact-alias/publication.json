@@ -1,0 +1,11 @@
+{
+  "ident": 1643,
+  "slug": "native-contact-alias",
+  "verdict": "First-contact alias survives; latest one or two were not defeated under the exact 16-action horizon.",
+  "bundle_sha256": "76d4fa39c69a0d79f3f985173c57eadfa627da2c3212c2009dcad94f7062f85a",
+  "bytes": 8352,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

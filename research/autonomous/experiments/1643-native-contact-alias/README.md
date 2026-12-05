@@ -1,0 +1,5 @@
+# The contact register is not yet defeated in the frozen short histories
+
+At four independently priced closure poses, the good body can be repaired in 15–16 physical steps, while the tag in the corner is unreachable at any price. Two fixtures produce actual same-start, same-paid-work aliases when no contact is retained, and one retains even the same **first** contact. Each literal foil has identical final observable state; hidden labels explain the distinct continuation. None of the four exhaustively compared record sets within 16 old actions and eight pushes contains a collision for the most recent contact or the latest two. No insertion cap was hit. This is bounded survivor evidence, not a proof that the most recent contact decides constructive availability in arbitrary histories. No prospective classifier or adaptive controller was supplied or tested.
+
+The independent checker replays the two actual paths, proves the corner's ordinary-push restriction directly and replays the positive late path. A next falsifier is a physically repeatable two-push cycle after a known alias, not choosing a classifier on these four cases.
