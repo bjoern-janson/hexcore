@@ -1,0 +1,11 @@
+{
+  "ident": 1920,
+  "slug": "native-lived-old-return-band-integration",
+  "verdict": "Actual already required old receipts can substitute additional probe trips within stable geometry; they do not prove new constraints or beat same-resource fully current ordinary control.",
+  "bundle_sha256": "4899209f34c6ab9ef43ce5229d2bbd0c122b3ebf90d89b4c013937d43d8e8b24",
+  "bytes": 312959,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
