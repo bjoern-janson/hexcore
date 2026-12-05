@@ -1,0 +1,11 @@
+{
+  "ident": 1627,
+  "slug": "native-boxoban-constitutive-read",
+  "verdict": "A true push can both observe and help, but on tested external duty states the same commitment can exhaust safe later branches.",
+  "bundle_sha256": "1b30a6555d684de35afb69ad0719f86533549e719e9404d1061cb65b69f20f74",
+  "bytes": 18365,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
