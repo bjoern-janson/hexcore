@@ -1,0 +1,11 @@
+{
+  "ident": 1710,
+  "slug": "native-deposit-is-receipt",
+  "verdict": "Same real conducting unit embodies the return receipt in all frozen tests, eliminating separately written memory but requiring protected socket scope.",
+  "bundle_sha256": "fd33bc0ac708a2ef62f68099c6d0f8cd7f80ee8b2d5a915ac0482b8c6da0cc76",
+  "bytes": 15597,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
