@@ -1,0 +1,11 @@
+{
+  "ident": 1539,
+  "slug": "native-signed-face-late-scope",
+  "verdict": "One retained bit needs genuine later A access for both B branches; recontact pays geometry and work.",
+  "bundle_sha256": "b2038659f46f69c0f43024aa89e003411397ae1de17d945d0f8405af04466665",
+  "bytes": 26357,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

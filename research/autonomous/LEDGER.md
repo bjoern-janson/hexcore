@@ -1542,6 +1542,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1536 · native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment | [Frozen assay and full archive](experiments/1536-native-split-use-scarcity-binding-relief-live-operator-passing-staged-contact-replaces-whole-alignment/) | Real staged local contacts enact full nonlinear paired output without simultaneous shape alignment. | 1536 |
 | 1537 · native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure | [Frozen assay and full archive](experiments/1537-native-split-use-scarcity-binding-relief-live-operator-passing-scoped-handoff-without-full-reclosure/) | Scoped handoff can skip full intermediate release only when actual old service permits it. | 1537 |
 | 1538 · native-split-use-scarcity-binding-relief-live-operator-passing-donor-face-carries-authentic-interim | [Frozen assay and full archive](experiments/1538-native-split-use-scarcity-binding-relief-live-operator-passing-donor-face-carries-authentic-interim/) | Real donor face trades separate pilot for physical travel and old duty. | 1538 |
+| 1539 · Signed face vs authentic later access | [Frozen assay and full archive](experiments/1539-native-signed-face-late-scope/) | Restore exactness without the extra aperture only where real late contact and return are affordable. | 1539 |
 
 ## Consolidation rule
 
