@@ -1,0 +1,11 @@
+{
+  "ident": 1952,
+  "slug": "native-incident-change-keeps-relative-state",
+  "verdict": "Bounded genuine local updates keep relative memory fresh; untargeted parity detects odd loss but cannot restore or detect even alias.",
+  "bundle_sha256": "a65bda5a97c36f89df4b5b38c928bbe149c52578895090abe31d0a0076a161a9",
+  "bytes": 11530,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

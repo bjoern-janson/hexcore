@@ -2260,3 +2260,4 @@ Consolidation 194 verified studies 1931–1940 and compared latent schedule supp
 
 Consolidation 195 verified studies 1941–1950 and compared latent adaptive probing with independently generated real probe graphs and cuts. See [consolidation](consolidations/195.md) and [paired replay](calibration/paired-195/RESULT.md).
 | 1951 · Walking agreement probe | [Frozen assay and full archive](experiments/1951-native-walking-agreement-probe/) | Actual walking parity replaces a stored address in scope; twin fresh contacts recover some hidden local flips at real cost. | 1951 |
+| 1952 · Incident change keeps relative state | [Frozen assay and full archive](experiments/1952-native-incident-change-keeps-relative-state/) | Real incident toggles keep relative memory current; one missing reports inconsistency, two can alias, and ordinary fresh replacement ties. | 1952 |
