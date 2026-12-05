@@ -1,0 +1,11 @@
+{
+  "ident": 1761,
+  "slug": "native-positioned-rotation-reserve",
+  "verdict": "Conserved material can form natural reserve only where it can physically occupy the needed width; local primary clustering often loses another old option.",
+  "bundle_sha256": "03d7cb70e97bd312650bcb00829ecc4fff289ad5455061d17c1908c9c4c983dd",
+  "bytes": 11281,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

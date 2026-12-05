@@ -2031,3 +2031,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1760 · Two local pulls can require two simultaneous leases | [Frozen assay and full archive](experiments/1760-native-double-axial-lease-integration/) | Same 336 local without overlap; with overlap one reusable129, true widened geometry336 through two simultaneous contacts. | 1760 |
 
 [Consolidation 176](consolidations/176.md) covers 1751–1760 and the [paired physically retained width](calibration/paired-176/RESULT.md). Resume from [1761](frontier/1761-protocol.md).
+| 1761 · Actual contact width must come from conserved stock | [Frozen assay and full archive](experiments/1761-native-positioned-rotation-reserve/) | Unknown actual directions defeat the original stock/old-B coverage; independent bypass helps only if the previous B pin is truly no longer needed. | 1761 |
