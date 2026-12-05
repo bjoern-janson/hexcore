@@ -1,0 +1,11 @@
+{
+  "ident": 1772,
+  "slug": "native-carry-back-unaccepted-prework",
+  "verdict": "An authentic existing empty return can replace a new diversion, but occupied return, real clearance and paid drag defeat the substitution.",
+  "bundle_sha256": "cb6057c6a375bf162ee5e7fc86c124b402038e28e032ca349b7f1bb3f1710ca4",
+  "bytes": 17385,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

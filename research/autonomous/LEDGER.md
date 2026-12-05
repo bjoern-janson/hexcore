@@ -2044,3 +2044,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 177](consolidations/177.md) covers 1761–1770, including [paid dwell and independent occupancy](calibration/paired-177/RESULT.md). Resume from [1771](frontier/1771-protocol.md).
 | 1771 · Common prework in actual ordinary transit | [Frozen assay and full archive](experiments/1771-native-in-transit-compatible-prework/) | Mandatory later delivery can destroy options; authentic alternate path can keep 213 or pay to drop to141. | 1771 |
+| 1772 · Genuine old return carries the refused work | [Frozen assay and full archive](experiments/1772-native-carry-back-unaccepted-prework/) | Uses real existing empty return instead of new diversion; loaded, late, or clearance-blocked return loses. | 1772 |
