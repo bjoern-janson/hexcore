@@ -1,0 +1,11 @@
+{
+  "ident": 1838,
+  "slug": "native-return-hub-capacity",
+  "verdict": "A true common berth replaces installed pair linkage only with enough real inbound and outbound throughput, delivery time and substitutability.",
+  "bundle_sha256": "f9bf930d7d055feeaea8f6914c098077575708eee1e1abfc335fd7e65c21ef23",
+  "bytes": 15442,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
