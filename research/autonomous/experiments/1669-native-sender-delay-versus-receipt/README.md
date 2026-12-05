@@ -1,0 +1,5 @@
+# A shared send delay replaces some receiver memory, but not all
+
+Without a latch, immediate direct cues overlapping a common actual walk preserve **22** of the original 181 opportunities. One fixed sender delay, the same regardless of hidden role, increases this to **31**. A waiting one-bit receiver preserves **38**. Thus a real common launch delay recovers nine of the sixteen memory-dependent opportunities, but misses seven. This is measured in already-priced literal work, not assumed perfect clock overlap.
+
+Role-specific delayed emission exactly matches the receiver latch on all tested opportunities: for each source it produces the same release time `max(actor arrival, signal arrival)`. That is a relocation, not elimination. It presumes the sender knows the correct branch's actual latency and holds its information until the appropriate emission; a fixed clock cannot supply that for all possible branches. No extra actuator or shared global clock is claimed to emerge. Independent literal walks, routed pulse paths and continuation checks are in `bash replay.sh`.

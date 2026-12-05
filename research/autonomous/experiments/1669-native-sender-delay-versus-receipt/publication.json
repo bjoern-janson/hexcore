@@ -1,0 +1,11 @@
+{
+  "ident": 1669,
+  "slug": "native-sender-delay-versus-receipt",
+  "verdict": "Common sender delay retains 31 windows vs 38 with one receiver bit; role-aware actuation timing merely relocates it.",
+  "bundle_sha256": "ff5894caf26232143d06a0a954888ba575dcd23685e4e2a6b91cf43c1e9e488d",
+  "bytes": 20250,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
