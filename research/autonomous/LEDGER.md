@@ -2041,3 +2041,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1768 · True earliest pressure can bound a safe lease | [Frozen assay and full archive](experiments/1768-native-physical-warning-distance-lease/) | Real disclosed delay supports conditional admission, but true shortcut or hidden simultaneous old input defeats merely current headroom. | 1768 |
 | 1769 · Actual early precursor versus old payload | [Frozen assay and full archive](experiments/1769-native-warning-before-load/) | Faster true warning helps some scoped families; one real common prep step often wins, and hidden old load defeats the signal. | 1769 |
 | 1770 · Real early contact can strand or prepare a workpiece | [Frozen assay and full archive](experiments/1770-native-warning-earned-actual-prework/) | True source-bound scope can earn compatible prep; ordinary common prep needs no warning and independent future roles defeat source-only mapping. | 1770 |
+
+[Consolidation 177](consolidations/177.md) covers 1761–1770, including [paid dwell and independent occupancy](calibration/paired-177/RESULT.md). Resume from [1771](frontier/1771-protocol.md).

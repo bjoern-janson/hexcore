@@ -47,3 +47,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 175 paired comparison](calibration/paired-175/RESULT.md): reconstruct exact continuous scope from 777 actual scalar proof contexts, then test a genuine second oriented coordinate on the same context pattern. Independent physical counterexamples defeat projection-only motion preservation; no permanent allocation change.
 
 [Consolidation 176 paired comparison](calibration/paired-176/RESULT.md): retrospective actual gate windows reveal unused need for separate protection under declared clockwise motion; prospective true independent opposite rotation defeats this natural reserve in all matched zero-hold cases. No permanent effort allocation change.
+
+[Consolidation 177 paired comparison](calibration/paired-177/RESULT.md): retrospective common prep positive understood as a truly timed occupancy interval; a genuinely independent named old fixture makes content-compatible early storage unsafe, and one real extra pocket does not recover the bounded guarantee under its retrieval time. No permanent allocation change.

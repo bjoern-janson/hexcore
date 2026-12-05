@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Compatible early work still needs a place to wait](research/autonomous/consolidations/177.md). An actual common step can be worth more than a warning about later demand, but physical occupancy and real handoff time determine whether doing that work early preserves or eliminates options.
+
 - [A correctable machine may have to take a worse next step](research/autonomous/consolidations/176.md). Some genuinely convex physical jobs have no affordable or even unpriced monotone route to the best actual contact; a paid genuine return can make local exploration safer only while its scope remains alive.
 
 - [The same visible limits can still conceal different physical choices](research/autonomous/consolidations/175.md). Some real guard contacts are redundant on a genuinely shared coordinate; a nominally equivalent two-coordinate system can admit the wrong joint motion. A true local attachment and actual scope, not a stored summary alone, carry the surviving guarantee.

@@ -415,3 +415,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Literal symmetry removal is not necessarily a meaningful behavior change, but a true axial edge or independently oriented contact invalidates the old quotient (1757).
 - Real refusal alone does not choose among opposite next choices; truthful prior reading can become stale, and a real transferred lease does not attach to an independent aperture (1758–1759).
 - One reusable actual holder and even a same-location coupled holder cannot implement all old/new placements that need simultaneously live independent contacts (1760).
+
+## 1761–1770 · Real co-use, admission and prepared occupancy
+- Same conserved gate count and genuinely local widening are not two supplied scopes; simple contact-driven clustering can spend the other old option (1761).
+- Timer-based retirement and task stopped only by assumption fail genuine old life, and returning the same retired body cannot serve two spatially separated old and new loads at once (1762–1763).
+- Genuine dual faces on one body remain bounded by peak sum, independent cuts, physical withdrawal rights, and continuity through real transport (1764–1766).
+- True instantaneous spare pressure cannot certify continued contention-free coexistence; hidden source, real shortcut/warning delay and changing physical scope defeat previously correct reports (1767–1769).
+- Correctly reading old path does not choose next independent role. Common compatible prework removes the warning requirement only if it can occupy the relevant physical setup space at the right time (1770 and paired 177).
