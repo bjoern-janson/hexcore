@@ -1602,6 +1602,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1596 · Reserve stops and deadband | [Frozen assay and full archive](experiments/1596-native-reserve-stops-deadband/) | Real static guard laws match exact stock within calibrated envelopes, not arbitrary widening. | 1596 |
 | 1597 · Slew limiter and obligation transfer | [Frozen assay and full archive](experiments/1597-native-slew-limiter-obligation-transfer/) | Real environmental bound saves stock only within actual service deadlines and explicit cancellation scope. | 1597 |
 | 1598 · Slew-aware obligation order | [Frozen assay and full archive](experiments/1598-native-slew-aware-obligation-order/) | Real neutral prepositioning can preserve next-demand options, not authorize silent omission. | 1598 |
+| 1599 · Neutral preparation under cuts | [Frozen assay and full archive](experiments/1599-native-neutral-preposition-under-cuts/) | Real future corridor cuts beat a nominal midpoint; genuine bypass may restore a shared state. | 1599 |
 
 ## Consolidation rule
 

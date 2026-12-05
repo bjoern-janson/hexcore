@@ -1,0 +1,11 @@
+{
+  "ident": 1599,
+  "slug": "native-neutral-preposition-under-cuts",
+  "verdict": "Unknown true cuts can empty the shared prepared scope, recoverable only with actual alternate reach or early disclosure.",
+  "bundle_sha256": "2c19b2c2470a30e8463a3cb6ab9692cff30dc7e49cd2fed09c24d718b44d673c",
+  "bytes": 13461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
