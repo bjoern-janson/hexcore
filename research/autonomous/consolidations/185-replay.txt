@@ -1,0 +1,98 @@
+Authenticated research commit: 1064d0a7d17910022a7a50ec7c2aa37ccf4680de
+Verified 41 canonical blobs against the isolated replay tree (pins companion).
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1841-native-eager-capture-certificate: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1842-native-lived-return-bridge: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1843-native-lived-bridge-handoff: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+BOOT-CORRECTION.md: OK
+BOOT-CORRECTION.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+diagnostic-cold-mount.py: OK
+diagnostic-cold-mount.json: OK
+1844-native-recurring-bridge-phase: archive + 3 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1845-native-neutral-bridge-refresh: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1846-native-unannounced-bridge-renewal: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1847-native-common-parking-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1848-native-signed-prework-scope: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1849-native-return-driven-common-prework: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1850-native-lived-prework-integration: archive + 2 internal seals and replay passed
+10 verified studies
+Separately verified unchanged main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7

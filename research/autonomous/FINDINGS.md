@@ -458,3 +458,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 184 · A physical resource reduction must survive actual joint demand
 
 [Consolidation 184](consolidations/184.md) and [paired replay](calibration/paired-184/RESULT.md). True arrival timing can replace active spare stock; a paid hub can replace a dense intersite mesh; an optional real local branch can genuinely remove two crossings. These statements require different resource and timing contracts. Serial retool work moves into a shaped exit interaction rather than disappearing, and an independent ordinary setter matches that integration. Current readiness, each independent resource budget, and each separately feasible future role are all weaker than one physically affordable contingent policy.
+
+## 185 · Work genuinely made shareable in advance can preserve options without forecasting
+
+[Consolidation 185](consolidations/185.md) and [paired replay](calibration/paired-185/RESULT.md). Exact feasibility under each recurring calendar can fail under any unannounced mixture of the same legal gaps. A real, compatible before-cue pre-stroke repairs a minimal instance without predicting the arrival. Shape-specific motion and consumed hold margins expose distinct defeaters. Real anchor renewal and true common work sometimes coexist, but the simpler no-prep actual rule outperforms the tested combined trigger globally in its frozen family.

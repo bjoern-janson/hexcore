@@ -2137,3 +2137,5 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1848 · Each fixed role can be prepared for while the independently mixed family cannot | [Frozen assay and full archive](experiments/1848-native-signed-prework-scope/) | Ten signed failures with both fixed roles viable; genuine neutral prep restores each. | 1848 |
 | 1849 · Actual return can trigger real prework within a limited physical scope | [Frozen assay and full archive](experiments/1849-native-return-driven-common-prework/) | Arrival beats its sham in six; against tuned elapsed timer wins five and misses ten. | 1849 |
 | 1850 · Charged support and prework sometimes compose, but simple prework loses across the mix | [Frozen assay and full archive](experiments/1850-native-lived-prework-integration/) | Seven exact additional regimes; separate support adds 14; low-cost no-prep trigger wins overall. | 1850 |
+
+[Consolidation 185](consolidations/185.md) covers 1841–1850. [Matched recognition audit](calibration/paired-185/RESULT.md); resume at the [frozen 1851 protocol](frontier/1851-protocol.md).
