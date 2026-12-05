@@ -1,0 +1,11 @@
+{
+  "ident": 1825,
+  "slug": "native-timed-return-as-standby",
+  "verdict": "A true timed return contact can replace optional recorded age in scoped next work; physical stock, port availability and cumulative deadlines remain separate.",
+  "bundle_sha256": "dbbb9d8bc07ea7fe4d52dece507c128444580eb85f3a58a000c57ea8a62b4760",
+  "bytes": 7666,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
