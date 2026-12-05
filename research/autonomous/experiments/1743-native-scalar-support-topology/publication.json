@@ -1,0 +1,11 @@
+{
+  "ident": 1743,
+  "slug": "native-scalar-support-topology",
+  "verdict": "Interval geometry, not one coordinate, removes higher-order conflicts; clipping real second faces loses useful true options.",
+  "bundle_sha256": "626cccb5120ba783eacfd65e379038f98c489b8d4f52d2aaebaff3adce649e7f",
+  "bytes": 9083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
