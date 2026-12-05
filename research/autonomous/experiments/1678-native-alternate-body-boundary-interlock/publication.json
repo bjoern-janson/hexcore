@@ -1,0 +1,11 @@
+{
+  "ident": 1678,
+  "slug": "native-alternate-body-boundary-interlock",
+  "verdict": "One supplied protected category matches two in necessary retirement guard; all-body guard kills duty, and the narrow guard alone does not ensure reach.",
+  "bundle_sha256": "fac226e06c9248654f719001d4a4e2528b6f7ce52a123a71319e00461162cad8",
+  "bytes": 15817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

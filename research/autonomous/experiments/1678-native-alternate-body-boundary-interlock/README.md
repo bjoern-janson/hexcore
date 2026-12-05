@@ -1,0 +1,5 @@
+# A one-class local interlock removes premature retirement, not other obstructions
+
+A supplied physical mark identifies only the alternate that could be needed later. A local interlock prevents that crate from being pushed out of the interior. Protecting both eligible crates yields **exactly the same first costs**: the primary is already constrained by its current interior target. Protecting every crate stops every first completion because the actual corner duty requires one crate to enter the boundary.
+
+There are **14,267** guarded first completions within 50 across the old matched cases. The cheapest guarded path preserves the actual alternate within 50 on **10,543**, equaling the exact later-aware oracle on this cohort, but the other **3,724** guarded finishes still cannot serve the alternate. The interlock removes a specific premature commitment error, not lack of an executable later route under the actual walls. We did not price building or sensing the local mark, and its truthful eligibility is supplied, not inferred. Independent literal checks validate guarded action, shortest work, and later absence or success. `bash replay.sh` preserves the replay.
