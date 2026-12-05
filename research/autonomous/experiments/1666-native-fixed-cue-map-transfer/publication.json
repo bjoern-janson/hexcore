@@ -1,0 +1,11 @@
+{
+  "ident": 1666,
+  "slug": "native-fixed-cue-map-transfer",
+  "verdict": "Exhaustive fixed-map training is 18/19 versus 14/29 held out at one cue unit; no fixed map reaches the state-specific upper.",
+  "bundle_sha256": "c3dd4e474cf3d084ab36089cf50bf96e3abf7d71f137ce091a5288a7b3d9a50a",
+  "bytes": 22180,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

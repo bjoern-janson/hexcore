@@ -1,0 +1,5 @@
+# A fixed one-bit map does not replace state-specific cue semantics
+
+The best trained physical bit partitions all eight possible interior crate sites once. With one paid unit per cue it succeeds on **18 of 19** full-cue opportunities in the first goal family, then **14 of 29** when moved unchanged to the second. At zero cue price it scores 73/84 then 62/97. Even the retrospective best single map scores only **45 of 48** paid opportunities across both families and does not generalize as a trained policy. Complementary encodings were treated as equal, so all 128 distinct fixed maps were covered.
+
+A bit can be sufficient for every individually known state and still lack a single portable meaning. A fixed geometry convention can lose the locally important distinction even though the number of bits is sufficient. The two physical cue variables and actuation costs do not change; the map had supplied semantics. Independent set checks recompute all maps from the exact branch-price masks. `bash replay.sh` preserves both training and holdout and its audit.
