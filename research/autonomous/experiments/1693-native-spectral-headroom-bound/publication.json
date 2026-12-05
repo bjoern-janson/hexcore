@@ -1,0 +1,11 @@
+{
+  "ident": 1693,
+  "slug": "native-spectral-headroom-bound",
+  "verdict": "A physical lower spectral limit permits certifying some residue with one reading; without it arbitrarily similar safe probes can hide opposite true service.",
+  "bundle_sha256": "c5343931f1e365269a6540171e7950c2598fa2846a24b76900bd7fda5efe8645",
+  "bytes": 17015,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

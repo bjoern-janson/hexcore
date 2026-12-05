@@ -1,0 +1,9 @@
+# Finite readout precision cannot guarantee future service without a physical margin
+
+Two literal passive circuits can agree arbitrarily closely across **every** safe probe level g≥1, including their measured local power derivative, and still land on opposite sides of the release floor. A permanent 1/2-conductance path and a scaled series branch with conductance (1/2)g/(g+epsilon) differ by at most epsilon/2 in G and G′ on that entire interval. After release the physical circuits retain 3/4 versus 1/4. The hidden branch needs a legitimately large available conductance ratio; nothing disappears if that ratio is independently bounded. Independent physical replay confirms this family at all 32 frozen epsilon values.
+
+A known spectral margin can replace further probing. If every active pole λ is at least ell>0, the positive-resolvent representation gives
+`G(0) >= max(0, G(g) - g(1+g/ell)D(g))`.
+For a mode −K/(g+λ), the actual drop to zero is gK/[λ(g+λ)], or g(1+g/λ) times its measured derivative K/(g+λ)². A linear mode contributes g times its slope. The terms are nonnegative, so the bound follows term by term and is tight on a single mode at ell.
+
+In 120 frozen declared-margin fixtures, **72** actual releases meet service floor 1/2. Baseline conductance plus one live power derivative certify **39** exactly and **33** under a conservative ±1/1000 reading convention, with no false approval. The remaining cases are unpaid uncertainty, not proven impossible release. An optimistic bound caused no threshold error inside this grid; the distinct weak-path family directly defeats treating such a margin as available without a physical premise. As one realizable sufficient premise, actually shunting each scaled coefficient with a fixed parallel conductance of at least ell times its weight enforces the relevant matrix domination. That pays for extra material, not just knowledge. Reproduce the literal checks with `bash replay.sh`.
