@@ -1,0 +1,11 @@
+{
+  "ident": 1566,
+  "slug": "native-invasive-evidence-comparison",
+  "verdict": "A finer physical sensor can close a needed action; equal-time observation refinement alone does not rank executable correction.",
+  "bundle_sha256": "3b2d289689aa71ab24f869b2b27df845ddbf90899b9a9e0a5dfc30ee363aa13a",
+  "bytes": 152172,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

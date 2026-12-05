@@ -1569,6 +1569,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1563 · Temporal gate slot affordance | [Frozen assay and full archive](experiments/1563-native-temporal-gate-slot-affordance/) | Real switched seat restores repertoire with fewer installed gates, only when duty and finite access permit. | 1563 |
 | 1564 · Return-driven selector | [Frozen assay and full archive](experiments/1564-native-return-driven-selector/) | Real co-motion fits some tight scopes, but conditional or compulsory turns lose controllability. | 1564 |
 | 1565 · Budgeted policy retention | [Frozen assay and full archive](experiments/1565-native-budgeted-policy-retention-hypergraph/) | Exact feasible-policy hypergraph separates early access, real execution and broader future value. | 1565 |
+| 1566 · Invasive evidence comparison | [Frozen assay and full archive](experiments/1566-native-invasive-evidence-comparison/) | Real sensor scope can defeat service despite more useful information; true reversible re-seat can restore. | 1566 |
 
 ## Consolidation rule
 
