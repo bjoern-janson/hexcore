@@ -1,0 +1,11 @@
+{
+  "ident": 1852,
+  "slug": "native-live-shunt-move-ablation",
+  "verdict": "Current touch differs on the larger substrate but does not beat occupancy; true intermediate geometry controls continuous old service.",
+  "bundle_sha256": "993b458f417c042cc83d2b5dc1de17bb5c56f498d82409f98943b70beab19b51",
+  "bytes": 12230,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
