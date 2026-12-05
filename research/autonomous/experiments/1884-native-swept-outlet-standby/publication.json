@@ -1,0 +1,11 @@
+{
+  "ident": 1884,
+  "slug": "native-swept-outlet-standby",
+  "verdict": "A real sweep can preserve temporal options a fixed pose lacks, but costs genuine waiting/movement and loses to ordinary role-directed actuation.",
+  "bundle_sha256": "f7392ed0ea1c2429fc0bedb3c6128f50173a0ef137815c9466c5eeeb6dca1889",
+  "bytes": 56287,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
