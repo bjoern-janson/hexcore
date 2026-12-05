@@ -1,0 +1,11 @@
+{
+  "ident": 1960,
+  "slug": "native-receipt-owned-gauge-scope",
+  "verdict": "Exact physical scope versus capacity trade-off for a temporally exclusive receiving gauge.",
+  "bundle_sha256": "f4bf59188a28582b6b7caf28092339157aaec6cd9fca3f8605f7e42c6bb043fe",
+  "bytes": 10192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
