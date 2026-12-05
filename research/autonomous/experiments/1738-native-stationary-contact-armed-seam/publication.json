@@ -1,0 +1,11 @@
+{
+  "ident": 1738,
+  "slug": "native-stationary-contact-armed-seam",
+  "verdict": "A stationary authentic trigger removes stage selection and recovers more true recurrence; spent and retained gates tie on this bounded cohort.",
+  "bundle_sha256": "bec6b845354b556e406abc0b07c9031faac6c85b0e517354c342333fca0135fc",
+  "bytes": 38745,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
