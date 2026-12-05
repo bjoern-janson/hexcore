@@ -1945,3 +1945,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1690 · Strengthening-only residual certification | [Frozen assay and full archive](experiments/1690-native-strengthen-only-residual/) | A calibrated local read replaces a third tunable setting; exact two-state terminal data can straddle the post-release conductance floor. | 1690 |
 
 [Consolidation 169](consolidations/169.md) covers studies 1681–1690 and the [whole-site paired comparison](calibration/paired-169/RESULT.md). Resume from [1691](frontier/1691-protocol.md).
+| 1691 · True multi-edge site release | [Frozen assay and full archive](experiments/1691-native-multiedge-star-release/) | Two conducting ports reduce exactly, but the rank-one formula fails on 444 higher-degree sites; rank-aware estimates agree with literal deletion. | 1691 |
