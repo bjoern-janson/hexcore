@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Correct now does not imply correctable later](research/autonomous/consolidations/200.md). A compact exact certificate can pass today and fail every tested revised question in the same domain. Paying for a richer record can preserve future recognition, but not the physical capacity to act.
+
 - [A stable state is not a way back to stability](research/autonomous/consolidations/183.md). A device can keep operating once it is in a good region yet be unable to return after disturbance without missing a real job, even when it knows its starting state.
 
 - [A live route must preserve the right old function, not merely connectivity](research/autonomous/consolidations/182.md). Genuine temporary overlaps can preserve old NOR, yet the same duplicate signal can break old parity or threshold. Paying for a real transfer can retain multiplicity, at the cost of different physical switching and local constraints.

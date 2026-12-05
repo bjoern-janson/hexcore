@@ -536,3 +536,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Monotone local contact edits cannot necessarily cross a physical live-service barrier. A single moved body must cover actual old/new union during a serialized stroke; an apparently simultaneous command cannot safely relay positive overlapping loads or unknown skew.
 - A true dual face can share load but not duplicate cap or motion. Zero-delay response removes preview only at its actual authority; positive delay, slew, reserve, and charged rearm can defeat it.
 - Authentic flag receipts do not make safe signed/parity combination or actual rearm free. Nonnegative fixed pooling fails under the controlled tagged-list readout, while accessible ordinary membership can beat exhaustive flag sweeps.
+
+## 1991–2000 · Exact truth does not pay for movement
+- A truthful receipt is not a cheap composable parity operator; shorter ordinary baselines win. Last-body detection is physically stronger than a one-bit saturated counter, not evidence that multiplicity disappeared.
+- Exact original-target residues cannot certify all future targets. Population-scope violations and true delayed material updates defeat even some wider constructions; silent total, empty queue or agreeing endpoints are not sufficient live provenance.
+- Next role reachable after a cut does not imply the old canonical home is reachable. Partial layout evidence beats full recovery only within real probe authority; do not score imaginary short movement.
+- Individually feasible modes and actual completed matching can hide shared preparation and reset infeasibility. No one-pulse sequential substitution for a simultaneous two-act obligation.
