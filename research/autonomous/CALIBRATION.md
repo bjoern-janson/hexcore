@@ -57,3 +57,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 180 pair](calibration/paired-180/RESULT.md): prior actual contact traces distinguish fast branch time from worst movement work; prospective equal-net work histories distinguish expected balance from actual prefix funds under real posting times. No ongoing allocation change.
 
 [Consolidation 181 pair](calibration/paired-181/RESULT.md): retrospective actual error masks admit honest single-pin scope in named half-spaces. Genuine wider NOR permutation families require actual cycle-width writes under directed retargets or real source constraints/physical swaps with priced distinct capacity. No permanent research allocation change.
+
+[Consolidation 182 pair](calibration/paired-182/RESULT.md): retrospective actual overlap states safe for old NOR lose parity/threshold at real duplicate incidence; prospective isolated paired transfer preserves entire multiset at genuinely allowed temporary empty receiver and paid concurrency. No permanent effort allocation change.

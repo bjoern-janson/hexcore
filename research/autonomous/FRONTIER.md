@@ -551,3 +551,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1811, can genuine existing source duty supply a valid scoped hold?
 
 [Consolidation 181](consolidations/181.md) verified that exact legal action width may move between simultaneous writing, real guard logic and constrained external input. The [frozen next test](frontier/1811-protocol.md) asks whether a real hold produced while doing already necessary source service can finance such scope without a separately installed controller, and when real release timing defeats it.
+
+## Current: 1821, real count distinctions before a future role is known
+
+[Consolidation 182](consolidations/182.md) exposes the role of idempotent input coverage versus true multiplicity under genuine mutable topology. The [frozen next assay](frontier/1821-protocol.md) tests exact state distinctions of a local incoming/outgoing inventory with later shape, parity or threshold semantics, contrasting durable memory with real priced later contact.
