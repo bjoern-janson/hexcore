@@ -1,0 +1,11 @@
+{
+  "ident": 1966,
+  "slug": "native-scoped-stale-edge-recovery",
+  "verdict": "Exact scoped stale-edge proof and independent paid pair fixture with classical cut-space attribution.",
+  "bundle_sha256": "82de7b151aee8d72be60818417991429ebec70ddbf81776b252cc3b312380f43",
+  "bytes": 15521,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
