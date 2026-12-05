@@ -1,0 +1,11 @@
+{
+  "ident": 2015,
+  "slug": "native-contact-driven-routing-latch",
+  "verdict": "true reactive retry needs no inter-call bit; fitted table identical to ordinary and loses on unseen exclusive set",
+  "bundle_sha256": "fbdb6f4c1497ecae37312178bcd4418e185b98f79291ac2814b74a04cbbb2fed",
+  "bytes": 76750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
