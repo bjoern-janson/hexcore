@@ -1,0 +1,11 @@
+{
+  "ident": 1969,
+  "slug": "native-relative-repair-historical-service",
+  "verdict": "bounded retained order value; physical residue loses under matched control",
+  "bundle_sha256": "c0d0c5b4c26beedaa26ffb220544783d7c22eeb78b88c60d8d804cb1d8676303",
+  "bytes": 9943,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
