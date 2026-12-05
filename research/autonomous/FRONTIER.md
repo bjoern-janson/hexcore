@@ -487,3 +487,7 @@ The independently replayed [fresh-box draw](frontier/1641-fresh-screen/RESULT.md
 ## Current: 1651, can genuine local stance constraints certify loss without path memory?
 
 [Consolidation 165](consolidations/165.md) showed where history can be eliminated, and where a new wall physically destroys the option. The [next frozen experiment](frontier/1651-protocol.md) tests a simple geometry-based obstruction against trusted physical reach before considering a bigger record.
+
+## Current: 1661, can real walking access remove work that only disappeared under a tariff?
+
+The [166 consolidation](consolidations/166.md) isolated the price of getting the actor to compatible stances. [Next frozen experiment](frontier/1661-protocol.md) opens a single genuine walking cell without any new crate or pushing stance and charges every step normally.

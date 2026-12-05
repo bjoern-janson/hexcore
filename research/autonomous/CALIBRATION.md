@@ -23,3 +23,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Size-32 external follow-up](calibration/2026-12-05/SUN32.md): exact local checks identify a smaller unresolved border-rank conflict, not a resolution. The [first paired comparison](calibration/paired-164/RESULT.md) is archived with its clock and compute asymmetry; it does not justify a standing budget split.
 
 [Consolidation 165 paired comparison](calibration/paired-165/RESULT.md): retrospective work compressed a repeated parity update to one causal arrival record; prospective geometry defeated the no-record occupancy heuristic outside the empty room. No durable allocation shift is justified yet.
+
+[Consolidation 166 paired comparison](calibration/paired-166/RESULT.md) checks the compatibility of exact component-cost optima in the earlier traces and in two previously untested goal families. Neither arm justifies a durable budget reallocation.
