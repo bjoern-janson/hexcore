@@ -1,0 +1,11 @@
+{
+  "ident": 1911,
+  "slug": "native-earned-route-quota-group",
+  "verdict": "Real return deposition helps some travel but never forms the specified future quota scope in this axial training fixture; actual coverage misses both interior sources.",
+  "bundle_sha256": "58005e80292918310f51d97605ccbb1caac8b47fed09d0beeb7a0da6040b5b22",
+  "bytes": 19491,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
