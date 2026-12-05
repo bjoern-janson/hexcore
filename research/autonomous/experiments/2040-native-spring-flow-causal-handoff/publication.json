@@ -1,0 +1,11 @@
+{
+  "ident": 2040,
+  "slug": "native-spring-flow-causal-handoff",
+  "verdict": "Actual new pilot can break the live release/measurement cycle only if real receipt arrives and its duty is authorized. Genuine buffer, prior paid read, and slotted guide shift distinct resources.",
+  "bundle_sha256": "a865e646066c1694b631affc663cd07013fba09b42f8c9abadd67a13e1f40a15",
+  "bytes": 16963,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
