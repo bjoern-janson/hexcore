@@ -1,0 +1,11 @@
+{
+  "ident": 1993,
+  "slug": "native-live-unique-coverage-under-real-replacements",
+  "verdict": "bounded last-body physical contact replaces a digital counter",
+  "bundle_sha256": "13139c369667dc0fb18b4791357b139549db71c7de8c0badb3c5f36b5f7850d4",
+  "bytes": 57382,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
