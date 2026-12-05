@@ -1,0 +1,11 @@
+{
+  "ident": 2054,
+  "slug": "native-ed-uniform-destinations-audit",
+  "verdict": "The printed no-ports interface needs conditional destination mass, not all permutations. Minimal XOR shift support can share control across independent wires; upstream geometry remains conditional.",
+  "bundle_sha256": "52ab84b366de661383510ec308d41fa562722012c7a47ec22cb012dd4fe0c9e8",
+  "bytes": 12724,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
