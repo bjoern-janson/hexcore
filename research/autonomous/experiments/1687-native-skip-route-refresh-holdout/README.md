@@ -1,0 +1,5 @@
+# A one-ring observation can alias safe and unsafe release after an honest receipt
+
+Across the preregistered 3×6 and 3×7 holdouts, 743 old-connected starts yield 2,938 genuine later release actions after a real intervening move. Blind stale reuse admits **62** unsafe actions. Ignoring departures outside one ring admits **52**, and four observation-equivalence classes contain opposite safe/unsafe choices even when both preceding transfers happen entirely outside that radius. The same candidate, vacancy, previously earned truthful receipt and present one-ring occupancy do not separate the paired futures. Independently stepped witnesses retain old service through the intervening releases.
+
+**No radius-two, three or four failure was found in this sparse holdout.** The current support footprint also still succeeds on all 2,876 exact safe actions. These lack-of-counterexample results are limited to the specified budgets and small stock, not general safety claims. Longer rooms alone do not ensure that competing actual routes have material farther from the candidate. `bash replay.sh` preserves the scope and examples.

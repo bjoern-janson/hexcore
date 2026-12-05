@@ -1,0 +1,11 @@
+{
+  "ident": 1687,
+  "slug": "native-skip-route-refresh-holdout",
+  "verdict": "Sparse elongated holdouts defeat radius one but do not defeat radius two or exact old support.",
+  "bundle_sha256": "3c9bc671e2c4d860368a694efd6c94ded2d7ab0e50e3804002861ec8c5f12a7f",
+  "bytes": 7484,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
