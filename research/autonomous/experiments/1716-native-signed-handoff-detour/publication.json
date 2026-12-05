@@ -1,0 +1,11 @@
+{
+  "ident": 1716,
+  "slug": "native-signed-handoff-detour",
+  "verdict": "A real third contact restores named receipt pressure with the same stock while true split movement remains defeated at zero floor slack.",
+  "bundle_sha256": "8b9d6c7448c3165d047f81b326b0fbe81bc4ab3fe543fac847889d00a0808785",
+  "bytes": 12216,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
