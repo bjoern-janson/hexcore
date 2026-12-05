@@ -1,0 +1,11 @@
+{
+  "ident": 1541,
+  "slug": "native-use-formed-authentic-coupling",
+  "verdict": "Passive lock placement helps some unseen pairs but ordinary receipt-controlled fastening ties at every step.",
+  "bundle_sha256": "a7e97b59ab6c143d9b22f95e39fcfa195bd1b84fa9981c6c58c6e0c7d0f880d4",
+  "bytes": 235938,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
