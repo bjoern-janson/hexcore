@@ -1,0 +1,11 @@
+{
+  "ident": 1970,
+  "slug": "native-live-geometry-instead-of-order-memory",
+  "verdict": "bounded storage relocation to live geometry; same authority ties",
+  "bundle_sha256": "e7eeb8860ff9f05eac8179cc7436a59b117741ab48fc092bd5920086d653e558",
+  "bytes": 13813,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

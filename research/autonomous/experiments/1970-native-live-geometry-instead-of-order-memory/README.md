@@ -1,0 +1,14 @@
+# 1970 · Retaining a live distinction can remove a register, not memory
+
+A genuinely load-bearing but noncoincident repair can leave enough geometry to undo itself later, without a side bit or a relevance estimator. In the noncrossing rail, an unsigned outward command follows actual contact orientation. Neither a controller nor a new sensor has to recover the old sign. This works only if the physical first-stage task allows the remaining gap and history has not been overwritten by a crossing. Equal-authority common rack and stop machinery ties; the claim is not a new mechanical design.
+
+At initial half-gap 2, actual rated radius 1, and site one walking unit from controller, the first loaded repair may stop at half-gap 1. Its future physical unwind costs six ticks/eight energy total including preparation, both trips, and all strokes. It consumes no separate historical bit but locks two units of sleeve width and leaves the distinct live positions in place. Exact capture plus the paid old-side bit restores the same prior positions in 10 ticks/14 energy; exact capture without the bit cannot restore the two named positions. The difference is not a data compression improvement: partial closure never does some of the physical work in the first place.
+
+Three independent defeats:
+- A truly narrowed socket requiring uninterrupted support rejects the noncoincident state on arrival. If interruption is permitted the handler can close and refit, paying all necessary strokes; hiding stored displacement does not preserve uninterrupted service.
+- A real out-of-band crossing makes the same observed present order compatible with either old order. The live-order substitute returns the wrong history in one branch. No amount of current geometry probing restores history in this model. A genuine retained old-side bit enables closing through coincidence and reopening with the old sign, at real extra cost. The crossing is a property of the environment, not unpaid selectable work by the controller.
+- Restoration under live support to full half-gap 2 cannot succeed with a rated radius of 1, even with an oracle for the old orientation. The lost authority is physical, not informational.
+
+For a noncrossing, side-free choice the reversible continuation needs h-d closing strokes beforehand and h-d expanding strokes afterward. The missing side register is a genuine removal; the distinction's survival is instead stored in physical degrees of freedom and assumes available topology, rated tolerance and paid traction. The time/work advantage comes from an allowed first endpoint and does not transfer to exact service.
+
+Independent finite signed-state verifier enumerates branchwise motion and inspection, verifies 816 ordinary policy scope/configuration rows, 110,160 time/energy search entries and 81,600 scored budgets, including 24 indistinguishable no-bit crossed cases. To replay use `./replay.sh` (Python 3 standard library).
