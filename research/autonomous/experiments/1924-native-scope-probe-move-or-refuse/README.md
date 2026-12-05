@@ -1,0 +1,7 @@
+# 1924 · An isolated true diagnostic can do one real corrective stroke
+
+All 30,840 cases preserve the earlier true operator requirements and use a separately authorized receiver berth: a potentially wrong test may not escape into production. Paying the physical isolation tick makes 772 formerly affordable queries too late. Serial isolated probing plus ordinary motion guarantees 8,104. If a body actually reaches the side and returns at the qualifying physical port, its accepted/refused receipt can also actuate one adjacent old-safe move at true completion. The resulting same-slot control guarantees 8,140, recovering 36 serial failures. A preselected correct physical wiring matches ordinary choice with access to that same rated action. Reversing the orientation changes which scopes pass; loss of the physical link reduces the result to the original isolated serial set.
+
+This removes one **separately scheduled** actuator slot in scope, not the physical stroke, the isolation berth, or the causal report. A missing side contact never pushes. The diagnostic body and receiver physically close and its accepted or refused result is not available before then. There is still no admissible way to tell these roles from the old production-only interface. Including real setup, 12,012 otherwise constructively ready scopes still cannot afford the actual diagnostic plus correction even with the rated link.
+
+An independent physical simulator classified all 30,840 scopes, 28,380 real contact qualifications, and 768 distinct timed epoch geometries. Run `sh replay.sh`.
