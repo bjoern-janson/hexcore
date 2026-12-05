@@ -1,0 +1,11 @@
+{
+  "ident": 2021,
+  "slug": "native-working-contact-operator-formation",
+  "verdict": "truthful working plate performs without naming result; finite recognition and real new operator remain separate",
+  "bundle_sha256": "7516b08410c965f1e4684ab4449740ade0fa8bfa6f101f2b71110720f5196ca6",
+  "bytes": 82350,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
