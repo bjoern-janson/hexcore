@@ -1,0 +1,7 @@
+# 1917 · A true neutral return matches exact prework in these supported sleeves
+
+Across 7,776 finite held-sleeve scopes, returning the same body toward its neutral position after actual release makes 564 additional two-role guarantees compared with keeping its original position. It guarantees exactly the same 756 scopes as matched exact common-prework control. The initially asymmetric clearances differ by at most one unit and share the same service deadline; this bounded match is not a theorem for every “return to center” design. In 60 cases each future can individually be served with the right early selection, but no common preparation works.
+
+A real extra middle support increases safe scope to 1,008, with ordinary and the supported spring again tying. The support occupies a real physical place, and the spring cannot cross a missing held joint or overload an available old body's release. After the later true request, correctly oriented contact can actuate the same movement. The mirrored wrong-direction push defeats 378 otherwise reachable scopes: physical feedback only helps if it can push the actual sleeve toward the required clearance.
+
+The actuator is unit-rate, final service itself costs a tick, and a real sleeve movement requires an intact supported adjacent transition. A true old hold blocks sleeve travel until release; it does not forbid unrelated service when the required clearance already exists. The independent graph-distance checker covered all cases and 15,552 prep ticks, including 7,344 actual support-moving strokes. Run `sh replay.sh`.

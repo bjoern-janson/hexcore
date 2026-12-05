@@ -1,0 +1,11 @@
+{
+  "ident": 1917,
+  "slug": "native-signed-neutral-route-return",
+  "verdict": "True signed central return ties exact one-dimensional common prework inside the tested support and clearance family; actual support and correctly aimed contact remain necessary.",
+  "bundle_sha256": "339dd000a4c265a9e6c37fb0b95f65fcad03599304485d4b98816d5cf2259992",
+  "bytes": 34895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
