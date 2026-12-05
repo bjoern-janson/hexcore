@@ -1,0 +1,11 @@
+{
+  "ident": 1704,
+  "slug": "native-return-without-trace",
+  "verdict": "True named standby can recover with fewer actual return moves than restoring the original layout; aggregate standby alone often loses a named role.",
+  "bundle_sha256": "3f5272a3564d7a224fb96baac09e33404f9259fc3f0cf57e31f2833ecd87175c",
+  "bytes": 9783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

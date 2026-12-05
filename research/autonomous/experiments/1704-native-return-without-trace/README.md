@@ -1,0 +1,7 @@
+# Restoring the named standby menu need not restore the former arrangement
+
+After genuinely reusing a failed branch's stock and watching it return, explicit restoration of the original physical arrangement costs **6,960** real return moves across 2,912 starts with actual loans. An exact route targeting the original nominal service and **each named** one-loss continuation instead needs **5,489**, saving 1,471 moves. The same outcomes can sometimes come from other available units. In 408 actual loan-and-return cases all named guarantees already hold with no new transfer. The fixed present-only largest-stock rule succeeds in only 1,300 starts within three moves, including those 408 already safe; the exact choice remains an external comparator, not an emergent selector.
+
+The scalar aggregate obscures important distinctions. The deterministic minimum route that restores *only* original nominal and worst-case standby leaves some prior named failure outcome worse in **1,873** starts. This identifies a poor chosen aggregate solution, not proof that all equally short aggregate solutions fail. Retracing actual loans reaches all old menus, but requires remembering destinations and can spend movement the requested menu doesn't need. The named criterion itself retains reference to the original role-wise duties; dropping material identity does not drop that information.
+
+Independent literal replay verifies initial movements, conserved units, paid return moves and the exact named loss outcomes on representative paths. `bash replay.sh` preserves the replay.
