@@ -2068,3 +2068,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 
 [Consolidation 179](consolidations/179.md) covers 1781–1790; [latent/forward pair](calibration/paired-179/RESULT.md) tests true joint actions, peak power and branch availability. Resume at the [frozen 1791 protocol](frontier/1791-protocol.md).
 | 1791 · Genuine common work restores a lost power peak in scoped roles | [Frozen assay and full archive](experiments/1791-native-constitutive-peak-coaction/) | 162 online gaps restored without higher peak by genuine shared drag; 3,876 label-only aliases and old midstroke support defeat. | 1791 |
+| 1792 · Actual prior receiver work can form a common-stroke fit | [Frozen assay and full archive](experiments/1792-native-contact-formed-common-stroke/) | 28,488 paired newly fitted cases; fixed slightly better overall; new roles, old hold and extra drag defeat. | 1792 |

@@ -1,0 +1,11 @@
+{
+  "ident": 1792,
+  "slug": "native-contact-formed-common-stroke",
+  "verdict": "Necessary real receiver contact can move two genuine collar faces into a new powered common arrangement, but fixed and ordinary shaping match or beat the mixture and novel scope defeats.",
+  "bundle_sha256": "3ed3d848afc7f8def48f3a4d214e05560060991733114f6d9aa66b7a87539e06",
+  "bytes": 13750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
