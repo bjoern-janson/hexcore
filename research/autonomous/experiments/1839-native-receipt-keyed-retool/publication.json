@@ -1,0 +1,11 @@
+{
+  "ident": 1839,
+  "slug": "native-receipt-keyed-retool",
+  "verdict": "Real reorientation in the exit stroke beats serially scheduled adjustment but ties a priced independent setter and does not eliminate the conversion work.",
+  "bundle_sha256": "39b19cb139a04be54bad998eebaee74fc85470b544a868113d8463b785b41fbe",
+  "bytes": 17677,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
