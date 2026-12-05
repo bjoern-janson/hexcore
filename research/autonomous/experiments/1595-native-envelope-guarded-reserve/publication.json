@@ -1,0 +1,11 @@
+{
+  "ident": 1595,
+  "slug": "native-envelope-guarded-reserve",
+  "verdict": "Bounded authentic disturbance admits some low-stock invariant controls without a predictive estimator.",
+  "bundle_sha256": "ddf5fe1fb79d8d4bec2dbd6c7a8e09624035ccafa5a2698f7922a82359f260dd",
+  "bytes": 10043,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
