@@ -1,0 +1,11 @@
+{
+  "ident": 1552,
+  "slug": "native-correlation-backed-reversible-reset",
+  "verdict": "A known real correlation replaces locally cold collector state but costs previous preparation and live gate reach.",
+  "bundle_sha256": "86bce2cdde16f5c7d671bad8ff2121c137502f6bd06cc48526d267b520814899",
+  "bytes": 8384,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
