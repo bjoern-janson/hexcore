@@ -1,0 +1,11 @@
+{
+  "ident": 1656,
+  "slug": "native-live-certificate-composition",
+  "verdict": "Two live true-push successor checks close all 30 earlier role-level holes in the same 6,000-case cohort; transfer remains untested.",
+  "bundle_sha256": "ce29ae349cc9f193f61b9c26dd6be3f41d6ebc8b1ebb488fefc478e9d5fdeebf",
+  "bytes": 15978,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

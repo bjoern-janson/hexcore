@@ -1,0 +1,5 @@
+# The pair certificate must be live, not merely true at launch
+
+On all 2,000 previously frozen starts (6,000 role queries), initial pair compatibility plus a parallel static first/two-push test missed 30 physically impossible roles. Recomputing real common-assignment pair viability after one actual push still misses those 30. Requiring it **after each of two actual pushes** rejects all 30, rejects no known feasible role, and matches the exact physical status for the whole finite sample. The 3,584 physically viable cases all meet the 50-work bound; this cohort has no late price-only defeats.
+
+Checking the physical successor and checking initial compatibility separately is not equivalent to their live composition. This closure test uses the same cases that motivated it; it does not demonstrate transfer and cannot be turned directly into a successful plan. Memory was not added, but projected state searches, actual stance reach and live checks cost work. The separate forward checker validates each retained representative. Replay with `bash replay.sh`.
