@@ -1921,3 +1921,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1670 · Delay and receipt on the far-goal holdout | [Frozen assay and full archive](experiments/1670-native-signal-delay-holdout/) | Among 260 new opportunities, common delay reaches 37 versus 41 with one waiting bit, and role-specific timed launch matches only by relocating the dependency. | 1670 |
 
 [Consolidation 167](consolidations/167.md) covers studies 1661–1670 and the [paired row-delay comparison](calibration/paired-167/RESULT.md). Resume from [1671](frontier/1671-protocol.md).
+| 1671 · Two actual contingent requests | [Frozen assay and full archive](experiments/1671-native-two-request-contingent-corner/) | Preserving the later physical choice requires dearer first work in 2,353 closed-room cases, and some same-cost first finishes leave different options. | 1671 |

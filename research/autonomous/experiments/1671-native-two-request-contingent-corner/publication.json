@@ -1,0 +1,11 @@
+{
+  "ident": 1671,
+  "slug": "native-two-request-contingent-corner",
+  "verdict": "A real prior finish can preserve two later affordable roles but may require up to 25 extra first steps; greedy policy loses physical choices.",
+  "bundle_sha256": "90f4bb7b9805b82e1444d716b192ea6c757e1a26eacc1db971fccdd9a2e622e0",
+  "bytes": 12929,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
