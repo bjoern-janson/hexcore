@@ -1,0 +1,11 @@
+{
+  "ident": 2022,
+  "slug": "native-live-operator-composition-alignment",
+  "verdict": "blind composition conditional on actual interface alignment or real quotient",
+  "bundle_sha256": "46e862dd8144a4b58b1f497e3dd73bd02c9f701d48d638784224a606f6321381",
+  "bytes": 14472,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
