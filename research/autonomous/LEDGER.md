@@ -2139,3 +2139,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1850 · Charged support and prework sometimes compose, but simple prework loses across the mix | [Frozen assay and full archive](experiments/1850-native-lived-prework-integration/) | Seven exact additional regimes; separate support adds 14; low-cost no-prep trigger wins overall. | 1850 |
 
 [Consolidation 185](consolidations/185.md) covers 1841–1850. [Matched recognition audit](calibration/paired-185/RESULT.md); resume at the [frozen 1851 protocol](frontier/1851-protocol.md).
+| 1851 · Local shunt motion increases some options without a useful genuine pulse | [Frozen assay and full archive](experiments/1851-native-cue-free-shunt-growth/) | 128 new, 48 lost roles; actual and nominal sham contact fields yield identical option sets. | 1851 |
