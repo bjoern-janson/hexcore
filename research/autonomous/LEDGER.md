@@ -1957,3 +1957,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 | 1700 · No-trial split transfer with verified standby scope | [Frozen assay and full archive](experiments/1700-native-split-safe-standby-integration/) | Physical removal and post-deposit gates compose at same feed; the tighter 95% guard approves no joint moves, and cross-feed composition is unsafe. | 1700 |
 
 [Consolidation 170](consolidations/170.md) covers studies 1691–1700 and the [paired calibrated lower-bound comparison](calibration/paired-170/RESULT.md). Resume from [1701](frontier/1701-protocol.md).
+| 1701 · Actual sequence instead of simultaneous standby stock | [Frozen assay and full archive](experiments/1701-native-sequenced-split-service/) | Fully depositing one unit before releasing the next certifies new split windows without changing price inventory or the final layout. | 1701 |

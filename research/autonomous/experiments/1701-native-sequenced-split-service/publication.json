@@ -1,0 +1,11 @@
+{
+  "ident": 1701,
+  "slug": "native-sequenced-split-service",
+  "verdict": "Real sequential deposit restores 853 literal same-stock policies that failed simultaneous release; 662 also protect intermediate standby.",
+  "bundle_sha256": "be7524864dadbb917aae7476e8d12b84e162cc66f2dc4045caea3a6c19aa1d6b",
+  "bytes": 10781,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
