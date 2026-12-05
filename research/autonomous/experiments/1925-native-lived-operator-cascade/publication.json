@@ -1,0 +1,11 @@
+{
+  "ident": 1925,
+  "slug": "native-lived-operator-cascade",
+  "verdict": "A genuine side-contact body is not a free composed operand: reuse never achieves full non-affine three-input rearm in the tested scopes, while the paid forward body can.",
+  "bundle_sha256": "59d4457d3544e7729f9c368e176fdd327b611e86fbb495aefee195b735c689c9",
+  "bytes": 133954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
