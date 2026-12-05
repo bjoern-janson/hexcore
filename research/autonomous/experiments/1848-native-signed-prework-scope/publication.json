@@ -1,0 +1,11 @@
+{
+  "ident": 1848,
+  "slug": "native-signed-prework-scope",
+  "verdict": "Fixed-role pre-strokes fail to compose across independently new roles unless actual compatibility or rated reversible geometry is available.",
+  "bundle_sha256": "e97a986c80d6d0db61a7f725c9ccef9b198f369079e9cb91783b276a4c444020",
+  "bytes": 27387,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
