@@ -1,0 +1,11 @@
+{
+  "ident": 1546,
+  "slug": "native-scope-free-load-evidence",
+  "verdict": "Complete new-load onset is insufficient if an undisclosed incumbent still constrains the response.",
+  "bundle_sha256": "b8ecab65384e3301945f1371a06c6842fa3acc4e9d338b099956d13b5e5f200e",
+  "bytes": 10528,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
