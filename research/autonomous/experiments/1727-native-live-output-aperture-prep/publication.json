@@ -1,0 +1,11 @@
+{
+  "ident": 1727,
+  "slug": "native-live-output-aperture-prep",
+  "verdict": "A genuinely wider live receiving aperture restores more future options without withdrawing the completed old labelled duties.",
+  "bundle_sha256": "89cc2aecb74f6b9ff7eff8e38fbed4a3e2f74bb21502767d6216da9d591fb482",
+  "bytes": 57883,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
