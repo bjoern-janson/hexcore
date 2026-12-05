@@ -1,0 +1,5 @@
+# A physical relay can supply a bit, but it does not supply an affordable decision here
+
+Among 181 exact state/deadline opportunities, the unpriced two-wall return race carries a useful grouping in only **27**, and using the first wall itself as the commanded opening works in **9**. The simpler unpriced nearest-wall convention works in 63 and the trained fixed cue in 135 of the combined training and holdout cases. The relay is not a less expensive stand-in for those interpretations in this cohort.
+
+If the actual first returned signal must arrive through real vacant floor before action, **none** of the 181 opportunities survives the serialized round trip. A direct full-name contact signal priced by its physically shortest free-floor route retains eight. The null isolates two costs: a real observation can partition requests poorly, and useful information can become unaffordable while it travels. Perfect routing is not assumed to be free just because it is embodied. The signal law and separate wall receipt markers were supplied, and this result does not test concurrent preparatory motion. Independent forward distance and branch checks are in `bash replay.sh`.
