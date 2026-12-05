@@ -1,0 +1,11 @@
+{
+  "ident": 1872,
+  "slug": "native-return-timed-collision-closure",
+  "verdict": "Genuine closure removes timer dependence in named cases and saves idle time, but strongest fixed timing supports every same truth table and no nonlinear operator emerged.",
+  "bundle_sha256": "26acc4854b4acecf34b2f2fc8e0634957cb06b702577b2ccbe808045e009f3d0",
+  "bytes": 12844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
