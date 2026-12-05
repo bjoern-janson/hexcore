@@ -1,0 +1,11 @@
+{
+  "ident": 1905,
+  "slug": "native-symmetric-return-prework",
+  "verdict": "Under fully exchangeable later roles and shared equal slots, capped balancing exactly replaces deadline prediction; genuine lane-specific access defeats the rule.",
+  "bundle_sha256": "74b696cc18b4ba746503802a536697e8631f4849f7f83fdc3fba536013959596",
+  "bytes": 62936,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
