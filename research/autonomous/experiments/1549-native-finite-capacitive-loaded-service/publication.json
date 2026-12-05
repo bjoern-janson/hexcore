@@ -1,0 +1,11 @@
+{
+  "ident": 1549,
+  "slug": "native-finite-capacitive-loaded-service",
+  "verdict": "Finite-time duty can fail a DC-feasible clamp, recoverable only with true precharge or safe headroom.",
+  "bundle_sha256": "d5e061460e652a8693308334a75b4d67846d273701549d8259311fc63f00f629",
+  "bytes": 211621,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

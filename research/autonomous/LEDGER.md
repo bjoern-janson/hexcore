@@ -1552,6 +1552,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1546 · Catalogue-free load evidence | [Frozen assay and full archive](experiments/1546-native-scope-free-load-evidence/) | Even complete knowledge of the new role leaves an exact old-duty feasibility conflict. | 1546 |
 | 1547 · Local conductance relief | [Frozen assay and full archive](experiments/1547-native-scope-local-conductance-relief/) | Real old-local parallel load permits common blind service in bounded fixtures; wrong attachment and endurance fail. | 1547 |
 | 1548 · Passive threshold under finite slope | [Frozen assay and full archive](experiments/1548-native-slope-limited-passive-clamp/) | Real threshold lowers dissipation without reducing sharp necessary response slope; tolerance has its own cost. | 1548 |
+| 1549 · Finite capacitive load service | [Frozen assay and full archive](experiments/1549-native-finite-capacitive-loaded-service/) | DC threshold at the cold limit never completes; paid precharge or safe source headroom can help. | 1549 |
 
 ## Consolidation rule
 
