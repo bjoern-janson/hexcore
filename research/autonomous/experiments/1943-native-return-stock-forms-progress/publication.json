@@ -1,0 +1,11 @@
+{
+  "ident": 1943,
+  "slug": "native-return-stock-forms-progress",
+  "verdict": "Positive physical formation of directedness within matched scope; independent delayed support and real return constraints bound it.",
+  "bundle_sha256": "e7a4a888d47eed7c2f801224aeb8442b33b5703a926a23642459213591a9d12c",
+  "bytes": 23493,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
