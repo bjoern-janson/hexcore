@@ -1,0 +1,11 @@
+{
+  "ident": 2037,
+  "slug": "native-sun-completion-projection-audit",
+  "verdict": "Verified finite feature union. Actual zero source is redundant where either side shift zero but needed in all 225 two-shift cases, even zero net displacement.",
+  "bundle_sha256": "14c7bffdb736413ddb2e3a30e60f5d9722408262ad6f86f78e4b46c9289ceb27",
+  "bytes": 11228,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
