@@ -1,0 +1,11 @@
+{
+  "ident": 1972,
+  "slug": "native-differential-reservoir-route-memory",
+  "verdict": "bounded physical differential read-and-act; matched ordinary valve ties",
+  "bundle_sha256": "b4b0428aee8b904bc9604dc4534f9703c1cdb21ef357940a58b933db4716d01d",
+  "bytes": 14795,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
