@@ -1,0 +1,11 @@
+{
+  "ident": 1706,
+  "slug": "native-minimal-return-record",
+  "verdict": "Exact physical action cover reveals which old histories need no saved evidence and which genuinely require several distinct messages.",
+  "bundle_sha256": "3afde83c2b8b88afc9767bf6af8acca0c137ec0bf4eba013e0eaa199a24ac168",
+  "bytes": 15897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
