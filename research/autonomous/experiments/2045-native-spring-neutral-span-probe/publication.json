@@ -1,0 +1,11 @@
+{
+  "ident": 2045,
+  "slug": "native-spring-neutral-span-probe",
+  "verdict": "Neutrality belongs to admitted old excitation span. An existing pulse classifies every tested fixture while equal combined work can cancel; finite energy audit hides small real drift.",
+  "bundle_sha256": "892978b8e774923508af7f21007b2142b9d1142903622aa24ad0b94af86c2c04",
+  "bytes": 16888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
