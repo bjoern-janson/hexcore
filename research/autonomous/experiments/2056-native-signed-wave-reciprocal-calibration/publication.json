@@ -1,0 +1,11 @@
+{
+  "ident": 2056,
+  "slug": "native-signed-wave-reciprocal-calibration",
+  "verdict": "Genuine port reuse eliminates unknown relative gain for stable signed equality but not phase order, receiver/source drift or uninterrupted physical duty.",
+  "bundle_sha256": "d26a7c77cd0648a93e714bb3875a06c184bfd806d729122d26d49891cbed59a8",
+  "bytes": 18828,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
