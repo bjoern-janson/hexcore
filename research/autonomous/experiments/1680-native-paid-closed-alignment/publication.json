@@ -1,0 +1,11 @@
+{
+  "ident": 1680,
+  "slug": "native-paid-closed-alignment",
+  "verdict": "True walking-only alignment preserves 3,453 tight later options by shifting paid steps earlier, not eliminating them.",
+  "bundle_sha256": "74dceab85a2d2fd483297c93d8004807d3f48491958a02570c98dec94fac6ea9",
+  "bytes": 21361,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
