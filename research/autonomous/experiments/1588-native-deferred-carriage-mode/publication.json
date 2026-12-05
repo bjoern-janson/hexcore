@@ -1,0 +1,11 @@
+{
+  "ident": 1588,
+  "slug": "native-deferred-carriage-mode",
+  "verdict": "Physically shared common prefix did not repair wider fit uncertainty in the frozen scope.",
+  "bundle_sha256": "f9af6d91f792999746a4b5e5db16df49e43b8c2b7e942f7b9637b564f290140d",
+  "bytes": 11190,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
