@@ -1,0 +1,11 @@
+{
+  "ident": 2033,
+  "slug": "native-spring-coupled-readout",
+  "verdict": "One actual comparator avoids fragile relative displacement for a fixed stiffness threshold without resampling. Both physical contacts and calibration remain; raw old scalar aliases later task.",
+  "bundle_sha256": "b7c3c29bf87d0058c470c1cbb12425675cd666cc51303591342ea21f010272b5",
+  "bytes": 223849,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
