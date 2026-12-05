@@ -1,0 +1,11 @@
+{
+  "ident": 1765,
+  "slug": "native-use-laid-old-receiver-link",
+  "verdict": "The same legitimately retired carrier can draw its real shared connector while moving, but drag, floor occupancy and real discontinuity can defeat timing and coexistence.",
+  "bundle_sha256": "6b54c5ff0edec7309c2ba885d8168fad3ce8cdb997e537fe60c0ae18188e076f",
+  "bytes": 16223,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
