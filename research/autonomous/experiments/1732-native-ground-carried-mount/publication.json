@@ -1,0 +1,11 @@
+{
+  "ident": 1732,
+  "slug": "native-ground-carried-mount",
+  "verdict": "Real early vacancies all interfere in the fixed old trace; exposing the extra floor footprint defeats passive carriage.",
+  "bundle_sha256": "aab80a9ac8b1569209e9892e6bf03d54d3802a4fa236ca50c53cdd0602377d63",
+  "bytes": 80414,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
