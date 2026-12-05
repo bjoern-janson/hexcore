@@ -75,6 +75,12 @@ def verify_zip(zip_path: Path, expected: str, *, study: int | None = None) -> tu
                 if (study == 1638 and m == 'hexcore-native-boxoban-priced-two-pull-v1/FIRST-ATTEMPT-FREEZE.sha256'
                     and mt.group(2).strip() == 'run.py'):
                     target = target.with_name('first-attempt-run.py')
+                # Study 1953 retains the original CASES file beside an
+                # extended CASES.md. Enforce the historical seal against
+                # the retained original, not the later fault-family amendment.
+                if (study == 1953 and m == 'hexcore-native-coherent-boundary-updates-v1/INITIAL-PROTOCOL.sha256'
+                    and mt.group(2).strip() == 'CASES.md'):
+                    target = target.with_name('CASES-initial.md')
                 if target.is_absolute() or '..' in target.parts:
                     raise ValueError(f'Unsafe sealed target: {target}')
                 if target.as_posix() not in names:
