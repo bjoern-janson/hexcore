@@ -1,0 +1,11 @@
+{
+  "ident": 1729,
+  "slug": "native-shared-old-aperture",
+  "verdict": "One shared positioned support can replace two mounts in some cases, but independent concurrent contacts remain a paid requirement.",
+  "bundle_sha256": "01f1190eccc6d2c46945ad4e925f4cdbd3ab17a2d589257a91333de3231a533b",
+  "bytes": 42062,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

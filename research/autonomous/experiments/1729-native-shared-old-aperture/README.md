@@ -1,0 +1,7 @@
+# A shared mount can remove hardware without removing the need for two live contacts
+
+At the tight eight-tick next limit, one stationary overhead mount with two independent valid old-role contacts supports **394** menus; two fully independent mounts support 403. A single contact on that shared mount reaches only **382**. Twelve of the recovered cases truly require the one shared object to provide **two simultaneous contacts**, not merely faster switching. The other nine old exact dual successes still require distinct physical positions outside any one permitted radius-one footprint. Those are morphology and concurrency requirements, not extra saved flags.
+
+If the same fixture is physically supported by a floor cell and takes that cell out of the token graph, coverage drops to **285** whether it offers one or two contact outputs. At the target scope the mount's actual choice of location can make old work easier or use up the exact ordinary vacancy needed for later preparation. The overhead version assumes a real separate means of mounting, rather than magically ignoring occupancy. The exact branch/page comparison is external, not a local solution generator.
+
+Independent exact physical checking validates the dual-role traces, placement obstruction, and distinct-location defeats. No late cue was given to the choice of placement. `bash replay.sh` preserves tests of what was removed and what merely moved into steady physical interfaces.
