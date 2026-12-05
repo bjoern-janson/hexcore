@@ -1,0 +1,11 @@
+{
+  "ident": 1998,
+  "slug": "native-live-code-topology-with-real-redundancy",
+  "verdict": "classical exact live cover plus physical home separation",
+  "bundle_sha256": "98e09c20724dbe30c4452c0f54648b5ddeee4555639d087e6704f147b0184a19",
+  "bytes": 12083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
