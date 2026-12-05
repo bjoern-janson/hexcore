@@ -1,0 +1,2 @@
+# Integration 146: loaded neutral carriage and mobile standby
+[Study 1590](../../experiments/1590-native-loaded-neutral-standby-integration/) integrates a real neutral loaded carriage, typed service and a true mobile old-duty support. It ties ordinary exact routing at identical resources; a second support buys the remaining scope, and a real guide cut still defeats it. [Consolidation 159](../../consolidations/159.md).

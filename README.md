@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real route and continuous service matter more than a compatible final arrangement](research/autonomous/consolidations/159.md). Genuine neutrality and movable standby sometimes substitute for installed hardware, within paid scope.
+
 - [Truthful feedback is not the same as available action or authority](research/autonomous/consolidations/158.md). Actual opportunity, safe commitment and scoped retry each require genuine support.
 
 - [A shared physical act can replace a combined encoder](research/autonomous/consolidations/157.md). Exact output and genuine repeatable rearm still require separate scope and capacity checks.

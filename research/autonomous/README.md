@@ -375,3 +375,5 @@ Use the canonical verifier with `--replay` to validate regenerated results. Stud
 [Consolidation 157](consolidations/157.md) distinguishes genuine joint action and shared policy from physical reset output and unpriced control.
 
 [Consolidation 158](consolidations/158.md) separates honest outcome, genuine availability, actual commitment and scoped authority in physical feedback.
+
+[Consolidation 159](consolidations/159.md) prices real neutral transit and transferable incumbent capacity separately from static compatibility.
