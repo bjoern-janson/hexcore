@@ -1,0 +1,11 @@
+{
+  "ident": 1908,
+  "slug": "native-physical-quota-tree",
+  "verdict": "A supplied tree with local real excess matches exact evacuation under nested scopes, but true crossing scopes and finite physical access defeat nominal count arithmetic.",
+  "bundle_sha256": "0a7c09fa75b199585914b9f79ad8d867f85832ddf2a5e1d803af1be53cc5cf16",
+  "bytes": 45635,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
