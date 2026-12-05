@@ -1586,6 +1586,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1580 · Scope-safe result integration | [Frozen assay and full archive](experiments/1580-native-scope-safe-result-integration/) | Real exploratory bridge, conserved retry material and true new role coexist under sufficient old window. | 1580 |
 | 1581 · Local exclusion role matching | [Frozen assay and full archive](experiments/1581-native-local-exclusion-role-matching/) | Real local vacancy search ties ordinary augmentation; moving objects and genuine old service constrain actual reach. | 1581 |
 | 1582 · Passing berth role reach | [Frozen assay and full archive](experiments/1582-native-passing-berth-role-reach/) | Additional vacancy and physically useful passing edge have different reachable task scopes. | 1582 |
+| 1583 · Neutral transit and role separation | [Frozen assay and full archive](experiments/1583-native-neutral-transit-role-separation/) | Real neutral reach eliminates intermediate fit, not final role nor incumbent service. | 1583 |
 
 ## Consolidation rule
 

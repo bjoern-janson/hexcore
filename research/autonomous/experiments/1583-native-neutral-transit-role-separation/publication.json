@@ -1,0 +1,11 @@
+{
+  "ident": 1583,
+  "slug": "native-neutral-transit-role-separation",
+  "verdict": "Physically separate neutral transit removes otherwise unnecessary intermediate fit tests, not final duties.",
+  "bundle_sha256": "5bc105d7b8b77cd24e6fa4f227ec20eb45a7665c6f8b024c1944a4d804444898",
+  "bytes": 17404,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
