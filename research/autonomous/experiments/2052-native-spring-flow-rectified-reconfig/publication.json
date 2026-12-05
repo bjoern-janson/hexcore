@@ -1,0 +1,11 @@
+{
+  "ident": 2052,
+  "slug": "native-spring-flow-rectified-reconfig",
+  "verdict": "Mirrored retention can make a genuinely allowed new closing action impossible. Real reset or physical switch can restore scope, preserving old duty costs authority.",
+  "bundle_sha256": "ef4947ce20775c34bc93e6691fde69ead2ba4acf50adccbbc4859815c8e4583c",
+  "bytes": 36715,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
