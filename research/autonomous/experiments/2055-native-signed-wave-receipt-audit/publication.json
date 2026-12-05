@@ -1,0 +1,11 @@
+{
+  "ident": 2055,
+  "slug": "native-signed-wave-receipt-audit",
+  "verdict": "A genuinely accepted positive service plus quiet difference certifies live equality only under shared physical gain/phase. Extra tapping can defeat old operation, and independent gains alias.",
+  "bundle_sha256": "dc058f80e187f211baa8c34fa007625c5f9d5c6173220b2083e91defdb44e2de",
+  "bytes": 24193,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
