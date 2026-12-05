@@ -1,0 +1,11 @@
+{
+  "ident": 1894,
+  "slug": "native-movable-authentication-cover",
+  "verdict": "A real one-head contingent policy beats every fixed one-head cover in 2,068 cases; two fixed marks and actual full tags remain stronger at the cost of more channels.",
+  "bundle_sha256": "711db2e3a055b14bfacae357232b961a36ac87d0fa6e491443725c9f93d25764",
+  "bytes": 25019,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
