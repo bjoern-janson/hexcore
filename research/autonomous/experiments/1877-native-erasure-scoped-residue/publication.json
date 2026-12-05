@@ -1,0 +1,11 @@
+{
+  "ident": 1877,
+  "slug": "native-erasure-scoped-residue",
+  "verdict": "Actual rejected body residue can preserve erased evidence, but physically missing residue is not proof of zero and ordinary equal-slot controls remain strong.",
+  "bundle_sha256": "d01ffa0b60de18e68b159a5ad811fb53489c8b7a33d83fd1ddc7b0fb5ba4085d",
+  "bytes": 10706,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
