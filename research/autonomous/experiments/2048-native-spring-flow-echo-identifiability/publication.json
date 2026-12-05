@@ -1,0 +1,11 @@
+{
+  "ident": 2048,
+  "slug": "native-spring-flow-echo-identifiability",
+  "verdict": "Honest echo plus real shared-scale calibration can locate nearest obstruction, but independently varied delays and blocked interiors defeat full diagnosis.",
+  "bundle_sha256": "275dd3d0b533ba096edc2e561f886fbb1fb13d0e89d60bb125460166328e10cc",
+  "bytes": 10917,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
