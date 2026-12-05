@@ -1547,6 +1547,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1541 · Use-formed authentic coupling | [Frozen assay and full archive](experiments/1541-native-use-formed-authentic-coupling/) | Ordinary receipt-controlled fastening ties passive coupling pathwise; close signed-dock branch. | 1541 |
 | 1542 · Loaded response correction | [Frozen assay and full archive](experiments/1542-native-loaded-response-correction/) | Real new load makes an otherwise hidden corrective choice distinguishable under budget; passive terminal history alone fails. | 1542 |
 | 1543 · Common drive without diagnosis | [Frozen assay and full archive](experiments/1543-native-common-drive-passive-load/) | Real common contacts replace adaptive choice for the scalar load; actual cut and feeder loss can defeat the budget. | 1543 |
+| 1544 · Two simultaneous loaded goals | [Frozen assay and full archive](experiments/1544-native-split-loaded-goal/) | Equal loaded exterior maps hide opposite viable actions; authentic role-local probe restores contingent service. | 1544 |
 
 ## Consolidation rule
 

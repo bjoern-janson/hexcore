@@ -1,0 +1,11 @@
+{
+  "ident": 1544,
+  "slug": "native-split-loaded-goal",
+  "verdict": "Two real goals can break shared drive even when exact active exterior measurement cannot distinguish the needed correction.",
+  "bundle_sha256": "306373ae8edb63e9b1243f5025ac36dcfea6863f658944f9219818f3530bd8a6",
+  "bytes": 22203,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
