@@ -1,0 +1,11 @@
+{
+  "ident": 1873,
+  "slug": "native-symmetric-junction-operator",
+  "verdict": "A supplied real opposing jam supports parity if closure and material return fit; held output requires physical extra storage and timer remains stronger.",
+  "bundle_sha256": "44c987acadf3270ec065467809d00032975436334eb9d4b9bbf06a6dcaebbc0c",
+  "bytes": 12645,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
