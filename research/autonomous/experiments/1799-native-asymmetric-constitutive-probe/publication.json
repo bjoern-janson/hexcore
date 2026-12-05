@@ -1,0 +1,11 @@
+{
+  "ident": 1799,
+  "slug": "native-asymmetric-constitutive-probe",
+  "verdict": "Productive contact pays in both true histories only when its saved far work is real and the available near-path slack covers paid withdrawal; ordinary modes dominate aggregate.",
+  "bundle_sha256": "cac7e123f4193186bd01db68d0845067ea7efb45b994af33922888bda835a6f2",
+  "bytes": 11192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
