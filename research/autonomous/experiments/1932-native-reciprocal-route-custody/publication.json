@@ -1,0 +1,11 @@
+{
+  "ident": 1932,
+  "slug": "native-reciprocal-route-custody",
+  "verdict": "Bounded no-label reverse custody under preserved end-to-end maps and real link continuity.",
+  "bundle_sha256": "6ee433035f8172ea9956adf9ce65e22fd1b46ad9b8ec110e26a5b6857a2caf7c",
+  "bytes": 24556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
