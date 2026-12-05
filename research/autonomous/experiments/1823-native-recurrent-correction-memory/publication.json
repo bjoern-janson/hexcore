@@ -1,0 +1,11 @@
+{
+  "ident": 1823,
+  "slug": "native-recurrent-correction-memory",
+  "verdict": "Real actions change the next stock; exact finite closure shows where one-shot compatibility and even known count fail reusable correction.",
+  "bundle_sha256": "55ef4b784438af9821c74ffb4abf1852ae215034d6b3aa63bab899676dd6ce23",
+  "bytes": 10890,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
