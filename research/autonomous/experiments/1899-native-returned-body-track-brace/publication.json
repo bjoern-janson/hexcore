@@ -1,0 +1,11 @@
+{
+  "ident": 1899,
+  "slug": "native-returned-body-track-brace",
+  "verdict": "Real track support can restore persistent constructive reach after genuine switches; temporary reuse spends old duty time and overload defeats the support.",
+  "bundle_sha256": "62f61109f84c4da611cb2cc5d92addafc71e5e56145c029a094b899b6e3e8907",
+  "bytes": 41691,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
