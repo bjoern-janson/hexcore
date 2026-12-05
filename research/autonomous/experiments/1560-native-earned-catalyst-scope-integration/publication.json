@@ -1,0 +1,11 @@
+{
+  "ident": 1560,
+  "slug": "native-earned-catalyst-scope-integration",
+  "verdict": "Earned paired scope, physical role and finite outage compose; continuous competing service still defeats the gate.",
+  "bundle_sha256": "10a5b6d7d995a5653021ac16787c73ded4ddfeb1355869dafa6d08fac72a6398",
+  "bytes": 13787,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

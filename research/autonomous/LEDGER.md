@@ -1563,6 +1563,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1557 · Earned spectator pair scope | [Frozen assay and full archive](experiments/1557-native-earned-spectator-pair-scope/) | Authentic accepted pairing has an exact odd-cycle scope and fails absent active zero faces. | 1557 |
 | 1558 · Temporal spectator contact cover | [Frozen assay and full archive](experiments/1558-native-temporal-spectator-contact-cover/) | Real timing and distinct tick assignment break static opportunity guarantees; paid pins/width can recover some. | 1558 |
 | 1559 · Spectator pair role option | [Frozen assay and full archive](experiments/1559-native-spectator-pair-role-option/) | Real earlier matching needs qualified later reach; paid true mobility or wider interfaces preserves more options. | 1559 |
+| 1560 · Earned catalyst scope integration | [Frozen assay and full archive](experiments/1560-native-earned-catalyst-scope-integration/) | Real capture, unknown role and gate coexist only with qualified reach and enough old scope. | 1560 |
 
 ## Consolidation rule
 
@@ -1774,3 +1775,4 @@ All 134 recovered studies are present and linked above. Forward integration page
 [Consolidation 154](consolidations/154.md) covers studies 1531–1540. [Integration 141](integration/authentic-shared-dock/) tests actual scoped read and sequential reclosure without a retained sign. Resume from [1541](frontier/1541-protocol.md).
 
 [Consolidation 155](consolidations/155.md) covers studies 1541–1550. [Integration 142](integration/earned-capacitive-option/) tests earned physical charge and protected old service. Resume from [1551](frontier/1551-protocol.md).
+
