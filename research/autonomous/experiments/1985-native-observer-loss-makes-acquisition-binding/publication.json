@@ -1,0 +1,11 @@
+{
+  "ident": 1985,
+  "slug": "native-observer-loss-makes-acquisition-binding",
+  "verdict": "bounded real observer loss exposes distinct acquisition, storage and action requirements",
+  "bundle_sha256": "1d60fd16055a5e5a9a56ed6f7cbfe889f338855de18a70f6817b037bb816f9c4",
+  "bytes": 114156,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
