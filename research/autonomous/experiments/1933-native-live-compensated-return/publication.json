@@ -1,0 +1,11 @@
+{
+  "ident": 1933,
+  "slug": "native-live-compensated-return",
+  "verdict": "Bounded live return: full per-lane continuity leaves actual shared throughput deficit.",
+  "bundle_sha256": "7c2cea335f02611a2b21c520e3b5cd16309ab6a98e40d9e9ef5ac589f10a87d1",
+  "bytes": 8371,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
