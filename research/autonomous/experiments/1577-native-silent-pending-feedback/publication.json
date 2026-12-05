@@ -1,0 +1,11 @@
+{
+  "ident": 1577,
+  "slug": "native-silent-pending-feedback",
+  "verdict": "Physically committed effects can be receipt-silent; safe retry needs true scope or cancellation.",
+  "bundle_sha256": "d8f7eec30d6bf438ec742c57dccee4729cd7763269bc32703409c8b2016b6aa3",
+  "bytes": 7082,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}

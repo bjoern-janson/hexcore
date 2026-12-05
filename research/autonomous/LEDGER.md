@@ -1580,6 +1580,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1574 · Real opening for feedback support | [Frozen assay and full archive](experiments/1574-native-real-opening-for-feedback-support/) | Real movement makes blocked evidence possible, while branch service, hold and return remain distinct. | 1574 |
 | 1575 · Authentic exploration support design | [Frozen assay and full archive](experiments/1575-native-authentic-exploration-support-design/) | Real spread of exploration lowers risk before bounding every hidden completion; true inaccessible support remains. | 1575 |
 | 1576 · Sampling before task scope | [Frozen assay and full archive](experiments/1576-native-sampling-before-task-scope/) | Real early samples preserve options; future task announcement and true late scope set the cost. | 1576 |
+| 1577 · Silent pending feedback | [Frozen assay and full archive](experiments/1577-native-silent-pending-feedback/) | Real pending or committed work cannot be inferred absent from silence; physical exact-once and receipts differ. | 1577 |
 
 ## Consolidation rule
 
