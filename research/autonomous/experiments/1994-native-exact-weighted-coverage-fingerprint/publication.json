@@ -1,0 +1,11 @@
+{
+  "ident": 1994,
+  "slug": "native-exact-weighted-coverage-fingerprint",
+  "verdict": "bounded exact target modulo width with real physical transport counterexample",
+  "bundle_sha256": "6f6d4805c107e3f60964f9c72bf034cc517b7f40153b4b1ec26fdabf86d2556a",
+  "bytes": 14772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
