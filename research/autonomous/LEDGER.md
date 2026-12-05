@@ -1603,6 +1603,7 @@ The repository backfill begins at the original retention-predictor audit. Number
 | 1597 · Slew limiter and obligation transfer | [Frozen assay and full archive](experiments/1597-native-slew-limiter-obligation-transfer/) | Real environmental bound saves stock only within actual service deadlines and explicit cancellation scope. | 1597 |
 | 1598 · Slew-aware obligation order | [Frozen assay and full archive](experiments/1598-native-slew-aware-obligation-order/) | Real neutral prepositioning can preserve next-demand options, not authorize silent omission. | 1598 |
 | 1599 · Neutral preparation under cuts | [Frozen assay and full archive](experiments/1599-native-neutral-preposition-under-cuts/) | Real future corridor cuts beat a nominal midpoint; genuine bypass may restore a shared state. | 1599 |
+| 1600 · Scope-safe neutral reserve integration | [Frozen assay and full archive](experiments/1600-native-scope-safe-neutral-reserve-integration/) | Real ready set must include both path geometry and safe intermediate reserve trajectory. | 1600 |
 
 ## Consolidation rule
 

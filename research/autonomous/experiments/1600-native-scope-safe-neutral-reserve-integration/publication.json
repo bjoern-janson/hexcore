@@ -1,0 +1,11 @@
+{
+  "ident": 1600,
+  "slug": "native-scope-safe-neutral-reserve-integration",
+  "verdict": "Physically neutral preparation composes with reserve only where the actual path sustains each intermediate old role.",
+  "bundle_sha256": "3a089bef2c97f85b80bd666de7106ed00f71fbd5457df8b2cfe591a1abf9c031",
+  "bytes": 9628,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
