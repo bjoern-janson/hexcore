@@ -1,0 +1,11 @@
+{
+  "ident": 1580,
+  "slug": "native-scope-safe-result-integration",
+  "verdict": "Physically unique return and a genuine new receiver phase support causal once-only delivery only inside real old scope.",
+  "bundle_sha256": "06447b0e2f643bd21eb0c8009f6a2f3658fe41f4f4b6e4268304f7be0f085d98",
+  "bytes": 11018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash run.sh \u203a exit 0",
+  "entrypoint": "bash run.sh"
+}
