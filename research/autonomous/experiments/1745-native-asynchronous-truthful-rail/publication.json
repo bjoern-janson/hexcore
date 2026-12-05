@@ -1,0 +1,11 @@
+{
+  "ident": 1745,
+  "slug": "native-asynchronous-truthful-rail",
+  "verdict": "Live single pressure replaces aggregation on a convex rail; sequential timing and true stale-cut remain resource costs.",
+  "bundle_sha256": "b6197c47eed0d8253d817f5e436ff3fb790fe1512f03eb97ae9d98b270bf37fd",
+  "bytes": 30294,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
