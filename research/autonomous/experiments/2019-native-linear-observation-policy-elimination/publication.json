@@ -1,0 +1,11 @@
+{
+  "ident": 2019,
+  "slug": "native-linear-observation-policy-elimination",
+  "verdict": "linear worst-case static authority needs no adaptive probe chooser; genuine changed costs defeat",
+  "bundle_sha256": "cc12763f9a1815337a583be6adead2f05fccb8986e588b0df17d535767f5710a",
+  "bytes": 17821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
