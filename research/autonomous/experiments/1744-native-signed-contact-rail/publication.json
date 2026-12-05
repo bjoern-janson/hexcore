@@ -1,0 +1,11 @@
+{
+  "ident": 1744,
+  "slug": "native-signed-contact-rail",
+  "verdict": "A real directional field reaches exact joint intervals without stored endpoints; clipping its scope or breaking convexity defeats the reduction.",
+  "bundle_sha256": "60102b98064ea41845eb396ab6c03170ffbb00e5268f66b2f042741aa2ebafba",
+  "bytes": 18313,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
