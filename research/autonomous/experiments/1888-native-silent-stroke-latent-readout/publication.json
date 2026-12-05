@@ -1,0 +1,11 @@
+{
+  "ident": 1888,
+  "slug": "native-silent-stroke-latent-readout",
+  "verdict": "A paid preparatory stroke creates mixed-only delivery observations in 1,174 cases; ordinary motion ties, timing/actuation discloses the distinctions, and the reversible subset is ordinary-probe recoverable.",
+  "bundle_sha256": "a962cffd97f48efb26d8a57498be9c6fe9a3fb0d5892c9d68a0d7e3b8495217e",
+  "bytes": 145483,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
