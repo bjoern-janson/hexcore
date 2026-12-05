@@ -555,3 +555,7 @@ The [166 consolidation](consolidations/166.md) isolated the price of getting the
 ## Current: 1821, real count distinctions before a future role is known
 
 [Consolidation 182](consolidations/182.md) exposes the role of idempotent input coverage versus true multiplicity under genuine mutable topology. The [frozen next assay](frontier/1821-protocol.md) tests exact state distinctions of a local incoming/outgoing inventory with later shape, parity or threshold semantics, contrasting durable memory with real priced later contact.
+
+## Current: 1831, can genuine ordinary service locally regenerate a reusable region?
+
+[Consolidation 183](consolidations/183.md) verified the distinction between physically residing in a valid recurring regime and being able to reach it under live demand. The [frozen next experiment](frontier/1831-protocol.md) tests outcome-coupled material return versus ordinary passive balancing and a checked exact reference.

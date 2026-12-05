@@ -1,0 +1,104 @@
+Authenticated autonomous-research commit: 2c64c025ae89fdea0b70ce53b30abcc178d32b41
+Authenticated untouched main: 2b63078b7d8a38b4da88db5df9b66e44b81d57b7
+All 31 exact Git blob hashes checked before replay.
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1821-native-mutable-count-future-role: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1822-native-contingent-correction-state-cover: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1823-native-recurrent-correction-memory: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1824-native-recurrent-physical-restitution: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1825-native-timed-return-as-standby: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1826-native-return-berth-removes-age-controller: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1827-native-same-stroke-stock-exchange: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1828-native-exchange-carried-route-state: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1829-native-live-body-signed-route: archive + 2 internal seals and replay passed
+PROTOCOL.md: OK
+PROTOCOL.md: OK
+PROTOCOL-FREEZE.sha256: OK
+README.md: OK
+run.py: OK
+raw.json: OK
+check.py: OK
+verification.json: OK
+replay.sh: OK
+1830-native-live-exchange-memory-integration: archive + 2 internal seals and replay passed
+10 verified studies

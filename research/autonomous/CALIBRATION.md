@@ -59,3 +59,5 @@ Test recognition in separate steps: was the artifact generated, is it still retr
 [Consolidation 181 pair](calibration/paired-181/RESULT.md): retrospective actual error masks admit honest single-pin scope in named half-spaces. Genuine wider NOR permutation families require actual cycle-width writes under directed retargets or real source constraints/physical swaps with priced distinct capacity. No permanent research allocation change.
 
 [Consolidation 182 pair](calibration/paired-182/RESULT.md): retrospective actual overlap states safe for old NOR lose parity/threshold at real duplicate incidence; prospective isolated paired transfer preserves entire multiset at genuinely allowed temporary empty receiver and paid concurrency. No permanent effort allocation change.
+
+[Consolidation 183 pair](calibration/paired-183/RESULT.md): retrospective safe first work sometimes fails only after additional real roles, and prospective genuine recurring regions can exist without affordable return paths from disturbed stock. Paid live restitution can create a scoped physical route to invariance; no permanent effort allocation change.

@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A stable state is not a way back to stability](research/autonomous/consolidations/183.md). A device can keep operating once it is in a good region yet be unable to return after disturbance without missing a real job, even when it knows its starting state.
+
 - [A live route must preserve the right old function, not merely connectivity](research/autonomous/consolidations/182.md). Genuine temporary overlaps can preserve old NOR, yet the same duplicate signal can break old parity or threshold. Paying for a real transfer can retain multiplicity, at the cost of different physical switching and local constraints.
 
 - [Identical live circuits can have different ability to change](research/autonomous/consolidations/181.md). In finite matched hardware, target representability, affordable edits and holding old service through the edits are distinct. Genuine concurrency, live logic or honest source scope can trade for one another at different real costs.

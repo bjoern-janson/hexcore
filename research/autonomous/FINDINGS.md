@@ -450,3 +450,7 @@ A genuine monotone least state can preserve a union of options without predictin
 ## 182 · Presence, multiplicity and local continuity do not collapse into one old contract
 
 [Consolidation 182](consolidations/182.md) and [paired replay](calibration/paired-182/RESULT.md). Physical connectedness of every source preserves NOR when duplicates are idempotent, but the same real outputs can break old parity or count-threshold. A genuine transfer preserving the entire source multiset can preserve those operators while occupying a different topology and leaving a temporarily empty receiver if allowed. Ordinary work, holds or mobile/shared backup can pay for such scope only within real reach, pending custody and finite true concurrent duties. This separates eliminations from relative cost transfers in named models.
+
+## 183 · A reusable operating region is not a recovery path
+
+[Consolidation 183](consolidations/183.md) and [paired replay](calibration/paired-183/RESULT.md). Under actual bounded physical updates, enough information to perform today's legal correction need not yield closed recurrent reach. A physically possible stable region may lie outside the affordable safe recovery set from real disturbed counts, even with exact initial knowledge. Genuine return or productive contact can open that set in scoped cases, but pending transit stock and past body identity do not become presently usable without actual access and payment.
