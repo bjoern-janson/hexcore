@@ -1,0 +1,11 @@
+{
+  "ident": 2057,
+  "slug": "native-signed-wave-shared-receiver-tap",
+  "verdict": "Actual upstream diagnostic paths can preserve original routing but only by paying real loss and delay. One dark read required more extraction than two signed reads in the fixed menu.",
+  "bundle_sha256": "b748346d1ae8a0ba8ed0947c10dfc8b615e340cbe5b0b8af4fc14de0e61e458c",
+  "bytes": 24253,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
