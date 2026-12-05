@@ -1,0 +1,11 @@
+{
+  "ident": 1808,
+  "slug": "native-live-circuit-event-commit",
+  "verdict": "A real pulse can perform its own first safe write and spare a read interval in scoped cases; stronger ordinary measured selection, actual cut and feedback remain.",
+  "bundle_sha256": "3b3eeaa41d7d7555b5f350e887b69686d235f22b148e6e4c1ef2a463f1c4ed58",
+  "bytes": 24996,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
