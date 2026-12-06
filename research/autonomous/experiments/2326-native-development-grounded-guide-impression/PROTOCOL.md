@@ -1,0 +1,3 @@
+# Study 2326 · Can a cheap witness replace standby material without changing the later contract?
+
+Continue the actual 2325 one-body custody conflicts. At true earlier seating, consider a real non-loadbearing coupon physically imprinted by the existing guide. It may preserve the information needed by a genuinely read-only later local visitor while the body travels, without preserving the full mechanical job. Test the scope against an independently real subsequent load, actual coupon loss, placement time and genuine previously prepared additional body. Avoid counting a change in evaluator duty as a win; ordinary stamps at matching real authority are the control.
