@@ -1,0 +1,11 @@
+{
+  "ident": 2303,
+  "slug": "native-development-paid-load-limiter",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "be32c34be41672278c80e48aa1725573f65661382cc5d65204f8ef2c5bb750d4",
+  "bytes": 333875,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
