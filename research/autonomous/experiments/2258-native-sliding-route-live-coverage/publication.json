@@ -1,0 +1,11 @@
+{
+  "ident": 2258,
+  "slug": "native-sliding-route-live-coverage",
+  "verdict": "mixed",
+  "bundle_sha256": "4b802260dbb167b05cd96512df93802a99f1a6ffbb26bd6f104725b4d9ec7a63",
+  "bytes": 7197,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,7 @@
+# 2258 · Three genuinely connected reader positions replace the old pin in this fixture
+
+A reader can follow the **actual** old tile's position only where genuine direct access is installed. Of 30 named-swap tasks, three need one reader position (the initial slot), nine need two positions, and eighteen need three. For every initially protected tile, a single preselected set of three positions covers all six possible named swaps even if the actual swap is not announced until after reader placement. There is no need to predict which one of those six requests will occur. The exact proof does not grant old read access everywhere.
+
+Disconnected paid positions do not help: at each move the old tile is either stationary or moves across an actual adjacent edge, so it remains in the connected component of the authorized reader set containing its initial slot. This proof survives the declared graph mechanics; jumps, missed boundaries and changing admissible regions are not included. Independent reverse search and literal shortest-path replay verify every set and target and the exact reduction to that component.
+
+This changes the old contract from physically pinned at one location to genuinely readable through a connected region. The gain uses two further installed reader positions in the worst cases; neither static pins nor nominal read labels suffice. Counts are physical positions, not device bandwidth, idle computation, or a mechanism for predicting future demand.
