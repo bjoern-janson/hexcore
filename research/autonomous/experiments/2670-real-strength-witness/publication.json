@@ -1,0 +1,11 @@
+{
+  "ident": 2670,
+  "slug": "real-strength-witness",
+  "verdict": "Only a compatible current referent benefits; no new material or full robustness from knowing more.",
+  "bundle_sha256": "9065472a7438707248ab2006a404bc8b428822e3b266c26eea07b2f7618b5dbd",
+  "bytes": 8971,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
