@@ -1,0 +1,11 @@
+{
+  "ident": 2464,
+  "slug": "native-development-service-export-physical-formed-recharge-two-stage",
+  "verdict": "Physically simpler stage works within a calibrated family; old changed load requires authority/design",
+  "bundle_sha256": "ea1fa5b2d5c17c0ad550cd3e40333f43619316a92682def9dab90b9d3012742e",
+  "bytes": 13714,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
