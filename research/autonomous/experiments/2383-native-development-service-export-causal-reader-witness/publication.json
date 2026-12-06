@@ -1,0 +1,11 @@
+{
+  "ident": 2383,
+  "slug": "native-development-service-export-causal-reader-witness",
+  "verdict": "Formation can enlarge observable inconsistency without changing the existing outputs",
+  "bundle_sha256": "698c1a5ea7d367a06145b9fb6c135d4786f94515d51febf6557da190f064ec7b",
+  "bytes": 105466,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
