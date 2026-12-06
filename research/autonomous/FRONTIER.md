@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [220](consolidations/220.md), through Study 2200.
-2. Start from the latest unfinished study in the ledger, or the [2201 frozen forgotten-recurrence frontier](frontier/2201-protocol.md) if there is no later study. Consolidate again at 2210, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [221](consolidations/221.md), through Study 2210.
+2. Start from the latest unfinished study in the ledger, or the 2211 frontier below if there is no later study. Consolidate again at 2220, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -680,3 +680,7 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 
 ## Current: 2151, test what a linear-only register can share
 [Paired 215](calibration/paired-215/RESULT.md) shows genuine old cache mixtures that are hard to extend; continue with [the frozen exact joint linear interface](frontier/2151-protocol.md). Next consolidation at 2160.
+
+## 2211 next discriminating test
+
+Ask whether prepared complementary seeds can be acquired on demand through ordinary local contact, without a shared coordinator, while a noninterchangeable old obligation consumes the same route. Freeze explicit substrate handoff, preparation, latency, buffer capacity and robust deadline controls. Compare conventional event-driven message passing and a paid pre-positioning baseline at matched knowledge. Check real semantic completion, recited unchanged old behavior, loss of a source, and speculative reservations that block ongoing service. Retire any advantage explained by an ordinary realization. Do not equate compatible residue support with affordable simultaneous reach.
