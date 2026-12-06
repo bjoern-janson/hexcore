@@ -1,0 +1,11 @@
+{
+  "ident": 2221,
+  "slug": "native-side-information-context-channels",
+  "verdict": "mixed",
+  "bundle_sha256": "e1982eede68bc1234db43d9c21d63d4ec2b458b9d5a9fc4e408b823f856ecbf2",
+  "bytes": 10938,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
