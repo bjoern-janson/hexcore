@@ -2839,3 +2839,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2475 | Signed terminal repair beside common-safe old service | Paid timely threshold can select a real correction; worst branch, drift, delay and cut limits remain |
 | 2476 | Multi-axis repair and faulty receipts | Pairwise safety fails for three worlds; timely independent repeat breaks the triple without full identification |
 | 2477 | Selective paid sensor reads | Fixed order and batch match worst frontier, fixed early stop recovers residual branch work without adaptive next sensor |
+| 2478 | Dormant causal transport | Ordinary push/lazy routing has zero added idle execution but pays travel, contention and version validity |

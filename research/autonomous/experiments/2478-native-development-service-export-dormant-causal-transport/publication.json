@@ -1,0 +1,11 @@
+{
+  "ident": 2478,
+  "slug": "native-development-service-export-dormant-causal-transport",
+  "verdict": "Fresh remote receipt consumes real propagation and contested capacity; event-driven idle work vanishes but storage, links, activation and stale versions remain.",
+  "bundle_sha256": "0055e8c07e8d381b505ed7ec98b3dd9abc15ca6d835c1e994b6d1acb638eee2e",
+  "bytes": 13556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
