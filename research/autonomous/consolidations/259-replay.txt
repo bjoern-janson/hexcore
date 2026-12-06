@@ -1,0 +1,11 @@
+2581 58cfd1bd0447ef252210b17e73803318ceb967de Independent by-site and exact timed suffix enumeration rechecked causal prefixes, single-rig dwell, all arrival/return witnesses and restriction controls.
+2582 343b6541d02efb8f38786af8bd72227fc2600cd2 Independent closed-form serial power/time bound and pose replay checked all 2880 panels.
+2583 e2f3125cf1c9cdacd5698e537adda1dc942b8871 Independent closed-form work and physical position replay checked all 4320 panels including only reached second cycles.
+2584 aa2a554087f092150d52d4172708417cea0aea12 Independent force, custody, formation-cost and by-site replay verified all 1280 panels, including actual reverse work.
+2585 8bf3ff159bae4749354e31b1be1dc9429b675075 Independent closed-form cut states and physical prefix replay verified all four contexts and all original qualifying strokes.
+2586 3db57e1239b8a25e8e282287bfd383614d070eb5 Independent by-site enumeration matched all exact preparation sets and role menus; verified 10 paid later visits with mandatory returns.
+2587 6faddd3a6e490df62072225f744be318ab9707ac Independent by-site enumeration matched all reachable old-return states and replayed each later role against its actual sign.
+2588 11a7d86a890f0069fe5a27db27280ac29742db7b Independent backward reachability matched all latest-disclosure, waiting, and minimum common-prework verdicts; replayed both paid continuations of every credited prefix.
+2589 7bad17ca8b7b67dbd2c10883a44887b27be111d0 Independent by-site movement verified both complete historical duties and all exact cut, power, time and stroke frontiers.
+2590 5e05b0e1ed6e8e44a7f37c37e429ce564b508e2d Independent by-site enumeration matched every physical decision, refusal and optimum downstream recovery.
+Verified 40 pinned files; all ten independent archive replays passed.

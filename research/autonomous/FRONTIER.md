@@ -1,5 +1,5 @@
 # Research frontier
 
-Immediate C259 consolidation, studies 2581–2590, after clean archival verification. Frozen retrospective-versus-forward comparison is in 2590 evidence; do not broaden it after seeing outcomes.
+Consolidation 259 completed ten archival replays and a matched bounded audit. Successful movement can transfer across a paid hardware substitution without transferring resulting directional state. Early actions can buy later decision time, spent drive can remain useful as actual geometry, and information cannot create physically lost authority.
 
-2590 separates truthful knowledge, failed attempt cost, and attainable physical work. Ordinary blind set-to-forward meets both deadline-six recoveries, but early valid state bit or real within-stroke contact preserves each branch's optimum only with the stated paid visibility and motion capacity. No information restores lost actual drive authority. Close the repeated detent/reader comparison; next prioritize physically grounded path formation across previously separate working parts unless an independently lived history offers a sharper open bottleneck.
+Move away from the closed line of installed detent and reader controls. [Study 2591](frontier/2591-protocol.md) begins with a real same-medium ancestry and asks whether previously paid work lets a physically different genuinely held-out role occur without abandoning its continuing earlier duty or introducing a fitted oracle. Verify material and sites align before trying integration.

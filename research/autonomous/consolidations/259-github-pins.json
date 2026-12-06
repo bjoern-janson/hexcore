@@ -1,0 +1,167 @@
+{
+  "commit": "6b818157f0f6125993b42d248ed20086133182e7",
+  "tree": "cfe094ee6280a17194334630487ae4b083d953ee",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2581-native-earned-shared-capacity/PROTOCOL.md",
+      "git_blob_sha1": "8ab9c0235afb13609931500fe8b8f0890d7c3bd1"
+    },
+    {
+      "path": "research/autonomous/experiments/2581-native-earned-shared-capacity/README.md",
+      "git_blob_sha1": "d0b7faad5cf48ca0bc4797b93c2399fefda9beaa"
+    },
+    {
+      "path": "research/autonomous/experiments/2581-native-earned-shared-capacity/publication.json",
+      "git_blob_sha1": "7f8bed4f99b89d3831aecf8c1a5446db11bf17b2"
+    },
+    {
+      "path": "research/autonomous/experiments/2581-native-earned-shared-capacity/evidence.zip",
+      "git_blob_sha1": "58cfd1bd0447ef252210b17e73803318ceb967de"
+    },
+    {
+      "path": "research/autonomous/experiments/2582-native-departure-powered-capacity/PROTOCOL.md",
+      "git_blob_sha1": "cd272832c3f551fb8bec9af689a037c4e3c70541"
+    },
+    {
+      "path": "research/autonomous/experiments/2582-native-departure-powered-capacity/README.md",
+      "git_blob_sha1": "cd10fe4df6f3c3a3bc85d0f8ba4083d10c469873"
+    },
+    {
+      "path": "research/autonomous/experiments/2582-native-departure-powered-capacity/publication.json",
+      "git_blob_sha1": "fa9a2e93f0dbb11059d2e81cc99d95d2bb67bc69"
+    },
+    {
+      "path": "research/autonomous/experiments/2582-native-departure-powered-capacity/evidence.zip",
+      "git_blob_sha1": "343b6541d02efb8f38786af8bd72227fc2600cd2"
+    },
+    {
+      "path": "research/autonomous/experiments/2583-native-supported-detent-reuse/PROTOCOL.md",
+      "git_blob_sha1": "b0eb7486f774b4ba56194c55259e19cb798a3bf9"
+    },
+    {
+      "path": "research/autonomous/experiments/2583-native-supported-detent-reuse/README.md",
+      "git_blob_sha1": "75a5b9afd9123e6cc28aae4518a05141b456aee7"
+    },
+    {
+      "path": "research/autonomous/experiments/2583-native-supported-detent-reuse/publication.json",
+      "git_blob_sha1": "00882e1d263539279e3194d608ec186c6ff06e68"
+    },
+    {
+      "path": "research/autonomous/experiments/2583-native-supported-detent-reuse/evidence.zip",
+      "git_blob_sha1": "e2f3125cf1c9cdacd5698e537adda1dc942b8871"
+    },
+    {
+      "path": "research/autonomous/experiments/2584-native-earned-retaining-path/PROTOCOL.md",
+      "git_blob_sha1": "9db5043730144eefd489031bd9d3ef1cb5b6eff4"
+    },
+    {
+      "path": "research/autonomous/experiments/2584-native-earned-retaining-path/README.md",
+      "git_blob_sha1": "26ecd26cb48bf38d8c10ae0ac2fda2cb0b9b0ed6"
+    },
+    {
+      "path": "research/autonomous/experiments/2584-native-earned-retaining-path/publication.json",
+      "git_blob_sha1": "b0ed3c455431ac48480f3430ebe81715934f5514"
+    },
+    {
+      "path": "research/autonomous/experiments/2584-native-earned-retaining-path/evidence.zip",
+      "git_blob_sha1": "aa2a554087f092150d52d4172708417cea0aea12"
+    },
+    {
+      "path": "research/autonomous/experiments/2585-native-composed-support-choice/PROTOCOL.md",
+      "git_blob_sha1": "173cc7bdb6ea4ee1348f4967550bc7971f20fd4d"
+    },
+    {
+      "path": "research/autonomous/experiments/2585-native-composed-support-choice/README.md",
+      "git_blob_sha1": "cfa32f43af599517f4c01f46ec85b0c751300d1e"
+    },
+    {
+      "path": "research/autonomous/experiments/2585-native-composed-support-choice/publication.json",
+      "git_blob_sha1": "dc2f40854587de25c15aac698e722a48e7df2049"
+    },
+    {
+      "path": "research/autonomous/experiments/2585-native-composed-support-choice/evidence.zip",
+      "git_blob_sha1": "8bf3ff159bae4749354e31b1be1dc9429b675075"
+    },
+    {
+      "path": "research/autonomous/experiments/2586-native-rerouted-unspent-choice/PROTOCOL.md",
+      "git_blob_sha1": "cded42081b1024dc5debfdb820d385e9894c8dd3"
+    },
+    {
+      "path": "research/autonomous/experiments/2586-native-rerouted-unspent-choice/README.md",
+      "git_blob_sha1": "493d3fd0a9723ec58d5f7efdae0a71070f3d818d"
+    },
+    {
+      "path": "research/autonomous/experiments/2586-native-rerouted-unspent-choice/publication.json",
+      "git_blob_sha1": "5037203e15d93e0a292ea91380324118714c1d6e"
+    },
+    {
+      "path": "research/autonomous/experiments/2586-native-rerouted-unspent-choice/evidence.zip",
+      "git_blob_sha1": "3db57e1239b8a25e8e282287bfd383614d070eb5"
+    },
+    {
+      "path": "research/autonomous/experiments/2587-native-return-route-contingency/PROTOCOL.md",
+      "git_blob_sha1": "625d54c49e5559f3b78d7643a36766b961fb06e2"
+    },
+    {
+      "path": "research/autonomous/experiments/2587-native-return-route-contingency/README.md",
+      "git_blob_sha1": "d439b151484b5918eb62b1042d7d3a94aaa81805"
+    },
+    {
+      "path": "research/autonomous/experiments/2587-native-return-route-contingency/publication.json",
+      "git_blob_sha1": "2030799980762563dbab680f3aaa50f26a42e5be"
+    },
+    {
+      "path": "research/autonomous/experiments/2587-native-return-route-contingency/evidence.zip",
+      "git_blob_sha1": "6faddd3a6e490df62072225f744be318ab9707ac"
+    },
+    {
+      "path": "research/autonomous/experiments/2588-native-contingent-return-timing/PROTOCOL.md",
+      "git_blob_sha1": "986261a0cfd4e6e585d6aaece0ecd1eaa90b0aa4"
+    },
+    {
+      "path": "research/autonomous/experiments/2588-native-contingent-return-timing/README.md",
+      "git_blob_sha1": "ad82e490ce1002586d16e75fd201b213f9aedd90"
+    },
+    {
+      "path": "research/autonomous/experiments/2588-native-contingent-return-timing/publication.json",
+      "git_blob_sha1": "0c08cf2a7156ea79330c3dfd4ab5c038138398db"
+    },
+    {
+      "path": "research/autonomous/experiments/2588-native-contingent-return-timing/evidence.zip",
+      "git_blob_sha1": "11a7d86a890f0069fe5a27db27280ac29742db7b"
+    },
+    {
+      "path": "research/autonomous/experiments/2589-native-hedge-residual-authority/PROTOCOL.md",
+      "git_blob_sha1": "58985c29cf16c0c6fe675d40733ac48213032151"
+    },
+    {
+      "path": "research/autonomous/experiments/2589-native-hedge-residual-authority/README.md",
+      "git_blob_sha1": "62ea4b7387fff602cba024512dde5efd121ddf0e"
+    },
+    {
+      "path": "research/autonomous/experiments/2589-native-hedge-residual-authority/publication.json",
+      "git_blob_sha1": "4d369b229cf88c55d7fe3ef61e10dbae0b874879"
+    },
+    {
+      "path": "research/autonomous/experiments/2589-native-hedge-residual-authority/evidence.zip",
+      "git_blob_sha1": "7bad17ca8b7b67dbd2c10883a44887b27be111d0"
+    },
+    {
+      "path": "research/autonomous/experiments/2590-native-physical-read-or-act/PROTOCOL.md",
+      "git_blob_sha1": "ba69f1c6f5e13d553c75176e7074f53409dd99d8"
+    },
+    {
+      "path": "research/autonomous/experiments/2590-native-physical-read-or-act/README.md",
+      "git_blob_sha1": "655205435c8935b19ec10dc20ddbeab9defe9b9a"
+    },
+    {
+      "path": "research/autonomous/experiments/2590-native-physical-read-or-act/publication.json",
+      "git_blob_sha1": "e323a57a805a35905414b867979aecee4eb30caa"
+    },
+    {
+      "path": "research/autonomous/experiments/2590-native-physical-read-or-act/evidence.zip",
+      "git_blob_sha1": "5e05b0e1ed6e8e44a7f37c37e429ce564b508e2d"
+    }
+  ]
+}

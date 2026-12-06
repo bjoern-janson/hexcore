@@ -736,3 +736,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 * 2575–2576: preserving a physical choice before a necessary old duty does not prove it remains selectable after that duty, even when every body comes home.
 * 2577–2578: bare geometry substitutes for local latch only when it physically removes violating motions; two private credits do not constitute one shared limit.
 * 2579–2580: local vacancy, fresh report, and valid entry are different from sufficient evidence, lasting authority, and reusable completion. Matched shared atomic admission and ordinary exclusion fully explain the physical analogues in this scope; reserve may block a real earlier duty even when unused. [Consolidation 258](consolidations/258.md)
+
+## Consolidation 259 · Defeated shortcuts
+* 2581–2583: fixed geometric conflict, bare mid-stroke support and rig captivity do not guarantee simultaneous readiness, independent real refill, or reuse. Ordinary mechanical rate and force-path controls match.
+* 2584–2586: earlier seating or recorded installation is not an available force path; exact old A installation spent A's neutral option, and ordinary B diversion alone leaves a downstream signed bottleneck.
+* 2587–2588: alternative histories and earlier truth cannot substitute for one affordable causal prefix. Both physical common prep and separate rearm have explicit marginal prices.
+* 2589–2590: unspent actuator count is not actual executable geometry; absent actuator cannot be repaired by knowing, and blindly paying for information can miss the actual window. Identical ordinary conditional mechanisms match. [Consolidation 259](consolidations/259.md)
