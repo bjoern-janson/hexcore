@@ -1,0 +1,11 @@
+{
+  "ident": 2642,
+  "slug": "outlet-residual",
+  "verdict": "True change co-report can compose with past outlet; ordinary lookup ties; hidden original sign not recoverable.",
+  "bundle_sha256": "93aa26086a78bfc74539974e8f6be07415f18f66e56ddb318c5e32c1d4c927cf",
+  "bytes": 20995,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
