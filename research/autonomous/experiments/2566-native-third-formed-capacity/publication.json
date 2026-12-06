@@ -1,0 +1,11 @@
+{
+  "ident": 2566,
+  "slug": "native-third-formed-capacity",
+  "verdict": "A second earned bay can enable a useful third; its original ancestor need not be active for the next build.",
+  "bundle_sha256": "4d93f623c9461c5268947e99ab1233643e92a0651d9c6a96efec0be213c735e3",
+  "bytes": 19537,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
