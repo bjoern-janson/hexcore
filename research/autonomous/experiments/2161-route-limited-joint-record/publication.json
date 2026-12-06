@@ -1,0 +1,11 @@
+{
+  "ident": 2161,
+  "slug": "route-limited-joint-record",
+  "verdict": "Exact split-site capacity depends on which request loses a route, not total written bits.",
+  "bundle_sha256": "b6a73d533e47dc7c3e8a5b766c5fd9f9572b36de0c33ed384ab537a233d933d2",
+  "bytes": 33251,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

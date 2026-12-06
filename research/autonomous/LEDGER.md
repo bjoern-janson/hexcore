@@ -2514,3 +2514,4 @@ Consolidation 215 verified 2141–2150. [Paired residual information evidence](c
 | 2160 | Hidden draw between strokes | Ordinary saturation adds 31 under repeated loss, but four quiet controls defeat substitution. | [Evidence](experiments/2160-repeat-hidden-loss/) |
 
 Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](calibration/paired-216/RESULT.md). Resume at [2161](frontier/2161-protocol.md).
+| 2161 | Actual readable subsets for a joint record | 786 nonempty route cuts destroy a pooled solution; opposite access directions can differ at the same three bits. | [Evidence](experiments/2161-route-limited-joint-record/) |
