@@ -1,0 +1,11 @@
+{
+  "ident": 2320,
+  "slug": "native-development-configurable-standby-topology",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "cab43a23580e0f0ad75388f6fe808ab6c3116f04fc39d98dbf33b76f09c67408",
+  "bytes": 55459,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

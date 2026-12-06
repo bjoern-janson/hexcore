@@ -1,0 +1,3 @@
+# Study 2320 · Can adjustable stock replace duplicate standby bodies?
+
+Continue the genuine mutually exclusive hold cases of Study 2319, controlled exact geometry. Two physically adjustable role blanks may reconstitute any one later useful pair, if its actual alignment support remains reachable. Does this eliminate stored standby options or move them into local guides, sensing, and charged time? Compare fixed preformed bodies, ordinary adjustable blanks with equivalent contact, real separately aligned or combined productive setting, absent guide, and incomplete information. Do not count adjusting known geometry as discovery of future role. This is a declared integration test between real material retention and real per-use construction, not a pure cache comparison.
