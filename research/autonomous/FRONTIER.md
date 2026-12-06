@@ -1,5 +1,5 @@
 # Research frontier
 
-2637 raw pair has wrong basis for some unknown surviving true coordinate; two existing distinct parity traces suffice across three actual independent axes. If alternative which may be the only report is dependent a XOR b, all eight states required for full recovery. Ordinary erasure code and separate full copy are the true controls.
+2638 one truthful at-time side value requires retained 4/6/7/8 states across named/grouped/anonymous/untrusted-or-absent interpretation for full recovery. Real late tag agrees eventually but can be useless on actual deadline. Ordinary zero-error coding ties.
 
-Next vary physically observable **origin**. Does an actual true independent side value remain useful when connectors merge and origin information arrives later, or if orientation is independently unknown? Compute exact data bound and usable policies under matched port identity cost. No decoder given hidden provider labels and no treating charge as proof of route. C264 after 2640; prereg matched archived/prospective cases before 2640.
+Next test whether true **non-repeatable contact** from actual independently available sources can substitute for origin labels when several authentic reports arrive, versus merely more repeats of the same truthful provider. Price actual physically distinct sources, event count, time, storage and receiver uncertainty; scope output and actual late usage, no label/probability assumptions. C264 after 2640; prereg matched archived/prospective cases before 2640 outputs.

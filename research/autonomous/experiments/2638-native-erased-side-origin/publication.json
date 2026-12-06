@@ -1,0 +1,11 @@
+{
+  "ident": 2638,
+  "slug": "native-erased-side-origin",
+  "verdict": "A truthful bit needs 4/6/7/8 retained states depending on actual port identity and polarity. Late tag loses timely value. Conventional coding ties.",
+  "bundle_sha256": "02720a9b516f30dde8035fc61e5f2753803e455dc66f49d4c5bdfb7391efe2fd",
+  "bytes": 128638,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
