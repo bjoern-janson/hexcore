@@ -1,0 +1,11 @@
+{
+  "ident": 2499,
+  "slug": "native-development-service-export-dormant-asynchronous-recovery",
+  "verdict": "Old parity and live witness are exact in each instant but can fail under asynchronous reads; real version counters cure only same-epoch data without wrap.",
+  "bundle_sha256": "35afcae74a0653968c7dc924e5e1ed2fad76df1c9f9b04e6c8ff781422638bc6",
+  "bytes": 18734,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
