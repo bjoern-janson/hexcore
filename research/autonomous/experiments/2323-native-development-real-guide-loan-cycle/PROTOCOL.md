@@ -1,0 +1,3 @@
+# Study 2323 · A delivered new guide is not automatically spare again
+
+Advance the real compatible portable-guide successes of Study 2322 into an independently posed second job with both old stationary work and the first novel duty still accounted for. A true occupation/release at the first new site is different from a receipt, and a released body still needs productive carriage within physical range to return it. Compare same ordinary single loaner, actual additional copy only where earned during genuine earlier spare opportunity, and truthful same-site sharing where the new job is only accessing the same mounted support. Separate scarcity of bodies, first ongoing duty, release information, actual return route, and later time.

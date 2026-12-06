@@ -1,0 +1,11 @@
+{
+  "ident": 2323,
+  "slug": "native-development-real-guide-loan-cycle",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "2d193853d8f629293fd31a1e4e9e480521ade96df4ee59cc99022d64ea8acb4a",
+  "bytes": 73094,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
