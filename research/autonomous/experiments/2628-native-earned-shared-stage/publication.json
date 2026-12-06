@@ -1,0 +1,11 @@
+{
+  "ident": 2628,
+  "slug": "native-earned-shared-stage",
+  "verdict": "Actual old coexistence can earn shared first movement, but valid outputs lack overlap; ordinary physical hold matches and later incompatible direction defeats.",
+  "bundle_sha256": "50ec82cb4a5287f8349ab62fa8b29919009cc136b33f33bd02174d9682791918",
+  "bytes": 122040,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

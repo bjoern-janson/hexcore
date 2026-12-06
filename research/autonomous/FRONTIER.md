@@ -1,5 +1,5 @@
 # Research frontier
 
-2627 paired already useful **branch-neutral first** reliably expands joint continuation 40→60, aligned and independent clutch genuinely available. Sharing only same-direction finales adds none; rigid obliged coupling destroys all independent branch coverage. Matched ordinary common carriage ties.
+2628 authentic historic deliveries can incidentally form the shared neutral stage, but separate successes do not imply causal overlap. A funded hold improves availability, matched ordinary storage ties, and independent later orientation changes can defeat a real stored fixture.
 
-Next ask whether actual independently successful old deliveries can physically *form* that common neutral stage without being re-scheduled for a future function. Test actual overlap, fit, store/retainer, true loss and independent later branch continuity against matched ordinary stored splice and prefitted. Same successful earlier outputs need not coincide physically. C263 after 2630; prereg paired archive/forward before executing 2630.
+Next test genuine dormant compatibility across useful independent repeated encounters: retained physical joining hardware need not be active, but changing relative motion can make dormant structure unusable without a real later symmetry/repair or action. Compare ordinary index guides, known fixed adapters, live relative sensing, and slack. Don't iterate arbitrary dwell windows: require a discriminating reachable change in compatible operation frontier. C263 after 2630; prereg paired archive/forward before new outputs.
