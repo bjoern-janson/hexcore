@@ -2544,3 +2544,4 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 | 2184 | Actual old movement unfolds temporary support | Coupled berth matches the fixed rated reference, adds 413 vs separate deployment; one tick of extra latency defeats the gain. | [Evidence](experiments/2184-route-formed-berth/) |
 | 2185 | Concurrent genuine berthing | One later opening misses 65 fixed-support wins; a second coupled berth rescues none. | [Evidence](experiments/2185-route-formed-berth-contention/) |
 | 2186 | Genuine earlier approach trigger | Some late cases recover, but fixed earlier openings lose many more through expiry; paid approach is real. | [Evidence](experiments/2186-route-formed-berth-approach/) |
+| 2187 | Actual retained charge before parking | Ordinary latch defers actuation without forecasting; uncharged and short shelf controls expose the cost. | [Evidence](experiments/2187-route-formed-berth-latch/) |
