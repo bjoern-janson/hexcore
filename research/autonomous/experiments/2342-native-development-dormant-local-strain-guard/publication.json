@@ -1,0 +1,11 @@
+{
+  "ident": 2342,
+  "slug": "native-development-dormant-local-strain-guard",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "e9031bcc5e662cd34cfc0eaeb9d210e90d8a5860316404362b9b1ffb103ddb10",
+  "bytes": 31040,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
