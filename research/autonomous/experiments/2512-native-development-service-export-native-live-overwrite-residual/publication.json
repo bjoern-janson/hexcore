@@ -1,0 +1,11 @@
+{
+  "ident": 2512,
+  "slug": "native-development-service-export-native-live-overwrite-residual",
+  "verdict": "Actual in-place operation expands old completion but changes lost raw degrees. Equal-cost/output/occupancy histories differ, XOR inverse survives only with necessary partner physically observable.",
+  "bundle_sha256": "a3c23adbad78e7e0af7a440cc2ca5939964f2df9cef33e6970e1e87a9f68a7c5",
+  "bytes": 14476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

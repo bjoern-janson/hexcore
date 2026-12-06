@@ -2873,3 +2873,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2509 | Future operation menu after leaky standby | Known-family options may survive raw loss; concurrent and novel requests expose explicit route and information limits |
 | 2510 | Useful first read and later renewal | Same result can leave different physical correction menus; ordinary read-reuse explains scoped savings |
 | 2511 | Live typed pebble residual menus | Equal actual old work and registers leave different later task costs; exact conventional models expose menu gap |
+| 2512 | Live overwrite and residual inverse | Same old result and occupancy hide different raw-loss histories; invertibility requires the actual partner |
