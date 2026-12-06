@@ -1,0 +1,11 @@
+{
+  "ident": 2231,
+  "slug": "native-side-information-make-before-break",
+  "verdict": "mixed",
+  "bundle_sha256": "ca982408853f4696d3be64f9d6a4a34bd316d7c9a506838bd249c347d6a0b005",
+  "bytes": 87988,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
