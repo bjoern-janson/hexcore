@@ -1,0 +1,11 @@
+{
+  "ident": 2265,
+  "slug": "native-development-paid-headroom",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "644eb3c37f58de12206af62619d824cabb3cebdadbd0f5602cb0148dad35270b",
+  "bytes": 152802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
