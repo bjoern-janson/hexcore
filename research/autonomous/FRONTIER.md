@@ -2,12 +2,12 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line, rail, rotor and standby evidence remains preserved. After [2320](experiments/2320-native-development-configurable-standby-topology/), go to the [2321 preflight](#2321--productive-guide-acquisition-or-a-new-substrate).
+Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line, rail, rotor, standby and guide evidence remains preserved. After [2330](experiments/2330-native-development-reconfigurable-wrench-cycle/), go to the [2331 physical-equilibrium test](#2331--require-physical-equilibrium-not-just-a-possible-force-ledger).
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [232](consolidations/232.md), through Study 2320.
-2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2330, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [233](consolidations/233.md), through Study 2330.
+2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2340, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -732,3 +732,7 @@ Previous static and dynamic spring/jig variants are published and not to be tune
 ## 2321 · Productive guide acquisition or a new substrate
 
 Do not tune the prior timing/rotor/capacity sweeps. Preflight whether an ordinary productive contact can physically create a genuine later-use guide, and whether such a guide replaces independently paid setup under real later wear and live old obligations. Compare fixed geometry, ordinary productive imprinting and conventional same-access configuration; no observer may replay a missing dimension as an actual contact. If the obvious counterpart ties, archive the defeat and change the physical premise before a larger fixture. A useful design must transfer to genuinely different held-out role or operation, not simply recall a training footprint by name. Keep live end-to-end availability, true template deletion, work and dormant physical structure separate.
+
+## 2331 · Require physical equilibrium, not just a possible force ledger
+
+Stop repeating the prior guide-custody, toe or torque reversals. In an independent physically formed support family, distinguish a mathematical feasible reaction interval from actual spring/shape-induced equilibrium under rated contacts. Continuously protect old service, test variations of actual contact created by useful work, and count stiffness identity, force limit, least accessible movement, settling/load path and remount time separately. Give ordinary passive supports and directly actuated equal-access comparators the same physical knowledge and structure. If a body cannot form a useful distribution new to its history, do not credit it because an offline solver assigns compatible forces.

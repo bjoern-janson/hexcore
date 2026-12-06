@@ -670,3 +670,7 @@ A carried relative key can replace some central locking limits, but requires phy
 ### Through 2320
 - **Earned capacity is scoped.** Real complementary geometry can reduce crossed work and exact local occupancy can guarantee certain later options; actual independent duties and genuine loss bypass those guarantees. Quantify whether contacts create a new usable operation, not just a new component.
 - **Standing by for alternatives costs real resources, but only when the alternatives differ in executable repairs.** A common safe action can eliminate the need for release-choice prediction; truly disjoint feasible repair families need multiple fixed resources in standby. Ordinary adjustable bodies can shift the proper shape distinctions into physically reachable guides and alignment time without erasing them. [Consolidation](consolidations/232.md).
+
+### Through 2330
+- **Preserve the right physical thing.** Authentic contact can form a useful imprint or shape, but read, remain at location, move as work material, and carry later load are different causal grants. Support reaction, lever, force sign and physical configuration time are not supplied by an observation of the old part.
+- **Past correctness and residual options differ even after valid pruning.** Offline remove-only edits kept all observed receipts while changing terminal custody in real source traces; independently, reversible gate cancellations that preserve the entire final register can lose actual intervening receipts. [Consolidation](consolidations/233.md).
