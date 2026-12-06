@@ -1,0 +1,11 @@
+{
+  "ident": 2145,
+  "slug": "native-sun-small-prime-feedback-spaces",
+  "verdict": "Joint ground-field feedback closes five small-prime lacunary gaps; four fixed-budget failures remain unresolved, not certified lower bounds.",
+  "bundle_sha256": "94f54f997e002385f9f221e74f9a5fe4c94f5643126605896320c064dff9465d",
+  "bytes": 7124,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
