@@ -1,0 +1,11 @@
+{
+  "ident": 2200,
+  "slug": "sun-source-unit-certificate",
+  "verdict": "A reconstructed unit still needs actual span validation; checking only remembered generators falsely accepts 2,418 nonunits.",
+  "bundle_sha256": "60a947b70e2478da1e48f479809c57f269d0f86f3c4c9fb82916a3a6da6a69b7",
+  "bytes": 83726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
