@@ -2529,3 +2529,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2171 | Genuine public readiness and expiry | Readiness rescues 4,371 scopes, expiry adds 78 and matches the oracle; a paid query adds none. | [Evidence](experiments/2171-route-causal-grant/) |
 | 2172 | Genuine third old crossing | Current expiry loses 281 oracle cases; one actual tick of warning restores all here. | [Evidence](experiments/2172-route-warning-horizon/) |
 | 2173 | Tight local warning horizon | Final-only data and J unit carriers need J−2 warning in worst case; proof and six literal lower witnesses. | [Evidence](experiments/2173-route-warning-bound/) |
+| 2174 | Actual receipt-hidden fixed decoder | Common causal code matches 4,195 shared-layout wins in the small frozen domain. | [Evidence](experiments/2174-route-opaque-grants/) |

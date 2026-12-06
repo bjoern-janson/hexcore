@@ -1,0 +1,11 @@
+{
+  "ident": 2174,
+  "slug": "route-opaque-grants",
+  "verdict": "Fixed common ordered code survives opaque grant layouts in all frozen small independent cases.",
+  "bundle_sha256": "a1579bdba76813be456e8d1ccbdf6723bf97263e2bdde5cfca9e1ad694707c3d",
+  "bytes": 102498,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
