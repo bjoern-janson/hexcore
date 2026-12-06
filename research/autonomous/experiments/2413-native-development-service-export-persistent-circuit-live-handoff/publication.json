@@ -1,0 +1,11 @@
+{
+  "ident": 2413,
+  "slug": "native-development-service-export-persistent-circuit-live-handoff",
+  "verdict": "Real equal-output live handoff extends future menu only when actual overlap and work available",
+  "bundle_sha256": "d0ae8a75c9e426d281beafea0a265a64ecfc0b7ccb9eb8ebcee1ff0396047655",
+  "bytes": 18794,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
