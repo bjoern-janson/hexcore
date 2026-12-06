@@ -1,0 +1,11 @@
+{
+  "ident": 2536,
+  "slug": "native-acknowledgment-live-variance",
+  "verdict": "real faster route improves receipt availability and can increase timed acknowledgment ambiguity",
+  "bundle_sha256": "6c5a0b31b79f1f9d79ba4c99851d92cb4e1bdec7e638a9f40e8d4c2e9812c00f",
+  "bytes": 33939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
