@@ -1,0 +1,11 @@
+{
+  "ident": 2414,
+  "slug": "native-development-service-export-persistent-circuit-handoff-hazards",
+  "verdict": "Genuine settled equality does not preserve independently changing input waveform after live handoff",
+  "bundle_sha256": "0a4c97aca8c8657d415828b8a428eddae158ebda8bbf7cb23687868ec60aa153",
+  "bytes": 104140,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
