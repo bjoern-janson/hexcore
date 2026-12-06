@@ -1,0 +1,11 @@
+{
+  "ident": 2066,
+  "slug": "native-ed-unit-sat-direct-incidence",
+  "verdict": "One direct call relocates logarithmic query cost into actual literal incidences; lower and upper exact by disjoint subcubes and prefix code.",
+  "bundle_sha256": "042f9bf402b3c05144e9dbe78f5710ae6a54631e50a85d3b9442b9618947fc1d",
+  "bytes": 9259,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
