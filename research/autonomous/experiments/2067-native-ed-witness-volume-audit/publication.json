@@ -1,0 +1,11 @@
+{
+  "ident": 2067,
+  "slug": "native-ed-witness-volume-audit",
+  "verdict": "Explicit trivalent volume and exact witness normalization, with independent use multiplicities; no verification of imported geometry or claimed broad lower bounds.",
+  "bundle_sha256": "cf5a9e236a902bcd04ce66dc5d4297a6e191c20d837fc68e4d3ad39cc61ac8e1",
+  "bytes": 26642,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
