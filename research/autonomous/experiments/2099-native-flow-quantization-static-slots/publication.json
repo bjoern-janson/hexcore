@@ -1,0 +1,11 @@
+{
+  "ident": 2099,
+  "slug": "native-flow-quantization-static-slots",
+  "verdict": "Fixed labelled slot access loses future feasible loads of a genuine fungible pool under per-receiver caps. Exact Hall and pair conditions identify the conversion loss.",
+  "bundle_sha256": "833e5d5cc9d3e12ef5c66ea3b156418424745cac8bab4576bf174b85a48939b2",
+  "bytes": 9755,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
