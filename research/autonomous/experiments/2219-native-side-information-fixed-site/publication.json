@@ -1,0 +1,11 @@
+{
+  "ident": 2219,
+  "slug": "native-side-information-fixed-site",
+  "verdict": "mixed",
+  "bundle_sha256": "d149c4a45dbf3f14e095015c55401f06f4b0c3d9f57a20377bea9aea7a5759e3",
+  "bytes": 22422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
