@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [223](consolidations/223.md), through Study 2230.
-2. Start from the latest unfinished study in the ledger, or the 2231 frontier below if there is no later study. Consolidate again at 2240, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [224](consolidations/224.md), through Study 2240.
+2. Start from the latest unfinished study in the ledger, or the 2241 frontier below if there is no later study. Consolidate again at 2250, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -692,3 +692,7 @@ With a fixed four-state decoder reserve, ask how many distinct real branch route
 ## 2231 next discriminating test
 
 Remove atomic-cutover privilege from the ordinary vacancy proof. Freeze actual old and new copies, handoff order, exact two-adjacent-context support where clients do not receive the switch simultaneously, and separate active-route/storage/read costs. Compare ordinary overlapping reconfiguration, a genuine receipt/interlock and no-extra-copy controls under tight continuing-service deadlines. If nothing distinctive survives those baselines, carry only the scoped capacity lesson and change substrate again.
+
+## 2241 next independent substrate
+
+Distinguish a borrowed reversible bit that can be returned from one that must remain continuously usable by an older caller. Test exact reversible circuits and clean versus arbitrary-initial-state temporary physical lines at matched primitive gates. Compare actual transient work and service preservation against conventional reversible circuit synthesis. Do not equate return at the end with unbroken service, or count promised temporary capacity if an old task can observe its intermediate state.
