@@ -2548,3 +2548,5 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 | 2188 | Actual unlabelled nuisance contact | Same local impact creates 1,417 opposing decisions; a common early act succeeds in 1,796 others. | [Evidence](experiments/2188-route-formed-berth-false-trigger/) |
 | 2189 | Real unused-stroke return | One returned unit with one-tick rearm resolves all 1,417 archived one-shot ambiguities; a consuming dummy defeats them. | [Evidence](experiments/2189-route-formed-berth-return/) |
 | 2190 | Actual dwell resolves unknown parking times | Interior passive dwell rescues 1,629 scopes; 774 still have no common dwell. | [Evidence](experiments/2190-route-formed-berth-dwell/) |
+
+Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-action audit](calibration/paired-219/RESULT.md). Resume at [2191](frontier/2191-protocol.md).
