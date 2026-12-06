@@ -1,0 +1,9 @@
+# 2530 · One bit per correction is not one bit for the whole future menu
+
+The actual old path spends a permit, changes the future stock and then emits one honest binary observation. An installed report map has to work before the later correction contract is known; choosing a new map for each future target is not allowed. Compare one fixed map used at either physical port with separate one-bit maps on the two ports, only one of which actually reports in any history. Each case is solved by an exact ordinary compiler; there is no evidence that the hardware creates its own map.
+
+Out of 648 frozen profiles, a shared installed map covers the entire physically feasible full-information menu in 56. Separate fixed path maps do so in 104, and gain at least one jointly advertised (exact output, standby scope) option in 400 profiles compared with the best shared map. Example: two initial permits, three possible returns none/A/B, and no output polarity flip. The true output menu has four exact vectors; a shared binary map covers at most three. Separate maps that distinguish world 1 after the A path and world 2 after the B path cover all four.
+
+This is not a reduction in installed machinery merely because both variants send one bit per use. The distinction moved into the two physical maps and the already-selected path. An ordinary configurable lookup with actual path as input accounts for the benefit and must be charged for its state/wiring. Many physical profiles still require more than those binary maps to cover all oracle options. Full world revelation occurs only after the actual preparatory expenditure, not in time to make it clairvoyant. Where the requested task needs surviving permits, the compiler counts real standby in that same policy branch.
+
+Run `sh replay.sh` (Python standard library, sha256sum). All 41,472 path-report portfolios independently reconstructed.

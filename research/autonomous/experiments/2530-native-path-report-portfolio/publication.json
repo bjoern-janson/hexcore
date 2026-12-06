@@ -1,0 +1,11 @@
+{
+  "ident": 2530,
+  "slug": "native-path-report-portfolio",
+  "verdict": "one bit sent per path is not a shared installed one-bit semantics; difference paid in actual maps",
+  "bundle_sha256": "9a219b4eba51e885c187df8463cf9ea9c5e6feacc714e068da21c2fd7c180fef",
+  "bytes": 20692,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
