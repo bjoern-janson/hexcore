@@ -1,0 +1,11 @@
+{
+  "ident": 2439,
+  "slug": "native-development-service-export-native-collision-shared-anchor-dynamics",
+  "verdict": "Exact transient-safe footprint differs from the settled static footprint",
+  "bundle_sha256": "7bf787d2515c0788653ad5e16d207e369f637498a1f9b69f4450abbc5cc1ce91",
+  "bytes": 260586,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
