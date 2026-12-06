@@ -1,0 +1,7 @@
+# Study 2294 · A physical one-place limit can make a custody bit true
+
+With two actual older, partly transformed bodies outside the observed corridor, setting a flag at either departure and clearing it at the first return is unsafe. It yields 20 wrongly mixed deliveries in each scored family. A literal one-body exterior vestibule makes the same one-bit logic honest: the excluded second body remains physically inside observation and waits, and all 240 results are correct in each family. This replaces counting by real flow exclusion, not by a better bit or a hidden counter.
+
+Actual observation of both exterior vertices also preserves all results without counting bodies. It is conservatively late when an unrelated genuine exterior body remains: total commit times across the 20 cases rise from 400 to 460, and total task elapsed time from 2,292 to 2,592 versus path-specific dependency tracking. The real one-body limit ties the latter elapsed totals in this particular tape; it does not prove that restricting concurrency is generally free. Ordinary version retention commits sooner, with extra physical prior values. Ordinary same-authority presence check matches.
+
+Actual parks, exclusive slot, two-vertex presence read, physical mixed receipt and unaffected short traffic independently verified in 280 histories. This is a distinction between eliminating a counter and moving its invariant into hardware/geometry. Run `sh replay.sh` after extraction.

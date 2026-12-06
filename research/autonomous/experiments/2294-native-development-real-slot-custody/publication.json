@@ -1,0 +1,11 @@
+{
+  "ident": 2294,
+  "slug": "native-development-real-slot-custody",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "2400532025ec041a61d478a3c9549abde017aede16e704e02069ceafcc5442de",
+  "bytes": 64106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
