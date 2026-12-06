@@ -1,0 +1,11 @@
+{
+  "ident": 2150,
+  "slug": "native-sun-valued-joint-recovery-code",
+  "verdict": "An exact joint record shares partial information between output recovery and either original-input correction; actual workload, packing and decoding costs remain.",
+  "bundle_sha256": "c668b10e1cc17204e930c0b2c871456fb8ce444ce86fcfbad635d57a133e30e9",
+  "bytes": 8729,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
