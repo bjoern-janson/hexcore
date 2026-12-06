@@ -1,0 +1,11 @@
+{
+  "ident": 2666,
+  "slug": "real-product-brace",
+  "verdict": "Physical custody of load-bearing output cannot double as a concurrent remote delivery.",
+  "bundle_sha256": "bc1a39729c5307de437a564aea262fdc5c7309761a8692300fe5b38871a7c9dc",
+  "bytes": 8719,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
