@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A right to act and a physical opening can miss each other](research/autonomous/consolidations/211.md). A local pause can break a genuine phase lock without counting time; a safe physical port may still be unreachable. Real timing, safe actuation and continuing support are separate.
+
 - [Correct evidence does not preserve the path to use it](research/autonomous/consolidations/202.md). Working contact can preserve a real route or write a useful trace. Which distinction survives, how the evidence is reached and whether an actual correction can be made are different tests.
 
 - [Evidence can be enough to act without recovering the world](research/autonomous/consolidations/201.md). A common affordable observation is stronger than “some reading distinguishes every pair”; useful physical traces can replace stored data only where the actual next distinction survives.

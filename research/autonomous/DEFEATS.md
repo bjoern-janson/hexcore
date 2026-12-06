@@ -604,3 +604,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Old membership order is not freely acquired. Incomplete exposures, altered chronology or a selective physical arc-rate constraint may break later guarantees.
 - Static labelled access is not fungible pooled stock. A bank of late-selectable layouts is weaker once the initial connection fixes a mode before later demands.
 - A sharper observation does not create physical actuation to safely change an already loaded support. [Consolidation 210](consolidations/210.md).
+
+### Through 2110
+- Complete unordered contact is not stable grouping. Real shared work can overwrite a priority needed for unknown arrival. If narrower actual users entirely cover a broader lane's users, arbitrary within-wave append cannot fix it by rescheduling alone.
+- Spare places cannot stand in for response time or true physical late mount capacity. An observation can itself require one of the late actuations. A staged sign without performed work saves nothing.
+- Nominal positive permission from damaged future scope is not a solution. Equally sized instantaneous reserves can avoid every true visit; a marker is not a retained clamp.
+- A useful clockless return dwell does not necessarily expose any of the physically eligible ports; two standalone wins may fail to compose. More actual indexing authority is a different control.
+- Shared witnesses do not implement independent modular polynomial products. A degree lower bound on given counts is not an unrestricted network-volume statement.

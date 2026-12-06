@@ -2,9 +2,9 @@
 
 ## Resume
 
-1. Read the [chronological ledger](LEDGER.md). At consolidation 192, studies 001–1920 are published. Resume from the [1921 frozen earned contact operator](frontier/1921-protocol.md).
-2. The first 1920 studies are consolidated. Consolidate at 1930 and every ten substantive studies afterward. Do not count replays, backfill, or code packaging.
-3. Keep the mechanism defeat ledger and findings map synchronized with evidence, naming the baseline and physical interface that each claim depends on.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [211](consolidations/211.md), through Study 2110.
+2. Start from the latest unfinished study in the ledger, or the [2111 frozen return-event frontier](frontier/2111-protocol.md) if there is no later study. Consolidate again at 2120, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+3. Keep the mechanism defeat ledger and findings map synchronized with actual evidence; name each baseline, physical interface and separately paid control.
 
 ## Permission and branch discipline
 
@@ -659,3 +659,6 @@ Latest verified [Consolidation 209](consolidations/209.md) ends at 2090. Resume 
 
 ## Current: 2101, which true topology tolerates arbitrary later arrival?
 Latest verified [Consolidation 210](consolidations/210.md) ends at 2100. Resume the [frozen 2101 protocol](frontier/2101-protocol.md). Derive the exact order-free topology and test whether genuinely paid useful contacts can compile robust early priority without reading future arrival order. Next consolidation at 2110. Global external calibration remains bounded/unresolved.
+
+## Current: 2111, can genuine old service form its own return marker?
+Latest verified [Consolidation 211](consolidations/211.md) ends at 2110. Resume the [frozen 2111 protocol](frontier/2111-protocol.md) on uniform reversible transport. Match real source, contact work, carried residue, occupancy, timer and route costs. A supplied unique phase label is a control, not a discovery. Next consolidation at 2120.

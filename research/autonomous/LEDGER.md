@@ -2437,3 +2437,8 @@ Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/p
 | 2108 | [Clockless monotone retirement](experiments/2108-native-flow-clockless-monotone-retirement/) | A real circulation needs no timer or count with lasting authority; equal instantaneous reserve can miss all physical contacts. |
 | 2109 | [Genuine return dwell and moving contact](experiments/2109-native-flow-earned-lap-dwell/) | One paid physical wait per return breaks fixed traveling phase lock; arbitrary retreat or absent true lock remains. |
 | 2110 | [Composing real phase correction and authority](experiments/2110-native-flow-composed-slip-retirement/) | Separate improvements can miss the same real port; a one-port physical index rescues the composed scope at its own cost. |
+
+Consolidation 211 verified 2101–2110. [Paired standby evidence](calibration/paired-211/RESULT.md) separates knowing a later branch from physically holding and transferring old work. Resume at [2111](frontier/2111-protocol.md).
+
+| Study | Evidence | Bounded outcome |
+|---:|---|---|
