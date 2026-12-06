@@ -2524,3 +2524,5 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2168 | Actual early report while sharing a passage | Both earliest and latest old-duty schedules fail in 145 scopes where a physical middle schedule works. | [Evidence](experiments/2168-route-early-duty/) |
 | 2169 | Actual crossing quotas | Unit-job interval property has an exact proof; indivisible crossings create 65 false min-max approvals. | [Evidence](experiments/2169-route-quotas/) |
 | 2170 | Actual bounded holding while crossing | One two-tick berth restores all 65 archived missing quotas; physical custody replaces lane occupation. | [Evidence](experiments/2170-route-berth-quota/) |
+
+Consolidation 217 verified studies 2161–2170. [Paired palette and route audit](calibration/paired-217/RESULT.md). Resume at [2171](frontier/2171-protocol.md).

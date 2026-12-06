@@ -1,0 +1,76 @@
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+AMENDMENT.md: OK
+source-2163.zip: OK
+SOURCE-GIT-BLOB: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+PROTOCOL.md: OK
+source-2169.zip: OK
+SOURCE-GIT-BLOB: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+2161-route-limited-joint-record: archive + 3 internal seals and replay passed
+2162-route-latin-record: archive + 3 internal seals and replay passed
+2163-route-latin-cover: archive + 3 internal seals and replay passed
+2164-route-ternary-packing: archive + 5 internal seals and replay passed
+2165-route-causal-residue: archive + 3 internal seals and replay passed
+2166-route-correlated-prefix: archive + 3 internal seals and replay passed
+2167-route-occupied-prefix: archive + 3 internal seals and replay passed
+2168-route-early-duty: archive + 3 internal seals and replay passed
+2169-route-quotas: archive + 3 internal seals and replay passed
+2170-route-berth-quota: archive + 4 internal seals and replay passed
+10 verified studies
