@@ -1,0 +1,11 @@
+{
+  "ident": 2284,
+  "slug": "native-development-multi-epoch-reserve",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "e6d1aeb9b93681738072b96a1617741fba519db043f096b1bf42a62b37bf6c8c",
+  "bytes": 4843648,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
