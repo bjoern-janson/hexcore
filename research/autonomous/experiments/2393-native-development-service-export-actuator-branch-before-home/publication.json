@@ -1,0 +1,11 @@
+{
+  "ident": 2393,
+  "slug": "native-development-service-export-actuator-branch-before-home",
+  "verdict": "Real work before physical merge restores some policies without a retained result",
+  "bundle_sha256": "6b9521bf12e41835ccc4ff483fbc89465495ed133e91d0b9f7b8bad76bb6743a",
+  "bytes": 113108,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
