@@ -1,0 +1,11 @@
+{
+  "ident": 2514,
+  "slug": "native-clean-live-pebble",
+  "verdict": "negative for special mechanism; same service and occupancy can leave irreversible clean-read deadlock",
+  "bundle_sha256": "f31ac57a3e12a0cb2e2298e291ea2ecff31e6333f625370607553bf1b369c520",
+  "bytes": 11388,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

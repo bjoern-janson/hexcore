@@ -2875,3 +2875,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2511 | Live typed pebble residual menus | Equal actual old work and registers leave different later task costs; exact conventional models expose menu gap |
 | 2512 | Live overwrite and residual inverse | Same old result and occupancy hide different raw-loss histories; invertibility requires the actual partner |
 | 2513 | Live residue encoding | Abstract conditional message size can understate actual data/gate authority; strong physical controls expose extra limits |
+Both old histories pin the same three outputs in 13 ticks with all five registers occupied; missing predecessors leave one entirely stuck under reversible moves. Paid erasure changes that state, but best guaranteed clean singleton budgets remain 5/4/3 for deadlines 13/14/15 with either baseline. Clean universal singleton-and-pair menus require the tested real sixth register.
