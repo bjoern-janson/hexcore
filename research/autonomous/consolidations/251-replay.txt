@@ -1,0 +1,11 @@
+2501 fc57fae1cec8e96d757f49438d97968be7294853 Independent reachable parity and component audit: 3,456 stage-policy verdicts with explicit learned-invariant and release aliases.
+2502 8d6b53f56d66092f6d1eec3519f091adfc6f4379 Independent full crossing-history indistinguishability replay: 3,816 local query minima and joint rank/offset cases.
+2503 85ee2722dced3d4b9e71c150ce6b270e4e62cd25 Independent physical crossing-count and meter-projection replay: 22,896 exact receipt policy minima.
+2504 738822251a0803edefca8343c6de37fd5c053f8b Independent paired-phase trajectory and honest reference replay: 12,960 deadline decisions plus exact retrospective nuisance alias.
+2505 b5edba98b752885798807f745ca0ad61064d5626 Independent forward expiration-state replay: 2,304 exact standby/work verdicts including optimized phases and live hot reads.
+2506 3344e9cd6104c0421d59571274ac548a86d7ca1f Independent reachable graph and exact reduced-cost proof: 176 sustainable-cycle or impossibility certificates.
+2507 d25c40845be830617d5746835d14cd16395482d1 Independent paired reduced-cost and reachable-reserve replay: 960 physical buffer policies plus each lexicographic bound.
+2508 ab13479e8ea0431e68ebf6aef6c5df61f97d5bc3 Independent reachable-age and sink-pruning replay: 2,880 infinite-service policy verdicts with executable cycles.
+2509 ed8011291c356aad2562a4bae23a87601c778f47 Independent reachable-expiration and explicit local-data oracle replay: 5,760 joint menu/availability certificates.
+2510 f6eeff18393953cf0e2a7c54f9af2ddd5d231561 Independent exact truth-table expressions and consecutive capability replay: 69,120 work/menu checks.
+Verified 40 pinned files; all ten independent archive replays passed.

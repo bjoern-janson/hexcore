@@ -1,0 +1,167 @@
+{
+  "commit": "761f70df73d922d156ee367cf226c648c5377266",
+  "tree": "3c8535778bb3412c2dab3f94ab0c19f6ca1bc2c2",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2501-native-development-service-export-dormant-invariant-discovery/PROTOCOL.md",
+      "git_blob_sha1": "199796f77ffa364d549c124aafef31f28129678e"
+    },
+    {
+      "path": "research/autonomous/experiments/2501-native-development-service-export-dormant-invariant-discovery/README.md",
+      "git_blob_sha1": "3a49a907bee6e067817cffa01765e62a713a7513"
+    },
+    {
+      "path": "research/autonomous/experiments/2501-native-development-service-export-dormant-invariant-discovery/publication.json",
+      "git_blob_sha1": "0e8a84fb63c3229e7f390639018607cbd6e4bdfe"
+    },
+    {
+      "path": "research/autonomous/experiments/2501-native-development-service-export-dormant-invariant-discovery/evidence.zip",
+      "git_blob_sha1": "fc57fae1cec8e96d757f49438d97968be7294853"
+    },
+    {
+      "path": "research/autonomous/experiments/2502-native-development-service-export-dormant-cut-offset-rank/PROTOCOL.md",
+      "git_blob_sha1": "efb5c01564d5d57fa75a3f6888b8dcbbf1122f59"
+    },
+    {
+      "path": "research/autonomous/experiments/2502-native-development-service-export-dormant-cut-offset-rank/README.md",
+      "git_blob_sha1": "47c2dbf9b1e9cff915cec8415b48c0b0bb1aa01a"
+    },
+    {
+      "path": "research/autonomous/experiments/2502-native-development-service-export-dormant-cut-offset-rank/publication.json",
+      "git_blob_sha1": "95851f5a8706079bedd67b3fa5e4e07c32b25c72"
+    },
+    {
+      "path": "research/autonomous/experiments/2502-native-development-service-export-dormant-cut-offset-rank/evidence.zip",
+      "git_blob_sha1": "8d6b53f56d66092f6d1eec3519f091adfc6f4379"
+    },
+    {
+      "path": "research/autonomous/experiments/2503-native-development-service-export-dormant-meter-parity/PROTOCOL.md",
+      "git_blob_sha1": "a25e8b504c90442daadce2291576ff6477d4d7f2"
+    },
+    {
+      "path": "research/autonomous/experiments/2503-native-development-service-export-dormant-meter-parity/README.md",
+      "git_blob_sha1": "117b8facc79109a669c7ee039c1c0ccea6ec14d3"
+    },
+    {
+      "path": "research/autonomous/experiments/2503-native-development-service-export-dormant-meter-parity/publication.json",
+      "git_blob_sha1": "8754eacbbb1e9be998d6c03676f65a1a81651087"
+    },
+    {
+      "path": "research/autonomous/experiments/2503-native-development-service-export-dormant-meter-parity/evidence.zip",
+      "git_blob_sha1": "85ee2722dced3d4b9e71c150ce6b270e4e62cd25"
+    },
+    {
+      "path": "research/autonomous/experiments/2504-native-development-service-export-dormant-meter-paired-reference/PROTOCOL.md",
+      "git_blob_sha1": "c88a49ccfa1491f27a7283bf1f07be1484693a05"
+    },
+    {
+      "path": "research/autonomous/experiments/2504-native-development-service-export-dormant-meter-paired-reference/README.md",
+      "git_blob_sha1": "bb8f7ae1846dd3e95416419406cba631b1acac9e"
+    },
+    {
+      "path": "research/autonomous/experiments/2504-native-development-service-export-dormant-meter-paired-reference/publication.json",
+      "git_blob_sha1": "75b8929925d431f827fbf76bcbd704c0f25f9fdb"
+    },
+    {
+      "path": "research/autonomous/experiments/2504-native-development-service-export-dormant-meter-paired-reference/evidence.zip",
+      "git_blob_sha1": "738822251a0803edefca8343c6de37fd5c053f8b"
+    },
+    {
+      "path": "research/autonomous/experiments/2505-native-development-service-export-dormant-retention-under-real-loss/PROTOCOL.md",
+      "git_blob_sha1": "093ec64278f67ff2e1a949b329462f3503eb509f"
+    },
+    {
+      "path": "research/autonomous/experiments/2505-native-development-service-export-dormant-retention-under-real-loss/README.md",
+      "git_blob_sha1": "e67ce0d3ffc4fd94dd59d2c7c1787e3ddf8c6187"
+    },
+    {
+      "path": "research/autonomous/experiments/2505-native-development-service-export-dormant-retention-under-real-loss/publication.json",
+      "git_blob_sha1": "2a54304ff3bc4026dbdfb1e5247076f94adb4cb5"
+    },
+    {
+      "path": "research/autonomous/experiments/2505-native-development-service-export-dormant-retention-under-real-loss/evidence.zip",
+      "git_blob_sha1": "b5edba98b752885798807f745ca0ad61064d5626"
+    },
+    {
+      "path": "research/autonomous/experiments/2506-native-development-service-export-dormant-sustainable-retention/PROTOCOL.md",
+      "git_blob_sha1": "9eeabc5a5cc7cfbe734a8c53c7d2c7ce344c20fb"
+    },
+    {
+      "path": "research/autonomous/experiments/2506-native-development-service-export-dormant-sustainable-retention/README.md",
+      "git_blob_sha1": "77652d8add9bd0d86fe0f987a4905285c2959ef5"
+    },
+    {
+      "path": "research/autonomous/experiments/2506-native-development-service-export-dormant-sustainable-retention/publication.json",
+      "git_blob_sha1": "e134ac40753459aacc0d57fdebeb6a7c11cc0039"
+    },
+    {
+      "path": "research/autonomous/experiments/2506-native-development-service-export-dormant-sustainable-retention/evidence.zip",
+      "git_blob_sha1": "3344e9cd6104c0421d59571274ac548a86d7ca1f"
+    },
+    {
+      "path": "research/autonomous/experiments/2507-native-development-service-export-dormant-separate-renewal-reserves/PROTOCOL.md",
+      "git_blob_sha1": "1f4c3b4d45d864265b15212669f1781d1227013f"
+    },
+    {
+      "path": "research/autonomous/experiments/2507-native-development-service-export-dormant-separate-renewal-reserves/README.md",
+      "git_blob_sha1": "ab1c9cc94645f558fc24abc9792e5f8a54372e8c"
+    },
+    {
+      "path": "research/autonomous/experiments/2507-native-development-service-export-dormant-separate-renewal-reserves/publication.json",
+      "git_blob_sha1": "89d0ab3e88d4f3e40512b0a363b539d14ddd9fdc"
+    },
+    {
+      "path": "research/autonomous/experiments/2507-native-development-service-export-dormant-separate-renewal-reserves/evidence.zip",
+      "git_blob_sha1": "d25c40845be830617d5746835d14cd16395482d1"
+    },
+    {
+      "path": "research/autonomous/experiments/2508-native-development-service-export-dormant-old-stroke-renewal/PROTOCOL.md",
+      "git_blob_sha1": "27d86f1017d45c54e1b2c413552a67641dab6499"
+    },
+    {
+      "path": "research/autonomous/experiments/2508-native-development-service-export-dormant-old-stroke-renewal/README.md",
+      "git_blob_sha1": "3308cd7756d45dddd0c2ed3c7b9e59fad52bbc5a"
+    },
+    {
+      "path": "research/autonomous/experiments/2508-native-development-service-export-dormant-old-stroke-renewal/publication.json",
+      "git_blob_sha1": "4989d3c4856247e6d35777f882b51693579bef4e"
+    },
+    {
+      "path": "research/autonomous/experiments/2508-native-development-service-export-dormant-old-stroke-renewal/evidence.zip",
+      "git_blob_sha1": "ab13479e8ea0431e68ebf6aef6c5df61f97d5bc3"
+    },
+    {
+      "path": "research/autonomous/experiments/2509-native-development-service-export-dormant-retention-request-menu/PROTOCOL.md",
+      "git_blob_sha1": "cf5dcf8b5d7b7a6844fd6f7e6453b692979958e7"
+    },
+    {
+      "path": "research/autonomous/experiments/2509-native-development-service-export-dormant-retention-request-menu/README.md",
+      "git_blob_sha1": "2641acdd065c54575364b04f6723af34cb1c6d91"
+    },
+    {
+      "path": "research/autonomous/experiments/2509-native-development-service-export-dormant-retention-request-menu/publication.json",
+      "git_blob_sha1": "851ba0a5be50f1d337dc22d8a4fab0a214de5b22"
+    },
+    {
+      "path": "research/autonomous/experiments/2509-native-development-service-export-dormant-retention-request-menu/evidence.zip",
+      "git_blob_sha1": "ed8011291c356aad2562a4bae23a87601c778f47"
+    },
+    {
+      "path": "research/autonomous/experiments/2510-native-development-service-export-dormant-read-renewal-composition/PROTOCOL.md",
+      "git_blob_sha1": "610d3e6b76ec188d4aeb292f87d99393cf398516"
+    },
+    {
+      "path": "research/autonomous/experiments/2510-native-development-service-export-dormant-read-renewal-composition/README.md",
+      "git_blob_sha1": "d4e3a069bd9279cc4f13bd76300372754843d2b2"
+    },
+    {
+      "path": "research/autonomous/experiments/2510-native-development-service-export-dormant-read-renewal-composition/publication.json",
+      "git_blob_sha1": "95779937f0c0ed65b82165d4c05c36c19689cc71"
+    },
+    {
+      "path": "research/autonomous/experiments/2510-native-development-service-export-dormant-read-renewal-composition/evidence.zip",
+      "git_blob_sha1": "f6eeff18393953cf0e2a7c54f9af2ddd5d231561"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-[Consolidation 250](consolidations/250.md), through Study 2500, integrates true physical priority, conserved dormant interaction and coherent causal observation. The [next frozen gate](frontier/2501-protocol.md) removes supplied invariant structure and tests genuine acquired local constraints under independent unseen interaction. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+[Consolidation 251](consolidations/251.md), through Study 2510, bounded real dormant degradation and integrated old-service renewal with later physical menu access. The [next frozen gate](frontier/2511-protocol.md) moves to live ordinary circuit/pebble scheduling and asks how actual use of present computation affects independently defined later corrections. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
@@ -10,8 +10,8 @@ Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237]
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [250](consolidations/250.md), through Study 2500.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2510. Routine replay, packaging or backfill is not substantive.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [251](consolidations/251.md), through Study 2510.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2520. Routine replay, packaging or backfill is not substantive.
 3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline
