@@ -1,0 +1,11 @@
+{
+  "ident": 2540,
+  "slug": "native-live-output-equivalence",
+  "verdict": "a true coarse service admits more physical corrections without continuous selection; later genuine exact duty defeats assumption",
+  "bundle_sha256": "49650ba862a26ed83f249af737c93714ed9be98d2571522ed1d62fa48ea9ae79",
+  "bytes": 14048,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
