@@ -1,0 +1,11 @@
+{
+  "ident": 2469,
+  "slug": "native-development-service-export-physical-formed-recharge-link-heat-certificate",
+  "verdict": "Isolated link loss informs real remote duty without reclaiming dissipated work",
+  "bundle_sha256": "83d16feab9c5e30afe538409e8d2cbc29f4240070bd5a0f0ce86204015809b49",
+  "bytes": 12363,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
