@@ -1,0 +1,11 @@
+{
+  "ident": 2605,
+  "slug": "native-retire-route-on-return",
+  "verdict": "Real commit timing prevents stranding without clock; old admission authority remains separately necessary.",
+  "bundle_sha256": "de6dee4ff6c1dd6277d0eb8ac1703165fee860b562cacdb4242394a1f61dfe05",
+  "bytes": 9779,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

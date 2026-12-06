@@ -1,0 +1,3 @@
+# 2605 · Can the return from real old work retire an opening safely?
+
+Study 2604 had to withhold a detour to force a bound on next paid co-seating, but the same real detour can actually be needed by another preceding ordinary duty. Test whether retiring it only when that duty really returns can keep prior work and prevent endless legal repeated motions, with no separate prediction. Ordinary job scheduling gets its strongest actual mobility comparator. Distinguish observation of departure, actual returned work, closure, and later reach. If additionally needed hardware prevents the actual job from stranding itself, count it rather than relabeling it as a learned progress rule.
