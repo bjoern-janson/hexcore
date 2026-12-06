@@ -1,0 +1,11 @@
+{
+  "ident": 2434,
+  "slug": "native-development-service-export-native-collision-contact-formed-anchor",
+  "verdict": "In-place physical formation removes pre-shaping but moves geometry into environment",
+  "bundle_sha256": "74fa9919b7281c9eeba72b607b40b5c994522450a193453798de7b62ffb67959",
+  "bytes": 111233,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
