@@ -1,0 +1,11 @@
+{
+  "ident": 2637,
+  "slug": "native-independent-side-basis",
+  "verdict": "Two genuine different parities protect against unknown true coordinate side reports, not a possible dependent-only report. Conventional exact coding same.",
+  "bundle_sha256": "7e1fe9a8d1d8317908e077ee39fd9ae7918b6adc74b61e0810a312877892195a",
+  "bytes": 83987,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
