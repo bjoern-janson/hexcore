@@ -1,0 +1,11 @@
+{
+  "ident": 2236,
+  "slug": "native-hidden-mass-reserve",
+  "verdict": "negative",
+  "bundle_sha256": "5a9bd09322ebe5dc75bbc6a482ec5cf0d5a67593af344ed3894f50e14d84b956",
+  "bytes": 26276,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
