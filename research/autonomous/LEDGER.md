@@ -2401,3 +2401,5 @@ Consolidation 207 verified 2061–2070. A common physical program can remove dia
 | 2078 | [Old contact order as a true early cue](experiments/2078-native-shared-drive-old-contact-order/) | A genuine earlier arrival bit solves a three-way choice under strict stable timing; timing jitter destroys sufficiency. |
 | 2079 | [Real readiness barrier tradeoff](experiments/2079-native-shared-drive-readiness-barrier/) | A readiness gate restores a timing cue but spends true earlier service and is beaten by a stronger paid read in some deadlines. |
 | 2080 | [Real workload constraint and finish order](experiments/2080-native-metered-work-finish-order/) | Whole-family unconstrained demand defeats factorized readiness cues; actual total quota can make a truthful retained rank decision-relevant. |
+
+Consolidation 208 verified 2071–2080. [Paired future-menu and physical reserve evidence](calibration/paired-208/RESULT.md) separates useful old contact from authentic resource left. Resume at [2081](frontier/2081-protocol.md).

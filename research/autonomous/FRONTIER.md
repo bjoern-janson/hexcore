@@ -650,3 +650,6 @@ Latest verified [Consolidation 206](consolidations/206.md) ends at 2060. Resume 
 
 ## Current: 2071, does local commutation survive the cart's real footprint?
 Latest verified [Consolidation 207](consolidations/207.md) ends at 2070. Resume the [frozen 2071 protocol](frontier/2071-protocol.md). Search genuine wider occupied geometry, alternate orientation costs and available common motions before adding a recognizer or asserting a new footprint law. Next consolidation at 2080. Upstream external geometric and competing source-to-map certificates remain unresolved.
+
+## Current: 2081, can genuine local flow replace an early deficit recognizer?
+Latest verified [Consolidation 208](consolidations/208.md) ends at 2080. Resume the [frozen 2081 protocol](frontier/2081-protocol.md). Compare an actual live hydraulic reserve with indivisible custody, fixed split and ordinary calibrated routing. Record transferred physical demands and test new true reversals before asserting any emergence. Next consolidation at 2090. External global proof dependencies remain unresolved.

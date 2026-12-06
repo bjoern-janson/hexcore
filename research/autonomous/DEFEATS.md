@@ -585,3 +585,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Old rearranged endpoints are not an executable harness. A single maintained plane cannot preserve arbitrary connecting orders while all required old cords remain attached.
 - A single unchanged-name polarity test does not solve general distinctness just by selecting the bits jointly. The separately verified sign-only reduction uses different true comparison records.
 - An archived pool's lack of a safe route is not a physical impossibility, and a perfectly revealing probe needn't be useful if broader conventional search discovers one affordable common action. [Consolidation 207](consolidations/207.md).
+
+## 208 · Defeated substitutions
+- Apparent cart endpoints do not establish true swept clearance or a safely informative refusal.
+- Shared inverse commands and a positive old receipt do not undo independently latched physical output phases. Real ongoing support and actual return routes remain.
+- Every pair of affordable repairs can overlap even when all admitted worlds share no robust first move. One bit of abstract choice cannot be assumed a one-bit physical sensor.
+- A true earlier order cue is not generic duration evidence under actual jitter or rate shifts. A barrier that makes it informative can fail old output deadlines.
+- Filtering out individually impossible future worlds can manufacture a prospective benefit; physically constraining the admitted family is different. A precise meter can deplete the needed resource. [Consolidation 208](consolidations/208.md).

@@ -566,3 +566,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - Actual first contact fixes later replay reads for a literal path under its pinned contract. Verification and physical enactment stay separate; ordinary symbolic propagation matches the witness.
 - Searching for a joint physical route can remove the task's need for observation. Some newly valid routes come from a single true old-state commutation, but independent geometry often needs a nonlocal change.
 - The narrower external sign-only encoding and explicit witness cost are supported locally, not generalized to the imported geometry. [Consolidation 207](consolidations/207.md).
+
+## 208 · Surviving scopes
+- Safely rejecting reversible moves can turn individually feasible worlds into a truly contingent joint guarantee without an early full label. For branch-dependent budget this can still fail.
+- True goal contacts and passive detents can preserve completed branches or concurrent holdings, if their holding and reset authority are genuinely present.
+- An old strict contact-order bit can resolve a real joint choice with no new early read in a verified stable physical family. The cue, usefulness and persistence fail under independently changed admissions.
+- A measured budget menu can compare old configurations before one actual future request is known without promising arbitrary future relevance. [Consolidation 208](consolidations/208.md).
