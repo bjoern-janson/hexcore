@@ -1,0 +1,11 @@
+{
+  "ident": 2492,
+  "slug": "native-development-service-export-dormant-reversible-admission",
+  "verdict": "Reversible escrow reopens a choice only with actual refundable work and informative preview; preserving useful motion helps favorable branch, not worst deadline.",
+  "bundle_sha256": "fc377fa5819a889f726d799876dbd8b60d7ae236d7e125a49e6ff9507dcdd070",
+  "bytes": 10975,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
