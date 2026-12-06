@@ -1,0 +1,11 @@
+{
+  "ident": 2504,
+  "slug": "native-development-service-export-dormant-meter-paired-reference",
+  "verdict": "True same-epoch legacy reference removes odd nuisance in a real cut; same-name late live readings and independent untracked work do not reconstruct prior phase.",
+  "bundle_sha256": "797a41801508b81864fd71da7a65d8fedda405fd5fa29dd28d42f206439303bb",
+  "bytes": 10689,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

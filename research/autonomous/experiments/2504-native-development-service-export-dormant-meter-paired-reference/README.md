@@ -1,0 +1,8 @@
+# 2504 · Differential work accounting needs the disturbance from the same epoch
+A true reference to actual old load at the query epoch removes its additive contamination. Keeping or acquiring that reference costs one real bit and a returned contact. A current late reference with the same physical label is not interchangeable. In an exact case, the history crossed once under zero old load or did not cross under one unit of old load. Both show total 1 at the query and load 0 later. They require opposite parity answers even though the same live meter is truthful at both readings.
+
+Two later references do not generally reconstruct the earlier load. Under the proven at-most-one-flip rule, different late readings can sometimes force the original phase, because the single allowed transition happened between them. The identical pair need not, so no whole-scope guarantee. In the two changing-load cohorts with a genuinely late reference, none of 192 cases gets a full guarantee from later live samples (including two); the true epoch-preserved reference resolves 64, exactly the target scopes also solvable by revealing raw crossing work. A static old load instead allows the live late reference when transport arrives by the real deadline. If the requested graph cut cannot be read from total work, even perfect compensation doesn't solve it.
+
+This is conventional differential correction with timing and provenance priced. A separate retained bit, its age, and the actual paths remain resources; there is no evidence for a new estimator or ignoring ongoing old work.
+
+Run `sh replay.sh` (standard-library Python). Independent full old-load trajectories and paid reference arrival replay verified 12,960 deadline decisions and the exact retrospective alias.
