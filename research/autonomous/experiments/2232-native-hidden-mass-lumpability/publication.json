@@ -1,0 +1,11 @@
+{
+  "ident": 2232,
+  "slug": "native-hidden-mass-lumpability",
+  "verdict": "mixed",
+  "bundle_sha256": "8b98380ec28cc5f072ef24426aaa6fe882168df6e3d93efeee605f5e74680371",
+  "bytes": 18780,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
