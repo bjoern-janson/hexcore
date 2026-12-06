@@ -1,0 +1,11 @@
+{
+  "ident": 2146,
+  "slug": "native-sun-nilpotent-krylov-field-rank",
+  "verdict": "A balanced observable Krylov basis constructs exact rank for the whole nilpotent finite-field two-slice class, closing the four actual search gaps without global transfer.",
+  "bundle_sha256": "8483f51c68e3b158eed47760ff83e7f9e4c5a5b3e4040ddf405543541b2b5537",
+  "bytes": 8770,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

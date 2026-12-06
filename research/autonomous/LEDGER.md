@@ -2492,3 +2492,4 @@ Consolidation 214 verified 2131–2140. [Paired physical calibration](calibratio
 | 2143 | [Same-size lacunary decoder geometry](experiments/2143-native-sun-lacunary-decoder-chains/) | Actual shift chains change true rank at equal dimension; unresolved finite additivity cases remain honest gaps. |
 | 2144 | [Real binary coupling between shift chains](experiments/2144-native-sun-binary-lacunary-coupled-chains/) | An actual cross-chain basis closes the local rank gap; the first two-chain case requires 11 products, not 12. |
 | 2145 | [Genuine small-prime joint feedback](experiments/2145-native-sun-small-prime-feedback-spaces/) | Five real corrections meet lower bounds; missing samples are not impossibility results. |
+| 2146 | [Constructive finite nilpotent decoder rank](experiments/2146-native-sun-nilpotent-krylov-field-rank/) | An actual balanced basis closes all previous local gaps; global source and geometry claims are unchanged. |
