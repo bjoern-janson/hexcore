@@ -1,0 +1,11 @@
+{
+  "ident": 2631,
+  "slug": "native-retired-material-reclaim",
+  "verdict": "Actual retirement frees genuinely reusable stock, independent work can return despite silence, conventional true release ties and extra stock is real.",
+  "bundle_sha256": "6f4b2090e2d96cefb1d8f4f7c0dd538b85d998d1792afc528e6b9059724e40ee",
+  "bytes": 45031,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
