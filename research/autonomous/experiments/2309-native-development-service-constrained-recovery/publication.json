@@ -1,0 +1,11 @@
+{
+  "ident": 2309,
+  "slug": "native-development-service-constrained-recovery",
+  "verdict": "Bounded dynamic",
+  "bundle_sha256": "c965c23839923f2e1392862f39181c3ba8aded0788449860dba34136f4d7d005",
+  "bytes": 31362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
