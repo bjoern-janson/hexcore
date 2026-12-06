@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 246 (through Study 2460) moves from isolated electrical components to a single persistent repeated-duty medium. The next comparison integrates actual conductive formation, one-way isolation, finite charge and visible rearm under an external old live current contract. [Frozen next protocol](frontier/2461-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+[Consolidation 248](consolidations/248.md), through Study 2480, moves from living streams and multi-axis repair to an old carrier that can carry correction-sufficient current evidence. [Frozen next protocol](frontier/2481-protocol.md): hold that present code fixed, then change the real affordable future action and measure what residual capacity remains. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
@@ -10,8 +10,8 @@ Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237]
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [237](consolidations/237.md), through Study 2370.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2380. Routine replay, packaging or backfill is not substantive.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [248](consolidations/248.md), through Study 2480.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2490. Routine replay, packaging or backfill is not substantive.
 3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline

@@ -1,0 +1,171 @@
+{
+  "commit": "ab5cec7037f37fd8ab2fc1e4f2d61fb4e1919e2f",
+  "tree": "8893226944e0600bd44a0f0eaf893a4dfc712030",
+  "count": 41,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2471-native-development-service-export-adaptive-stream-identifiability/PROTOCOL.md",
+      "git_blob_sha1": "05233fdf6683a6c74a00fae96c0b80251db51927"
+    },
+    {
+      "path": "research/autonomous/experiments/2471-native-development-service-export-adaptive-stream-identifiability/README.md",
+      "git_blob_sha1": "74113e12654faee7b37693a4d8f32b1296b2eb52"
+    },
+    {
+      "path": "research/autonomous/experiments/2471-native-development-service-export-adaptive-stream-identifiability/publication.json",
+      "git_blob_sha1": "76e1469ebd15a9eccb1debe9ba3b9372d851f997"
+    },
+    {
+      "path": "research/autonomous/experiments/2471-native-development-service-export-adaptive-stream-identifiability/evidence.zip",
+      "git_blob_sha1": "1c4941165463f305548265debe1e6758dc62532a"
+    },
+    {
+      "path": "research/autonomous/experiments/2472-native-development-service-export-adaptive-stream-witness-basis/PROTOCOL.md",
+      "git_blob_sha1": "e0bfc4037c621970f40c3a0426c774460373d724"
+    },
+    {
+      "path": "research/autonomous/experiments/2472-native-development-service-export-adaptive-stream-witness-basis/README.md",
+      "git_blob_sha1": "4b9a63bead1d4e4335113e969ee383a91c73396b"
+    },
+    {
+      "path": "research/autonomous/experiments/2472-native-development-service-export-adaptive-stream-witness-basis/publication.json",
+      "git_blob_sha1": "7d19a0d0ae8bde3ffc2ecb60a62e121f0658ccac"
+    },
+    {
+      "path": "research/autonomous/experiments/2472-native-development-service-export-adaptive-stream-witness-basis/evidence.zip",
+      "git_blob_sha1": "45e5bf99b618a86df157cf95573618ddffece796"
+    },
+    {
+      "path": "research/autonomous/experiments/2473-native-development-service-export-adaptive-stream-alphabet/PROTOCOL.md",
+      "git_blob_sha1": "2619f2a4a611134ad6f3755eccd6e10f2e8905aa"
+    },
+    {
+      "path": "research/autonomous/experiments/2473-native-development-service-export-adaptive-stream-alphabet/README.md",
+      "git_blob_sha1": "bbeadf7ddfb728a701fcff7fc47cd856df5515cb"
+    },
+    {
+      "path": "research/autonomous/experiments/2473-native-development-service-export-adaptive-stream-alphabet/publication.json",
+      "git_blob_sha1": "42e6ee67d6aea662179daa8d541da2e9df5d2e73"
+    },
+    {
+      "path": "research/autonomous/experiments/2473-native-development-service-export-adaptive-stream-alphabet/evidence.zip",
+      "git_blob_sha1": "df62de5ae560f43c9c535d01d3dbf5ba1911fe0d"
+    },
+    {
+      "path": "research/autonomous/experiments/2474-native-development-service-export-adaptive-stream-safe-excitation/PROTOCOL.md",
+      "git_blob_sha1": "750f2a0aa661c6d05fdd65288c69ff9b93e62b09"
+    },
+    {
+      "path": "research/autonomous/experiments/2474-native-development-service-export-adaptive-stream-safe-excitation/README.md",
+      "git_blob_sha1": "d9bb77c22de44ab343d29ae6f6b7750eb9528be3"
+    },
+    {
+      "path": "research/autonomous/experiments/2474-native-development-service-export-adaptive-stream-safe-excitation/publication.json",
+      "git_blob_sha1": "c1c37e092a98aa12760fe2bc12126babbae226d0"
+    },
+    {
+      "path": "research/autonomous/experiments/2474-native-development-service-export-adaptive-stream-safe-excitation/evidence.zip",
+      "git_blob_sha1": "910decb5c8dd01267c292494159e4b2257c7f188"
+    },
+    {
+      "path": "research/autonomous/experiments/2475-native-development-service-export-adaptive-stream-signed-repair/PROTOCOL.md",
+      "git_blob_sha1": "2d688643f209698169c7b14096d52584dfd1196d"
+    },
+    {
+      "path": "research/autonomous/experiments/2475-native-development-service-export-adaptive-stream-signed-repair/README.md",
+      "git_blob_sha1": "3d7d0d47a26d434d037e5ff8860966743d3ae35c"
+    },
+    {
+      "path": "research/autonomous/experiments/2475-native-development-service-export-adaptive-stream-signed-repair/publication.json",
+      "git_blob_sha1": "12844267bcc88b4f11da0f91d176c438702bcd5f"
+    },
+    {
+      "path": "research/autonomous/experiments/2475-native-development-service-export-adaptive-stream-signed-repair/evidence.zip",
+      "git_blob_sha1": "5a7b7854550c290678a8813767e61cf785d673c7"
+    },
+    {
+      "path": "research/autonomous/experiments/2476-native-development-service-export-multi-axis-compatible-worlds/PROTOCOL.md",
+      "git_blob_sha1": "c85fab5ed8c383005ea35e4a0dd8ddaf9dd26cc4"
+    },
+    {
+      "path": "research/autonomous/experiments/2476-native-development-service-export-multi-axis-compatible-worlds/README.md",
+      "git_blob_sha1": "c45b1368a7714e564d0fa1a3822b55ff764477fe"
+    },
+    {
+      "path": "research/autonomous/experiments/2476-native-development-service-export-multi-axis-compatible-worlds/publication.json",
+      "git_blob_sha1": "b551e13af8b9bd1780f366142d0399e7e6553c3e"
+    },
+    {
+      "path": "research/autonomous/experiments/2476-native-development-service-export-multi-axis-compatible-worlds/evidence.zip",
+      "git_blob_sha1": "871a1c8970e1acba1645be793a2c3808c20381a8"
+    },
+    {
+      "path": "research/autonomous/experiments/2477-native-development-service-export-multi-axis-selective-reads/PROTOCOL.md",
+      "git_blob_sha1": "d179ccd00fa2b9564b1af12646c744435816e644"
+    },
+    {
+      "path": "research/autonomous/experiments/2477-native-development-service-export-multi-axis-selective-reads/README.md",
+      "git_blob_sha1": "a764a22ec4fb5c46bcb1482d38e05cdac0461af2"
+    },
+    {
+      "path": "research/autonomous/experiments/2477-native-development-service-export-multi-axis-selective-reads/publication.json",
+      "git_blob_sha1": "852645aa2c1e41ea49eb6cedd82a28c23e0374aa"
+    },
+    {
+      "path": "research/autonomous/experiments/2477-native-development-service-export-multi-axis-selective-reads/evidence.zip",
+      "git_blob_sha1": "4bbdadb876f36a74fe83f3fffea938e070dbfb30"
+    },
+    {
+      "path": "research/autonomous/experiments/2478-native-development-service-export-dormant-causal-transport/PROTOCOL.md",
+      "git_blob_sha1": "01fd602321688e5aeaab41165b3f02b4a1211f74"
+    },
+    {
+      "path": "research/autonomous/experiments/2478-native-development-service-export-dormant-causal-transport/README.md",
+      "git_blob_sha1": "991aab92a274e32b99fd8fbe9103ae93aaf23c2c"
+    },
+    {
+      "path": "research/autonomous/experiments/2478-native-development-service-export-dormant-causal-transport/publication.json",
+      "git_blob_sha1": "e202297301f7d9a376c7654ccb4ae51f0ad674d9"
+    },
+    {
+      "path": "research/autonomous/experiments/2478-native-development-service-export-dormant-causal-transport/evidence.zip",
+      "git_blob_sha1": "29421bd7e993267269defc5f7d97f6aea2778538"
+    },
+    {
+      "path": "research/autonomous/experiments/2479-native-development-service-export-dormant-carrier/PROTOCOL.md",
+      "git_blob_sha1": "35a90e24ef2d896c8630d90385149d9331cbe2a0"
+    },
+    {
+      "path": "research/autonomous/experiments/2479-native-development-service-export-dormant-carrier/README.md",
+      "git_blob_sha1": "01dbf0670fccb7aec46f51e4584139b8a8e25e2c"
+    },
+    {
+      "path": "research/autonomous/experiments/2479-native-development-service-export-dormant-carrier/publication.json",
+      "git_blob_sha1": "c1901affe974ee7fc53629b41a2b0e6dd7bee7b5"
+    },
+    {
+      "path": "research/autonomous/experiments/2479-native-development-service-export-dormant-carrier/evidence.zip",
+      "git_blob_sha1": "a6d56621a3eb191bf806d93935aee6e31c50385f"
+    },
+    {
+      "path": "research/autonomous/experiments/2480-native-development-service-export-dormant-carrier-semantic/PROTOCOL.md",
+      "git_blob_sha1": "35273db42494bab34a513b5c41b17347fcf9da57"
+    },
+    {
+      "path": "research/autonomous/experiments/2480-native-development-service-export-dormant-carrier-semantic/README.md",
+      "git_blob_sha1": "59d5af6e77806a4815a2571f9503bf9fa3e5acc6"
+    },
+    {
+      "path": "research/autonomous/experiments/2480-native-development-service-export-dormant-carrier-semantic/publication.json",
+      "git_blob_sha1": "0d05f6cfd4e96eb7f092649ccdbaa4de5da84221"
+    },
+    {
+      "path": "research/autonomous/experiments/2480-native-development-service-export-dormant-carrier-semantic/evidence.zip",
+      "git_blob_sha1": "784a1848838d5dc5bb4e39336bdd3628dc9c851c"
+    },
+    {
+      "path": "research/autonomous/experiments/2471-native-development-service-export-adaptive-stream-identifiability/CORRECTION.md",
+      "git_blob_sha1": "270a2abfd750318db7406c2911270209b3808ec6"
+    }
+  ]
+}

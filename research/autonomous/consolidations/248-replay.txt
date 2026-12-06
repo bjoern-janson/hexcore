@@ -1,0 +1,11 @@
+2471 1c4941165463f305548265debe1e6758dc62532a Verified 147456 causal output decisions plus exact no-silence alias witness.
+2472 45e5bf99b618a86df157cf95573618ddffece796 Independent Gaussian and candidate-membership replay: 172,032 prediction intervals, 256 traces; exact basis/full set equality and contradiction times.
+2473 df62de5ae560f43c9c535d01d3dbf5ba1911fe0d Independent integer-mask exhaustive replay: 245,760 alphabet-constrained apertures, live totals, and exact mixed-record alias.
+2474 910decb5c8dd01267c292494159e4b2257c7f188 Independent interval-based replay: 60,480 budgeted decisions with policy witnesses and exact receipt overlap test.
+2475 5a7b7854550c290678a8813767e61cf785d673c7 Independent interval verifier: 1,347,840 budgeted decisions with every recorded terminal policy witness.
+2476 871a1c8970e1acba1645be793a2c3808c20381a8 Independent bitmask and exact rectangle/budget certificate: 9,306 compatible receipt action sets, 3,168 cases; continuous/quantized distinction verified.
+2477 4bbdadb876f36a74fe83f3fffea938e070dbfb30 Independent latent support and budget replay: 59,400 decisions plus every adaptive and fixed-order policy branch.
+2478 29421bd7e993267269defc5f7d97f6aea2778538 Independent time-expanded receipt routing: 119,232 deadline/work cases plus exact link occupancy and phase validity.
+2479 a6d56621a3eb191bf806d93935aee6e31c50385f Independent per-hop attainable-amplitude replay: 38,880 deadline/encoding checks, and exact old-only source peak comparison.
+2480 784a1848838d5dc5bb4e39336bdd3628dc9c851c Independent partition and physical codebook replay: 21,840 feasibility checks plus exact pairwise counterexample and implemented command witnesses.
+Verified 41 pinned files including the separate 2471 correction; all ten independent archive replays passed.
