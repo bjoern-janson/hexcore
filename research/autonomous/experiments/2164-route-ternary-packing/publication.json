@@ -1,0 +1,11 @@
+{
+  "ident": 2164,
+  "slug": "route-ternary-packing",
+  "verdict": "Three ready ternary residues pack into five binary read slots; a two-tick late label loses the deadline.",
+  "bundle_sha256": "92574bae65d1cf40f6f74b8c559d1a981c5c0c85b3cbe64f9784489da1978424",
+  "bytes": 57744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
