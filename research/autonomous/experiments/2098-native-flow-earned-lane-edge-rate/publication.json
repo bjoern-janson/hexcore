@@ -1,0 +1,11 @@
+{
+  "ident": 2098,
+  "slug": "native-flow-earned-lane-edge-rate",
+  "verdict": "Shared quantities retain old feasibility priority, but real per-arc rate caps can defeat it without any connectivity label changing.",
+  "bundle_sha256": "0283ee5e3fdb3a6c2494ad4f7158c4df50f68aa56aa58faf14812ccb2d1281b9",
+  "bytes": 8717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
