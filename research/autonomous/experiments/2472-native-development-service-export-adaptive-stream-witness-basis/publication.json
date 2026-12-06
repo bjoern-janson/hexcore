@@ -1,0 +1,11 @@
+{
+  "ident": 2472,
+  "slug": "native-development-service-export-adaptive-stream-witness-basis",
+  "verdict": "Conventional checked rank basis matched full epoch at 3 vs up to 36 records; dependent samples must still be checked, and delayed change detection leaves real failures.",
+  "bundle_sha256": "857475a07cca5f8e3754ee7ba9b7fea451b5cd4a02ad48b412159e737c63869c",
+  "bytes": 196161,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
