@@ -2,13 +2,13 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line, rail, rotor, standby and guide evidence remains preserved. After [2330](experiments/2330-native-development-reconfigurable-wrench-cycle/), go to the [2331 physical-equilibrium test](#2331--require-physical-equilibrium-not-just-a-possible-force-ledger).
+Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 234](consolidations/234.md) retires further static preview and spring-rate tuning. Next investigate whether an actual latent connection can be earned by productive contact before the useful role exists; rent no experimenter-installed port or future label. Test accumulated reachable operations over matched reset, ordinary legal reinforcement and fixed equicost provision, including real later contention and preserving concurrent old duty.
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [233](consolidations/233.md), through Study 2330.
-2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2340, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
-3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [234](consolidations/234.md), through Study 2340.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2350; routine replay, packaging or backfill is not substantive.
+3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats the separate efficiency claim. Complete one-port summaries carry actual reaction **and** old safe range, under static unchanged state; a new contact changes the contract.
 
 ## Permission and branch discipline
 

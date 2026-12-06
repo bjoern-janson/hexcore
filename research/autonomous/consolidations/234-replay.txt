@@ -1,0 +1,104 @@
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+fixture.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+fixture.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+fixture.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+fixture.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+fixture.json: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.py: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+retrospective.json: OK
+GITHUB-PINS.json: OK
+generator.py: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2331-native-development-passive-reaction-distribution: archive + 4 internal seals and replay passed
+2332-native-development-inherited-safe-shim: archive + 4 internal seals and replay passed
+2333-native-development-load-cue-shim-quotient: archive + 4 internal seals and replay passed
+2334-native-development-paid-preview-observability: archive + 4 internal seals and replay passed
+2335-native-development-central-probe-resolution: archive + 4 internal seals and replay passed
+2336-native-development-safe-cue-robustness-margin: archive + 4 internal seals and replay passed
+2337-native-development-repeat-preview-common-bias: archive + 4 internal seals and replay passed
+2338-native-development-dormant-elastic-ports: archive + 4 internal seals and replay passed
+2339-native-development-dormant-two-port-safety: archive + 4 internal seals and replay passed
+2340-native-development-dormant-duty-separators: archive + 4 internal seals and replay passed
+10 verified studies
+
+Authenticated 40 canonical Git blobs against commit 567bc2d30ee8eb4a4b5f301c071919202781bdf3; all ten extracted archives replayed independently.
