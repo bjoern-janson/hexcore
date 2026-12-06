@@ -2488,3 +2488,4 @@ Consolidation 214 verified 2131–2140. [Paired physical calibration](calibratio
 | Study | Evidence | Bounded outcome |
 |---:|---|---|
 | 2141 | [Exact binary rank of the adjacent pair](experiments/2141-native-sun-binary-jordan-pair-rank/) | Three true projective ranks and a binary projector yield a real finite cost gap, without any global map assumption. |
+| 2142 | [Exact adjacent pair pricing over finite fields](experiments/2142-native-sun-finite-field-jordan-pair/) | Real field cardinality changes exact local cost; native verification does not validate any larger decoder or proof. |

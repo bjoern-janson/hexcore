@@ -1,0 +1,11 @@
+{
+  "ident": 2142,
+  "slug": "native-sun-finite-field-jordan-pair",
+  "verdict": "The adjacent paired decoder has exact n+ceil((n\u22121)/q) ordinary rank over each finite field, via actual low-rank companion feedback, staying local.",
+  "bundle_sha256": "7fb83c18623d7d898ed8fd5e7a7ee426f3e92f824eee05c5bd430237f015e65c",
+  "bytes": 11769,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
