@@ -1,0 +1,11 @@
+{
+  "ident": 2343,
+  "slug": "native-development-dormant-invariant-duty",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "ceea067362f2e747f4bc90e17b9436bb9e96accb102e443763a6f5c6970f7747",
+  "bytes": 109431,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
