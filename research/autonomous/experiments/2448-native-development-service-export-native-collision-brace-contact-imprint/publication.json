@@ -1,0 +1,11 @@
+{
+  "ident": 2448,
+  "slug": "native-development-service-export-native-collision-brace-contact-imprint",
+  "verdict": "Force without physical displacement cannot fund specified marker; inherited compliance fails bounded old scope",
+  "bundle_sha256": "9b53ddb15da7e9756b52d37d2a9ec342ee33baa1f42751ab98c1ce34558fed35",
+  "bytes": 30492,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
