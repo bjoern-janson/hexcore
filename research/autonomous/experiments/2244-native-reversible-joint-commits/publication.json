@@ -1,0 +1,11 @@
+{
+  "ident": 2244,
+  "slug": "native-reversible-joint-commits",
+  "verdict": "mixed",
+  "bundle_sha256": "424c0146dd5463bd4cb7b92fb98bd5c1273ec78ec86d645b6faeac7dde3e70e4",
+  "bytes": 7421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
