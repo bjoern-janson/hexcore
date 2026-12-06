@@ -1,0 +1,11 @@
+{
+  "ident": 2619,
+  "slug": "native-held-output-epoch",
+  "verdict": "Current results fully identifiable after physical support loss, but zero safe joint classes; known prior levels don't reveal fresh high behind old high; standard buffer ties.",
+  "bundle_sha256": "1b5c10ce6cbe724dc4aa698a0a7d53049b55abd2236898fd56b4cf1602d72d31",
+  "bytes": 35556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
