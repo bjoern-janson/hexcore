@@ -1,0 +1,11 @@
+{
+  "ident": 2437,
+  "slug": "native-development-service-export-native-collision-reconfigurable-insert",
+  "verdict": "Ordinary removable material preserves alternative choices, not simultaneous stock",
+  "bundle_sha256": "cb7d758d62da02555716f85995f0a33931640fa5af223209b00b39f8d5c1def0",
+  "bytes": 277819,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
