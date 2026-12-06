@@ -2566,3 +2566,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2202 | Genuine one-query lower witness | Known algebra type and four stored positive powers can alias two actual units; next power always separates. | [Evidence](experiments/2202-sun-source-positive-query-lower/) |
 | 2203 | Actual persistent blind result coordinates | Two scopes remain unidentifiable after every matched probe; one real restored line repairs each. | [Evidence](experiments/2203-sun-source-blind-ports/) |
 | 2204 | Whole projected multiplication alias | No adaptive algebra can overcome the unchanged port; 18 actual F3-tested lines restore both archived physical scopes. | [Evidence](experiments/2204-sun-source-linear-port/) |
+| 2205 | Full-word feedback cannot break blind-port aliases | Negative | Same line and arbitrary positive-polynomial feedback remain blind; exact F3/F5 alias classes | [Evidence](experiments/2205-native-sun-source-blind-feedback/) |
