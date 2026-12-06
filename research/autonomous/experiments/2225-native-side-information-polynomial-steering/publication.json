@@ -1,0 +1,11 @@
+{
+  "ident": 2225,
+  "slug": "native-side-information-polynomial-steering",
+  "verdict": "mixed",
+  "bundle_sha256": "687e5445df89d09afb848e1001597822faf264033b928bd3c14975cb85605250",
+  "bytes": 24158,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
