@@ -1,0 +1,11 @@
+{
+  "ident": 2542,
+  "slug": "native-physical-refusal-envelope",
+  "verdict": "an earlier receipt is not a physically affordable stopping action; ordinary mechanical containment explains the wins",
+  "bundle_sha256": "b5f9b428c1391ba990d7e226b86f7848d1ddb1763c286fa40c0486d0c55f1233",
+  "bytes": 11740,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
