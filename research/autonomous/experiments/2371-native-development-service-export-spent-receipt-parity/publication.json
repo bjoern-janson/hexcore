@@ -1,0 +1,11 @@
+{
+  "ident": 2371,
+  "slug": "native-development-service-export-spent-receipt-parity",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "494e884874f1b7755fdbd898e0873df71212cbe6049e68b9b25faba617140507",
+  "bytes": 47556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
