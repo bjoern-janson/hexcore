@@ -1,0 +1,11 @@
+{
+  "ident": 2266,
+  "slug": "native-development-portable-support",
+  "verdict": "Negative",
+  "bundle_sha256": "bc481d19d3f7053b1b98f2a067b987eae132e1dc9d176db27b8d7836282ee814",
+  "bytes": 170529,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
