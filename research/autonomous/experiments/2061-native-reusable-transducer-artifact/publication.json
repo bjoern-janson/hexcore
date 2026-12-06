@@ -1,0 +1,11 @@
+{
+  "ident": 2061,
+  "slug": "native-reusable-transducer-artifact",
+  "verdict": "Exact recognition gap; ordinary identical retained actuator ties. Unlabelled old artifact produces three stable three-tick held-out wins; independent remount defeats without true evidence.",
+  "bundle_sha256": "793c7b53302b6ddc79c0bb3739aadc42a1ad44a6a64b429da7424eb5cd9e5606",
+  "bytes": 248022,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
