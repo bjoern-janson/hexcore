@@ -1,0 +1,7 @@
+# 2188 · Real contact is not always actionable evidence
+
+Among 8,820 exact paired histories, a policy with the actual role visible could meet both holds in 3,213. Magnitude and clock alone work in 1,796: the same early opening covers both real possibilities, so identifying the true receiver is then unnecessary. The remaining 1,417 have an exact ambiguity certificate. One possibility requires opening at the first contact; in the other, that opening expires before the later hold is done. Both present the same evidence at the irreversible decision.
+
+An ordinary genuine receiver key, configured simply to open on the true role, covers 2,688. It is not the full oracle: in another 525, the charge expires before the true late contact, so opening early on what is physically a nuisance is the safe common action. A key whose physical direction reverses without notice cannot guarantee either paired contract across the tested cases. Merely making the pressure digit more precise cannot distinguish identical actual inputs.
+
+Small defeat: p=0, q=1, both holds one tick, active life one; charge can open on either. An identical first press must be used now in one world and must not be used now in the other. The literal verifier checks support at every required actual tick, and independently certifies every ambiguity as a pair of opposing legal actions. This says what is and is not supplied by contact, not that no alternative physical mechanism can preserve the future. Replay with `sh replay.sh`.

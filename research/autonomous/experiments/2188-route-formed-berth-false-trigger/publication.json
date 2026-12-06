@@ -1,0 +1,11 @@
+{
+  "ident": 2188,
+  "slug": "route-formed-berth-false-trigger",
+  "verdict": "A real unlabelled impact is insufficient in 1,417 otherwise feasible scopes, but a common early act resolves 1,796 without diagnosis.",
+  "bundle_sha256": "04abcf379fc53f30268acf074d43bc9d28817d57b722568b3397981e844d509c",
+  "bytes": 30291,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2545,3 +2545,4 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 | 2185 | Concurrent genuine berthing | One later opening misses 65 fixed-support wins; a second coupled berth rescues none. | [Evidence](experiments/2185-route-formed-berth-contention/) |
 | 2186 | Genuine earlier approach trigger | Some late cases recover, but fixed earlier openings lose many more through expiry; paid approach is real. | [Evidence](experiments/2186-route-formed-berth-approach/) |
 | 2187 | Actual retained charge before parking | Ordinary latch defers actuation without forecasting; uncharged and short shelf controls expose the cost. | [Evidence](experiments/2187-route-formed-berth-latch/) |
+| 2188 | Actual unlabelled nuisance contact | Same local impact creates 1,417 opposing decisions; a common early act succeeds in 1,796 others. | [Evidence](experiments/2188-route-formed-berth-false-trigger/) |
