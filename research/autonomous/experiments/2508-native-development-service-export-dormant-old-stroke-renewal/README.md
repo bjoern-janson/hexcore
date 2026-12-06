@@ -1,0 +1,8 @@
+# 2508 · Compulsory old contacts can renew storage, but only where they actually reach
+In the shortest-life three-cell fixture, an old route repeatedly reads the same two cells. One real old event can preserve both touched signs if it has enough headroom to write both and genuinely installed width two. A fixed parity then leaves the untouched third cell reconstructable. The event eliminates a separate renewal request or estimator in this fixture, not the two real writes or width/headroom they require.
+
+Coverage and priorities matter independently. Across 240 full-standby scopes, physically ordered touch restoration passes 43 hot-first and 69 cold-first, strongest matched optional visits pass 80, and an ordinary actuator able to reach off-route cells passes 124. Thus most verified improvements need coverage or scheduling that not all old trajectories provide. Even old-service-only retention can fail with unhelpful order: in the archived narrow-headroom witness both eager visit orders fail but optional touch scheduling succeeds. Conversely a genuinely covered old trajectory can keep a dormant correction affordable without inspecting which future request will matter. No generic claim that use-based refresh beats optimized ordinary age-aware management.
+
+Truthful old reads and any needed old reconstruction are included; ambiguity that leaves two independent unknowns cannot be recharged as though a valid bit were known. Stable hardware is an unequal upper. All scopes require a genuine cycle, not one warm episode; counts are results for finite models, not probabilities or hardware power claims.
+
+Run `sh replay.sh` (standard-library Python). Independent age-graph pruning and executable cycle replay checked 2,880 infinite-service policies.

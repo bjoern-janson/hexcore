@@ -1,0 +1,11 @@
+{
+  "ident": 2508,
+  "slug": "native-development-service-export-dormant-old-stroke-renewal",
+  "verdict": "True old route coverage supplies real restoration opportunity without its own request; still consumes real headroom and width, and fixed touch can fail against ordinary matching.",
+  "bundle_sha256": "89d8fe12bbeaf313e1e88d3685d0695bebef9e97f0fb01624a073a19249c4a67",
+  "bytes": 10511,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

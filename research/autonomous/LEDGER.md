@@ -2869,3 +2869,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2505 | Real leaky dormant loss | Cold XOR can remain exactly useful after full raw recovery fails; actual hot service still pays work |
 | 2506 | Sustainable leaky standby | Finite lifetime gives exact write lower bound; shared parity helps but cannot eliminate renewal |
 | 2507 | Joint renewable write and effort | Separate minima are incompatible at one exact bank; equal average supply still needs different real buffers |
+| 2508 | Renewal from actual compulsory visits | Existing route can remove a renewal request, not real writes, headroom or missing coverage |
