@@ -1,0 +1,7 @@
+# 2194 · The genuine unwanted cubic changes the algebra and lowers its cost
+
+The δ=s residual from 2193 is not a harmless alternate normalization. Under the original output pairing, its extra (2,2,2) term changes one square in the literal multiplication algebra, from v²=s to v²=s+v. For a general nonzero middle coefficient β, the element u/β+s/β² is a genuine central idempotent. Nonzero middle corrections give pairwise orthogonal such components.
+
+With no middle cubic the original four-dimensional algebra has one local factor and exact ordinary bilinear rank seven. One nonzero middle cubic splits a scalar and the length-three truncated polynomial algebra, giving exact rank six. Two split two scalars and a length-two truncated polynomial algebra, giving exact rank five. These are counts of the **actual changed task**. The compatible lower bound uses the verified count of maximal two-sided ideals in the literal direct product, by [Alder–Strassen](https://doi.org/10.1016/0304-3975(81)90070-0); explicit small algorithms attain it without assuming tensor-rank additivity in general. Rank difference also rules out an invertible full tensor equivalence for these tested targets.
+
+The independent checker tested 87 parameter fixtures over F2/F3/F5/F7, every associative basis triple and 3,480 actual products against explicit rank-one lists. A cheaper source with altered multiplication is not evidence that the shorter Sun degeneration or any global matrix-multiplication identity works. Replay with `sh replay.sh`.
