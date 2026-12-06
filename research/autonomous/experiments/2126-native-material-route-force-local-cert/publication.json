@@ -1,0 +1,11 @@
+{
+  "ident": 2126,
+  "slug": "native-material-route-force-local-cert",
+  "verdict": "Shared actual travel forces certificates missed by independent maxima; genuine new routes can undo those inferences and knowledge still does not mount.",
+  "bundle_sha256": "75910a81bf732f4eac9c1bb97235ddb164c1075eea7fa1d54cc7e5ddd482ac3e",
+  "bytes": 6723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
