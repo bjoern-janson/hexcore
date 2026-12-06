@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [221](consolidations/221.md), through Study 2210.
-2. Start from the latest unfinished study in the ledger, or the 2211 frontier below if there is no later study. Consolidate again at 2220, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [222](consolidations/222.md), through Study 2220.
+2. Start from the latest unfinished study in the ledger, or the 2221 frontier below if there is no later study. Consolidate again at 2230, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -684,3 +684,7 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 ## 2211 next discriminating test
 
 Ask whether prepared complementary seeds can be acquired on demand through ordinary local contact, without a shared coordinator, while a noninterchangeable old obligation consumes the same route. Freeze explicit substrate handoff, preparation, latency, buffer capacity and robust deadline controls. Compare conventional event-driven message passing and a paid pre-positioning baseline at matched knowledge. Check real semantic completion, recited unchanged old behavior, loss of a source, and speculative reservations that block ongoing service. Retire any advantage explained by an ordinary realization. Do not equate compatible residue support with affordable simultaneous reach.
+
+## 2221 next discriminating test
+
+With a fixed four-state decoder reserve, ask how many distinct real branch routes or context labels must survive until an unforeseen next coordinate query. Separate pair-informed physical signals from query-only addresses or aliases, and from actual loss/erasure of a side route. Verify exact small graphs and compare conventional edge partition and hidden topology costs. Do not equate protocol labels or a favorable choice of request graph with persistent physical authority.
