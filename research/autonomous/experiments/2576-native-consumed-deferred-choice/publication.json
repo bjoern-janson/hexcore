@@ -1,0 +1,11 @@
+{
+  "ident": 2576,
+  "slug": "native-consumed-deferred-choice",
+  "verdict": "Full actual return and gate endpoints show 24 oracle-only paired later roles under frozen deadline panels.",
+  "bundle_sha256": "0023a6d863688cacd249272fd05284c1df0fb0dfa1c4cdf77069e04bef03cca4",
+  "bytes": 13569,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
