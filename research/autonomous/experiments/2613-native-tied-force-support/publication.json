@@ -1,0 +1,11 @@
+{
+  "ident": 2613,
+  "slug": "native-tied-force-support",
+  "verdict": "Ordinary tie helps opposed loads, but moves cost to real force path/grounds and fails when reserves vanish. No unique adaptive mechanism.",
+  "bundle_sha256": "a06647189ac7de14b541695c10bdd9f58f5ca33e3e9ebd63f99a01fac17e55e1",
+  "bytes": 11596,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
