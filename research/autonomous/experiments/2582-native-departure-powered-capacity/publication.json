@@ -1,0 +1,11 @@
+{
+  "ident": 2582,
+  "slug": "native-departure-powered-capacity",
+  "verdict": "Matched cam and physical departure coupling tie; protected midpoint can keep safety while blocking work and released midpoint permits unsafe refill.",
+  "bundle_sha256": "6103c382948cb16e77bcc86a9d58ac0a28ebc1665723ecfc9c241861f8fa751d",
+  "bytes": 23296,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
