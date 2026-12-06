@@ -1,0 +1,7 @@
+# Mechanical two-profile preflight · stopped before a substantive run
+
+Two actual load contacts form signed guide positions. A new sum or differential lever can use both with no forecast and no ongoing work in the idealized model. Outdoors and friction are not modeled: this is a finite design screen.
+
+The formed profile passed 84 of 216 joint cases versus 44 for the fixed unformed one, with 56 formed-only passes. Forty-eight uncut shocked cases failed the first duty's tolerance. A physical cut takes the required contact away. The exact ordinary contact-formed floating jig has the same material, information, costs and resulting geometry; it agrees on all 216 cases. Thus apparent headroom over the unformed fixture comes from conventional mechanically retained alignment, and does not justify scaling this variant. Not counted toward the ten-study quota. For a next mechanical attempt, preflight a different physical affordance that cannot be represented just by copying two independent stable guide coordinates: e.g., a reachable new load path requires a contact-produced dependency common to two real duties, with a competing ordinary compliant fixture given the same degrees of freedom and access. Do not select only examples where ordinary alternatives lack the same contact.
+
+To reproduce: `sha256sum -c GRID-FREEZE.sha256 PREFLIGHT-RESULT.sha256`, record `python3 preflight.py`, and compare to `preflight.json`. The top-level intended preflight is in PREFLIGHT.md; GRID-FREEZE.md gives the literal pre-run conventions.
