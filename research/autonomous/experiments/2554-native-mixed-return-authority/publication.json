@@ -1,0 +1,11 @@
+{
+  "ident": 2554,
+  "slug": "native-mixed-return-authority",
+  "verdict": "real extra local movement admits histories that defeat old deletion guarantee upon loss of the promoted edge",
+  "bundle_sha256": "a91afb9d0d443dcd75c8f4960d7af6a7f4a9d719b44f3a57c6558e0d0fd7952b",
+  "bytes": 36888,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
