@@ -1,0 +1,11 @@
+{
+  "ident": 2242,
+  "slug": "native-borrowed-bit-read-authority",
+  "verdict": "mixed",
+  "bundle_sha256": "a1927354cb9c02d79044c17f5c7732314164cba9830edfbc84f3ddfbcd0f01de",
+  "bytes": 20324,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
