@@ -1,0 +1,11 @@
+{
+  "ident": 2139,
+  "slug": "native-sun-small-field-decoder",
+  "verdict": "A charged binary CRT route handles missing interpolation points with exact counts in one catalogue; no overall finite-field rank inference.",
+  "bundle_sha256": "25d757a1deb23c54c697610c99e40690ab774ffe393e817c4aa056ee97e29847",
+  "bytes": 7440,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
