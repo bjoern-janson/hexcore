@@ -1,0 +1,11 @@
+{
+  "ident": 2103,
+  "slug": "native-flow-physical-deferral-frontier",
+  "verdict": "Waiting inventory and deadline are independently necessary; a single generic job can force a full revelation horizon even when one waiting position suffices.",
+  "bundle_sha256": "2c7c85ac7a8615d84d5d69526a17e89c40b8702efd4b9f9f046ae54458796d61",
+  "bytes": 8915,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

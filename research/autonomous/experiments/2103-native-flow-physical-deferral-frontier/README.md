@@ -1,0 +1,14 @@
+# 2103 · A place to wait and time to wait are different resources
+
+A genuinely uncommitted request can restore online service without prediction or reassignment. In the exact three-receiver, three-outlet domain, 162 of 4,096 plant/whole-outlet-mask scopes defeat immediate admission. One actual waiting position with one additional arrival epoch repairs all 162. Extra positions with zero wait time, and extra time with no place to wait, repair none. All 4,096 scopes remain offline-feasible for each admitted prefix by construction.
+
+The independently defined four-outlet star family separates the constraints more sharply. For h≥2 healthy outlets, at least one generic receiver class with full access, g such classes total, and one singleton class per outlet:
+- Actual waiting positions needed: min(g,h−1).
+- Additional arrival epochs available to each waiting request: h−1.
+- With h≤1 or g=0, neither resource is needed.
+
+For the waiting-position lower bound, a prefix of min(g,h−1) generic requests is physically feasible and each must remain uncommitted: if any commits, a singleton for its lane is a feasible next request but cannot be served. For the time lower bound one generic arriving first suffices. Issue h−2 distinct singleton requests. The generic still has two alternatives. Committing it makes the corresponding still-unseen singleton a legal next request that cannot be handled. So it must be able to wait through the next epoch. For sufficiency, commit each singleton to its true lane as it arrives, keep generics pending while total genuine admissions are fewer than h, then commit the known feasible remainder at h or at the earlier explicit end. This is a causal conventional policy with no late rewiring; it uses only the stated authority to finish the outstanding placements immediately.
+
+The paired constraints do not yield incomparable optima inside either tested family. One unknown request in a four-outlet star needs only one slot but needs three extra arrival epochs; three slots and only two epochs cannot substitute. Over 64 star/mask scopes, 33 defeat immediate service. Main exact online game and independent check verified 578 concrete scenario trees, 132 blocking commitment witnesses and 1,024 masked star/budget conditions. The frozen bound for g=h−1 survives; [first-run note](RUN-NOTE.md) explains why an auxiliary stronger claim in the initial check did not.
+
+This is strong accounting for waiting positions and deadlines, **not** a throughput result. A physically genuine controller cannot ordinarily complete all outstanding mounts at zero latency on final revelation. Service while waiting, peak completion effort, live old jobs and paid release authority must be tested separately. [Immediate-admission boundary](../2101-native-flow-any-arrival-priority/). Replay with `sh replay.sh`.
