@@ -1,0 +1,11 @@
+{
+  "ident": 2529,
+  "slug": "native-contingent-menu",
+  "verdict": "pairwise feasible continuations need not admit a common costly online policy; true vector scope must retain residual outcomes",
+  "bundle_sha256": "731f6865f8e6250f867a77c94b5ca04d2f62213355ede88569f2ae29bdb60b7e",
+  "bytes": 270826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
