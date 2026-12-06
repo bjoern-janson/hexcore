@@ -1,0 +1,11 @@
+{
+  "ident": 2352,
+  "slug": "native-development-service-export-reset",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "68fe2ded83a18ed135e75960dd054576b3e23acbb45633009a11f9cd4d797a47",
+  "bytes": 18674,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
