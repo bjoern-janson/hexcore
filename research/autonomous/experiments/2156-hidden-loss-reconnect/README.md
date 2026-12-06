@@ -1,0 +1,11 @@
+# 2156 · A passive valve can spend reserve where unseen damage occurred
+
+A two-stroke local equalizing valve covered 1,637 scopes, against 1,094 for the best predetermined fixed splits. All 543 added scopes needed two strokes. The conventional valve matches the physical rule by construction: this is a gain from actual local, state-dependent delivery, not a Hexcore scheduling mechanism or a gain from mere dormant storage.
+
+Among 7,168 scopes, 5,096 survived the old floor in all hidden worlds. The alternate center-first mechanical tie orientation covered 1,595. Actual read plus a fully variable split, charged one of the available ticks, covered 944, while the same controller with a free immediate read covered 3,067. No robust one-stroke policy without a read succeeded here: either physical pair leaves one possibly damaged store untouched. Free-read scope demonstrates that information and action timing are distinct resources, not that an electronic read always costs a full tick.
+
+A small witness: capacities (3,3,3), base charges (2,2,2), required outcome (3,2,2), unknown single draw of one or two units. In two strokes of at most two units each, equalization restores all six possible worlds with the same leaf-address sequence 1 then 2. A fixed splitter must preassign at least three units to the center and two to each leaf to guarantee this, a total of seven commanded units on a four-unit limit. An actual hidden world never suffers all three losses. It is the delivery conditional on actual charge that avoids promising the same units three times; the timing, matched coupled paths, true stock and physical response remain. The model charges up to four unit allocations/comparisons on this witness.
+
+The discrete independent verifier expressed equalization as constrained maximization of final pair sum and balance and intersected bitsets of literal schedules. It matched every one of the 7,168 scopes. Monotonic actual transfers preserve the old floor once it survives reconnection; old-floor violations at reconnection are never counted as recoverable. This ideal retention model assumes no idle leakage over the window; it does not demonstrate a physical retention lifetime, no-cost passive response, or new dormant computing.
+
+Replay with `sh replay.sh`.

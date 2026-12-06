@@ -1,0 +1,11 @@
+{
+  "ident": 2156,
+  "slug": "hidden-loss-reconnect",
+  "verdict": "A real equalizing valve clears 543 scopes beyond optimal rigid splits; ordinary physical valve and paid individual readings remain the appropriate controls.",
+  "bundle_sha256": "b06fbdb9d16767684b961555651d3eeecb03c6fe8c52b859c2969e49d756dbd6",
+  "bytes": 26286,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
