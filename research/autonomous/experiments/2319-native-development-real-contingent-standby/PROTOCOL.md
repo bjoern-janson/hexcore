@@ -1,0 +1,3 @@
+# Study 2319 · When must standby reserve exceed every actual single repair?
+
+Study 2318 found no such joint material overhead in its authentic small first-pass family. Change only the physical premise needed to test it: several independently useful disjoint material repair routes can be earned by productive contact, and a later legitimately held support can rule out one previously affordable route while leaving another. Preserve actual mutually exclusive hold cases, not two fictitiously concurrent repairs. Test a family of physically instantiable exact matches with independent storage/actuation costs, direct contact control and ordinary exact matching. This is a resource distinction, not a purported new combinatorial theorem or offline future forecast.
