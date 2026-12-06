@@ -2512,3 +2512,5 @@ Consolidation 215 verified 2141–2150. [Paired residual information evidence](c
 | 2158 | Genuine additional repair port | Fixed overflow matches all 14,376 robust successes; extra leaf imposes a three-stroke lower bound. | [Evidence](experiments/2158-overflow-port-transfer/) |
 | 2159 | Interior target floors distinct from capacity | Tuned ordinary overflow adds 282; frozen geometry loses 12 recovered by installation choice. | [Evidence](experiments/2159-interior-duty-overflow/) |
 | 2160 | Hidden draw between strokes | Ordinary saturation adds 31 under repeated loss, but four quiet controls defeat substitution. | [Evidence](experiments/2160-repeat-hidden-loss/) |
+
+Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](calibration/paired-216/RESULT.md). Resume at [2161](frontier/2161-protocol.md).
