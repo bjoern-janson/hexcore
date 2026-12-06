@@ -1,0 +1,11 @@
+{
+  "ident": 2457,
+  "slug": "native-development-service-export-physical-formed-plate-receipt",
+  "verdict": "Retired capacitor energy can report actual topology change at bounded authority",
+  "bundle_sha256": "a8fb8a6d2082446836fec33216d7eb04d9f6bbccd44c14f87c187e1106dccc25",
+  "bytes": 43081,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
