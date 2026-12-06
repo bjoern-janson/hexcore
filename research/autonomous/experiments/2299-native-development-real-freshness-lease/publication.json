@@ -1,0 +1,11 @@
+{
+  "ident": 2299,
+  "slug": "native-development-real-freshness-lease",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "3125235fdcc0525d0c767548cac6164b88f633975ca7a2d95b2e2c682a460b9e",
+  "bytes": 66780,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
