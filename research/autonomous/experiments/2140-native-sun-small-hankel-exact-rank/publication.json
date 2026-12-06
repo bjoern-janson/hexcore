@@ -1,0 +1,11 @@
+{
+  "ident": 2140,
+  "slug": "native-sun-small-hankel-exact-rank",
+  "verdict": "Exact F2 enumeration finds no rank penalty in every tested tiny shifted jet, even where affine interpolation is unavailable.",
+  "bundle_sha256": "0cc30bb39c6af8926ee2f987857fede02ef571e52e660386f6da825268cd1dc1",
+  "bytes": 6265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
