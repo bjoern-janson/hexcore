@@ -1,0 +1,11 @@
+{
+  "ident": 2167,
+  "slug": "route-occupied-prefix",
+  "verdict": "EDF matches centralized allocation without decoding traces; true service placement makes late bits unavailable.",
+  "bundle_sha256": "5d5e05617700aca37200b8f11b7a3b3743e4397059be5c66a85b11a617aaf50e",
+  "bytes": 223968,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

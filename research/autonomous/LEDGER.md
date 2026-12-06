@@ -2520,3 +2520,4 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2164 | Literal ternary packing on a serial route | Three residues use five bits instead of six; delayed readiness can make the smaller message finish later. | [Evidence](experiments/2164-route-ternary-packing/) |
 | 2165 | Causal streaming of independent residues | Prefix refinement saves one tick without future labels, but a second tick of lateness provably defeats it. | [Evidence](experiments/2165-route-causal-residue/) |
 | 2166 | Actual unequal continuations | Causal prefix feasibility exactly matches bin packing; aggregate capacity falsely approves 34. | [Evidence](experiments/2166-route-correlated-prefix/) |
+| 2167 | Actual corridor occupancy and causal reports | Earliest old service matches every joint win; aggregate free crossing count misses real late opportunity. | [Evidence](experiments/2167-route-occupied-prefix/) |
