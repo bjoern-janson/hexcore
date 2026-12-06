@@ -1,0 +1,11 @@
+{
+  "ident": 2627,
+  "slug": "native-composed-contingent-stages",
+  "verdict": "Real neutral first co-dispatch expands robust frontier; sharing only contingent finishing does not. Ordinary clutch and schedule tie.",
+  "bundle_sha256": "4de8e2a3286a8d87c0690bb481d68adc1d142740a36143737a70807576f7907c",
+  "bytes": 43721,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
