@@ -1,0 +1,11 @@
+{
+  "ident": 2548,
+  "slug": "native-coupling-certification",
+  "verdict": "true joint evidence can recognize broken coupling that raw independent marginals and clipped receipts cannot",
+  "bundle_sha256": "6f33a102484d1cadc322cc50f39bf1b4ec9707e7d7c47f8dd7aae40c21cc0724",
+  "bytes": 15235,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
