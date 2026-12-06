@@ -1,0 +1,11 @@
+{
+  "ident": 2651,
+  "slug": "composed-contact",
+  "verdict": "Actual shuttle movement limits words on a tree; ordinary graph puzzle reduces this, positional and live authority remain.",
+  "bundle_sha256": "ad56430f3af5d2dd1b54be1bf6b85d0752dfbb801893bc946fcb2ce0c2fd773d",
+  "bytes": 63104,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

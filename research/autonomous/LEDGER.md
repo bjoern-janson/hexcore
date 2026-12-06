@@ -3014,3 +3014,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2648 | Inherited productive bracing | 27 real histories accumulate support; ordinary jig ties. Simultaneous ongoing old work forbids later correction despite real material on both ports. 17,496 verified trajectories. |
 | 2649 | Paid real repair window | Current quiet cannot authorize a multi-tick stroke. Real continuing work elsewhere or true next reservation changes feasible histories; matched ordinary policy ties. 1,440 verified. |
 | 2650 | Strengthened service history | Actual higher past force installs later necessary real support, limiting live and reverse correction by direction; ordinary fixture ties and reclaim helps. 9,000 verified. |
+| 2651 | Composed contact | Tree shuttle words reduce to unique paths; independent empty positioning enables both otherwise order-constrained cycles. Ordinary assembler ties; 20,480 verified cells. |
