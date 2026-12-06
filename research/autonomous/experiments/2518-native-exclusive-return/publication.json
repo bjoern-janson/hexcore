@@ -1,0 +1,11 @@
+{
+  "ident": 2518,
+  "slug": "native-exclusive-return",
+  "verdict": "conventional occupied-first admission matched; protected vacancy needs actual route freedom, headroom and deadline",
+  "bundle_sha256": "156a8f718509cb5d45842b0e0a48f4604edd6fb7967f2dcefc7de03f81ea05a8",
+  "bytes": 86846,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
