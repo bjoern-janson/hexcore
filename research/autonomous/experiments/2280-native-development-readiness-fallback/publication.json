@@ -1,0 +1,11 @@
+{
+  "ident": 2280,
+  "slug": "native-development-readiness-fallback",
+  "verdict": "Mixed",
+  "bundle_sha256": "3ed8e706f753ff35f08b2cdd66ab939d0bcba575bcbc8a0955f8f613b38968e8",
+  "bytes": 47985,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

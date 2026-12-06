@@ -1,0 +1,9 @@
+# Study 2280 · Waiting and probing can interfere even when their answers agree
+
+A real positive rear pulse and an ordinary active query can use the same physical lane. Sixteen finite phase/delay/omission environments compare 704 declared timeout-and-side policies. Genuine data is not admitted on silence; a coupled positive receipt starts the heavy front or an actual returned active query supplies an ordinary decision. All old-traffic conflicts and pulse waiting energy are charged.
+
+In old phase 0, with omissions and two ticks of extra emission uncertainty, active-only guarantees 15 ticks and 15 energy. The best hybrid frontier instead offers (15 ticks, 17 energy) or (19 ticks, 15 energy). Waiting for a useful event is not a free hedge. In phase 1 with no delay uncertainty but possible omission, the real gated positive-or-active fallback does guarantee 16 ticks and 15 energy, versus 16/16 for active-only, while positive-only has no guarantee. Without omission at that phase the immediate positive gate is 14/14. Small ordinary resource differences are not evidence of a general adaptation gain.
+
+Allowing fictional simultaneous opposite co-use on shared rear links changes individual policy resource records in 152 matched comparisons, but it does not change any worst-case Pareto envelope in these declared families. Do not equate aggregate frontier parity with literal safe sharing. Conversely do not attribute an unchanged summary to a special constraint's computational elimination. Fault probability was not estimated and no per-case delay was assumed known.
+
+An independent literal tick calendar and known physical continuation verifier reproduced all outcomes and Pareto summaries. This closes the timed ordering lineage with a priced scoped integration, not a purported scheduler mechanism. Run `sh replay.sh` after extraction.
