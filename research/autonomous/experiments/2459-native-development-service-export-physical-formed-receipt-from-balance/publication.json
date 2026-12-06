@@ -1,0 +1,11 @@
+{
+  "ident": 2459,
+  "slug": "native-development-service-export-physical-formed-receipt-from-balance",
+  "verdict": "Actual regenerative balancing can fund receipt without charge debit, only at real quiet opportunity",
+  "bundle_sha256": "274f26f5b8ecb922e3dcd695dd4577416373d272ef4ef7cc55a07644cc6f4d54",
+  "bytes": 17112,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
