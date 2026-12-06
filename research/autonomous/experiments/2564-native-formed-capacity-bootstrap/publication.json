@@ -1,0 +1,11 @@
+{
+  "ident": 2564,
+  "slug": "native-formed-capacity-bootstrap",
+  "verdict": "A genuinely earned berth enabled a paid second useful berth in 18 exact cases (13 first-formed histories).",
+  "bundle_sha256": "88dd9201f1e135d90f05d7119493cedcb4bf677716b3f584c031d04a1687acc0",
+  "bytes": 22588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
