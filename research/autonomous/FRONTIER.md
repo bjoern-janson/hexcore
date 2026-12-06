@@ -2,12 +2,14 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance a saved state through a sequence of challenges instead of replacing the fixture. The remaining 2261 route-work calculation is a bounded closure of Consolidation 226, not a new independent direction. Thereafter use one active developmental checkpoint and only run mechanism tests to resolve concrete developmental bottlenecks.
+Follow the [developmental research program](DEVELOPMENT.md): advance a saved state through a sequence of challenges instead of replacing the fixture. The bounded route-work closure is complete in [2261](experiments/2261-native-route-price-of-causality/): optimal ordinary causal control attained every per-route hindsight optimum for announced named targets and shortest routes. No preview experiment qualified. The priority lineage is closed.
+
+[2262](experiments/2262-native-development-load-formed-rails/) is the first persistent seed. It added 124 legal automatic relay pairs across eight histories, then stalled with all stock spent. Random, ordinary adaptive and fixed allocation outperformed local first-come, and no arm handled unfamiliar automatic tasks. Archive raw checkpoints, including halfway seated rails, are starting states, not seeds to erase. Next: resume checkpoint 192, replay the identical novel demand tape, and test actual paid return of discarded single-unit material under a concurrently active older lane service. Remove no already formed rail. Compare no return, local actual refusal, conventional current-route planning and a labeled offline diagnostic, and count true carry, placement, waiting, live interference and protection separately. Success at no added physical resource and preservation of old service are distinct gates. If no qualifying local improvement, do not tune; identify the obstruction and only advance a different physical affordance.
 
 ## Resume
 
 1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [226](consolidations/226.md), through Study 2260.
-2. Start from the latest unfinished study in the ledger, or the 2261 frontier below if there is no later study. Consolidate again at 2270, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2270, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
