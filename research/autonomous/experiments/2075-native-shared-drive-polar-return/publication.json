@@ -1,0 +1,11 @@
+{
+  "ident": 2075,
+  "slug": "native-shared-drive-polar-return",
+  "verdict": "Selective parking breaks shared phase, so physically reversing all released outputs does not necessarily return. Genuine local home stops restore under separately charged hold and authority.",
+  "bundle_sha256": "b5f4e0483cb2ac49de9fcf3c75b4fa5e6d9deec15683a347a7ac83e856fbd4ad",
+  "bytes": 13662,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
