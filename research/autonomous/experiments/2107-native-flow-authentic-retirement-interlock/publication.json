@@ -1,0 +1,11 @@
+{
+  "ident": 2107,
+  "slug": "native-flow-authentic-retirement-interlock",
+  "verdict": "Actual external real permission retirement and safe refusal replace a separately labeled observation with priced attempts; forced closure fails original admissible demand.",
+  "bundle_sha256": "15a4cec770490f252ae2570c81c8330a780941bd604c4c41f78936ae2d8a6c13",
+  "bytes": 7138,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
