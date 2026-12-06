@@ -1,0 +1,11 @@
+{
+  "ident": 2615,
+  "slug": "native-writable-loop-custody",
+  "verdict": "Same actual route encoding can hide two old physical deposits. Ordinary receipt improves acyclic but not worst linked travel; ordinary latch costs action and options.",
+  "bundle_sha256": "0781e56c66276c8c93b88bf2078541e631187af62f7dfdb232e7e8bc5ef26b22",
+  "bytes": 11633,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
