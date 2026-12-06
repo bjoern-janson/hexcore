@@ -1,0 +1,11 @@
+{
+  "ident": 2388,
+  "slug": "native-development-service-export-native-vacancy-formation",
+  "verdict": "One real extra vacancy restores some lost swap authority at physical space and serial time cost",
+  "bundle_sha256": "9ae8d69971b6dc202e09b4791e0f813e7b7b54f26bc80cdd37185ddf06567aee",
+  "bytes": 46418,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
