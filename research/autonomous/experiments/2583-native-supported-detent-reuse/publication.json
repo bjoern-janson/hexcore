@@ -1,0 +1,11 @@
+{
+  "ident": 2583,
+  "slug": "native-supported-detent-reuse",
+  "verdict": "Real reused force can replace the transition clip only with adequate cross-role headroom; captive rig defeats separate actual refill after interruption.",
+  "bundle_sha256": "23c1aa20bd864691a5d0df78b842abc6b55648cbb9e966f81736f601d82d1b48",
+  "bytes": 57362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
