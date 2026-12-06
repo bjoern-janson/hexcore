@@ -1,0 +1,11 @@
+{
+  "ident": 2611,
+  "slug": "native-inherited-clamp",
+  "verdict": "Paid source clamp gives genuine concurrent access at equal body/gate coordinates; matched conventional clip ties, ordinary delayed stock suffices for bay.",
+  "bundle_sha256": "9bcf531b1c25acb4a096f43359bb109b65c31a3a690b160291594672133ad7d9",
+  "bytes": 19478,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
