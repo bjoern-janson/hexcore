@@ -1,0 +1,11 @@
+{
+  "ident": 2083,
+  "slug": "native-flow-consumed-refusal",
+  "verdict": "Even genuinely safe service-preserving refusal can destroy finite repair capability when support is spent; matched exact policies and truthful no-spend read separate the bottlenecks.",
+  "bundle_sha256": "786e1d216365641e763e912a3d0cb936b9f8c857d787d92a1634162e9b9e6175",
+  "bytes": 26585,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
