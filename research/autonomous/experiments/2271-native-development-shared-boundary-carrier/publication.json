@@ -1,0 +1,11 @@
+{
+  "ident": 2271,
+  "slug": "native-development-shared-boundary-carrier",
+  "verdict": "Negative",
+  "bundle_sha256": "4ba302282e35fc4ef11c44833657d6c7e9b176d014d7fe45c93922cadedf199a",
+  "bytes": 1093185,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
