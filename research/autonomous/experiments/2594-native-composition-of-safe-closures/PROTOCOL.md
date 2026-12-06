@@ -1,0 +1,3 @@
+# 2594 · Do two individually safe removals remain safe together?
+
+The actual 2593 fixture admits either of two route removals with no loss of any tested named service or times, and either makes direction restoration certifiable without measurement at balanced occupancy. Test their joint removal on the same paid stock and continuing ordinary work. If the combination loses options, measure whether doing one and postponing the other until after real old work helps; do not score unrequested global coordination or a new predictor as a passive outcome. A real common physical exclusion could prevent two optional removals but cannot undo two genuine unrelated external losses. Preserve both analytical scope and reproducible chronological failures.

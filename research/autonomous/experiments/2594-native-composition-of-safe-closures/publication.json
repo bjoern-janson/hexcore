@@ -1,0 +1,11 @@
+{
+  "ident": 2594,
+  "slug": "native-composition-of-safe-closures",
+  "verdict": "The proven deletions also match all exact role/deadline menus when combined, leaving a tree and eliminating redundant controls.",
+  "bundle_sha256": "9530b40f5b3e5d32ae55ea183bc36c39dc72f0237cf5b56614179db7d5542b8b",
+  "bytes": 10603,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
