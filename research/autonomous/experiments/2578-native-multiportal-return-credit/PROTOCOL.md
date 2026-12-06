@@ -1,0 +1,3 @@
+# 2578 · Return credit can come back through another physical door
+
+The single-portal balanced-return latch tracks the region's signed displacement. Two independently rearming apertures store separate displacements. Real return at one doorway need not clear an outstanding committed direction at the other, even though room occupancy is back to its starting value. Conversely local one-body safety at each aperture need not imply a globally shared one-body bound. This tests where a formerly adequate local invariant ceases to compose as actual coupling expands, and where physical geometry can still supply the band without explicit inter-doorway control.

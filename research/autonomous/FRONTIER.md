@@ -1,6 +1,8 @@
 # Research frontier
 
 ## Current developmental gate
+[Current discriminator: a free local socket is not necessarily a safe shared admission](frontier/2579-protocol.md). Follow actual paid common preparation, two legal hidden-event histories, and an independently priced receipt. Study 2578 distinguishes shared physical capacity from stale private door phases.
+
 [Current discriminator: can productive interaction create the missing coupling?](frontier/2571-protocol.md) Keep the two causal regions independent before real paid contact, with an ordinary paid connection baseline. The stock-location line is closed at its demonstrated scope.
 
 

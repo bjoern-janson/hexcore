@@ -1,0 +1,11 @@
+{
+  "ident": 2578,
+  "slug": "native-multiportal-return-credit",
+  "verdict": "Two private latches can stale-block a valid physical return and also fail a widened shared safety bound; pooled exact role menu ties in live scope.",
+  "bundle_sha256": "80e4b867c77c8a3e6161ff4854557dbc2345260e0d496c706a97479e67675e73",
+  "bytes": 21963,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
