@@ -1,0 +1,11 @@
+{
+  "ident": 2132,
+  "slug": "native-material-pinwheel-coupled-charge",
+  "verdict": "A real bundled replenishing action changes viability; known urgency ordering makes a second overlapping physical bundle dispensable in the tested stable case.",
+  "bundle_sha256": "065633542f06209ee4846026d2bef505e9381144cf8f0c956afd74cac4412a2c",
+  "bytes": 7043,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,11 @@
+# 2132 · One real paired recharge helps; a second switchable pairing is unnecessary here
+
+Single-store replenishment is the classical [Holte, Mok, Rosier, Tulchinsky and Varvel pinwheel problem](https://www.csie.ntu.edu.tw/~cwhsueh/courses/RTSD/papers/pinwheel.pdf), not a new Hexcore technique. A real paired stroke is an extra physical authority that resets two stores within the same charged action slot. Merely labeling a one-store stroke as paired leaves exactly the ordinary schedule and cannot improve it.
+
+- Across 294 sorted triple/quadruple fixtures, exact conventional single-store scheduling passes 186. Simple earliest expiration passes only 127; fractional age passes 168. The identical total density-one tuples (2,3,6) and (2,4,4) have different physical possibilities.
+- A true fixed neighboring pair {0,1} recharged in one slot gives 275 viable fixtures. E.g. three stores needing service every two ticks cannot be supplied by one single-store actuator; alternating an actual charged pair with the third physically works.
+- Adding the distinct real {1,2} co-charge gives **no further total viability** in these sorted, fixed-rate fixtures. There is also an exact reason beyond the finite enumeration.
+
+For any successful overlapping schedule, replenish {0,1} whenever it actually replenishes 0 (including replacing a solo 0 action), and replace {1,2} with a solo 2. Stores 0 and 2 and any others retain all their needed ticks. Store 1 is now genuinely recharged on every store-0 replenishment, at intervals at most a₀≤a₁, regardless of former store-1 visits. This eliminates the need for the switchable second pairing **without adding a scheduling prediction**. It relies on genuine shared delivery and a fixed known order of deadlines; if requirements reverse or adding the second load reduces delivered heat, this exact substitution need not work.
+
+An independent literal check replays the periodic wrap boundaries and the classic (2,3,*) obstruction on actual local windows. This calibrates a simple thermal readiness model against known conventional scheduling, exposes local greedy defeat beyond the two-store footprint, and separates physical sharing from selecting a labeled pair. [Previous two-store viability](../2131-native-material-unknown-heat-horizon/). Reproduce with `sh replay.sh`.
