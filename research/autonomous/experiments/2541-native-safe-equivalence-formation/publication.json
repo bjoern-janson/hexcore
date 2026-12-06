@@ -1,0 +1,11 @@
+{
+  "ident": 2541,
+  "slug": "native-safe-equivalence-formation",
+  "verdict": "old work learns only with a real safe contact; changing conditions defeat earlier observations; act-time refusal can preserve duty",
+  "bundle_sha256": "c7ce8d6e1d4500da8dc17aa3bf0a272dfd06ce5f1c3b58231c269bad043b4690",
+  "bytes": 12479,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
