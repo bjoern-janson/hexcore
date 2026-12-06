@@ -1,0 +1,11 @@
+{
+  "ident": 2065,
+  "slug": "native-ed-direct-polarity-limits",
+  "verdict": "Polarity-only unchanged-name queries require and suffice with ceil(log2 N) calls. Adaptive depth and arbitrary field-linear correlations do not escape the restricted zeta-basis obstruction.",
+  "bundle_sha256": "3eea01d90bbb03eb0efee3926e61d22742f9b70b107975088d43d75610375c84",
+  "bytes": 9223,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
