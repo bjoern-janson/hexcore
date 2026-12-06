@@ -1,0 +1,3 @@
+# Study 2322 · Does a real guide travel in the same medium that learns it?
+
+Continue authenticated earned guides of Study 2321. A fixed prior guide cannot serve a different true endpoint even when the new point is nearby. Test portable compatible alignment, actual copying on a productive revisit, and distinct old stationary service. Ask if work that would happen anyway can carry a correction affordance without extra longitudinal search, when the original guide is still physically owed. Keep true custody, cut, compatibility and timely mount distinct. Match conventional removable fixtures, ordinary copies, and waits with same physical authority; no mechanism novelty for carrying a standard tool.

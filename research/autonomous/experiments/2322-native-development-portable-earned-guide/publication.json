@@ -1,0 +1,11 @@
+{
+  "ident": 2322,
+  "slug": "native-development-portable-earned-guide",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "7e4624103f15f65a4708fec20991152cb9f1e5a2a349c2be7a1ae27c66b7637e",
+  "bytes": 67192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
