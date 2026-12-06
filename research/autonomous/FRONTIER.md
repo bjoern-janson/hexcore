@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-[Consolidation 248](consolidations/248.md), through Study 2480, moves from living streams and multi-axis repair to an old carrier that can carry correction-sufficient current evidence. [Frozen next protocol](frontier/2481-protocol.md): hold that present code fixed, then change the real affordable future action and measure what residual capacity remains. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+[Consolidation 249](consolidations/249.md), through Study 2490, integrates scoped causal receipts, selective spring rearm and staged regenerative transfer. [Next frozen gate](frontier/2491-protocol.md) removes the supplied shared-resource scheduler and asks whether actual admissible motion and return work can impose useful ordering, under matched ordinary controls. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
@@ -10,8 +10,8 @@ Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237]
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [248](consolidations/248.md), through Study 2480.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2490. Routine replay, packaging or backfill is not substantive.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [249](consolidations/249.md), through Study 2490.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2500. Routine replay, packaging or backfill is not substantive.
 3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline

@@ -1,0 +1,11 @@
+2481 b2712b829d37f2809e3c970d7bf21771fe7dab62 Independent world-support and future work replay: 17,280 code/task checks plus exact delayed raw-report alphabet and task-aware upper.
+2482 b95979dabc42a2e7e2a6b99ba525df3a7a109198 Independent exhaustive label and query lower-bound replay: 784 route frontiers and 536,256 deadline/power/fault decisions.
+2483 1325a6e95a0ae012fd78e09de0c17655e27c387a Independent time-expanded half-duplex and landing replay: 5,184 physical cases, 10,108,800 deadline/work decisions.
+2484 f9be8dd9747f52ebe647a6c9e09c2905694eecae Independent reservation and observation-partition replay: 25,920 alphabet/deadline/command checks plus source and epoch aliases.
+2485 62f5d66e05464e3d60f2d3fdf459c85a8c5d2eba Independent arrival/contact and protected-queue replay: 27,648 scope/command checks plus separate-landings collision witness.
+2486 e3d4da64434dc11ed0cbd197a7839b8c8e4321fa Independent exact trajectory corners and common-observation intervals: 136,080 scope decisions including old service, measurement debit and signed authority.
+2487 fab878f3373e4b1c4a36eeaa0f2eeded96261a65 Independent exact signed-movement and old-reserve replay: 11,418 fixtures and 57,090 regime-policy verdicts.
+2488 1aa628f8f8070400fbf46e6d1496004690b42035 Independent closed-form charge and stock conservation replay: 7,269 installed fixtures and 43,614 signed-sequence verdicts.
+2489 da8b328fbc0810e3a78eafc26e0453e45fd35395 Independent staged source-allocation replay: 1,036,800 signed continuation decisions, with causal barrier and energy conservation verified.
+2490 61eb2c4b9cbd4e05ce06c9d233d27bc51be8bd63 Independent scheduled-time and cumulative-work replay: 150,528 joint deadline/cut decisions and witness energy transfers.
+Verified 40 pinned files; all ten independent archive replays passed.
