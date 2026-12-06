@@ -1,0 +1,11 @@
+{
+  "ident": 2268,
+  "slug": "native-development-edge-relative-field",
+  "verdict": "Mixed",
+  "bundle_sha256": "c649bf735b2be6d99864a296652333e90525e5a27473ba5c39ac7c9ea8b910ea",
+  "bytes": 731975,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
