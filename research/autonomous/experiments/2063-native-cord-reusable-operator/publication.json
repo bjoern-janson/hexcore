@@ -1,0 +1,11 @@
+{
+  "ident": 2063,
+  "slug": "native-cord-reusable-operator",
+  "verdict": "The exact static harness requires one physical sheet per decreasing chain; rearranged endpoints and receipt data cannot replace callable routing. Old duty can forbid every paid partial mount.",
+  "bundle_sha256": "a42f01289565de1feacdc5ee7fec97ddd18d7f10a55bcb53162f39ea3127231e",
+  "bytes": 19733,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
