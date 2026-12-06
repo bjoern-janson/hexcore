@@ -1,0 +1,7 @@
+# 2155 · Can a linear record preserve the same projected futures?
+
+Keep study 2154's three futures and exact inputs. This test permits a ground-field linear record of only (X,Y,P(XY)) with arbitrary subsequent decoding. Compare with the ordinary linear record (P(XY), X+Y), the unconstrained optimum from 2154, and the variant where unrequested product components are also computed and supplied to the linear encoder. Do not equate this variant's extra encoder input with freely available work.
+
+Predeclare a conjecture only for the matched projected interface: n+m field symbols are necessary and sufficient for all linear rank-m projections. Use the actual realizable projected product differences, not arbitrary synthetic output changes, against a rank/nullspace proof. Preserve any counterexample and compare linear versus non-linear retention in symbols, not runtime. Treat full-product encoder input separately; report only finite evidence for it unless supported by a separate proof.
+
+Exhaust all subspaces (or prove an equivalent fixed-dimension test sufficient by monotonicity) of the corresponding candidate kernels over F2 at n=1,2, for all distinct projections, including masks rank zero and full. In each declared case independently compare derivative-based unsafe directions against literal pairs of original states; count checked kernels and preserve any witness. Verify exact ordinary constructive record on literal inputs. Do not infer persistence, physical time, or any result about the external matrix multiplication claim.

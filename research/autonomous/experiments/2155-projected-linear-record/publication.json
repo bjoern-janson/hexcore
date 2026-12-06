@@ -1,0 +1,11 @@
+{
+  "ident": 2155,
+  "slug": "projected-linear-record",
+  "verdict": "An exact projected-interface linear record needs n+m field symbols; small extra-product observation controls did not improve that bound.",
+  "bundle_sha256": "3081a61726892dc5a6d49e4c69b05263d7ecc32ee94190fcae657f75af8cbf3e",
+  "bytes": 6428,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2506,3 +2506,4 @@ Consolidation 215 verified 2141–2150. [Paired residual information evidence](c
 | 2152 | [True algebra shape and joint recovery storage](experiments/2152-native-sun-ring-shape-joint-record/) | Equal-sized actual operands require different future-option alphabets depending on the operation and its real fibers. |
 | 2153 | [True damaged side readouts](experiments/2153-native-sun-damaged-side-joint-record/) | A single known erasure can erase a fixed-bit advantage even while the retained record itself is intact. |
 | 2154 | Projected product joint capacity | Same exact retention cost for unequal arithmetic ranks; 135 masks matched. | [Evidence](experiments/2154-projected-product-joint-capacity/) |
+| 2155 | Linear record for projected futures | Exact n+m symbols at matched interface; 11,964 candidate binary kernels checked. | [Evidence](experiments/2155-projected-linear-record/) |

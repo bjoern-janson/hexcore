@@ -1,0 +1,11 @@
+# 2155 · Linear records cannot reach projected joint capacity
+
+When the encoder receives only the two originals and the requested product projection, an exact ground-field linear record needs **n+m field symbols**, where n is the original length and m the projection rank. This holds even with arbitrary nonlinear decoders. Compare 2154's unrestricted alphabet of q^n+m(q−1)q^(n−1); e.g. for the two binary length-four masks, arbitrary encoding fits in five bits but the matched linear encoder needs six.
+
+**Proof.** Write R=F_q[t]/(t^n), Z=P(XY). For input differences u,v, the set of actual projected product differences is P(uR+vR)=P(t^bR), where b=min(val u,val v): the expansion uY+vX+uv ranges over that ideal before projection. Let L be the linear encoder's kernel and L0 its zero projected-output slice. Each input projection of L0 is injective: if exactly one input difference is zero, a literally equal product can occur by setting the shared input to zero, defeating recovery. Let a be the smallest input valuation of any nonzero vector in L0 (or n if L0=0). Then dim L0≤n−a. If a nonzero element of the output image of L belonged to P(t^aR), a representative either has minimum input valuation ≤a already or can be made so by adding an L0 vector attaining a. This would give a realizable collision with different requested products. So the output image of L is disjoint from P(t^aR), and its dimension is at most m−dim P(t^aR)≤a. Hence dim L≤n, which gives the lower bound. Keeping (P(XY), X+Y) attains it.
+
+The binary checks covered all seven distinct projection spaces for n=1,2 at two encoder interfaces, using 11,964 candidate kernels at the sufficient and first deficient ranks. Unsafe differences from the derivative agreed exactly with those from literal pairs. Independent verification checked 2,624 literal pairs against the constructive record and enumerated witnesses. Supplying the full product to the encoder did not reduce the minimum in any of these small fixtures. That interface costs an extra observation for partial projections, and the general proof above does not cover it.
+
+This is a fixed-length record comparison, not a time bound. No claim concerns unrestricted partial encoders with access to full-product features beyond the tested cases, physical reach, or an asymptotic arithmetic theorem.
+
+Replay with `sh replay.sh`.
