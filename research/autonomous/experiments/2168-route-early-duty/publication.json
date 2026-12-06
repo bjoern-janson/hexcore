@@ -1,0 +1,11 @@
+{
+  "ident": 2168,
+  "slug": "route-early-duty",
+  "verdict": "A real early report defeats both scheduling extremes in 145 independently verified scopes.",
+  "bundle_sha256": "be2047708f5a9c568584e7de6aa1a4b9f9354a01acb31815478ad8b457aced5d",
+  "bytes": 217665,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

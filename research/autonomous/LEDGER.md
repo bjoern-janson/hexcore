@@ -2521,3 +2521,4 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2165 | Causal streaming of independent residues | Prefix refinement saves one tick without future labels, but a second tick of lateness provably defeats it. | [Evidence](experiments/2165-route-causal-residue/) |
 | 2166 | Actual unequal continuations | Causal prefix feasibility exactly matches bin packing; aggregate capacity falsely approves 34. | [Evidence](experiments/2166-route-correlated-prefix/) |
 | 2167 | Actual corridor occupancy and causal reports | Earliest old service matches every joint win; aggregate free crossing count misses real late opportunity. | [Evidence](experiments/2167-route-occupied-prefix/) |
+| 2168 | Actual early report while sharing a passage | Both earliest and latest old-duty schedules fail in 145 scopes where a physical middle schedule works. | [Evidence](experiments/2168-route-early-duty/) |

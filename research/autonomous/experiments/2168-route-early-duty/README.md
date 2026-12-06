@@ -1,0 +1,7 @@
+# 2168 · A real early duty defeats both scheduling extremes
+
+Requiring a coarse report before the late label arrives breaks the simple earliest-old-service rule from 2167. Exact matching and coding fulfilled 46,567 of 73,278 scopes. Earliest old service missed 5,940 exact wins; latest missed 7,754. Both failed in 145 scopes where a real middle placement succeeded. Treating the old task as final-only falsely approves 1,897; a total-slot check that forgets release and the coarse report falsely approves 12,641.
+
+Witness: five ticks (0 through 4), late label released at tick 2, two early values needing distinct coarse reports, and three late values. Old windows [0,2] and [0,3] allow old crossing at ticks 0 and 2, leaving one early slot and two late slots. The early bit sends the required coarse class; two later bits distinguish the three late labels. Serving the old jobs both early leaves no possible coarse bit. Serving both as late as possible leaves only one genuine slot after tick 2.
+
+For each exact schedule the elementary test is sufficient: each prefix can carry at most the integer floor of late binary words divided by the late alphabet size. Prefix indices for different early report classes are disjoint, so separately ceiling-divide each class size by this capacity and allocate that many prefixes. The independent solver enumerated the allowed class partitions and literal matched slots. This is a finite route-and-service counterexample, not a new codec or physical hardware claim. Replay with `sh replay.sh`.
