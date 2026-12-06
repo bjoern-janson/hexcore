@@ -1,0 +1,11 @@
+{
+  "ident": 2171,
+  "slug": "route-causal-grant",
+  "verdict": "Actual expiry equals advance layout knowledge in tested two-carrier cases; pending readiness or paid diagnostic do not.",
+  "bundle_sha256": "4276e58ab7eec4532d1648dda5cbd9da8a4525e4462d1b88ffaf38c45fa08ab3",
+  "bytes": 135447,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

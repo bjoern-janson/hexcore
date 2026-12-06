@@ -2526,3 +2526,4 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2170 | Actual bounded holding while crossing | One two-tick berth restores all 65 archived missing quotas; physical custody replaces lane occupation. | [Evidence](experiments/2170-route-berth-quota/) |
 
 Consolidation 217 verified studies 2161–2170. [Paired palette and route audit](calibration/paired-217/RESULT.md). Resume at [2171](frontier/2171-protocol.md).
+| 2171 | Genuine public readiness and expiry | Readiness rescues 4,371 scopes, expiry adds 78 and matches the oracle; a paid query adds none. | [Evidence](experiments/2171-route-causal-grant/) |
