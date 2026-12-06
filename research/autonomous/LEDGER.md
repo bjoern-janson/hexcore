@@ -3004,3 +3004,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2638 | [Erased side origin](experiments/2638-native-erased-side-origin/) | Origin and polarity are real resources for surviving side evidence; correct though anonymous values can demand a larger retained state. |
 | 2639 | [Nonrepeatable side evidence](experiments/2639-native-nonrepeatable-side-evidence/) | Physically nonrepeatable true reports can replace some exact provider labels; repetition and late loss independently defeat. |
 | 2640 | [Actuation after evidence](experiments/2640-native-actuation-after-evidence/) | Evidence collection and actual power share paid resources; exact identification does not guarantee both later outputs. |
+| 2641 | Executable retained key | Tracking 138 extra cells, hard-stop 26, stale zero over inert sign; ordinary typed pin matches all 1,200; actual first outlet can replace consumed peg for same next outlet. |

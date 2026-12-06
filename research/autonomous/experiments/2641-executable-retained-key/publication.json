@@ -1,0 +1,11 @@
+{
+  "ident": 2641,
+  "slug": "executable-retained-key",
+  "verdict": "Ordinary typed mechanics tie; actual routing guide and live old support cannot be inferred from truthful stale peg.",
+  "bundle_sha256": "1531658fd01149dbca61691d96cef8f34ca25b70f08a287bddc40550cb6d8990",
+  "bytes": 11721,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
