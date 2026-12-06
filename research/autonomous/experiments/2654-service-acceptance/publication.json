@@ -1,0 +1,11 @@
+{
+  "ident": 2654,
+  "slug": "service-acceptance",
+  "verdict": "Negative for an indispensable common motion; ordinary contingent ties, waiting and fixed cover all gains.",
+  "bundle_sha256": "295e41e45066d5b11eab34635e8e117c94a3634d9e92c01d6201185fc7faf373",
+  "bytes": 27447,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
