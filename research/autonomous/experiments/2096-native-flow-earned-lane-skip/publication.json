@@ -1,0 +1,11 @@
+{
+  "ident": 2096,
+  "slug": "native-flow-earned-lane-skip",
+  "verdict": "An exact predeclared early update subset can retain all future options with fewer token changes than keeping every real contact. Static structure knowledge remains, and most recent is not maximal value.",
+  "bundle_sha256": "2ef767f7e958bb582a1a41116c179845333812d7e33f0470a682f262e49dd8be",
+  "bytes": 16549,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
