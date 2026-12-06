@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: a first useful action can also make the next choice affordable](consolidations/245.md). A separately powered or slower read may fail even when the needed action is physically possible. This is measured in explicit conventional control terms rather than attributed to a new controller.
+
+
 [Current result: the same pull can be safe or unsafe after accepted prior work](consolidations/244.md). Real history, concurrent occupancy, and actual load order can lower future capacity. Physical formation can remove an added part in narrow cases without eliminating the underlying requirement.
 
 

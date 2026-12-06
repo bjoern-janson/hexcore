@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 244 (through Study 2440) retires fixed-anchor and timing-mask tuning. Next test an actual load-created support in one persistent medium, preserving old live work and measuring unfamiliar future use. [Frozen next protocol](frontier/2441-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 245 (through Study 2450) retires brace/stop/cue tuning after matching conventional control. Next test physical load-driven formation in a minimal persistent electrical graph against existing corpus, exact circuits and live old obligations. [Frozen next protocol](frontier/2451-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
