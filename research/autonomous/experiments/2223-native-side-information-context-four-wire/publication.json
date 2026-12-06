@@ -1,0 +1,11 @@
+{
+  "ident": 2223,
+  "slug": "native-side-information-context-four-wire",
+  "verdict": "bounded positive",
+  "bundle_sha256": "54b0438d6f77dccf3a32b8e6fbf83fb77b4864982d28870ce64c712306abea85",
+  "bytes": 8588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
