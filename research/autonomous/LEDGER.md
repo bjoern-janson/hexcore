@@ -2518,3 +2518,4 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2162 | Local Latin-square recovery and remote residue | Plain XOR is exact at binary length two; no tested relabeling improves the higher-length cohorts. | [Evidence](experiments/2162-route-latin-record/) |
 | 2163 | Exact order-eight route code | Three remote symbols are necessary and sufficient for full product; additive code needs four, fixed width still two. | [Evidence](experiments/2163-route-latin-cover/) |
 | 2164 | Literal ternary packing on a serial route | Three residues use five bits instead of six; delayed readiness can make the smaller message finish later. | [Evidence](experiments/2164-route-ternary-packing/) |
+| 2165 | Causal streaming of independent residues | Prefix refinement saves one tick without future labels, but a second tick of lateness provably defeats it. | [Evidence](experiments/2165-route-causal-residue/) |

@@ -1,0 +1,11 @@
+{
+  "ident": 2165,
+  "slug": "route-causal-residue",
+  "verdict": "An exact causal prefix certificate preserves five-slot saving at one tick of lateness, not two.",
+  "bundle_sha256": "58f330d099779317563ce7029b016ffcc987e82d5b77624c5908dd5311bfe0d6",
+  "bytes": 14686,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
