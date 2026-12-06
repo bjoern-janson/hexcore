@@ -1,0 +1,11 @@
+{
+  "ident": 2433,
+  "slug": "native-development-service-export-native-collision-formed-bridge",
+  "verdict": "Real new coupling, but keyed ordinary material outperforms unsupported formation",
+  "bundle_sha256": "f9206333cbc0876660c36ec4ef8e9726fff0badc9d5091815cba4d18551e3859",
+  "bytes": 149867,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
