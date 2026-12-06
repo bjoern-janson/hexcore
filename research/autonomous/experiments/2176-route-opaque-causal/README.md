@@ -1,0 +1,7 @@
+# 2176 · Live grants replace advance sender timetable knowledge
+
+The known-layout sender from 2175 works without knowing the layout ahead of time. Pooling actual source-label histories and physical grant receipts gives one unambiguous emitted bit at every reachable observation. It is enough to know the current true phase, the count already sent, and a one-bit record of whether a middle-phase slot was used. The remote receiver still sees only seven ordered bits and uses exactly the published shared table. No layout bit or timestamp is sent.
+
+The independent verifier checked 5,100 full trajectories, all 68 literal opening patterns and 35,700 transmitted actions. A simple reduction attempt failed: forgetting the middle-phase receipt while keeping phase and count creates 27 incompatible decisions for this particular codebook. This is not a universal one-bit lower bound; a redesigned ordinary codebook may align those suffix choices and eliminate the extra remembered mode. Neither a real lost data bit nor a one-slot paid header is absorbed by the construction: six binary positions yield at most 64 words, fewer than the 75 possible actual outputs.
+
+The sender still observes actual release and opening, and the codebook is installed. The retained event flag is not an explicit relevance estimator, but neither a claim about a new scheduler nor a generic event-free communication system. Replay with `sh replay.sh`.
