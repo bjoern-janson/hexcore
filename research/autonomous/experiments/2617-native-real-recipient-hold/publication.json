@@ -1,0 +1,11 @@
+{
+  "ident": 2617,
+  "slug": "native-real-recipient-hold",
+  "verdict": "True support plus physical queue can preserve independent results; funded conventional loaded buffer matches. Receipt, clock and physical loss controls preserve impossibility.",
+  "bundle_sha256": "51860f6c52892ca92d6644488c9f0816bc31d5e839ba029c08b075f3afa8db74",
+  "bytes": 43381,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
