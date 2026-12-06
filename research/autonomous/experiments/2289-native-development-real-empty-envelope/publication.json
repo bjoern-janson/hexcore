@@ -1,0 +1,11 @@
+{
+  "ident": 2289,
+  "slug": "native-development-real-empty-envelope",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "c15416a536c0a3e53354bb55085090a31ffd4d0839e58785051467f3209dd043",
+  "bytes": 4942305,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
