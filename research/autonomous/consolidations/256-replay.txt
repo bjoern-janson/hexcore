@@ -1,0 +1,11 @@
+2551 d7132b40aad25ddc312e688c7fea05da62ebf94a 2,304 actual job itineraries and 126,720 independent gate/resource frontiers; exact single-body tree invariant confirmed
+2552 e0fa8bd323501ba912b12428b321fd33b954d8a4 771 connected physical graphs and 5,745 actual reachable orientations independently checked
+2553 73b728fbfdf24049d27c7e0e6980e9a18bd68b0c 264 connected no-bridge physical graphs; every initially reachable orientation independently replayed through reachable movement states and actual deletions
+2554 870e5e32b8b04c815b577a85bdcf7bce75d35070 1772 independent single-edge promotions and 1844 full small mixed-plant scopes, with real shortest loss witnesses
+2555 02fa69166f01d1559574c7858218f1fcddaf1651 57 actual graph families; 51,196 independent orientation targets and physical shortest-walk certificates
+2556 911e8d0f49f97e27570bb325daf966d77be7fcca 44 actual graph sets; 23,189 independently checked concurrent job/configuration targets
+2557 f8207d345adfa238004120809bc945b8563e72bb 344 independently replayed two-body plants; all labelled two-berth targets equal the degree frontier
+2558 6f39106e664501f9febaab595e76c69c09c6bd8e 2,015 actual initial plants, 32,240 upper-bound berth checks; all exact reachable and fixed-placement portfolios verified
+2559 3379a18852157e823b6fcde4bb0e5654830daf47 Independent canonical oriented-set replay: 201 scopes, 35388 eligible plants, 1200 failures, 1378088 reached state counts.
+2560 d67c15cf3fb7734b3832e6b82d1042183ce1e801 Independent occupancy-by-site shortest distance solver reproduced all 38508 exact plant rows, parity and subgroup counts, and witnessed physical exchange of both vacancies.
+Verified 40 pinned files; all ten independent archive replays passed.

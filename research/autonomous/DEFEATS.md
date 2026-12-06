@@ -719,3 +719,7 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **2531–2540 · Defeat peak-as-relevance, positive-only watchers, receipt-as-completion, final-as-history, faster-as-refinement, factorization-as-epoch-proof, and endpoint-as-live-actuation.** Ordinary local state and scheduling match all credited cases; physical old duties and trustworthy receipt routes cannot be waived. [Consolidation 254](consolidations/254.md).
 
 - **2541–2550 · Defeat free safe experimentation, warning-as-brake, post-hoc identity, symbolic capacity, marginal monitoring, stale identity and late label as actuation.** Ordinary local conditional control and zero-error coding account for finite positive traces. None permits contracts or physical access to be quietly weakened. [Consolidation 255](consolidations/255.md).
+
+## Consolidation 256 · route preservation is not service preservation
+
+[2552–2560](consolidations/256.md): retire distance-free destination coverage, free connectors, pairwise or nontrivial exchange as full labeled readiness, and one-vacancy restored-gate transposition without bilateral odd circuitry. These are bounded contract failures, not universal impossibility of adaptation.

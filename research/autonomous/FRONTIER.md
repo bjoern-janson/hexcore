@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-[Consolidation 255](consolidations/255.md), through Study 2550, connects safe interventions, preservation of identity during old motion and physically usable later context. The [next frozen gate](frontier/2551-protocol.md) targets forming actual action authority in a continuing medium, not refining the same codec.
+[Consolidation 256](consolidations/256.md), through Study 2560, separates anonymous motion from physically exchanging identity and from actually paying a deadline. The [next frozen gate](frontier/2561-protocol.md) asks whether productive old service can leave a newly affordable future exchange after all preparation is charged.
 
 ## Historical frontier at Consolidation 237
 

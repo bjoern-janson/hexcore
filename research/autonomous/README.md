@@ -3,6 +3,8 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: the same position can hide different ways to exchange roles](consolidations/256.md). Real slack, gate history and deadlines distinguish anonymous correction from labeled recovery.
+
 [Current result: work can preserve or erase the distinctions a later operation needs](consolidations/255.md). Physical stopping, separately timed marks and true later context determine whether a new operation is actually available.
 
 [Current result: work can resume on the actual reached image without reversing its prefix](consolidations/254.md). Valid receipt epoch, genuine actuators and ongoing duties still determine whether the physically reachable target can be applied.
