@@ -1,0 +1,11 @@
+{
+  "ident": 2568,
+  "slug": "native-paid-scaffold-retirement",
+  "verdict": "Paid reclaim preserved the complete later menu in 14 of 16 preserving sources by twelve ticks; only two integrated schedules saved travel.",
+  "bundle_sha256": "c003a318e4ede1a96b5228a30f32d450346058184558888218aca1871ae0f95c",
+  "bytes": 17088,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
