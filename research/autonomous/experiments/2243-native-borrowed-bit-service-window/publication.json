@@ -1,0 +1,11 @@
+{
+  "ident": 2243,
+  "slug": "native-borrowed-bit-service-window",
+  "verdict": "mixed",
+  "bundle_sha256": "c254e4514ec37cad6438fc7a01ffecf725b1366b8692e564bfdffe44ed5a867b",
+  "bytes": 8006,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
