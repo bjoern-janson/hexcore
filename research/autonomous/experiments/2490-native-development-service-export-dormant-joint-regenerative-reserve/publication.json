@@ -1,0 +1,11 @@
+{
+  "ident": 2490,
+  "slug": "native-development-service-export-dormant-joint-regenerative-reserve",
+  "verdict": "Joint standby can require true shared regenerative work in correct order; separately feasible receiver stocks and eventual balance do not suffice. Ordinary scheduling exactly matches.",
+  "bundle_sha256": "72627d16fa05a3aa4838ba19b59575cba150af8b3ec871515ce492b530b72ecc",
+  "bytes": 15442,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
