@@ -3003,3 +3003,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2637 | [Independent side basis](experiments/2637-native-independent-side-basis/) | Derived exact robust state requirement for unrelated physical side providers; true dependent observation can require all eight states. |
 | 2638 | [Erased side origin](experiments/2638-native-erased-side-origin/) | Origin and polarity are real resources for surviving side evidence; correct though anonymous values can demand a larger retained state. |
 | 2639 | [Nonrepeatable side evidence](experiments/2639-native-nonrepeatable-side-evidence/) | Physically nonrepeatable true reports can replace some exact provider labels; repetition and late loss independently defeat. |
+| 2640 | [Actuation after evidence](experiments/2640-native-actuation-after-evidence/) | Evidence collection and actual power share paid resources; exact identification does not guarantee both later outputs. |

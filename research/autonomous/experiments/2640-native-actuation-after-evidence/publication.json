@@ -1,0 +1,11 @@
+{
+  "ident": 2640,
+  "slug": "native-actuation-after-evidence",
+  "verdict": "A smaller record can afford exact identification but not independent material action; authentic prior side reports move current resource frontier.",
+  "bundle_sha256": "2f9e0deb641908646f54825ecf3c827e66a5d037ef6b7f4eefa21a44a218b3b6",
+  "bytes": 253232,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
