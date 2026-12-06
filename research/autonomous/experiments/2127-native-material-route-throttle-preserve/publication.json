@@ -1,0 +1,11 @@
+{
+  "ident": 2127,
+  "slug": "native-material-route-throttle-preserve",
+  "verdict": "Nonnegative real corridor slowdowns cannot force all sites ready while preserving any all-ready old work; incomplete routes are never dearer under the frozen authority.",
+  "bundle_sha256": "2b765f0c72c2c3fcd09286af00772e4cc514ed361d1183233c6b4cec3a0b9564",
+  "bytes": 7278,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
