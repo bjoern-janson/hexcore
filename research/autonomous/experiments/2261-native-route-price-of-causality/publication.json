@@ -1,0 +1,11 @@
+{
+  "ident": 2261,
+  "slug": "native-route-price-of-causality",
+  "verdict": "Negative",
+  "bundle_sha256": "348da77fdc01f272933ad39eb823d66930392278012d950f66d36098a354696a",
+  "bytes": 20641,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
