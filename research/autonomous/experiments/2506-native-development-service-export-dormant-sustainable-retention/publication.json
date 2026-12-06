@@ -1,0 +1,11 @@
+{
+  "ident": 2506,
+  "slug": "native-development-service-export-dormant-sustainable-retention",
+  "verdict": "Finite true decay imposes positive exact upkeep lower bound even with a usable parity; rotating omissions sometimes beat every fixed one on actual read+write cost.",
+  "bundle_sha256": "3cf8128fca7899c1c1a6b947fd73ef9826f5b75c8d2360907a5b89a380710f79",
+  "bytes": 16179,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
