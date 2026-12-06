@@ -1,0 +1,11 @@
+{
+  "ident": 2384,
+  "slug": "native-development-service-export-causal-repair-race",
+  "verdict": "A new path can expose old lag before an authentic corrective carrier can use it",
+  "bundle_sha256": "f46c8b1c9522cbe9dcc3a13744cd1df3760f54104adc2dd22c5a2537581f0555",
+  "bytes": 52347,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
