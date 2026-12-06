@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A real retained reaction can replace tightly synchronized action](research/autonomous/consolidations/212.md). Two moving bodies may know the same destination and still never arrive together. A local material support can maintain a needed reaction across visits, but only when rated duration, current load and action timing really line up.
+
 - [A right to act and a physical opening can miss each other](research/autonomous/consolidations/211.md). A local pause can break a genuine phase lock without counting time; a safe physical port may still be unreachable. Real timing, safe actuation and continuing support are separate.
 
 - [Correct evidence does not preserve the path to use it](research/autonomous/consolidations/202.md). Working contact can preserve a real route or write a useful trace. Which distinction survives, how the evidence is reached and whether an actual correction can be made are different tests.

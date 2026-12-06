@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [211](consolidations/211.md), through Study 2110.
-2. Start from the latest unfinished study in the ledger, or the [2111 frozen return-event frontier](frontier/2111-protocol.md) if there is no later study. Consolidate again at 2120, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [212](consolidations/212.md), through Study 2120.
+2. Start from the latest unfinished study in the ledger, or the [2121 frozen support-formation frontier](frontier/2121-protocol.md) if there is no later study. Consolidate again at 2130, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. Keep the mechanism defeat ledger and findings map synchronized with actual evidence; name each baseline, physical interface and separately paid control.
 
 ## Permission and branch discipline
@@ -662,3 +662,6 @@ Latest verified [Consolidation 210](consolidations/210.md) ends at 2100. Resume 
 
 ## Current: 2111, can genuine old service form its own return marker?
 Latest verified [Consolidation 211](consolidations/211.md) ends at 2110. Resume the [frozen 2111 protocol](frontier/2111-protocol.md) on uniform reversible transport. Match real source, contact work, carried residue, occupancy, timer and route costs. A supplied unique phase label is a control, not a discovery. Next consolidation at 2120.
+
+## Current: 2121, does old real work form the support site?
+Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test actual formation rather than assuming a preinstalled dual-use berth. External global result status remains bounded. Next consolidation at 2130.

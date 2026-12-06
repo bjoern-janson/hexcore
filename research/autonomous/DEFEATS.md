@@ -611,3 +611,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Nominal positive permission from damaged future scope is not a solution. Equally sized instantaneous reserves can avoid every true visit; a marker is not a retained clamp.
 - A useful clockless return dwell does not necessarily expose any of the physically eligible ports; two standalone wins may fail to compose. More actual indexing authority is a different control.
 - Shared witnesses do not implement independent modular polynomial products. A degree lower bound on given counts is not an unrestricted network-volume statement.
+
+### Through 2120
+- A truthful remnant is not necessarily a return cue: motion can make it recur too early, lifetime can miss the intended meeting, and anonymous rates cannot be told apart by unary contact.
+- Larger raw duration state cannot replace every event-linked distinction; missing one useful record transition can destroy a skinny tag. Independent encodings help only where physical residues actually separate ambiguity.
+- Unique origin and a valid offline future are not enough for joint reach. Independent fair motion, or enough enabled hop slack to skip a return, can defeat simultaneous presence forever.
+- A claim of held support without a rated reaction is not an actuator. A strong peak pulse and adequate average can hold one old load while an incompatible real arrival phase never allows the next duty.

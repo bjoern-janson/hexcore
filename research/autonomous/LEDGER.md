@@ -2452,3 +2452,8 @@ Consolidation 211 verified 2101–2110. [Paired standby evidence](calibration/pa
 | 2118 | [Fair true motion versus a joint arrival](experiments/2118-native-material-fair-steps-rendezvous/) | Both can keep visiting the correct origin without ever arriving together; actual alternating hops preserve reach. |
 | 2119 | [Actual bounded hop skew and joint return](experiments/2119-native-material-hop-skew-retention/) | A one-slot physical backlog allows order freedom and preserves joint return; two slots let the bodies skip it forever. |
 | 2120 | [Rated retained reaction replaces joint presence](experiments/2120-native-material-retained-load-rendezvous/) | Actual charged support lets independently moving bodies complete the tested load transfer; real lifetime and reaction rating remain. |
+
+Consolidation 212 verified 2111–2120. [Paired charged-readiness evidence](calibration/paired-212/RESULT.md) separates how often readiness forms from when a real downstream job may use it. Resume at [2121](frontier/2121-protocol.md).
+
+| Study | Evidence | Bounded outcome |
+|---:|---|---|

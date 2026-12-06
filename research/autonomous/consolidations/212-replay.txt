@@ -1,0 +1,81 @@
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+PROTOCOL.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.json: OK
+README.md: OK
+2111-native-material-return-event: archive + 3 internal seals and replay passed
+2112-native-material-relative-phase-state: archive + 3 internal seals and replay passed
+2113-native-material-two-body-origin: archive + 3 internal seals and replay passed
+2114-native-material-event-age-information: archive + 3 internal seals and replay passed
+2115-native-material-robust-event-age: archive + 3 internal seals and replay passed
+2116-native-material-three-flow-origin: archive + 3 internal seals and replay passed
+2117-native-material-asynchronous-sublattices: archive + 3 internal seals and replay passed
+2118-native-material-fair-steps-rendezvous: archive + 3 internal seals and replay passed
+2119-native-material-hop-skew-retention: archive + 3 internal seals and replay passed
+2120-native-material-retained-load-rendezvous: archive + 3 internal seals and replay passed
+10 verified studies
