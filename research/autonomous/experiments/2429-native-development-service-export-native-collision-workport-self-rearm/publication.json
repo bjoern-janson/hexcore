@@ -1,0 +1,11 @@
+{
+  "ident": 2429,
+  "slug": "native-development-service-export-native-collision-workport-self-rearm",
+  "verdict": "Self-funded reuse within bounds; maximum speed is not joint-capacity optimal",
+  "bundle_sha256": "8bde0deabd420d1bd8be99a15bcc4b0ec4616b839ad0bf451ff379c4c076bf73",
+  "bytes": 96670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
