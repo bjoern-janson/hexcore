@@ -1,0 +1,7 @@
+# 2177 · The sender's remembered layout bit can go
+
+Changing how suffixes are assigned removes the 27 real action conflicts in 2176 without reading the timetable in advance. A sufficient local rule has only the current actual label phase, the count of bits already sent and the labels already released. It does not keep a separate middle-phase or layout bit. The remote still sees seven ordered bits and one 90-word decoder, the same occupied size as the earlier code. All 5,100 trajectories and 35,700 actual bit actions were independently verified across the same physical opening patterns.
+
+The construction aligns the first bit and final three bits of each actual tuple across the route-conditioned words. For the fifth middle-label value, choose disjoint triplets of suffix positions for first-label values sharing a spare prefix; then place the other four values outside those positions. The only possible need to form a different bit at the same ordinal lies at bit four, and the actual phases differ there: B must form it before the last label exists, A may form it afterwards. Thus genuine phase, not remembered route class, distinguishes the operation. Neither layout is ever explicitly selected at runtime.
+
+The count and real phase are still supplied, the installed combined decoder and its construction still cost storage and work, and replacing an erased transmitted bit still fails the earlier capacity bound. This is a finite code redesign, not proof that arbitrary interaction histories need no memory. Replay with `sh replay.sh`.

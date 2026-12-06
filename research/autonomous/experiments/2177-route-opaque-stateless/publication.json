@@ -1,0 +1,11 @@
+{
+  "ident": 2177,
+  "slug": "route-opaque-stateless",
+  "verdict": "A redesigned code removes the retained layout bit with equal physical slots and decoder size.",
+  "bundle_sha256": "e1df034d95e980152f4caae0afb50f8e02fe25b12cf326a6c69b5a5b5a979c1c",
+  "bytes": 16127,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
