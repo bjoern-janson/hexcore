@@ -1,0 +1,11 @@
+{
+  "ident": 2080,
+  "slug": "native-metered-work-finish-order",
+  "verdict": "An independently constituted worker model detects zero whole-family cue gains in unrestricted Cartesian demand and finds scoped benefit only under real quota coupling; genuine demand swaps defeat.",
+  "bundle_sha256": "62fe7b578326f2ed94c165312746c91de617fff8e927a4b032a6af40b247850f",
+  "bytes": 471941,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
