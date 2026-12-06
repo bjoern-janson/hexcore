@@ -1,0 +1,11 @@
+{
+  "ident": 2584,
+  "slug": "native-earned-retaining-path",
+  "verdict": "Ordinary keyed docking exactly matches earned formation; series geometry or leaving with a part defeats reserve, paid genuine refill can restore it.",
+  "bundle_sha256": "4ba9d03903011c45ab5c2d3534191f126025783f43205ddc60063cffd4f7dcfa",
+  "bytes": 21481,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
