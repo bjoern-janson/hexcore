@@ -1,0 +1,11 @@
+{
+  "ident": 2593,
+  "slug": "native-cyclefree-role-frontier",
+  "verdict": "Two individual route removals eliminate the orientation check while preserving named repeated work and every earliest time; earned clips remain intact.",
+  "bundle_sha256": "9f191341896cccfd6f56e7facc3e6b806735eaec503dd3c0eaab395f80940c3d",
+  "bytes": 12330,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

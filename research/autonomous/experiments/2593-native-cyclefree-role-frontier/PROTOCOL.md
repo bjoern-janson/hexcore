@@ -1,0 +1,3 @@
+# 2593 · Can zero-reading route certification preserve the work that earned it?
+
+Study 2592 gives a real initial directed circulation obstruction and a supplied acyclic comparison that loses a known role. Before investing in a new measurement path, determine whether *any* orientation of the same actually built bays can avoid the cycle while keeping the full genuine 2591 contingent workload, with no reset or fit hidden in the comparison. Measure price as actual orientation difference, removed access and minimum time; untouched archived input is always retained. Treat legitimate output preservation as physical named service with actual later alternatives, not simply ability to move a body.
