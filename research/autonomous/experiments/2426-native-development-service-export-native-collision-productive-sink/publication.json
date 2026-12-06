@@ -1,0 +1,11 @@
+{
+  "ident": 2426,
+  "slug": "native-development-service-export-native-collision-productive-sink",
+  "verdict": "Remote productive absorption can relocate storage; ordinary exact control",
+  "bundle_sha256": "455daefef29290000c6d245039c9ad3230e3701d2af38bc297eb8e2329e65128",
+  "bytes": 207970,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
