@@ -1,0 +1,11 @@
+{
+  "ident": 2190,
+  "slug": "route-formed-berth-dwell",
+  "verdict": "An interior passive dwell succeeds where both endpoint policies fail, but exact unknown windows can defeat any fixed dwell.",
+  "bundle_sha256": "022523d4a488886651148f88d055631f6529016c1721b6c03817c4c5e39ac8e3",
+  "bytes": 277913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
