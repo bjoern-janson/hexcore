@@ -1,0 +1,11 @@
+{
+  "ident": 2073,
+  "slug": "native-opaque-reversible-goal-receipt",
+  "verdict": "Common inverses and honest command acceptance do not imply a common goal stop; true stage contact restores contingent feasibility with variable cost.",
+  "bundle_sha256": "1b528b889c8443fd41634651d5d46fac761d28006c9ff3df4d44c065eec82d8a",
+  "bytes": 13192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
