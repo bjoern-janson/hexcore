@@ -1,0 +1,11 @@
+{
+  "ident": 2072,
+  "slug": "native-rigid-cart-contingent-return",
+  "verdict": "Reversible safely rejecting moves restore contingent reach when common static routes fail; physically unsafe refusal ablation defeats, actual effort remains.",
+  "bundle_sha256": "863ea7d831b4d2596ad0d01d56fd21eaae6f93e713d689db5dd5d078026c1442",
+  "bytes": 60513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
