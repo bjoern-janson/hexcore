@@ -1,0 +1,11 @@
+{
+  "ident": 2487,
+  "slug": "native-development-service-export-dormant-residue-direct-action",
+  "verdict": "Concurrent physical drive can beat serial delay only by permitting wrong-way partial movement in this fixture; strict selectivity defeated analytically and by exact replay.",
+  "bundle_sha256": "9fea43eb64c8c27814b0e8ec17686e48265fcd79415e0d68ada5a2afef389af0",
+  "bytes": 53695,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

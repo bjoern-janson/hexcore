@@ -2848,3 +2848,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2484 | Source and freshness after physical merge | Known contiguous queue order can distinguish histories that faster dedicated docking aliases; explicit epoch metadata costs capacity |
 | 2485 | Physical local overlap mark | Occupancy receipt preserves a useful cue without shared blockage; generic wait and unknown tie order defeat |
 | 2486 | Same-reservoir overlap evidence | Existing charge can retain an authentic contact; independent streams and paid sensing can erase its practical use |
+| 2487 | Productive physical drive vs wrong-way motion | Early direct contact terminal wins require harmless opposing partial travel; strict cut-free guarantee fails |
