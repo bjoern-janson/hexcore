@@ -1,0 +1,11 @@
+{
+  "ident": 2135,
+  "slug": "native-material-energy-limited-star",
+  "verdict": "With the same priced energy, a real bus serves more scopes; simple fixed/passive allocation ties exact dynamic split in every measured case.",
+  "bundle_sha256": "abe275343c405de57e7f36f3a40dd47e28a96636217919e33cdd12c3b2083814",
+  "bytes": 6913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
