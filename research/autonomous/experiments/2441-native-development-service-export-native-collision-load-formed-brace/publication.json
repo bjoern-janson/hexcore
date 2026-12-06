@@ -1,0 +1,11 @@
+{
+  "ident": 2441,
+  "slug": "native-development-service-export-native-collision-load-formed-brace",
+  "verdict": "Actual seated brace offsets can help; ordinary progressive shoring matches",
+  "bundle_sha256": "2a3c703dbc264d49dee39d2af5646279b26afc7e54ce538b615716d42004aee6",
+  "bytes": 442433,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
