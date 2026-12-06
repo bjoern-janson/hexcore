@@ -1,0 +1,11 @@
+{
+  "ident": 2293,
+  "slug": "native-development-exterior-custody-guard",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "864fcdbcd30c7dabf99d3b02fc089b4128916d3806757c80d1e6ab6967c2651f",
+  "bytes": 74316,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
