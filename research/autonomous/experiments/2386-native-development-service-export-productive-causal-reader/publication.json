@@ -1,0 +1,11 @@
+{
+  "ident": 2386,
+  "slug": "native-development-service-export-productive-causal-reader",
+  "verdict": "A real productive inspection can protect later reads but accurately logging old state needs a separate real slot",
+  "bundle_sha256": "15bc78850202df7280d416c9714ee3b2cc665e0099699fbfa19724c9879f9ead",
+  "bytes": 164018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
