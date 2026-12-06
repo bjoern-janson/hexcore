@@ -2,12 +2,12 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state instead of replacing the fixture. The rail lineage was tested through [2266](experiments/2266-native-development-portable-support/) and retired. The relative link field is the declared next lineage: its physically useful comparison, retained state, live duties, and parallel intervention controls are in [2269](experiments/2269-native-development-inband-field-repair/). [2270](experiments/2270-native-development-contingent-cuts/) is an ideal-reference audit, not a live state. Use [2271 next independent developmental test](#2271-next-independent-developmental-test) for the next physical campaign.
+Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state instead of replacing the fixture. The rail lineage was tested through [2266](experiments/2266-native-development-portable-support/) and retired. The relative link field is the declared next lineage: its physically useful comparison, retained state, live duties, and parallel intervention controls are in [2269](experiments/2269-native-development-inband-field-repair/). [2270](experiments/2270-native-development-contingent-cuts/) is an ideal-reference audit, not a live state. Use [2271 next independent developmental test](#2281-next-independent-developmental-test) for the next physical campaign.
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [227](consolidations/227.md), through Study 2270.
-2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2280, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [228](consolidations/228.md), through Study 2280.
+2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2290, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -712,3 +712,7 @@ On the frozen original geometry, separate avoidable reactive priority work from 
 ## 2271 next independent developmental test
 
 Rail apparatus retired after 2266. Continue the relative field from a declared audited 2269 saved lineage, not from ideal 2270 calibration. Design a genuinely different encounter family in which authentic ongoing interaction can provide a needed comparison as part of productive work. Test physical erasure, separate ordinary computation, and genuinely unavailable transit with unchanged old duty. Require a bounded new task- or resource-level improvement before allocating more experiments. Never treat a freshly supplied global reference as acquired state.
+
+## 2281 next independent developmental test
+
+Preserve the currently earned local calibration while two real task epochs are active on the same physical links. Freeze an explicit ingress or completion-time contract before testing. Compare unversioned ordinary updates, actual versioned physical retention or a carried immutable context, and ordinary paid circuit-drain/backpressure. Use independent overlap and real write/erase/cut controls. Compare matched physical bits and active resources; a sender epoch label cannot stand in for restoring a physically lost transform. Do not confuse serialized old protected carrier with a proof of interference-free concurrent adaptation.
