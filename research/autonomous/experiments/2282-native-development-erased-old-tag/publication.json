@@ -1,0 +1,11 @@
+{
+  "ident": 2282,
+  "slug": "native-development-erased-old-tag",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "bdea9a64191be4f815cfbc78ac3bf87504e2e5fc8f14a9594f47914aaf190c72",
+  "bytes": 4718977,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
