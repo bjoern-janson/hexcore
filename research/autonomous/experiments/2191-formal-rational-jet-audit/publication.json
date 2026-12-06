@@ -1,0 +1,11 @@
+{
+  "ident": 2191,
+  "slug": "formal-rational-jet-audit",
+  "verdict": "Independent shared mixed-coefficient proof gives rank at most twice formal nonscalar gates; exponent claim remains conditional.",
+  "bundle_sha256": "5dc3389a5ee15851af03545247c26cd8701d61d126a8e44c0ed4234e81e24255",
+  "bytes": 39401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

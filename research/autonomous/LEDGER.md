@@ -2550,3 +2550,4 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 | 2190 | Actual dwell resolves unknown parking times | Interior passive dwell rescues 1,629 scopes; 774 still have no common dwell. | [Evidence](experiments/2190-route-formed-berth-dwell/) |
 
 Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-action audit](calibration/paired-219/RESULT.md). Resume at [2191](frontier/2191-protocol.md).
+| 2191 | Formal nonscalar gate-to-rank bridge | Exact mixed-jet proof and 1,266 finite checks; no validation of the external exponent or geometric rank. | [Evidence](experiments/2191-formal-rational-jet-audit/) |
