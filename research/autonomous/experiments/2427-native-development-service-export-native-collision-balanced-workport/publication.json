@@ -1,0 +1,11 @@
+{
+  "ident": 2427,
+  "slug": "native-development-service-export-native-collision-balanced-workport",
+  "verdict": "Balanced true energy transfer; ordinary reduced-mechanics equivalent",
+  "bundle_sha256": "7e4d38ee01e03e77f94cb00f151ca6ca6ba43c5af0f9dbc567add024948568a7",
+  "bytes": 106032,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
