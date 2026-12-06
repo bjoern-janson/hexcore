@@ -2842,3 +2842,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2478 | Dormant causal transport | Ordinary push/lazy routing has zero added idle execution but pays travel, contention and version validity |
 | 2479 | Fresh receipt on existing physical carrier | Ordinary amplitude encoding removes a pulse, not band margin, optimized power cost or regeneration work |
 | 2480 | Command-sufficient carrier coding | A fixed binary relation fits a live carrier forbidding seven raw values; pair-based check and shared fault can defeat |
+| 2481 | Residual code refinement and reserve | Equal current and direct future service can hide different full recovery and opposite task-specific refinement costs |
