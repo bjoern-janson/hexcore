@@ -1,0 +1,11 @@
+2491 f1adb1901ace385b8920437b5c60b08fbbf54174 Independent physically executable history-tree joins: 46,080 regime-policy checks; opposed first starts and paid cue defeats confirmed.
+2492 e0c585eeb9aeef53145f3b6cb77fec101ec95912 Independent first-move deadline bounds and physical escrow replay: 35,640 checks, with useful/recoil traces verified.
+2493 f7e54a89dd22b7b0af68f7edc3ce16e8450d32de Independent paired-history reachability and timed physical allocations: 18,768 regime-policy decisions.
+2494 2317123babfb5fcb83f6edf9010a09b09d926cb5 Independent timed events and stock replay: 194,400 deadline comparisons and all real interlock branches.
+2495 ddb8c71dd3265828fa1afc0b62d1d6a6f69c088f Independent threshold grid and paid opening/release replay: 1,088,640 gate/deadline compositions plus all separate-assay scopes.
+2496 d3fc7d8b1457fd31f74bb1903ca5cb84f584fd9a Independent partition and finite physical reach replay: 88,856 inspection-budget minima plus exact crossing/erasure aliases.
+2497 094c95a486c269fcb2629868010606ee37250a59 Independent differential-state and compressed observable-history replay: 792 exact horizon cases and equal-trace cargo-parity witnesses.
+2498 8657c04fa0f1e4e7eececa60a13e3fafde82c778 Independent staged bridge/cargo trace replay: 55,440 parity-scope decisions and exact paired versus sequential aliases.
+2499 09f63d1eea26279aa59990d2e91450e17ab58589 Independent concurrent chronological event replay: 106,896 drawn schedules with explicit ABA, epoch lag and modulo wrap witnesses.
+2500 3f552e81722eac38cb8a823d89582cf1b04af423 Independent paired-update histories and sampled-route timing replay: 24,192 deadline decisions and equal-arrival wrong-version witness.
+Verified 40 pinned files; all ten independent archive replays passed.

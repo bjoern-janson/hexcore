@@ -3,6 +3,8 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: dormant recovery needs the right physical epoch](consolidations/250.md). Conserved local relations remove backup writes under real scope. A coherent aggregate keeps certain timed repairs available, but equal arrival does not make mixed reads coherent.
+
 [Current result: timing can create evidence or deliver real reserve](consolidations/249.md). A faster dock can hide freshness; local overlap may preserve the clue. Real timed shared regeneration can rearm two receivers, but future energy cannot start its own barrier.
 
 [Current result: the old carrier can carry a correction without the full record](consolidations/248.md). A two-level code sufficed where seven raw values would not fit. The scoped savings use conventional coding and exact support; physical margin, freshness and later corrective options are separate.

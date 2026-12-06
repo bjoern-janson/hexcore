@@ -1,0 +1,167 @@
+{
+  "commit": "c01fe6c1ae34c99f1e87fe266c261c96d3bb3981",
+  "tree": "a9a5f15de6be11343f3a88e22f0d70b3fda5b468",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2491-native-development-service-export-dormant-local-rearm-priority/PROTOCOL.md",
+      "git_blob_sha1": "f884a6164e0b3f2be83b01ea35b83c87ca9d69ea"
+    },
+    {
+      "path": "research/autonomous/experiments/2491-native-development-service-export-dormant-local-rearm-priority/README.md",
+      "git_blob_sha1": "bbf926ec2b275bcb454391796e4d5ab17d02ff47"
+    },
+    {
+      "path": "research/autonomous/experiments/2491-native-development-service-export-dormant-local-rearm-priority/publication.json",
+      "git_blob_sha1": "ffb44de616c8d157dbed952e9a2f69a13d4c6c09"
+    },
+    {
+      "path": "research/autonomous/experiments/2491-native-development-service-export-dormant-local-rearm-priority/evidence.zip",
+      "git_blob_sha1": "f1adb1901ace385b8920437b5c60b08fbbf54174"
+    },
+    {
+      "path": "research/autonomous/experiments/2492-native-development-service-export-dormant-reversible-admission/PROTOCOL.md",
+      "git_blob_sha1": "1782bd774aeff6a1378d5f23cb1c61cd0f85361a"
+    },
+    {
+      "path": "research/autonomous/experiments/2492-native-development-service-export-dormant-reversible-admission/README.md",
+      "git_blob_sha1": "f09fab38cbb55526716726ac17614dbe7bc088a1"
+    },
+    {
+      "path": "research/autonomous/experiments/2492-native-development-service-export-dormant-reversible-admission/publication.json",
+      "git_blob_sha1": "ebc79eff308e9742d21b026ca32e4fd015344cce"
+    },
+    {
+      "path": "research/autonomous/experiments/2492-native-development-service-export-dormant-reversible-admission/evidence.zip",
+      "git_blob_sha1": "e0c585eeb9aeef53145f3b6cb77fec101ec95912"
+    },
+    {
+      "path": "research/autonomous/experiments/2493-native-development-service-export-dormant-three-receiver-informative-return/PROTOCOL.md",
+      "git_blob_sha1": "457fdd2ec19ed28f25aaa6e839c8123e8055ec9e"
+    },
+    {
+      "path": "research/autonomous/experiments/2493-native-development-service-export-dormant-three-receiver-informative-return/README.md",
+      "git_blob_sha1": "595d9e093d5d8575ceefbc7065e0ba12d40f9100"
+    },
+    {
+      "path": "research/autonomous/experiments/2493-native-development-service-export-dormant-three-receiver-informative-return/publication.json",
+      "git_blob_sha1": "8b5a40e67b262f5fdc0537dd76bf24aa8bcaa258"
+    },
+    {
+      "path": "research/autonomous/experiments/2493-native-development-service-export-dormant-three-receiver-informative-return/evidence.zip",
+      "git_blob_sha1": "f7e54a89dd22b7b0af68f7edc3ce16e8450d32de"
+    },
+    {
+      "path": "research/autonomous/experiments/2494-native-development-service-export-dormant-pressure-priority/PROTOCOL.md",
+      "git_blob_sha1": "5c25988eca9bc61db889da7cb7143f40ee2e46d7"
+    },
+    {
+      "path": "research/autonomous/experiments/2494-native-development-service-export-dormant-pressure-priority/README.md",
+      "git_blob_sha1": "107665f6ef517a85fa4528957b54e5a15dde43c0"
+    },
+    {
+      "path": "research/autonomous/experiments/2494-native-development-service-export-dormant-pressure-priority/publication.json",
+      "git_blob_sha1": "3a574e68d77366d7b7cd179e915cd1d4da183d05"
+    },
+    {
+      "path": "research/autonomous/experiments/2494-native-development-service-export-dormant-pressure-priority/evidence.zip",
+      "git_blob_sha1": "2317123babfb5fcb83f6edf9010a09b09d926cb5"
+    },
+    {
+      "path": "research/autonomous/experiments/2495-native-development-service-export-dormant-affordance-interlock/PROTOCOL.md",
+      "git_blob_sha1": "62ab157ced9e421eb3ba33e587051f874658392c"
+    },
+    {
+      "path": "research/autonomous/experiments/2495-native-development-service-export-dormant-affordance-interlock/README.md",
+      "git_blob_sha1": "3e512f83aae6b007aad9166db6e1001e74c63a94"
+    },
+    {
+      "path": "research/autonomous/experiments/2495-native-development-service-export-dormant-affordance-interlock/publication.json",
+      "git_blob_sha1": "2fb720e7b675122a3e3df15e54464feafc1fd936"
+    },
+    {
+      "path": "research/autonomous/experiments/2495-native-development-service-export-dormant-affordance-interlock/evidence.zip",
+      "git_blob_sha1": "ddb8c71dd3265828fa1afc0b62d1d6a6f69c088f"
+    },
+    {
+      "path": "research/autonomous/experiments/2496-native-development-service-export-dormant-conserved-record/PROTOCOL.md",
+      "git_blob_sha1": "ad85b07a55cc7d33fe4c7e06c9781f979b651a94"
+    },
+    {
+      "path": "research/autonomous/experiments/2496-native-development-service-export-dormant-conserved-record/README.md",
+      "git_blob_sha1": "0abb87ed789f69fff5c33e38c5fb805f45ad4b30"
+    },
+    {
+      "path": "research/autonomous/experiments/2496-native-development-service-export-dormant-conserved-record/publication.json",
+      "git_blob_sha1": "853beaf5b7009b317ad672c4e86e89f5a0690f4a"
+    },
+    {
+      "path": "research/autonomous/experiments/2496-native-development-service-export-dormant-conserved-record/evidence.zip",
+      "git_blob_sha1": "d3fc7d8b1457fd31f74bb1903ca5cb84f584fd9a"
+    },
+    {
+      "path": "research/autonomous/experiments/2497-native-development-service-export-dormant-existing-bridge-receipt/PROTOCOL.md",
+      "git_blob_sha1": "3e38d7ae6410bccfa89652cecafe8db40e7c4584"
+    },
+    {
+      "path": "research/autonomous/experiments/2497-native-development-service-export-dormant-existing-bridge-receipt/README.md",
+      "git_blob_sha1": "c43b2a25170bbd33a2a627da08b9fd5e24ff7bcc"
+    },
+    {
+      "path": "research/autonomous/experiments/2497-native-development-service-export-dormant-existing-bridge-receipt/publication.json",
+      "git_blob_sha1": "266e0d62570d590458b77d976f810a35015fbcdc"
+    },
+    {
+      "path": "research/autonomous/experiments/2497-native-development-service-export-dormant-existing-bridge-receipt/evidence.zip",
+      "git_blob_sha1": "094c95a486c269fcb2629868010606ee37250a59"
+    },
+    {
+      "path": "research/autonomous/experiments/2498-native-development-service-export-dormant-paired-bridge-receipt/PROTOCOL.md",
+      "git_blob_sha1": "2c942ae114e591d7903dd719aeb08f04079fd4b3"
+    },
+    {
+      "path": "research/autonomous/experiments/2498-native-development-service-export-dormant-paired-bridge-receipt/README.md",
+      "git_blob_sha1": "8574cc4ed488953951d52859a908f785fa203988"
+    },
+    {
+      "path": "research/autonomous/experiments/2498-native-development-service-export-dormant-paired-bridge-receipt/publication.json",
+      "git_blob_sha1": "d9ef21d2a8fd072dbb35dd7a5a2e4797949b8081"
+    },
+    {
+      "path": "research/autonomous/experiments/2498-native-development-service-export-dormant-paired-bridge-receipt/evidence.zip",
+      "git_blob_sha1": "8657c04fa0f1e4e7eececa60a13e3fafde82c778"
+    },
+    {
+      "path": "research/autonomous/experiments/2499-native-development-service-export-dormant-asynchronous-recovery/PROTOCOL.md",
+      "git_blob_sha1": "825b22ec084b4e3e784199acd5085abc11342fa4"
+    },
+    {
+      "path": "research/autonomous/experiments/2499-native-development-service-export-dormant-asynchronous-recovery/README.md",
+      "git_blob_sha1": "03b355ec162b665f760d0d6172681c20d0092542"
+    },
+    {
+      "path": "research/autonomous/experiments/2499-native-development-service-export-dormant-asynchronous-recovery/publication.json",
+      "git_blob_sha1": "9d81a10ecfc4b2bff4167e4750d76f5ea530f3d4"
+    },
+    {
+      "path": "research/autonomous/experiments/2499-native-development-service-export-dormant-asynchronous-recovery/evidence.zip",
+      "git_blob_sha1": "09f63d1eea26279aa59990d2e91450e17ab58589"
+    },
+    {
+      "path": "research/autonomous/experiments/2500-native-development-service-export-dormant-coherent-aggregate/PROTOCOL.md",
+      "git_blob_sha1": "cdc5a234fc09c896a402dd5efcb2f264f6e5abde"
+    },
+    {
+      "path": "research/autonomous/experiments/2500-native-development-service-export-dormant-coherent-aggregate/README.md",
+      "git_blob_sha1": "ecbc857a176c14641f66753823ddbf504ab0cde2"
+    },
+    {
+      "path": "research/autonomous/experiments/2500-native-development-service-export-dormant-coherent-aggregate/publication.json",
+      "git_blob_sha1": "6f9a4e969cf61086bb1edb1ed2f6bfc6cfaf008f"
+    },
+    {
+      "path": "research/autonomous/experiments/2500-native-development-service-export-dormant-coherent-aggregate/evidence.zip",
+      "git_blob_sha1": "3f552e81722eac38cb8a823d89582cf1b04af423"
+    }
+  ]
+}
