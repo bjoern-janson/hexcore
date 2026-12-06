@@ -1,0 +1,11 @@
+{
+  "ident": 2292,
+  "slug": "native-development-local-correction-guard",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "c0a895ccd3981d12dd4fa6491fa21a090fe9532708f8ae931a2196bac960fb33",
+  "bytes": 74817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
