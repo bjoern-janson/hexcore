@@ -1,0 +1,11 @@
+{
+  "ident": 2181,
+  "slug": "route-affine-ingress",
+  "verdict": "Two literal immutable late triples require different two-dimensional subspaces, defeating every reversible affine ingress.",
+  "bundle_sha256": "28286e5930c88c34ac08203b2cb03a57f454c25c7739f9d9c4ae5caafde5c4a4",
+  "bytes": 50807,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,7 @@
+# 2181 · Even a reversible parity adapter cannot supply the missing late alternatives
+
+Every invertible affine adapter is excluded for both installed seven-bit decoders under the missing (1,4,2) route. The last two real positions span a two-dimensional late-word subspace. Once the five earlier positions have been sent, all three legitimate late values must lie in one translate of that same subspace. The independently checked search considered all 2,667 possibilities per decoder; none even passed this second cut. The best choices support 13/25 and 18/25 actual first/middle inputs. The first early bit therefore does not enter the obstruction.
+
+There is also a short literal certificate. A source pair with exactly one installed word per final label prescribes its late subspace: the span of the differences of those three distinct words. Each decoder contains two such pairs prescribing different subspaces. No common affine transform can change that mismatch. The appendix in raw evidence pins both triples, and the independent checker verifies their uniqueness and spans from the original authenticated tables.
+
+This does not rule out nonlinear adapters, append-only reassignment, receiver reprogramming or additional physical late slots. A separate ingress authorized to apply even an arbitrary affine transform still cannot help, so sharing that adapter with raw old traffic is not an additional relevant restriction here. Replay with `sh replay.sh`.

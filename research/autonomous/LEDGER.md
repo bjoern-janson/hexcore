@@ -2538,3 +2538,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2180 | Fixed ingress rewiring control | Every seven-wire permutation failed for both exact installed decoders despite free reprogramming being feasible. | [Evidence](experiments/2180-route-ingress-rewire/) |
 
 Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibration/paired-218/RESULT.md). Resume at [2181](frontier/2181-protocol.md).
+| 2181 | Exact affine ingress bound | Incompatible literal triples defeat every reversible parity adapter before the first causal cut matters. | [Evidence](experiments/2181-route-affine-ingress/) |
