@@ -1,0 +1,11 @@
+{
+  "ident": 2117,
+  "slug": "native-material-asynchronous-sublattices",
+  "verdict": "True spatial residues can remove common launch age; joint constructive return still depends separately on compatible motion periods.",
+  "bundle_sha256": "56790a8ddafdf9281a3ce361732c451b3bcb29bdb0d3c71350c59031a674987c",
+  "bytes": 7572,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
