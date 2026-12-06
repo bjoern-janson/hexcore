@@ -1,0 +1,11 @@
+{
+  "ident": 2591,
+  "slug": "native-heldout-structural-handoff",
+  "verdict": "Same physical paid ancestor and genuine repeated C work sustain a held-out contingent job; loss between retains first but defeats common two-option guarantee.",
+  "bundle_sha256": "93d68f8e520c927fe250813ec2b5997aec385450e5a43523598ceb23efad4b90",
+  "bytes": 11661,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
