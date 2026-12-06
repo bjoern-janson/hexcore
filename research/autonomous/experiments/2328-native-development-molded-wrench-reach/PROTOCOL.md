@@ -1,0 +1,3 @@
+# Study 2328 · The right force at the wrong place may not support the later load
+
+Continue the plausible molded brace from Study 2327 without giving it unobserved loads or a nonexistent lever arm. A small support can match force while failing moment, and an actual workpiece path may or may not have supplied a second contact location where a brace can be formed. Compare same-cost central/offset and paid actual configurations, genuine cut and matched ordinary fixture support. Test loads and couples, not just componentwise force. Preserve real old guide and moving obligations. This is conventional wrench equilibrium used to identify a scope boundary, not a discovery of mechanics or a force-closure robotics claim.
