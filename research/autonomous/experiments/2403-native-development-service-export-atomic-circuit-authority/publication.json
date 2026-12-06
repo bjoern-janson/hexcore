@@ -1,0 +1,11 @@
+{
+  "ident": 2403,
+  "slug": "native-development-service-export-atomic-circuit-authority",
+  "verdict": "Formal sums of safe operations can exceed actual disposable resource authority",
+  "bundle_sha256": "27c8189ef8aa067a447b4f6decda9e5e1d7608e26ea8ef2f6cea1530dcf6f3f0",
+  "bytes": 157167,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
