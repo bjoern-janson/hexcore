@@ -1,0 +1,11 @@
+{
+  "ident": 2381,
+  "slug": "native-development-service-export-formed-pair-actuation",
+  "verdict": "Productive pairs form only in exact matching geometry; ordinary hard-stop fitting explains",
+  "bundle_sha256": "27980cd38cc60cdf91b73ec7c65a308fa3ec6386097f864e17b391cd3db48200",
+  "bytes": 128998,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
