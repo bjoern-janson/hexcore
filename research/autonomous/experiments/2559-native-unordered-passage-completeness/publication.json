@@ -1,0 +1,11 @@
+{
+  "ident": 2559,
+  "slug": "native-unordered-passage-completeness",
+  "verdict": "Degree-compatible anonymous correction is sufficient below girth; physical same-gate swap exactly characterizes two-label completeness.",
+  "bundle_sha256": "89e731a6de9ef2325a798f38adeafb7b8a8690838cb7d71c6495e6b9fc0c29fb",
+  "bytes": 16560,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
