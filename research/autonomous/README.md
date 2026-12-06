@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: identical settled logic can hide different live behavior](consolidations/242.md). Earlier genuine test evidence needs the right excitation and compatible physical response law before it can certify a changed interface.
+
+
 [Current result: safe components do not always compose](consolidations/241.md). A formal sum can reuse a physically exhausted operation. Real material grouping and travel can preserve evidence without preserving individual labels.
 
 

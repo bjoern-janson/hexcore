@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 241 (through Study 2410) closes compound-certificate and probe placement variants. Next test independent cumulative physically wired circuit composition under genuine old service, real connector stock and a conventional exact reuse baseline. Reconcile canonical tip, keep one active experiment, and follow [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 242 (through Study 2420) retires timed circuit handoff tuning. Change physical premise to persistent actual collision-based interaction with a genuine equal-mass, unlabeled control, preserving old duties. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 

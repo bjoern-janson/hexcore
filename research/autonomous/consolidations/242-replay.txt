@@ -1,0 +1,107 @@
+2411-native-development-service-export-persistent-circuit-composition
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2412-native-development-service-export-persistent-circuit-residual-options
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2413-native-development-service-export-persistent-circuit-live-handoff
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2414-native-development-service-export-persistent-circuit-handoff-hazards
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2415-native-development-service-export-persistent-circuit-time-unrolled
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2416-native-development-service-export-persistent-circuit-dormant-input-scope
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2417-native-development-service-export-persistent-circuit-selective-delay
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2418-native-development-service-export-persistent-circuit-timing-test-cover
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2419-native-development-service-export-persistent-circuit-inertial-holdout
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2420-native-development-service-export-persistent-circuit-pulse-audit
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+timing.json: OK
+All ten fresh, independent extraction replays passed.
