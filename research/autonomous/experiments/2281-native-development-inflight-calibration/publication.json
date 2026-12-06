@@ -1,0 +1,11 @@
+{
+  "ident": 2281,
+  "slug": "native-development-inflight-calibration",
+  "verdict": "Mixed",
+  "bundle_sha256": "db26e44b88dff2c51cac7ebe74b92f1bcdc69d48fd7f29ffeda39dee94364305",
+  "bytes": 4721302,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
