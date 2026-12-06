@@ -1,0 +1,11 @@
+{
+  "ident": 2421,
+  "slug": "native-development-service-export-native-collision-memory",
+  "verdict": "Motion-only equal-mass collisions on a line are indistinguishable from free crossing; real mass asymmetry breaks",
+  "bundle_sha256": "1c2a820be334c66a7e7ecb7ab2578d806d9901640709c01edffea8d28343c7d2",
+  "bytes": 217421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
