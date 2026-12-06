@@ -1,0 +1,11 @@
+{
+  "ident": 2070,
+  "slug": "native-boxoban-productive-observation",
+  "verdict": "Unrestricted ordinary route search removes the apparent information requirement: one real 37-step solution works in all five layouts. Informative paid contact cannot beat that bound.",
+  "bundle_sha256": "70f7bfbc8a3a86ba9b3b31f15f74930ef1bb200a321a78347c3dc6f3941ef4af",
+  "bytes": 14850,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
