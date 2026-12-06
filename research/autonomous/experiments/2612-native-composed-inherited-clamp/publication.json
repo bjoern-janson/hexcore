@@ -1,0 +1,11 @@
+{
+  "ident": 2612,
+  "slug": "native-composed-inherited-clamp",
+  "verdict": "One genuine clip transfers after real expiry but not while both loads survive; ordinary two supports compose, endpoint-only preliminary false positive preserved.",
+  "bundle_sha256": "a145f72505f99f3fa36ea232098a7dde88dcc68034020496177b827cc8213611",
+  "bytes": 14445,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

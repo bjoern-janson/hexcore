@@ -2975,3 +2975,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2609 | [Phase from productive exit](experiments/2609-native-phase-from-productive-exit/) | Physical exit replaces a role-sensitive write at relocated work and access cost; stable ingress-only cannot transfer across layouts. |
 | 2610 | [Paid physical rearm](experiments/2610-native-paid-physical-rearm/) | Same apparatus repeats under real reversal; old brace, actual return and new source stock are essential. |
 | 2611 | [Inherited physical clamp](experiments/2611-native-inherited-clamp/) | Real paid placement changes source constructive reach; ordinary clip matches and bay positive narrows under loose-stock control. |
+| 2612 | [Composing inherited physical support](experiments/2612-native-composed-inherited-clamp/) | True source expiry permits transfer; continued load blocks one clip even with wider source/alternate route; no in-flight free reset. |
