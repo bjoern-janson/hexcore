@@ -1,0 +1,11 @@
+{
+  "ident": 2650,
+  "slug": "strengthened-history",
+  "verdict": "Actual developmental deployment is bounded; ordinary equivalent and stock reallocation define limits.",
+  "bundle_sha256": "312d45bb241cff2e5ceb7e277a6342fafa4f460a9d1d7813bbad345db863814b",
+  "bytes": 38317,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
