@@ -1,0 +1,11 @@
+{
+  "ident": 2522,
+  "slug": "native-formed-clean-contact",
+  "verdict": "ordinary productive rotation forms a compatible contact in bounded cases; displacements defeat passive guarantee",
+  "bundle_sha256": "c1959c1626ede60901600532ef7cda481bb266f2db002b178cecb4d0cf87017d",
+  "bytes": 31512,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
