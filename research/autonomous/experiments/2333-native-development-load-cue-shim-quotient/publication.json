@@ -1,0 +1,11 @@
+{
+  "ident": 2333,
+  "slug": "native-development-load-cue-shim-quotient",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "597723d3a0dbf8619e03a4c10bc3d3be040173eedcff1fb9dbffd6927162948d",
+  "bytes": 18581,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,3 @@
+# Study 2333 · How much real evidence and prepared shape are enough?
+
+Study 2332 shows no single safe prior shim covers every reachable role. Test whether a physically weaker truthful cue (just the weight, just the line of action, just its sign) can choose an acceptable installed morph before real time expires. Find the minimum genuine adjustable preset portfolio after exact cue, independent of load probabilities. Compare ordinary interval stabbing and any role-blind common safe setting. Deliberately separate lack of physical presets from lack of identification and time to enact it. Do not equate exact mathematical lookahead with acquisition of that evidence.
