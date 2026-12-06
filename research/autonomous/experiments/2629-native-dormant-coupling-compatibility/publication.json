@@ -1,0 +1,11 @@
+{
+  "ident": 2629,
+  "slug": "native-dormant-coupling-compatibility",
+  "verdict": "True retained link can lose operational readiness without erasure; upkeep rides old work, wake costs time, or extra standing geometry bears the cost.",
+  "bundle_sha256": "6e40c1c61b47f1c135b1ef5d83b5e9df62a6c74c73306d0d91891a1bd3e5279b",
+  "bytes": 121583,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
