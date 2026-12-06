@@ -1,0 +1,11 @@
+{
+  "ident": 2608,
+  "slug": "native-stable-bay-slots",
+  "verdict": "0/8 neutral stable policies cover both lawful histories; role fit or truthful bit with current data passes 1/8, bounded to the gate and existing scaffold.",
+  "bundle_sha256": "d3a0ab1a13a20856bbfde01149483fb2505614fa29172124222cc16dd2b5f095",
+  "bytes": 11874,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
