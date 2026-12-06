@@ -1,0 +1,11 @@
+{
+  "ident": 2622,
+  "slug": "native-service-retained-sign",
+  "verdict": "A true P delivery can transfer history when recipient has usable writable orientation, not eliminate state; ordinary keyed transfer ties and loss/alias/time defeats.",
+  "bundle_sha256": "e5a61b7f0080006a18bb6f38d823c1c9cc13957eff196d0d31b3c209d323a9db",
+  "bytes": 19648,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
