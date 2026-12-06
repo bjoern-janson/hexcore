@@ -2,13 +2,13 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 235](consolidations/235.md) retires further static or settling sweeps. Next test an interaction that locally removes an actual obstruction and leaves an independently new legal motion available under continued old service, through a dormant interval. Match ordinary identical fuse/stop, legal reset and fixed stock and grant no named future role. A changed observable without new physical reach is not adaptive computation.
+Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 236](consolidations/236.md) shifts from general retention to actual reversible/irreversible physical composition. The next test asks if actual allowed old packet service can jointly export the distinction lost at the first literal coalescing action, without an extra private record or hidden alignment requirement, while keeping capacity for a late correction. Price actual packet pose, availability and travel, and compare conventional coupled routing and a paid separate record.
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [235](consolidations/235.md), through Study 2350.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2360. Routine replay, packaging or backfill is not substantive.
-3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats the separate efficiency claim. A true invariant or exact unexcited direction identifies when repeated checks can cease, without granting stability under a real unnoticed change.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [236](consolidations/236.md), through Study 2360.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2370; replay, packaging or backfill is not substantive.
+3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. In calibration now the functional medium's inability to observe an old distinction can coexist with a physically preserved outgoing packet. Real custody, goals and subsequent actuation must all be checked.
 
 ## Permission and branch discipline
 

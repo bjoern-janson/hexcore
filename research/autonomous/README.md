@@ -12,6 +12,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current result: when an established duty needs no further numerical watching](consolidations/235.md). An exact invariant can prove passive safety before settling under held unchanged conditions; a known neutral edit can be ignored in precisely proved static directions that do not excite it. Present silence, a safe settled path, and timely evidence do not certify new corrective action.
 
+[Current result: where the information goes when the medium stops needing it](consolidations/236.md). A genuine outgoing service packet can carry the distinguishing residue of a reversible reset if its legal poses and receiving space permit it. True one-way actions can remove the need for a known initial placement, at the price of losing that placement from the present state unless a real exterior record survives. Complete sequential service is a separate constraint.
+
 ## Evidence standard
 
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
