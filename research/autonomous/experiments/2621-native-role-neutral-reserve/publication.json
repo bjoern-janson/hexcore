@@ -1,0 +1,11 @@
+{
+  "ident": 2621,
+  "slug": "native-role-neutral-reserve",
+  "verdict": "One signed physical residue preserves two different latent singleton roles with real interfaces; support consumption erases later fact without distinct evidence, ordinary same interfaces tie.",
+  "bundle_sha256": "817501aa20a12cd56e0821a0a3d509644247274ea3154454b0695e80248f0def",
+  "bytes": 36214,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
