@@ -1,0 +1,11 @@
+{
+  "ident": 2442,
+  "slug": "native-development-service-export-native-collision-brace-without-dashpot",
+  "verdict": "Extra damper removable for some duties; no universal elimination",
+  "bundle_sha256": "e670e9b7fe61d08ad05855973f8c6ee4d7a4a6d9653bd67a66e8b1aeb6194677",
+  "bytes": 261249,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
