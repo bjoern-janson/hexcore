@@ -1,0 +1,11 @@
+{
+  "ident": 2398,
+  "slug": "native-development-service-export-affine-stable-sensor",
+  "verdict": "Fixed linear observation has strictly less scope than ordinary nonlinear output of same bit width; real sensing costs differ",
+  "bundle_sha256": "be829f4edcbb302a15949f9dd2aacd13127c4dbf27b53de1d450ef85a422d2f7",
+  "bytes": 15127,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
