@@ -2542,3 +2542,4 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 | 2182 | Exact one-Toffoli ingress | The old table admits one-gate repair; redesigned table does not, reversing append-only compatibility. | [Evidence](experiments/2182-route-single-quadratic/) |
 | 2183 | Joint repair options under one installation | All 5,040 permutations tested; none preserves both old routes and the two repair paths. | [Evidence](experiments/2183-route-bi-compatible/) |
 | 2184 | Actual old movement unfolds temporary support | Coupled berth matches the fixed rated reference, adds 413 vs separate deployment; one tick of extra latency defeats the gain. | [Evidence](experiments/2184-route-formed-berth/) |
+| 2185 | Concurrent genuine berthing | One later opening misses 65 fixed-support wins; a second coupled berth rescues none. | [Evidence](experiments/2185-route-formed-berth-contention/) |

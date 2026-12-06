@@ -1,0 +1,7 @@
+# 2185 · The second receiver exposes deployment timing, not just berth count
+
+Across 106,971 exact scopes with two true receivers, donor-coupled deployment retained 51,486 joint schedules. It rescued 6,969 over no berth and 6,509 over separately paid actuation, with no reverse gains. One extra activation tick again loses all coupled rescues. Unlike the two-carrier result, the preinstalled one-berth reference wins 65 scopes the contact-deployed one misses. Adding a second real holding place to the *same* coupled deployment recovers none; adding one to fixed support adds 52. Thus actual overlapping hold demand exists, but it does not explain the missing contact-deployed cases in this scope.
+
+In a literal miss, the donor cannot cross until tick 3; a receiver crosses at 0 and 4 and must be held during ticks 1–3. One fixed three-tick berth does that while the other receiver crosses at 1 and 2. Two late-opening berths still cannot hold either body retroactively. The independent enumeration checks actual crossing positions, per-tick simultaneous holding and expiry, and genuine early and late read slots.
+
+Coupling an old movement to rated passive support survives concurrent obligations, but it is conditional on when that movement actually occurs and when a real hold begins. Neither idle state without work nor a fresh installed resource is being credited as novel. Replay with `sh replay.sh`.
