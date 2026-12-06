@@ -1,0 +1,11 @@
+{
+  "ident": 2213,
+  "slug": "native-route-standby",
+  "verdict": "mixed",
+  "bundle_sha256": "85699264579e42866f81e84f43658242ed443c937e9c8fbb60dd4e1ae71a6d2c",
+  "bytes": 105819,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
