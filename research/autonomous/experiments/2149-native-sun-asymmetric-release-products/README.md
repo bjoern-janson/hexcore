@@ -1,0 +1,9 @@
+# 2149 · Retaining one input helps only under the right genuine contract
+
+We compared literal observation fibers of the same three-bit truncated product when a later reader receives X, Y, or neither. Both the later role and which side survives can be unknown before deciding what actual products to retain. Arbitrary nonlinear decoding is allowed; this is not merely membership in a fixed output span.
+
+For unrestricted inputs, **none** of the 211,876 distinct four-product bundles can recover all three output bits even when one side is known (and none can with both lost). The ordinary five-product circuit already provides a direct full output cache and works without either side. Any arbitrary encoding not constrained to these retained product bits is a different interface and not lower-bounded by this enumeration.
+
+A real domain promise changes the result asymmetrically. If the constant coordinate of X is known to be one and X survives, three products (x_0 y_i) physically retain Y, making recovery possible. If Y alone survives, a different three-product bundle recovers the needed information by knowing Y. But not even four products guarantee recovery when either may survive, or both may be lost, under that same promise. The promise changes which physical input worlds can give an identical observation, not the underlying arithmetic rank for unrestricted inputs.
+
+The negative scopes are exhaustive over all product subsets through four (and exact output-pair comparisons), not over all forms of retained information. Both positive lookups and the authentic five-product ordinary cache were independently replayed. Retaining one actual input delivers three extra stored bits and current readability; it is not a storage-free decoding act. No global proof or external rank theorem is implied. [Previous residual-product cache](../2148-native-sun-dormant-products-residual-role/). Reproduce with `sh replay.sh`.

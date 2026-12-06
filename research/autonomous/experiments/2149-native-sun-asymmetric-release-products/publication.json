@@ -1,0 +1,11 @@
+{
+  "ident": 2149,
+  "slug": "native-sun-asymmetric-release-products",
+  "verdict": "One genuine side promise can make three product bits sufficient; unknown survival or unrestricted actual worlds retain the four-product impossibility in the frozen interface.",
+  "bundle_sha256": "55be387419c7d3ef4d04a6a78183333b901d332527e7388767b111a59e9e8db2",
+  "bytes": 6710,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
