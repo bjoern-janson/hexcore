@@ -1,0 +1,11 @@
+{
+  "ident": 2569,
+  "slug": "native-redeploy-earned-stock",
+  "verdict": "Depot stock repaired every isolated fault by eight but restored no role due then and one by twelve.",
+  "bundle_sha256": "58de328723348de9582bd033defe53736a1da48352cd962a22fef883b4791bd6",
+  "bytes": 14421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
