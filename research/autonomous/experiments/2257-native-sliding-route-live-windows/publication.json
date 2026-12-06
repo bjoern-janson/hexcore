@@ -1,0 +1,11 @@
+{
+  "ident": 2257,
+  "slug": "native-sliding-route-live-windows",
+  "verdict": "mixed",
+  "bundle_sha256": "e2969dc0289df4076f094f534d96c0b9f740a1523a9eb0ce61dc06f5575c42cd",
+  "bytes": 13804,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
