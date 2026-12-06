@@ -2403,3 +2403,4 @@ Consolidation 207 verified 2061–2070. A common physical program can remove dia
 | 2080 | [Real workload constraint and finish order](experiments/2080-native-metered-work-finish-order/) | Whole-family unconstrained demand defeats factorized readiness cues; actual total quota can make a truthful retained rank decision-relevant. |
 
 Consolidation 208 verified 2071–2080. [Paired future-menu and physical reserve evidence](calibration/paired-208/RESULT.md) separates useful old contact from authentic resource left. Resume at [2081](frontier/2081-protocol.md).
+| 2081 | [Actual deficit-operated reserve](experiments/2081-native-flow-deficit-gate/) | Same-window true deficit flow replaces fixed reserve partition; weak binary/delayed feedback and local lane first-fit can miss active duty. |

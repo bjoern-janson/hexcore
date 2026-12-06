@@ -1,0 +1,11 @@
+{
+  "ident": 2081,
+  "slug": "native-flow-deficit-gate",
+  "verdict": "Immediate true local flow obviates an allocation timetable only in a physically connected, correctly metered interval; finite timing, spills and real lane choices defeat.",
+  "bundle_sha256": "7733ec61e368c1b69dfe432215f189bea262ed8837f25218b89562c1abb9ab9e",
+  "bytes": 12805,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
