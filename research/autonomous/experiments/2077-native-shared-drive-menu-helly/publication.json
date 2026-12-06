@@ -1,0 +1,11 @@
+{
+  "ident": 2077,
+  "slug": "native-shared-drive-menu-helly",
+  "verdict": "Real time/work menus produce an exact triple with no common early nudge though every pair overlaps. One oracle choice bit differs from physically observing B alone.",
+  "bundle_sha256": "21cc92b36ba307bcf0ee8c69f46f80b256674f4f530d9ceb05991af9ca857744",
+  "bytes": 9216,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
