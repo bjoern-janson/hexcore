@@ -1,0 +1,11 @@
+{
+  "ident": 2089,
+  "slug": "native-flow-old-traversal-rate",
+  "verdict": "True old rate reveals flexibility when earlier flow actually exercises routes, but exact degrees are not sufficient for a three-way later allocation.",
+  "bundle_sha256": "6a5ac95d6b27ad9acd9ea9fdbb2e8f405f524551d06413a76db5079cb6ba45f2",
+  "bytes": 9807,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
