@@ -2432,3 +2432,4 @@ Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/p
 | 2103 | [Physical deferral frontier](experiments/2103-native-flow-physical-deferral-frontier/) | One genuine wait position does not imply a short enough response horizon; exact irrevocable star constraints. |
 | 2104 | [Actual post-revelation mounting rate](experiments/2104-native-flow-deferral-commit-rate/) | Late observation can spend one of the slots needed for response; the known horizon and actual mounting rate both remain. |
 | 2105 | [Exact modular witness normalization](experiments/2105-native-ed-modp-normalization/) | A nonzero field count becomes an exact indicator only through a paid normalization interface; shared witnesses defeat replica equivalence. |
+| 2106 | [Actual neutral paid staging](experiments/2106-native-flow-neutral-paid-staging/) | Physically portable prework reduces a late peak without foreknowledge; per-part limits and final stroke remain. |
