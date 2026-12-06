@@ -1,0 +1,11 @@
+{
+  "ident": 2424,
+  "slug": "native-development-service-export-native-collision-neutral-return",
+  "verdict": "Ordinary retained-work trade; no novel machinery",
+  "bundle_sha256": "bc8a84c6c2bd11b81edacb1b49228746dc85af6172047e9b8b6fcbcb499263e5",
+  "bytes": 37130,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
