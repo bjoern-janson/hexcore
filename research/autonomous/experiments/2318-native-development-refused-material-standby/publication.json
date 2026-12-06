@@ -1,0 +1,11 @@
+{
+  "ident": 2318,
+  "slug": "native-development-refused-material-standby",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "78564147bdf4ec2c639a3a714df3b7d48cbd024b9403e6a073e160e597082417",
+  "bytes": 33541,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
