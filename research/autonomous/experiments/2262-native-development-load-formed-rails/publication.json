@@ -1,0 +1,11 @@
+{
+  "ident": 2262,
+  "slug": "native-development-load-formed-rails",
+  "verdict": "Negative",
+  "bundle_sha256": "4e84868eca77ced6ebe19f1b0359456458ff7eef0bc510747fc89b315b424571",
+  "bytes": 80503,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
