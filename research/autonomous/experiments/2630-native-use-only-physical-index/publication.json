@@ -1,0 +1,11 @@
+{
+  "ident": 2630,
+  "slug": "native-use-only-physical-index",
+  "verdict": "Indexing during genuine old movement can replace a separate stroke only with old support, fit/time and physically concurrent effort, conventional cam tied.",
+  "bundle_sha256": "00809cf16c1611f6e151cca29f43210fdb220374f74c7a15b76d5d033eff77a8",
+  "bytes": 21245,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
