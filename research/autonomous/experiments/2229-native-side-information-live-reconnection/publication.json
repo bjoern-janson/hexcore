@@ -1,0 +1,11 @@
+{
+  "ident": 2229,
+  "slug": "native-side-information-live-reconnection",
+  "verdict": "mixed",
+  "bundle_sha256": "9c16a3f3f44b17f0f758c2ab703ffba3892a53ab72d97ebe775a913d81b91d07",
+  "bytes": 12231,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
