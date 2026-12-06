@@ -1,0 +1,11 @@
+{
+  "ident": 2288,
+  "slug": "native-development-rendezvous-association",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "83ebf197d4cfa704b5ccf60d6ae3fa14bd7620a3699d8d7960545c7567f72416",
+  "bytes": 4873851,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
