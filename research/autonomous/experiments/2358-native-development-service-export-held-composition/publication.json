@@ -1,0 +1,11 @@
+{
+  "ident": 2358,
+  "slug": "native-development-service-export-held-composition",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "48b0f8078c78c3d4aa19ec3c2816912e2c771ded451f68a2639a4a22c0b87d6a",
+  "bytes": 38615,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
