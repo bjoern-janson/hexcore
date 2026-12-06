@@ -1,0 +1,11 @@
+{
+  "ident": 2374,
+  "slug": "native-development-service-export-causal-margin",
+  "verdict": "Exact physical causal margin eliminates unnecessary holds until the first invalidating return; ordinary exclusion explains",
+  "bundle_sha256": "9e8b0417789697096a5e1cce4787e041c9ef47d3cd0fe1743b24d31449864f0d",
+  "bytes": 124433,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
