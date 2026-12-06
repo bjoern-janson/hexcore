@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [224](consolidations/224.md), through Study 2240.
-2. Start from the latest unfinished study in the ledger, or the 2241 frontier below if there is no later study. Consolidate again at 2250, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [225](consolidations/225.md), through Study 2250.
+2. Start from the latest unfinished study in the ledger, or the 2251 frontier below if there is no later study. Consolidate again at 2260, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -696,3 +696,7 @@ Remove atomic-cutover privilege from the ordinary vacancy proof. Freeze actual o
 ## 2241 next independent substrate
 
 Distinguish a borrowed reversible bit that can be returned from one that must remain continuously usable by an older caller. Test exact reversible circuits and clean versus arbitrary-initial-state temporary physical lines at matched primitive gates. Compare actual transient work and service preservation against conventional reversible circuit synthesis. Do not equate return at the end with unbroken service, or count promised temporary capacity if an old task can observe its intermediate state.
+
+## 2251 next discriminating test
+
+Ask what actual information certifies two physically unavailable input states before borrowing their parity capacity. Compare authorised point admission tests to a true fiber-wide diagnostic, and distinguish observing valid words from possessing the right to certify their absence. Keep the genuinely frozen controls and exact correction; don't let knowing a world label stand in for constructing the physical correction.
