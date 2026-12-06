@@ -1,0 +1,11 @@
+{
+  "ident": 2625,
+  "slug": "native-acquired-transition-cascade",
+  "verdict": "Previously useful contacts acquire real composite state transition; straight physical command ties ordinary macro and moves two physical ticks.",
+  "bundle_sha256": "ba58570cc3a5f0e4a49ea151e265496f59ebb2181a806f6f4e39d8fddae74a3e",
+  "bytes": 162750,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
