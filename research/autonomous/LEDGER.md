@@ -2535,3 +2535,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2177 | Actual retained route-bit ablation | Suffix alignment eliminates the separate mode bit without a wider decoder or an extra slot. | [Evidence](experiments/2177-route-opaque-stateless/) |
 | 2178 | Installed opaque decoder transfer | Four more routes work with a new sender, but one feasible route requires changing the decoder. | [Evidence](experiments/2178-route-code-transfer/) |
 | 2179 | Actual append-only decoder repair | Two tables have the same 38 free words; only the redesigned layout can extend without breaking old meanings. | [Evidence](experiments/2179-route-append-only/) |
+| 2180 | Fixed ingress rewiring control | Every seven-wire permutation failed for both exact installed decoders despite free reprogramming being feasible. | [Evidence](experiments/2180-route-ingress-rewire/) |

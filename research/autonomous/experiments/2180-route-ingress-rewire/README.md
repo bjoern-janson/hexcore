@@ -1,0 +1,7 @@
+# 2180 · No passive wire permutation substitutes for the missing decoder capacity
+
+All 5,040 fixed permutations were tested independently for each installed 90-word decoder. Not one admits a causal sender for the new (1,4,2) route, even with separate physical ingress wiring and no requirement that the new wiring preserve raw old requests. Consequently no same-phase-only permutation, simple swap, or common ingress preserving the old traffic repairs it either. Returning the incoming seven positions in a different order does not create the absent late alternatives within a prefix.
+
+The exact test grants the sender the chosen permutation and window, accepts only mature existing receiver meanings, then works backward: each (first,second) history needs a prefix whose allowed suffixes cover all three final labels, and each first value needs a common earlier bit across all its middle alternatives. The independent implementation permuted literal seven-bit inputs through the old decoder and enumerated the actual groups. Free receiver reprogramming remains sufficient (2178), and append-only assignment works for the redesigned decoder under the same channel (2179). No recorded binding was changed.
+
+This defeats the seventh-bit rewiring-only alternative, not arbitrary combinational adapters. Such adapters would add their own computation, installed mapping, route selection and buffering, rather than make the cost disappear. Replay with `sh replay.sh`.

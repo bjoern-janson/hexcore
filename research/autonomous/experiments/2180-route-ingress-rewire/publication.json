@@ -1,0 +1,11 @@
+{
+  "ident": 2180,
+  "slug": "route-ingress-rewire",
+  "verdict": "No fixed wiring permutation rescues either installed code under the new physical release windows.",
+  "bundle_sha256": "03e45c4597932928a417a270b7591b4149569787b8d1fc414ec76c2b8a646ef4",
+  "bytes": 29235,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
