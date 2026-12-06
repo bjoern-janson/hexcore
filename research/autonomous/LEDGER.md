@@ -2377,3 +2377,5 @@ Consolidation 205 verified 2041–2050 and distinguished truthful passage, forme
 | 2058 | [True diagnostic/service overlap](experiments/2058-native-signed-wave-service-margin/) | An honest prior pass can leave no safe positive diagnostic tap; observable slack, finite gap and physical authority are independently essential. |
 | 2059 | [Actual post-service wave reserve](experiments/2059-native-signed-wave-after-service-reserve/) | Historical phase can recover the old pair while real consumed energy still prevents re-emission. Exact common action and stored evidence differ. |
 | 2060 | [Common physical energy preparation](experiments/2060-native-signed-wave-option-energy-split/) | Both future alternatives have a sharp energy floor per known state; in an actual hidden two-form family no shared true orientation preserves even individually feasible options. |
+
+Consolidation 206 verified 2051–2060 and distinguished truthful evidence, safe intermediate duty and physical reserve; see [archives and genuine phased comparison](calibration/paired-206/RESULT.md). Resume from [2061](frontier/2061-protocol.md).

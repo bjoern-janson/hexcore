@@ -644,3 +644,6 @@ Latest verified [Consolidation 204](consolidations/204.md) ends at 2040. Resume 
 
 ## Current: 2051, can genuine reverse work reinforce formed rather than erase capacity?
 Latest verified [Consolidation 205](consolidations/205.md) ends at 2050. Resume the [frozen 2051 protocol](frontier/2051-protocol.md). Test literal compressive contact and actual support geometry instead of granting absolute-value updating as an abstract rule; old/new load and retained capacity must both be actual. Next consolidation at 2060; routine replay is not a study. External global coefficient verification remains unresolved.
+
+## Current: 2061, can old work expose a genuinely reusable operation?
+Latest verified [Consolidation 206](consolidations/206.md) ends at 2060. Resume the [frozen 2061 protocol](frontier/2061-protocol.md) using an independent finite transducer and real callable authority, separated from old receipts and future unknown relabel. Compare exact conventional planning and causal holdout, predeclare defeat for supplied operator structure. Next consolidation at 2070; routine replay is not a study. External global coefficient verification remains unresolved.

@@ -573,3 +573,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A true old load used once does not prove a neutral site for other independently legal loads. Exact response can be too small to observe; combined pulses may cancel or require more real peak/time.
 - Honest end transfer or strongest time-domain echo does not report later hidden shape or an executable repair path; losing true orientation can defeat common preparation despite all named worlds individually feasible.
 - Immediate real open passage does not imply true clear standby, and a successfully returned load may erase the very state that made it possible. [Evidence](consolidations/205.md).
+
+## 206 · Defeated substitutions
+- Physically reinforced clearance is not the ability to seal a chosen route. Actual direction switch or paid reset can be separately required; viable preparation for each later case need not share one admissible early geometry.
+- A true positive service receipt may leave none of the necessary sensor margin; a squared comparison can cost more actual energy than two signed reads. Swapping the real productive roles to measure gain can interrupt service.
+- Accurate signed differential or actual old work quantity can forget the original sum phase. Even known exact pair and sign cannot re-create already consumed physical energy; a passive gain is a real action, not an inferred label.
+- In the external calibration, sharing independent internal selectors is not equivalent to including actual shared exterior payload wires. Do not equate exact pointwise operators with marginal passing totals or uniformly occupied output addresses. [Consolidation 206](consolidations/206.md).

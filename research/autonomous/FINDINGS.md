@@ -554,3 +554,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - Reusable physical cues belong to admitted work, true observability and rated paths. Exact terminal AND and calibrated nearest echo remove separate measurements only where the actual query does not need lost distinctions.
 - Productive real passage may form usable material clearance without retaining an external clip. Actual compliant constitutive law, powered work and later lifetime remain; true reverse can consume it without any false status report.
 - Pre-late honest count may fail where site-specific knowledge is essential. True shared cargo can remove a second trip only with correct ordered physical pickup, capacity and timing. [Consolidation 205](consolidations/205.md).
+
+## 206 · Surviving scopes
+- A real mirrored contact can reinforce existing geometry with useful reverse work where slipping only avoids erosion; whether maintaining both directions is a strength depends on later allowed physical operations.
+- A genuine positive receipt can replace a separate presence check where the measured contrast has proven common gain and sign scope. True compared signals can share an actual receiver to remove an unknown gain without measuring it independently, but physical routing and continuing power remain.
+- Sharp actual energy bounds distinguish per-world alternatives, true common preconfiguration and genuinely simultaneous demands. Knowing both currently feasible endpoints does not give a feasible intermediate supporting state.
+- Signed missing-address cancellation removes one distinctness tensor use under the exact model and preserved independent selectors; no external bound is applied to Hexcore. [Consolidation 206](consolidations/206.md).
