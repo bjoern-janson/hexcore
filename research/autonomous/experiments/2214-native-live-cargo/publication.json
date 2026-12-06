@@ -1,0 +1,11 @@
+{
+  "ident": 2214,
+  "slug": "native-live-cargo",
+  "verdict": "mixed",
+  "bundle_sha256": "fc3eb47c20dba09f9368b5f82f29b18e21148059cd5d811ca1b46845a6c50478",
+  "bytes": 81052,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
