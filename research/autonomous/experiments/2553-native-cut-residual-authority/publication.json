@@ -1,0 +1,11 @@
+{
+  "ident": 2553,
+  "slug": "native-cut-residual-authority",
+  "verdict": "exact physical motion conserves cut authority modulo current side; rooted (2,1) prices one future deletion",
+  "bundle_sha256": "0306bb4a7fd84cccb2000f717d8bcac48534c80040919c6b0cf2e62429945529",
+  "bytes": 10883,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
