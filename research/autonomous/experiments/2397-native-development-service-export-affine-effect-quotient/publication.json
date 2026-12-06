@@ -1,0 +1,11 @@
+{
+  "ident": 2397,
+  "slug": "native-development-service-export-affine-effect-quotient",
+  "verdict": "Physically differing effects can match old task without matching later observation or correction",
+  "bundle_sha256": "76e2ef52cda763ba5ec568b3dfd8faace91bc852704aa96922472d231d195af8",
+  "bytes": 69405,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
