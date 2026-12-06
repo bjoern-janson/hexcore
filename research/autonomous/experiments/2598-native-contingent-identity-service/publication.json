@@ -1,0 +1,11 @@
+{
+  "ident": 2598,
+  "slug": "native-contingent-identity-service",
+  "verdict": "Blind work reaches both physical candidates by six, paid identity read by five, and known identity cannot replace actual subberth access.",
+  "bundle_sha256": "1657482ba8b4e4caa423dddb0802cdb6f75bd6217659abec305946f900169719",
+  "bytes": 11826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

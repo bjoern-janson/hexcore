@@ -1,5 +1,5 @@
 # Research frontier
 
-Study 2597: counts and known initial state give exact directions at every obtained placement on the two trees, not on the supplied DAG with an undirected cycle. Even complete direction bits plus true occupied sites do not distinguish named readiness; on the actual earned path a fresh C visit can take one or four in those identical observables.
+Study 2598: physically serve both candidates by six without knowing C; a paid genuine identity read meets five; if the fixture cannot access a specific occupant of a full bay, the harder task fails even with a true name. Separate name identification from physical occupant selection.
 
-Next: use the actual equal-observable pair to test an affordable real task policy. Is there one physically executable unlabelled action plan that serves whichever is C before the deadline, or does paid local identity observation/its timing matter? Compare deliberately serving both candidates, retaining a genuine role receipt, and already-known cheap baseline. If ambiguity is present but no separate recognition is needed, preserve that as a mechanism elimination, not just a missing sensor.
+Next: test whether ordinary placement/order in the real two-position bay supplies the required positional move without an independent index register. Compare fixed arrival-order policies with actual indistinguishable histories, preserve repeated roles and return-only work, and price the geometry and ordering. If the simple stack or queue fully matches, retain the elimination; do not invent a global selector.

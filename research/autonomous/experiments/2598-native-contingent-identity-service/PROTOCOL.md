@@ -1,0 +1,3 @@
+# 2598 · Does real work need knowing which worker is C?
+
+Use the genuinely reached equal-observable pair from 2597 with the same developed path, occupied sites and actual gate bits but different names. Do not prescribe an observation just because a difference exists. Compare physically serving all eligible candidates, a meaningful acknowledgement from the actual task, and a separately paid identity read. Distinguish inability to infer names, inability to act before the deadline, and a simple plan that works without identification. Give strongest ordinary motion and observation controls their actual budget; no free chooser at a shared bay or count-indication treated as a name.
