@@ -1,0 +1,11 @@
+{
+  "ident": 2346,
+  "slug": "native-development-dormant-change-discovery",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "4e2f4e18a589a9e48f9e1802ea1bd35e541f7189eced64a987cc5e5cef1e421d",
+  "bytes": 506878,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
