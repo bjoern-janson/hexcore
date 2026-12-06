@@ -1,0 +1,11 @@
+{
+  "ident": 2551,
+  "slug": "native-passage-formed-authority",
+  "verdict": "actual passage can build its own return permission under a tree cut invariant; independent carriers and cycles defeat it",
+  "bundle_sha256": "7eaf40edc1d966803a7fa87fb48c9616ee3cbcc3285e1e1362d9da44ac0fc9a7",
+  "bytes": 20749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
