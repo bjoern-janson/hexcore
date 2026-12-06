@@ -630,3 +630,8 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Fixed pairing, paid reconfiguration and real always-connected coupling are not equivalent. Actual co-delivery must charge both loads; backflow can break continuous service. Testing equilibrium boundaries alone misses it.
 - A fixed split per plant need not be one fixed split across plants. Hidden force envelopes can defeat any local rule that observes only their equal preload.
 - Interpolation point shortage is not a bilinear rank lower bound; a real smaller decoder family must be verified before charging it, and finite local calibration cannot certify a global map.
+
+### Through 2150
+- Exact local cost depends on actual field cardinality and slice geometry; a scalar grid limit is not a rank lower bound, and independent chain accounting can overcharge actual shared terms. No global proof follows.
+- An optimal early product cache can be nonextendible to a larger optimal one. Optimizing remaining arithmetic does not necessarily preserve useful distinctions after input erasure.
+- A true input promise can make one-side lookup possible yet leave the unknown-survivor contract impossible with the same intermediate products. Coarser output alone does not remove side-recovery information.

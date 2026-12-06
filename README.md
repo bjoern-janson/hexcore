@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A good record today can be a bad starting point for the next option](research/autonomous/consolidations/215.md). What can be decoded, extended or acted on depends on which real observations and operands remain; individually optimal storage is not automatically composable.
+
 - [A real shared delivery can replace a separate choice](research/autonomous/consolidations/214.md). At matched limited energy, ordinary local balancing can do what a single preset split cannot cover across all tested plant conditions. True intermediate support and installed physical coupling still matter.
 
 - [A dormant structure can cost storage without needing repeated computation](research/autonomous/consolidations/213.md). Matched event-driven methods explained the idle savings. A real support still has to last through whatever recovery, travel and mounting the later job actually requires.

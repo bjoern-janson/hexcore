@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [214](consolidations/214.md), through Study 2140.
-2. Start from the latest unfinished study in the ledger, or the [2141 frozen field-sensitive decoder frontier](frontier/2141-protocol.md) if there is no later study. Consolidate again at 2150, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [215](consolidations/215.md), through Study 2150.
+2. Start from the latest unfinished study in the ledger, or the [2151 frozen linear record frontier](frontier/2151-protocol.md) if there is no later study. Consolidate again at 2160, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -677,3 +677,6 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 
 ## Current: 2141, prove or defeat the finite decoder field-cost gap
 [Paired 214](calibration/paired-214/RESULT.md) separates individually calibrated controls from a common law. Continue with the [frozen field-sensitive frontier](frontier/2141-protocol.md); next consolidation at 2150.
+
+## Current: 2151, test what a linear-only register can share
+[Paired 215](calibration/paired-215/RESULT.md) shows genuine old cache mixtures that are hard to extend; continue with [the frozen exact joint linear interface](frontier/2151-protocol.md). Next consolidation at 2160.

@@ -2497,3 +2497,8 @@ Consolidation 214 verified 2131–2140. [Paired physical calibration](calibratio
 | 2148 | [Residual menu of genuinely retained products](experiments/2148-native-sun-dormant-products-residual-role/) | Saving a second product buys no worst-case reduction; erased inputs can make apparently available decoder choices unreachable. |
 | 2149 | [Which input survives real release](experiments/2149-native-sun-asymmetric-release-products/) | A genuine promise enables side-specific recovery, but no four-product bundle covers unknown surviving side. |
 | 2150 | [Exact joint record for uncertain future recovery](experiments/2150-native-sun-valued-joint-recovery-code/) | An actual five-bit binary record preserves both kinds of future use, strictly between either alone and their concatenation. |
+
+Consolidation 215 verified 2141–2150. [Paired residual information evidence](calibration/paired-215/RESULT.md) separates old cache quality, expandability and future exact recovery. Resume at [2151](frontier/2151-protocol.md).
+
+| Study | Evidence | Bounded outcome |
+|---:|---|---|
