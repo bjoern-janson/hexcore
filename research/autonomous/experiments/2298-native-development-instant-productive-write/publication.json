@@ -1,0 +1,11 @@
+{
+  "ident": 2298,
+  "slug": "native-development-instant-productive-write",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "f87978e49d6a0b05c976ac9cac65e48ac388b623614db7f171e5caadedc40490",
+  "bytes": 5056500,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
