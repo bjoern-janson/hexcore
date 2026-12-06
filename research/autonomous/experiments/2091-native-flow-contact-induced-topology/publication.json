@@ -1,0 +1,11 @@
+{
+  "ident": 2091,
+  "slug": "native-flow-contact-induced-topology",
+  "verdict": "Contact-triggered rewiring beats fixed slots under genuine stress but ties a label-free failure rotor and loses to random equal-capability reattachment. No laminar formation.",
+  "bundle_sha256": "5bbfa7a0061cddef54e9785188c5c3b87c448b4dd2dc4c2af04425b8ed5b632a",
+  "bytes": 116129,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
