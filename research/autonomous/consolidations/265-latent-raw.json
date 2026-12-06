@@ -1,0 +1,182 @@
+{
+  "archival": [
+    {
+      "b": 2,
+      "c": 2,
+      "scope": "B",
+      "entry": "5/4",
+      "entry_ok": false,
+      "whole": false
+    },
+    {
+      "b": 2,
+      "c": 2,
+      "scope": "C",
+      "entry": "5/4",
+      "entry_ok": false,
+      "whole": false
+    },
+    {
+      "b": 3,
+      "c": 2,
+      "scope": "B",
+      "entry": "1",
+      "entry_ok": true,
+      "whole": true
+    },
+    {
+      "b": 3,
+      "c": 2,
+      "scope": "C",
+      "entry": "13/12",
+      "entry_ok": false,
+      "whole": false
+    },
+    {
+      "b": 2,
+      "c": 3,
+      "scope": "B",
+      "entry": "13/12",
+      "entry_ok": false,
+      "whole": false
+    },
+    {
+      "b": 2,
+      "c": 3,
+      "scope": "C",
+      "entry": "1",
+      "entry_ok": true,
+      "whole": true
+    },
+    {
+      "b": 3,
+      "c": 3,
+      "scope": "B",
+      "entry": "5/6",
+      "entry_ok": true,
+      "whole": true
+    },
+    {
+      "b": 3,
+      "c": 3,
+      "scope": "C",
+      "entry": "5/6",
+      "entry_ok": true,
+      "whole": true
+    }
+  ],
+  "forward": [
+    {
+      "history": [
+        "B",
+        "C"
+      ],
+      "scope": "B",
+      "state": [
+        2,
+        2
+      ],
+      "both_old": true,
+      "keep": false,
+      "reset": false
+    },
+    {
+      "history": [
+        "B",
+        "C"
+      ],
+      "scope": "C",
+      "state": [
+        2,
+        2
+      ],
+      "both_old": true,
+      "keep": false,
+      "reset": false
+    },
+    {
+      "history": [
+        "Bp",
+        "C"
+      ],
+      "scope": "B",
+      "state": [
+        3,
+        2
+      ],
+      "both_old": true,
+      "keep": true,
+      "reset": false
+    },
+    {
+      "history": [
+        "Bp",
+        "C"
+      ],
+      "scope": "C",
+      "state": [
+        3,
+        2
+      ],
+      "both_old": true,
+      "keep": false,
+      "reset": false
+    },
+    {
+      "history": [
+        "B",
+        "Cp"
+      ],
+      "scope": "B",
+      "state": [
+        2,
+        3
+      ],
+      "both_old": true,
+      "keep": false,
+      "reset": false
+    },
+    {
+      "history": [
+        "B",
+        "Cp"
+      ],
+      "scope": "C",
+      "state": [
+        2,
+        3
+      ],
+      "both_old": true,
+      "keep": true,
+      "reset": false
+    },
+    {
+      "history": [
+        "Bp",
+        "Cp"
+      ],
+      "scope": "B",
+      "state": [
+        3,
+        3
+      ],
+      "both_old": true,
+      "keep": true,
+      "reset": false
+    },
+    {
+      "history": [
+        "Bp",
+        "Cp"
+      ],
+      "scope": "C",
+      "state": [
+        3,
+        3
+      ],
+      "both_old": true,
+      "keep": true,
+      "reset": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+2641 af020b9af89ecfd772ccb36913513043b4d07c8f Verified 1200 fixtures, 7200 arm verdicts by concrete-world forward policy constructor.
+2642 27b628bcdb17637fac2a477112564e33c8f351e8 Verified 3,840 fixture rows, 38,400 verdicts via concrete-world contingent-policy recursion.
+2643 148e80f26c9e774751ec2d8e2925864edf9adb73 Verified 3,456 decisions via trace-parity derivation and backward policy search.
+2644 93d267b1396e5eeef07cf38c3b5b6ef796a0ec3f Verified 648 cells and 3240 capacities by macro-step game.
+2645 5173b2f20bf30294868dbef6c71dcdd2b29ba3d6 Verified 2,592 arm cells through rational series reduction and reverse search.
+2646 ef83d2c0fc7855d5b183c2228c449d6733b50ce8 Verified 1,728 arm/horizon cells by rational critical points and reverse reach.
+2647 1c22381b1f69080626fa238767d256eb606ffd6f Verified 2,688 rows by symbolic B elimination, polynomial extrema and direct final force balance.
+2648 b898ca1ab987c4e7a145791ea2ed564476fbf108 Verified 17,496 trajectories by independent signed-force balances and resource/custody replay.
+2649 aa96e128938836a600be5149ed7cb0ca1d0cf039 Verified 1,440 cells via binary schedule enumeration and tick-by-tick capacity.
+2650 ff3cfc7950f8425b82ce444df5df984cd783fe9d Verified 9,000 trajectories via rational force extrema and exhaustive stock placement.
+Verified 10 pinned files; all ten independent archive replays passed.

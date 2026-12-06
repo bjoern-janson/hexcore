@@ -1,0 +1,1 @@
+16 retrospective and 16 forward verdicts verified; ready-state mapping and two boundary force checks agree.
