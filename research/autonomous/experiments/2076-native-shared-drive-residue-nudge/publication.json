@@ -1,0 +1,11 @@
+{
+  "ident": 2076,
+  "slug": "native-shared-drive-residue-nudge",
+  "verdict": "A minimum unilateral phase nudge can replace second home stops in declared scopes; residue certifies existence but not affordability, and true later calibration cannot undo committed physical choice.",
+  "bundle_sha256": "20c2f8e27d93a1bf942a6ea7c49edee27d52d02c9f2444c4656ec0287811127d",
+  "bytes": 11505,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
