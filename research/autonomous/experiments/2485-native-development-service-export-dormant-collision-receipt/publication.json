@@ -1,0 +1,11 @@
+{
+  "ident": 2485,
+  "slug": "native-development-service-export-dormant-collision-receipt",
+  "verdict": "Real local overlap flag restores key clue under parallel delivery and private blackout; generic waited-too-long flag aliases. Unknown order defeats it; ordinary occupancy latch matches.",
+  "bundle_sha256": "b08ca91e717430f91862b6886dd94e57ac0c848beb890eb3f33ea50b5cad9754",
+  "bytes": 22859,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

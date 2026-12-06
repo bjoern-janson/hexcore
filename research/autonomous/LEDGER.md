@@ -2846,3 +2846,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2482 | Priced next-task notice | Ordinary task-blind response matches free cue at worst-case; paid query does not improve, common start remains |
 | 2483 | Physical wake from a prior old stroke | Ordinary arrival-driven push matches; already-paid wake can beat a new trip, but irrelevant responses contend |
 | 2484 | Source and freshness after physical merge | Known contiguous queue order can distinguish histories that faster dedicated docking aliases; explicit epoch metadata costs capacity |
+| 2485 | Physical local overlap mark | Occupancy receipt preserves a useful cue without shared blockage; generic wait and unknown tie order defeat |
