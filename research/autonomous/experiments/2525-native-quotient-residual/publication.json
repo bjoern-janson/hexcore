@@ -1,0 +1,11 @@
+{
+  "ident": 2525,
+  "slug": "native-quotient-residual",
+  "verdict": "ordinary quotient legitimately frees a permit; future splitting needs provenance and real actuator capacity",
+  "bundle_sha256": "9343ee3a4323e1342b43cd559b2f2b26ff42813e589c045067c6bca463de8980",
+  "bytes": 10405,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

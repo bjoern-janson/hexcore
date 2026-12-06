@@ -1,0 +1,10 @@
+# 2525 · An exact quotient can save a live permit and lose the next split
+
+Two routes deliver the same old value. Replacing them by one genuinely releases a permit for an independent live flow. It also erases which four upstream mouths belonged to which former route unless that relationship remains in actual physical geometry or a retained record. The future job “deliver the same value again” needs neither record nor split. Restoring a historical split requires both. At two total permits, with the independent flow live, even a perfect record cannot perform the split without another real permit.
+
+Exact bounded code search on 14 possible nonconstant assignments:
+- With no retained side marks, the original labeled split needs all 14 record states, whereas an unlabeled split needs only seven. This ordinary quotient is valid only when swapping the two historical roles is allowed.
+- With two actual side marks and four available working ticks (before any additional permit acquisition cost), restoring the exact labeled split requires at least eight record states; the unlabeled split needs five. With five working ticks those become five and four, respectively. All side marks are independently paid stored bits and serial reads; this is not a reduction in total retained state relative to the raw four-bit assignment.
+- Raw labels do not rescue a three-tick deadline for labeled repair even with immediate permit: some worlds really require three moves plus a commit. Conversely, fixed named actuation may work without identifying a historical role when that additional output is not owed. The code/correction criterion must follow actual obligations.
+
+The early topology quotient removes one current route legitimately, not the later need for provenance and physical workspace. Ordinary partition and scheduling account for every result. Independent exhaustive programming verifies 72 retention/time scopes, optimal alphabet covers and all actual certificate classes. Run `sh replay.sh` (Python standard library, sha256sum).
