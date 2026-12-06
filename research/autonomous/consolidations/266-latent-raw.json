@@ -1,0 +1,102 @@
+{
+  "retrospective": [
+    {
+      "stock": "1110",
+      "goal": 0,
+      "typed": 0,
+      "universal": 1
+    },
+    {
+      "stock": "1110",
+      "goal": 1,
+      "typed": 0,
+      "universal": 1
+    },
+    {
+      "stock": "2100",
+      "goal": 0,
+      "typed": 1,
+      "universal": 1
+    },
+    {
+      "stock": "2100",
+      "goal": 1,
+      "typed": 1,
+      "universal": 1
+    },
+    {
+      "stock": "1200",
+      "goal": 0,
+      "typed": 0,
+      "universal": 1
+    },
+    {
+      "stock": "1200",
+      "goal": 1,
+      "typed": 0,
+      "universal": 1
+    },
+    {
+      "stock": "0003",
+      "goal": 0,
+      "typed": 1,
+      "universal": 1
+    },
+    {
+      "stock": "0003",
+      "goal": 1,
+      "typed": 1,
+      "universal": 1
+    }
+  ],
+  "prospective": [
+    {
+      "edge": "04",
+      "goal": 0,
+      "retained": 1,
+      "unmounted": 0
+    },
+    {
+      "edge": "04",
+      "goal": 1,
+      "retained": 0,
+      "unmounted": 0
+    },
+    {
+      "edge": "02",
+      "goal": 0,
+      "retained": 0,
+      "unmounted": 0
+    },
+    {
+      "edge": "02",
+      "goal": 1,
+      "retained": 1,
+      "unmounted": 0
+    },
+    {
+      "edge": "03",
+      "goal": 0,
+      "retained": 0,
+      "unmounted": 0
+    },
+    {
+      "edge": "03",
+      "goal": 1,
+      "retained": 0,
+      "unmounted": 0
+    },
+    {
+      "edge": "24",
+      "goal": 0,
+      "retained": 0,
+      "unmounted": 0
+    },
+    {
+      "edge": "24",
+      "goal": 1,
+      "retained": 0,
+      "unmounted": 0
+    }
+  ]
+}

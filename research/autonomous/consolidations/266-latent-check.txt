@@ -1,0 +1,3 @@
+Verified 16 archival and 16 prospective verdicts by independent physical edge-word enumeration.
+Archived typed/universal: [4, 8]
+Forward retained/unmounted: [2, 0]

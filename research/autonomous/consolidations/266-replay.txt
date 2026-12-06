@@ -1,0 +1,11 @@
+2651 b1bfc77b4cc19747c35086a21d2d3386cd5bb046 Verified 20,480 cases by action-word closure and an independent reduced-path invariant.
+2652 8b7414a426d64c09c5351351e425dfd4f232720d Verified 36,000 cases by independent paid home-excursion decomposition.
+2653 cd419674fc5d1ea024ff88211b7f68c65d81c3b2 Verified 11,520 cases via backward age-state search.
+2654 f5d399f41ba98229a4db70d0d0649416148e1dd0 Verified 7,200 cells via common-prefix word closure and separate world suffixes.
+2655 c3e44d69112034ed4a8f661380a3131c2b8cc628 Verified 34,560 cells with separate prefix enumeration, world-specific suffixes and physical old/new scopes.
+2656 e036869895dd1c1d74cd5177288f9076db9386a3 Verified 8,640 cells by prefix closure and separate old-demand suffixes; physical carrier binding invariant.
+2657 703d72b889ee57adcef294a1137f340e475ea763 Verified 3,840 cells by backward trajectory checks; full closure from first result needs at least 3 empty hops.
+2658 a94b2a7ebc103d77ab93591d6e8112d102bdbe46 Verified 8,640 cells by backward physical path/resource search; optional paid manual uptake checked.
+2659 97679dd29a2c16ff3f7ea7f29b520bd6c5830aba Complete native scope: H/F/W 1/1/1 ({2: 5, 0: 10, 1: 10}, 1200) ; H/F/W 3/0/0 ({2: 5}, 120)
+2660 a7c907b4e62e2b3977710f22567a5f450a89a53b Verified 4,320 trajectories by backward timed word closure with paid open edges and old service.
+Verified 10 pinned files; all ten independent archive replays passed.
