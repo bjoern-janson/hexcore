@@ -1,0 +1,11 @@
+{
+  "ident": 2652,
+  "slug": "paid-closure",
+  "verdict": "Classical graph puzzle explains raw reach; phase shifts can slow even with fewer scheduled visits.",
+  "bundle_sha256": "49121b15c8c9392d527f2df0d63d340b3a7e1d5ef69a8ff535b13aea903f11e1",
+  "bytes": 108431,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

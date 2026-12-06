@@ -3015,3 +3015,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2649 | Paid real repair window | Current quiet cannot authorize a multi-tick stroke. Real continuing work elsewhere or true next reservation changes feasible histories; matched ordinary policy ties. 1,440 verified. |
 | 2650 | Strengthened service history | Actual higher past force installs later necessary real support, limiting live and reverse correction by direction; ordinary fixture ties and reclaim helps. 9,000 verified. |
 | 2651 | Composed contact | Tree shuttle words reduce to unique paths; independent empty positioning enables both otherwise order-constrained cycles. Ordinary assembler ties; 20,480 verified cells. |
+| 2652 | Paid loop closure | Classical graph puzzle with real home checkpoints matches acquired topology. Four-to-five tick period change can worsen shortest hidden-payload repair from 7 to 8. 36,000 independently checked. |
