@@ -1,0 +1,11 @@
+{
+  "ident": 2361,
+  "slug": "native-development-service-export-directed-residue",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "70bcbd91690bb5d4633e8ea66916513ee661fbf2d2a18425f88a038f3079ac06",
+  "bytes": 104804,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
