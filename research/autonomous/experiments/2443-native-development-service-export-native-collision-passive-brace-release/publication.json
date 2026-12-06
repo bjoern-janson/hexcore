@@ -1,0 +1,11 @@
+{
+  "ident": 2443,
+  "slug": "native-development-service-export-native-collision-passive-brace-release",
+  "verdict": "Passive contact supplies scoped release; ordinary unilateral hardware matches",
+  "bundle_sha256": "1a0b5db48e7c1f36956de51125d695580543357c30291707c8bd2eb0107ff61e",
+  "bytes": 57597,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
