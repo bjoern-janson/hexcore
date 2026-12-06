@@ -1,0 +1,11 @@
+{
+  "ident": 2267,
+  "slug": "native-development-mutable-port-phases",
+  "verdict": "Negative",
+  "bundle_sha256": "3f08937b4f6798ca1e190ec4ff728a8835a658af9ef6b1a585df50e263ca9951",
+  "bytes": 338227,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
