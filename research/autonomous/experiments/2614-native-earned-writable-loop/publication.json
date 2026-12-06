@@ -1,0 +1,11 @@
+{
+  "ident": 2614,
+  "slug": "native-earned-writable-loop",
+  "verdict": "A paid writable loop eventually reaches two states, but acyclic fitted contact achieves both unknown deliveries immediately. Conventional prefits strong; holding a live support can block formation.",
+  "bundle_sha256": "372159235b8b7b81a624ec0bbf1a82949794a9463a07c0c53164039dafebd787",
+  "bytes": 16968,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
