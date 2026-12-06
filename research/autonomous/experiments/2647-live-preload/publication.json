@@ -1,0 +1,11 @@
+{
+  "ident": 2647,
+  "slug": "live-preload",
+  "verdict": "At unit load no fixed seat suffices; two truly present temporary supports restore zero-rest crossing.",
+  "bundle_sha256": "5edf6a37f85f3a43a82e5c8e1fb9f79401c2497c5612629a58676a832f534586",
+  "bytes": 16087,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

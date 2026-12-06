@@ -3010,3 +3010,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2644 | Productive exit handoff | Forced custody transfer loses 12 original guarantees; true optional co-ride gains 9 in earlier-new arrival family, standard equal custody matches. 3,240 checked capacities. |
 | 2645 | Common load standby | Cheap coupling gives six cells over split, expensive coupling none; adaptive arms enlarge viable inherited starts, not fixed-design family. Independently verified 2,592 arm cells. |
 | 2646 | Live elastic stroke | Two safe endpoints fail at all strict interior fractions; continuous ramp loses 32 inherited states even without deadline; six clairvoyant-only families remain out of reach. 1,728 cells independently checked. |
+| 2647 | Live preload | Fixed seat fails opposite local strain bounds at unit load; two actual parallel parts can restore original geometry. A favorable low-load rest offset changes later operation. 2,688 exact checks. |
