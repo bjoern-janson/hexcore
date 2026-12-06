@@ -1,0 +1,11 @@
+{
+  "ident": 2435,
+  "slug": "native-development-service-export-native-collision-live-motion-mold",
+  "verdict": "Actual incumbent body can replace dedicated mold only at true physical overlap",
+  "bundle_sha256": "5db37fd2fd1e41c605ca972fd26d1a6c15b50cb2597d499a1d990d817b7a017c",
+  "bytes": 37492,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
