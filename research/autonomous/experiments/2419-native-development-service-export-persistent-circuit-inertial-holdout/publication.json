@@ -1,0 +1,11 @@
+{
+  "ident": 2419,
+  "slug": "native-development-service-export-persistent-circuit-inertial-holdout",
+  "verdict": "Actual changed inertial law defeats long old test traces while keeping nominal stable truth",
+  "bundle_sha256": "eafe3fb95f0634bc3e896faa5a85b1085c81a5beb77a455a2c6d28c046c75439",
+  "bytes": 10420,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,7 @@
+# 2419 · A truly different timing law hides behind long old pulses
+
+The archived three-test suite caught every tested integer transport-delay change. Under a new independent physical premise—one candidate-exclusive gate rejects short pulses at the *same nominal delay and stable truth*—it catches only 13 of 88 actual changed candidate configurations. All 72 earlier long-waveform histories together catch 15; 73 pass the entire old suite yet visibly diverge. The new short or independently interleaved histories catch all 88 in this bounded holdout. This is a genuine defeat of transfer, not of the earlier held-out transport result.
+
+In the recorded smallest witness, actual input 2 rises at tick 1 and returns at tick 2. At the original reference's tick 3 the transported pulse is a true observable; the changed candidate suppresses it, despite agreement after settling and on every old long trace in that configuration. Only the candidate-exclusive gate changes, with actual old reference left active. A discrete inertial event cancels an unelapsed pending output change upon input reversal; the stated rule is not a device-level claim for an arbitrary gate.
+
+Independent event scheduling (cancelled pending changes) agrees with the declared desired-window recurrence. No new test algorithm or empirical hardware safety claim. Run `sh replay.sh` (Python 3), optionally with the 2418 and 2415 evidence ZIPs in that order.
