@@ -1,0 +1,11 @@
+{
+  "ident": 2533,
+  "slug": "native-causal-notification-handoff",
+  "verdict": "ordinary overlap/retry/true old visit save distinct timed scopes; latest correctness does not pay intermediate duty",
+  "bundle_sha256": "f5057896a39736f48263e4a417db3fc84d7f4777bb20e77ea55b7c64986627a8",
+  "bytes": 35689,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

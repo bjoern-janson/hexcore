@@ -1,0 +1,9 @@
+# 2533 · A wake sent through a dying route is not a delivered correction
+
+A real source can change while a live consumer's notification authority moves. A one-shot event started on the old route is lost if that route closes before arrival. Actual overlap can keep the worker reachable, and a real source-side dirty bit can retry over the newly installed route. Both are ordinary protocol mechanisms on materially different resources: concurrent route use or persistent state and retransmission.
+
+Across 5,472 feasible-duration calendars, one-shot notifications support actual latest-state repair in 2,712 cases, paid make-before-break overlap in 4,216, a source dirty record with replay on new-route opening in 3,744, and piggyback on an already real old source visit in 3,639. The old-visit arm emits no additional notifications relative to one-shot, but trades for actual access, old-job timing and retained physical state. Overlap sends 9,450 packets instead of 6,894; retry source sends 11,178 with no acknowledgments (a different acknowledgment protocol would have to be costed). These counts do not represent equally equipped controllers. An exact polling authority can cover this grid, but each read still occupies the worker lane and this comparator uses full disclosed release calendars.
+
+Latest-state success is weaker than applying each intermediate version. With changes at ticks 0 and 2, an old route failing right before its initial receipt and a new connection open at tick 1 can deliver a replay at tick 2. That suffices to read the current second version by tick 3, while the first version's entire service window has already closed. No counting duplicate retransmissions or packet departures can restore the intermediate duty. All models continue to honor both ordinary old jobs when present.
+
+Run `sh replay.sh` (Python standard library, sha256sum). Independent packet transit and worker calendars verify 27,360 priced control cases.
