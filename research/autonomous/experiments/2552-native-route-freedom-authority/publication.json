@@ -1,0 +1,11 @@
+{
+  "ident": 2552,
+  "slug": "native-route-freedom-authority",
+  "verdict": "local passage reversal preserves destination reachability on fixed graphs; strict adjacency needs bilateral non-bridges and time remains real",
+  "bundle_sha256": "7b11665fd1b01ef498ad7452cd34f9c6e976fda226fa428187e017b87eb56893",
+  "bytes": 12514,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
