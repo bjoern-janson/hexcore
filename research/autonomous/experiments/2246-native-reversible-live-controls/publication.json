@@ -1,0 +1,11 @@
+{
+  "ident": 2246,
+  "slug": "native-reversible-live-controls",
+  "verdict": "bounded positive",
+  "bundle_sha256": "1396e548799401deeaa5c6467fdbad32119fddd38b6917bd400ceb6881c72b8f",
+  "bytes": 23905,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
