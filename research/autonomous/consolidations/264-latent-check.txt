@@ -1,0 +1,1 @@
+PASS: independently verified origin deadline and real receive-versus-act bounds on both paired eight-cell studies

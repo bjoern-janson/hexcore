@@ -448,3 +448,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## 263 · Role-neutral potential and same-act support
 
 [Consolidation 263](consolidations/263.md) finds a scoped positive for preserving unrelated singleton uses before their relevance is known, but independent composition can consume or hide the requisite state. Actual compatible maintenance/delivery can leave evidence or perform real alignment without a second explicit stroke; their support, fit, power and read paths remain. A true shared noncontingent first stage expands robust progress, while sharing independent finishes can destroy it. Ordinary archival control, guided movement and cam all match. Current evidence is stronger for the physical conditions of retained options than for autonomous acquisition of general operations.
+
+## 264 · What is left after acquiring the evidence?
+
+[Consolidation 264](consolidations/264.md) shows genuine old causal work can sometimes certify release and physically smaller reachable evidence can preserve current reads. A genuinely enabled future operation can invalidate a previously adequate quotient. Which external reports survive, whether the actual source is interpretable, and their independence matter. Even correct full identification can use the resources the new action needs. Ordinary diagnostics, codes and schedule tie; no autonomous selection or general adaptive power established. The next frontier seeks executable residual choice, not another static summary scheme.

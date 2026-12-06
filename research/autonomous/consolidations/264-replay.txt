@@ -1,0 +1,11 @@
+2631 642ec2683dc9da9b8399fbb2e511a220a48ede9c PASS: independently solved 5,376 typed re-use timing cells and both actual old-load futures
+2632 be1a4faca6344c072b2f94a6ec4a7ae487e253b6 PASS: independently solved 840 exact drain settings and all 68,040 timed old-traffic histories
+2633 bce5573ef74796589191cdc6161bf4c5b0eb377e PASS: independently solved 8,064 causal certificate policies over 653,184 timed old traffic cases
+2634 9528dfec2356057494b081efdc34b9d63f95a5a0 PASS: independently solved 32,400 scoped transfer cases by finite query signatures, actual age and true actuator separation
+2635 3c314495ee77c974b3eb83d2c6473b0de54a7209 PASS: independently enumerated old physical command traces and verified 15,360 timed dynamic quotient cases
+2636 022201038e55d14213b7e8235ed01464b84e6882 PASS: independently solved 1,344 old-side freshness modes over 20 real earlier histories each
+2637 2b29805d2cdf2351847507e52787ff4850cf1137 PASS: independent partition enumeration and timing verified 12,096 side-family/data/authority settings
+2638 7411952aabbea6e7bb66cba14c4ad2586de80b01 PASS: independently solved 17,280 origin/polarity/evidence-delay settings and exact 4/6/7/8 lower bounds
+2639 2515012f757eb6442c0f583f338af277469282ba PASS: independently solved 20,736 settings with actual prefix/loss and source-repetition fibers
+2640 dc7bc7e86739c79b6026140f6a99820486a25fe6 PASS: independently solved 41,472 actual report-and-actuation budgets, with exact finite observation classes
+Verified 10 pinned files; all ten independent archive replays passed.
