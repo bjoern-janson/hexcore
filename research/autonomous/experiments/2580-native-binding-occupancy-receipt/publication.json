@@ -1,0 +1,11 @@
+{
+  "ident": 2580,
+  "slug": "native-binding-occupancy-receipt",
+  "verdict": "Honest old occupancy can be more useful than fresh vacancy under a fixed nonrepeating work family; matched conventional admission and claim explain both physical comparators.",
+  "bundle_sha256": "586e1733e3c1801dbafe03bc32ead3add133c73666d5318165a550c624e118ef",
+  "bytes": 20278,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
