@@ -1,0 +1,11 @@
+{
+  "ident": 2405,
+  "slug": "native-development-service-export-atomic-circuit-safe-pilot",
+  "verdict": "Nonconsuming true pilot narrowly certifies compounds before constituent identification, but actual drift defeats",
+  "bundle_sha256": "6ab64799daf7d792c9122670edf55cf5772829b9bd558078058474045e00c2e6",
+  "bytes": 8348,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
