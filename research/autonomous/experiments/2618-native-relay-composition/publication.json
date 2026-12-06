@@ -1,0 +1,11 @@
+{
+  "ident": 2618,
+  "slug": "native-relay-composition",
+  "verdict": "Two formed contacts enable a new joint operation when a second causal touch and a matched time window exist. Ordinary held/event control ties.",
+  "bundle_sha256": "f9fc60dde624b32b39cfe9188d99d551275d079cc139e127172beb6a73c9b5eb",
+  "bytes": 67049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
