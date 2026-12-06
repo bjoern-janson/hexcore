@@ -1,0 +1,7 @@
+# 2197 · Ordinary power output is sometimes, not always, a usable cost certificate
+
+A true sequence of powers from an already requested task determines the minimal polynomial of that element without extra operand multiplications. This is a genuine latent observation, not a relevance estimator. In the promised four-algebra family it certifies the exact multiplication budget in 12/64 F2, 108/324 F3, 1,200/2,500 F5 and 5,292/9,604 F7 full trajectories, and stays ambiguous in the rest. The same minimal polynomial can occur in implementations with different exact costs. Over F2, the third-power trace certifies twelve costs but only four algebra types: the budget can be known while the actual operation remains unknown.
+
+The verifier independently derives each minimal polynomial by its true factor-specific nilpotent powers or quadratic trace/norm, for all 12,492 trajectories. It proves sufficiency only under the installed promised family and the chosen readout. A standard full table costs ten unordered basis products for a general commutative four-dimensional algebra, or at most six if the actual known unit is chosen as the first basis element. The power task need not pay those extra queries, but retaining its vectors and extracting relations still costs storage and linear work.
+
+No claim concerns arbitrary black-box algorithms or predicting a future task from an ambiguous trace. Replay with `sh replay.sh`.

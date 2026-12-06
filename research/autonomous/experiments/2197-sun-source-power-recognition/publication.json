@@ -1,0 +1,11 @@
+{
+  "ident": 2197,
+  "slug": "sun-source-power-recognition",
+  "verdict": "Already available power trails partially certify future costs, but many exact observations remain aliased.",
+  "bundle_sha256": "2764feaf955e3c51bcfec2834daa095d8ab4185e19a716e27a4c00aca8d92dde",
+  "bytes": 41844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

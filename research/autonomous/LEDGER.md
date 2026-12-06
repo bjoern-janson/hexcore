@@ -2556,3 +2556,4 @@ Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-ac
 | 2194 | Actual middle cubic residual | Splitting genuine central idempotents lowers paid rank, but changes the requested algebra. | [Evidence](experiments/2194-sun-source-cubic-split/) |
 | 2195 | Mixed cubic algebra screen | Exact associativity equation; 259 real cases change maximal-ideal count on quadratic scalar extension. | [Evidence](experiments/2195-sun-source-mixed-cubic/) |
 | 2196 | Actual field-rank gap | Constructive multiplication lists prove exact rank six on base fields and five on a quadratic extension for 259 controls. | [Evidence](experiments/2196-sun-source-field-gap/) |
+| 2197 | Actual retained power histories | Exact traces identify some future multiplication budgets without extra probing; identical polynomials still conceal different costs. | [Evidence](experiments/2197-sun-source-power-recognition/) |
