@@ -1,0 +1,11 @@
+{
+  "ident": 2306,
+  "slug": "native-development-ground-return-after-loss",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "3348c61c8d6ddb4db6193d4c6c24bbfc069003c16794de63f36b9d30fd9e9a23",
+  "bytes": 37653,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
