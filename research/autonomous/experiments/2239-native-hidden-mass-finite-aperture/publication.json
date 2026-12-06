@@ -1,0 +1,11 @@
+{
+  "ident": 2239,
+  "slug": "native-hidden-mass-finite-aperture",
+  "verdict": "mixed",
+  "bundle_sha256": "d9e667ccf84829f39d5e5cd2bcdbab36b151f715e0257d2e46a97c6637feac35",
+  "bytes": 48551,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
