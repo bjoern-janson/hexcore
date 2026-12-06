@@ -1,0 +1,11 @@
+{
+  "ident": 2375,
+  "slug": "native-development-service-export-relative-synchronization",
+  "verdict": "Actual formation enables relative synchronization only after all exits; fixed and ordinary controls tie",
+  "bundle_sha256": "f5db61ff75a54f0e9dd157d78f2d5c7117a1bc9095baaf97425584bd77c45d9b",
+  "bytes": 13053,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
