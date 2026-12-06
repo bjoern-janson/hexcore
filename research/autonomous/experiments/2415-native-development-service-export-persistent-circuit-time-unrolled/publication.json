@@ -1,0 +1,11 @@
+{
+  "ident": 2415,
+  "slug": "native-development-service-export-persistent-circuit-time-unrolled",
+  "verdict": "Physically added timing can recover live equivalence but is not invariant to all actual late drift",
+  "bundle_sha256": "6c564648c25e3bcdcf130f996f0408acd25baf7cc8b158b2ff72490aa00a68c5",
+  "bytes": 12423,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
