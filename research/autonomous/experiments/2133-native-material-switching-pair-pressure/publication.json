@@ -1,0 +1,11 @@
+{
+  "ident": 2133,
+  "slug": "native-material-switching-pair-pressure",
+  "verdict": "Every reordered requirement still admits a fixed two-action universal service word; rate changes alone do not reward switchable authority.",
+  "bundle_sha256": "62e7ccf5ab67f02935a53077783ae08a0637d2ff8b96d001e8cf9e1a199afd18",
+  "bytes": 6409,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

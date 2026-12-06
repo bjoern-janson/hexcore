@@ -1,0 +1,7 @@
+# 2133 · Changing which role is urgent does not make reconfiguration necessary by itself
+
+At each actual tick the real current regime may reverse the two leaf periods. True physical work and bound ages continue through the change. We tested fixed mechanical pair, instantly selectable pair, and a real one-tick paid docking move, with a matching read-before-act or read-after-act interface.
+
+No additional physical gain from switchable authority occurred in this frozen family. All 77 changed-regime threshold tuples are viable with one fixed pair, whether or not the current role is read before the action. Only 50 are viable with individual charging; in the stable family 65 of 77 are. The paid and uncosted switching modes match the fixed-pair top result. Independent literal finite-depth checking covered 40 obligations.
+
+The exact reason is simpler than the computed policy: both regime vectors have every period at least two. The fixed pair and the remaining singleton can physically alternate, guaranteeing every station one true charge within each two-tick window regardless of role interpretation. In this family there is no real pressure to select a different pair. Observed deadline changes alone are not evidence that local adaptation is useful. A meaningful follow-on needs genuine multi-obligation contention that removes this catch-all sequence, or a separately priced variation in what a real shared charge delivers. [Stable paired pinwheel control](../2132-native-material-pinwheel-coupled-charge/). Reproduce with `sh replay.sh`.

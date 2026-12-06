@@ -2474,3 +2474,4 @@ Consolidation 213 verified 2121–2130. [Paired old-time and use-freshness evide
 |---:|---|---|
 | 2131 | [Unknown-time heat readiness](experiments/2131-native-material-unknown-heat-horizon/) | Perfect warning cannot substitute for physically late replenishment; ongoing old load and ordinary controls set further limits. |
 | 2132 | [True shared replenishment and ordinary pinwheel](experiments/2132-native-material-pinwheel-coupled-charge/) | One genuine shared action expands scope; a second switchable pair is redundant given the actual fixed urgency order. |
+| 2133 | [True changing pressure and pair switch authority](experiments/2133-native-material-switching-pair-pressure/) | Stable pairing survives every tested actual reorder by a fixed two-action word; switching and extra reads add no availability here. |
