@@ -2536,3 +2536,5 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2178 | Installed opaque decoder transfer | Four more routes work with a new sender, but one feasible route requires changing the decoder. | [Evidence](experiments/2178-route-code-transfer/) |
 | 2179 | Actual append-only decoder repair | Two tables have the same 38 free words; only the redesigned layout can extend without breaking old meanings. | [Evidence](experiments/2179-route-append-only/) |
 | 2180 | Fixed ingress rewiring control | Every seven-wire permutation failed for both exact installed decoders despite free reprogramming being feasible. | [Evidence](experiments/2180-route-ingress-rewire/) |
+
+Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibration/paired-218/RESULT.md). Resume at [2181](frontier/2181-protocol.md).
