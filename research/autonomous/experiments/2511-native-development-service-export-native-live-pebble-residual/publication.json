@@ -1,0 +1,11 @@
+{
+  "ident": 2511,
+  "slug": "native-development-service-export-native-live-pebble-residual",
+  "verdict": "Verified equal paid prefix and occupancy with different future move distances; foreknown histories needn't compose, ordinary typed pebbling explains differences.",
+  "bundle_sha256": "e3db693c87839011d713e85c7e5c40b36906c28c11edef68ec3314908f884c67",
+  "bytes": 25464,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
