@@ -1,0 +1,11 @@
+{
+  "ident": 2249,
+  "slug": "native-reversible-late-cancel",
+  "verdict": "mixed",
+  "bundle_sha256": "4bb0e0aed0d9016f7a12bdbeadb70ac644cfbb21c10c2115ec7528b1f58ba834",
+  "bytes": 39186,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
