@@ -1,0 +1,11 @@
+{
+  "ident": 2387,
+  "slug": "native-development-service-export-native-swap-formation",
+  "verdict": "Formation gives genuine extra permutations, but endpoint invariance does not protect continuous old occupancy",
+  "bundle_sha256": "b9a7bec259b3e3e8625c4629bec76c9a62e9107cbd187c36488fe9efc64e0e80",
+  "bytes": 17817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
