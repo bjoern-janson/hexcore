@@ -1,0 +1,11 @@
+{
+  "ident": 2476,
+  "slug": "native-development-service-export-multi-axis-compatible-worlds",
+  "verdict": "Three literal possible duties defeat pairwise safety under one bit fault; one timely independent repeat repairs without full identification; correlated failure defeats; classical Helly and lattice limits.",
+  "bundle_sha256": "3a0c0d1b919d7b1f0f462d97e2241b40b4f8d2da93708dd87da2bfc92b624d8d",
+  "bytes": 23435,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
