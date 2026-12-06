@@ -1,0 +1,11 @@
+{
+  "ident": 2575,
+  "slug": "native-defer-physical-commit",
+  "verdict": "Two fixed signs fail to cover same-deadline roles; actual single-stroke detent exactly realizes their union and costs a real third physical mode.",
+  "bundle_sha256": "ee713ec81acac0f45b65d78f210a5e75f74fc70b478761338c3cb52022198744",
+  "bytes": 13248,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
