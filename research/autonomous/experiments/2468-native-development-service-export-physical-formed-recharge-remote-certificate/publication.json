@@ -1,0 +1,11 @@
+{
+  "ident": 2468,
+  "slug": "native-development-service-export-physical-formed-recharge-remote-certificate",
+  "verdict": "Known physical topology avoids extra remote probe; independent supply can perfectly alias actual local probe",
+  "bundle_sha256": "133378cd94bbd7aaefb58552b4fd95c677f1957bce9de5564fc91e37e7aef39c",
+  "bytes": 9578,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
