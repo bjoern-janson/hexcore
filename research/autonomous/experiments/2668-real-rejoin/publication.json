@@ -1,0 +1,11 @@
+{
+  "ident": 2668,
+  "slug": "real-rejoin",
+  "verdict": "True joined later output needs real physical return, live support and an actual next trip.",
+  "bundle_sha256": "5793f22a6df7c7fba3a326fa8c9055754bcf685df03d3e48e6ca9a18c6d60914",
+  "bytes": 26307,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -3031,3 +3031,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2665 | Real compliant return | Can deliver transient both roles on different physical coordinates, but no robust durable role without real retained store. Ordinary ties; 2,304 verified. |
 | 2666 | Real product as brace | A complete output can hold real position until physically taken elsewhere. True paid earlier independent support can remove conflict. Ordinary ties; 640 verified. |
 | 2667 | Real separable offcut | Correct body-only delivery can leave actual load-bearing part, not for incompatible full recipient or transient support gap. Ordinary ties. |
+| 2668 | Real returned part | Actual permission, return, fit and overlap distinct. Prior work only pays prep if independent material and timing available; truthful receipt cannot. |
