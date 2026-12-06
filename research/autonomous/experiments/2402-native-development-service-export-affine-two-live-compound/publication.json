@@ -1,0 +1,11 @@
+{
+  "ident": 2402,
+  "slug": "native-development-service-export-affine-two-live-compound",
+  "verdict": "Real paired work gives a new safe move in some local branches, but none of the complete continuing contracts",
+  "bundle_sha256": "16ae333034f9f7b5ea516fbceee97cba8c9418332aa67dd3f910d26d2e4d4866",
+  "bytes": 24270,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
