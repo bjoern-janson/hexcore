@@ -2552,3 +2552,4 @@ Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibr
 Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-action audit](calibration/paired-219/RESULT.md). Resume at [2191](frontier/2191-protocol.md).
 | 2191 | Formal nonscalar gate-to-rank bridge | Exact mixed-jet proof and 1,266 finite checks; no validation of the external exponent or geometric rank. | [Evidence](experiments/2191-formal-rational-jet-audit/) |
 | 2192 | Literal interpolation and field descent | Explicit verified W-tensor certificates recover the formal coefficient over small fields; no global external result presumed. | [Evidence](experiments/2192-tensor-coefficient-descent/) |
+| 2193 | Actual Sun characteristic-three source | Printed four-product block passes. Two parameter orders give the same leading coefficient; one leaves a genuine cubic. | [Evidence](experiments/2193-sun-char3-source/) |

@@ -1,0 +1,11 @@
+{
+  "ident": 2193,
+  "slug": "sun-char3-source",
+  "verdict": "Printed characteristic-three C2 block passes; two parameter orders suffice for leading tensor only.",
+  "bundle_sha256": "5ac1696963f833da3f110bce026fcbfc764c9f1cfbb78f0cc5cd464db4cd194e",
+  "bytes": 6913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
