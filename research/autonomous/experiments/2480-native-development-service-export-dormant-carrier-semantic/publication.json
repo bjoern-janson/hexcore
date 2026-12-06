@@ -1,0 +1,11 @@
+{
+  "ident": 2480,
+  "slug": "native-development-service-export-dormant-carrier-semantic",
+  "verdict": "Known command relation compresses seven faulty current words to two levels on a real old-waveform carrier; pair-only coding underestimates required alphabet; common-mode faults defeat raw.",
+  "bundle_sha256": "abcecd25a83e8ac947684ed5a8800cd763b5907d140ebc84a32eab5d9b273aae",
+  "bytes": 62043,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
