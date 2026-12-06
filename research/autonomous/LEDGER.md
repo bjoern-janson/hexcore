@@ -2844,3 +2844,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2480 | Command-sufficient carrier coding | A fixed binary relation fits a live carrier forbidding seven raw values; pair-based check and shared fault can defeat |
 | 2481 | Residual code refinement and reserve | Equal current and direct future service can hide different full recovery and opposite task-specific refinement costs |
 | 2482 | Priced next-task notice | Ordinary task-blind response matches free cue at worst-case; paid query does not improve, common start remains |
+| 2483 | Physical wake from a prior old stroke | Ordinary arrival-driven push matches; already-paid wake can beat a new trip, but irrelevant responses contend |

@@ -1,0 +1,11 @@
+{
+  "ident": 2483,
+  "slug": "native-development-service-export-dormant-local-trigger",
+  "verdict": "An old in-flight motion can physically wake a needed dormant current sample; independent event-driven push matches, and irrelevant triggers contend at the real shared landing.",
+  "bundle_sha256": "ad275af0990f9080006d9c9a9b830beea8c8407bf34f848efbeea5dec8259377",
+  "bytes": 52106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
