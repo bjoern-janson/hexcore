@@ -1,0 +1,11 @@
+{
+  "ident": 2436,
+  "slug": "native-development-service-export-native-collision-work-triggered-molding",
+  "verdict": "Work can replace clock, while contact safety depends on local phase or paid interlock",
+  "bundle_sha256": "f09c86a9e5951caedc6c8f19950a331509cac6c363dd5aace96128bd560f4e29",
+  "bytes": 26106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
