@@ -1,0 +1,107 @@
+2371-native-development-service-export-spent-receipt-parity
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+SEAL-NOTE.md: OK
+raw.json: OK
+verification.txt: OK
+2372-native-development-service-export-circulating-authorization
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2373-native-development-service-export-commit-locality
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2374-native-development-service-export-causal-margin
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2375-native-development-service-export-relative-synchronization
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2376-native-development-service-export-passive-refusal-formation
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2377-native-development-service-export-formation-selectable-refusal
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2378-native-development-service-export-serial-write-once
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2379-native-development-service-export-four-cell-atomic-wom
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2380-native-development-service-export-pair-burn-geometry
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+timing.json: OK
+All ten fresh, independent extraction replays passed.

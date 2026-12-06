@@ -1,0 +1,16 @@
+{
+  "forward": {
+    "conditions": 131072,
+    "cpu_seconds": 0.230618703,
+    "decoders": 16384,
+    "first_nonzero_decoder": 845,
+    "witnessed_cases": 6
+  },
+  "retro": {
+    "conditions": 131072,
+    "cpu_seconds": 0.1442639,
+    "decoders": 16384,
+    "first_nonzero_decoder": 5,
+    "witnessed_cases": 5832
+  }
+}

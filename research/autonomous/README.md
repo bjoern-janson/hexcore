@@ -14,6 +14,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current result: where the information goes when the medium stops needing it](consolidations/236.md). A genuine outgoing service packet can carry the distinguishing residue of a reversible reset if its legal poses and receiving space permit it. True one-way actions can remove the need for a known initial placement, at the price of losing that placement from the present state unless a real exterior record survives. Complete sequential service is a separate constraint.
 
+[Current result: growth can erase an earlier ability](consolidations/238.md). A newly formed route can overwrite a useful physical refusal. Equal visible outputs and equal remaining cell counts can hide different feasible next requests. Continuous service, selector authority and atomic physical action remain separate costs.
+
 [Current result: actual work can carry part of its next preparation](consolidations/237.md). A genuine movement can mark an old packet or carry its own control body. This genuinely removes some separate actions but depends on physical contact, custody and time. A correct prior receipt does not certify current readiness or authorization after a real change.
 
 ## Evidence standard

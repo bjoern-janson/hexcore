@@ -1,6 +1,10 @@
 # Research frontier
 
-## Development now takes priority
+## Current developmental gate
+
+Consolidation 238 (through Study 2380) retires the permit-timing and four-site guarded formation variants. The next controlled transfer is to physically earned simultaneous actuation, not another fixed clock, supplied pair, or free learned graph. Govern this work using [DEVELOPMENT.md](DEVELOPMENT.md). Reconcile the branch tip and last [ledger](LEDGER.md) row before resuming; maintain one exclusive experiment and the ten-study consolidation.
+
+## Historical frontier at Consolidation 237
 
 Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237](consolidations/237.md) closes routine packet-window, recent-stroke and neutral-berth tuning. The next test asks if actual returned spent permits can certify the live authorization, including truthful source provenance under reordering, without a separate last-state observer. Retain the real duty and separate genuine stock renewal; compare exactly matched ordinary parity or counting. This saves only what is not already paid by the incoming physical receipt.
 
