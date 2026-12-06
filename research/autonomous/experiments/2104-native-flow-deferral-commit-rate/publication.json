@@ -1,0 +1,11 @@
+{
+  "ident": 2104,
+  "slug": "native-flow-deferral-commit-rate",
+  "verdict": "Real last-instant evidence can itself consume a mounting slot; exact deadline and peak feasibility matches both literal trace and causal game.",
+  "bundle_sha256": "161ce30373c46d61c9a50f9bedb18591f560aee7e10961b5e21d8e279af1ebe5",
+  "bytes": 6783,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

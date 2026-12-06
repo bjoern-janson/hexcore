@@ -2430,3 +2430,4 @@ Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/p
 | 2101 | [Unknown arrival and actual order formation](experiments/2101-native-flow-any-arrival-priority/) | Exact laminar boundary for permanent admission; even complete real contacts can erase needed order. |
 | 2102 | [Minimum real tail witnesses](experiments/2102-native-flow-tail-witness/) | Complete child cover defeats any blind contact order; available distinguishing work charges one exact minimum wave per parent. |
 | 2103 | [Physical deferral frontier](experiments/2103-native-flow-physical-deferral-frontier/) | One genuine wait position does not imply a short enough response horizon; exact irrevocable star constraints. |
+| 2104 | [Actual post-revelation mounting rate](experiments/2104-native-flow-deferral-commit-rate/) | Late observation can spend one of the slots needed for response; the known horizon and actual mounting rate both remain. |
