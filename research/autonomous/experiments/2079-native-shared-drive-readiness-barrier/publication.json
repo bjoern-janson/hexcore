@@ -1,0 +1,11 @@
+{
+  "ident": 2079,
+  "slug": "native-shared-drive-readiness-barrier",
+  "verdict": "An old readiness barrier can restore decision evidence, but genuine earlier service deadlines can make it worthless for the combined task.",
+  "bundle_sha256": "b7d8259f75ed18a70d841ca93ae1a0b5ea161d6c3480c8e19bee2c5666bc2341",
+  "bytes": 148263,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
