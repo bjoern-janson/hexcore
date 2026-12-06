@@ -1,0 +1,11 @@
+{
+  "ident": 2182,
+  "slug": "route-single-quadratic",
+  "verdict": "One genuine nonlinear gate restores the earlier decoder but not the redesigned one; append-only power reverses that order.",
+  "bundle_sha256": "340468199c4e70eea1ad68d167fb9622bc59badb651b73692678ab3abbeeadc9",
+  "bytes": 30568,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
