@@ -1,0 +1,11 @@
+{
+  "ident": 2368,
+  "slug": "native-development-service-export-neutral-standby",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "3707d5d987db53d261469a68c1f5e648f2ba1f90d50c554643de8f99a43e0529",
+  "bytes": 41164,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
