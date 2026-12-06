@@ -1,0 +1,11 @@
+{
+  "ident": 2596,
+  "slug": "native-star-reachability-obstruction",
+  "verdict": "The useful star direction is impossible at any placement with old traversal/loss rules; verified by local balance and saturated by-site exact search.",
+  "bundle_sha256": "457b1c3e1fbf9268fe8a7f336f883ce69eeaff0f9860855047e9ded24c9aeff9",
+  "bytes": 11368,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
