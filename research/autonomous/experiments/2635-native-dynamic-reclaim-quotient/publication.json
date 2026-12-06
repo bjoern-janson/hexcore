@@ -1,0 +1,11 @@
+{
+  "ident": 2635,
+  "slug": "native-dynamic-reclaim-quotient",
+  "verdict": "Current and one-step parity suffice before a future true arm expands writable task; no more after authenticated single reset. Conventional equivalence and actuator separation.",
+  "bundle_sha256": "55969f53597f16f78bdd8b824c3fd052276731972ea86dd7fcdda96f77c1fed2",
+  "bytes": 195983,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
