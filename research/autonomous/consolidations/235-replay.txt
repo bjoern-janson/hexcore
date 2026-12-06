@@ -1,0 +1,114 @@
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+retrospective.json: OK
+GITHUB-PINS.json: OK
+generator.py: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2341-native-development-dormant-transient-reconnection: archive + 4 internal seals and replay passed
+2342-native-development-dormant-local-strain-guard: archive + 4 internal seals and replay passed
+2343-native-development-dormant-invariant-duty: archive + 4 internal seals and replay passed
+2344-native-development-dormant-coupled-invariant: archive + 4 internal seals and replay passed
+2345-native-development-dormant-neutral-topology-change: archive + 4 internal seals and replay passed
+2346-native-development-dormant-change-discovery: archive + 4 internal seals and replay passed
+2347-native-development-dormant-consequent-removal: archive + 4 internal seals and replay passed
+2348-native-development-dormant-free-prefix-control: archive + 4 internal seals and replay passed
+2349-native-development-dormant-neutral-release: archive + 4 internal seals and replay passed
+2350-native-development-dormant-neutral-invalidation: archive + 4 internal seals and replay passed
+10 verified studies
+
+Authenticated 40 canonical Git blobs against commit eebb1c1f62d9be6339c0f7ec96bfd5b9945a966f; all ten extracted archives replayed independently.

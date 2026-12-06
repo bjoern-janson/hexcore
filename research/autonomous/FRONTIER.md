@@ -2,13 +2,13 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 234](consolidations/234.md) retires further static preview and spring-rate tuning. Next investigate whether an actual latent connection can be earned by productive contact before the useful role exists; rent no experimenter-installed port or future label. Test accumulated reachable operations over matched reset, ordinary legal reinforcement and fixed equicost provision, including real later contention and preserving concurrent old duty.
+Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 235](consolidations/235.md) retires further static or settling sweeps. Next test an interaction that locally removes an actual obstruction and leaves an independently new legal motion available under continued old service, through a dormant interval. Match ordinary identical fuse/stop, legal reset and fixed stock and grant no named future role. A changed observable without new physical reach is not adaptive computation.
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [234](consolidations/234.md), through Study 2340.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2350; routine replay, packaging or backfill is not substantive.
-3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats the separate efficiency claim. Complete one-port summaries carry actual reaction **and** old safe range, under static unchanged state; a new contact changes the contract.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [235](consolidations/235.md), through Study 2350.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2360. Routine replay, packaging or backfill is not substantive.
+3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats the separate efficiency claim. A true invariant or exact unexcited direction identifies when repeated checks can cease, without granting stability under a real unnoticed change.
 
 ## Permission and branch discipline
 

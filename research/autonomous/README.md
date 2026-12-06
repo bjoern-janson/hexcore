@@ -10,6 +10,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current result: dormant structure still constrains live work](consolidations/234.md). A known unchanged contact can preserve all local old duties through an exact compact interface in these static models. Ordinary event-driven elimination explains the saving. Even two individually safe contacts can conflict, and a genuinely new contact can expose a distinction the old interface did not preserve.
 
+[Current result: when an established duty needs no further numerical watching](consolidations/235.md). An exact invariant can prove passive safety before settling under held unchanged conditions; a known neutral edit can be ignored in precisely proved static directions that do not excite it. Present silence, a safe settled path, and timely evidence do not certify new corrective action.
+
 ## Evidence standard
 
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
