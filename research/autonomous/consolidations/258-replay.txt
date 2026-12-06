@@ -1,0 +1,11 @@
+2571 63a62a557b152ce0c19d5fff4f740e75c4ab6b26 Independent occupancy/arc-set replay checked 32 initially independent dock panels and 16 freshly formed seams; structural cut checked throughout.
+2572 426b58ff275011de235d32ea8e2129d2dc78e605 Independent backward viability checked 448 released-duty panels, actual presentation windows and 32 held-out signed seam profiles.
+2573 ea81baf1ed1b1d901fa3acb1eb0c0573589bccbd Independent occupancy checked 4 paid paths, all paced alternatives, anchor grades and closed stock cut; 3 projected states prove neither third-role visit occurs even without a deadline.
+2574 795e977e37d635f9f01ead8c0800b60c329ea589 Independent closed-form event order checked 16 paid histories/releases, and occupancy/rig solver checked 6 outward-role panels; inward lock inherited from 2573.
+2575 939ff6f9b1578c53bc34856ab8d2c713c0fe4e96 Independent occupancy/rig solver checked 12 socket-role panels, prior root-role resources and 2 neutral-detent traces.
+2576 d00875e743cfc2f25168ef901a4aff40b633b846 Independent occupancy and timed feasibility checked all 6 paid-source cases, 150 work/deadline pairs, 10 matching closed-state receipts and 2 novel signed end-state menus.
+2577 f395c79f5406f37d6c2c5656b487460476d26b83 Independent occupancy checked cut-transition projection, genuine three-stroke wider-room fault, 4 paid marked traces and both kept/lost widened timing panels of plant 0.
+2578 c4226c5e74fc4c27fca114e9469501341ec5c19d Independent occupancy checked all 12 first-work contexts, 15 later signed menus and both paired physical calibrations.
+2579 23d7591fe7a8504dd2204469cfbea4387c681fa9 Independent occupancy checked 4 paid staging controls, 84 exact information/deadline panels and all fork crossings with real slot/old hold.
+2580 81be31afb8c2a4720b4fbd5f48f22816f4e2d5d2 Independent occupancy calendar verified 256 optimum-policy traces, 32 naive/oracle controls, and both equal-authority replicas.
+Verified 40 pinned files; all ten independent archive replays passed.

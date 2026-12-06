@@ -1,0 +1,167 @@
+{
+  "commit": "4df020fbf9be6c25de53987570b4a12840080c66",
+  "tree": "b543887fbcc170467b60a88c91654051faa26c26",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2571-native-earned-seam-coupling/PROTOCOL.md",
+      "git_blob_sha1": "0b3012a7fcd710eb0d326d5bc2dcadc837aee6c3"
+    },
+    {
+      "path": "research/autonomous/experiments/2571-native-earned-seam-coupling/README.md",
+      "git_blob_sha1": "9500049746745de429223bcc93e0544c9b62c54f"
+    },
+    {
+      "path": "research/autonomous/experiments/2571-native-earned-seam-coupling/publication.json",
+      "git_blob_sha1": "f9255a5a9e29222935ffda90438f97611fe3e0d1"
+    },
+    {
+      "path": "research/autonomous/experiments/2571-native-earned-seam-coupling/evidence.zip",
+      "git_blob_sha1": "63a62a557b152ce0c19d5fff4f740e75c4ab6b26"
+    },
+    {
+      "path": "research/autonomous/experiments/2572-native-dormant-seam-causal-windows/PROTOCOL.md",
+      "git_blob_sha1": "4af5fab733dacb8d7e2d19be77b66d069fc02bd5"
+    },
+    {
+      "path": "research/autonomous/experiments/2572-native-dormant-seam-causal-windows/README.md",
+      "git_blob_sha1": "964bc432f70dbc42d7540eb711f4dcdf7c531f6c"
+    },
+    {
+      "path": "research/autonomous/experiments/2572-native-dormant-seam-causal-windows/publication.json",
+      "git_blob_sha1": "111c1269a4f45a5b025f187a9cfe614a00c08d34"
+    },
+    {
+      "path": "research/autonomous/experiments/2572-native-dormant-seam-causal-windows/evidence.zip",
+      "git_blob_sha1": "426b58ff275011de235d32ea8e2129d2dc78e605"
+    },
+    {
+      "path": "research/autonomous/experiments/2573-native-earned-seam-stock-rebinding/PROTOCOL.md",
+      "git_blob_sha1": "7e2681a2c8a7edbe0a7ff6b8af222d7a3c5e7466"
+    },
+    {
+      "path": "research/autonomous/experiments/2573-native-earned-seam-stock-rebinding/README.md",
+      "git_blob_sha1": "7a9a6527250e8d7b7938fe12c93cf805f2858be1"
+    },
+    {
+      "path": "research/autonomous/experiments/2573-native-earned-seam-stock-rebinding/publication.json",
+      "git_blob_sha1": "6c92b5c7e9bda35f5da58a04042ec4aeac66d958"
+    },
+    {
+      "path": "research/autonomous/experiments/2573-native-earned-seam-stock-rebinding/evidence.zip",
+      "git_blob_sha1": "ea81baf1ed1b1d901fa3acb1eb0c0573589bccbd"
+    },
+    {
+      "path": "research/autonomous/experiments/2574-native-expiry-before-commit/PROTOCOL.md",
+      "git_blob_sha1": "3441eca1ffe21a6e815bce14362b3cad8856b5fd"
+    },
+    {
+      "path": "research/autonomous/experiments/2574-native-expiry-before-commit/README.md",
+      "git_blob_sha1": "c80547832bfb1f330aa5b42152dbed242a2726ed"
+    },
+    {
+      "path": "research/autonomous/experiments/2574-native-expiry-before-commit/publication.json",
+      "git_blob_sha1": "64b0e160b1fa6f35785fbcadbc153c59738c5f53"
+    },
+    {
+      "path": "research/autonomous/experiments/2574-native-expiry-before-commit/evidence.zip",
+      "git_blob_sha1": "795e977e37d635f9f01ead8c0800b60c329ea589"
+    },
+    {
+      "path": "research/autonomous/experiments/2575-native-defer-physical-commit/PROTOCOL.md",
+      "git_blob_sha1": "44038c0292e8273138271e6d8fa080f67df0830d"
+    },
+    {
+      "path": "research/autonomous/experiments/2575-native-defer-physical-commit/README.md",
+      "git_blob_sha1": "557dd7e0daddff6614bc0557a97d32dcee57df26"
+    },
+    {
+      "path": "research/autonomous/experiments/2575-native-defer-physical-commit/publication.json",
+      "git_blob_sha1": "81ba0b6341a571bad0a5aab23f1692bc0cd4ec4d"
+    },
+    {
+      "path": "research/autonomous/experiments/2575-native-defer-physical-commit/evidence.zip",
+      "git_blob_sha1": "939ff6f9b1578c53bc34856ab8d2c713c0fe4e96"
+    },
+    {
+      "path": "research/autonomous/experiments/2576-native-consumed-deferred-choice/PROTOCOL.md",
+      "git_blob_sha1": "98b6426bdbc03da29882c13e06a0eea2577c4c35"
+    },
+    {
+      "path": "research/autonomous/experiments/2576-native-consumed-deferred-choice/README.md",
+      "git_blob_sha1": "ccd868bc925152ae324c78bea68c4e17f47e52ad"
+    },
+    {
+      "path": "research/autonomous/experiments/2576-native-consumed-deferred-choice/publication.json",
+      "git_blob_sha1": "6039e7314d2ddb0e9d46500d3a070c476fe6255a"
+    },
+    {
+      "path": "research/autonomous/experiments/2576-native-consumed-deferred-choice/evidence.zip",
+      "git_blob_sha1": "d00875e743cfc2f25168ef901a4aff40b633b846"
+    },
+    {
+      "path": "research/autonomous/experiments/2577-native-capacity-rearms-cut/PROTOCOL.md",
+      "git_blob_sha1": "2b45d6eef7b7414419557d064ec125f18bbc5a44"
+    },
+    {
+      "path": "research/autonomous/experiments/2577-native-capacity-rearms-cut/README.md",
+      "git_blob_sha1": "66a5ef49ebc462ae5145bd823bc17d5188926ba8"
+    },
+    {
+      "path": "research/autonomous/experiments/2577-native-capacity-rearms-cut/publication.json",
+      "git_blob_sha1": "c0f54e2bdc12aa48a2fcbcf21f8b77ce1292dd1b"
+    },
+    {
+      "path": "research/autonomous/experiments/2577-native-capacity-rearms-cut/evidence.zip",
+      "git_blob_sha1": "f395c79f5406f37d6c2c5656b487460476d26b83"
+    },
+    {
+      "path": "research/autonomous/experiments/2578-native-multiportal-return-credit/PROTOCOL.md",
+      "git_blob_sha1": "071339e672d738b2e64acbda4727a94070f2c60c"
+    },
+    {
+      "path": "research/autonomous/experiments/2578-native-multiportal-return-credit/README.md",
+      "git_blob_sha1": "dd3668550c7cf17222701c8568dc47c3b2ba0225"
+    },
+    {
+      "path": "research/autonomous/experiments/2578-native-multiportal-return-credit/publication.json",
+      "git_blob_sha1": "9d4b12e349f578b81e225937b210c62b9d5b5c29"
+    },
+    {
+      "path": "research/autonomous/experiments/2578-native-multiportal-return-credit/evidence.zip",
+      "git_blob_sha1": "c4226c5e74fc4c27fca114e9469501341ec5c19d"
+    },
+    {
+      "path": "research/autonomous/experiments/2579-native-causal-occupancy-receipt/PROTOCOL.md",
+      "git_blob_sha1": "1c0853219f92821acd855843a10bb7f953cc0629"
+    },
+    {
+      "path": "research/autonomous/experiments/2579-native-causal-occupancy-receipt/README.md",
+      "git_blob_sha1": "845719102c6027cae4f6c9364595f781d257d2ef"
+    },
+    {
+      "path": "research/autonomous/experiments/2579-native-causal-occupancy-receipt/publication.json",
+      "git_blob_sha1": "15bba294ceecb12d980f5fe8502635b7d01bc4fc"
+    },
+    {
+      "path": "research/autonomous/experiments/2579-native-causal-occupancy-receipt/evidence.zip",
+      "git_blob_sha1": "23d7591fe7a8504dd2204469cfbea4387c681fa9"
+    },
+    {
+      "path": "research/autonomous/experiments/2580-native-binding-occupancy-receipt/PROTOCOL.md",
+      "git_blob_sha1": "688234ee67df2176b3b8103c76cc20907dc7a643"
+    },
+    {
+      "path": "research/autonomous/experiments/2580-native-binding-occupancy-receipt/README.md",
+      "git_blob_sha1": "2bb55c457ce3e39e1f891a0a993b784f3fac2ef1"
+    },
+    {
+      "path": "research/autonomous/experiments/2580-native-binding-occupancy-receipt/publication.json",
+      "git_blob_sha1": "6e835175bc9ef8ce7c2f58110a525d4eea52bb25"
+    },
+    {
+      "path": "research/autonomous/experiments/2580-native-binding-occupancy-receipt/evidence.zip",
+      "git_blob_sha1": "81be31afb8c2a4720b4fbd5f48f22816f4e2d5d2"
+    }
+  ]
+}

@@ -424,3 +424,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## Functional return is not historical reconstruction
 
 [Consolidation 150](consolidations/150.md) shows that a genuine relative role can make absolute input records irrelevant and that actual inverse pivot motion can restore the prior usability of a single retained relation. Calling a carrier “returned” is insufficient if orientation, contact or available work changed. Working control state can likewise hide in physical phase or receipt identity rather than vanish. The next test asks where genuinely nonlinear physical behavior enters.
+
+## Real work can form a connector without forming shared authority
+
+[Consolidation 258](consolidations/258.md) distinguishes physical coupling, choice of usable direction, shared rights under later contention, and useful evidence of historical phase. Bounded same-medium runs created a connector from previously independent contact and used it for real later work; a subsequent construction could still lock both of its intended roles. With spare width and two independent entrances, actual safe admission required ordinary shared authority or reliable timely evidence of a stable state. A bit proving a bounded single-use event had occurred beat a later occupancy read in one exact workload; longer dwell reversed the ranking. The retained principle is conditional: preserve evidence of affordable later continuations, not freshness in itself. No separate relevance mechanism or novel shared exclusion protocol survived the matched tests.

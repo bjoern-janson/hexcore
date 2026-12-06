@@ -729,3 +729,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 * 2563: acquiring unused passing hardware alone did not constitute a dependent development step.
 * 2567–2568: historical necessity is not proof of present necessity; actual material recovery is not proof of harmless retirement.
 * 2569–2570: reaching and rebuilding a broken support did not imply useful service; universally fitting staged carry helped only narrowly and was not robust to matched grade. Do not retain a separate relevance allocator to rescue the finite reserve benchmark.
+
+## Consolidation 258 · Defeated shortcuts
+* 2571–2572: matching stock plus local timing is not unconditional formation. Independently unreachable presentation windows require real retained material, authorized timing change, or both.
+* 2573–2574: a physically added connector is not proof of newly callable service; directional lock and overretention can defeat previously real outcomes.
+* 2575–2576: preserving a physical choice before a necessary old duty does not prove it remains selectable after that duty, even when every body comes home.
+* 2577–2578: bare geometry substitutes for local latch only when it physically removes violating motions; two private credits do not constitute one shared limit.
+* 2579–2580: local vacancy, fresh report, and valid entry are different from sufficient evidence, lasting authority, and reusable completion. Matched shared atomic admission and ordinary exclusion fully explain the physical analogues in this scope; reserve may block a real earlier duty even when unused. [Consolidation 258](consolidations/258.md)
