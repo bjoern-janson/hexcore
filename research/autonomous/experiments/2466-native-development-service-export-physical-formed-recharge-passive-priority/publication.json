@@ -1,0 +1,11 @@
+{
+  "ident": 2466,
+  "slug": "native-development-service-export-physical-formed-recharge-passive-priority",
+  "verdict": "Passive voltage law can replace sampled controller in context, with physical threshold costs",
+  "bundle_sha256": "08fd0b85ea80089b9cb62db3271e876ec93a13aaab1064560376e8cfcd376998",
+  "bytes": 15064,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
