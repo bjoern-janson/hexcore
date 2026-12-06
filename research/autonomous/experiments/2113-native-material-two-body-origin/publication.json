@@ -1,0 +1,11 @@
+{
+  "ident": 2113,
+  "slug": "native-material-two-body-origin",
+  "verdict": "Two real moving bodies can carry a physical departure site and later enact return; apparent role ambiguity, persistent origin aliases, and deadlines differ.",
+  "bundle_sha256": "37970773fe7b13e9fb880fc59ffbd1ca77e949bee5c523ebdfd99bc946a74f93",
+  "bytes": 6629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
