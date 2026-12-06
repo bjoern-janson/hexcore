@@ -3026,3 +3026,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2660 | Paid second entrance | Real compatible entrance supports selected held-out three-stroke permutation with zero paid lifts, replacing lifts with physical topology, role release and time. Ordinary graph ties. |
 | 2661 | Reciprocal served contact | Actual earned halves can connect under matching roles, but old users may revoke. Paid safe rollback improves full guarantees in 16 cases; conventional ties. |
 | 2662 | Mating restore | Actual paid twist cannot generally serve an independently still-owned original role at unknown due tick. Real spare changes capability; ordinary ties. 540 verified. |
+| 2663 | Real contact seating | Genuine leading physical work can seat before service without separate later flip; opposed or report-only fails, conventional ties. 1,536 verified. |
