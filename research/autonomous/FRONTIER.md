@@ -4,7 +4,8 @@
 
 1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [212](consolidations/212.md), through Study 2120.
 2. Start from the latest unfinished study in the ledger, or the [2121 frozen support-formation frontier](frontier/2121-protocol.md) if there is no later study. Consolidate again at 2130, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
-3. Keep the mechanism defeat ledger and findings map synchronized with actual evidence; name each baseline, physical interface and separately paid control.
+3. Follow the [causal locality and dormant complexity directive](DORMANCY.md). After the verified [2121 support formation](experiments/2121-native-material-role-formed-seat/), begin the [2122 frozen reconnection and locality assay](frontier/2122-protocol.md). Its defeat comparator is ordinary exact event-driven/local computation.
+
 
 ## Permission and branch discipline
 
@@ -665,3 +666,6 @@ Latest verified [Consolidation 211](consolidations/211.md) ends at 2110. Resume 
 
 ## Current: 2121, does old real work form the support site?
 Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test actual formation rather than assuming a preinstalled dual-use berth. External global result status remains bounded. Next consolidation at 2130.
+
+## Current: 2122, can true reconnection preserve dormant ability?
+[Standing direction](DORMANCY.md); [frozen protocol](frontier/2122-protocol.md). Preserve prior live service during unexpected coupling, count actual wake-and-use propagation, and distinguish failed recovery from incorrect relevance prediction.
