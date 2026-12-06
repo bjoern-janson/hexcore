@@ -1,0 +1,11 @@
+{
+  "ident": 2184,
+  "slug": "route-formed-berth",
+  "verdict": "Actual old transit deploys a rated berth; it matches the fixed reference and beats separate paid deployment in 413 timed cases.",
+  "bundle_sha256": "b68b97155327d548f40226a90cf56ff177b48497206e8cbae8c083e07037d58a",
+  "bytes": 219000,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

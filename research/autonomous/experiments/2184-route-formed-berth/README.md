@@ -1,0 +1,7 @@
+# 2184 · Actual old passage can deploy real temporary support
+
+Contact-driven unfolding matched every one of 57,730 wins of the fixed rated berth on 67,254 one-lane scopes. Compared with no physical berth it rescues 472 cases; compared with a genuinely separate paid deployment it adds 413, with no reverse gains. Waiting one extra tick to unfold loses all those 472 rescues, returning to the no-berth outcome in this family. Each schedule still pays the same compulsory donor and receiver crossings, and the temporary material, route and rated holding time are real.
+
+A five-tick witness pins the donor to tick 1 and the receiver to work at ticks 0 and 2. At tick 1 the donor arrival exposes the berth before crossing, physically holding the receiver off lane for that tick. Data then uses ticks 3 and 4 (early and late respectively). A separate deployment would consume one of the necessary openings. Delaying the coupled opening to tick 2 cannot retroactively hold the receiver. This is reuse of an actually performed movement, not an idle estimate of relevance.
+
+The independent checker enumerated actual old crossing times and both real data slots. An equivalent ordinary contact-deployed support is the physical comparator, not a Hexcore-specific scheduling result. This says nothing about multi-receiver contention, a mistimed approach, real measurements or prior paid fabrication. Replay with `sh replay.sh`.
