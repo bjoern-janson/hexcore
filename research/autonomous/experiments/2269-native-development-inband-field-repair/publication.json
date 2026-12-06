@@ -1,0 +1,11 @@
+{
+  "ident": 2269,
+  "slug": "native-development-inband-field-repair",
+  "verdict": "Mixed",
+  "bundle_sha256": "5d1aef93e105531efdba100d6d0a23b94f9c934806576689679cca2922efe1a5",
+  "bytes": 884328,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
