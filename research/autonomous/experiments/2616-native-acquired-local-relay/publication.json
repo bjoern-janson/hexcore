@@ -1,0 +1,11 @@
+{
+  "ident": 2616,
+  "slug": "native-acquired-local-relay",
+  "verdict": "Positive formed path does not compute parity; signed retention plus productive release works but conventional event bit ties and live output conflicts.",
+  "bundle_sha256": "95075a372b3b19d834bd47b33a1ad8521e2380757d473dde28086db04245b79b",
+  "bytes": 35861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
