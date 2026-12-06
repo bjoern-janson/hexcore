@@ -1,0 +1,11 @@
+{
+  "ident": 2391,
+  "slug": "native-development-service-export-productive-vacancy-observation",
+  "verdict": "A genuinely paid attempted move can replace a separate probe if refusal preserves actual ability",
+  "bundle_sha256": "dad8a30f0de84a7967a1589b819e476d14b56427c60fbf67efd97e96d59ecc19",
+  "bytes": 26612,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
