@@ -1,0 +1,11 @@
+{
+  "ident": 2222,
+  "slug": "native-side-information-context-corruption",
+  "verdict": "mixed",
+  "bundle_sha256": "1f3d70cc2bba744bb46a96d862d9d17798766b94f7d6cf70339a42941a13d295",
+  "bytes": 7480,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
