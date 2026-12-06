@@ -1,0 +1,11 @@
+{
+  "ident": 2667,
+  "slug": "real-offcut",
+  "verdict": "Physical continuity and unknown independent recipient still limit an irreversible detach; ordinary ties.",
+  "bundle_sha256": "cf2fc073bc466c0bff125940aeeaab0c73ee0491d1f77a42ab3fe3eb819ad24b",
+  "bytes": 19556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
