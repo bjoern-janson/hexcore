@@ -1,0 +1,11 @@
+{
+  "ident": 2276,
+  "slug": "native-development-weighted-aggregate",
+  "verdict": "Mixed",
+  "bundle_sha256": "af99b9e7831d08851e511a5245e12f6c295c0aa7f17922fb86351c28cf2aecab",
+  "bytes": 3883364,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
