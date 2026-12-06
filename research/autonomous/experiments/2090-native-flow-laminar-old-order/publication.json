@@ -1,0 +1,11 @@
+{
+  "ident": 2090,
+  "slug": "native-flow-laminar-old-order",
+  "verdict": "Laminar genuine physical topology makes the frozen old degree order survive every shared lane removal and future demand subset; selective loss or stale availability defeats.",
+  "bundle_sha256": "dfc497ebe3b21939347a6f8f27dae0c240408903aa78a2952775abc8c344b81b",
+  "bytes": 9401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
