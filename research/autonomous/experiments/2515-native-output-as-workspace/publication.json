@@ -1,0 +1,11 @@
+{
+  "ident": 2515,
+  "slug": "native-output-as-workspace",
+  "verdict": "negative for adaptive selection; positive for real complementary read and direct operand path",
+  "bundle_sha256": "ac2d88952b241abb20995560ce053d7133641263f6675573596be9caafccc4ff",
+  "bytes": 11088,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
