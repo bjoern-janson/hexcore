@@ -3032,3 +3032,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2666 | Real product as brace | A complete output can hold real position until physically taken elsewhere. True paid earlier independent support can remove conflict. Ordinary ties; 640 verified. |
 | 2667 | Real separable offcut | Correct body-only delivery can leave actual load-bearing part, not for incompatible full recipient or transient support gap. Ordinary ties. |
 | 2668 | Real returned part | Actual permission, return, fit and overlap distinct. Prior work only pays prep if independent material and timing available; truthful receipt cannot. |
+| 2669 | Real substitute | Functional contract can use real alternative; destructive strength proof sacrifices lower duty capability in some worlds. Same full guarantees, five partial deficits vs safe bench. |

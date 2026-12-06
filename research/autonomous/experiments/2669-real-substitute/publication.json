@@ -1,0 +1,11 @@
+{
+  "ident": 2669,
+  "slug": "real-substitute",
+  "verdict": "Truthful measurement can spend the lower capability while same known material hasn't changed upper reach.",
+  "bundle_sha256": "0528ab04fcc8deaacd282041591b93a58692349ba7b75332954594101937568d",
+  "bytes": 8607,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
