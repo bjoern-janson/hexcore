@@ -1,0 +1,11 @@
+{
+  "ident": 2411,
+  "slug": "native-development-service-export-persistent-circuit-composition",
+  "verdict": "Persistent real circuit extends functions without old interruption through ordinary synthesis; actual outlet loss constrains later use",
+  "bundle_sha256": "c35c2efad68fcd2f52f497dd1e0cde2ef7bf55ea572e71b7dd009853052275a2",
+  "bytes": 10367,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
