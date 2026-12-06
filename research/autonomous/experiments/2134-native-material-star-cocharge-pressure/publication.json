@@ -1,0 +1,11 @@
+{
+  "ident": 2134,
+  "slug": "native-material-star-cocharge-pressure",
+  "verdict": "Real common charging authority can preserve a fourth duty without selecting it separately; fixed pair, hypothetical read, and paid setup do not match.",
+  "bundle_sha256": "bde3ad7a71a879a51d77cb7ab3d6fc7fd7e9de882bbfad0f10eafbcdd6fa94b2",
+  "bytes": 6455,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
