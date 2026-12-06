@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: paying for recognition can consume future use](consolidations/246.md). Finite bias can restore both signs but exact later reports can alias; required charge sharing sometimes pays an actual receipt without debiting the future charge mean. Matched ordinary electrical physics explains the tested scope.
+
+
 [Current result: a first useful action can also make the next choice affordable](consolidations/245.md). A separately powered or slower read may fail even when the needed action is physically possible. This is measured in explicit conventional control terms rather than attributed to a new controller.
 
 

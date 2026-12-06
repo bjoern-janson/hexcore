@@ -1,0 +1,117 @@
+2451-native-development-service-export-physical-formed-conductive-link
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+PRIOR-PREFLIGHT.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 4608 conserved electrical trajectories and held-out terminal contrasts.
+2452-native-development-service-export-physical-formed-directional-link
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 512 piecewise electrical orientations with exact passive power accounting.
+2453-native-development-service-export-physical-formed-bias-reserve
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 1152 old-current paths, actual reachable bias states and source balances.
+2454-native-development-service-export-physical-formed-bias-identification
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 2304 reference decisions and 7776 exact additive-gauge steps.
+2455-native-development-service-export-physical-formed-relative-computation
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 13824 real current pairs, gauge-invariant decisions and physical response budgets.
+2456-native-development-service-export-physical-formed-decay-alias
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1920 real held/dropping sources with exact observation equivalence and action budgets.
+2457-native-development-service-export-physical-formed-plate-receipt
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 25344 received-regime evidence, paid isolated charge and causal return actions.
+2458-native-development-service-export-physical-formed-receipt-reconnect
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 972 real charge-sharing and independently bounded old-current matches.
+2459-native-development-service-export-physical-formed-receipt-from-balance
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 5760 real balance, reclaimed work, receipt and later live-read comparisons.
+2460-native-development-service-export-physical-formed-balance-live-load
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1440 real live-load balance decisions and independent energy integrals.

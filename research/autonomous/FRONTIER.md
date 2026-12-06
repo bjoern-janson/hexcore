@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 245 (through Study 2450) retires brace/stop/cue tuning after matching conventional control. Next test physical load-driven formation in a minimal persistent electrical graph against existing corpus, exact circuits and live old obligations. [Frozen next protocol](frontier/2451-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 246 (through Study 2460) moves from isolated electrical components to a single persistent repeated-duty medium. The next comparison integrates actual conductive formation, one-way isolation, finite charge and visible rearm under an external old live current contract. [Frozen next protocol](frontier/2461-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
