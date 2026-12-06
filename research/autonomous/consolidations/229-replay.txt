@@ -1,0 +1,112 @@
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2276.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2281.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2282.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+ACTUATOR.md: OK
+source-2281.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2284.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2281.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2286.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2287.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+source-2288.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+PROTOCOL.md: OK
+PHYSICAL.md: OK
+source-2288.zip: OK
+GITHUB-PINS.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+README.md: OK
+2281-native-development-inflight-calibration: archive + 5 internal seals and replay passed
+2282-native-development-erased-old-tag: archive + 5 internal seals and replay passed
+2283-native-development-productive-custody: archive + 5 internal seals and replay passed
+2284-native-development-multi-epoch-reserve: archive + 6 internal seals and replay passed
+2285-native-development-missing-epoch-quotient: archive + 5 internal seals and replay passed
+2286-native-development-context-ring: archive + 5 internal seals and replay passed
+2287-native-development-inflight-rendezvous: archive + 5 internal seals and replay passed
+2288-native-development-rendezvous-association: archive + 5 internal seals and replay passed
+2289-native-development-real-empty-envelope: archive + 5 internal seals and replay passed
+2290-native-development-role-quotient: archive + 5 internal seals and replay passed
+10 verified studies
