@@ -1,0 +1,11 @@
+{
+  "ident": 2526,
+  "slug": "native-returned-partition",
+  "verdict": "ordinary erasure decoding recombines external productive marks; provenance, time and permits price the gain",
+  "bundle_sha256": "b5cd803454f67b0b157986fe6d13513dde063b98e5e25f2939a9bd55cdc299d4",
+  "bytes": 25817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
