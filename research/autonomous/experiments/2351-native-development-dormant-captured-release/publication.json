@@ -1,0 +1,11 @@
+{
+  "ident": 2351,
+  "slug": "native-development-dormant-captured-release",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "a7f666411e4cfdbf86f50b4be53daed25054a5b9f536ddd47a9cac9f8cb73809",
+  "bytes": 32215,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
