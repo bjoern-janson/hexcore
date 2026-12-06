@@ -1,0 +1,11 @@
+{
+  "ident": 2203,
+  "slug": "sun-source-blind-ports",
+  "verdict": "Actual persistent blind coordinates defeat all allowed probes in two scopes; restoring a real line restores observability.",
+  "bundle_sha256": "3299a5cde946c0fc05c7cc968a65628fcd501b6fd23468bacdc978a6c27484a5",
+  "bytes": 19844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

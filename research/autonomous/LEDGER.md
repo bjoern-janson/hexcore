@@ -2564,3 +2564,4 @@ Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-ac
 Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polarization audit](calibration/paired-220/RESULT.md). Resume at [2201](frontier/2201-protocol.md).
 | 2201 | Positive powers without stored recurrence | Same actual recovery set; one continuation restores the missing full-dimensional relation. | [Evidence](experiments/2201-sun-source-forgotten-recurrence/) |
 | 2202 | Genuine one-query lower witness | Known algebra type and four stored positive powers can alias two actual units; next power always separates. | [Evidence](experiments/2202-sun-source-positive-query-lower/) |
+| 2203 | Actual persistent blind result coordinates | Two scopes remain unidentifiable after every matched probe; one real restored line repairs each. | [Evidence](experiments/2203-sun-source-blind-ports/) |
