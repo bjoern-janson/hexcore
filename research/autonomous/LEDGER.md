@@ -2864,3 +2864,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2500 | Coherent invariant across distinct routes | Ordinary atomic local aggregate preserves scoped operation; equal arrival and mere timestamps can fail |
 | 2501 | Invariant acquisition after actual link change | Standard learned span exact on admitted history; new unseen edge and old offsets after closure defeat overbroad inference |
 | 2502 | Joint cut-offset rank versus real access | Two globally encoded bits may need all three physical receipt readings; narrower task survives partial access |
+| 2503 | Work meter as cut receipt | Clean/even work can substitute for local signs; odd hidden old work or unrelated recharge destroys guarantee |

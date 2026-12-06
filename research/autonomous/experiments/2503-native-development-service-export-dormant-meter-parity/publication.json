@@ -1,0 +1,11 @@
+{
+  "ident": 2503,
+  "slug": "native-development-service-export-dormant-meter-parity",
+  "verdict": "A clean actual unit-work meter replaces local inspections for its supported cuts. Odd independent load/recharge defeats worst savings; exact value improves only some histories.",
+  "bundle_sha256": "b3e475b5c2762f745d8e569f6edc62eeb4b7c6fa9201a4f18a113fe56334eb6f",
+  "bytes": 21834,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
