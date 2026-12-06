@@ -1,0 +1,11 @@
+{
+  "ident": 2224,
+  "slug": "native-side-information-context-ceiling",
+  "verdict": "bounded positive",
+  "bundle_sha256": "64c83418fee1a38fdc6851b19aa619ab6090324da1c4815ba648999bca2cc277",
+  "bytes": 15373,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
