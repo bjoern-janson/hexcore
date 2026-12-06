@@ -1,0 +1,11 @@
+{
+  "ident": 2658,
+  "slug": "paid-recharge",
+  "verdict": "Time, compatible transfer, bay and actual storage matter separately.",
+  "bundle_sha256": "146db9228840a7d053000da783e9bf902595874df39e0e99008131b2fa57c754",
+  "bytes": 28497,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
