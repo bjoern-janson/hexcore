@@ -1,0 +1,11 @@
+{
+  "ident": 2116,
+  "slug": "native-material-three-flow-origin",
+  "verdict": "Three genuine moving trajectories can identify where any pair is ambiguous; distinct prime channels are necessary and one-tick launch stagger survives the measured family.",
+  "bundle_sha256": "769cfb2a09a208229dc35d895ec6cee055363624cab7aeee64e9fdcf9ffa9441",
+  "bytes": 6090,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
