@@ -1,0 +1,11 @@
+{
+  "ident": 2110,
+  "slug": "native-flow-composed-slip-retirement",
+  "verdict": "Retirement and phase-breaking dwell can each work then fail together; one separately rated rotor index restores the exact reachable residue scope.",
+  "bundle_sha256": "2389587e9e07dac21ed0d0cd2aec9315ca7dd6a0f25eccb937b53565a7ed54ce",
+  "bytes": 6941,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
