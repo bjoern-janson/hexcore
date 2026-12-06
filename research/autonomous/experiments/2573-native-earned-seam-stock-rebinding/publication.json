@@ -1,0 +1,11 @@
+{
+  "ident": 2573,
+  "slug": "native-earned-seam-stock-rebinding",
+  "verdict": "Four true paid transfers and subsequent material joins; three-state boundary proof shows the new connection does not confer either intended role.",
+  "bundle_sha256": "eea48b3a9b0ea109df111eb522d0fe26f8c3791a73f6e55dabed19a77d6b3550",
+  "bytes": 18304,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
