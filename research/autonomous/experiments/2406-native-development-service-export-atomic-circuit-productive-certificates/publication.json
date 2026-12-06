@@ -1,0 +1,11 @@
+{
+  "ident": 2406,
+  "slug": "native-development-service-export-atomic-circuit-productive-certificates",
+  "verdict": "Authentic old service certificates do not extrapolate to independent unspent material",
+  "bundle_sha256": "55ad6f5c4aeddaee53b2e617544d7c5f18f3406883bde0fc74cce65695cee59c",
+  "bytes": 8766,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
