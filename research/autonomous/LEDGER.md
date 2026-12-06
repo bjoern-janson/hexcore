@@ -2443,3 +2443,4 @@ Consolidation 211 verified 2101–2110. [Paired standby evidence](calibration/pa
 | Study | Evidence | Bounded outcome |
 |---:|---|---|
 | 2111 | [Return event earned by old work](experiments/2111-native-material-return-event/) | Real deposited residue can supply phase without a counter; motion, lifetime, site capacity and co-occupancy limit the gain. |
+| 2112 | [True phase on a moving material reference](experiments/2112-native-material-relative-phase-state/) | Motion can replace fixed site identity only with matching phase state and certified rate; honest anonymous unknown-rate encounters remain ambiguous. |

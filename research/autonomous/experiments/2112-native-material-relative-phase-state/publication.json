@@ -1,0 +1,11 @@
+{
+  "ident": 2112,
+  "slug": "native-material-relative-phase-state",
+  "verdict": "Continuous relative effects allow honest encounters before a true lap; known integer rate needs equal phase state in body or controller, unknown rate has an identical prefix fork.",
+  "bundle_sha256": "0b56cd5ba40708d0e85d19032b16d62000fbe14bdf41b28afdf037d7fa77bb23",
+  "bytes": 7015,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
