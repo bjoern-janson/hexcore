@@ -1,5 +1,5 @@
 # Research frontier
 
-Study 2599: an ordinary physical stack or queue fully matches indexed motion when actual earlier arrival order can be chosen. With singleton-only departures the genuine hard role remains impossible. Count true stored arrival order, real moves and genuine eventual physical return.
+Immediate C260 consolidation, ten studies 2591–2600. Use the already frozen matched retrospective/forward comparison in Study 2600. Independently validate canonical archive hashes and clean replay. Then separate what is actually eliminated from the time/geometry/old-work assumptions that replace it.
 
-Next C260 experiment: force actual valid earlier two-actor arrivals in either order before the hidden later service, then test whether the same simpler control remains sufficient or only works because earlier routing could reorder freely. Freeze matched C260 retrospective/forward comparison before outputs. No artificially changing capacities or requiring incompatible role postures. Measure damage, payoff and the difference between reordering old work and knowing the new label before its real early release.
+Study 2600: forced real prior orders make fixed FIFO/LIFO unable to honor one late known release while another actual load stays live; independent positional access can. When both loads release, ordinary rearrangement restores all scoped roles but costs paid time. Explore a physically achieved topology/preceding work condition rather than manufacturing a new cue for the repeated installed selector comparison.

@@ -1,0 +1,3 @@
+# 2600 · Can simple physical order survive when preceding work chooses it?
+
+A queue or stack matched indexed physical access in Study 2599 when ordinary planning could choose arrival order. Feed fixed actual ordinary predecessor loads one at a time through the same physically capable path, then disclose the later service. Test both true orders, allow a strong matched ordinary policy, and distinguish observing the right identity from being able to move it. Freeze the place, every earlier event and cost, future physical obligation, and comparison before outputs. C260 consolidation with a bounded matched retrospective comparison follows this experiment.

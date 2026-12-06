@@ -1,0 +1,11 @@
+{
+  "ident": 2600,
+  "slug": "native-forced-work-arrival-order",
+  "verdict": "Both forced orders achieved; known desired worker stuck under adverse FIFO/LIFO when another load must stay; exact release paths and feasible old roles kept.",
+  "bundle_sha256": "70591482841e92309684025fee21e281e22aa5566e461d8810661d915766e7b4",
+  "bytes": 12869,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
