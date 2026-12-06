@@ -1,0 +1,11 @@
+{
+  "ident": 2527,
+  "slug": "native-side-information-order",
+  "verdict": "Blackwell comparison survives truly independent data and genuine joint emulation; physical joint noise can reverse marginal value",
+  "bundle_sha256": "e3290aca686e7ca3bbe619b96b0f8a1e0f25cb0d68ff9ea415f3a3edc2ac18aa",
+  "bytes": 16977,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
