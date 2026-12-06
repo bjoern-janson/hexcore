@@ -2871,3 +2871,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2507 | Joint renewable write and effort | Separate minima are incompatible at one exact bank; equal average supply still needs different real buffers |
 | 2508 | Renewal from actual compulsory visits | Existing route can remove a renewal request, not real writes, headroom or missing coverage |
 | 2509 | Future operation menu after leaky standby | Known-family options may survive raw loss; concurrent and novel requests expose explicit route and information limits |
+| 2510 | Useful first read and later renewal | Same result can leave different physical correction menus; ordinary read-reuse explains scoped savings |
