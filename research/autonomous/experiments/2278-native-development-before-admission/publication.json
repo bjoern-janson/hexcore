@@ -1,0 +1,11 @@
+{
+  "ident": 2278,
+  "slug": "native-development-before-admission",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "ca46ceeb1bba64fb85d0616ec49b2fc5815e2aa55b649ca65626f3c71f261726",
+  "bytes": 9084,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
