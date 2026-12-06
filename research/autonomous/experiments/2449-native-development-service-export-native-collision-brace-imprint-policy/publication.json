@@ -1,0 +1,11 @@
+{
+  "ident": 2449,
+  "slug": "native-development-service-export-native-collision-brace-imprint-policy",
+  "verdict": "Constructed optical/mechanical observability calibration; ordinary powered threshold and joint policy",
+  "bundle_sha256": "73c82ccd84cbce2eda24f351335079ed24336479d75f14dbe2176a39d0b68634",
+  "bytes": 10513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
