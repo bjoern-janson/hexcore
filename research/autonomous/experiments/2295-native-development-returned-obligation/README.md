@@ -1,0 +1,7 @@
+# Study 2295 · Actual returned permits can prove scope, but delayed return becomes a cost
+
+One real permit accompanies each affected forward body until it traverses the second correction, then returns on a physically supplied separate track. Unlike an indiscriminate presence read it ignores unrelated exterior work. In the tested forward and unrelated families all 240 results are right. The paired corrections still commit later: aggregate commit times 468 versus 400 for path-specific dependency, even though no unrelated footprint has to be cleared. The query has moved into real inventory, provisioning a return track, active handoffs and waiting for genuine closure.
+
+A lost authentic return is not interpreted as successful closure: the forward permit control makes no commits and delivers only 140 correct results, vs 240 under actual dependency tracking with the original data correctly completing. The permit mechanism is conservatively live-blocked. A one-sided pool misses older opposing dependencies and delivers 20 wrong mixes. A real mirrored pool restores all 240 at extra hardware and travel. Ordinary same-authority inventory matches. No unique adaptive mechanism or globally superior controller is shown. Do not equate taking a permit on the first observation with receiving it after the actual work.
+
+All 480 physically distinct replay histories, source holds, permit inventory, separately metered return work, actual opposite dependencies, loss and old service were independently audited. Run `sh replay.sh` after extraction.

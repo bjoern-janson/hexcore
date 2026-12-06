@@ -1,0 +1,11 @@
+{
+  "ident": 2295,
+  "slug": "native-development-returned-obligation",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "82e26cc569bc448ecd8cf8c5a402b1c8383edb5b949c0118ca9ce45be763086f",
+  "bytes": 106717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
