@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: the same pull can be safe or unsafe after accepted prior work](consolidations/244.md). Real history, concurrent occupancy, and actual load order can lower future capacity. Physical formation can remove an added part in narrow cases without eliminating the underlying requirement.
+
+
 [Current result: recovered work and readiness are different states](consolidations/243.md). A receiver can capture work without remaining ready for its next old contact. Ordinary separate retention and self-funded rearm partly compose, but fastest return may spend the capacity needed for later duties.
 
 

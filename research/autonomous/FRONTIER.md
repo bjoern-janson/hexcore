@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 243 (through Study 2430) retires same-mode ready-state and fixed greedy return tuning. The next comparison tests genuinely decoupled physical receiver memory under changed contact normals, with transfer, rearm and storage explicitly paid. [Frozen next protocol](frontier/2431-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 244 (through Study 2440) retires fixed-anchor and timing-mask tuning. Next test an actual load-created support in one persistent medium, preserving old live work and measuring unfamiliar future use. [Frozen next protocol](frontier/2441-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 

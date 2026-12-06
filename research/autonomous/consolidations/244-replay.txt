@@ -1,0 +1,119 @@
+2431-native-development-service-export-native-collision-orthogonal-store
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 9216 actual first-root interactions and conserved modal transfers.
+2432-native-development-service-export-native-collision-productive-detach
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 7056 contact histories and paid physical detachments.
+2433-native-development-service-export-native-collision-formed-bridge
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 48600 pair geometries, actual paid fitting routes and held-out loads.
+2434-native-development-service-export-native-collision-contact-formed-anchor
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 34560 real shoulder occupancy, material conservation, and load choices.
+2435-native-development-service-export-native-collision-live-motion-mold
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 30720 causal pressure, old motion and later load traces.
+2436-native-development-service-export-native-collision-work-triggered-molding
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 24576 chronological net-work, local phase and actual service traces.
+2437-native-development-service-export-native-collision-reconfigurable-insert
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 259200 conditional material routes and two-load budgets.
+2438-native-development-service-export-native-collision-shared-anchor
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 20736 real force-network phases and independent anchor allocations.
+2439-native-development-service-export-native-collision-shared-anchor-dynamics
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 62208 analytic continuous phase bounds and actual root carry.
+2440-native-development-service-export-native-collision-shared-anchor-robust-order
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1152 analytic physical ordering guarantees and short independent schedules.
