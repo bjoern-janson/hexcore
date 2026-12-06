@@ -1,0 +1,11 @@
+{
+  "ident": 2479,
+  "slug": "native-development-service-export-dormant-carrier",
+  "verdict": "Ordinary amplitude modulation eliminates separate pulse only with real margin; matched old-only optimization restores positive peak opportunity cost; legacy regeneration erases the unused bit.",
+  "bundle_sha256": "b9527f5114c473dbbb029b1c841d5c11924cdc601fce99d71956521da9bd2cb0",
+  "bytes": 14359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

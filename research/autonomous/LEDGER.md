@@ -2840,3 +2840,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2476 | Multi-axis repair and faulty receipts | Pairwise safety fails for three worlds; timely independent repeat breaks the triple without full identification |
 | 2477 | Selective paid sensor reads | Fixed order and batch match worst frontier, fixed early stop recovers residual branch work without adaptive next sensor |
 | 2478 | Dormant causal transport | Ordinary push/lazy routing has zero added idle execution but pays travel, contention and version validity |
+| 2479 | Fresh receipt on existing physical carrier | Ordinary amplitude encoding removes a pulse, not band margin, optimized power cost or regeneration work |
