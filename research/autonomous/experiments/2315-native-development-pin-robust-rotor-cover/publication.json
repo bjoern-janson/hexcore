@@ -1,0 +1,11 @@
+{
+  "ident": 2315,
+  "slug": "native-development-pin-robust-rotor-cover",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "8e07dc354d84b54f3ca839f947e04242ec5ba50f7cc8ed87653af7893749bad7",
+  "bytes": 8206,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
