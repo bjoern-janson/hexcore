@@ -1,0 +1,7 @@
+# 2172 · A third real carrier can make an expiry flag too late
+
+The two-carrier result in 2171 does not transfer unchanged. In 10,000 scopes, two actual layouts could both meet service and reporting in 7,410. Current expiry flags miss 281 of those; an authentic one-tick advance receipt restored all 281. Two and three ticks of warning did not add wins in this fixture. Readiness alone covered 4,870 and an optional paid diagnostic added none. No sufficient horizon beyond this scope is asserted.
+
+At tick 0, A and B are both ready. Their actual deadlines are 1 and 2, swapped between worlds. A third old carrier can genuinely cross only at tick 1. Neither contender is expiring now, so the two layouts are indistinguishable under current warnings at the only time that matters. The earlier-due carrier must cross at tick 0; the third then at 1 and the other contender at 2. Two valid later slots send the binary early report and the late label. A one-tick actual warning supervenes before the choice; a diagnostic consuming the same crossing slot cannot replace it.
+
+Independent verification compared actual legal schedules and checked their compatibility with the same causal policy up to actual observed readiness, expiry or the paid diagnostic. The one-tick flag is genuine extra observation at the right time, not control work eliminated everywhere or a prediction inferred from spare capacity. Replay with `sh replay.sh`.
