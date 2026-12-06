@@ -1,0 +1,11 @@
+{
+  "ident": 2610,
+  "slug": "native-paid-physical-rearm",
+  "verdict": "Four real return strokes and fresh payload rearm both orders; old live load adds a tick, conventional control matches, hypothetical reset breaches old service.",
+  "bundle_sha256": "73f5a8ce9c66a7e887f57f95ca30da5bbf4a8c116d1b13f86ca47926b54d16fd",
+  "bytes": 15736,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
