@@ -1,0 +1,7 @@
+# 2178 · An installed opaque decoder has latent reach, but not every feasible route
+
+Across all 18 physical three-phase opening counts, seven are feasible if both endpoints can replace their code. Each pinned 90-word decoder already supports six with a separately re-synthesized sender, with identical coverage. The installed 2177 sender itself covers only its two original layouts. Four more are therefore latent uses of the same accepted codewords, not behavior the installed sender automatically recognizes or executes. Both tables still fail at (1,4,2), despite that route having a valid unconstrained code and the same seven physical slots.
+
+The exact backwards prefix tree uses present decoder assignments only. For each actual first/second-label pair, intersect the sets of allowed prefixes across all possible final labels. Then project those prefixes to the physically early cut and intersect across all second-label alternatives. A nonempty set per first value is necessary and sufficient for an installed receiver and an informed reprogrammed sender. Explicit verified codewords and all prefixes are retained. The transfer deliberately gives the sender its new layout at configuration, not the opaque receiver, and still pays the actual read.
+
+This distinguishes retained possibility from recognition and implementation. An unused binary word is not part of the current code until it is safely assigned. An ordinary exact decoder and prefix search explain the result. Replay with `sh replay.sh`.

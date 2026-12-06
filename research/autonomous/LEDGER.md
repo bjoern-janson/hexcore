@@ -2533,3 +2533,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2175 | Adaptive origin and opaque receiver | Fixed common sender fails, but sender-only layout awareness yields a 90-word shared decoder. | [Evidence](experiments/2175-route-opaque-adaptive/) |
 | 2176 | Causal origin and opaque receiver | Live openings replace foreknowledge; the original table still has 27 omissions without one phase receipt. | [Evidence](experiments/2176-route-opaque-causal/) |
 | 2177 | Actual retained route-bit ablation | Suffix alignment eliminates the separate mode bit without a wider decoder or an extra slot. | [Evidence](experiments/2177-route-opaque-stateless/) |
+| 2178 | Installed opaque decoder transfer | Four more routes work with a new sender, but one feasible route requires changing the decoder. | [Evidence](experiments/2178-route-code-transfer/) |

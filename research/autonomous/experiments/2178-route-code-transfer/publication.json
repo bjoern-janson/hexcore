@@ -1,0 +1,11 @@
+{
+  "ident": 2178,
+  "slug": "route-code-transfer",
+  "verdict": "Six route layouts are latent in the installed opaque decoder but only two in the installed sender.",
+  "bundle_sha256": "d41d6d106a2d9d8fb4340c6115751bdacd3287bfb0e6e5a788abdf51a9888f52",
+  "bytes": 29703,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
