@@ -1,0 +1,11 @@
+{
+  "ident": 2495,
+  "slug": "native-development-service-export-dormant-affordance-interlock",
+  "verdict": "Actual branch contact can enforce a first choice despite scalar alias; correct first motion still needs real release for the next. Ordinary physical cam matches.",
+  "bundle_sha256": "e4312001f26f551f34c26a062684cf31c05448f5758d3ab6cc10e9ab210b40ef",
+  "bytes": 14930,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
