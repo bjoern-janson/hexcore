@@ -1,0 +1,11 @@
+{
+  "ident": 2563,
+  "slug": "native-formed-passing-capacity",
+  "verdict": "Actual old arrivals can form capacity for unseen roles, but no subsequent old job depended on that capacity.",
+  "bundle_sha256": "45472f2ed9f1be47510f1b463094dc1ab6604e348c0dc9a5d15e8b9dfca607fc",
+  "bytes": 19790,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
