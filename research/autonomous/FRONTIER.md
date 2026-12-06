@@ -1,5 +1,5 @@
 # Research frontier
 
-2638 one truthful at-time side value requires retained 4/6/7/8 states across named/grouped/anonymous/untrusted-or-absent interpretation for full recovery. Real late tag agrees eventually but can be useless on actual deadline. Ordinary zero-error coding ties.
+2639 physically nonrepeatable anonymous side evidence can reduce relevant prepared states 7→6→3 as one/two/three actual independently distinct reports arrive. Repeating triples don't improve worst beyond one. Ordinary coded collection ties; actual gates and timing essential.
 
-Next test whether true **non-repeatable contact** from actual independently available sources can substitute for origin labels when several authentic reports arrive, versus merely more repeats of the same truthful provider. Price actual physically distinct sources, event count, time, storage and receiver uncertainty; scope output and actual late usage, no label/probability assumptions. C264 after 2640; prereg matched archived/prospective cases before 2640 outputs.
+2640 test robust real joint answer + material goal when distinct side reports themselves spend future actuation stock/time; already independently owed true old reports may provide evidence without an extra *new* draw from that stock. Freeze C264 matched archived and prospective test before outputs. Don't treat identifiability as independent material capacity.

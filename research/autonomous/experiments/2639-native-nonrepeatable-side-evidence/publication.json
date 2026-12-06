@@ -1,0 +1,11 @@
+{
+  "ident": 2639,
+  "slug": "native-nonrepeatable-side-evidence",
+  "verdict": "Three true anonymous reports do not equal three distinct ones. Actual one-use structure can save retained states in a bounded legitimate family.",
+  "bundle_sha256": "b7056b512fccec41a2927ed3a94bef81e0d3ed00aac8ac0992a4554f41343cf8",
+  "bytes": 184577,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
