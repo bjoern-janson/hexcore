@@ -1,0 +1,11 @@
+{
+  "ident": 2417,
+  "slug": "native-development-service-export-persistent-circuit-selective-delay",
+  "verdict": "No one-buffer internal candidate-only adjustment restores any tested arbitrary-history case; output buffer positive remains",
+  "bundle_sha256": "258b95793cf3ecc4af5105de6290da480a8a93ae0c64609cfb5c0b25d749481f",
+  "bytes": 12049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
