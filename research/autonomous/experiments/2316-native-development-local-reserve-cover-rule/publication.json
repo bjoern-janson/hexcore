@@ -1,0 +1,11 @@
+{
+  "ident": 2316,
+  "slug": "native-development-local-reserve-cover-rule",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "86f69a2b8c686a55ae5fc4b1aa23d8b49ad468c661433556789f8dcc4daa6ef4",
+  "bytes": 15801,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
