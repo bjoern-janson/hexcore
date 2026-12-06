@@ -1,0 +1,11 @@
+{
+  "ident": 2538,
+  "slug": "native-authenticated-factor-witness",
+  "verdict": "real paired work receipts identify current reachable correction with less material than full snapshot, not whole law and fault access",
+  "bundle_sha256": "bcecab58cae9b7af5a4f5f9be17f250e051d1d0cc45e3364bad7051359993994",
+  "bytes": 39670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
