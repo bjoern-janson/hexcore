@@ -1,0 +1,11 @@
+{
+  "ident": 2454,
+  "slug": "native-development-service-export-physical-formed-bias-identification",
+  "verdict": "Exact physical gauge under common additive probes; paid reference can consume later access",
+  "bundle_sha256": "c51833f45b634e0c49de1afc5e2f84357975eb17b33ca763c524760fb68b2d3f",
+  "bytes": 13914,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
