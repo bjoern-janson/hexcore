@@ -1,0 +1,11 @@
+{
+  "ident": 2463,
+  "slug": "native-development-service-export-physical-formed-recharge-current-limit",
+  "verdict": "Physical current limiting permits scoped repeated service where fixed rate cannot",
+  "bundle_sha256": "7f1a44cec03e7f3cb5ed8ad73e7cf292b5a2a0e3e48376cbfa3a843872cdba3b",
+  "bytes": 14125,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
