@@ -1,0 +1,11 @@
+{
+  "ident": 2477,
+  "slug": "native-development-service-export-multi-axis-selective-reads",
+  "verdict": "Optimal fixed batch and fixed-order stopping match adaptive sensor selection on worst-case frontier; on some outcomes early stop reduces real work; shared fault still defeats.",
+  "bundle_sha256": "17a1bf19b7fc99776d3361c93c51fc3dab10a8853f203ef91a560cc4e240ae85",
+  "bytes": 12702,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
