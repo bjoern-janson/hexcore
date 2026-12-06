@@ -1,0 +1,11 @@
+{
+  "ident": 2144,
+  "slug": "native-sun-binary-lacunary-coupled-chains",
+  "verdict": "One actual binary cross-chain projector closes every matched lacunary gap in this footprint; no arbitrary block additivity or general decoder transfer.",
+  "bundle_sha256": "b7857d6ef2c64e8c7f362d4ab784bf95a9a14f0f83791aea90fa49f92f4f3c41",
+  "bytes": 8287,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
