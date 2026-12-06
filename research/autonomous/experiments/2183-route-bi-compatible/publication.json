@@ -1,0 +1,11 @@
+{
+  "ident": 2183,
+  "slug": "route-bi-compatible",
+  "verdict": "Twelve geometries preserve both existing routes; none also makes append-only repair and the inherited one-gate ingress coexist.",
+  "bundle_sha256": "3d215636e31cda35939ad6ed6a9d58ace187657f5bafcdd88db3789bb4d5e443",
+  "bytes": 61247,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

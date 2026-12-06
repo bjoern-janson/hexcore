@@ -2540,3 +2540,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 Consolidation 218 verified studies 2171–2180. [Paired causal cut audit](calibration/paired-218/RESULT.md). Resume at [2181](frontier/2181-protocol.md).
 | 2181 | Exact affine ingress bound | Incompatible literal triples defeat every reversible parity adapter before the first causal cut matters. | [Evidence](experiments/2181-route-affine-ingress/) |
 | 2182 | Exact one-Toffoli ingress | The old table admits one-gate repair; redesigned table does not, reversing append-only compatibility. | [Evidence](experiments/2182-route-single-quadratic/) |
+| 2183 | Joint repair options under one installation | All 5,040 permutations tested; none preserves both old routes and the two repair paths. | [Evidence](experiments/2183-route-bi-compatible/) |
