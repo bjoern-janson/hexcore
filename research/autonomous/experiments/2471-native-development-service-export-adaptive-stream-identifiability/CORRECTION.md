@@ -1,0 +1,2 @@
+# Comparator correction (Study 2473)
+The published 2471 mixed NLMS arm used the true hidden echo in its updates, not the available mixed waveform. Archived source and results are unchanged for provenance. Use the corrected causal baseline and independent verification in [Study 2473](../2473-native-development-service-export-adaptive-stream-alphabet/README.md), commit `681724a16f3dc0e7123b4adde334efefd454be79`. The no-update, certified-gated, certified ridge and explicit oracle arms remain as originally defined.
