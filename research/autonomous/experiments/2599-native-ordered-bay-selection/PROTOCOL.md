@@ -1,0 +1,3 @@
+# 2599 · Can an ordinary physical ordering replace bay-indexed control?
+
+Study 2598 shows that the two-C-candidate service need not know names but can need the physical ability to choose a body in a full bay. Test actual order-sensitive movement with an ordinary physical stack or queue, not a new controller choosing an identity. Use the same reached equal-observable state, true C duty, capacities, and pinned earlier load. Price arrival ordering, mandatory ordinary movements and real returns. Determine when a simple configured rule matches strongest indexed placement and when it fails without changing workload. No hardware arrangement proven unless modeled explicitly, and no inferred adaptive learning if ordinary fixed geometry accounts for the advantage.

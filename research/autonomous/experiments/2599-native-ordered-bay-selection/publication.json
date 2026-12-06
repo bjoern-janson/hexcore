@@ -1,0 +1,11 @@
+{
+  "ident": 2599,
+  "slug": "native-ordered-bay-selection",
+  "verdict": "Both ordinary orderings match exact indexed visits and returns; singleton-only cannot do hard role.",
+  "bundle_sha256": "03eeed12f04daf3335c88b9a094498e168c1efc359374f0459dc2a60c5b6385c",
+  "bytes": 9114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
