@@ -1,0 +1,11 @@
+{
+  "ident": 2455,
+  "slug": "native-development-service-export-physical-formed-relative-computation",
+  "verdict": "Relative task avoids absolute bias identification, but actual route remains required",
+  "bundle_sha256": "aea937aa09f8362306affe85dfc8f0ff535fdb57f1a0fb581f3f1afc941ba4bb",
+  "bytes": 58424,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
