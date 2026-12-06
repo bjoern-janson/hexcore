@@ -1,0 +1,11 @@
+{
+  "ident": 2100,
+  "slug": "native-flow-slot-layout-revelation",
+  "verdict": "Physically selecting one prepared layout before knowing later companions needs n rather than log n two-slot layouts, and higher true demand can defeat any finite bank under commitment.",
+  "bundle_sha256": "910fc940753a492c03dbde2730b1ac3166203be74aa1d30f5e55bc8bacb6d04e",
+  "bytes": 8545,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
