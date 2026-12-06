@@ -1,0 +1,11 @@
+{
+  "ident": 2648,
+  "slug": "inherited-braces",
+  "verdict": "Inherited actual bracing improves over reset and ties ordinary persistent jig, and loaded ongoing work prevents any simultaneous exchange.",
+  "bundle_sha256": "7d412e8b49bdd0fd1bf92b2781aadbb3bf5bc34273c0929217f893dafdbb58a4",
+  "bytes": 62297,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
