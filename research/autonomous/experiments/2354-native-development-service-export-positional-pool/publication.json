@@ -1,0 +1,11 @@
+{
+  "ident": 2354,
+  "slug": "native-development-service-export-positional-pool",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "20e939693449f6f6c5d8ae295e79b1ff6774acc487895cc400f5d5d9ee6cf26b",
+  "bytes": 38294,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
