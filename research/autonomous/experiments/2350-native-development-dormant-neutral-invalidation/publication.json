@@ -1,0 +1,11 @@
+{
+  "ident": 2350,
+  "slug": "native-development-dormant-neutral-invalidation",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "c3a477d4d5edb2a33ad002818e78d73bd693d6ab9d07377bdc8bd40ae039056f",
+  "bytes": 66001,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
