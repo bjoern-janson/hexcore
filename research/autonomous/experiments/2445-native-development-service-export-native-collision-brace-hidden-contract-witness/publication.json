@@ -1,0 +1,11 @@
+{
+  "ident": 2445,
+  "slug": "native-development-service-export-native-collision-brace-hidden-contract-witness",
+  "verdict": "Exact constructed single-port information obstruction; inherited negative retained",
+  "bundle_sha256": "5facbd73a4b53a6852af53a1b82d2642d902081353c2887194d3ea125b9cbe10",
+  "bytes": 10907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
