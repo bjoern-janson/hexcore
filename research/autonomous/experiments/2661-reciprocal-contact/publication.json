@@ -1,0 +1,11 @@
+{
+  "ident": 2661,
+  "slug": "reciprocal-contact",
+  "verdict": "Ordinary local release matches; losing partial payload progress and another physically paid attempt buys reliability.",
+  "bundle_sha256": "6205fad55ca9c00ba469080f661109d1b7f4633ff8b379d0232abb68d927aa28",
+  "bytes": 46793,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
