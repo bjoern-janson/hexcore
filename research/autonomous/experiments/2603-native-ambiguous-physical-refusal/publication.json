@@ -1,0 +1,11 @@
+{
+  "ident": 2603,
+  "slug": "native-ambiguous-physical-refusal",
+  "verdict": "Known latest work release allows ordinary policy to match worst-case; wrong-identity forever inference loses actual possible roles.",
+  "bundle_sha256": "0a360e05ba31f793e22ec8d6f7a78950addb83b140c4bbc7cf83d5bfacf77eb5",
+  "bytes": 9435,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

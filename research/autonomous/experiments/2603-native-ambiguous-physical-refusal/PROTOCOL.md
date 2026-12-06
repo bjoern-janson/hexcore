@@ -1,0 +1,3 @@
+# 2603 · When refusal means not yet, not the wrong person
+
+2602's genuine safe attempt can substitute for a separate identity read only when exactly one possible load has already been released. Same paid staged plant and roles now have an independent, genuine old-work completion time. One ultimate target becomes movable when that duty actually finishes; the other is physically pinned. A protected early refusal can thus occur even on the right body, without any false readout. Determine which common adaptive policies remain executable, their timing and paid failed opportunities, not merely whether a logical reason for refusing can be guessed. Preserve the strongest ordinary policy and separate supplied release knowledge from available actuator authority.
