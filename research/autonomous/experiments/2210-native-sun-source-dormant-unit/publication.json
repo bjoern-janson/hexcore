@@ -1,0 +1,11 @@
+{
+  "ident": 2210,
+  "slug": "native-sun-source-dormant-unit",
+  "verdict": "bounded positive and negative",
+  "bundle_sha256": "176131c0444694db0cfba61d179f9a5f168d1b8af251371b78c4b4cefa7b3d06",
+  "bytes": 53353,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
