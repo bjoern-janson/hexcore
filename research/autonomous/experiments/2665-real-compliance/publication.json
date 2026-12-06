@@ -1,0 +1,11 @@
+{
+  "ident": 2665,
+  "slug": "real-compliance",
+  "verdict": "Distinct real ports permit temporary co-service, actual latch required for durable output and same-tip conflict remains.",
+  "bundle_sha256": "3b15ac3fecdeb3dcac5c5776fd3214689ce274f4ab1783abd25549478f45de05",
+  "bytes": 13046,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

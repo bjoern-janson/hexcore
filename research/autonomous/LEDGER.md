@@ -3028,3 +3028,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2662 | Mating restore | Actual paid twist cannot generally serve an independently still-owned original role at unknown due tick. Real spare changes capability; ordinary ties. 540 verified. |
 | 2663 | Real contact seating | Genuine leading physical work can seat before service without separate later flip; opposed or report-only fails, conventional ties. 1,536 verified. |
 | 2664 | Real departure return | Actual stored old work can make restoration free of own stroke, but automatic reset erases different held-out role; optional paid release also misses some old due. |
+| 2665 | Real compliant return | Can deliver transient both roles on different physical coordinates, but no robust durable role without real retained store. Ordinary ties; 2,304 verified. |
