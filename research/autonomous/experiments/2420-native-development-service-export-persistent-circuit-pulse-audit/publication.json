@@ -1,0 +1,11 @@
+{
+  "ident": 2420,
+  "slug": "native-development-service-export-persistent-circuit-pulse-audit",
+  "verdict": "Old long diagnostics fail to excite many real faults; independently changed polarity narrows transfer of selected short tests",
+  "bundle_sha256": "e0f48f436854fd2fbd14e72f928e1af1fe2e833fe5fa4712dbd222bd8ff90bbf",
+  "bytes": 11552,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
