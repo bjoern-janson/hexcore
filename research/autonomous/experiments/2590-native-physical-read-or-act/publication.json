@@ -1,0 +1,11 @@
+{
+  "ident": 2590,
+  "slug": "native-physical-read-or-act",
+  "verdict": "True early bit or paid in-stroke contact restores both branch optima; priced blind set meets common deadline; no force from knowledge.",
+  "bundle_sha256": "6de14a05d578c971b9b87a9a587bf653780ddcdd22c257f5604907de35e10a5b",
+  "bytes": 20490,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
