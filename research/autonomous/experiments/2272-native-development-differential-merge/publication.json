@@ -1,0 +1,11 @@
+{
+  "ident": 2272,
+  "slug": "native-development-differential-merge",
+  "verdict": "Mixed",
+  "bundle_sha256": "4ccbbcf927dd3418c54062d826f99b99bdffecfc6c68d4899008e5cbf08a728e",
+  "bytes": 1850189,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
