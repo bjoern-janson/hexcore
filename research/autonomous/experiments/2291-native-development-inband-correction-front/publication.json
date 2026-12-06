@@ -1,0 +1,11 @@
+{
+  "ident": 2291,
+  "slug": "native-development-inband-correction-front",
+  "verdict": "Mixed",
+  "bundle_sha256": "4e5fe8f63e16e7a537e411cc74d07409528df6ed6fe91af87ad3fcfb05c2928c",
+  "bytes": 95101,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
