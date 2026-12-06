@@ -1,0 +1,11 @@
+{
+  "ident": 2279,
+  "slug": "native-development-positive-readiness",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "8ab0f38751dd9e2f635a3abe7f8dcc9b3f336f288ec67be2a9cb802f509cce46",
+  "bytes": 20739,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
