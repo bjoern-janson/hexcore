@@ -1,0 +1,11 @@
+{
+  "ident": 2157,
+  "slug": "overflow-reconnect",
+  "verdict": "Fixed physical saturation priorities match compared headroom on all 2,720 changed-layout successes; a universal orientation misses eight.",
+  "bundle_sha256": "398cb69ab2829a5986b8fa00ab9eabc30657b91c44307dd5496288d13310650e",
+  "bytes": 69955,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
