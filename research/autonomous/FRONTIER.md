@@ -2,12 +2,12 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line and rail evidence remains preserved. After [2300](experiments/2300-native-development-freshness-joint-frontier/), do not retune either line's defeated freshness or custody variants. Resume at the [2301 test gate](#2301--different-medium-or-no-new-experiment).
+Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line and rail evidence remains preserved. After [2310](experiments/2310-native-development-passive-mode-retention/), do not retune defeated spring/viscous siblings. Resume at the [2311 test gate](#2311--move-to-an-independent-physical-premise).
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [230](consolidations/230.md), through Study 2300.
-2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2310, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [231](consolidations/231.md), through Study 2310.
+2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2320, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -724,3 +724,7 @@ Preserve physically repeated old outputs while actual compensating errors are co
 ## 2301 · Different medium or no new experiment
 
 Stop independent variants of calibration freshness and scope guards. Use at least one family that was not generated from the signed-line update mechanism. Priority: repeated work intentionally produces local, reusable mechanical contact states without receiving future job labels. After real loading, unload and preserve what persists; then reconnect an independently chosen role while the first obligations continue. Compare ordinary lazy persistence/local messaging with the same materials, actual contact evidence, occupancy and time budget, an equal-cost static/no-formation control, and a true clairvoyant ceiling only as headroom. Challenge changed local authority and real cut on the live path. Use separately exhaustible resources and actual duty deadlines, not a scalar or eventual throughput. Require a small preflight exhibiting nonzero improvement headroom and an exercised loss witness before a new study. If conventional persistence fully explains the benefit, preserve the proof and switch physical premise rather than adjust the same numbers.
+
+## 2311 · Move to an independent physical premise
+
+Previous static and dynamic spring/jig variants are published and not to be tuned further. Screen a persistent, progressively formed physical path that can re-use productive prior contact to open an unfamiliar role while the first service remains active. Distinguish legitimately protected collective modes from individually observable duties; do not make a new task easier by projecting out its failure. Compare ordinary adjustable fixtures, ordinary passive relationships and local event infrastructure with the same genuine access, budget and work. A static pretrained differential or damper is a control, not formation. Use a short headroom/no-go preflight and an independent true route-cut witness before scaling. If there is no headroom, preserve and change the physical premise rather than create another scheduled fixture family.
