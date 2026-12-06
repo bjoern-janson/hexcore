@@ -1,0 +1,11 @@
+{
+  "ident": 2209,
+  "slug": "native-sun-source-residual-compat",
+  "verdict": "bounded positive and negative",
+  "bundle_sha256": "7d2c9896658f659d3dd9391ba3b2b48472ff4829cef38a03cbb8e72b5b54fe8a",
+  "bytes": 51792,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
