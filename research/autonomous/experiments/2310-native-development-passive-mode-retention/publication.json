@@ -1,0 +1,11 @@
+{
+  "ident": 2310,
+  "slug": "native-development-passive-mode-retention",
+  "verdict": "Bounded dynamic",
+  "bundle_sha256": "24579a2412f4fdd633b1ee1dc3f3e8b50bb85999972a5cb5921bd11bfc3e4918",
+  "bytes": 64681,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
