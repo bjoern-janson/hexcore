@@ -1,0 +1,11 @@
+{
+  "ident": 2305,
+  "slug": "native-development-real-balanced-stroke",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "fcb202c777a5ea7477ed2a0e55619c970e82c445d3ff69bd5f89eaa6bd0520b4",
+  "bytes": 483353,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
