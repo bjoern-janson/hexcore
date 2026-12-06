@@ -1,0 +1,11 @@
+{
+  "ident": 2189,
+  "slug": "route-formed-berth-return",
+  "verdict": "A real one-tick refundable empty opening removes the archived need to distinguish the first contact; actual dummy occupancy defeats it.",
+  "bundle_sha256": "004a4c1f2ed9ba24acc0853e53ef84adf44a1bd4eccb3bab6c9766c408c47e2f",
+  "bytes": 45729,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

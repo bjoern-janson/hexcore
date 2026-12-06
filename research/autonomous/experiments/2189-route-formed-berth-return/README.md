@@ -1,0 +1,7 @@
+# 2189 · Reversibility can replace identifying the first contact
+
+On all 1,417 archived one-shot ambiguity defeats, an ordinary mechanism that returns its actual unused stroke after an empty opening can guarantee the hold with one real activation unit and a one-tick rearm. Open at the first contact in both worlds. If it is the real receiver, physical load uses and holds the support. If it is empty, the unit physically returns in time to respond again. No classifier needs to predict which role the first press plays. Leaving the empty mechanism deployed until expiry rescues only 502 of those same cases. A two-tick rearm preserves 1,249, a three-tick rearm 955.
+
+If the nuisance actually occupies and irreversibly spends the stroke, none of the 1,417 can be repaired with that one unit, regardless of the tested return delay. In 2,000 independently timed scopes, the one-tick immediate-return control succeeds 592 times versus 292 for unchanged one-shot. It is not universally better: 71 cases favor leaving an early empty opening available when a late charge or rearm will not serve; 194 favor earlier return over waiting to expire in that heldout comparison.
+
+Independent literal replay checked 166,816 actual energy/rearm/dummy settings. The burden moved into genuine empty-versus-loaded mechanics, reversible energy retention, and enough return time. This does not identify future relevance, guarantee an arbitrary physical recovery, or reopen a distinct dormant computation mechanism. Replay with `sh replay.sh`.
