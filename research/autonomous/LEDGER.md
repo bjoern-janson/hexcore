@@ -2431,3 +2431,4 @@ Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/p
 | 2102 | [Minimum real tail witnesses](experiments/2102-native-flow-tail-witness/) | Complete child cover defeats any blind contact order; available distinguishing work charges one exact minimum wave per parent. |
 | 2103 | [Physical deferral frontier](experiments/2103-native-flow-physical-deferral-frontier/) | One genuine wait position does not imply a short enough response horizon; exact irrevocable star constraints. |
 | 2104 | [Actual post-revelation mounting rate](experiments/2104-native-flow-deferral-commit-rate/) | Late observation can spend one of the slots needed for response; the known horizon and actual mounting rate both remain. |
+| 2105 | [Exact modular witness normalization](experiments/2105-native-ed-modp-normalization/) | A nonzero field count becomes an exact indicator only through a paid normalization interface; shared witnesses defeat replica equivalence. |

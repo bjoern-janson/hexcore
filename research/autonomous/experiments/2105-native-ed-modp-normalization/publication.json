@@ -1,0 +1,11 @@
+{
+  "ident": 2105,
+  "slug": "native-ed-modp-normalization",
+  "verdict": "Exact indicator follows from independent counted copies, not aliases, with an explicit prime-dependent charge and exact calibration-sensitive polynomial degree.",
+  "bundle_sha256": "f3fd6a2cddb72e335d28814f48b336c64524e5863ab54cd49e1d051d4028fcfd",
+  "bytes": 7234,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
