@@ -1,0 +1,11 @@
+{
+  "ident": 2550,
+  "slug": "native-late-context-portfolio",
+  "verdict": "authentic later mode can create useful decoding context that early x bits never disclosed; transport and actuation still distinct",
+  "bundle_sha256": "59913e0088a529a96da99802ede97fdcba436f84dc22b8e17255ed9914996b4c",
+  "bytes": 261965,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
