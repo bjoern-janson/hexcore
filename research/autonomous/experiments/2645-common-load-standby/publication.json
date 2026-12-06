@@ -1,0 +1,11 @@
+{
+  "ident": 2645,
+  "slug": "common-load-standby",
+  "verdict": "Ordinary shared topology reproduces capacity, actual moves enlarge viable inherited layouts but no family lacking a fixed good setup.",
+  "bundle_sha256": "4fecd4687f79f8ee55b632d9cd52937c111f73f804ce0fba72d4ac0e4435cba5",
+  "bytes": 15182,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -3008,3 +3008,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2642 | Real outlet residual after rekey | Timely actual change plus old outlet restores dispatch across independent rekey; equally truthful current-only report fails with old outlet but helps retained original sign. Ordinary lookup ties; exact 38,400 verdicts. |
 | 2643 | Drive-through rekey | Linked cam matches local mechanical update; tag+real readiness closes apparent advantage. Travel and unmarked outer changes defeat; 3,456 independent decisions. |
 | 2644 | Productive exit handoff | Forced custody transfer loses 12 original guarantees; true optional co-ride gains 9 in earlier-new arrival family, standard equal custody matches. 3,240 checked capacities. |
+| 2645 | Common load standby | Cheap coupling gives six cells over split, expensive coupling none; adaptive arms enlarge viable inherited starts, not fixed-design family. Independently verified 2,592 arm cells. |
