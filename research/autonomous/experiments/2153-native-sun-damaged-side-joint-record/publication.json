@@ -1,0 +1,11 @@
+{
+  "ident": 2153,
+  "slug": "native-sun-damaged-side-joint-record",
+  "verdict": "Actual erasure or symbol substitution enlarges exact cross-role observation fibers, removing some real compact storage advantage.",
+  "bundle_sha256": "e33af6d41c903d3ed984ecd66ecee526303848d06be3bc95fb5ed4c9d1c5fe3f",
+  "bytes": 7632,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
