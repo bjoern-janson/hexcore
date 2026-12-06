@@ -2523,3 +2523,4 @@ Consolidation 216 verified studies 2151–2160. [Paired robust-deficit audit](ca
 | 2167 | Actual corridor occupancy and causal reports | Earliest old service matches every joint win; aggregate free crossing count misses real late opportunity. | [Evidence](experiments/2167-route-occupied-prefix/) |
 | 2168 | Actual early report while sharing a passage | Both earliest and latest old-duty schedules fail in 145 scopes where a physical middle schedule works. | [Evidence](experiments/2168-route-early-duty/) |
 | 2169 | Actual crossing quotas | Unit-job interval property has an exact proof; indivisible crossings create 65 false min-max approvals. | [Evidence](experiments/2169-route-quotas/) |
+| 2170 | Actual bounded holding while crossing | One two-tick berth restores all 65 archived missing quotas; physical custody replaces lane occupation. | [Evidence](experiments/2170-route-berth-quota/) |

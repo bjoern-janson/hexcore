@@ -1,0 +1,11 @@
+{
+  "ident": 2170,
+  "slug": "route-berth-quota",
+  "verdict": "A real two-tick berth restores all 65 measured quota holes; one tick restores 50.",
+  "bundle_sha256": "50b1ac86ffe6d380244a65554878425471038ff993bdb50952b2ff4cedb24c9a",
+  "bytes": 144986,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

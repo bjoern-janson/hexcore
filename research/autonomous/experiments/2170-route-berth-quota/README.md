@@ -1,0 +1,7 @@
+# 2170 · A real two-tick berth restores the missing middle
+
+A single passive holding berth rated for two ticks restored all 65 genuine missing quota positions in the authenticated interval layouts of 2169. The one-tick berth restored 50. For actual early-report duties blocked by those holes, the two-tick berth rescued all 73 scopes, the one-tick berth 58. The ideal unlimited-buffer preemptive comparator added no more in this restricted scope. Independent schedule search replayed all 14,381 interval layouts.
+
+A literal six-tick witness has a two-tick carrier required at ticks 2 and 3, and a second two-tick carrier allowed anywhere in 0 through 5. The latter can cross both early or both late if uninterrupted. With a berth it can cross at tick 1, physically wait off the lane during ticks 2 and 3, and finish at tick 4. One-tick holding does not suffice. The free slots are then tick 0 and tick 5, one for each genuine binary label around the late release at tick 2. Crossing work and deadlines are unchanged; new real holding capacity is what makes the intermediate option feasible.
+
+The new freedom is a relocation of where the ongoing duty is held, not disappearance of the duty or a novel scheduler. The routing option includes attaining the berth, keeping the partial crossing safe, and resuming it before actual expiry. No physical load rating or indefinite holding is demonstrated. Replay with `sh replay.sh`.
