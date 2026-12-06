@@ -1,0 +1,11 @@
+{
+  "ident": 2237,
+  "slug": "native-hidden-mass-mirrored-reserve",
+  "verdict": "mixed",
+  "bundle_sha256": "76ff8be5952484b7536b75296c9bd10eccda0665b451a923ba74a153efa93c28",
+  "bytes": 33331,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
