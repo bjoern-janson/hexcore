@@ -4,7 +4,9 @@
 
 1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [212](consolidations/212.md), through Study 2120.
 2. Start from the latest unfinished study in the ledger, or the [2121 frozen support-formation frontier](frontier/2121-protocol.md) if there is no later study. Consolidate again at 2130, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
-3. Follow the [causal locality and dormant complexity directive](DORMANCY.md). After the verified [2121 support formation](experiments/2121-native-material-role-formed-seat/), begin the [2122 frozen reconnection and locality assay](frontier/2122-protocol.md). Its defeat comparator is ordinary exact event-driven/local computation.
+3. Follow the [causal locality and dormant complexity directive](DORMANCY.md). [Study 2122](experiments/2122-native-dormant-causal-support/) is complete: the distinct dormant-advantage mechanism was retired against exact ordinary event-driven controls. Latest verified studies include [2123](experiments/2123-native-material-monotone-support-state/) and [2124](experiments/2124-native-material-conservation-contact-order/).
+4. Continue from the [2125 physically scoped support frontier](frontier/2125-protocol.md) unless the ledger has a newer checkpoint.
+
 
 
 ## Permission and branch discipline
@@ -669,3 +671,6 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 
 ## Current: 2122, can true reconnection preserve dormant ability?
 [Standing direction](DORMANCY.md); [frozen protocol](frontier/2122-protocol.md). Preserve prior live service during unexpected coupling, count actual wake-and-use propagation, and distinguish failed recovery from incorrect relevance prediction.
+
+## Current: 2125, does a conserved pool preserve a usable local distinction?
+[Frozen frontier](frontier/2125-protocol.md). Protect real separate duties and price scope-specific observations and actual access. Next consolidation at 2130.

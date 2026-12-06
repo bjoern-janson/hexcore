@@ -16,3 +16,7 @@ Dense scanning is a control, never the main comparison. Compare exact sparse fro
 - **Unexpected role and erasure:** test genuine competing roles and irreversible disappearance of an unrecorded distinction; a late observation or recoverable source is additional capacity. Count either against the appropriate budget.
 
 If standard sparse, lazy, event-driven or ordinary message-driven computation fully explains a tested benefit under the same observations and agency, retire the Hexcore-specific mechanism hypothesis. Preserve any bounded resource separation or practical compatibility result. Do not call an advantage over polling novelty, infer zero maintenance from simulated idle arithmetic, or replace broad exploration with forced synthesis. Keep matched studies, ten-study consolidation, reproducibility, and the current native-only branch/cadence.
+
+## First discriminating result and decision
+
+[Study 2122](experiments/2122-native-dormant-causal-support/) completed 1,944 matched scopes. Stable isolated state added proportional retained slots and paths, but no proportional idle local rule execution. Exact ordinary local events and lazy simulation explain the savings; the physical paths, data, contention, reconstructive delays and loss constraints could not be omitted. This retires the distinct computational-advantage claim for the integrated dormant-support route. Preserve the reproducible separation of costs as a baseline for other experiments; do not extend the route without a genuinely new, matched physical claim.
