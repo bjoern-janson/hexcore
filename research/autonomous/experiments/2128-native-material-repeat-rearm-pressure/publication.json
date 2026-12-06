@@ -1,0 +1,11 @@
+{
+  "ident": 2128,
+  "slug": "native-material-repeat-rearm-pressure",
+  "verdict": "Genuine repeated station rearm can force viable distributed readiness; pretending real calendar cooldown occupies the worker is mostly defeated.",
+  "bundle_sha256": "25dc333262babac47bb6ca2d5278919c702a68cb99d6ae8bef023daf55aafc87",
+  "bytes": 6740,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
