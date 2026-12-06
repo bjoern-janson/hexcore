@@ -1,0 +1,3 @@
+# Study 2317 · Contact recall is not remounting authority
+
+Study 2316's sealed physical matching guarantees tight later service once it exists; can it be acquired online from lawful old productive contacts? Compare greedy exclusive latching against ordinary offline and actual paid exchange. Is the blockage just geometric matching knowledge, or does remedying it require that specific earlier refused bodies become physically available again? Unfold actual reattachment authority and time, and test true active incumbent holds. Keep ordinary online matching calibrated; no novelty over augmenting paths and no free geometry retrieval for storing a receipt.
