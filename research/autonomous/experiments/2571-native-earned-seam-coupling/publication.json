@@ -1,0 +1,11 @@
+{
+  "ident": 2571,
+  "slug": "native-earned-seam-coupling",
+  "verdict": "Retained local halves formed 16 seams and permitted 22 later role visits, but coordinated canonical time shifting can form all 16 and permits 24.",
+  "bundle_sha256": "4eaf18a7eee8b03f4c3cea0e8533077d356c6715911bfc60a327f3b3f0ea4f3f",
+  "bytes": 14815,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
