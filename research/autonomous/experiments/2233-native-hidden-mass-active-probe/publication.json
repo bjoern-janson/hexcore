@@ -1,0 +1,11 @@
+{
+  "ident": 2233,
+  "slug": "native-hidden-mass-active-probe",
+  "verdict": "mixed",
+  "bundle_sha256": "cbf7edc567062a26f50926cbfe51dd2cbe4a7cf7ddc67204ddac6de478da68af",
+  "bytes": 34650,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
