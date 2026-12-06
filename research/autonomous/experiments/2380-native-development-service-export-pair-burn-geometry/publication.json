@@ -1,0 +1,11 @@
+{
+  "ident": 2380,
+  "slug": "native-development-service-export-pair-burn-geometry",
+  "verdict": "Physically complete pair coupling necessary and sufficient on three cells; archived equal-output equal-stock states still differ",
+  "bundle_sha256": "eaf4c002f0b04d09dfde23066e17693f52f1f44fd403e97c1b916fa9bbc3e206",
+  "bytes": 43865,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
