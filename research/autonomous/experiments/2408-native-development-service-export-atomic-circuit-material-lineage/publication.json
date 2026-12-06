@@ -1,0 +1,11 @@
+{
+  "ident": 2408,
+  "slug": "native-development-service-export-atomic-circuit-material-lineage",
+  "verdict": "Real grouping carries a certificate without identity; mixing retains whole but not named parts",
+  "bundle_sha256": "07ad1e8e1ab3db49898d52baf82a775cda60a6487e446c6075acb95fa9fca172",
+  "bytes": 14081,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
