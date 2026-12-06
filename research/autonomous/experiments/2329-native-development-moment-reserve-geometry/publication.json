@@ -1,0 +1,11 @@
+{
+  "ident": 2329,
+  "slug": "native-development-moment-reserve-geometry",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "fd15ad97719747d048af03a49b1a66d39e4540fc516a4ec8fe0dfdf94b4cd49b",
+  "bytes": 11123,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

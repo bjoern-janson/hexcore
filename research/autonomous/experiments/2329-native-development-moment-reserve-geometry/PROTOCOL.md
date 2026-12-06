@@ -1,0 +1,3 @@
+# Study 2329 · What can genuinely stand by for either future torque sign?
+
+Our authenticated earlier toes formed only upward support, so extra lever length alone never supplied a pure torque. In a deliberately changed independent physical family, earn both real compression and true anchored pull at separately paid formative opportunities. For later unknown moment sign, compare minimum individually needed stock versus actual common reserve, indexed by true demanded moment magnitude and scope of an unexpected existing anchor hold. Test why adding a real central interface sometimes saves separate bodies without saying one component can act twice or create a missing reaction. Conventional exact support placement null; no device construction or novel force-closure claim.
