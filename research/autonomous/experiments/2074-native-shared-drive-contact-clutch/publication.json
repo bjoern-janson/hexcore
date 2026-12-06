@@ -1,0 +1,11 @@
+{
+  "ident": 2074,
+  "slug": "native-shared-drive-contact-clutch",
+  "verdict": "True local detents reduce simultaneous operating motion while moving work into physical holding and separate re-engagement; conventional identical mechanisms tie.",
+  "bundle_sha256": "5d1a6dfbb7812e604e91fe81bd3824caf5d489cc3c3c81f07b8ee1c50e13b0ef",
+  "bytes": 17212,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
