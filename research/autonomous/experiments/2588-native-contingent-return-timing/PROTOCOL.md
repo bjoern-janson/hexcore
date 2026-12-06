@@ -1,0 +1,5 @@
+# 2588 · Latest information is not always early enough to complete the prior work
+
+Use exact initial state and force, supported duties and actual first F OUT stroke from verified Study 2587. Task is to finish the original F return and later carry out whichever one of two genuinely different A jobs is revealed. Information may arrive after some common return preparation but before finishing its latest physical deadline. Quantify whether a real, noncommitting paid hedge can extend that window. Compare waiting and strong ordinary paid controls. A data bit that arrives by the next job's deadline does not necessarily arrive by the action deadline it needs. Preserve real cost and work done before outcome-known; never give contingent policy a preselected signal or unpriced action.
+
+Freeze one source state, exact dimensions and complete movement controls before enumeration; distinguish conditional finish with one actual suffix from independent clairvoyant earlier trajectories. No separate actuator or clock invented as achieved learning. Verify independent by-site causal state sets, borrowed old work costs, and actual subsequent role.

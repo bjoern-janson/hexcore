@@ -1,0 +1,11 @@
+{
+  "ident": 2588,
+  "slug": "native-contingent-return-timing",
+  "verdict": "Backward dynamic check certifies two real common motions buy two more ticks of disclosure time; preserves actor-order implementation defect.",
+  "bundle_sha256": "4ce3bc5497b4b431320c896b484a98ace1f2291a15c9d987113f35e95c2ce6d9",
+  "bytes": 22696,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
