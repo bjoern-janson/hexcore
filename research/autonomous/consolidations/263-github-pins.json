@@ -1,0 +1,47 @@
+{
+  "commit": "581afa6b2148e9867d60fac744f02c4627fbdb50",
+  "tree": "caca11e3ff974f26f18285dc9b3da2d9e3bcb240",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2621-native-role-neutral-reserve/evidence.zip",
+      "git_blob_sha1": "79d0ccbeef5d15303af48fa5b5db0e48f062396b"
+    },
+    {
+      "path": "research/autonomous/experiments/2622-native-service-retained-sign/evidence.zip",
+      "git_blob_sha1": "116509a45bbbae7c5bed0913cdca4242b0823d69"
+    },
+    {
+      "path": "research/autonomous/experiments/2623-native-bound-vs-pooled-reserve/evidence.zip",
+      "git_blob_sha1": "d6a406031700a217026b0cea10f83851f306cc78"
+    },
+    {
+      "path": "research/autonomous/experiments/2624-native-maintenance-carried-evidence/evidence.zip",
+      "git_blob_sha1": "65ffd34d080c37dd828e29b69c0fa2879d4b55f7"
+    },
+    {
+      "path": "research/autonomous/experiments/2625-native-acquired-transition-cascade/evidence.zip",
+      "git_blob_sha1": "2a79181a9ce4019c80b7e69a6757d7a7bcd8c64f"
+    },
+    {
+      "path": "research/autonomous/experiments/2626-native-contingent-acquired-transition/evidence.zip",
+      "git_blob_sha1": "15265242f47fba545fd0cefe4afcb289fbe95859"
+    },
+    {
+      "path": "research/autonomous/experiments/2627-native-composed-contingent-stages/evidence.zip",
+      "git_blob_sha1": "0eb033b56c6daa83ee8c4260782c572d920aeddb"
+    },
+    {
+      "path": "research/autonomous/experiments/2628-native-earned-shared-stage/evidence.zip",
+      "git_blob_sha1": "f076818210dc710b8bfcafd7cd8b37cf5295ac8e"
+    },
+    {
+      "path": "research/autonomous/experiments/2629-native-dormant-coupling-compatibility/evidence.zip",
+      "git_blob_sha1": "9eaa6c3056443290df071515cdbae8d5a6278218"
+    },
+    {
+      "path": "research/autonomous/experiments/2630-native-use-only-physical-index/evidence.zip",
+      "git_blob_sha1": "c760caea9d2b214cbcabda5946cc2fe0d051ce90"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+PASS: independently checked causal endpoint and old-motion timing in both eight-case comparisons
