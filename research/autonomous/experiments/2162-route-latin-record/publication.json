@@ -1,0 +1,11 @@
+{
+  "ident": 2162,
+  "slug": "route-latin-record",
+  "verdict": "Plain XOR attains exact n=2 scheme and restricted n=3/n=4 controls.",
+  "bundle_sha256": "ff14316aa9ad3193df3ba0fe6d7be84cc708c7f8770f8cd876667f8780f5791b",
+  "bytes": 6997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
