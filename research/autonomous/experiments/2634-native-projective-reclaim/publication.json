@@ -1,0 +1,11 @@
+{
+  "ident": 2634,
+  "slug": "native-projective-reclaim",
+  "verdict": "Actual task-sufficient read-only projection can free original early; missing side interpretation or physical old write authority defeats. Ordinary projection ties.",
+  "bundle_sha256": "5df87655fbb6b6fd2740dc455043536aa28eca691dda1bbe01154339f3b8e17c",
+  "bytes": 175951,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
