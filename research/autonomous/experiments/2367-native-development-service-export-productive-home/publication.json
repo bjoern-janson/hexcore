@@ -1,0 +1,11 @@
+{
+  "ident": 2367,
+  "slug": "native-development-service-export-productive-home",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "a15e57ea49eb7102167049dabf9e8a562c1d81ace4e97b868cd18168aabff1ee",
+  "bytes": 31201,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
