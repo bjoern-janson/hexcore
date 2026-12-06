@@ -1,0 +1,11 @@
+{
+  "ident": 2207,
+  "slug": "native-sun-source-cold-cut",
+  "verdict": "bounded positive",
+  "bundle_sha256": "3012dc1e8cd997b4346d747a9b8995d05a6f9fa5a4e5cbb8425e48d3de753680",
+  "bytes": 50395,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
