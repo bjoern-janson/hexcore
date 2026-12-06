@@ -1,0 +1,11 @@
+{
+  "ident": 2497,
+  "slug": "native-development-service-export-dormant-existing-bridge-receipt",
+  "verdict": "Quiet mandatory bridge orientation can equal true accepted-event parity without added write. In-flight detent and empty turns distinguish exact scope; full observable alias preserved.",
+  "bundle_sha256": "ba4936c6f170a8de7c5237b8f9cab53404dd57b81f4eccf692822aa093ca54ea",
+  "bytes": 13592,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
