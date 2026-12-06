@@ -1,0 +1,11 @@
+{
+  "ident": 2520,
+  "slug": "native-moving-report",
+  "verdict": "no inherent moving-receipt advantage; gates and overlap price the difference",
+  "bundle_sha256": "2bbb3642ab047c6d3bd4a736e874397117b08e160ae5e254853765a0e995d910",
+  "bytes": 257508,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
