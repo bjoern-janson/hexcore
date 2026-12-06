@@ -1,0 +1,11 @@
+{
+  "ident": 2301,
+  "slug": "native-development-role-dependent-compliance",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "44008a6d38f193aa876320f7a62f9fbfe305ebf6f2795d2d906db12102e6adf7",
+  "bytes": 20626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
