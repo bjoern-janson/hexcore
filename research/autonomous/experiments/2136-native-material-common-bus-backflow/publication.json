@@ -1,0 +1,11 @@
+{
+  "ident": 2136,
+  "slug": "native-material-common-bus-backflow",
+  "verdict": "True backflow leaves boundary results unchanged but defeats continuous old load; an actual appropriately oriented valve restores the tested losses.",
+  "bundle_sha256": "02ebed48b64f1af4d6e390a51730120c7bce3460a4314382d7f48923ffc66339",
+  "bytes": 6406,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
