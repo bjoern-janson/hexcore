@@ -1,0 +1,11 @@
+{
+  "ident": 2537,
+  "slug": "native-residual-factor",
+  "verdict": "ordinary range factorization avoids reconstructing or reversing prefix; off-image, stale epoch and real actuator remain different constraints",
+  "bundle_sha256": "456d4a9c38d052a3edd02a585d345747df7714daad547efde5cd3ad81e5f5116",
+  "bytes": 11480,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
