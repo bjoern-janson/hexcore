@@ -1,0 +1,11 @@
+{
+  "ident": 2376,
+  "slug": "native-development-service-export-passive-refusal-formation",
+  "verdict": "A new formed exit can overwrite benign refusal and remove already callable old-safe operations",
+  "bundle_sha256": "2ab191b8042b18ae7634b9310dd15143cbaffc07db7efadcc2fa6b3111b5fb7c",
+  "bytes": 15626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
