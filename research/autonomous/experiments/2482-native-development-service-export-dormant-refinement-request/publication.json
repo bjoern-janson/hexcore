@@ -1,0 +1,11 @@
+{
+  "ident": 2482,
+  "slug": "native-development-service-export-dormant-refinement-request",
+  "verdict": "In every declared menu one task requires the task-blind reply length, defeating even free source task knowledge in worst-case; paid query adds no frontier. Common activation still required.",
+  "bundle_sha256": "105969fb68aad670aa4ee8b67f8662defc45a553b4f36f81df0735640122a46a",
+  "bytes": 12997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

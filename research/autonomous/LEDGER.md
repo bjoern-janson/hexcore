@@ -2843,3 +2843,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2479 | Fresh receipt on existing physical carrier | Ordinary amplitude encoding removes a pulse, not band margin, optimized power cost or regeneration work |
 | 2480 | Command-sufficient carrier coding | A fixed binary relation fits a live carrier forbidding seven raw values; pair-based check and shared fault can defeat |
 | 2481 | Residual code refinement and reserve | Equal current and direct future service can hide different full recovery and opposite task-specific refinement costs |
+| 2482 | Priced next-task notice | Ordinary task-blind response matches free cue at worst-case; paid query does not improve, common start remains |
