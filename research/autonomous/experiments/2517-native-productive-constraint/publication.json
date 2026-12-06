@@ -1,0 +1,11 @@
+{
+  "ident": 2517,
+  "slug": "native-productive-constraint",
+  "verdict": "ordinary priority explains productive physical constraint; independent arrivals defeat robustness",
+  "bundle_sha256": "27f3662951db58ecf4926fb42c46dbacfb1520d6936a1f7e86997f3aa73e78d3",
+  "bytes": 18384,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
