@@ -2,12 +2,12 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line and rail evidence remains preserved. After [2310](experiments/2310-native-development-passive-mode-retention/), do not retune defeated spring/viscous siblings. Resume at the [2311 test gate](#2311--move-to-an-independent-physical-premise).
+Follow the [developmental research program](DEVELOPMENT.md): advance saved physical state rather than freely replacing the fixture. The line, rail, rotor and standby evidence remains preserved. After [2320](experiments/2320-native-development-configurable-standby-topology/), go to the [2321 preflight](#2321--productive-guide-acquisition-or-a-new-substrate).
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [231](consolidations/231.md), through Study 2310.
-2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2320, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [232](consolidations/232.md), through Study 2320.
+2. Start from the latest unfinished study in the ledger, or the development checkpoint above if there is no later study. Consolidate again at 2330, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -728,3 +728,7 @@ Stop independent variants of calibration freshness and scope guards. Use at leas
 ## 2311 · Move to an independent physical premise
 
 Previous static and dynamic spring/jig variants are published and not to be tuned further. Screen a persistent, progressively formed physical path that can re-use productive prior contact to open an unfamiliar role while the first service remains active. Distinguish legitimately protected collective modes from individually observable duties; do not make a new task easier by projecting out its failure. Compare ordinary adjustable fixtures, ordinary passive relationships and local event infrastructure with the same genuine access, budget and work. A static pretrained differential or damper is a control, not formation. Use a short headroom/no-go preflight and an independent true route-cut witness before scaling. If there is no headroom, preserve and change the physical premise rather than create another scheduled fixture family.
+
+## 2321 · Productive guide acquisition or a new substrate
+
+Do not tune the prior timing/rotor/capacity sweeps. Preflight whether an ordinary productive contact can physically create a genuine later-use guide, and whether such a guide replaces independently paid setup under real later wear and live old obligations. Compare fixed geometry, ordinary productive imprinting and conventional same-access configuration; no observer may replay a missing dimension as an actual contact. If the obvious counterpart ties, archive the defeat and change the physical premise before a larger fixture. A useful design must transfer to genuinely different held-out role or operation, not simply recall a training footprint by name. Keep live end-to-end availability, true template deletion, work and dormant physical structure separate.
