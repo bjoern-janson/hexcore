@@ -1,0 +1,11 @@
+{
+  "ident": 2201,
+  "slug": "sun-source-forgotten-recurrence",
+  "verdict": "Retained positive powers can reconstruct their own recurrence, sometimes requiring exactly one real continuation.",
+  "bundle_sha256": "7e8c1dc88803c0780f4e58dbe4f666cdcccf2089db9aaed72061961c4f589a2d",
+  "bytes": 161422,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

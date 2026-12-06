@@ -1,0 +1,7 @@
+# 2201 · Positive histories can reconstruct their own recurrence after erasure
+
+Erase both the known unit and its previously retained minimal-polynomial metadata. The first true dependency among x,x²,x³,x⁴ still gives a recurrence on the cyclic vector x, so reducing the valid support exponent on those positive powers needs no hidden unit. If all four are independent, one actual continuation to x⁵ supplies that missing relation; since the entire phase space then lies in the ideal xA, x is invertible and this one operand alone supplies the unit. Do not query the other operand in that branch.
+
+All 31,268 exact scopes preserve the same 25,743 constructive successes and 5,525 missing-factor failures as the archived-recurrence arm. The declared constructive rule uses one continuation in 6,879 scopes and one support-combination query in 10,280; 14,109 need neither because a true support is zero or the two equal. These are execution paths over all cases, not minimum additional costs for every recoverable entry and not verification costs. No paid cross is used in the full-dimensional continuation branch. Basis work and output verification remain separate.
+
+Thus the recurrence record can be omitted from this interface by paying present linear work and sometimes one genuine additional product. Erasing it is not always free; a true missing factor remains impossible from the retained data. Independent verification checks real rank of the positive span, all literal idempotents and recovery outputs. Replay with `sh replay.sh`.
