@@ -1,0 +1,11 @@
+{
+  "ident": 2160,
+  "slug": "repeat-hidden-loss",
+  "verdict": "Fixed overflow wins or ties in all tested repeated-draw scopes, but quiet controls falsify universal substitution.",
+  "bundle_sha256": "04063124ce2dfc2aa40b6a8364ff6292479ed63ba12f4d8553fcee74169730d2",
+  "bytes": 45128,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
