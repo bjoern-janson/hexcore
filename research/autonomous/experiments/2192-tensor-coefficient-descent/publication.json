@@ -1,0 +1,11 @@
+{
+  "ident": 2192,
+  "slug": "tensor-coefficient-descent",
+  "verdict": "Actual finite-field coefficient extraction and field descent verified; small characteristic does not by itself resolve the conditional exponent conflict.",
+  "bundle_sha256": "827d467e4aa7fb3431a7e71423758e07f98d6df163d7b898086aae0200221500",
+  "bytes": 12214,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
