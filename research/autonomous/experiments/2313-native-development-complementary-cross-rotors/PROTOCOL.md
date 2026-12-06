@@ -1,0 +1,3 @@
+# Study 2313 · A second acquired contact may or may not buy a cheaper joint role
+
+Continue actual one-bridge Study 2312 ready states, then admit exactly one additional genuine productive mixed contact from the same material family before future paired odd jobs are revealed. Compare the total independently named endpoints and the minimum cross-region strokes under two equally priced real bodies. Does complement of physical contact role (which side has two powered seats) alter capability, or is more connectivity sufficient? This tests actual developmental consolidation rather than retuning a single bridge. Compare matched ordinary local group search, retire if all results are ordinary equivalent. No claims of new abstract group or hardware.

@@ -1,0 +1,11 @@
+{
+  "ident": 2313,
+  "slug": "native-development-complementary-cross-rotors",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "2cb4c20dc5bd65ff50a7330a259317edc8d73000db6ef473954ae96c4cf8f478",
+  "bytes": 19717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
