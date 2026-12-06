@@ -1,0 +1,11 @@
+{
+  "ident": 2159,
+  "slug": "interior-duty-overflow",
+  "verdict": "All equalizer successes retained by installed passive overflow; capacity-only orientation misses 12 but topology recovers them.",
+  "bundle_sha256": "c0770a6470457b9d37bcaaafc942b2d0224d8611488ded8d4892b1fb1c4e5496",
+  "bytes": 202870,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

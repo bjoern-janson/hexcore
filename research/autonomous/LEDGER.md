@@ -2510,3 +2510,4 @@ Consolidation 215 verified 2141–2150. [Paired residual information evidence](c
 | 2156 | Unseen drain before actual reconnection | Passive equalization beats rigid splits in 543 scopes; no one-stroke robust win, and ordinary valve matches. | [Evidence](experiments/2156-hidden-loss-reconnect/) |
 | 2157 | Actual saturation overflow at reconnection | Removes paired reserve comparison at matched scope; installation geometry remains. | [Evidence](experiments/2157-overflow-reconnect/) |
 | 2158 | Genuine additional repair port | Fixed overflow matches all 14,376 robust successes; extra leaf imposes a three-stroke lower bound. | [Evidence](experiments/2158-overflow-port-transfer/) |
+| 2159 | Interior target floors distinct from capacity | Tuned ordinary overflow adds 282; frozen geometry loses 12 recovered by installation choice. | [Evidence](experiments/2159-interior-duty-overflow/) |
