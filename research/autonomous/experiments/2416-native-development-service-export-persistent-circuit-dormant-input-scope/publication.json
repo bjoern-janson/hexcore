@@ -1,0 +1,11 @@
+{
+  "ident": 2416,
+  "slug": "native-development-service-export-persistent-circuit-dormant-input-scope",
+  "verdict": "Actual held wires permit wider scoped handoff; real wake-up defeats many old guarantees",
+  "bundle_sha256": "82a2d217dc0bcbaa986f19f1a3b06a0e2b0f5d79809816cbeb6bb8dc44ef70a2",
+  "bytes": 14008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
