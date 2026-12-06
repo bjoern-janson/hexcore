@@ -1,0 +1,11 @@
+{
+  "ident": 2166,
+  "slug": "route-correlated-prefix",
+  "verdict": "Actual unequal continuations turn causal early capacity into ordinary bin packing; aggregate and balanced-current-count controls fail.",
+  "bundle_sha256": "31f1f1a18e5bda2af7b2bc1871a435386dafefb7829d5dbed6fb6e285479869f",
+  "bytes": 32153,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
