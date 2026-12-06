@@ -1,0 +1,11 @@
+{
+  "ident": 2218,
+  "slug": "native-side-information-one-write",
+  "verdict": "mixed",
+  "bundle_sha256": "6d89fb739d2d625583d5380f759bf38eacba01ceb85787e1dbba70d43eb948d1",
+  "bytes": 15359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
