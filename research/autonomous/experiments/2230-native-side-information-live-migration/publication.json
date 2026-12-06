@@ -1,0 +1,11 @@
+{
+  "ident": 2230,
+  "slug": "native-side-information-live-migration",
+  "verdict": "mixed",
+  "bundle_sha256": "0b76431cf2316f3285a14207b11dbc349893e2bf41ba778529295a216175779f",
+  "bytes": 69881,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
