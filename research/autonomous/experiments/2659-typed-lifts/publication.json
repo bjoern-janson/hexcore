@@ -1,0 +1,11 @@
+{
+  "ident": 2659,
+  "slug": "typed-lifts",
+  "verdict": "Typed stock sometimes pays a longer route and sometimes eliminates reach, ordinary matching ties.",
+  "bundle_sha256": "2e03999ff25f3f40de93cf3096a28444d08e485b85c7997e7102e6b25e8a5ca4",
+  "bytes": 49034,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

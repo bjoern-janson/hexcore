@@ -3022,3 +3022,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2656 | Paid shared prefix | Earlier same-shuttle delivery pays actual shared prefix. Transport to same place doesn't transfer bound payload, defeating all final goals; ordinary same co-motion ties. |
 | 2657 | Paid rebind | One real lift can restore right custody for first action; only 3 future lift units suffice for follow-up, so spending one already closes it. 3,840 checks and unbounded proof. |
 | 2658 | Paid lifted stock recharge | Timely real charge restores third lift; report and occupied bay cannot replace actual transfer. Ordinary identical ties, 8,640 verified. |
+| 2659 | Typed lift stock | Same energy total supports different true words; balanced typed example takes 10 vs 4 universal; single-role stock cannot perform two goals in complete closure. |
