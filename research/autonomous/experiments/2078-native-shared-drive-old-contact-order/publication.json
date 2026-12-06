@@ -1,0 +1,11 @@
+{
+  "ident": 2078,
+  "slug": "native-shared-drive-old-contact-order",
+  "verdict": "One physically retained timing-order bit from productive old work solves the strong six-world early choice without new measurement, but jitter and differing rates defeat transfer.",
+  "bundle_sha256": "7d800619d0e34158a559d7d011b973a46b612798c00a1f2b131d3f78b8edb42d",
+  "bytes": 15454,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
