@@ -1,0 +1,11 @@
+{
+  "ident": 2657,
+  "slug": "paid-rebind",
+  "verdict": "Ordinary paid real rebind repairs immediately but consumes one of the minimum three future lifts.",
+  "bundle_sha256": "c6471cda3e185258ffea107920dee8e36bab87f4f5a167d313c5759dc8de47c3",
+  "bytes": 17515,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
