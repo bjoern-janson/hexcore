@@ -1,0 +1,11 @@
+{
+  "ident": 2539,
+  "slug": "native-joint-residual-actuation",
+  "verdict": "ordinary product routing finds real joint residual reach; shared commands and individually reachable targets can lose continuity",
+  "bundle_sha256": "c9dd02d0851259f72d90f92f5df786be40e29e58a8b95703ea12fa98164dd5f8",
+  "bytes": 10936,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
