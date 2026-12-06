@@ -3018,3 +3018,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2652 | Paid loop closure | Classical graph puzzle with real home checkpoints matches acquired topology. Four-to-five tick period change can worsen shortest hidden-payload repair from 7 to 8. 36,000 independently checked. |
 | 2653 | Live service renewal | Actual accepted service restores short word; stale receipt ties fixed, unrelated duty stays. Separate due-time service makes looser interval nonmonotone. 11,520 verified. |
 | 2654 | Hidden service acceptance | Acceptance can move physical due time; actual notice useful, no case where common anticipatory pre-motion beats both waiting and fixed. 7,200 verified. |
+| 2655 | Service dock common motion | 39 cells require real early shared travel then actual receipt; both later branches serve a different old dock and execute the same new operation. Ordinary exact ties. |

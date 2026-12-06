@@ -1,0 +1,11 @@
+{
+  "ident": 2655,
+  "slug": "service-dock",
+  "verdict": "Waiting and fixed paths both lose 39 cells; ordinary exact contingent policy ties.",
+  "bundle_sha256": "9241a5ad92e7136c285c20572b7da4edb8b5146b1454a44bc68dfcbc53bde26c",
+  "bytes": 203993,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
