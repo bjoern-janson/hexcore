@@ -1,0 +1,11 @@
+{
+  "ident": 2277,
+  "slug": "native-development-scratch-frontier",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "5712d8ce68aff6270e4a3d14d98f874b60233e672b06abd97d2d23478bb6d39c",
+  "bytes": 18285,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
