@@ -1,0 +1,11 @@
+{
+  "ident": 2430,
+  "slug": "native-development-service-export-native-collision-workport-repeat-duty",
+  "verdict": "Matched ordinary reuse; faster return is not repeat capacity",
+  "bundle_sha256": "96cb8bdcd7f096e151221a8a9a26d93bc0e84afc9b0679904af7d74cdda60497",
+  "bytes": 171476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
