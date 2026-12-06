@@ -1,0 +1,11 @@
+{
+  "ident": 2195,
+  "slug": "sun-source-mixed-cubic",
+  "verdict": "Literal associativity screen and actual field-dependent simple factors prevent claiming generic algebra rank bounds.",
+  "bundle_sha256": "f38640203f26f14b5fa1e37104100a00447ccaa71d5b37a997c5aa628dddb73f",
+  "bytes": 18779,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2554,3 +2554,4 @@ Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-ac
 | 2192 | Literal interpolation and field descent | Explicit verified W-tensor certificates recover the formal coefficient over small fields; no global external result presumed. | [Evidence](experiments/2192-tensor-coefficient-descent/) |
 | 2193 | Actual Sun characteristic-three source | Printed four-product block passes. Two parameter orders give the same leading coefficient; one leaves a genuine cubic. | [Evidence](experiments/2193-sun-char3-source/) |
 | 2194 | Actual middle cubic residual | Splitting genuine central idempotents lowers paid rank, but changes the requested algebra. | [Evidence](experiments/2194-sun-source-cubic-split/) |
+| 2195 | Mixed cubic algebra screen | Exact associativity equation; 259 real cases change maximal-ideal count on quadratic scalar extension. | [Evidence](experiments/2195-sun-source-mixed-cubic/) |
