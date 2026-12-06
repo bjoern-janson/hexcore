@@ -1,0 +1,7 @@
+# 2253 · A trusted read buys a conditional domain, not a new reversible gate
+
+An even-only four-wire library cannot implement the odd target on the entire sixteen-input domain. A real external read can condition the physical choice, so each actual branch needs to match only its true half of the inputs. The old two controls remain unchanged at every primitive boundary and no scratch wire is added. Every tested signal admits an exact branch construction, but the operation cost depends on what the signal observes.
+
+Across the eight signed correction patterns and literal physical renamings, reading one of the three actual controls admits worst-branch minima of 1, 2, or 4 gates. Reading only the actual final target bit takes 5–8 instead. Several supplied lower-order parity observations also admit 1–4, whereas the supplied all-four parity costs 4–7. Equal signal width does not mean equal constructive value. These are exact bounds for the defined controller and gates, not a measured cost of generating a parity signal. Each claimed gain still uses one actual read and a real external branch before writing. Without a trusted read (including a report that could be independently wrong), either selected branch has to serve the full input union and the parity obstruction returns.
+
+The independent full-group and literal branch verification checks 3,072 actual endpoint words and frozen physical controls throughout. The controller’s access and branching replace a would-be scratch capability; no extra capacity has appeared inside the untouched native gate library.

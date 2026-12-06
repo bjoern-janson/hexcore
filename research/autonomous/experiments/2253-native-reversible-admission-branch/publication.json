@@ -1,0 +1,11 @@
+{
+  "ident": 2253,
+  "slug": "native-reversible-admission-branch",
+  "verdict": "mixed",
+  "bundle_sha256": "a9539a39dc6af875b6db00d7886ea134d5c9a49580d1c11f5d5531c4a912f925",
+  "bytes": 6998,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
