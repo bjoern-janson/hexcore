@@ -2427,3 +2427,4 @@ Consolidation 209 verified 2081–2090; [paired evidence](calibration/paired-209
 | 2100 | [Reveal timing and prepared slot choices](experiments/2100-native-flow-slot-layout-revelation/) | Late request revelation after physical commitment makes a prepared slot bank strictly weaker than a real shared pool. |
 
 Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/paired-210/RESULT.md) separates physical preparation, cue and commitment. Resume at [2101](frontier/2101-protocol.md).
+| 2101 | [Unknown arrival and actual order formation](experiments/2101-native-flow-any-arrival-priority/) | Exact laminar boundary for permanent admission; even complete real contacts can erase needed order. |

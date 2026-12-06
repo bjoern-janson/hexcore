@@ -1,0 +1,11 @@
+{
+  "ident": 2101,
+  "slug": "native-flow-any-arrival-priority",
+  "verdict": "Unknown-arrival guarantee is exact for laminar outlet neighborhoods; unordered genuine full contacts can still erase the necessary priority.",
+  "bundle_sha256": "998a6663b7e16e66d047130023d8a8994769569f85db1f87882c4d6b2b8219c3",
+  "bytes": 10494,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
