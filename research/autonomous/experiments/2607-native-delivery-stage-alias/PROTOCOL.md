@@ -1,0 +1,3 @@
+# 2607 · Can a gate tell old work from new work from the same physical snapshot?
+
+Study 2606 uses actual cargo to gate two phases, but locking out repeated old work also locks out the unladen later visitor. Test whether a stationary unlabelled rule can tell the phases apart from currently visible aggregate occupancies, gate bits, carried stock and actual deposited output. If two genuine earlier/later states coincide at that scope, determine what the coincidence actually precludes: optimum task *selection*, a universal compulsory-progress guarantee, completing old work, or all three. No unexplained future role label, added sensor, or postselected data; freeze active paths and the physical disclosure model before observing output.

@@ -1,0 +1,11 @@
+{
+  "ident": 2607,
+  "slug": "native-delivery-stage-alias",
+  "verdict": "Authentic C-first old work and late duty alias even under full unlabelled observations; one retained stage distinction solves only early guarantee.",
+  "bundle_sha256": "0270dd11109ea6f7d87c967469def8b6fb970b2a943942e6a04a853711421372",
+  "bytes": 12818,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
