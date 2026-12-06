@@ -1,0 +1,11 @@
+{
+  "ident": 2332,
+  "slug": "native-development-inherited-safe-shim",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "a1ec287ab956b85ae49c75db20ab1dc89755620db1a475c76902deeebad9d48c",
+  "bytes": 16228,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
