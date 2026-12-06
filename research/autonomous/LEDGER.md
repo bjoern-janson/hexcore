@@ -2425,3 +2425,5 @@ Consolidation 209 verified 2081–2090; [paired evidence](calibration/paired-209
 | 2098 | [True quantity versus edge capacity](experiments/2098-native-flow-earned-lane-edge-rate/) | Shared line capacities preserve the old ordering law; actual individual arc caps can defeat without changing support. |
 | 2099 | [Static slot limits for a fungible pool](experiments/2099-native-flow-quantization-static-slots/) | Real pooled stock has future choices no single fixed access assignment can preserve even with otherwise perfect knowledge. |
 | 2100 | [Reveal timing and prepared slot choices](experiments/2100-native-flow-slot-layout-revelation/) | Late request revelation after physical commitment makes a prepared slot bank strictly weaker than a real shared pool. |
+
+Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/paired-210/RESULT.md) separates physical preparation, cue and commitment. Resume at [2101](frontier/2101-protocol.md).

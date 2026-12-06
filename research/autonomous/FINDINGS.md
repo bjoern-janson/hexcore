@@ -578,3 +578,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - A single early genuine berth can preserve all later roles while some equally feasible sets require different placements. Pairwise candidate overlap does not guarantee a common simultaneous commitment.
 - True laminar route topology with initial lawful order and honest current port observations removes new global route identification after common losses. New architecture formation remains untested and no extra controller achieved broader success.
 - Local source and interpolation cost changes are exactly certified within their stated interface, not a proof of unresolved global upper/lower bounds. [Consolidation 209](consolidations/209.md).
+
+## 210 · Surviving scopes
+- Genuine old usage can act as a stable physical partition without an explicit future relevance estimator. A real recurrence marker trades sensing/retained identity for earlier peak.
+- Some actual old contacts can safely be omitted without predicting a future demand, but most have a physically essential witness when plant structure is unknown.
+- The value of holding a menu depends on when true roles become observable and choices physically locked; sufficiently flexible live pooled access can preserve late options without duplicating stock.
+- A true additional hinge can reshape future access after holding old duty only if geometry and paid motion preserve that duty. [Consolidation 210](consolidations/210.md).

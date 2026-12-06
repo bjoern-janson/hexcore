@@ -656,3 +656,6 @@ Latest verified [Consolidation 208](consolidations/208.md) ends at 2080. Resume 
 
 ## Current: 2091, does old real interaction actually form a useful structural constraint?
 Latest verified [Consolidation 209](consolidations/209.md) ends at 2090. Resume the [frozen 2091 protocol](frontier/2091-protocol.md) using nonlaminar initialized eligibility, paid contact and genuine later role changes. Treat new nested structure as supplied unless it forms through physically allowed local interaction while retaining independent correction capability. Next consolidation at 2100. Multiple claimed external global interfaces remain unverified.
+
+## Current: 2101, which true topology tolerates arbitrary later arrival?
+Latest verified [Consolidation 210](consolidations/210.md) ends at 2100. Resume the [frozen 2101 protocol](frontier/2101-protocol.md). Derive the exact order-free topology and test whether genuinely paid useful contacts can compile robust early priority without reading future arrival order. Next consolidation at 2110. Global external calibration remains bounded/unresolved.

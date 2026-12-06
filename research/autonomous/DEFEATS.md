@@ -598,3 +598,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - An endpoint matching plus one vacancy cannot guarantee protected intermediate handoff. Correctly rejecting a trial can still consume the reserve required to use that evidence.
 - Old degree is not a general routing map; a genuine selective loss or stale availability defeats reuse even when some later actual layouts remain laminar.
 - A chosen tensor coefficient is not necessarily leading or physically correct. Reused diagonal probes can miss a residual despite perfect-looking coefficient ledger coverage. [Consolidation 209](consolidations/209.md).
+
+## 210 · Defeated substitutions
+- Fully denied feedback does not name a newly useful edge under this two-offer protocol. If a preference only changes which existing outlet is tried first, it does not expand real reach.
+- Old membership order is not freely acquired. Incomplete exposures, altered chronology or a selective physical arc-rate constraint may break later guarantees.
+- Static labelled access is not fungible pooled stock. A bank of late-selectable layouts is weaker once the initial connection fixes a mode before later demands.
+- A sharper observation does not create physical actuation to safely change an already loaded support. [Consolidation 210](consolidations/210.md).
