@@ -1,0 +1,11 @@
+{
+  "ident": 2379,
+  "slug": "native-development-service-export-four-cell-atomic-wom",
+  "verdict": "Four physical cells attain two continuously safe unrestricted writes at one burn each; no loss margin",
+  "bundle_sha256": "bae0382549a823726c4827b2379954938018981ec65bcf8cfce0ff96627efe63",
+  "bytes": 10849,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
