@@ -440,3 +440,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## 261 · Paid state-dependent rearm
 
 [Consolidation 261](consolidations/261.md) establishes genuine sequential service in one retained medium and reproduces all ten tests. A real release can physically encode a useful phase when work and access are available; a local return rule then matches ordinary event control, but must preserve a separate still-live old load and consume fresh material. Stable repetition is not path-dependent developmental acquisition. On the scoped forest, balanced restoration cannot retain a free orientation-history bit. See the [frontier](FRONTIER.md) for a held-out test of an actual inherited operation.
+
+## 262 · Paid formation, useful quotients and robust contingency
+
+[Consolidation 262](consolidations/262.md) shows genuine physical local formation that can make a source operation reachable and two separately acquired relays composable. The ordinary controls match where material and timing authority match. Most directly, a faster path in each favorable site is not a transferable robust improvement; costly earlier route-neutral preparation can genuinely preserve a joint option. More internal writable state is inferior to a faster acyclic interface under some unknown requests. These exact bounded contrasts strengthen the need to test physical shared-prefix feasibility under material, timing, truth and old-duty constraints. They do not prove broad adaptive emergence.

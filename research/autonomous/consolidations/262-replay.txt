@@ -1,0 +1,11 @@
+2611 1575eeee971c8f969fb030281ec3e1f5c747ece1 PASS: independently verified paid ancestry digest, all 156 finite load/task cases, and exact undo/alternative-bearer/cut costs
+2612 8bff4d2303a8b84d12b0f2c3c1caa3a422e8c81f PASS: independently verified all 50 transfer/physical authority settings, in-flight load safety and strict composition bounds
+2613 fc4da4696e7e9977fa728d2ac580f447a3c561e0 PASS: independently solved 72 exact signed support/return settings by interval feasibility and by-room reach
+2614 44f543176fad248fb8386e65d3abd3a42cef3df7 PASS: independently solved 15 paid formation/old-load arms, eventual writable orientations, and both actual late delivery costs
+2615 ce2597cc2637b19b43e094f8fc57edb64eb92093 PASS: independently solved six physical custody materials, all deadlines, losses, alias classes and actual common/receipt retrieval
+2616 b269bb61263674421408f203b7875728cb369cc0 PASS: independently verified 2,016 configurations, 516,096 paired trial histories, old delivery, live hold and service accounting
+2617 ae6e6d51115f182827c5a33be8ffedd45dbf2816 PASS: closed-form old-support interval and queue replay matched 5,184 configurations and 82,944 independent future cases
+2618 48211acb128073ab9533ead62f6b55e5109c6bee PASS: independently verified paid precursor shapes, 5,760 composition choices and 92,160 held-out four-input cases
+2619 a19b60d3247e255823145508709b2604edfcfc0f PASS: independently reconstructed 1,008 physical observation partitions and 64,512 live-history cases
+2620 2ef80ef4304b56705cd53ea47d82455304aca0f3 PASS: independently solved 576 continuous-support cases by explicit timed shared-prefix and per-site reach sets
+Verified 10 pinned files; all ten independent archive replays passed.

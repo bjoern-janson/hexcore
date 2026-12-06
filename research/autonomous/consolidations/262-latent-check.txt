@@ -1,0 +1,1 @@
+PASS: independently checked observation collision and same-path protection costs in both eight-case external comparisons

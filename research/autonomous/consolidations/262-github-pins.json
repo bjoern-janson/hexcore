@@ -1,0 +1,47 @@
+{
+  "commit": "be62ce0e3557536a443bcf40d3688ba2a3fc6e2c",
+  "tree": "124740bfff3523a257cedf702f57a32c392a6458",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2611-native-inherited-clamp/evidence.zip",
+      "git_blob_sha1": "1575eeee971c8f969fb030281ec3e1f5c747ece1"
+    },
+    {
+      "path": "research/autonomous/experiments/2612-native-composed-inherited-clamp/evidence.zip",
+      "git_blob_sha1": "8bff4d2303a8b84d12b0f2c3c1caa3a422e8c81f"
+    },
+    {
+      "path": "research/autonomous/experiments/2613-native-tied-force-support/evidence.zip",
+      "git_blob_sha1": "fc4da4696e7e9977fa728d2ac580f447a3c561e0"
+    },
+    {
+      "path": "research/autonomous/experiments/2614-native-earned-writable-loop/evidence.zip",
+      "git_blob_sha1": "44f543176fad248fb8386e65d3abd3a42cef3df7"
+    },
+    {
+      "path": "research/autonomous/experiments/2615-native-writable-loop-custody/evidence.zip",
+      "git_blob_sha1": "ce2597cc2637b19b43e094f8fc57edb64eb92093"
+    },
+    {
+      "path": "research/autonomous/experiments/2616-native-acquired-local-relay/evidence.zip",
+      "git_blob_sha1": "b269bb61263674421408f203b7875728cb369cc0"
+    },
+    {
+      "path": "research/autonomous/experiments/2617-native-real-recipient-hold/evidence.zip",
+      "git_blob_sha1": "ae6e6d51115f182827c5a33be8ffedd45dbf2816"
+    },
+    {
+      "path": "research/autonomous/experiments/2618-native-relay-composition/evidence.zip",
+      "git_blob_sha1": "48211acb128073ab9533ead62f6b55e5109c6bee"
+    },
+    {
+      "path": "research/autonomous/experiments/2619-native-held-output-epoch/evidence.zip",
+      "git_blob_sha1": "a19b60d3247e255823145508709b2604edfcfc0f"
+    },
+    {
+      "path": "research/autonomous/experiments/2620-native-guarded-reserve-dispatch/evidence.zip",
+      "git_blob_sha1": "2ef80ef4304b56705cd53ea47d82455304aca0f3"
+    }
+  ]
+}
