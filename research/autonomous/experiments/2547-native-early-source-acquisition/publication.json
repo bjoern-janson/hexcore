@@ -1,0 +1,11 @@
+{
+  "ident": 2547,
+  "slug": "native-early-source-acquisition",
+  "verdict": "actual common-source constraint can replace early communication; same shared code impossible after separate original clips without it",
+  "bundle_sha256": "792cfed6a90aaec1848d44775a379fd0b8331cc6d3afeba546e5f47dd7847a73",
+  "bytes": 152523,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
