@@ -1,0 +1,11 @@
+{
+  "ident": 2493,
+  "slug": "native-development-service-export-dormant-three-receiver-informative-return",
+  "verdict": "In a new three-job family one productive paid return yields real strict conditional schedulability over every fixed order. Accurate read delay and physical return delay are distinct.",
+  "bundle_sha256": "a72a0ebb5f638f41dd868f56a370ca6ecdb7623408f27edc9520894b13e137f8",
+  "bytes": 12524,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

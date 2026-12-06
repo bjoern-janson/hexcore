@@ -2854,3 +2854,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2490 | Joint regenerative standby | Real timed sharing restores simultaneous eventual duties, while early reserve/peak and topological partition remain decisive |
 | 2491 | Partially observed joint rearm | Opposite first starts can defeat indivisible resource; cheapest ordinary matches best robust in this family |
 | 2492 | Real reversible admission | Refund and timely clue separately necessary; productive progress helps one branch without shrinking worst time |
+| 2493 | Three-job informative return | Real observed release can enable a strictly necessary contingent order; paid read and work latency separately defeat |
