@@ -1,0 +1,11 @@
+{
+  "ident": 2220,
+  "slug": "native-side-information-context-loss",
+  "verdict": "mixed",
+  "bundle_sha256": "e4ed8f8a78b89a61f90d835a02e35adbb3a63086ccb9807e8c797d2362d0f46b",
+  "bytes": 7474,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
