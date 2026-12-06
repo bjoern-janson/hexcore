@@ -1,0 +1,11 @@
+{
+  "ident": 2069,
+  "slug": "native-boxoban-portfolio-early-proof",
+  "verdict": "One literal site check unlocks one held-out archived route portfolio; excluded disruptions and paired failures isolate missing authority, matched planning ties.",
+  "bundle_sha256": "141b4a66021014990932b03ce2c337f2866558e1e5df2754f3b727189ec495e8",
+  "bytes": 36527,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
