@@ -3006,3 +3006,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2640 | [Actuation after evidence](experiments/2640-native-actuation-after-evidence/) | Evidence collection and actual power share paid resources; exact identification does not guarantee both later outputs. |
 | 2641 | Executable retained key | Tracking 138 extra cells, hard-stop 26, stale zero over inert sign; ordinary typed pin matches all 1,200; actual first outlet can replace consumed peg for same next outlet. |
 | 2642 | Real outlet residual after rekey | Timely actual change plus old outlet restores dispatch across independent rekey; equally truthful current-only report fails with old outlet but helps retained original sign. Ordinary lookup ties; exact 38,400 verdicts. |
+| 2643 | Drive-through rekey | Linked cam matches local mechanical update; tag+real readiness closes apparent advantage. Travel and unmarked outer changes defeat; 3,456 independent decisions. |
