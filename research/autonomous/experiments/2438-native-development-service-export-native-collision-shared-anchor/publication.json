@@ -1,0 +1,11 @@
+{
+  "ident": 2438,
+  "slug": "native-development-service-export-native-collision-shared-anchor",
+  "verdict": "Shared force physically composes but independent dropout matters",
+  "bundle_sha256": "022836ca381e7b5089c59e61b8de1ee3dfca9bc339c889b8b61d817574e24a78",
+  "bytes": 60818,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
