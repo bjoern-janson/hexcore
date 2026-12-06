@@ -1,0 +1,11 @@
+{
+  "ident": 2557,
+  "slug": "native-two-body-passage-formation",
+  "verdict": "one real shared berth per site raises two-body labelled motion to degree frontier; known occupancy is a real constraint",
+  "bundle_sha256": "0286171be0964d57e2775e302dfd01177d460da77ee176074a8a542f21485aef",
+  "bytes": 10479,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
