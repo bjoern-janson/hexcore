@@ -1,0 +1,11 @@
+{
+  "ident": 2494,
+  "slug": "native-development-service-export-dormant-pressure-priority",
+  "verdict": "Real pressure-integrated interlock can enact scoped branch ordering without separate measurement; actual race, independent guard debit and same-stock alias defeat.",
+  "bundle_sha256": "943bcb48f71beaab43b3a668ea418aa721e912557d5dfefcd4d4f0e79564b859",
+  "bytes": 105903,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
