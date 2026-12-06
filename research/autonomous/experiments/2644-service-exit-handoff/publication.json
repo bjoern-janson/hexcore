@@ -1,0 +1,11 @@
+{
+  "ident": 2644,
+  "slug": "service-exit-handoff",
+  "verdict": "Optional real co-ride gains with time/order; compulsory passive transfer loses; ordinary real custody ties.",
+  "bundle_sha256": "b2c7a44e5cdb5a80d010644ba5f58f9b71def73fd8b1808cd76bb1c31a13b19f",
+  "bytes": 13349,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
