@@ -3009,3 +3009,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2643 | Drive-through rekey | Linked cam matches local mechanical update; tag+real readiness closes apparent advantage. Travel and unmarked outer changes defeat; 3,456 independent decisions. |
 | 2644 | Productive exit handoff | Forced custody transfer loses 12 original guarantees; true optional co-ride gains 9 in earlier-new arrival family, standard equal custody matches. 3,240 checked capacities. |
 | 2645 | Common load standby | Cheap coupling gives six cells over split, expensive coupling none; adaptive arms enlarge viable inherited starts, not fixed-design family. Independently verified 2,592 arm cells. |
+| 2646 | Live elastic stroke | Two safe endpoints fail at all strict interior fractions; continuous ramp loses 32 inherited states even without deadline; six clairvoyant-only families remain out of reach. 1,728 cells independently checked. |
