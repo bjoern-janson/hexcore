@@ -1,0 +1,11 @@
+{
+  "ident": 2451,
+  "slug": "native-development-service-export-physical-formed-conductive-link",
+  "verdict": "Actual electrical work produces physical link at old service cost; ordinary equivalent",
+  "bundle_sha256": "38030ce6716212d61a3fa5bc88bb0b918c21fb4ef902f1f9f1aa4a72ce5ef28c",
+  "bytes": 16303,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
