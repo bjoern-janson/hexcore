@@ -1,0 +1,11 @@
+{
+  "ident": 2572,
+  "slug": "native-dormant-seam-causal-windows",
+  "verdict": "Real anchored material preserves useful coupling when even globally coordinated physical presentation windows cannot overlap.",
+  "bundle_sha256": "ca4bbde4937ec922144b720f7177ba67940965e700653d5e9029f8716e614cf0",
+  "bytes": 17817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
