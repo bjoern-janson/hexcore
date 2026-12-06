@@ -1,0 +1,11 @@
+{
+  "ident": 2247,
+  "slug": "native-reversible-unannounced-followup",
+  "verdict": "mixed",
+  "bundle_sha256": "876f07ee8a26ee20f491ff268f16b5656436fd59de2b6cf5d4ae63849c574787",
+  "bytes": 31160,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
