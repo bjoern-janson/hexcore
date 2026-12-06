@@ -742,3 +742,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 * 2584–2586: earlier seating or recorded installation is not an available force path; exact old A installation spent A's neutral option, and ordinary B diversion alone leaves a downstream signed bottleneck.
 * 2587–2588: alternative histories and earlier truth cannot substitute for one affordable causal prefix. Both physical common prep and separate rearm have explicit marginal prices.
 * 2589–2590: unspent actuator count is not actual executable geometry; absent actuator cannot be repaired by knowing, and blindly paying for information can miss the actual window. Identical ordinary conditional mechanisms match. [Consolidation 259](consolidations/259.md)
+
+## Consolidation 260 · Defeated shortcuts
+* 2591–2592: a valid earlier physical role does not keep every later menu after support loss; named home restoration need not restore gates if the initial directed circulation permits it.
+* 2593–2596: the original shaped fixture can lose two routes without losing work; the even smaller external setting is not reachable by ordinary histories (it would need an initially empty dock to export a net occupant).
+* 2597–2598: acyclic initial direction alone doesn't identify all arbitrary orientations from live occupancy; even true names need suitable physical selection to authorize movement.
+* 2599–2600: an ordinal bay rule that works under freely arranged arrivals can block a legitimate known release when earlier work fixes the order and another actual holder must remain. Same timing optimum does not certify reuse of a stored return path. [Consolidation 260](consolidations/260.md)

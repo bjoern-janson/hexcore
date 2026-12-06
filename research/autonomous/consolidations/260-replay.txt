@@ -1,0 +1,11 @@
+2591 a30af8a22d5e2fe00bc5963ce0d497fcbc823975 Independent by-site endpoint sets and 40 actual second continuations agree for all frozen cases.
+2592 b1a48f2895159bcd526ded43ae1e1c4961a90048 Independent by-site state enumeration, arbitrary-horizon circulation envelope and 120 exact role witness replays agree.
+2593 34e67264dc038c9c0576212e5c17b77947c67c90 Independent by-site exact moves and cycle masks verified all 256 topology/orientation controls, with both real visits and their later contingent outputs.
+2594 344285d758627be4cdbd8babf37d5fb43e8c3377 Independent by-site enumeration replayed all 36 original/late physical closure schedules and all named role continuations.
+2595 ded55a74fafadcb30436359afd3700bf8622750b Independent by-site enumeration and custody-aware capacities confirmed all 256 support/route variants and their credited physical role pairs.
+2596 9c0635f9c6c8ad56c4d55d78e409e1848569980c Independent by-site saturation of 1812 actual states verified every cut order, candidate placement and the capacity-conditioned flux envelope.
+2597 503ac5066ae915de49f737f79bca369ac69d0601 Independent by-site saturation, same-pose role witnesses and local/global minimum exact observation probes agree in all four parent geometries.
+2598 74ba6eaae4ef3373046e43ed618a9181629f07d3 Independent by-site enumeration matched the actual aliasing pair, both Pareto policies and every paid physical visit/read continuation.
+2599 8a44f982adab57bab72264f7937a63d4abed0b02 Independent by-site order and occupancy saturation verified all twenty-four known/unknown timing contracts and every actual completion witness.
+2600 67dcf68b0fb56b4c99bb6f6d5f6deea45d1a1723 Independent by-site enumeration matched both real earlier orders, each attained continuation, and every continuing-held-work dead end.
+Verified 40 pinned files; all ten independent archive replays passed.
