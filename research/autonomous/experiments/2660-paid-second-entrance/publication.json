@@ -1,0 +1,11 @@
+{
+  "ident": 2660,
+  "slug": "paid-second-entrance",
+  "verdict": "New physical topology eliminates named lift requirement but costs one particular working link.",
+  "bundle_sha256": "d5ec9c98a98653d87bed75923f35a16426d0f27d55e87ef133867e8078496b5f",
+  "bytes": 20671,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
