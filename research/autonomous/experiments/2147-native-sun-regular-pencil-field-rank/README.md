@@ -1,0 +1,13 @@
+# 2147 · Exact finite-field accounting for an actual regular two-slice pencil
+
+Put (A) in rational companion form over a field with (q) elements. For the normalized pair ((I,A)) of size (n), let (b) be the number of invariant factors not products of distinct ground-linear factors, and (s=\sum_{\lambda\in F_q}\dim\ker(A-\lambda I)). The construction here attains the exact ordinary bilinear rank
+[
+n+\max\left(b,\left\lceil(n-s)/q\right\rceil\right).
+]
+The lower combines the genuine invariant bound of [Sumi–Miyazaki–Sakata, Theorem 3.5](https://arxiv.org/pdf/0808.1167#page=7) and the projective rank sum ([von zur Gathen](https://cosec.bit.uni-bonn.de/fileadmin/user_upload/publications/pubs/gat91b.pdf)). [JáJá's 1980 primary paper](https://doi.org/10.1145/322217.322231) already exhibits finite field-sensitive costs for companion pairs. This is a verified construction in that established setting, not a priority claim.
+
+**Actual upper construction.** Set (P(t)=t^q-t) and quotient by (ker P(A)), the direct sum of actual ground eigenspaces. In companion factor (f), the quotient has cyclic modulus (f/\gcd(f,P)); it is nontrivial precisely for one of the (b) counted invariant factors. As in [2146](../2146-native-sun-nilpotent-krylov-field-rank/), balance the true truncated quotient Krylov basis using (k=\max(b,\lceil(n-s)/q\rceil)) generators to obtain lengths at most (q). Lift to (U), set (W=P(A)U).
+
+For each actual ground value (lambda), the polynomial (P(t)/(t-\lambda)) applied to a lifted generator gives an eligible (lambda)-eigendirection: applying (A-\lambda I) lands in (W). This is polynomial substitution, not division by a singular matrix. The q polynomials have a nonsingular evaluation matrix on the true ground scalars, and therefore their results together span the lifted powers of U through degree q−1. Together with the original ground eigenspaces, the eligible vectors span the whole space. Choose a real eigenbasis and correct (A) into that diagonalizable pair with error image contained in W, costing at most k further ground products. If (k=0) the original is already diagonalizable.
+
+Checked 625 companion families, including 180 literal divisible two-factor cases and 84 nonprime F4 cases. Independent actual matrix replay checked 363 witnesses and 1,687 projective directions. Both lower terms really matter: the size-three irreducible binary example needs five, while another real two-factor example is controlled instead by its invariant count. This says nothing about singular pencils, the actual Sun output family, either global proof, or a full circuit complexity result. Reproduce with `sh replay.sh`.

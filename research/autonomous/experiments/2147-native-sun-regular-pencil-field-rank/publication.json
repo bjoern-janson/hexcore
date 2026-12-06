@@ -1,0 +1,11 @@
+{
+  "ident": 2147,
+  "slug": "native-sun-regular-pencil-field-rank",
+  "verdict": "The real ground eigenspace quotient and balanced Krylov lift construct the matching rank for a normalized regular pair; singular and global families excluded.",
+  "bundle_sha256": "ce62da205c2545b69bc2a4872f0ce795730701804d3af864b50687c1e3cebeae",
+  "bytes": 13050,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
