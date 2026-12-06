@@ -2560,3 +2560,5 @@ Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-ac
 | 2198 | Actual retained cyclic operand paths | Two traces suffice without additional probes in 11,096 cases; 6,136 need one real cross query. | [Evidence](experiments/2198-sun-source-cross-probe/) |
 | 2199 | Actual erased-unit recoverability | Supports cover in 25,743 cases, 246 require one actual product; nilpotence defeats the preliminary exponent. | [Evidence](experiments/2199-sun-source-erased-unit/) |
 | 2200 | Actual erased-unit certificate | Retained spans can lower verification cost; familiar-generator-only checks falsely accept 2,418 candidates. | [Evidence](experiments/2200-sun-source-unit-certificate/) |
+
+Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polarization audit](calibration/paired-220/RESULT.md). Resume at [2201](frontier/2201-protocol.md).

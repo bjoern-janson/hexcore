@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [219](consolidations/219.md), through Study 2190.
-2. Start from the latest unfinished study in the ledger, or the [2191 frozen formal-gate bridge](frontier/2191-protocol.md) if there is no later study. Consolidate again at 2200, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [220](consolidations/220.md), through Study 2200.
+2. Start from the latest unfinished study in the ledger, or the [2201 frozen forgotten-recurrence frontier](frontier/2201-protocol.md) if there is no later study. Consolidate again at 2210, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
