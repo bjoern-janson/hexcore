@@ -1,0 +1,11 @@
+{
+  "ident": 2198,
+  "slug": "sun-source-cross-probe",
+  "verdict": "Two actual power trails leave exact linear reconstruction budgets; an associative witness still needs one true cross query.",
+  "bundle_sha256": "523c1b2de936629f9ec0f04d5d556390836ae3f0c2c70c57f434d5e23edc4871",
+  "bytes": 87189,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
