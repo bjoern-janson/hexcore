@@ -1,0 +1,11 @@
+{
+  "ident": 2138,
+  "slug": "native-sun-partial-decoder-rank",
+  "verdict": "A real shifted unit-jet decoder gives exact local rank m+d\u22121; full Sun decoder membership and global reconstruction are not inferred.",
+  "bundle_sha256": "9d69f3983c43ae2ee4310579b90cf112c1c785127b328252385735f8b871daff",
+  "bytes": 6684,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

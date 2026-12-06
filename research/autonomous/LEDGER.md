@@ -2479,3 +2479,4 @@ Consolidation 213 verified 2121–2130. [Paired old-time and use-freshness evide
 | 2135 | [Actual limited-energy shared delivery](experiments/2135-native-material-energy-limited-star/) | Authentic sharing survives a matched energy cap; fixed or passive splits tie the full variable split in this class. |
 | 2136 | [Actual conserved backflow](experiments/2136-native-material-common-bus-backflow/) | True intermediate flow can break continuous service despite identical boundary outcomes; direction physically matters. |
 | 2137 | [True local physical load floor](experiments/2137-native-material-load-floor-guard/) | A rated stop safely substitutes for total isolation in the tested scope; misrated old authority defeats it. |
+| 2138 | [Conditional rank of a restricted decoder](experiments/2138-native-sun-partial-decoder-rank/) | An actual shifted contiguous decoder space gives a smaller exact local product count; global output family remains unverified. |
