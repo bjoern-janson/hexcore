@@ -1,0 +1,3 @@
+# 2570 · Remove handoffs, not real travel: can a salvaged clip stay with the carrier?
+
+2569 showed physically repaired hardware was almost never useful by the role deadline. Test a genuine deletion: keep the reclaimed item with the body that picked it instead of unloading at the depot and later picking it up. At first work the service requirement is safe custody of the recovered material, not a demanded depot delivery; do not claim a depot delivery happened. Both policies pay real unclip, crossing, old service, gate/body restoration, and later known-fault attachment. The future fault and labeled role are not shown to the earlier route or storage policy. A held item is paid, occupies a physical carrier, and loaded crossing counts are explicit; no matched energy claim.

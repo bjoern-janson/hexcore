@@ -1,0 +1,11 @@
+{
+  "ident": 2570,
+  "slug": "native-continuous-stock-custody",
+  "verdict": "Continuous universal-fit custody only modestly improved blind options at twelve, no blind improvement robust to grade.",
+  "bundle_sha256": "02dad5569e8266d5118a49cd6c88076af683c649440a5f39d94053ddd4c0eba7",
+  "bytes": 18105,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
