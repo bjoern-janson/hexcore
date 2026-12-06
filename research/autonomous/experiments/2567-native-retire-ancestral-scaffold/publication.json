@@ -1,0 +1,11 @@
+{
+  "ident": 2567,
+  "slug": "native-retire-ancestral-scaffold",
+  "verdict": "Historical dependency need not persist: at ten ticks 35 of 102 feasible plants retain their complete dual-duty menu without the first bay, 22 without either older bay.",
+  "bundle_sha256": "5750994a08c6973863ca0ba2061744f62282c5d1a82cc24ca43e6ff726d78279",
+  "bytes": 32373,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
