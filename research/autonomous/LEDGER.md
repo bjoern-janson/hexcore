@@ -2861,3 +2861,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2497 | Physical direction as committed parity receipt | Quiet orientation can be exact without duplicate memory; phase, stall and empty-turn alias bound it |
 | 2498 | Coupled bridge parity cancellation | Real synchronous work preserves a useful middle recovery without endpoints; sequential phase or detached marker can alias |
 | 2499 | Concurrent reads of preserved parity | Honest receipts from different epochs can be wrong together; actual version/wrap/freshness matter |
+| 2500 | Coherent invariant across distinct routes | Ordinary atomic local aggregate preserves scoped operation; equal arrival and mere timestamps can fail |
