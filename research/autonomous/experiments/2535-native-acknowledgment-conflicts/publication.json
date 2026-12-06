@@ -1,0 +1,11 @@
+{
+  "ident": 2535,
+  "slug": "native-acknowledgment-conflicts",
+  "verdict": "actual stale-context coloring prices label state vs physical drain; fast path can make previously inert timing gate ambiguous",
+  "bundle_sha256": "805cb3bfa85b6fa855ba01d4563dc2e9290b3526d6b497ab726a3ad3e0da7d96",
+  "bytes": 20730,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
