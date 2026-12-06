@@ -1,0 +1,11 @@
+{
+  "ident": 2378,
+  "slug": "native-development-service-export-serial-write-once",
+  "verdict": "Three write-once cells provide two endpoint-only value changes but just one continuously visible unrestricted change",
+  "bundle_sha256": "3e45938be4f439c6bc6ffca9bb95ef036e4d6d5665a7cedd49efe82e35e146ef",
+  "bytes": 132862,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
