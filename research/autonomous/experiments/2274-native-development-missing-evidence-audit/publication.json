@@ -1,0 +1,11 @@
+{
+  "ident": 2274,
+  "slug": "native-development-missing-evidence-audit",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "b50dd4576604797039c75a3af1a8b7fe72ee04b79a382499ab63803c23921045",
+  "bytes": 14573,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
