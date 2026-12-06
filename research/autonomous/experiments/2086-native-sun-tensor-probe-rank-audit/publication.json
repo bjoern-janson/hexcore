@@ -1,0 +1,11 @@
+{
+  "ident": 2086,
+  "slug": "native-sun-tensor-probe-rank-audit",
+  "verdict": "An honest independent trilinear diagnostic can random-test any nonzero residual, but low-rank-assumed compression and common directions do not certify arbitrary source coefficients.",
+  "bundle_sha256": "d222b51594864fe65e6a298606a6faa5b4913126dc8199b93998361844afb7b2",
+  "bytes": 16276,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
