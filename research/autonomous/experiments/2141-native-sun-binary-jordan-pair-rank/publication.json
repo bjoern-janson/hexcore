@@ -1,0 +1,11 @@
+{
+  "ident": 2141,
+  "slug": "native-sun-binary-jordan-pair-rank",
+  "verdict": "A real binary field penalty exists for the adjacent coefficient pair beyond three slots; explicit binary rank is n+floor(n/2), no global transfer.",
+  "bundle_sha256": "bb4bdd3d43a055418dc048b093676e8cd6d940f755120a36613eaebfa7803e28",
+  "bytes": 6885,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
