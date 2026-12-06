@@ -1,0 +1,11 @@
+{
+  "ident": 2467,
+  "slug": "native-development-service-export-physical-formed-recharge-two-old-terminals",
+  "verdict": "Single local physical threshold covers ordered rails, order itself requires topology",
+  "bundle_sha256": "dc438a5a8311472ff129c1f4f0a87952856ef771bfc4e80f89e4596e7f8182d8",
+  "bytes": 19383,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
