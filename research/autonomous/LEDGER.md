@@ -2467,3 +2467,8 @@ Consolidation 212 verified 2111–2120. [Paired charged-readiness evidence](cali
 | 2128 | [True local rearm pressure and spreading](experiments/2128-native-material-repeat-rearm-pressure/) | Dedicated material cleanup can force spread; actual cooldown overlaps other commitments and usually defeats that transfer. |
 | 2129 | [Fresh support at actual use](experiments/2129-native-material-use-time-freshness/) | Full old coverage and freshness at reveal do not guarantee true support after outbound travel and mounting. |
 | 2130 | [Actual rearm and fresh-use composition](experiments/2130-native-material-rearm-freshness-compose/) | Real pressure can force future-ready work in tested scopes; true lifetime, timing and protected old work still gate composition. |
+
+Consolidation 213 verified 2121–2130. [Paired old-time and use-freshness evidence](calibration/paired-213/RESULT.md) separates real earlier work, reveal status and timing to actual late use. Resume at [2131](frontier/2131-protocol.md).
+
+| Study | Evidence | Bounded outcome |
+|---:|---|---|

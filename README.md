@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [A dormant structure can cost storage without needing repeated computation](research/autonomous/consolidations/213.md). Matched event-driven methods explained the idle savings. A real support still has to last through whatever recovery, travel and mounting the later job actually requires.
+
 - [A real retained reaction can replace tightly synchronized action](research/autonomous/consolidations/212.md). Two moving bodies may know the same destination and still never arrive together. A local material support can maintain a needed reaction across visits, but only when rated duration, current load and action timing really line up.
 
 - [A right to act and a physical opening can miss each other](research/autonomous/consolidations/211.md). A local pause can break a genuine phase lock without counting time; a safe physical port may still be unreachable. Real timing, safe actuation and continuing support are separate.

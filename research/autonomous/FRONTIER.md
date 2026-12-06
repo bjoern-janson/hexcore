@@ -2,12 +2,9 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [212](consolidations/212.md), through Study 2120.
-2. Start from the latest unfinished study in the ledger, or the [2121 frozen support-formation frontier](frontier/2121-protocol.md) if there is no later study. Consolidate again at 2130, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
-3. Follow the [causal locality and dormant complexity directive](DORMANCY.md). [Study 2122](experiments/2122-native-dormant-causal-support/) is complete: the distinct dormant-advantage mechanism was retired against exact ordinary event-driven controls. Latest verified studies include [2123](experiments/2123-native-material-monotone-support-state/) and [2124](experiments/2124-native-material-conservation-contact-order/).
-4. Continue from the [2125 physically scoped support frontier](frontier/2125-protocol.md) unless the ledger has a newer checkpoint.
-
-
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [213](consolidations/213.md), through Study 2130.
+2. Start from the latest unfinished study in the ledger, or the [2131 frozen unknown-time thermal frontier](frontier/2131-protocol.md) if there is no later study. Consolidate again at 2140, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
 
@@ -674,3 +671,6 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 
 ## Current: 2125, does a conserved pool preserve a usable local distinction?
 [Frozen frontier](frontier/2125-protocol.md). Protect real separate duties and price scope-specific observations and actual access. Next consolidation at 2130.
+
+## Current: 2131, maintain readiness without an announced revelation tick
+[Paired 213](calibration/paired-213/RESULT.md) separates old completion and real later heat availability. Continue with the [frozen unknown-time frontier](frontier/2131-protocol.md); next consolidation at 2140.

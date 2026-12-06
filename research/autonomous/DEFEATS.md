@@ -617,3 +617,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Larger raw duration state cannot replace every event-linked distinction; missing one useful record transition can destroy a skinny tag. Independent encodings help only where physical residues actually separate ambiguity.
 - Unique origin and a valid offline future are not enough for joint reach. Independent fair motion, or enough enabled hop slack to skip a return, can defeat simultaneous presence forever.
 - A claim of held support without a rated reaction is not an actuator. A strong peak pulse and adequate average can hold one old load while an incompatible real arrival phase never allows the next duty.
+
+### Through 2130
+- Exact conventional event processing already explains the validated dormant computation behavior. Nonzero retention, topology and actual wake/use bills stay separate.
+- A monotone one-dimensional wear threshold cannot separate mixed from repeated same-role contact unless the actual environment has ruled the latter out. Pooled evidence can certify existence without ruling out the requested site's absence.
+- Slowing a route adds no monotone reason to visit more sites. Adding a local genuine repeat cost can help, but calendar cooling is not a dedicated rearm stroke.
+- Even guaranteed work at all positions can expire before actual future mounting. Accurate labels, positive aggregate old performance, and reveal-time freshness do not substitute for it.
