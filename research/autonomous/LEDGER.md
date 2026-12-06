@@ -2530,3 +2530,4 @@ Consolidation 217 verified studies 2161–2170. [Paired palette and route audit]
 | 2172 | Genuine third old crossing | Current expiry loses 281 oracle cases; one actual tick of warning restores all here. | [Evidence](experiments/2172-route-warning-horizon/) |
 | 2173 | Tight local warning horizon | Final-only data and J unit carriers need J−2 warning in worst case; proof and six literal lower witnesses. | [Evidence](experiments/2173-route-warning-bound/) |
 | 2174 | Actual receipt-hidden fixed decoder | Common causal code matches 4,195 shared-layout wins in the small frozen domain. | [Evidence](experiments/2174-route-opaque-grants/) |
+| 2175 | Adaptive origin and opaque receiver | Fixed common sender fails, but sender-only layout awareness yields a 90-word shared decoder. | [Evidence](experiments/2175-route-opaque-adaptive/) |

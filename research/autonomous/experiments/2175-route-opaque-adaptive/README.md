@@ -1,0 +1,7 @@
+# 2175 · A schedule-adaptive sender clears a real fixed-code loss
+
+The two actual schedules A=(3,0,4) and B=(1,3,3) individually transmit the full independent (5,5,3) source in seven binary bits. The common fixed encoder fails: taking both physical early requirements gives envelope (3,1,3), where a remaining prefix cell contains at least three early states and each has three possible final labels, exceeding its eight late suffixes. A paid one-bit layout header also fails because only 64 payload words remain for 75 tuples.
+
+A layout-adaptive origin with one opaque decoder nevertheless works. The first four of the five middle labels share identical words across schedules. The fifth uses some previously unused words in the same early half for layout B. A single decoder table uses 90 of 128 words for all 75 actual tuples and never needs to know which route generated a word. Explicit literal tests check both causal boundaries for both schedules and detect precisely what changed: storage in the decoder and different sender-side encoding, not an extra data slot. This study grants origin-only advance layout access; it does not yet show that live slot observation is enough.
+
+In the wider exact grid, there are 279 fixed-common-code losses among 57,086 individually feasible schedule pairs (297,000 total pairs). This defeats a general reading of 2174's small tie. It is an ordinary finite zero-error code construction, not a new codec standard, hardware claim or a demonstration of free side information. Replay with `sh replay.sh`.

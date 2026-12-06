@@ -1,0 +1,11 @@
+{
+  "ident": 2175,
+  "slug": "route-opaque-adaptive",
+  "verdict": "Same seven route slots work with an origin-only adaptive encoder and one opaque decoder, not a common fixed sender or paid header.",
+  "bundle_sha256": "206459642e6a59424ec9d2e208c2aa4e5788edd1e11acf54bc1279e00f9bad08",
+  "bytes": 9879,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
