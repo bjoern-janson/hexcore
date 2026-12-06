@@ -1,0 +1,11 @@
+{
+  "ident": 2664,
+  "slug": "real-return",
+  "verdict": "Physically restored old geometry can erase a new ready state; ordinary spring ties.",
+  "bundle_sha256": "376ef8aeed700cd4f5b14fd8bdad9a970ab3f24c341502d8a5c9ee6015d96d72",
+  "bytes": 19008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
