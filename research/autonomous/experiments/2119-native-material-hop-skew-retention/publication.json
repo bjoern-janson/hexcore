@@ -1,0 +1,11 @@
+{
+  "ident": 2119,
+  "slug": "native-material-hop-skew-retention",
+  "verdict": "A one-slot genuine cumulative transport cap guarantees arrival without prescribed adjacent order; two slots permit complete evasion.",
+  "bundle_sha256": "18d5c8f495573d68c477a36280beebb468360c0a8a70e4e76fd6ebc5c808cbea",
+  "bytes": 6506,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
