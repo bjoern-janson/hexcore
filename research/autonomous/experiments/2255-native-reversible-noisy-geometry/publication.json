@@ -1,0 +1,11 @@
+{
+  "ident": 2255,
+  "slug": "native-reversible-noisy-geometry",
+  "verdict": "mixed",
+  "bundle_sha256": "e06ad730dce8f14f5ca3adb4ab950477291cc27557b7a1f2347345bc282652b1",
+  "bytes": 10135,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
