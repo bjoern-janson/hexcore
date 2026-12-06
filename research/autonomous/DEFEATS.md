@@ -748,3 +748,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 * 2593–2596: the original shaped fixture can lose two routes without losing work; the even smaller external setting is not reachable by ordinary histories (it would need an initially empty dock to export a net occupant).
 * 2597–2598: acyclic initial direction alone doesn't identify all arbitrary orientations from live occupancy; even true names need suitable physical selection to authorize movement.
 * 2599–2600: an ordinal bay rule that works under freely arranged arrivals can block a legitimate known release when earlier work fixes the order and another actual holder must remain. Same timing optimum does not certify reuse of a stored return path. [Consolidation 260](consolidations/260.md)
+
+- **2601–2610.** Refusal without true exclusive safe release, actual busy work as an event clock, neutral slots across distinct arrival orders, autonomous interpretation of accurate material snapshots, and no-cost lifecycle reset all fail their scoped comparisons. Real displacement, authority, readable phase and live support remain. [Consolidation 261](consolidations/261.md).

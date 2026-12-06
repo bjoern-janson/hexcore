@@ -436,3 +436,7 @@ Removing an explicit clock or controller is real when its exact function is redu
 ## Fewer physical routes, less checking, and still real hidden order
 
 [Consolidation 260](consolidations/260.md) found a real route-deletion minimum that preserves the known two-episode workload, and a still smaller supplied direction choice that the actual old movements cannot attain. The inference savings are conditional: genuine counts plus known forest dynamics certify orientation, not named roles. Ordinary action can serve both candidates without identifying a name at the longer deadline; actual retained order can nevertheless block a later known output when preceding work chose the order and the other body really must hold its load. Fewer maintained distinctions can trade into configured geometry, affordability, or an earlier opportunity to act rather than eliminating all computational requirements.
+
+## 261 · Paid state-dependent rearm
+
+[Consolidation 261](consolidations/261.md) establishes genuine sequential service in one retained medium and reproduces all ten tests. A real release can physically encode a useful phase when work and access are available; a local return rule then matches ordinary event control, but must preserve a separate still-live old load and consume fresh material. Stable repetition is not path-dependent developmental acquisition. On the scoped forest, balanced restoration cannot retain a free orientation-history bit. See the [frontier](FRONTIER.md) for a held-out test of an actual inherited operation.

@@ -1,0 +1,11 @@
+2601 f57cfc22711b380c1b1b03f1394716fcc3710225 Independent by-site saturation and paid route-state replay checked all 60 mouth, reconnection, old-order and pinned-holder variants.
+2602 9e268e0c9a5ebc6313d0ad7ec4050e6595be851c Independent by-site verified all 8 hidden-world/hold cases, all causal refusal traces and exact best safe continuations.
+2603 bb6e5891e5829cdc567b64539f8d69a8b88139d8 Independent exact belief recursion matched earliest guarantees, failed-attempt prices and both truthful ambiguous causes.
+2604 796128c2048a74f0289a466257daa8585dfd0a82 Independent by-site closure, topological cycle tests, actor-fair countertrace and real before/after release work agree.
+2605 ddaa709262a5fbc0e2838eb4b5848cbd3014cf38 Independent by-site closure and exact return/deadlock/cycle witnesses agree for all eight physical old-duty controls.
+2606 6cfc121616876f2fcb06d3ee17659bded36cd5b1 Independent by-site closure and actual custody replay matched all eight old-work controls and every reached later service boundary.
+2607 06b9c8a9bbdf08d0387e02485f7a9a8dcee691af Independent paid trace, aggregate alias, both early cycle edges, and exact old/later obligation checks agree.
+2608 adde81de2e91644f7dd5957f4ad4c18c569f4b01 PASS: independently rechecked all 28 gate policies, both authentic orders, worst compulsory return and cross-history collisions
+2609 ec5e00bf0a8963b01388c916204ed2202a0c93bd PASS: independently verified 1,920 exact layout-policy cases and complete paid trajectory minima
+2610 4096db083ab79677b035f40aaa4b1bcc1c73c36f PASS: independently verified 56 cases, real cargo-order witnesses, physical return direction and exact time/brace/stock bounds
+Verified 10 pinned files; all ten independent archive replays passed.

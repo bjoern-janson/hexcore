@@ -1,0 +1,47 @@
+{
+  "commit": "88cc272a471e998463ad4f5adc5905ddc96bcda4",
+  "tree": "5c106cc4426a46282bec6aa2f6dd23e61503f592",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2601-native-dormant-mouth-reconnection/evidence.zip",
+      "git_blob_sha1": "f57cfc22711b380c1b1b03f1394716fcc3710225"
+    },
+    {
+      "path": "research/autonomous/experiments/2602-native-physical-refusal-as-cue/evidence.zip",
+      "git_blob_sha1": "9e268e0c9a5ebc6313d0ad7ec4050e6595be851c"
+    },
+    {
+      "path": "research/autonomous/experiments/2603-native-ambiguous-physical-refusal/evidence.zip",
+      "git_blob_sha1": "bb6e5891e5829cdc567b64539f8d69a8b88139d8"
+    },
+    {
+      "path": "research/autonomous/experiments/2604-native-work-ordinal-release/evidence.zip",
+      "git_blob_sha1": "796128c2048a74f0289a466257daa8585dfd0a82"
+    },
+    {
+      "path": "research/autonomous/experiments/2605-native-retire-route-on-return/evidence.zip",
+      "git_blob_sha1": "ddaa709262a5fbc0e2838eb4b5848cbd3014cf38"
+    },
+    {
+      "path": "research/autonomous/experiments/2606-native-cargo-as-admission/evidence.zip",
+      "git_blob_sha1": "6cfc121616876f2fcb06d3ee17659bded36cd5b1"
+    },
+    {
+      "path": "research/autonomous/experiments/2607-native-delivery-stage-alias/evidence.zip",
+      "git_blob_sha1": "06b9c8a9bbdf08d0387e02485f7a9a8dcee691af"
+    },
+    {
+      "path": "research/autonomous/experiments/2608-native-stable-bay-slots/evidence.zip",
+      "git_blob_sha1": "adde81de2e91644f7dd5957f4ad4c18c569f4b01"
+    },
+    {
+      "path": "research/autonomous/experiments/2609-native-phase-from-productive-exit/evidence.zip",
+      "git_blob_sha1": "ec5e00bf0a8963b01388c916204ed2202a0c93bd"
+    },
+    {
+      "path": "research/autonomous/experiments/2610-native-paid-physical-rearm/evidence.zip",
+      "git_blob_sha1": "4096db083ab79677b035f40aaa4b1bcc1c73c36f"
+    }
+  ]
+}
