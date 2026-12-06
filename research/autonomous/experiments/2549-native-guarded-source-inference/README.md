@@ -1,0 +1,9 @@
+# 2549 · A safe refusal is not an affordable successful correction
+
+Exact authenticated historical pairs can determine current outputs under a real stable source permutation. One independently permitted swap of two output associations suffices to make the current peer value range over all four for any named input, even after perfect historical calibration. Better past records cannot prove present authority once that physical premise is gone.
+
+A real current one-bit equality gate can sometimes act before two-slot raw input arrives, but only on the ambiguity its true output removes. Example: old service must occupy tick 0, the peer raw value exists only during ticks [0,2), and the answer is due at tick 3. If all four peer values are still possible, tick 1 can verify the expected exact value and safely serve that branch at tick 2. A mismatch leaves three possible exact actions. There is no time for raw fallback: withholding the wrong action meets safety but not the common service contract. With only two genuinely possible peer values the same guard distinguishes both within that window. Thus the useful result depends on the backed support, not on declaring an output "verified."
+
+For exact output, bare, true equality gate, raw port and both cover 2,808 / 3,936 / 4,404 / 5,028 of 9,720 fixed mask/time scopes, respectively. Coarser genuinely requested outputs can be satisfied more often, and the known-value upper bound can still fail when another actual old job occupies the only slot. Counts are capability scopes, not probabilities. Ordinary safe scheduling and truthful acquisition explain every gain. No past statistical confidence lifts an unguarded current action into a robust guarantee when that source is independently mutable.
+
+Run `sh replay.sh` (Python standard library, sha256sum). Independent obligatory-subset verification checked 240 historic scopes and 29,160 current-service calendars.

@@ -1,0 +1,11 @@
+{
+  "ident": 2549,
+  "slug": "native-guarded-source-inference",
+  "verdict": "real current Boolean gate safely serves an early branch, not necessarily every required live outcome",
+  "bundle_sha256": "2eae7beeb7f94661e287a6dc0958ce81444f6ce8bcf281ff384d62739aea5032",
+  "bytes": 85262,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
