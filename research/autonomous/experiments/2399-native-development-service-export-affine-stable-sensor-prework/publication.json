@@ -1,0 +1,11 @@
+{
+  "ident": 2399,
+  "slug": "native-development-service-export-affine-stable-sensor-prework",
+  "verdict": "Actual branch-dependent preconditioning expands one-sensor scope but consumes real future authority",
+  "bundle_sha256": "5f70dbe2f7be2ba7fae17bcc2d4561e12590c5dd18e5b3d4bb29f0018e8389d0",
+  "bytes": 19966,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
