@@ -1,0 +1,11 @@
+{
+  "ident": 2394,
+  "slug": "native-development-service-export-actuator-neutral-before-home",
+  "verdict": "Useful real early work can retain a broader menu without naming the later task, but existential per-target unions overstate",
+  "bundle_sha256": "32bc70ebdde4bac53120dd78ac15f68e214065e64ebd451e05a56e19bae6b82d",
+  "bytes": 147402,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
