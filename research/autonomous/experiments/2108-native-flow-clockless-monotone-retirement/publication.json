@@ -1,0 +1,11 @@
+{
+  "ident": 2108,
+  "slug": "native-flow-clockless-monotone-retirement",
+  "verdict": "A real fair cycle and irrevocable permission retirement eliminate any controller count or timer; equal transient readiness can avoid every physical visit.",
+  "bundle_sha256": "43a4c9aed455a110c711d092d88a9548884ab89a400333d5b3413c438d3ae3d2",
+  "bytes": 6800,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
