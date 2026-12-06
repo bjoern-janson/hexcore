@@ -1,0 +1,11 @@
+{
+  "ident": 2446,
+  "slug": "native-development-service-export-native-collision-brace-physical-cue",
+  "verdict": "Old productive route can provide clue at true overhead; late/wrong cues fail",
+  "bundle_sha256": "1b773ff7aeee30354989ebc51bcc46aeee8ccdad9ff6f6c78381920c4236a884",
+  "bytes": 28447,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
