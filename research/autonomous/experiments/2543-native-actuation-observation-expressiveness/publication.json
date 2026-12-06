@@ -1,0 +1,11 @@
+{
+  "ident": 2543,
+  "slug": "native-actuation-observation-expressiveness",
+  "verdict": "one useful destructive receipt expands ordinary control from 40 to 176 maps but cannot undo lost identities; real passive read can complete family",
+  "bundle_sha256": "a834fea1613f10abb1918f2c8dc6996eb43fea6afad09562e8986f3f6df0bd2b",
+  "bytes": 10493,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
