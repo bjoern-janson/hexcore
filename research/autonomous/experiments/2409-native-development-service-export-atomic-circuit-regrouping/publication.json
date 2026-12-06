@@ -1,0 +1,11 @@
+{
+  "ident": 2409,
+  "slug": "native-development-service-export-atomic-circuit-regrouping",
+  "verdict": "Real pair regrouping after full mixing requires two probes and full preparable topology; coforming saves no worst-case tick",
+  "bundle_sha256": "e08a6072adcb55f9fe574b0c6302a75c85d1b3dbeeef49bb1df487d72d79584d",
+  "bytes": 45759,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
