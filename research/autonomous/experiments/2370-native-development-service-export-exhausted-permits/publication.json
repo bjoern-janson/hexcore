@@ -1,0 +1,11 @@
+{
+  "ident": 2370,
+  "slug": "native-development-service-export-exhausted-permits",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "494abcacb8bd1a5f5ef0525d0b8dcd9a9d6c582a900abf5f874553a7431da35a",
+  "bytes": 20916,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
