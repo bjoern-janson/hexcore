@@ -1,0 +1,11 @@
+{
+  "ident": 2290,
+  "slug": "native-development-role-quotient",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "f1c562f93e5e606f82a3f7ce0a6b32cd2bb354f7f02c8bc727385911250c96b9",
+  "bytes": 4877553,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
