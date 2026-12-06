@@ -1,0 +1,11 @@
+{
+  "ident": 2336,
+  "slug": "native-development-safe-cue-robustness-margin",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "19d7fe615d3b1329edb9512a7891dc7415ae78f47028b1c8de999e1a64944e1d",
+  "bytes": 10144,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,3 @@
+# Study 2336 · A safe preview and a sufficient exact cue do not automatically buy tolerance
+
+Continue authentic safe source cases and exact central-cue decisions in 2335. For a real calibrated load sensor with bounded adversarial error, determine the strongest noise budget at which one permissible timely shim still exists for every observed outcome. Compare earlier quarter/half actual preview strengths, not hypothetical precise new sensor hardware. Use classical interval intersection and independently exhaustive observation cell sweep. Distinguish genuine preparation for safer measurement from tolerance of imperfect observation.
