@@ -1,0 +1,11 @@
+{
+  "ident": 2251,
+  "slug": "native-reversible-promise-certificates",
+  "verdict": "mixed",
+  "bundle_sha256": "6af733a933431d1e6f8c9e8ae730c7a14fbcc02d65ed58887fcda0169fb397ec",
+  "bytes": 61368,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
