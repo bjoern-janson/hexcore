@@ -2866,3 +2866,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2502 | Joint cut-offset rank versus real access | Two globally encoded bits may need all three physical receipt readings; narrower task survives partial access |
 | 2503 | Work meter as cut receipt | Clean/even work can substitute for local signs; odd hidden old work or unrelated recharge destroys guarantee |
 | 2504 | Paired actual work reference | Legitimate same-epoch old bit cancels disturbance; late lookalike or incompatible cut obstructs repair |
+| 2505 | Real leaky dormant loss | Cold XOR can remain exactly useful after full raw recovery fails; actual hot service still pays work |
