@@ -1,0 +1,11 @@
+{
+  "ident": 2130,
+  "slug": "native-material-rearm-freshness-compose",
+  "verdict": "Dedicated real station limits can produce full fresh readiness in a genuine bounded scope, but forced old coverage and current freshness do not guarantee late use.",
+  "bundle_sha256": "a651c5333ff5d29e235d47690c2be1d6c2824d00078b7f5daaf0833a37e66d93",
+  "bytes": 6558,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
