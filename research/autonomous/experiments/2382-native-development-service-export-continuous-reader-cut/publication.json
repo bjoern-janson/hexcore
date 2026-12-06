@@ -1,0 +1,11 @@
+{
+  "ident": 2382,
+  "slug": "native-development-service-export-continuous-reader-cut",
+  "verdict": "A shared publication gate protects its own image, not separate real remote read obligations",
+  "bundle_sha256": "9f7f2b6aaf81268b8df97038c8a5431c0b7f48357566bc56bad0dcab2f474f6d",
+  "bytes": 152630,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
