@@ -1,0 +1,11 @@
+{
+  "ident": 2601,
+  "slug": "native-dormant-mouth-reconnection",
+  "verdict": "Actual pinned load survives simple reorder via other mouth only in proper access geometry; genuine stocked route needs reversal as well as connection under adverse geometry.",
+  "bundle_sha256": "b6dcbfdd8290699a6c26af94d11e838da034306e657cb262d46b425e47bf4d97",
+  "bytes": 12105,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
