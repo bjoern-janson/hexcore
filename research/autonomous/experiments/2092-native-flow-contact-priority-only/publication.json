@@ -1,0 +1,11 @@
+{
+  "ident": 2092,
+  "slug": "native-flow-contact-priority-only",
+  "verdict": "One-bit priority ties true accepted-route promotion and cuts attempts, but has no change to physical reach and loses to ordinary stronger controls on real reconfiguration.",
+  "bundle_sha256": "2832ff6e2b3ceff53c26468eaccb48bdf6ec72e65bf3969fe601df4fc4758f72",
+  "bytes": 232182,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

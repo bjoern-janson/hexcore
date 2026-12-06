@@ -2416,3 +2416,4 @@ Consolidation 208 verified 2071–2080. [Paired future-menu and physical reserve
 
 Consolidation 209 verified 2081–2090; [paired evidence](calibration/paired-209/RESULT.md) separates physically known holder and early common preparation. Resume at [2091](frontier/2091-protocol.md).
 | 2091 | [Contact-induced route organization](experiments/2091-native-flow-contact-induced-topology/) | Stressed local rewiring helps over frozen slots but exact refusal label adds nothing; ordinary random reattachment wins and no laminar structure forms. |
+| 2092 | [Priority-only contact control](experiments/2092-native-flow-contact-priority-only/) | One toggle saves wasted offers but does not expand real reach; stronger conventional allocation or paid rewiring remain distinct. |
