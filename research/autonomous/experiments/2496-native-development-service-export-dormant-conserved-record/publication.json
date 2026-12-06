@@ -1,0 +1,11 @@
+{
+  "ident": 2496,
+  "slug": "native-development-service-export-dormant-conserved-record",
+  "verdict": "Real pairwise updates preserve free parity rows without extra writes; actual crossing changes the available equations. Specific XOR survives even when both endpoint values do not.",
+  "bundle_sha256": "78195e8a03fce5d5bf366411fa6ab8ca1a1b52cbded7cb6b51280d7b1586b0c0",
+  "bytes": 92749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
