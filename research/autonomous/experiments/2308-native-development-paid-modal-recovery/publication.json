@@ -1,0 +1,11 @@
+{
+  "ident": 2308,
+  "slug": "native-development-paid-modal-recovery",
+  "verdict": "Bounded dynamic",
+  "bundle_sha256": "696b740001051edad21b0323d5d0599b85c6e3ce0912907e2b2ada40d1feef83",
+  "bytes": 41960,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
