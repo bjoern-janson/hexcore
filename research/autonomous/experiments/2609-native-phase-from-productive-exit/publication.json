@@ -1,0 +1,11 @@
+{
+  "ident": 2609,
+  "slug": "native-phase-from-productive-exit",
+  "verdict": "A real departure writes a layout-robust positional signal with truly concurrent displacement and timely read; no-access, zero-work and serial controls defeat it.",
+  "bundle_sha256": "cb067889e9411a8cfaab68eaabb0fc833462433793e33b63865ce6035bd31407",
+  "bytes": 15235,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
