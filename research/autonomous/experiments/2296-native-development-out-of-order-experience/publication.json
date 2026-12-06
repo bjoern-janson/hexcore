@@ -1,0 +1,11 @@
+{
+  "ident": 2296,
+  "slug": "native-development-out-of-order-experience",
+  "verdict": "Mixed",
+  "bundle_sha256": "41f099e352d0604b40f91a788c7db820610eef364410dcecb5a7b89aee59f2b3",
+  "bytes": 4949581,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
