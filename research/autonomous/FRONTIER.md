@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [225](consolidations/225.md), through Study 2250.
-2. Start from the latest unfinished study in the ledger, or the 2251 frontier below if there is no later study. Consolidate again at 2260, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [226](consolidations/226.md), through Study 2260.
+2. Start from the latest unfinished study in the ledger, or the 2261 frontier below if there is no later study. Consolidate again at 2270, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -700,3 +700,7 @@ Distinguish a borrowed reversible bit that can be returned from one that must re
 ## 2251 next discriminating test
 
 Ask what actual information certifies two physically unavailable input states before borrowing their parity capacity. Compare authorised point admission tests to a true fiber-wide diagnostic, and distinguish observing valid words from possessing the right to certify their absence. Keep the genuinely frozen controls and exact correction; don't let knowing a world label stand in for constructing the physical correction.
+
+## 2261 next discriminating test
+
+On the frozen original geometry, separate avoidable reactive priority work from unavoidable causal reader work. Fold exact shortest-path continuations into a resource game and price every motion. Reveal the named target at the start as an explicit control; give the ordinary optimal causal reader the current actual move. Test one genuine future-move preview only if a remaining gap is certified, and keep strict continuity and re-docking. Stop this lineage if ordinary optimization accounts for the excess. Keep any witness within the finite model.
