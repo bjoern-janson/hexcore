@@ -1,0 +1,11 @@
+{
+  "ident": 2228,
+  "slug": "native-side-information-threshold-cubic",
+  "verdict": "bounded positive",
+  "bundle_sha256": "b52b0a091ba9369a441722a9fcb7d7aca66a4ef413dc576474da32a363bd59bb",
+  "bytes": 28742,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
