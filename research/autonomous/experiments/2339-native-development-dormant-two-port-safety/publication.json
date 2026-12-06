@@ -1,0 +1,11 @@
+{
+  "ident": 2339,
+  "slug": "native-development-dormant-two-port-safety",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "3678521cb360897bdf99412db181bb980ed9f044a5dbab35de074773d27e562d",
+  "bytes": 52018,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
