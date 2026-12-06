@@ -1,0 +1,7 @@
+# 2196 · A real basis-field change saves one exact product
+
+All 259 authenticated mixed-cubic cases with a genuine quadratic residue factor have exact ordinary multiplication rank **6 over the ground field, 5 over its quadratic extension**. This follows from literal field-plus-dual-number decomposition, not just watching a lower bound become weaker. The actual complement of the quadratic central idempotent is spanned by its own unit and the original square-zero socle. The ground-field factors require three products each. On scalar extension, the two distinct conjugate roots split the first factor into two scalar factors; the dual-number factor still costs three. The compatible Alder–Strassen lower bounds are six and five, respectively.
+
+The explicit code lists six and five rank-one tensors in the same original coordinate interface and independently verified 8,288 basis instances. An initial coordinate check exposed the need to subtract the socle component of the complementary unit when taking the residual coefficient. The source data and target products were not changed. The field changed which factorizations exist, not the original tensor entries.
+
+These mixed controls are not Sun's printed local block and do not give geometric border rank or a global exponent claim. They demonstrate exactly why fixed-field arithmetic costs should not be inferred from extension-field decompositions without a descent argument. Replay with `sh replay.sh`.

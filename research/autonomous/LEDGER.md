@@ -2555,3 +2555,4 @@ Consolidation 219 verified studies 2181–2190. [Paired expiry and contingent-ac
 | 2193 | Actual Sun characteristic-three source | Printed four-product block passes. Two parameter orders give the same leading coefficient; one leaves a genuine cubic. | [Evidence](experiments/2193-sun-char3-source/) |
 | 2194 | Actual middle cubic residual | Splitting genuine central idempotents lowers paid rank, but changes the requested algebra. | [Evidence](experiments/2194-sun-source-cubic-split/) |
 | 2195 | Mixed cubic algebra screen | Exact associativity equation; 259 real cases change maximal-ideal count on quadratic scalar extension. | [Evidence](experiments/2195-sun-source-mixed-cubic/) |
+| 2196 | Actual field-rank gap | Constructive multiplication lists prove exact rank six on base fields and five on a quadratic extension for 259 controls. | [Evidence](experiments/2196-sun-source-field-gap/) |

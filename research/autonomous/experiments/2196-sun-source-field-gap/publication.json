@@ -1,0 +1,11 @@
+{
+  "ident": 2196,
+  "slug": "sun-source-field-gap",
+  "verdict": "Constructive rank six over base fields, five after actual quadratic extension, all 259 explicit fixtures.",
+  "bundle_sha256": "c70d52e7aaac02232c8f3fddf85b983ff4bf672ba0fdfbc75ab20e96726fefea",
+  "bytes": 39209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
