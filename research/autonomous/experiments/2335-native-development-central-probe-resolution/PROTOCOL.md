@@ -1,0 +1,3 @@
+# Study 2335 · Can the safely available scalar replace full load identity?
+
+Continue actual safe preloaded previews from 2334. Evaluate whether exact central force, coarse truthful bins, or locally calibrated thresholds let the actual shim choose a timely safe action without identifying total force and moment separately. Distinguish unverifiable exact cue equality from physical time consumed obtaining and releasing the preview. Compare minimum genuine scalar divisions after matched simulation and exact external cue. Do not select thresholds after seeing each new job or claim a trained placement from an offline catalogue. No new estimator if ordinary interval intersection explains the results.
