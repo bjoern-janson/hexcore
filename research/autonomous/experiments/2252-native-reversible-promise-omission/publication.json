@@ -1,0 +1,11 @@
+{
+  "ident": 2252,
+  "slug": "native-reversible-promise-omission",
+  "verdict": "mixed",
+  "bundle_sha256": "0cb9ce7b829a39c0f8e93b9a4a83da435f090cdbb44223eb5a8c341a8e2cf7d4",
+  "bytes": 73478,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
