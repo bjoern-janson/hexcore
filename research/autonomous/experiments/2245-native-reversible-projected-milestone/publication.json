@@ -1,0 +1,11 @@
+{
+  "ident": 2245,
+  "slug": "native-reversible-projected-milestone",
+  "verdict": "mixed",
+  "bundle_sha256": "fc528040fbda1cd61284103b7010ce4f8ab34cfe61076e840a0840ab7f68ccda",
+  "bytes": 16445,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
