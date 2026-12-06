@@ -1,0 +1,11 @@
+{
+  "ident": 2283,
+  "slug": "native-development-productive-custody",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "064bdad291674cca9b60182b86fefe103c5a20b8d27130ab17006eb858de81ef",
+  "bytes": 4763541,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
