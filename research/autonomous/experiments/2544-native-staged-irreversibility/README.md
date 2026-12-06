@@ -1,0 +1,11 @@
+# 2544 · Splitting an irreversible operation can preserve what a single stroke would erase
+
+One mandatory old clip maps positions 1, 2 and 3 to the same actual position. A truthful “changed” bit distinguishes some of them but cannot separate all three; no downstream sensor or additional late reasoning can recover a collision left by that old commit. In the exact model, one-bit atomic receipt supports only 64 of 256 later maps, even with a genuine nondestructive sensor added *after* the old work. There are no permutations.
+
+The same final old clip can be performed physically as two smaller strokes D=(0,1,1,2), twice. Initially 0/1 yield changed flags 00, 2 yields 10 and 3 yields 11. The actual surviving coordinate still distinguishes 0 and 1. Keeping both genuine flags gives sufficient joint state to support all 256 later maps under the fixed late controls tested, including every permutation; any fixed one-bit summary of those two flags cannot. An ordinary real three-level displacement mark on the atomic operation likewise avoids the collapse when it is available. The split removes a **two-bit simultaneous reporting width**, not the retained information or the two actual old motions. Atomic and staged clips retain exactly the same state/mark partition with full truthful reports, so with identical later actuator options those choices give identical inference authority. The installed partial D also provides additional independent late primitive authority in some arms, not another storage saving.
+
+The staged result needs two old ticks and fails an early old deadline. It also fails a genuinely held-old-high-bit contract: an actual state 2 becomes 1 on the first partial stroke, before the old commit. Keeping an output the old user never reads can be unnecessary, but real early observations and deadlines cannot be waived. No claim that a physically different pair of moves is a universally equivalent single clip.
+
+Run `sh replay.sh` (Python standard library, sha256sum). Independent target-based programs verify all 12,288 continuation targets across 48 actual early/late authority profiles.
+
+See the [checksum documentation correction](SEAL-ADDENDUM.md); the repaired control seal cannot serve as a pre-run timestamp independently.

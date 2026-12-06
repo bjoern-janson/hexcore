@@ -1,0 +1,11 @@
+{
+  "ident": 2544,
+  "slug": "native-staged-irreversibility",
+  "verdict": "two real stages preserve input identities with one report per stage; same retained information, greater old timing burden",
+  "bundle_sha256": "9397334115e107e80fbb8778e70188cab38809bfb5d9cbed5e5550e7eab226b4",
+  "bytes": 14040,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
