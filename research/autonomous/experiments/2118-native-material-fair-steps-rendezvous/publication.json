@@ -1,0 +1,11 @@
+{
+  "ident": 2118,
+  "slug": "native-material-fair-steps-rendezvous",
+  "verdict": "True fair independent hops can indefinitely avoid a jointly available origin; enforcing true relative movement rather than mere fairness is necessary in the tested scope.",
+  "bundle_sha256": "87db83d91ec536fc1458a109301cc78455e83cce329c421e7fac3840ec32c6b5",
+  "bytes": 6844,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
