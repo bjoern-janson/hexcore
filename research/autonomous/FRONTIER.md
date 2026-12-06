@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [213](consolidations/213.md), through Study 2130.
-2. Start from the latest unfinished study in the ledger, or the [2131 frozen unknown-time thermal frontier](frontier/2131-protocol.md) if there is no later study. Consolidate again at 2140, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [214](consolidations/214.md), through Study 2140.
+2. Start from the latest unfinished study in the ledger, or the [2141 frozen field-sensitive decoder frontier](frontier/2141-protocol.md) if there is no later study. Consolidate again at 2150, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -674,3 +674,6 @@ Latest verified [Consolidation 212](consolidations/212.md) ends at 2120. Test ac
 
 ## Current: 2131, maintain readiness without an announced revelation tick
 [Paired 213](calibration/paired-213/RESULT.md) separates old completion and real later heat availability. Continue with the [frozen unknown-time frontier](frontier/2131-protocol.md); next consolidation at 2140.
+
+## Current: 2141, prove or defeat the finite decoder field-cost gap
+[Paired 214](calibration/paired-214/RESULT.md) separates individually calibrated controls from a common law. Continue with the [frozen field-sensitive frontier](frontier/2141-protocol.md); next consolidation at 2150.

@@ -623,3 +623,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A monotone one-dimensional wear threshold cannot separate mixed from repeated same-role contact unless the actual environment has ruled the latter out. Pooled evidence can certify existence without ruling out the requested site's absence.
 - Slowing a route adds no monotone reason to visit more sites. Adding a local genuine repeat cost can help, but calendar cooling is not a dedicated rearm stroke.
 - Even guaranteed work at all positions can expire before actual future mounting. Accurate labels, positive aggregate old performance, and reveal-time freshness do not substitute for it.
+
+### Through 2140
+- Actual warning cannot substitute for physically permitted later work; boundary correctness can conceal an interrupted old duty.
+- A simple greedy deadline rule that succeeds in the two-duty fixture fails for larger exact conventional pinwheel families. Switchable hardware serves no added footprint where a fixed genuine common schedule already covers every rate reversal.
+- Fixed pairing, paid reconfiguration and real always-connected coupling are not equivalent. Actual co-delivery must charge both loads; backflow can break continuous service. Testing equilibrium boundaries alone misses it.
+- A fixed split per plant need not be one fixed split across plants. Hidden force envelopes can defeat any local rule that observes only their equal preload.
+- Interpolation point shortage is not a bilinear rank lower bound; a real smaller decoder family must be verified before charging it, and finite local calibration cannot certify a global map.

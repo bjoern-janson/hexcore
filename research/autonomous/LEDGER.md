@@ -2482,3 +2482,8 @@ Consolidation 213 verified 2121–2130. [Paired old-time and use-freshness evide
 | 2138 | [Conditional rank of a restricted decoder](experiments/2138-native-sun-partial-decoder-rank/) | An actual shifted contiguous decoder space gives a smaller exact local product count; global output family remains unverified. |
 | 2139 | [Actual small-field local decoder route](experiments/2139-native-sun-small-field-decoder/) | Ground-field products are explicitly charged; catalogue feasibility is not a rank lower bound or global proof. |
 | 2140 | [Exact tiny binary decoder ranks](experiments/2140-native-sun-small-hankel-exact-rank/) | All three-slot binary jets meet the counted lower bounds despite too few affine points; larger fields/maps not inferred. |
+
+Consolidation 214 verified 2131–2140. [Paired physical calibration](calibration/paired-214/RESULT.md) separates the split law from hardware and observed load. Resume at [2141](frontier/2141-protocol.md).
+
+| Study | Evidence | Bounded outcome |
+|---:|---|---|
