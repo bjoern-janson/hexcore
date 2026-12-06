@@ -1,0 +1,11 @@
+{
+  "ident": 2431,
+  "slug": "native-development-service-export-native-collision-orthogonal-store",
+  "verdict": "Ordinary true mode transfer; new old-normal defeats fixed installation",
+  "bundle_sha256": "f8d3411dca3a1f4601d8596faa27a2780308da89767c4a18fbf7320853864f70",
+  "bytes": 48424,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
