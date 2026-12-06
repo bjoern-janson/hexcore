@@ -1,0 +1,11 @@
+{
+  "ident": 2256,
+  "slug": "native-sliding-route-parity",
+  "verdict": "mixed",
+  "bundle_sha256": "8b718c77a699f395c3c8b3de76d93f9341d02d66a328ad2b9cd6f14755143725",
+  "bytes": 6527,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
