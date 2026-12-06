@@ -1,0 +1,11 @@
+{
+  "ident": 2524,
+  "slug": "native-image-by-capacity",
+  "verdict": "real exhausted permits certify bounded image only under immutable ownership; unchanged occupancy not evidence of persistence",
+  "bundle_sha256": "d4e59beced517a52fc361a03067b286e84c5b0c96b77ddf80f1089dd77ba7fc6",
+  "bytes": 12567,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
