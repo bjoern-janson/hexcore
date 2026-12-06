@@ -2442,3 +2442,4 @@ Consolidation 211 verified 2101–2110. [Paired standby evidence](calibration/pa
 
 | Study | Evidence | Bounded outcome |
 |---:|---|---|
+| 2111 | [Return event earned by old work](experiments/2111-native-material-return-event/) | Real deposited residue can supply phase without a counter; motion, lifetime, site capacity and co-occupancy limit the gain. |

@@ -1,0 +1,11 @@
+{
+  "ident": 2111,
+  "slug": "native-material-return-event",
+  "verdict": "Genuine local deposited residue replaces a pre-painted phase mark when actual lifetime and dynamics preserve the right return; unary internal phase needs N states.",
+  "bundle_sha256": "88bc12d3c29ce78e6c8b1a167a9a399c54910313476728861a948b3fb95ecac6",
+  "bytes": 6662,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
