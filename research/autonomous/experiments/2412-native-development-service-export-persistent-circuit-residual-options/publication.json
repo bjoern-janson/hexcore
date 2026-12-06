@@ -1,0 +1,11 @@
+{
+  "ident": 2412,
+  "slug": "native-development-service-export-persistent-circuit-residual-options",
+  "verdict": "Equally cheap same-output early circuits leave incompatible later wiring options",
+  "bundle_sha256": "342b15e6ae3c18aa8929674707df40cd7a7823917856a44a5708043689b76f0c",
+  "bytes": 33700,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
