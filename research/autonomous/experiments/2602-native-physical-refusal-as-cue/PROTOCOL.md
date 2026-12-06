@@ -1,0 +1,3 @@
+# 2602 · Can genuine physical refusal remove a separate identity read?
+
+Continue the actually reached 2601 back-useful two-mouth fixture. After preceding paid work one of two holders is released and the other is truly required to stay. Interaction can tell us what is movable only if the held load refuses safely for a genuine physical reason. Compare a paid, possibly refused task stroke, a standalone reading, known target, and the same underlying physical policy with the safe hold absent. Do not equate loss of the holder with successful service. Freeze the two genuine histories, authority, permitted cues, effort and timing before running. Count ordinary task completion separately from whether an arbitrary release was safe.

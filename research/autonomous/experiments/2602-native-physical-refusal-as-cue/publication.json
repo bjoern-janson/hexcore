@@ -1,0 +1,11 @@
+{
+  "ident": 2602,
+  "slug": "native-physical-refusal-as-cue",
+  "verdict": "A genuine harmless refusal costs a tick but permits the longer-route-first policy to match the known worst-case while no free role forecasting.",
+  "bundle_sha256": "a42ae40c8a092fdf9f9a47dfbed74c72a65a3e6967509c7c31d170b28e6d2c35",
+  "bytes": 11202,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
