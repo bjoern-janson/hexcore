@@ -1,0 +1,11 @@
+{
+  "ident": 2204,
+  "slug": "sun-source-linear-port",
+  "verdict": "Whole projected laws are identical in the authentic blind pair; one real coordinate line restores distinction with two probes.",
+  "bundle_sha256": "89f5bc877fe053c9eec1200e8ec04e751ae458c91ce78e22a83a9df4eedcbd78",
+  "bytes": 38337,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

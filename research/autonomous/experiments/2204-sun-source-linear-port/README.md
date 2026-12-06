@@ -1,0 +1,7 @@
+# 2204 · An extra real measurement can help where no extra reasoning can
+
+For the authentic blind-port pair, every visible coordinate of every basis product agrees. Because the evaluation and projection are actually bilinear, every arbitrary product of known inputs agrees on that port. The independent F3 implementation also checked all 6,561 literal operand pairs; the matched F5 alias was verified on all sixteen basis products. Hence no fixed or adaptive sequence of more complicated products on this same unchanged port can distinguish the true two models.
+
+Adding one genuine visible line changes the interface. Of 40 normalized F3 linear lines, 18 restore identification; the same signed integer wirings work in the F5 instance, with one physical line sufficient and no need for parity when a previously hidden coordinate can actually be restored. One paid product is still impossible: three scalar outputs carry only 27 or 125 states, below 54 or 500 distinct unit candidates in the respective literal families. This compares real coordinates and restored truthful read access, not guessing which return value matters.
+
+The amended scope records that the two historical instances share the same visible coordinates in different fields; it does not fabricate a second F3 instance or claim every F5 line was tested. The result is a finite observability barrier under unchanged operations. Replay with `sh replay.sh`.
