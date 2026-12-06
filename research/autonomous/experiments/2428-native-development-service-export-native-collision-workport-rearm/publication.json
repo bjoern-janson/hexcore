@@ -1,0 +1,11 @@
+{
+  "ident": 2428,
+  "slug": "native-development-service-export-native-collision-workport-rearm",
+  "verdict": "Exact geometric and kinematic rearm obstruction; ordinary reset",
+  "bundle_sha256": "bc341b8806c408dfa1748da7aa3ae9b8937a45d6314bb357dba1f8558f0d6e44",
+  "bytes": 23430,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
