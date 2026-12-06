@@ -1,0 +1,11 @@
+{
+  "ident": 2587,
+  "slug": "native-return-route-contingency",
+  "verdict": "Paid alternate return via true local drive selects opposite option but does not restore neutral; common policy only with separately paid A rearm.",
+  "bundle_sha256": "03e138b7daee2e4dedd6d5754c8c102f934849fe482b6e29a82fe695fcaac268",
+  "bytes": 16626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
