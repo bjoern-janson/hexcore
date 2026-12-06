@@ -1,0 +1,11 @@
+{
+  "ident": 2259,
+  "slug": "native-sliding-route-mobile-reader",
+  "verdict": "mixed",
+  "bundle_sha256": "5e263f755cb765a71a77bb19b928e0bcc8d6eb4872393fcf73f06fd892ece9e7",
+  "bytes": 14365,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
