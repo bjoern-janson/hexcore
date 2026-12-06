@@ -1,0 +1,11 @@
+2541 f8f942d259e2b2f06e417d50e3195d7534b7580e 576 exact old-safety world scopes and 120,960 independent minimax safe-action verdicts
+2542 4a4230d17712313aa3ef57d7bc989ae099c73876 486 struck-motion world scopes; 19,440 independently bounded physical cost frontiers
+2543 18859571bbb3bf9431ea59b8ec877d78a46cdea9 256 target maps; ten independent exact language frontiers, including destructive adjacent-collision characterization
+2544 736104fce8c089be3b2785879c7b1afddc0cebbb 48 fixed old receipt/late actuator profiles; 12,288 independently synthesized continuation targets
+2545 b4ae45afd99c7ea5e72a028675e3e1dad4c16096 2,310 actual output contracts and 13,860 independent physical partition verdicts
+2546 7739ee145e02bb667a4ad1c09937995abb617891 64 exact source/view/scope orderings and 320 independent physical receipt calendars
+2547 5322101c065e510d99d9e4d4ead25d5553302df7 64 decoder scopes, 1,920 actual encoder partitions, 48,000 independently replayed custody/timing calendars
+2548 bd686e5b18b90a4fc713d3ecc6245c8509858031 24 true hidden source permutations; 256 paired physical receipt scopes; 9 independent finite two-mask schedules
+2549 859bdd66ea715d5ac447feb6006a1399a583eaf7 240 exact historical scopes and 29,160 independent current-service calendars
+2550 6ce75ce1a47fe3488c66cf04a42103ba5d0e1d3e 1,200 exact context/encoder conflict graphs and 77,760 independently ordered receive calendars
+Verified 40 pinned files; all ten independent archive replays passed.

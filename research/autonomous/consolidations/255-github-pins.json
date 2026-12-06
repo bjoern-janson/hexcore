@@ -1,0 +1,167 @@
+{
+  "commit": "90e8e18ff5c7921b9f44a55ab596da6e6df43c90",
+  "tree": "b5f43fbf53d9f440370849d18197ff41c3c832d1",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2541-native-safe-equivalence-formation/PROTOCOL.md",
+      "git_blob_sha1": "5c00702092560bb3ac09548e22388e4d66f6ace8"
+    },
+    {
+      "path": "research/autonomous/experiments/2541-native-safe-equivalence-formation/README.md",
+      "git_blob_sha1": "ea8872f683b2e568fadd64deb74a0f8fe8d25f0f"
+    },
+    {
+      "path": "research/autonomous/experiments/2541-native-safe-equivalence-formation/publication.json",
+      "git_blob_sha1": "b774327053bd630235cb93c030a45554a0b6ca19"
+    },
+    {
+      "path": "research/autonomous/experiments/2541-native-safe-equivalence-formation/evidence.zip",
+      "git_blob_sha1": "f8f942d259e2b2f06e417d50e3195d7534b7580e"
+    },
+    {
+      "path": "research/autonomous/experiments/2542-native-physical-refusal-envelope/PROTOCOL.md",
+      "git_blob_sha1": "f777bfec136d5db288c42b3b61cc1adcfeed3dbb"
+    },
+    {
+      "path": "research/autonomous/experiments/2542-native-physical-refusal-envelope/README.md",
+      "git_blob_sha1": "6f843f7bce0b5b463485f7b4d96476df6acd502e"
+    },
+    {
+      "path": "research/autonomous/experiments/2542-native-physical-refusal-envelope/publication.json",
+      "git_blob_sha1": "5f2a976a0fd0bd89b61d5192eba38ce4f113040f"
+    },
+    {
+      "path": "research/autonomous/experiments/2542-native-physical-refusal-envelope/evidence.zip",
+      "git_blob_sha1": "4a4230d17712313aa3ef57d7bc989ae099c73876"
+    },
+    {
+      "path": "research/autonomous/experiments/2543-native-actuation-observation-expressiveness/PROTOCOL.md",
+      "git_blob_sha1": "b7ca9e09498f97cb3377c4d5b58b8c1fbedcd356"
+    },
+    {
+      "path": "research/autonomous/experiments/2543-native-actuation-observation-expressiveness/README.md",
+      "git_blob_sha1": "89d8b0592813cccea8c9708fd8a0595bb9a60b2e"
+    },
+    {
+      "path": "research/autonomous/experiments/2543-native-actuation-observation-expressiveness/publication.json",
+      "git_blob_sha1": "07a2609ae2ee4090f0a2dbdb89f03168fa3743cf"
+    },
+    {
+      "path": "research/autonomous/experiments/2543-native-actuation-observation-expressiveness/evidence.zip",
+      "git_blob_sha1": "18859571bbb3bf9431ea59b8ec877d78a46cdea9"
+    },
+    {
+      "path": "research/autonomous/experiments/2544-native-staged-irreversibility/PROTOCOL.md",
+      "git_blob_sha1": "c335302daab9641d52cf1dff6f8af4287cc4d535"
+    },
+    {
+      "path": "research/autonomous/experiments/2544-native-staged-irreversibility/README.md",
+      "git_blob_sha1": "0ac80483d9fc7355c54ae48d7b213ae2b2bdfc19"
+    },
+    {
+      "path": "research/autonomous/experiments/2544-native-staged-irreversibility/publication.json",
+      "git_blob_sha1": "cbf7b8004ebdbe4f67ec947887cc07946a26a2ee"
+    },
+    {
+      "path": "research/autonomous/experiments/2544-native-staged-irreversibility/evidence.zip",
+      "git_blob_sha1": "736104fce8c089be3b2785879c7b1afddc0cebbb"
+    },
+    {
+      "path": "research/autonomous/experiments/2545-native-output-fibre-preservation/PROTOCOL.md",
+      "git_blob_sha1": "e59e7f4a739d3d4f156beaf2dc250dc08da99fdf"
+    },
+    {
+      "path": "research/autonomous/experiments/2545-native-output-fibre-preservation/README.md",
+      "git_blob_sha1": "ae0f95d96be0a3845926e9794b2e96bd95421b4f"
+    },
+    {
+      "path": "research/autonomous/experiments/2545-native-output-fibre-preservation/publication.json",
+      "git_blob_sha1": "df6773eef94843c89148d6f47b4d01ef6f3c8e81"
+    },
+    {
+      "path": "research/autonomous/experiments/2545-native-output-fibre-preservation/evidence.zip",
+      "git_blob_sha1": "b4ae45afd99c7ea5e72a028675e3e1dad4c16096"
+    },
+    {
+      "path": "research/autonomous/experiments/2546-native-joint-clipped-retention/PROTOCOL.md",
+      "git_blob_sha1": "96e0864e6d34003cd02d2ed524137ca900834d32"
+    },
+    {
+      "path": "research/autonomous/experiments/2546-native-joint-clipped-retention/README.md",
+      "git_blob_sha1": "bc055580caed74f95ce9fb720795e7c45545fad5"
+    },
+    {
+      "path": "research/autonomous/experiments/2546-native-joint-clipped-retention/publication.json",
+      "git_blob_sha1": "12de1deb7efe19e9c74f3ebb0e8de66dc585836c"
+    },
+    {
+      "path": "research/autonomous/experiments/2546-native-joint-clipped-retention/evidence.zip",
+      "git_blob_sha1": "7739ee145e02bb667a4ad1c09937995abb617891"
+    },
+    {
+      "path": "research/autonomous/experiments/2547-native-early-source-acquisition/PROTOCOL.md",
+      "git_blob_sha1": "12bcd7485f692f350d0c4f876c9bafe61acd42b9"
+    },
+    {
+      "path": "research/autonomous/experiments/2547-native-early-source-acquisition/README.md",
+      "git_blob_sha1": "6c292d36efc62d9c92535062a294eff48c7a153e"
+    },
+    {
+      "path": "research/autonomous/experiments/2547-native-early-source-acquisition/publication.json",
+      "git_blob_sha1": "8ab0c6c1af0e3a5e640229bd53babff30fc71aa8"
+    },
+    {
+      "path": "research/autonomous/experiments/2547-native-early-source-acquisition/evidence.zip",
+      "git_blob_sha1": "5322101c065e510d99d9e4d4ead25d5553302df7"
+    },
+    {
+      "path": "research/autonomous/experiments/2548-native-coupling-certification/PROTOCOL.md",
+      "git_blob_sha1": "434639ca58a8337c0c6687723aa14555f1937de9"
+    },
+    {
+      "path": "research/autonomous/experiments/2548-native-coupling-certification/README.md",
+      "git_blob_sha1": "33cfb7aa028cc4e6c98caf63fdd9925948f8a2d9"
+    },
+    {
+      "path": "research/autonomous/experiments/2548-native-coupling-certification/publication.json",
+      "git_blob_sha1": "3d0db14be47d4e7fe11547e5ee6a94f0b184e46e"
+    },
+    {
+      "path": "research/autonomous/experiments/2548-native-coupling-certification/evidence.zip",
+      "git_blob_sha1": "bd686e5b18b90a4fc713d3ecc6245c8509858031"
+    },
+    {
+      "path": "research/autonomous/experiments/2549-native-guarded-source-inference/PROTOCOL.md",
+      "git_blob_sha1": "539b36ad5bef99a3181d2efd1a17db9e4603ca17"
+    },
+    {
+      "path": "research/autonomous/experiments/2549-native-guarded-source-inference/README.md",
+      "git_blob_sha1": "fa5b42d73debae7d289f855b0d9baa23f512e445"
+    },
+    {
+      "path": "research/autonomous/experiments/2549-native-guarded-source-inference/publication.json",
+      "git_blob_sha1": "26872fb7265c2142980e38ffba8de6a2f57d58e0"
+    },
+    {
+      "path": "research/autonomous/experiments/2549-native-guarded-source-inference/evidence.zip",
+      "git_blob_sha1": "859bdd66ea715d5ac447feb6006a1399a583eaf7"
+    },
+    {
+      "path": "research/autonomous/experiments/2550-native-late-context-portfolio/PROTOCOL.md",
+      "git_blob_sha1": "7957cfdfc85b2441b5e3ed52dfb698171606b115"
+    },
+    {
+      "path": "research/autonomous/experiments/2550-native-late-context-portfolio/README.md",
+      "git_blob_sha1": "292c3dc9040cf954343f98834e357ee8c3a86f96"
+    },
+    {
+      "path": "research/autonomous/experiments/2550-native-late-context-portfolio/publication.json",
+      "git_blob_sha1": "b537490b9ef6e7c959f8c1886f95a48c4b200868"
+    },
+    {
+      "path": "research/autonomous/experiments/2550-native-late-context-portfolio/evidence.zip",
+      "git_blob_sha1": "6ce75ce1a47fe3488c66cf04a42103ba5d0e1d3e"
+    }
+  ]
+}

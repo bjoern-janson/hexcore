@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-[Consolidation 254](consolidations/254.md), through Study 2540, connects dormant operators, genuine wake epochs and corrected live actuation. The [next frozen gate](frontier/2541-protocol.md) tests discovery of external equivalence without assuming its rules or breaking old service.
+[Consolidation 255](consolidations/255.md), through Study 2550, connects safe interventions, preservation of identity during old motion and physically usable later context. The [next frozen gate](frontier/2551-protocol.md) targets forming actual action authority in a continuing medium, not refining the same codec.
 
 ## Historical frontier at Consolidation 237
 
@@ -10,8 +10,8 @@ Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237]
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [254](consolidations/254.md), through Study 2540.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2550. Routine replay, packaging or backfill is not substantive.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [255](consolidations/255.md), through Study 2550.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2560. Routine replay, packaging or backfill is not substantive.
 3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline

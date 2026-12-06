@@ -1,0 +1,6 @@
+# Consolidation 255 · Matched retrospective and forward comparison
+Before 2550 outcomes. Each mode picks 64 eligible pairs by ascending SHA-256 of compact ASCII JSON keys, exactly two primary verdict lookups each. No novelty or comparative allocation inference from different experimental opportunities.
+ 
+Retrospective 2549: physical full current Y support (15), exact target (q=0), deadline 2..6 and at least one current physical window slot. Compare bare and physically guarded-equality-only existence of any safe serviced class (not full service guarantee); first witness and count. Already know aggregate mechanism will differ; do not screen on results or call blinded.
+ 
+Forward 2550: case family with at least two physically allowed distinct source modes, exact either-site task, shared encode observes only true local original x and any declared side info except hidden mode; closed paid late deadline scope only. Compare exact unconditional either-task code versus same early architecture with authentic full late mode exactly on-time, at fixed physical mark budget 2 bits/4 states and otherwise identical fixtures. Use eligibility determined by axes alone; if fewer than 64 keep raw insufficient status (no relaxing). Report newly feasible conditional code and first witness. Different authority and scope; don't rank raw counts.
