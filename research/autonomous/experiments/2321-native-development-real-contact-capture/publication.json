@@ -1,0 +1,11 @@
+{
+  "ident": 2321,
+  "slug": "native-development-real-contact-capture",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "27c7ce99d9c450dffa2d7151e71c0dd769d2204343a2e20b18bc2c82c201dbfc",
+  "bytes": 65979,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
