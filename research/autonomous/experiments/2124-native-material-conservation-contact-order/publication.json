@@ -1,0 +1,11 @@
+{
+  "ident": 2124,
+  "slug": "native-material-conservation-contact-order",
+  "verdict": "One physically conserved slot enforces alternating true completions without a scheduler; unknown mutations can make honest volume observations ambiguous.",
+  "bundle_sha256": "41b1aef672733134e22608929dbab0afac6a46cfad7d2fb5624f0c914d12e3fe",
+  "bytes": 7401,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
