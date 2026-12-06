@@ -1,0 +1,11 @@
+{
+  "ident": 2404,
+  "slug": "native-development-service-export-atomic-circuit-reversible-bridge",
+  "verdict": "One literal reversible bridge recovers formal-only targets where physically placed, time and both charges paid",
+  "bundle_sha256": "c043e9fa068cc92c97d568a74fde845fa0a806ecd1447a2dbc38fd188af59855",
+  "bytes": 472781,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
