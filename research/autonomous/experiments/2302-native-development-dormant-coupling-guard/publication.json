@@ -1,0 +1,11 @@
+{
+  "ident": 2302,
+  "slug": "native-development-dormant-coupling-guard",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "fec9ccd05d9a2e0b16b4fe1c8f12de320626f14130874399d9a1e5816ed01d22",
+  "bytes": 108357,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
