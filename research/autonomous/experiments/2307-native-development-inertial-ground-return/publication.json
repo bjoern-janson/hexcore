@@ -1,0 +1,11 @@
+{
+  "ident": 2307,
+  "slug": "native-development-inertial-ground-return",
+  "verdict": "Bounded dynamic",
+  "bundle_sha256": "33a0d47fb92519a795f602b36549dd2c1afe3fee7ad8bc5388f475bbc16395f1",
+  "bytes": 22456,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
