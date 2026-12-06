@@ -572,3 +572,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - True goal contacts and passive detents can preserve completed branches or concurrent holdings, if their holding and reset authority are genuinely present.
 - An old strict contact-order bit can resolve a real joint choice with no new early read in a verified stable physical family. The cue, usefulness and persistence fail under independently changed admissions.
 - A measured budget menu can compare old configurations before one actual future request is known without promising arbitrary future relevance. [Consolidation 208](consolidations/208.md).
+
+## 209 · Surviving scopes
+- Direct physically metered local response replaces a fixed reservation schedule when simultaneous rate, branch capacity and stock truly suffice. No future target needs forecasting.
+- A single early genuine berth can preserve all later roles while some equally feasible sets require different placements. Pairwise candidate overlap does not guarantee a common simultaneous commitment.
+- True laminar route topology with initial lawful order and honest current port observations removes new global route identification after common losses. New architecture formation remains untested and no extra controller achieved broader success.
+- Local source and interpolation cost changes are exactly certified within their stated interface, not a proof of unresolved global upper/lower bounds. [Consolidation 209](consolidations/209.md).

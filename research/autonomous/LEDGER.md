@@ -2413,3 +2413,5 @@ Consolidation 208 verified 2071–2080. [Paired future-menu and physical reserve
 | 2088 | [Local-source algebra rank](experiments/2088-native-sun-source-local-algebra/) | The exact bare source is a compatible direct product algebra of ordinary rank 203; lower bounds do not compose into the claimed global construction. |
 | 2089 | [Throughput cue and lane feasibility](experiments/2089-native-flow-old-traversal-rate/) | Genuine old rate distinguishes flexibility under real peak; true local degree ordering can still fail a larger matching. |
 | 2090 | [Laminar scope for an inherited priority](experiments/2090-native-flow-laminar-old-order/) | Frozen old ordering survives genuine common lane removal and new demanded subsets within actual laminar topology; selective drop can defeat. |
+
+Consolidation 209 verified 2081–2090; [paired evidence](calibration/paired-209/RESULT.md) separates physically known holder and early common preparation. Resume at [2091](frontier/2091-protocol.md).

@@ -592,3 +592,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Every pair of affordable repairs can overlap even when all admitted worlds share no robust first move. One bit of abstract choice cannot be assumed a one-bit physical sensor.
 - A true earlier order cue is not generic duration evidence under actual jitter or rate shifts. A barrier that makes it informative can fail old output deadlines.
 - Filtering out individually impossible future worlds can manufacture a prospective benefit; physically constraining the admitted family is different. A precise meter can deplete the needed resource. [Consolidation 208](consolidations/208.md).
+
+## 209 · Defeated substitutions
+- Physically returned volume does not serve a missed earlier peak; immediate true deficit gating is not a delayed or full-open binary observer.
+- An endpoint matching plus one vacancy cannot guarantee protected intermediate handoff. Correctly rejecting a trial can still consume the reserve required to use that evidence.
+- Old degree is not a general routing map; a genuine selective loss or stale availability defeats reuse even when some later actual layouts remain laminar.
+- A chosen tensor coefficient is not necessarily leading or physically correct. Reused diagonal probes can miss a residual despite perfect-looking coefficient ledger coverage. [Consolidation 209](consolidations/209.md).
