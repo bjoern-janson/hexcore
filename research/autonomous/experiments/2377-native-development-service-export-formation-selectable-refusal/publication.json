@@ -1,0 +1,11 @@
+{
+  "ident": 2377,
+  "slug": "native-development-service-export-formation-selectable-refusal",
+  "verdict": "Scoped local bypass recovers old menus where global stay cannot; ordinary guarded authority explains",
+  "bundle_sha256": "15726c6684762d2250c8b7961ec053ade31705e9d811b5cd0f0f41d6ad315d5d",
+  "bytes": 18510,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
