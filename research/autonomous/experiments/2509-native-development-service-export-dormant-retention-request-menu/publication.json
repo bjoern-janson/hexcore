@@ -1,0 +1,11 @@
+{
+  "ident": 2509,
+  "slug": "native-development-service-export-dormant-retention-request-menu",
+  "verdict": "One common paid maintenance prefix can preserve a declared unknown repair menu beyond raw recovery; foreknown prefixes and single-request bounds do not compose automatically.",
+  "bundle_sha256": "147835aa7d46f5e451983c12a69fef6d56b75cdd24c71c64c715c29d4d00e3db",
+  "bytes": 15200,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
