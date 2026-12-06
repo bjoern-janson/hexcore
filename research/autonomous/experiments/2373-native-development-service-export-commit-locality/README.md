@@ -1,0 +1,10 @@
+# 2373 · Commit at the second contact, or carry the proof farther
+
+Independent exact replay covered 8,064 paired workloads, each with a genuine moving carrier and one compulsory circulating-permit renewal. A sound held release at B completes 2,336 cases; a sound held release back at the hub completes 1,296. Both tie their same-location ordinary locking and exact truth ceiling in this fixture. The extra 1,040 cases change the completion contract. The object still travels back to the hub, so none demonstrates earlier hub delivery. No new state mechanism survived the ordinary comparator.
+
+The useful null was that local *unheld* export also completed all 2,336 safely. At the A contact, either a renewal of A has already completed or it has not started: an open renewal at the contacted guard makes the contact illegal. After the A contact the earliest new A renewal starts one tick later and the changed body cannot return until three ticks after contact. Here B is only one or two ticks away; at B a pending renewal still makes the physical collector too light to export. The geometry and real closed-stock gate therefore protect the short local interval without an A hold, under the stated event ordering. This is a timing condition, not generic atomicity. The hub route reopens the gap: naive unheld hub export admitted unsafe schedules in 710 workloads, and in 444 those were its only eligible schedules. The exact verifier explicitly replays physical mass, active custody and guard truth on every tick.
+
+Freeze a follow-up that tests the first possible breach at a three-tick inter-contact distance, plus same-tick concurrency and two simultaneous withdrawals under the same permit inventory. Do not retain local locking if the guard is physically unable to change before the release anyhow. Do not claim that proximity alone protects against faster genuine renewal, relaxed closure, or a mid-route report adopted by a hub requiring actual current authority.
+
+## Replay
+Run `sh replay.sh` with Python 3; pass the pinned 2372 evidence ZIP to re-extract the original states. Route timing, release semantics and upper-bound planning are in FIXTURE-FREEZE.md.

@@ -1,0 +1,11 @@
+{
+  "ident": 2373,
+  "slug": "native-development-service-export-commit-locality",
+  "verdict": "Actual short contact route and stock closure need no added hold; later hub commit does",
+  "bundle_sha256": "8cb72fa6e59244adb32e9bd2f39d55f4e4e1fe69b15ee5a87803a0f641a53250",
+  "bytes": 37477,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
