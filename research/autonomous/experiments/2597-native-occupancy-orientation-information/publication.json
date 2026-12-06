@@ -1,0 +1,11 @@
+{
+  "ident": 2597,
+  "slug": "native-occupancy-orientation-information",
+  "verdict": "Forest counts recover orientations everywhere, not identities; actual two- and five-stroke named latency despite identically visible poses in DAG control.",
+  "bundle_sha256": "54f384cd45923e0692b37a69d68c2b661bb9ea9f2963516dfe8607d6ca1b8d9b",
+  "bytes": 15045,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

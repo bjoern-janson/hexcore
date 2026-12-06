@@ -1,0 +1,5 @@
+# 2597 · Which state can the medium infer without a new observation?
+
+Use the physical edge-flux certificate already verified for a continued reversing-gate plant. Ask when current true stock counts reveal directions at any actual placement, and when they fail to reveal who can do a real subsequent duty. Distinguish old balanced-output certificates from general current observability, a hypothetical ideal exact read from the one actually available locally, and correct inferred state from any still-affordable action.
+
+Compare matched original developed plant, supplied initially acyclic orientation on the same loops, and exact smaller trees already validated. Check all actual finite states with independent by-site traversal, preserving stock capacities and dated inputs; prove carefully what topology alone implies for unbounded histories. Do not equate role labels, body counts, gate state and live constructive possibilities. Any proposed probe is only a priced/direct observation assumption, not a secretly given actuator or relevance estimator. Freeze exact scopes, permitted probes and physical follow-on test before execution.
