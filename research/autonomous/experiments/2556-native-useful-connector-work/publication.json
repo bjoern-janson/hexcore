@@ -1,0 +1,11 @@
+{
+  "ident": 2556,
+  "slug": "native-useful-connector-work",
+  "verdict": "necessary practical visits can share real connector work only under actual time and output scope",
+  "bundle_sha256": "4f243a5f18d7fb7fe5195867ee4f4369898d476e3fefda9218885055533b9fa2",
+  "bytes": 10167,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
