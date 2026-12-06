@@ -1,0 +1,3 @@
+# Study 2324 · Reuse over several jobs without resetting the medium
+
+Previous guide loan-cycles measured one continuation. Test genuine repeated future obligations with overlapping leases, never resetting material locations. Compare an eager ordinary physical retrieve-on-release rule (one actual paid action), demand-triggered retrieval and fixed installed/no-pickup reference with the same old working routes and heard-only inputs. Determine when idle availability comes from real early paid travel rather than capacity emergence, and when adding an actual second earlier formed copy is necessary. A hindsight exact state search is a strong future-known feasibility bound, not an available predictor or control.
