@@ -1,0 +1,11 @@
+{
+  "ident": 2595,
+  "slug": "native-minimum-role-topology",
+  "verdict": "Proved four deletion-only edges minimal; three and one real bay suffice with one separately supplied direction. All checked physical supports reduced.",
+  "bundle_sha256": "ed45f68c0eb5dc1ba053b8aa7727116ed7044a467e8cb72416733e5be3ff6395",
+  "bytes": 10596,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
