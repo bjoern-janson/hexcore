@@ -1,0 +1,11 @@
+{
+  "ident": 2202,
+  "slug": "sun-source-positive-query-lower",
+  "verdict": "One true next power is necessary and sufficient in the witness; later higher powers can alias.",
+  "bundle_sha256": "9632eddcbe5fc516a0b660ac30d6a03235856f339e91e85e9566f278d8aa8bc5",
+  "bytes": 13887,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
