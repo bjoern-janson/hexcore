@@ -1,0 +1,11 @@
+{
+  "ident": 2248,
+  "slug": "native-reversible-option-repertoire",
+  "verdict": "bounded positive",
+  "bundle_sha256": "ae874f2ddef8c456b3924e45836f600c6ed5c7e20a3d6ade4d60b808c29db207",
+  "bytes": 38507,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
