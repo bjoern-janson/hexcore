@@ -1,0 +1,13 @@
+# 2581 · A fixed safety restriction moved the cost into the future seat choice
+
+The common state was genuinely developed through old work: F moved from site9 to an actual outside pose at8 in four spare staging strokes retaining the ancestral seam, or five without it, using a distinct real A route. Both then reached the same ordinary orientation 12301 in five ticks of combined work: E and F each occupy one of two receiver-10 racks, J waits at7. Earlier paid work that actually put F back at site9 was never counted as F absent. Independent by-site transitions reproduced both causal prefixes and every scored early completion.
+
+**Occupancy result.** A bare three-rack geometry admits a third body despite the authorized budget of two. Any one ordinary fixed pair conflict forbids that third body. Forbidding the two receiver-10 racks from coexisting instead erases the entire common old-work state. The remaining options, forbidding either receiver-10 rack from coexisting with receiver9, do preserve old work. But they cannot promise J its next stroke in both unknown departure branches: if the surviving holder is in the rack conflicting with 9, J cannot use the empty 9 socket. This holds regardless of which side is blocked or which old holder was assigned first; the two branches require opposite most useful placements before the departure is revealed. A clairvoyant placement can serve each branch separately, but not from a single fixed placement guaranteeing both.
+
+| Paid comparator | Two-tick entry deadline | Three- or four-tick entry deadline |
+|---|---:|---:|
+| Ordinary shared-capacity oracle | 2/2 | 2/2 |
+| Best one fixed exclusion, no repositioning | 1/2 | 1/2 |
+| Fixed exclusion plus one legal paid reposition | 1/2 | 2/2 |
+
+The later-entry gains need exactly one additional ordinary move in the blocked branch, after the actual departure. It shares the third rig: at the tight deadline there is no intervening stroke. The old load remains on receiver10, with uninterrupted site-level work and actual return of J; the relocation arm **assumes** the old load can move within its receiver without interruption. No recoupling while the holder is position-pinned, force/energy, or novelty of mutual exclusion is demonstrated. Two genuine ancestral paths converged onto the same contract under the supplied rack model; one cut did not eliminate staging, but changed its time and required physical duties. The mechanism-elimination point is conditional: with an affordable ordinary relocation there is no reason to add coordination, while removing the relocator either needs future-specific seating information, real time, or a differently realized shared restriction. No cost has vanished.
