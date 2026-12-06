@@ -1,0 +1,11 @@
+{
+  "ident": 2270,
+  "slug": "native-development-contingent-cuts",
+  "verdict": "Bounded positive",
+  "bundle_sha256": "8cf2deaade6eafb88dcfeffd312da6d25601576c9e282f5a87cc4385f51cbf76",
+  "bytes": 886916,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
