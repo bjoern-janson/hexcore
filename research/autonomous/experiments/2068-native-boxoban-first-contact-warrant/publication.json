@@ -1,0 +1,11 @@
+{
+  "ident": 2068,
+  "slug": "native-boxoban-first-contact-warrant",
+  "verdict": "A first-contact certificate validates unchanged literal Boxoban programs with fewer specified reads; ordinary symbolic compilation ties and changed occupancies defeat.",
+  "bundle_sha256": "a47f86eb79a447e61e3c220613b7ef8f43387748f04018ac069c3ed89e2b555a",
+  "bytes": 36807,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
