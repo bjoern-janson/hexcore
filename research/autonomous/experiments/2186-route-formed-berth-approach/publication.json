@@ -1,0 +1,11 @@
+{
+  "ident": 2186,
+  "slug": "route-formed-berth-approach",
+  "verdict": "Earlier genuine approach can rescue late deployment but fails where active holding decays before use.",
+  "bundle_sha256": "b0f5b2212d65d1737a8a78590479c009679758672be919df7fc03ece398063a5",
+  "bytes": 237882,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

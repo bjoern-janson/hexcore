@@ -1,0 +1,7 @@
+# 2186 · True advance motion can open the same berth in time, but can also open it too early
+
+Among 641,826 matched approach-and-window cases, a real paid approach opens usable support where the transit trigger cannot in 108 cases, all at lead two. All are variants of the earlier 65 fixed-berth-only witnesses. The converse is much more frequent: a transit trigger wins 14,473 cases missed by a fixed approach trigger. Choosing between the two installed physical interfaces recovers the union, but still misses 166 wins of the matched fixed berth. Thus 'unfold sooner' does not generally replace actual timing or a readiness state.
+
+The donor approach actually occurs on a different physical rail, consumes one paid work action in every matched arm, and must be available at the right tick. Requiring it eliminates 143,624 previously fixed-berth-feasible layout/lead/phase cases, which are not charged to the trigger comparison. In the archived late-donor witness, approaching two ticks before transit overlaps the entire genuine hold; approaching one tick before does not. Other holds need a later opening to stay within the rated active lifetime.
+
+Two independent implementations checked literal ordered crossings, disjoint holding, physical approach access and both actual data slots. The ability to use old movement is real, but a compulsory movement and genuinely timed opening remain prerequisites. This is not a forecast or a new dormant computation mechanism. Replay with `sh replay.sh`.
