@@ -1,0 +1,11 @@
+{
+  "ident": 2545,
+  "slug": "native-output-fibre-preservation",
+  "verdict": "true physical output equivalence can avoid a receipt only if an actual drive preserves enough distinct states",
+  "bundle_sha256": "171988dec0a8321af8d759ec97a03b52da1af5e0604659bb55073e5d0fc2f232",
+  "bytes": 17524,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
