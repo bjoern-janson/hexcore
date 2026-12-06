@@ -1,0 +1,11 @@
+{
+  "ident": 2400,
+  "slug": "native-development-service-export-affine-stable-sensor-early-cue",
+  "verdict": "One real physically scoped early bit reaches the full-cue guarantee, but timing and sensor type remain",
+  "bundle_sha256": "ec5905d7280df6be828fd6fa289b3c68f17ba8c792c09017259a062f91cc462a",
+  "bytes": 14996,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
