@@ -1,0 +1,14 @@
+# Consolidation 223 paired audit
+
+**Retrospective.** Revisit the authenticated 2224 lookup certificate and the exact 2227 table-free construction on identical 4,200 pair/value/query/actual-flip histories. Every answer is identical, and verification precedes timing. Under portable C17 at -O2 on the recorded x86-64 native host, with seven interleaved trials of 420,000 case executions per mode, the direct tables use 765 literal payload bytes; the arithmetic program uses no literal per-pair or receive table. Arithmetic is slower here, not a free replacement:
+
+| Measured path | Lookup median ns/case | Arithmetic median ns/case |
+| --- | ---: | ---: |
+| Terminal only, own real frames prepared | 0.93 | 10.05 |
+| Pack and answer, same abstract demand | 10.65 | 37.67 |
+
+Trial ranges were 0.66–1.48 versus 9.68–10.57 ns at the terminal, and 10.33–11.20 versus 35.37–43.70 ns end to end. These are native CPU/compiler/batch-specific elapsed timings, not a wall-clock guarantee, a gate count, optimized hardware area, or a full-executable size comparison. The compiler barrier preserves the repeated measured work. Replay checks every actual compiled result and the archived timing schema/checksums; it does not demand identical physical timings. CPU measurements are saved separately from shell-wall waiting on the existing replay lock.
+
+**Prospective.** Four physical context wires with one missing wire and a simultaneous unknown flip among the remaining three support exactly nine complete-pair coordinates with four true stored states, whether the actual omitted position is supplied or hidden. From literal observations, tagged omission leaves eight disjoint antipodal tag pairs; hiding position leaves just the pair of all-zero and all-one tags. Every other pair has a physically shared received word. With any two balanced literal output types at one vertex, their nominal corruption neighborhoods must be disjoint; at the supplied position boundary this forces one antipodal pair and no third distinct accepted tag. Two genuinely split vertices with different antipodal choices cannot share an edge. In a clique, the remaining ordered pair of three column types bounds its size at nine. That upper bound with more revealed data also bounds the hidden-position case. The all-zero/all-one construction reaches nine for both; an independent simulator verified 4,608 and 1,152 returned bits, respectively. Neither timing nor a novel fault model for deployments is claimed.
+
+**Comparison.** Both arms used the same maximum native budget, one implementation and one independent verifier. The recovered arithmetic representation moved work into branching and computation in this matched implementation. The prospective extra fault removed a real option set without changing nominal storage. These are application-conditional findings, not a discovery-rate estimate or a standing allocation change.

@@ -2,8 +2,8 @@
 
 ## Resume
 
-1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [222](consolidations/222.md), through Study 2220.
-2. Start from the latest unfinished study in the ledger, or the 2221 frontier below if there is no later study. Consolidate again at 2230, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
+1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [223](consolidations/223.md), through Study 2230.
+2. Start from the latest unfinished study in the ledger, or the 2231 frontier below if there is no later study. Consolidate again at 2240, and every ten substantive studies. Routine replay, packaging, and backfill do not count.
 3. The [standing causal locality direction](DORMANCY.md) remains recorded; the tested distinct dormant-support computational advantage was defeated by ordinary exact event-driven methods. Do not retry it without a genuinely changed physical claim.
 
 ## Permission and branch discipline
@@ -688,3 +688,7 @@ Ask whether prepared complementary seeds can be acquired on demand through ordin
 ## 2221 next discriminating test
 
 With a fixed four-state decoder reserve, ask how many distinct real branch routes or context labels must survive until an unforeseen next coordinate query. Separate pair-informed physical signals from query-only addresses or aliases, and from actual loss/erasure of a side route. Verify exact small graphs and compare conventional edge partition and hidden topology costs. Do not equate protocol labels or a favorable choice of request graph with persistent physical authority.
+
+## 2231 next discriminating test
+
+Remove atomic-cutover privilege from the ordinary vacancy proof. Freeze actual old and new copies, handoff order, exact two-adjacent-context support where clients do not receive the switch simultaneously, and separate active-route/storage/read costs. Compare ordinary overlapping reconfiguration, a genuine receipt/interlock and no-extra-copy controls under tight continuing-service deadlines. If nothing distinctive survives those baselines, carry only the scoped capacity lesson and change substrate again.
