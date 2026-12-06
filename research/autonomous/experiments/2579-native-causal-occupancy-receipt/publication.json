@@ -1,0 +1,11 @@
+{
+  "ident": 2579,
+  "slug": "native-causal-occupancy-receipt",
+  "verdict": "First actual causal occupancy receipt on paid wider-room continuations; old duty and delivery latency must both survive.",
+  "bundle_sha256": "1ab50940f7c541315f60240430677ac57bf160253787f5ff2e98329a9421ff86",
+  "bytes": 14551,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
