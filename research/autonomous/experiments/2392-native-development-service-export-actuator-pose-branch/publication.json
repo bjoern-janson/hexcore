@@ -1,0 +1,11 @@
+{
+  "ident": 2392,
+  "slug": "native-development-service-export-actuator-pose-branch",
+  "verdict": "A true head location replaces a result bit until an actual return merges it",
+  "bundle_sha256": "22078278884f546267c3119eec7c0fe3aa62312953381fc945c77a878b047514",
+  "bytes": 138954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
