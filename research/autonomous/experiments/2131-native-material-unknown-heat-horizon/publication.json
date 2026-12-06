@@ -1,0 +1,11 @@
+{
+  "ident": 2131,
+  "slug": "native-material-unknown-heat-horizon",
+  "verdict": "Separating observation order from actual heat actuation exposes physical losses even with forewarning; ordinary reactive controls tie exact viability.",
+  "bundle_sha256": "f30724ed633f298d9f7327c4371b4fbd68e9c5f7ae09e3265f7ab4471361e571",
+  "bytes": 7588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
