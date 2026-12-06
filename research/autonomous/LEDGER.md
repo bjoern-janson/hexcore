@@ -2862,3 +2862,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2498 | Coupled bridge parity cancellation | Real synchronous work preserves a useful middle recovery without endpoints; sequential phase or detached marker can alias |
 | 2499 | Concurrent reads of preserved parity | Honest receipts from different epochs can be wrong together; actual version/wrap/freshness matter |
 | 2500 | Coherent invariant across distinct routes | Ordinary atomic local aggregate preserves scoped operation; equal arrival and mere timestamps can fail |
+| 2501 | Invariant acquisition after actual link change | Standard learned span exact on admitted history; new unseen edge and old offsets after closure defeat overbroad inference |
