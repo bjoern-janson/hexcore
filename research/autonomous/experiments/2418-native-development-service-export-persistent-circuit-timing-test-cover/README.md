@@ -1,0 +1,7 @@
+# 2418 · Three actual input traces cover this bounded handoff test
+
+There are 304 exactly nonequivalent driver/delay states among 480 in the frozen ensemble. A fixed three-trace suite detects all of them using real complete output traces (initial word, first toggle source, later toggle source): (0,0,0), (1,1,2), (4,1,0). Exhaustive coverage proves no one or two of the available 72 traces suffice. The previously available same-input toggle-and-return workload (24 traces) also catches them all; it is larger but could cost no separate controlled stimulus when truly present and recorded. Neither fact certifies a candidate from stable truth or a pair of existing samples.
+
+Under 1,872 independent actual one-gate delay increments (including 1,368 resulting nonequivalences), all three suites still detect every bad case through real settling. This is a genuine transfer null in the stated held-out family, not a basis to claim future undiscovered dynamics or other old-demand distributions can be ignored. One real replay requires actual control over the given physical inputs; where service cannot be perturbed, only genuinely observed matching workloads contribute evidence. Independently exact arbitrary time-word behavior remains the reference.
+
+Independent complete enumeration verifies the matched domains and this set-cover optimum. Ordinary exact diagnostic test selection explains the result. Run `sh replay.sh` (Python 3), optionally with the 2414 and 2415 evidence archives in order.
