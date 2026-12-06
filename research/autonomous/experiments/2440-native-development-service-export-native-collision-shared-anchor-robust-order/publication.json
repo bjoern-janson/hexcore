@@ -1,0 +1,11 @@
+{
+  "ident": 2440,
+  "slug": "native-development-service-export-native-collision-shared-anchor-robust-order",
+  "verdict": "Exact service envelope; previously successful physical histories can split same demand",
+  "bundle_sha256": "494cd2b8dd821e12217ca39cbc63cdab3ff84d2847f497e96910a95de9ae0f66",
+  "bytes": 14008,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
