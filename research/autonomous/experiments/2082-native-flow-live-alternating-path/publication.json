@@ -1,0 +1,11 @@
+{
+  "ident": 2082,
+  "slug": "native-flow-live-alternating-path",
+  "verdict": "Continuing old service depends on actual supported alternating-path transitions, not only a feasible final match; explicit hold and temporary rate necessary.",
+  "bundle_sha256": "960195204055c9e719fe4977bf349fe2a740219304ccc7ea2b8964b691b963f8",
+  "bytes": 37659,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
