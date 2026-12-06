@@ -1,0 +1,11 @@
+{
+  "ident": 2656,
+  "slug": "paid-prefix",
+  "verdict": "Paid same-position transport can bind wrong payload; invariant then defeats all goals.",
+  "bundle_sha256": "7f41a94c6f6d9f60ce2676a1567197cc4e8ef4079e28aa124b23b7855629c76d",
+  "bytes": 32263,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
