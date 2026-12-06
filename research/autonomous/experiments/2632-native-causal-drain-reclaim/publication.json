@@ -1,0 +1,11 @@
+{
+  "ident": 2632,
+  "slug": "native-causal-drain-reclaim",
+  "verdict": "Real guarded FIFO last-use proofs can replace per-job count; actual overtake/side pending work defeats and ordinary watermark ties.",
+  "bundle_sha256": "eb1bb857908e7a4c64b48278db19d71092c109c5ee78ffb1c285cd240d494f03",
+  "bytes": 49155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
