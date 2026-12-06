@@ -1,0 +1,11 @@
+{
+  "ident": 2341,
+  "slug": "native-development-dormant-transient-reconnection",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "8be09617bd148cf6bd519d5ddb63ee6e80b47e45fe08054be5c93b14a005fa26",
+  "bytes": 33378,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
