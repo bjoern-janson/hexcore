@@ -1,0 +1,167 @@
+{
+  "commit": "ecdf0f0097b7d0563f7ddcf7ba61edb5f6d29890",
+  "tree": "968756cc8a5b7adfaf1c372b5f493075c279ec65",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2511-native-development-service-export-native-live-pebble-residual/PROTOCOL.md",
+      "git_blob_sha1": "9d8ad2c5a4aada39ac58fff444ddf390fcc0b70a"
+    },
+    {
+      "path": "research/autonomous/experiments/2511-native-development-service-export-native-live-pebble-residual/README.md",
+      "git_blob_sha1": "3a99c69e6c1ce45632d0f0463eca96b9a91d58b8"
+    },
+    {
+      "path": "research/autonomous/experiments/2511-native-development-service-export-native-live-pebble-residual/publication.json",
+      "git_blob_sha1": "ce075a86855e04f32f632ff13f3b3016a314459a"
+    },
+    {
+      "path": "research/autonomous/experiments/2511-native-development-service-export-native-live-pebble-residual/evidence.zip",
+      "git_blob_sha1": "086c43aa4510b06c16efb899bed15f56a6921d1d"
+    },
+    {
+      "path": "research/autonomous/experiments/2512-native-development-service-export-native-live-overwrite-residual/PROTOCOL.md",
+      "git_blob_sha1": "836fb6bea05d453559810aa5e75cee699012131f"
+    },
+    {
+      "path": "research/autonomous/experiments/2512-native-development-service-export-native-live-overwrite-residual/README.md",
+      "git_blob_sha1": "ba8d1a6d3002678b1f7e32167aaab7673c91b924"
+    },
+    {
+      "path": "research/autonomous/experiments/2512-native-development-service-export-native-live-overwrite-residual/publication.json",
+      "git_blob_sha1": "be880596deb179363a9c135b1772db856af82c09"
+    },
+    {
+      "path": "research/autonomous/experiments/2512-native-development-service-export-native-live-overwrite-residual/evidence.zip",
+      "git_blob_sha1": "5068e1dce0bf95e685a2d3ab04fd66355067ba0b"
+    },
+    {
+      "path": "research/autonomous/experiments/2513-native-development-service-export-native-live-residue-code/PROTOCOL.md",
+      "git_blob_sha1": "fe069ef450954b599c9020431b5e1cca5506d30f"
+    },
+    {
+      "path": "research/autonomous/experiments/2513-native-development-service-export-native-live-residue-code/README.md",
+      "git_blob_sha1": "4797ca93e256517651dc2fb38c71574533fd2c31"
+    },
+    {
+      "path": "research/autonomous/experiments/2513-native-development-service-export-native-live-residue-code/publication.json",
+      "git_blob_sha1": "7ac2f13837419624b9c8541fcfd993c3ac796d4a"
+    },
+    {
+      "path": "research/autonomous/experiments/2513-native-development-service-export-native-live-residue-code/evidence.zip",
+      "git_blob_sha1": "65f2d13f5cbac3d82dc83b3e06689a6353792ac3"
+    },
+    {
+      "path": "research/autonomous/experiments/2514-native-clean-live-pebble/PROTOCOL.md",
+      "git_blob_sha1": "4d45f8faee47aefc085c7df86eda95d5bf49496e"
+    },
+    {
+      "path": "research/autonomous/experiments/2514-native-clean-live-pebble/README.md",
+      "git_blob_sha1": "4a0851992bc2c518ec80c17a0fccd2091c283e21"
+    },
+    {
+      "path": "research/autonomous/experiments/2514-native-clean-live-pebble/publication.json",
+      "git_blob_sha1": "3ecc2369327088ccd7cd1a1dae67908d29e67722"
+    },
+    {
+      "path": "research/autonomous/experiments/2514-native-clean-live-pebble/evidence.zip",
+      "git_blob_sha1": "118be7dd6e90d1e5a61010cd3abaf64ea57ecaa1"
+    },
+    {
+      "path": "research/autonomous/experiments/2515-native-output-as-workspace/PROTOCOL.md",
+      "git_blob_sha1": "208aa506b61d3b3b79f8b5a1dcd1390aced876e6"
+    },
+    {
+      "path": "research/autonomous/experiments/2515-native-output-as-workspace/README.md",
+      "git_blob_sha1": "8accdf58531e3470bea3512aacf4de96859821e2"
+    },
+    {
+      "path": "research/autonomous/experiments/2515-native-output-as-workspace/publication.json",
+      "git_blob_sha1": "1f89733bd0196abf1c41404bcae17550278812db"
+    },
+    {
+      "path": "research/autonomous/experiments/2515-native-output-as-workspace/evidence.zip",
+      "git_blob_sha1": "508b84ed0db692b55b095def64183180c6c3c2ee"
+    },
+    {
+      "path": "research/autonomous/experiments/2516-native-independent-cleanup-bound/PROTOCOL.md",
+      "git_blob_sha1": "963c8c2070edaeffa219318cf0717f0e630f6a36"
+    },
+    {
+      "path": "research/autonomous/experiments/2516-native-independent-cleanup-bound/README.md",
+      "git_blob_sha1": "f3e0cb6e8932374325f2a09f194a2715407df418"
+    },
+    {
+      "path": "research/autonomous/experiments/2516-native-independent-cleanup-bound/publication.json",
+      "git_blob_sha1": "880bc96d33a5adcae7f8cf77ddbd5775983763d3"
+    },
+    {
+      "path": "research/autonomous/experiments/2516-native-independent-cleanup-bound/evidence.zip",
+      "git_blob_sha1": "42d40dc72fb9ead918d728808221986726d294ea"
+    },
+    {
+      "path": "research/autonomous/experiments/2517-native-productive-constraint/PROTOCOL.md",
+      "git_blob_sha1": "3682ebcef3fd73f7859bb631a0ad771a9344b8d4"
+    },
+    {
+      "path": "research/autonomous/experiments/2517-native-productive-constraint/README.md",
+      "git_blob_sha1": "d7fa510ff5e0b4039a9d2e7c0d56825e4c331d3d"
+    },
+    {
+      "path": "research/autonomous/experiments/2517-native-productive-constraint/publication.json",
+      "git_blob_sha1": "81477894f16f9b7fc92c2843e4d610e8181f990f"
+    },
+    {
+      "path": "research/autonomous/experiments/2517-native-productive-constraint/evidence.zip",
+      "git_blob_sha1": "c07a9facb6032bd77eb407abe6c41eecaa86eca6"
+    },
+    {
+      "path": "research/autonomous/experiments/2518-native-exclusive-return/PROTOCOL.md",
+      "git_blob_sha1": "9036a187fd485c07894afaf936af707958489c6f"
+    },
+    {
+      "path": "research/autonomous/experiments/2518-native-exclusive-return/README.md",
+      "git_blob_sha1": "780488b33527f9241aeaf876ad41da2da6fd370c"
+    },
+    {
+      "path": "research/autonomous/experiments/2518-native-exclusive-return/publication.json",
+      "git_blob_sha1": "bae7d7503e6c171a8146fb955029239a1023bc7e"
+    },
+    {
+      "path": "research/autonomous/experiments/2518-native-exclusive-return/evidence.zip",
+      "git_blob_sha1": "d5581590a5a1bcac0aaeb4e506d3f3509f3d80bd"
+    },
+    {
+      "path": "research/autonomous/experiments/2519-native-deferred-destination/PROTOCOL.md",
+      "git_blob_sha1": "2e3f329067b8a1571f342557c6b94b996ecf092b"
+    },
+    {
+      "path": "research/autonomous/experiments/2519-native-deferred-destination/README.md",
+      "git_blob_sha1": "5016ef024a69162575991cc80636f2dc81ea3e1d"
+    },
+    {
+      "path": "research/autonomous/experiments/2519-native-deferred-destination/publication.json",
+      "git_blob_sha1": "5f095cf3b768e7d6ff062147694aeb85d1864055"
+    },
+    {
+      "path": "research/autonomous/experiments/2519-native-deferred-destination/evidence.zip",
+      "git_blob_sha1": "8ef7da7e12c89d3c640ca4c2aafddbb7f303fca8"
+    },
+    {
+      "path": "research/autonomous/experiments/2520-native-moving-report/PROTOCOL.md",
+      "git_blob_sha1": "5ca6625dacca33559f1e99d473f925d54878ef3c"
+    },
+    {
+      "path": "research/autonomous/experiments/2520-native-moving-report/README.md",
+      "git_blob_sha1": "44ffcdd01c99b39bc22758b6d1a27383aa031269"
+    },
+    {
+      "path": "research/autonomous/experiments/2520-native-moving-report/publication.json",
+      "git_blob_sha1": "dfb2a80d3011d3a003fb2eea51fccbe65bec8d88"
+    },
+    {
+      "path": "research/autonomous/experiments/2520-native-moving-report/evidence.zip",
+      "git_blob_sha1": "a54cda8167ecb82cc105eb2b76593e8a4e4fe874"
+    }
+  ]
+}

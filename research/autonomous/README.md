@@ -3,6 +3,8 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: equally correct outputs can leave different cleanup and repair capacity](consolidations/252.md). Common approaches and available operands sometimes preserve a later move; ordinary live scheduling, routing and state constraints explain the demonstrated gains.
+
 [Current result: actual storage decay has a real upkeep floor](consolidations/251.md). Reusing old contacts or useful reads can reduce duplicate work without knowing the next request, but timed supply, true write authority and jointly viable later operations still matter.
 
 [Current result: dormant recovery needs the right physical epoch](consolidations/250.md). Conserved local relations remove backup writes under real scope. A coherent aggregate keeps certain timed repairs available, but equal arrival does not make mixed reads coherent.

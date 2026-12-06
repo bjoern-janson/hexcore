@@ -1,0 +1,11 @@
+2511 086c43aa4510b06c16efb899bed15f56a6921d1d Independent staged typed register replay: 6,480 deadline/menu scopes and all equal-prefix witnesses.
+2512 5068e1dce0bf95e685a2d3ab04fd66355067ba0b Independent reachable typed transforms and incompatible-world read hitting sets: 8,640 deadline/service comparisons with real overwrite witnesses.
+2513 65f2d13f5cbac3d82dc83b3e06689a6353792ac3 Independent exhaustive message partitions and executable one-gate checks: 4,608 decoder/source/menu cases.
+2514 118be7dd6e90d1e5a61010cd3abaf64ea57ecaa1 22 actual old states; 1848 exact distances; 1232 frontier comparisons; 2 legal shortest histories verified
+2515 508b84ed0db692b55b095def64183180c6c3c2ee 1,024 ordered fixtures; 16 independent possible worlds each; 2,048 matched query comparisons; no partial transcript can force earlier exact cleanup
+2516 42d40dc72fb9ead918d728808221986726d294ea 204,400 exact lattice checks, 19,600 Cartesian; 8 minimum witness classes matched
+2517 c07a9facb6032bd77eb407abe6c41eecaa86eca6 744 world scopes; 1,124,928 old-and-late verdicts independently replayed
+2518 d5581590a5a1bcac0aaeb4e506d3f3509f3d80bd 32,400 timed ingress fixtures; 226,800 independent schedule verdicts
+2519 8ef7da7e12c89d3c640ca4c2aafddbb7f303fca8 25,920 timed route fixtures and 155,520 independent forward-transport verdicts
+2520 a54cda8167ecb82cc105eb2b76593e8a4e4fe874 103,680 exact reception fixtures and 725,760 independent backward-deadline verdicts
+Verified 40 pinned files; all ten independent archive replays passed.
