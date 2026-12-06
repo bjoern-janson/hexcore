@@ -1,0 +1,11 @@
+{
+  "ident": 2084,
+  "slug": "native-sun-coefficient-selective-grid",
+  "verdict": "The published F311 coefficient can be computed exactly via 124 black-box evaluations not 133; separate 89-node filter depends on actual cleared lower coefficients.",
+  "bundle_sha256": "d772844f5a0c45e3661209898019d04cc2947e98b480f90b5580076fd818e9cb",
+  "bytes": 9890,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
