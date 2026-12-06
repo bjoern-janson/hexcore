@@ -1,0 +1,9 @@
+# 2179 · Identical unused capacity, different ability to extend without breakage
+
+Both installed decoders use 90 of 128 words, and both initially reject the new (1,4,2) route. The earlier decoder (2175) cannot be extended to that route while preserving all old meanings, no matter how all 38 free words are assigned. The redesigned decoder (2177) can: two early half allocations succeed, each with a proved minimum of 25 new assignments. All 90 old meanings remain unchanged and 13 words remain unused. This distinguishes immediately usable routes from routes attainable by a compatible later change.
+
+Each (first,second) input pair requires three distinct legal suffixes in one four-suffix prefix bin. It cannot share a bin with a second pair. Bipartite assignment accounts for both literal old meanings and unused words; the first bit forces all middle values of each first input into its selected half. The older code fails all 32 possible half selections via independently checked Hall deficiencies. Removing the early-half constraint makes that same installed decoder extendible with 22 additions; its failure is arrangement under the actual early route, not a lack of total storage. Independently verified weighted assignment establishes the new decoder’s 25 minimum.
+
+Replacing a decoder entirely is the ordinary free-reprogramming upper bound from 2178. A real extra late slot is also sufficient: use physical availability (1,4,3), leave one middle opportunity unused, and send the existing seven-bit layout B unchanged. Without either that real slot or an installable compatible change, spare storage alone cannot rescue the earlier code. This is a finite construction using an explicitly reprogrammed sender and appended receiver entries, not self-discovery or a rewrite of historical evidence.
+
+Replay with `sh replay.sh`.

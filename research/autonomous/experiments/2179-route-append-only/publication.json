@@ -1,0 +1,11 @@
+{
+  "ident": 2179,
+  "slug": "route-append-only",
+  "verdict": "Same used and spare capacity, but only the redesigned codebook permits append-only repair under the real early half cut.",
+  "bundle_sha256": "30c389b5784b6a7da707705562b74239bded02d76850b6f6cf953ee9e73b77c9",
+  "bytes": 30264,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
