@@ -1,0 +1,119 @@
+2461-native-development-service-export-physical-formed-electrical-integration
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+PRIOR-PREFLIGHT.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 3456 same-network phase integrations and node power balances.
+2462-native-development-service-export-physical-formed-recharge-invariant
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1152 real recharge invariants plus independent finite reachable sequences.
+2463-native-development-service-export-physical-formed-recharge-current-limit
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1152 real current-limited charging and robust repeat deadlines.
+2464-native-development-service-export-physical-formed-recharge-two-stage
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 720 real fixed/staged/current guarded charge configurations.
+2465-native-development-service-export-physical-formed-recharge-response-lag
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 2304 old-current feedback and held-interval charge traces.
+2466-native-development-service-export-physical-formed-recharge-passive-priority
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 5184 physically passive or controlled priority-charge trajectories.
+2467-native-development-service-export-physical-formed-recharge-two-old-terminals
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 6144 actual two-terminal physical priorities, power laws and charged readiness.
+2468-native-development-service-export-physical-formed-recharge-remote-certificate
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 64 real local aliases, physical extra reference and old-current assumptions.
+2469-native-development-service-export-physical-formed-recharge-link-heat-certificate
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 384 real link work, spatial pickup and physical authorization cases.
+2470-native-development-service-export-physical-formed-recharge-remote-common-policy
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 1728 real current-response envelopes and contingent remote corrections.
