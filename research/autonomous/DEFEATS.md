@@ -723,3 +723,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 ## Consolidation 256 · route preservation is not service preservation
 
 [2552–2560](consolidations/256.md): retire distance-free destination coverage, free connectors, pairwise or nontrivial exchange as full labeled readiness, and one-vacancy restored-gate transposition without bilateral odd circuitry. These are bounded contract failures, not universal impossibility of adaptation.
+
+## Consolidation 257 · Defeated shortcuts
+* 2562: reversible work history alone did not grow a stable whole support portfolio in the frozen complete histories.
+* 2563: acquiring unused passing hardware alone did not constitute a dependent development step.
+* 2567–2568: historical necessity is not proof of present necessity; actual material recovery is not proof of harmless retirement.
+* 2569–2570: reaching and rebuilding a broken support did not imply useful service; universally fitting staged carry helped only narrowly and was not robust to matched grade. Do not retain a separate relevance allocator to rescue the finite reserve benchmark.

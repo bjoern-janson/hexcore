@@ -1,0 +1,11 @@
+2561 53d66b02685d253081e697fbcc68c817c224dec8 Independent forward occupancy solver: 213288 profiles; all 516 exact strata and 4 pinned witnesses agree. Canonical / equal-cost / robust / oracle: [3201, 3272, 4936, 4976].
+2562 3df689c8f828f302eb015d950479a8b9c5698e07 Independent occupancy verifier confirmed 640 plants, 5076 inherited/reference states, 162 complete inherited histories; all 640 paired deterministic/random histories coincide. Minimum-cost end-orientation ties in 0/1066 successful deterministic phases.
+2563 4447d0935f88bf221af5032fdd1168995ce29740 Independent occupancy-set and explicit-time replay: 336 plants, 1738 checkpoint-arm rows, 155 checkpoints with assembled bays. Prior bay necessary for 0 old jobs; reduced old route length for 0; used physical co-location in 0 canonical old jobs.
+2564 70470800ccf7700c82ab122ba08fbb9899b7a2c0 Independent occupancy and explicit-time solver: 6000 profiles; all 138 strata and 4 logged witnesses checked.
+2565 47cdcb0949da3a4630fc73dc73658c69560f65ba Independent occupancy and explicit-time replay: 888 exact rows, 25 distinct post-construction physical states, 4 pinned witnesses.
+2566 6c36269f620a758f324b484ad1f9ccfbdb2b6e09 Independent occupancy and explicit-time replay: 35520 exact profiles and 1501 strata; 7 pinned dependency witnesses verified.
+2567 2c13513b93b3776fa2f8f7e0503973ce1a5df46b Monotonicity and antichain reconstruction checked on 103 full plants; 64 hash/extreme-determined plants replayed independently with explicit timed waits.
+2568 f7261d66384dbbae4406f3d223eca68e8ca37fee Independent timed occupancy solver checked all 32 sources, canonical/serial comparisons and physical clip custody. 27 recovered pieces and 27 loaded crossings across joint successes.
+2569 c1975ef61285127fba317a78d6091a237cf7034f Independent occupancy and explicit waits verified all 54 fault rows and 270 exact physical control profiles.
+2570 f946f0275bc3b3720fc0c4fb5d2264b063e4a259 Independent occupancy and explicit time verified 27 paid-source histories, 84 actual holder prefixes, 54 fault panels and loaded-crossing ledgers.
+Verified 40 pinned files; all ten independent archive replays passed.

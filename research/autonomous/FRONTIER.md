@@ -1,6 +1,8 @@
 # Research frontier
 
 ## Current developmental gate
+[Current discriminator: can productive interaction create the missing coupling?](frontier/2571-protocol.md) Keep the two causal regions independent before real paid contact, with an ordinary paid connection baseline. The stock-location line is closed at its demonstrated scope.
+
 
 [Consolidation 256](consolidations/256.md), through Study 2560, separates anonymous motion from physically exchanging identity and from actually paying a deadline. The [next frozen gate](frontier/2561-protocol.md) asks whether productive old service can leave a newly affordable future exchange after all preparation is charged.
 

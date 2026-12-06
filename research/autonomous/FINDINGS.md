@@ -722,3 +722,6 @@ A carried relative key can replace some central locking limits, but requires phy
 ## Consolidation 256 · movement, anonymity and genuine exchange
 
 [Studies 2551–2560](consolidations/256.md): conserved cuts and occupied-site degree signatures cover separate physical contracts from topology-dependent travel, identity subgroup and available paid vacancy. At a restored endpoint with one vacancy, odd exchanges require an accessible permanent bilateral odd cycle; a second vacancy can carry matching parity instead.
+
+## Consolidation 257 · Causal construction, independence from old scaffolding, and late usability
+[2561–2570](consolidations/257.md) supplies a bounded causal path from authentic old traffic, through supported slots, to an achieved third local capacity with externally attached roads, and in some plants retirement of old scaffold. An actual recovered clip remains a motion/handling/grade-constrained reserve and almost never adds a timed role from depot. Distinguish built authority, material recovery and current afforded portfolio. No broad learning, generic carrier optimization, or autonomous discovery of the contact law.

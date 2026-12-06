@@ -2,6 +2,8 @@
 
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
+[Current result: built capacity can outgrow its scaffold, but stock is not timely reserve](consolidations/257.md). Real construction and retirement were possible; held-out deadlines still defeated most reuse benefits.
+
 
 [Current result: the same position can hide different ways to exchange roles](consolidations/256.md). Real slack, gate history and deadlines distinguish anonymous correction from labeled recovery.
 

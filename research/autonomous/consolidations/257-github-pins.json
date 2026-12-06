@@ -1,0 +1,167 @@
+{
+  "commit": "530f807cdfcde200163be938fbe925df1ecfddf9",
+  "tree": "4e130f09d854589c840d9838232a506cb2c7e832",
+  "count": 40,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2561-native-paid-live-exchange/PROTOCOL.md",
+      "git_blob_sha1": "97e1f6ca0c4b0af0f65a54f38524b216ee104b2c"
+    },
+    {
+      "path": "research/autonomous/experiments/2561-native-paid-live-exchange/README.md",
+      "git_blob_sha1": "20e83096f537e96456fabc80c698c898a11adb81"
+    },
+    {
+      "path": "research/autonomous/experiments/2561-native-paid-live-exchange/publication.json",
+      "git_blob_sha1": "b0420c4e1c897448fe4093d2a964ab0aa8114cf8"
+    },
+    {
+      "path": "research/autonomous/experiments/2561-native-paid-live-exchange/evidence.zip",
+      "git_blob_sha1": "53d66b02685d253081e697fbcc68c817c224dec8"
+    },
+    {
+      "path": "research/autonomous/experiments/2562-native-continuing-gate-history/PROTOCOL.md",
+      "git_blob_sha1": "0c13ab491e1648350fbdb8c8e6512f61f3a4a9dd"
+    },
+    {
+      "path": "research/autonomous/experiments/2562-native-continuing-gate-history/README.md",
+      "git_blob_sha1": "5603ed0e34de9909eb95df02b34df5ddb521ce0c"
+    },
+    {
+      "path": "research/autonomous/experiments/2562-native-continuing-gate-history/publication.json",
+      "git_blob_sha1": "86ea23b536f532ac2a9311a2ba7450d0223c79f3"
+    },
+    {
+      "path": "research/autonomous/experiments/2562-native-continuing-gate-history/evidence.zip",
+      "git_blob_sha1": "3df689c8f828f302eb015d950479a8b9c5698e07"
+    },
+    {
+      "path": "research/autonomous/experiments/2563-native-formed-passing-capacity/PROTOCOL.md",
+      "git_blob_sha1": "857fbdb854bd843d31a5b52edd407b38674e849c"
+    },
+    {
+      "path": "research/autonomous/experiments/2563-native-formed-passing-capacity/README.md",
+      "git_blob_sha1": "9d2fc4fa73f60b86fe997db4716fb617634bbb81"
+    },
+    {
+      "path": "research/autonomous/experiments/2563-native-formed-passing-capacity/publication.json",
+      "git_blob_sha1": "0e870c776a0b5f3fb70a64445a19e8bf096884da"
+    },
+    {
+      "path": "research/autonomous/experiments/2563-native-formed-passing-capacity/evidence.zip",
+      "git_blob_sha1": "4447d0935f88bf221af5032fdd1168995ce29740"
+    },
+    {
+      "path": "research/autonomous/experiments/2564-native-formed-capacity-bootstrap/PROTOCOL.md",
+      "git_blob_sha1": "6d718c3fa6d5a1b43f4ff78acc97dba7145f16f1"
+    },
+    {
+      "path": "research/autonomous/experiments/2564-native-formed-capacity-bootstrap/README.md",
+      "git_blob_sha1": "bf2a342e43d91d13970253c5850fdee85934abbd"
+    },
+    {
+      "path": "research/autonomous/experiments/2564-native-formed-capacity-bootstrap/publication.json",
+      "git_blob_sha1": "1655441ff93d749af48dc95661eb0015a4ffa85a"
+    },
+    {
+      "path": "research/autonomous/experiments/2564-native-formed-capacity-bootstrap/evidence.zip",
+      "git_blob_sha1": "70470800ccf7700c82ab122ba08fbb9899b7a2c0"
+    },
+    {
+      "path": "research/autonomous/experiments/2565-native-formed-capacity-contingent-use/PROTOCOL.md",
+      "git_blob_sha1": "6f868c449790e006ddd0ad59ebd729c0c05e190b"
+    },
+    {
+      "path": "research/autonomous/experiments/2565-native-formed-capacity-contingent-use/README.md",
+      "git_blob_sha1": "ff3a6543a23219c8d654ce6dee5bf2adc19d4668"
+    },
+    {
+      "path": "research/autonomous/experiments/2565-native-formed-capacity-contingent-use/publication.json",
+      "git_blob_sha1": "1d2f857925e53d7e880989e6e8f9972aa9454030"
+    },
+    {
+      "path": "research/autonomous/experiments/2565-native-formed-capacity-contingent-use/evidence.zip",
+      "git_blob_sha1": "47cdcb0949da3a4630fc73dc73658c69560f65ba"
+    },
+    {
+      "path": "research/autonomous/experiments/2566-native-third-formed-capacity/PROTOCOL.md",
+      "git_blob_sha1": "4e25f93977828510c58dfaa08a9afc8888144592"
+    },
+    {
+      "path": "research/autonomous/experiments/2566-native-third-formed-capacity/README.md",
+      "git_blob_sha1": "7ce8e28e1ecbc74c4c640ca73ee5154e0a4ff42b"
+    },
+    {
+      "path": "research/autonomous/experiments/2566-native-third-formed-capacity/publication.json",
+      "git_blob_sha1": "e74fb56cf278650aabc62dbf68c1c0b687a1c898"
+    },
+    {
+      "path": "research/autonomous/experiments/2566-native-third-formed-capacity/evidence.zip",
+      "git_blob_sha1": "6c36269f620a758f324b484ad1f9ccfbdb2b6e09"
+    },
+    {
+      "path": "research/autonomous/experiments/2567-native-retire-ancestral-scaffold/PROTOCOL.md",
+      "git_blob_sha1": "a435244641ebada75f1e9ee78c48d2ab3fa27211"
+    },
+    {
+      "path": "research/autonomous/experiments/2567-native-retire-ancestral-scaffold/README.md",
+      "git_blob_sha1": "dd8e0bbd5903fea9eee1c703155e7c84b8117e8d"
+    },
+    {
+      "path": "research/autonomous/experiments/2567-native-retire-ancestral-scaffold/publication.json",
+      "git_blob_sha1": "b2ad7a530c6841703568b9251100783f1567734b"
+    },
+    {
+      "path": "research/autonomous/experiments/2567-native-retire-ancestral-scaffold/evidence.zip",
+      "git_blob_sha1": "2c13513b93b3776fa2f8f7e0503973ce1a5df46b"
+    },
+    {
+      "path": "research/autonomous/experiments/2568-native-paid-scaffold-retirement/PROTOCOL.md",
+      "git_blob_sha1": "3d5300edede1891c11d4706513a00f60ab4be67f"
+    },
+    {
+      "path": "research/autonomous/experiments/2568-native-paid-scaffold-retirement/README.md",
+      "git_blob_sha1": "a807c47742993a1df8a61fbdc2c5dd5947547671"
+    },
+    {
+      "path": "research/autonomous/experiments/2568-native-paid-scaffold-retirement/publication.json",
+      "git_blob_sha1": "c67fd53979811add189c7a53c948af8af5ac77a3"
+    },
+    {
+      "path": "research/autonomous/experiments/2568-native-paid-scaffold-retirement/evidence.zip",
+      "git_blob_sha1": "f7261d66384dbbae4406f3d223eca68e8ca37fee"
+    },
+    {
+      "path": "research/autonomous/experiments/2569-native-redeploy-earned-stock/PROTOCOL.md",
+      "git_blob_sha1": "35610c5381e783f0ef172caddae62685489bfb4f"
+    },
+    {
+      "path": "research/autonomous/experiments/2569-native-redeploy-earned-stock/README.md",
+      "git_blob_sha1": "1ce7177a298647076deb9f7dae9c8324a3da1850"
+    },
+    {
+      "path": "research/autonomous/experiments/2569-native-redeploy-earned-stock/publication.json",
+      "git_blob_sha1": "ea2a5d68feadf1f5bc3661f4d31ee8f606f01fce"
+    },
+    {
+      "path": "research/autonomous/experiments/2569-native-redeploy-earned-stock/evidence.zip",
+      "git_blob_sha1": "c1975ef61285127fba317a78d6091a237cf7034f"
+    },
+    {
+      "path": "research/autonomous/experiments/2570-native-continuous-stock-custody/PROTOCOL.md",
+      "git_blob_sha1": "b714d862012ac9d778f94cc0e33455af6ac883ac"
+    },
+    {
+      "path": "research/autonomous/experiments/2570-native-continuous-stock-custody/README.md",
+      "git_blob_sha1": "7e80c28351fda79c8bbbe37b2166359d1d47e217"
+    },
+    {
+      "path": "research/autonomous/experiments/2570-native-continuous-stock-custody/publication.json",
+      "git_blob_sha1": "cd8e05665faf4594bc2a330c863ef04c44d438c5"
+    },
+    {
+      "path": "research/autonomous/experiments/2570-native-continuous-stock-custody/evidence.zip",
+      "git_blob_sha1": "f946f0275bc3b3720fc0c4fb5d2264b063e4a259"
+    }
+  ]
+}
