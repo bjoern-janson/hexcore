@@ -1,0 +1,11 @@
+{
+  "ident": 2250,
+  "slug": "native-reversible-real-domain-promise",
+  "verdict": "mixed",
+  "bundle_sha256": "68f1b3dde14252a1b0dfff8bba95e93b44c3c534f0df15c792dc030142ca34d2",
+  "bytes": 52861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
