@@ -1,0 +1,11 @@
+{
+  "ident": 2062,
+  "slug": "native-reusable-transducer-quotient",
+  "verdict": "An operational quotient permits genuine blind reuse in a stable family without full plate identification; actual later named service and independently remounted authority defeat it.",
+  "bundle_sha256": "50ac267d10e6ba7ddeeb3cb8a50f82a21144cf0131f7de4d2545e13abaf81b6a",
+  "bytes": 12134,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
