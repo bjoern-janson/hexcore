@@ -1,0 +1,11 @@
+{
+  "ident": 2452,
+  "slug": "native-development-service-export-physical-formed-directional-link",
+  "verdict": "Physical direction preserves one domain; no reciprocal exact-floor contrast",
+  "bundle_sha256": "88df3a7821fc72b5214388372daad879d6b9a333e180f05c304783392e59b056",
+  "bytes": 10687,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
