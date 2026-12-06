@@ -1,0 +1,11 @@
+{
+  "ident": 2458,
+  "slug": "native-development-service-export-physical-formed-receipt-reconnect",
+  "verdict": "Paying metadata can help alignment while removing subsequent scope",
+  "bundle_sha256": "6b2740d07dfe454aa084b6b5a0c0a0cfad0ade1fcb6322b9cf22a1bcf45ea546",
+  "bytes": 13417,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
