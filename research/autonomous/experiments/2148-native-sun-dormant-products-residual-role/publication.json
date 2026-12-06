@@ -1,0 +1,11 @@
+{
+  "ident": 2148,
+  "slug": "native-sun-dormant-products-residual-role",
+  "verdict": "Retaining more products can fail to improve worst future arithmetic, and erased inputs change the exact menu even allowing nonlinear decoding.",
+  "bundle_sha256": "89451990e5bcba3f380832d70c1d3f35c3340f35e8c28fda9b82c7737bd271dd",
+  "bytes": 6929,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
