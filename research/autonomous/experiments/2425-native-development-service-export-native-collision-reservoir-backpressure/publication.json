@@ -1,0 +1,11 @@
+{
+  "ident": 2425,
+  "slug": "native-development-service-export-native-collision-reservoir-backpressure",
+  "verdict": "Ordinary store/valve equality; productive discharge rescues and sacrifices",
+  "bundle_sha256": "4c968763e64e6e7d30b5ded2efa97f7e134dabce1235187210704c21cfd3fe3f",
+  "bytes": 65891,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
