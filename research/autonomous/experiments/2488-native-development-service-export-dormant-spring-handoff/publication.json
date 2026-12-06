@@ -1,0 +1,11 @@
+{
+  "ident": 2488,
+  "slug": "native-development-service-export-dormant-spring-handoff",
+  "verdict": "Selective spring avoids wrong-way motion but direction reset and actual rewinding consume distinct paid headroom; matched relay explains.",
+  "bundle_sha256": "93d281006786fab81b5aa08e2112bfbb65d3cc1a0d02f7958bc81165bc407113",
+  "bytes": 31519,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

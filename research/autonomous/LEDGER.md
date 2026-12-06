@@ -2849,3 +2849,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2485 | Physical local overlap mark | Occupancy receipt preserves a useful cue without shared blockage; generic wait and unknown tie order defeat |
 | 2486 | Same-reservoir overlap evidence | Existing charge can retain an authentic contact; independent streams and paid sensing can erase its practical use |
 | 2487 | Productive physical drive vs wrong-way motion | Early direct contact terminal wins require harmless opposing partial travel; strict cut-free guarantee fails |
+| 2488 | Old-stroke selective spring rearm | Correct physical first release does not keep a valid direction or stock; genuine reset and paid winding can compose |
