@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 238 (through Study 2380) retires the permit-timing and four-site guarded formation variants. The next controlled transfer is to physically earned simultaneous actuation, not another fixed clock, supplied pair, or free learned graph. Govern this work using [DEVELOPMENT.md](DEVELOPMENT.md). Reconcile the branch tip and last [ledger](LEDGER.md) row before resuming; maintain one exclusive experiment and the ten-study consolidation.
+Consolidation 239 (through Study 2390) closes spacer and reader-race tuning. The next controlled comparison tests whether an actual permitted physical move can supply the needed vacancy observation while independently continuing the old duty. Follow [DEVELOPMENT.md](DEVELOPMENT.md) and [the ledger](LEDGER.md), reconcile canonical tip, keep one active experiment.
 
 ## Historical frontier at Consolidation 237
 
