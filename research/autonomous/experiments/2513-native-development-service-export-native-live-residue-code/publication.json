@@ -1,0 +1,11 @@
+{
+  "ident": 2513,
+  "slug": "native-development-service-export-native-live-residue-code",
+  "verdict": "An abstract one-bit code can be infeasible from available views or in actual gate budget; precise compatibility graph and raw/one-gate comparisons verify.",
+  "bundle_sha256": "0f10a59f78e456feeeea9efd560f98224442f886f2dbf95f83f880df7f46a56c",
+  "bytes": 23243,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
