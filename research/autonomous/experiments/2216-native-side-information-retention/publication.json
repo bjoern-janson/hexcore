@@ -1,0 +1,11 @@
+{
+  "ident": 2216,
+  "slug": "native-side-information-retention",
+  "verdict": "mixed",
+  "bundle_sha256": "cdb7675d356c2341bb9f8c10586c2ab8f14050b9e736b94dd1b01ff2d9426b2c",
+  "bytes": 8337,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
