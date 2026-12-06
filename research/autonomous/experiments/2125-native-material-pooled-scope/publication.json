@@ -1,0 +1,11 @@
+{
+  "ident": 2125,
+  "slug": "native-material-pooled-scope",
+  "verdict": "Per-site stock plus pooled successes certifies existence but not identity; physical read and mount latency remain independently necessary.",
+  "bundle_sha256": "06a80baae253e40e201b5a982d5f1ca9ead68948f0d906136219b1e44d75035e",
+  "bytes": 8645,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
