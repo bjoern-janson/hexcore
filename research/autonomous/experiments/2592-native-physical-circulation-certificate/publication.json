@@ -1,0 +1,11 @@
+{
+  "ident": 2592,
+  "slug": "native-physical-circulation-certificate",
+  "verdict": "Actual home-with-altered-gates witness after ten with old C duty; noncycle states need no read; supplied DAG loses a role.",
+  "bundle_sha256": "90f8e26339c2401e9da3004af0d47b23b3563902b5055d9171a400cd84d1a404",
+  "bytes": 12895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
