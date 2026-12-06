@@ -1,0 +1,7 @@
+# 2636 · The compact state can survive a new update if its context really arrives
+
+Study 2635's parity bit alone cannot implement newly permitted set-left. This test preserves only true current parity from earlier work. An independent currently valid physical A report, genuinely available at the newly requested update, resolves the lost distinction because the remaining bit is current parity XOR current A. It makes every one of the 20 genuine prior histories identifiable, without keeping the whole original at the compact receiver. The source of that additional information is an actually retained elsewhere, timely physical witness, not a reconstruction from lost parity.
+
+When an independently necessary report and update really share a local stroke, it fits by tick one; a separately incurred current read or actual prior-bit-plus-command-trace repair takes two before any transit delay. Standard matched co-report ties. A stale once-correct A bit alone is ambiguous under intervening real operations. The true past bit plus separately retained authentic operation trace can repair it in this scope, paying actual memory and processing. The current report may be unavailable or late, and physical old motion still needs its separate real actuator. Complete original-state backup funds an alternative, not a free comparator victory.
+
+Small abstract causal test, no novel information theory. Run `./replay.sh`: 1,344 scoped modes with all 20 real earlier histories independently checked.

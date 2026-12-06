@@ -1,0 +1,11 @@
+{
+  "ident": 2636,
+  "slug": "native-current-side-update",
+  "verdict": "Physical current side report can restore a newly required compact update; accurate stale report does not without actual command trace. Ordinary matched report ties.",
+  "bundle_sha256": "1e1bc086965f4e4f85aa69d29fb821de4ce74854bbf6b697e096a666c8e65faf",
+  "bytes": 65327,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
