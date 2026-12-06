@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: safe components do not always compose](consolidations/241.md). A formal sum can reuse a physically exhausted operation. Real material grouping and travel can preserve evidence without preserving individual labels.
+
+
 [Current result: early useful work can replace later sensing](consolidations/240.md). A genuine limited cue plus actual preconditioning can preserve options without knowing the eventual task; consumed physical authority still counts.
 
 

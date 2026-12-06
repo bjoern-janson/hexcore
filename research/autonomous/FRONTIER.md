@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 240 (through Study 2400) tests physical use-before-forget without pretending eliminated information died at no cost. Next use two genuinely successive real later requests on a single paid rack. Reconcile canonical tip, one active experiment, and [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 241 (through Study 2410) closes compound-certificate and probe placement variants. Next test independent cumulative physically wired circuit composition under genuine old service, real connector stock and a conventional exact reuse baseline. Reconcile canonical tip, keep one active experiment, and follow [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 
