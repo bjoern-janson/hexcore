@@ -1,0 +1,11 @@
+{
+  "ident": 2334,
+  "slug": "native-development-paid-preview-observability",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "858bcdf56bbb4dd6851c295b645d1db00bd6013c90e53e2e0209ec2a38672a51",
+  "bytes": 27751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
