@@ -1,0 +1,11 @@
+{
+  "ident": 2456,
+  "slug": "native-development-service-export-physical-formed-decay-alias",
+  "verdict": "New physical hidden-law obstruction; genuinely held read can restore control",
+  "bundle_sha256": "30e3e6317905faf25039a65895788eab3bde3eaa4cb50e8138d7e492ca4f2751",
+  "bytes": 18095,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
