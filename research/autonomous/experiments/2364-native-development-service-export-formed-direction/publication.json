@@ -1,0 +1,11 @@
+{
+  "ident": 2364,
+  "slug": "native-development-service-export-formed-direction",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "a19acd881528f0e422a63a97727ecac87cc70f984339d7c7602d98468443597f",
+  "bytes": 27147,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
