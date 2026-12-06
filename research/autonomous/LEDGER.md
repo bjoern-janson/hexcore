@@ -2859,3 +2859,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2495 | Physically imposed branch order | Real pawl coupling removes a separate chooser; stale/uncoupled state and paid later release defeat composition |
 | 2496 | Conserved parity across actual dormant crossings | Initial local conservation removes writes; uncertain crossing raises routed read cost, but specific XOR can remain |
 | 2497 | Physical direction as committed parity receipt | Quiet orientation can be exact without duplicate memory; phase, stall and empty-turn alias bound it |
+| 2498 | Coupled bridge parity cancellation | Real synchronous work preserves a useful middle recovery without endpoints; sequential phase or detached marker can alias |

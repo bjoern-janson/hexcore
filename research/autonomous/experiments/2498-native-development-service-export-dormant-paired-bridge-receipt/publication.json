@@ -1,0 +1,11 @@
+{
+  "ident": 2498,
+  "slug": "native-development-service-export-dormant-paired-bridge-receipt",
+  "verdict": "Real synchronized pair cancels middle recovery difference without individual receipts; sequential carrier and lost detent defeat. Ordinary parity and metered transactional stage account.",
+  "bundle_sha256": "3df502e544bf029ec1c940e3e80b586d966dd26ec6747ca794b84f300ce0f2dc",
+  "bytes": 17829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
