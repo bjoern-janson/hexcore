@@ -1,0 +1,11 @@
+{
+  "ident": 2163,
+  "slug": "route-latin-cover",
+  "verdict": "Exact non-additive Latin square needs remote alphabet three rather than four; no one-shot fixed bit saving.",
+  "bundle_sha256": "ef9b2cf1bef7e595655af39c203d6b2ed02c60e043a5bffe8b854eadf11a5191",
+  "bytes": 6806,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
