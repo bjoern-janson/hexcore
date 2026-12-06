@@ -1,0 +1,11 @@
+{
+  "ident": 2534,
+  "slug": "native-dormant-operation-debt",
+  "verdict": "ordinary exact transformation compression removes ordered history only for final tasks; live material per-update work and late decoding count",
+  "bundle_sha256": "af50f3a55a975d4d3b9402a04068e448b05253dabddddb996cc7346a9447b95f",
+  "bytes": 19343,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
