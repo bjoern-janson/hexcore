@@ -1,0 +1,11 @@
+{
+  "ident": 2137,
+  "slug": "native-material-load-floor-guard",
+  "verdict": "A correctly rated real load-stop reproduces isolated feasible endpoints while preserving the intermediate floor; a misrated physical stop defeats it.",
+  "bundle_sha256": "3abb6899ac54be125d41996d6882ad3ae6b10bd41cefbb4542d12a9ade6e7ef7",
+  "bytes": 6450,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
