@@ -1,0 +1,11 @@
+{
+  "ident": 2143,
+  "slug": "native-sun-lacunary-decoder-chains",
+  "verdict": "The literal lacunary pairing geometry, not dimension alone, sets actual local price; small binary chain additivity remains explicitly unproved.",
+  "bundle_sha256": "851e1896ca0c5c2b4cb074b956558eef81bb5068e9fefa1b68108292438aeda8",
+  "bytes": 11461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
