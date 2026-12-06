@@ -2458,3 +2458,4 @@ Consolidation 212 verified 2111–2120. [Paired charged-readiness evidence](cali
 | Study | Evidence | Bounded outcome |
 |---:|---|---|
 | 2121 | [Physical support site formed by old contacts](experiments/2121-native-material-role-formed-seat/) | True complementary contact forms a usable unlabeled seat; same-role wear fails and an equivalent ordinary local latch ties. |
+| 2122 | [Dormant support under surprise reconnection](experiments/2122-native-dormant-causal-support/) | Idle computation stays sparse, but exact ordinary event-driven methods explain it; real storage, timing, loss and live contention still bind. |

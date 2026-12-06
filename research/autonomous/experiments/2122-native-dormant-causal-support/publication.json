@@ -1,0 +1,11 @@
+{
+  "ident": 2122,
+  "slug": "native-dormant-causal-support",
+  "verdict": "Idle work need not grow with stored structure under stable causal isolation; exact ordinary event-driven and local methods explain all gains, while real latency and custody remain.",
+  "bundle_sha256": "95f7a516732bc9abc8a601e0b395f6e686e7f4ee84426fb7acd09c00c18acad6",
+  "bytes": 26105,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
