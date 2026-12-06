@@ -1,0 +1,11 @@
+{
+  "ident": 2093,
+  "slug": "native-flow-frozen-priority-characterization",
+  "verdict": "Exact scoped precedence criterion specializes known Monge feasibility sequences; one global old ordering preserves broader physical plants than laminar topology under common losses.",
+  "bundle_sha256": "03468edc3745ab5e5da7a06f054c1408e90f172fc10ed7510f0af59373f02c80",
+  "bytes": 9625,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
