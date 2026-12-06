@@ -1,0 +1,11 @@
+{
+  "ident": 2519,
+  "slug": "native-deferred-destination",
+  "verdict": "ordinary delayed binding survives unchanged delivery duty; false receipt and extra storage separated",
+  "bundle_sha256": "3e955f3fe06c3c1211e82889e6349f56e3e997c629210efe1d86cc3b09725b28",
+  "bytes": 69118,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
