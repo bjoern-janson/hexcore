@@ -1,0 +1,11 @@
+{
+  "ident": 2129,
+  "slug": "native-material-use-time-freshness",
+  "verdict": "Supported at revelation is weaker than supported after actual outbound travel and mount; paid repeat refresh does not erase the worst-case physical lifetime floor.",
+  "bundle_sha256": "358301ffa871d4668a68d28c7c7fe377fa7addd943ab9746975bef6f5b4a54be",
+  "bytes": 8245,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
