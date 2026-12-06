@@ -1,0 +1,11 @@
+{
+  "ident": 2154,
+  "slug": "projected-product-joint-capacity",
+  "verdict": "Exact retention alphabet depends on projection rank; verified arithmetic distinguishes equal-rank masks.",
+  "bundle_sha256": "ac1173fda0b2f54779b32167528cc2f6d497062208ee27f88abb864d74428042",
+  "bytes": 8114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
