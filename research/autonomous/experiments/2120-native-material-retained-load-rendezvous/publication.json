@@ -1,0 +1,11 @@
+{
+  "ident": 2120,
+  "slug": "native-material-retained-load-rendezvous",
+  "verdict": "A genuinely charged rated support completes service under independently fair visits without synchronizing both bodies; actual lifetime and reaction type are essential.",
+  "bundle_sha256": "809d691f0da801d3b1d0c8093f4064dc59d8b9b2c6e4748f5aa84b35c5cdfb93",
+  "bytes": 7957,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
