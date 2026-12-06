@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 242 (through Study 2420) retires timed circuit handoff tuning. Change physical premise to persistent actual collision-based interaction with a genuine equal-mass, unlabeled control, preserving old duties. Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
+Consolidation 243 (through Study 2430) retires same-mode ready-state and fixed greedy return tuning. The next comparison tests genuinely decoupled physical receiver memory under changed contact normals, with transfer, rearm and storage explicitly paid. [Frozen next protocol](frontier/2431-protocol.md). Reconcile canonical tip, one active experiment and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 

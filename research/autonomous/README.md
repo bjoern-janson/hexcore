@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: recovered work and readiness are different states](consolidations/243.md). A receiver can capture work without remaining ready for its next old contact. Ordinary separate retention and self-funded rearm partly compose, but fastest return may spend the capacity needed for later duties.
+
+
 [Current result: identical settled logic can hide different live behavior](consolidations/242.md). Earlier genuine test evidence needs the right excitation and compatible physical response law before it can certify a changed interface.
 
 

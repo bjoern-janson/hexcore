@@ -1,0 +1,113 @@
+2421-native-development-service-export-native-collision-memory
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+[8125, [["equal", "attempted", 4375], ["equal", "completed", 4375], ["equal", "events", 8209], ["equal", "ghost_difference", 0], ["equal", "label_tracks_differ", 3675], ["equal", "old_kept_later_diff", 0], ["unequal", "ambiguous", 78], ["unequal", "attempted", 3750], ["unequal", "completed", 3672], ["unequal", "events", 4352], ["unequal", "ghost_difference", 2162], ["unequal", "label_tracks_differ", 2622], ["unequal", "old_kept_later_diff", 1192]], {"changed_later": [[0, 1, 2], [-2, -1, -2], [1, 2, 1], [["-2", "0", "0"], ["-4", "-5/3", "-2/3"], ["-6", "-10/3", "-4/3"], ["-8", "-5", "-2"]], [["-2", "0", "0"], ["-4", "-2", "-1"], ["-6", "-4", "-2"], ["-8", "-6", "-3"]]]}]
+2422-native-development-service-export-native-collision-contact-memory
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+[96, 9216, {"installed_old_t12": 6144, "joint_t1": 468, "joint_t12": 36, "later_gain": 936, "old_t1": 7968, "old_t12": 6816, "set_patch": 2496, "versus_lost": 2756}, {"old_kept_later_changed": [32, 5, [1, "2", "2", "1/2", "3/4", [["1", "3"], ["2", "2"], ["3/2", "5/2"]]], [1, "1", "1", "3/4", "7/64", [["1", "1"], ["9/8", "15/8"], ["5/4", "11/4"]]], [0, "1", "1", "1", "0", [["1", "1"], ["1", "2"], ["1", "3"]]]]}]
+2423-native-development-service-export-native-collision-recovered-formation
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+[7488, [[0, "cases", 3744], [0, "dedicated", 2184], [0, "old", 2184], [0, "preinstalled", 2184], [0, "retained", 361], [1, "cases", 3744], [1, "dedicated", 1248], [1, "old", 1248], [1, "preinstalled", 1248], [1, "retained", 0]], 36, {"actual_recovered_setting": [8, 2, 0, 1, 0, 3, 0, [true, true, true, true, "3/4", "3/8", "1/4", "1/8", "3/8"], 5], "available_but_not_usable": [8, 2, 0, 1, 2, 3, 0, [true, false, true, true, "3/4", "3/8", "0", "3/8", "3/8"]]}]
+2424-native-development-service-export-native-collision-neutral-return
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 102960 per-arm exact shortest schedules. 858 authenticated admissible parent configurations. 3 witness types.
+2425-native-development-service-export-native-collision-reservoir-backpressure
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 37800 packet flows, exact restitution, and service menus across 12600 pair conditions.
+2426-native-development-service-export-native-collision-productive-sink
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 69120 complete traces through two old loss pulses and bounded true transport.
+2427-native-development-service-export-native-collision-balanced-workport
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 25000 exact equivalent-coordinate responses, energy, and actual supports.
+2428-native-development-service-export-native-collision-workport-rearm
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 6400 first-root contact and second duty cases.
+2429-native-development-service-export-native-collision-workport-self-rearm
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+IMPLEMENTATION-NOTES.md: OK
+raw.json: OK
+verification.txt: OK
+Verified 122880 separate chronological energy and exact rearm comparisons.
+2430-native-development-service-export-native-collision-workport-repeat-duty
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+Verified 196608 sequential policies and conserved paid prefixes.
