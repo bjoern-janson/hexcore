@@ -1,0 +1,123 @@
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+fixture.json: OK
+GITHUB-PINS.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+generator.py: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+route.json: OK
+fixture.py: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+retro.json: OK
+generator.py: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+generator.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2361-native-development-service-export-directed-residue: archive + 4 internal seals and replay passed
+2362-native-development-service-export-rendezvous: archive + 4 internal seals and replay passed
+2363-native-development-service-export-shared-residue: archive + 4 internal seals and replay passed
+2364-native-development-service-export-formed-direction: archive + 4 internal seals and replay passed
+2367-native-development-service-export-productive-home: archive + 4 internal seals and replay passed
+2369-native-development-service-export-asynchronous-revocation: archive + 4 internal seals and replay passed
+2370-native-development-service-export-exhausted-permits: archive + 4 internal seals and replay passed
+7 verified studies
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+extract.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2365-native-development-service-export-carried-control: archive + 4 internal seals and replay passed
+1 verified studies
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+SEARCH-AMENDMENT.md: OK
+initial-search.py: OK
+raw.json: OK
+verification.txt: OK
+initial-capped.json: OK
+2366-native-development-service-export-mobile-recurrence: archive + 4 internal seals and replay passed
+1 verified studies
+PROTOCOL.md: OK
+GITHUB-PINS.json: OK
+fixture.json: OK
+FIXTURE-FREEZE.md: OK
+extract.py: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2368-native-development-service-export-neutral-standby: archive + 4 internal seals and replay passed
+1 verified studies
+
+Authenticated 40 canonical Git blobs against commit c76dc670a28ecae1db4890756bf91d9a3044fac8; all ten extracted archives replayed independently.

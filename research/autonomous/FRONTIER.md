@@ -2,13 +2,13 @@
 
 ## Development now takes priority
 
-Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 236](consolidations/236.md) shifts from general retention to actual reversible/irreversible physical composition. The next test asks if actual allowed old packet service can jointly export the distinction lost at the first literal coalescing action, without an extra private record or hidden alignment requirement, while keeping capacity for a late correction. Price actual packet pose, availability and travel, and compare conventional coupled routing and a paid separate record.
+Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237](consolidations/237.md) closes routine packet-window, recent-stroke and neutral-berth tuning. The next test asks if actual returned spent permits can certify the live authorization, including truthful source provenance under reordering, without a separate last-state observer. Retain the real duty and separate genuine stock renewal; compare exactly matched ordinary parity or counting. This saves only what is not already paid by the incoming physical receipt.
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [236](consolidations/236.md), through Study 2360.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2370; replay, packaging or backfill is not substantive.
-3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. In calibration now the functional medium's inability to observe an old distinction can coexist with a physically preserved outgoing packet. Real custody, goals and subsequent actuation must all be checked.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [237](consolidations/237.md), through Study 2370.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2380. Routine replay, packaging or backfill is not substantive.
+3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline
 

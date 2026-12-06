@@ -14,6 +14,8 @@ This branch holds an append-only record of the autonomous assays. Start with the
 
 [Current result: where the information goes when the medium stops needing it](consolidations/236.md). A genuine outgoing service packet can carry the distinguishing residue of a reversible reset if its legal poses and receiving space permit it. True one-way actions can remove the need for a known initial placement, at the price of losing that placement from the present state unless a real exterior record survives. Complete sequential service is a separate constraint.
 
+[Current result: actual work can carry part of its next preparation](consolidations/237.md). A genuine movement can mark an old packet or carry its own control body. This genuinely removes some separate actions but depends on physical contact, custody and time. A correct prior receipt does not certify current readiness or authorization after a real change.
+
 ## Evidence standard
 
 A completed study should ship its prospective protocol and checksum, source, seeds/configuration, raw evidence as collected, verification procedure and observed limits. Reconstructable rather than persisted draws are explicitly marked. Independent simulation does not imply independent investigators. The repository bundles preserve original scientific bytes wherever feasible. Internal workstation strings or unrelated material are excluded from public artifacts, with any differences documented rather than silently mixed into a frozen checksum.
