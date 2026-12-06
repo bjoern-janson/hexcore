@@ -1,0 +1,11 @@
+{
+  "ident": 2151,
+  "slug": "native-sun-linear-only-joint-recovery",
+  "verdict": "A linear copy of available inputs and product requires 2n field symbols for both future contracts; actual nonlinear packing genuinely saves space.",
+  "bundle_sha256": "d982fa589216274297e1ef2003594432fce6f15b680eac3fbfe1794399827395",
+  "bytes": 8184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2502,3 +2502,4 @@ Consolidation 215 verified 2141–2150. [Paired residual information evidence](c
 
 | Study | Evidence | Bounded outcome |
 |---:|---|---|
+| 2151 | [Linear-only joint recovery limit](experiments/2151-native-sun-linear-only-joint-recovery/) | Linear recording costs 2n coordinates; nonlinear packing genuinely saves under the actual dual future guarantees. |
