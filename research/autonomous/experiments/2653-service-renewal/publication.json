@@ -1,0 +1,11 @@
+{
+  "ident": 2653,
+  "slug": "service-renewal",
+  "verdict": "Ordinary accepted co-service keeps the shorter word; fixed separate duty and mere copied receipt defeat.",
+  "bundle_sha256": "13f1709b114a2e8f566a72451909f68f560e883f7b76b621860f8f47fe5e22d9",
+  "bytes": 39980,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
