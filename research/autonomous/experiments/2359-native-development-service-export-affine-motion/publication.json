@@ -1,0 +1,11 @@
+{
+  "ident": 2359,
+  "slug": "native-development-service-export-affine-motion",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "b462f5b0b63a92d8cb8dc5b2c830d614b683fe77717d14c642df2a34ab58fe66",
+  "bytes": 41356,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
