@@ -1,0 +1,11 @@
+{
+  "ident": 2152,
+  "slug": "native-sun-ring-shape-joint-record",
+  "verdict": "Actual algebra shape changes the minimum joint future record at equal source size; ordinary CRT and physical ambiguity counts explain the difference.",
+  "bundle_sha256": "9122b849f34da3eaa619cea9c238dd982af44586ba69174405f8bdbad7c0ed87",
+  "bytes": 7508,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
