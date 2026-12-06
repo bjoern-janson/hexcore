@@ -2428,3 +2428,4 @@ Consolidation 209 verified 2081–2090; [paired evidence](calibration/paired-209
 
 Consolidation 210 verified 2091–2100. [Matched standby evidence](calibration/paired-210/RESULT.md) separates physical preparation, cue and commitment. Resume at [2101](frontier/2101-protocol.md).
 | 2101 | [Unknown arrival and actual order formation](experiments/2101-native-flow-any-arrival-priority/) | Exact laminar boundary for permanent admission; even complete real contacts can erase needed order. |
+| 2102 | [Minimum real tail witnesses](experiments/2102-native-flow-tail-witness/) | Complete child cover defeats any blind contact order; available distinguishing work charges one exact minimum wave per parent. |

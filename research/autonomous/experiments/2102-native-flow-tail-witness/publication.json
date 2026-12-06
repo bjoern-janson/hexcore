@@ -1,0 +1,11 @@
+{
+  "ident": 2102,
+  "slug": "native-flow-tail-witness",
+  "verdict": "Real work can replace stable within-wave placement exactly when each parent has an available receiver outside its strict children; shortest contact bounds match.",
+  "bundle_sha256": "8c24eb525b3d7a4d96b8d2e084b1a036f6e21b2d155b1ff4d0e938987780b647",
+  "bytes": 7805,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
