@@ -1,0 +1,11 @@
+{
+  "ident": 2561,
+  "slug": "native-paid-live-exchange",
+  "verdict": "Ordinary scheduling explains paid live-exchange preparation, while 40 oracle-only cases have no common affordable pre-reveal history.",
+  "bundle_sha256": "f207da1bae532683bf95ab29a893d1b2a05907caf4a5dfaf2075495d7736fa79",
+  "bytes": 14912,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
