@@ -1,0 +1,11 @@
+2531 dab824bb572d1784d77ede442c98c41f78e23c42 138 real two-job history scopes and 5,520 independent force/time frames for both old orders
+2532 3d2ccb2decfab6328e577b116ece0fff83973ee5 640,000 separately re-enumerated graph changes; all field footprints, passive routed events, and stale-state witnesses verified
+2533 46fbfda3f8539df77120627a78131cb0106965ec 5,472 actual handoff calendars and 27,360 independently scheduled control/worker cases
+2534 f0182f08e4c2790c9e1f057c805cf32a7500cfbb 2,047 actual old words, 40 ordinary semantic states, 1,440 independent physical resource frames
+2535 08f46e901e79462e88b74a31fddc3a6c2564fc7d 1,296 actual receipt calendars, 8 sparse lag controls, and 3,888 independently colored switchover graphs verified
+2536 fe906456440890e3c2e8f24da5e9297b41f7c602 3,420 admitted six-generation physical histories, 10,260 independent conflict/label verdicts
+2537 20491e693a6019d7454f464798423b1d68e36ed6 20,481 actual prefix/suffix cuts and 409,620 independent correction-authority comparisons
+2538 ab4e092965f2560ac0ec854ecc0b7427a4e7015f 4,097 concrete cuts; 878 common final-map scopes; 4,096 independently matched witness calendars
+2539 5af1fc4bcb89235377e618493b442c9a7836ae2d 256 exact worker pairs, 14,336 independent live-time/work frontiers
+2540 9051c590477ddd08c2d552f207eae61685eb60c9 256 exact target pairs and 64,512 independent live-projection/resource frontiers
+Verified 40 pinned files; all ten independent archive replays passed.

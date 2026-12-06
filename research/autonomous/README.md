@@ -3,6 +3,8 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: work can resume on the actual reached image without reversing its prefix](consolidations/254.md). Valid receipt epoch, genuine actuators and ongoing duties still determine whether the physically reachable target can be applied.
+
 [Current result: future context can reverse which record is useful](consolidations/253.md). Useful returned evidence, valid local stock and a common contingent policy are separately necessary in the tested cases.
 
 [Current result: equally correct outputs can leave different cleanup and repair capacity](consolidations/252.md). Common approaches and available operands sometimes preserve a later move; ordinary live scheduling, routing and state constraints explain the demonstrated gains.
