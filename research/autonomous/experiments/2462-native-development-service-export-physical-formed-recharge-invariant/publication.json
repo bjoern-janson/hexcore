@@ -1,0 +1,11 @@
+{
+  "ident": 2462,
+  "slug": "native-development-service-export-physical-formed-recharge-invariant",
+  "verdict": "Exact robust recharge envelope; physical old current can forbid starting",
+  "bundle_sha256": "24d14c7bffc4b5fc3e7c051068103449b77fea417b4dafd5302410af78ea8503",
+  "bytes": 13682,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
