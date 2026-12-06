@@ -1,0 +1,11 @@
+{
+  "ident": 2158,
+  "slug": "overflow-port-transfer",
+  "verdict": "Fixed ordinary overflow matches 14,376 three-stroke wins on a genuine extra active reserve; no two-stroke coverage.",
+  "bundle_sha256": "2f657c5edc3e8b0ae4e45c5cab5fb651da159802fc266c11ffbf24e783214395",
+  "bytes": 176440,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
