@@ -1,0 +1,11 @@
+{
+  "ident": 2088,
+  "slug": "native-sun-source-local-algebra",
+  "verdict": "Explicit local Frobenius multiplication and compatible known lower theorem show the glued bare source ordinary rank exactly 203; global tensor rank still unverified.",
+  "bundle_sha256": "bba6fd7c203de91e4dcc865079b09615f8c714d93ced7a6e8c0d118833e17b8d",
+  "bytes": 11468,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
