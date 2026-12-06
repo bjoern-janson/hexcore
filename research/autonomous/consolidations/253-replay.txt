@@ -1,0 +1,11 @@
+2521 6a3a1d8d7f51abf747b29650677d98097930f3ec 14,400 two-epoch continuing fixtures and 115,200 independent live-event verdicts
+2522 5138a6ffd2344e73a31a2895e3e3376e059a0711 9,000 rotor history fixtures and 81,000 independent grouped-stroke verdicts
+2523 75cb03d185234bc5a06a220c864eb1614f548442 780 exact trace/fault classes; 3,180 independently scheduled resource frames, including 27 request menus each
+2524 e56a01ff03809ce6e2fcfacab8a894ec192de0db 122,112 physical old-to-late cases independently re-enumerated; all exact observation-policy costs and capacity counterexamples matched
+2525 bfa1cd77f15b96df21e654cd8a57e4a95fc4adc0 72 exact retention/time scopes; all read-safe sets and minimum alphabet covers independently verified
+2526 da5c7bd236ea13659336288f59e6b6f2e602a213 64 exact returned-stamp scopes; 768 original-duty calendars with 26,880 independent terminal mask comparisons
+2527 35fde3c1cbaa77d6bc2e71f17fcc791a8e0a07a1 225 timeless exact channel grids and 18,000 independent timed policy comparisons
+2528 f63561e579a86ba51453b7174c80fb53d6735e14 25,920 independent physical profiles; 181,440 two-duty strategy verdicts
+2529 8737e9f779f9ad5257c653bb5ac90b74d85d8831 41,472 independent three-world profiles; 331,776 exact constrained strategy menus
+2530 de6eee8909819f5b267f111be0636fe091dd5223 648 exact post-preparation profiles and 41,472 independently compiled path-report portfolios
+Verified 40 pinned files; all ten independent archive replays passed.

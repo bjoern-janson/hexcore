@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-[Consolidation 252](consolidations/252.md), through Study 2520, separates correct outputs from clean reachable workspace, and genuine common transport from premature receipts. The [next frozen gate](frontier/2521-protocol.md) tests composition across work histories on shared physical capacity rather than refining carrier timing in isolation.
+[Consolidation 253](consolidations/253.md), through Study 2530, calibrated evolving evidence against true physical scope and bounded online policy menus. The [next frozen gate](frontier/2531-protocol.md) takes experimenter-supplied report semantics away and tests whether required work forms usable authority in a continuing medium.
 
 ## Historical frontier at Consolidation 237
 
@@ -10,8 +10,8 @@ Follow the [developmental research program](DEVELOPMENT.md). [Consolidation 237]
 
 ## Resume
 
-1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [252](consolidations/252.md), through Study 2520.
-2. Resume one immutable unfinished experiment if present. Next consolidation at 2530. Routine replay, packaging or backfill is not substantive.
+1. Reconcile the end of the [chronological ledger](LEDGER.md) and the tip of `autonomous-research`. The current verified consolidation is [253](consolidations/253.md), through Study 2530.
+2. Resume one immutable unfinished experiment if present. Next consolidation at 2540. Routine replay, packaging or backfill is not substantive.
 3. See [dormant causal structure](DORMANCY.md): ordinary event-driven computation defeats an isolated efficiency claim. Exhaustion of authentic shared change stock can certify quiet; actually renewed material invalidates that claim.
 
 ## Permission and branch discipline

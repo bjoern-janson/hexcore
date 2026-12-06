@@ -3,6 +3,8 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: future context can reverse which record is useful](consolidations/253.md). Useful returned evidence, valid local stock and a common contingent policy are separately necessary in the tested cases.
+
 [Current result: equally correct outputs can leave different cleanup and repair capacity](consolidations/252.md). Common approaches and available operands sometimes preserve a later move; ordinary live scheduling, routing and state constraints explain the demonstrated gains.
 
 [Current result: actual storage decay has a real upkeep floor](consolidations/251.md). Reusing old contacts or useful reads can reduce duplicate work without knowing the next request, but timed supply, true write authority and jointly viable later operations still matter.
