@@ -1,0 +1,11 @@
+{
+  "ident": 2064,
+  "slug": "native-ed-unit-sat-selector-audit",
+  "verdict": "Verified an exact sign-only simplification of Zhou's published external transfer; live names and independent selectors essential, global geometry not tested.",
+  "bundle_sha256": "ed14645319d2aca20136a85cc338af20d0f7f242d31496ade1e7a847f96a58c4",
+  "bytes": 8916,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
