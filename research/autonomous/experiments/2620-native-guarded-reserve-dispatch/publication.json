@@ -1,0 +1,11 @@
+{
+  "ident": 2620,
+  "slug": "native-guarded-reserve-dispatch",
+  "verdict": "True co-dispatch increases individually favorable branches but no robust set; generic earlier preparation truly helps causal joint protection.",
+  "bundle_sha256": "117b1ca1a79d38a14546cb709223284c214f167a844f368ee83166b02bab1176",
+  "bytes": 18775,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
