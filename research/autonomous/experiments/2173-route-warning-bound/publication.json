@@ -1,0 +1,11 @@
+{
+  "ident": 2173,
+  "slug": "route-warning-bound",
+  "verdict": "J\u22122 ticks of authentic warning are tight for J unit old carriers and terminal-only causal data.",
+  "bundle_sha256": "60e26de4f1b5bc51e0086f1a9ff9c367e80f9018192376d2d6d7a2f5451924b5",
+  "bytes": 70751,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
