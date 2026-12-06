@@ -1,0 +1,11 @@
+{
+  "ident": 2474,
+  "slug": "native-development-service-export-adaptive-stream-safe-excitation",
+  "verdict": "Ordinary paid reference excitation can separate continuing old signals in time; overlap, late read and terminal physical limits defeat it. Fixed schedules match contingent first-action cost here.",
+  "bundle_sha256": "cb7fb17564f918e07302f99d5fe5adebbe238de2eb67ebb11f2ae2121824f371",
+  "bytes": 14234,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2835,3 +2835,4 @@ Consolidation 220 verified studies 2191–2200. [Paired repeated-trace and polar
 | 2471 | Same-medium causal streaming adaptation and real quiet evidence | Negative on repeat | Tiny sign update can lose to doing nothing across genuine recurrence; ordinary filters stronger, blind mix alias exact. | [Evidence](experiments/2471-native-development-service-export-adaptive-stream-identifiability/) |
 | 2472 | Checked streaming witness basis | Exact conventional elimination matches full checked epoch, but contradiction checks and stale failures remain |
 | 2473 | Live signal alphabet and comparator correction | Correct 2471 hidden-echo leak; ordinary provided-grammar filters account for improvement |
+| 2474 | Protected active reference excitation | Paid prompt probe breaks alias only under scoped drift and live-timing assumptions; ordinary fixed schedule matches |
