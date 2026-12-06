@@ -2,7 +2,7 @@
 
 ## Current developmental gate
 
-Consolidation 239 (through Study 2390) closes spacer and reader-race tuning. The next controlled comparison tests whether an actual permitted physical move can supply the needed vacancy observation while independently continuing the old duty. Follow [DEVELOPMENT.md](DEVELOPMENT.md) and [the ledger](LEDGER.md), reconcile canonical tip, keep one active experiment.
+Consolidation 240 (through Study 2400) tests physical use-before-forget without pretending eliminated information died at no cost. Next use two genuinely successive real later requests on a single paid rack. Reconcile canonical tip, one active experiment, and [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Historical frontier at Consolidation 237
 

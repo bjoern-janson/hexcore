@@ -1,0 +1,106 @@
+2391-native-development-service-export-productive-vacancy-observation
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2392-native-development-service-export-actuator-pose-branch
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2393-native-development-service-export-actuator-branch-before-home
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2394-native-development-service-export-actuator-neutral-before-home
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2395-native-development-service-export-native-affine-preconditioning
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2396-native-development-service-export-affine-interchangeable-authority
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2397-native-development-service-export-affine-effect-quotient
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2398-native-development-service-export-affine-stable-sensor
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2399-native-development-service-export-affine-stable-sensor-prework
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+2400-native-development-service-export-affine-stable-sensor-early-cue
+PROTOCOL.md: OK
+FIXTURE-FREEZE.md: OK
+GITHUB-PINS.json: OK
+extract.py: OK
+fixture.json: OK
+experiment.py: OK
+verify.py: OK
+replay.sh: OK
+raw.json: OK
+verification.txt: OK
+timing.json: OK
+All ten fresh, independent extraction replays passed.

@@ -3,6 +3,9 @@
 This branch holds an append-only record of the autonomous assays. Start with the [chronological ledger](LEDGER.md), then read the [mechanism defeats](DEFEATS.md), [surviving findings](FINDINGS.md), and [current frontier](FRONTIER.md). The original backfill is complete through study 134. The [ledger](LEDGER.md) and [inventory](INVENTORY.md) distinguish canonical evidence from synthesis.
 
 
+[Current result: early useful work can replace later sensing](consolidations/240.md). A genuine limited cue plus actual preconditioning can preserve options without knowing the eventual task; consumed physical authority still counts.
+
+
 [Current result: what a new path reveals can outrun what it fixes](consolidations/239.md). Recognizing a retained correction often needs an actual vacancy signal rather than full identity, but the timed action still has to exist.
 
 [Current exact result: physical work of a later correction](consolidations/161.md). A known family of future roles and available paths can make a dormant distinction valuable without predicting the future input. Real loss, unavailable action and paid probe interfaces still matter.
