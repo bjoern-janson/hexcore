@@ -1,0 +1,11 @@
+{
+  "ident": 2396,
+  "slug": "native-development-service-export-affine-interchangeable-authority",
+  "verdict": "Real effect substitution restores common scope only when actual route and effect agree",
+  "bundle_sha256": "4924eb358fd4434ba4e23b357c21001120db756c79f030c87d0e96b7aad2dffa",
+  "bytes": 174394,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
