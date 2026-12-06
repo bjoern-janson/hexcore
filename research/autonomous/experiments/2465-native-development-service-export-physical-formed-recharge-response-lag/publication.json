@@ -1,0 +1,11 @@
+{
+  "ident": 2465,
+  "slug": "native-development-service-export-physical-formed-recharge-response-lag",
+  "verdict": "True delayed feedback can miss old physical duty; headroom must exist before response",
+  "bundle_sha256": "321a3fed679834a3a244f9e1ffbd5d59628656fb46a1fd4e6733cc987d704ce0",
+  "bytes": 12959,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
