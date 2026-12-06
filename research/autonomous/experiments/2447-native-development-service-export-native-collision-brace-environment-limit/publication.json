@@ -1,0 +1,11 @@
+{
+  "ident": 2447,
+  "slug": "native-development-service-export-native-collision-brace-environment-limit",
+  "verdict": "Physical constraint substitutes a message by supplying an actual reaction path",
+  "bundle_sha256": "0e76bc6ce44f0e62d2d4f101a0c2a0267380d52fd1047299c9b041fc00c05bbd",
+  "bytes": 18245,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
