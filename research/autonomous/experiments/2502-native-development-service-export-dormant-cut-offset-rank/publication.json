@@ -1,0 +1,11 @@
+{
+  "ident": 2502,
+  "slug": "native-development-service-export-dormant-cut-offset-rank",
+  "verdict": "Cut history projection rank bounds abstract storage, while collecting enough local receipt signs can require every independent bridge. Specific parity may survive inaccessible full history.",
+  "bundle_sha256": "6fd156f1ab7141fa0a9b01f0cdcec844d8cc73af8bd381d5432fb7b6e363c46a",
+  "bytes": 11121,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
