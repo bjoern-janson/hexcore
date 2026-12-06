@@ -1,0 +1,11 @@
+{
+  "ident": 2604,
+  "slug": "native-work-ordinal-release",
+  "verdict": "Real co-seating bound needs both holds and shared restriction, and cannot guarantee calendar time or next work; actor-fair loops verified.",
+  "bundle_sha256": "d859b4162855cb145bc1e7304aa08b9fc9a5a2b428375a1f79940fad7bd3e6af",
+  "bytes": 10741,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
