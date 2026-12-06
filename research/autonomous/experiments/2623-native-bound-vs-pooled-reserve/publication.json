@@ -1,0 +1,11 @@
+{
+  "ident": 2623,
+  "slug": "native-bound-vs-pooled-reserve",
+  "verdict": "Real aggregate insufficient for ordered signs; physical standby allows selective true evidence but temporarily spends independent new power.",
+  "bundle_sha256": "3ad923e48fa5839fee74857f6fc83aeda10f65beb28d202584b6b351b1aba031",
+  "bytes": 24272,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
