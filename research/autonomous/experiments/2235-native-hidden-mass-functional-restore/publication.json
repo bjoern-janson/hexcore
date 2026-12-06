@@ -1,0 +1,11 @@
+{
+  "ident": 2235,
+  "slug": "native-hidden-mass-functional-restore",
+  "verdict": "mixed",
+  "bundle_sha256": "3e700888662bba99b6eda17385fbf17299ad449b9f4eb5564dfee56f5567b021",
+  "bytes": 20184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
