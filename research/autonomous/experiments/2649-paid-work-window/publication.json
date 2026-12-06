@@ -1,0 +1,11 @@
+{
+  "ident": 2649,
+  "slug": "paid-work-window",
+  "verdict": "Quiet currently is insufficient; ordinary same-authority time scheduling matches.",
+  "bundle_sha256": "506763136907a90ee4c1116a02ac34d9177122f018703eab551ed84bdd613fbb",
+  "bytes": 12265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
