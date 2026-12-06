@@ -1,0 +1,11 @@
+{
+  "ident": 2314,
+  "slug": "native-development-passive-role-reserve",
+  "verdict": "Bounded exact",
+  "bundle_sha256": "b8f84ce363e45a77e01c992c610525404f6b15e052559606c65210dfa5c6c6e1",
+  "bytes": 58363,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
