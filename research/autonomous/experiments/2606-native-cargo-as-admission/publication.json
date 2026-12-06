@@ -1,0 +1,11 @@
+{
+  "ident": 2606,
+  "slug": "native-cargo-as-admission",
+  "verdict": "Genuine destination-only unloading and passive matched mouths replace early permission and retirement; same geometry blocks later lawful C visit.",
+  "bundle_sha256": "69f8a17bb66f5de7b2883ed9cb0b8ce68d4a2a12f7bff6bbe7e39088038ae07a",
+  "bytes": 10089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

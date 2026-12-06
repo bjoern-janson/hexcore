@@ -1,0 +1,3 @@
+# 2606 · Can doing the old delivery physically permit the new job?
+
+Replace the separate stage-permission and closure in 2605 with a material carrying constraint during a genuine old delivery. Ask whether actual deposit at the required place can both allow entry to the next hold and make repetitive old entry physically impossible, with no controller reading a success label. Measure how much of the excluded actuation and memory has moved into independently supplied geometry, delivered stock, and old work; don't count a stage where an empty holder can sneak past after abandoning its old cargo. Continuing reach of the subsequent named C visit remains part of the desired contract.
