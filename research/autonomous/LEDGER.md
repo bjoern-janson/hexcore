@@ -2391,3 +2391,4 @@ Consolidation 206 verified 2051–2060 and distinguished truthful evidence, safe
 | 2070 | [Common physical route defeats diagnosis](experiments/2070-native-boxoban-productive-observation/) | One exact ordinary 37-tick route beats the retained diagnostic policy and survives a true paired blockage; no fault identification necessary in scope. |
 
 Consolidation 207 verified 2061–2070. A common physical program can remove diagnosis; [the paired archive and live motion comparison](calibration/paired-207/RESULT.md) bounds local commutation. Resume at [2071](frontier/2071-protocol.md).
+| 2071 | [Rigid cart swept footprint](experiments/2071-native-rigid-cart-footprint/) | Real same-state swaps cover some paired changes; endpoint-only swept geometry falsely certifies existence and tighter deadlines. |

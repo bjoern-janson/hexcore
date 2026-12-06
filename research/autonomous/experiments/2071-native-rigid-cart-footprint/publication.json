@@ -1,0 +1,11 @@
+{
+  "ident": 2071,
+  "slug": "native-rigid-cart-footprint",
+  "verdict": "The actual swept footprint defeats many apparent endpoint-only moves; strict local exchange rescues some but does not replace general physical planning.",
+  "bundle_sha256": "cd80e2fa626206a1a1c63c2450f5237e7d89b3c57644aa20d94bde5aed31a844",
+  "bytes": 54677,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
