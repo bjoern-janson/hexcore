@@ -1,0 +1,11 @@
+{
+  "ident": 2199,
+  "slug": "sun-source-erased-unit",
+  "verdict": "Recorded powers recover an erased unit exactly when true supports cover; a residue-only exponent fails literal nilpotence.",
+  "bundle_sha256": "cc2c119cc4cf64af7a13c26fa22f2406ae29d274ccbe579db9dcb0a9d40ed5d0",
+  "bytes": 129487,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
