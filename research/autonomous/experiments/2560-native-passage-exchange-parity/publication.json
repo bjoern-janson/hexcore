@@ -1,0 +1,11 @@
+{
+  "ident": 2560,
+  "slug": "native-passage-exchange-parity",
+  "verdict": "A restored one-way plant with one vacancy forbids odd labeled exchanges; two vacancies can pay the parity bill.",
+  "bundle_sha256": "06655aa32e545f32bf2317f06296755c7fbc117d71058b06ebc6fbcc24735f6d",
+  "bytes": 175219,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
