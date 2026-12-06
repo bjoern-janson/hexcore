@@ -1,0 +1,9 @@
+# 2238 · Physical demand can allocate reserve, but usable supply needs head
+
+Study 2237 needed an explicit orientation bit to split an ideal shared pool safely for simultaneous demands in mirrored worlds. In the declared passive equilibrium comparator, each real hook takes material according to its actual level. An external read of orientation is no longer needed. This is not a free replacement: sufficient static source head is a separate physical resource.
+
+With unit areas, total positive deficit D and largest requested level q* among deficient hooks, full passive delivery requires both actual reserve R≥D and H+R−D≥q*. If there are no deficits, no reserve is required. The first inequality is conservation; the second is the source head after it has really transferred D. Consequently spare material left in the source can pay part of the head shortfall; it is not also delivered material.
+
+Among 39 positive quarter-grid schedules per demand regime, at the tested head of four the passive network matches the fully informed ideal material cost in every case. For the simultaneous family it then uses less material than the ideal **blind** dispatcher in all 39. At head two, just 11 match that informed bound and the other 28 need more material even than the blind dispatcher. At head zero or one, all 39 are worse than the blind dispatcher. Single-hook results retain the head requirement but no orientation premium to eliminate.
+
+An independent piecewise-linear equilibrium solver checks mass balance and the literal failing equilibrium below each required capacity. This is reversible clipped quasistatic allocation with supplied local caps and actual elevation/head. It does not characterize irreversible check-valve history, physical pumping costs, finite delivery time, or autonomous sensing in an actual device. The result relocates the orientation decision into a real local physical relation without eliminating the supply/head/topology needed to act.

@@ -1,0 +1,11 @@
+{
+  "ident": 2238,
+  "slug": "native-hidden-mass-passive-routing",
+  "verdict": "mixed",
+  "bundle_sha256": "9bd2e7c0fc7e85f088a89cbda6ff4a852e1e7c4e2036d81f630bb23c3473cb2b",
+  "bytes": 40861,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
