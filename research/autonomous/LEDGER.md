@@ -2389,3 +2389,5 @@ Consolidation 206 verified 2051–2060 and distinguished truthful evidence, safe
 | 2068 | [First-contact route warrant](experiments/2068-native-boxoban-first-contact-warrant/) | Old literal paths need only first-contact reads plus untouched duties; ordinary symbolic validation ties, real new occupancy defeats. |
 | 2069 | [Paid route portfolio choice](experiments/2069-native-boxoban-portfolio-early-proof/) | One of eight boards benefits from a check in its feasible archive family; simultaneous changes can defeat each previously safe option. |
 | 2070 | [Common physical route defeats diagnosis](experiments/2070-native-boxoban-productive-observation/) | One exact ordinary 37-tick route beats the retained diagnostic policy and survives a true paired blockage; no fault identification necessary in scope. |
+
+Consolidation 207 verified 2061–2070. A common physical program can remove diagnosis; [the paired archive and live motion comparison](calibration/paired-207/RESULT.md) bounds local commutation. Resume at [2071](frontier/2071-protocol.md).

@@ -579,3 +579,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A true positive service receipt may leave none of the necessary sensor margin; a squared comparison can cost more actual energy than two signed reads. Swapping the real productive roles to measure gain can interrupt service.
 - Accurate signed differential or actual old work quantity can forget the original sum phase. Even known exact pair and sign cannot re-create already consumed physical energy; a passive gain is a real action, not an inferred label.
 - In the external calibration, sharing independent internal selectors is not equivalent to including actual shared exterior payload wires. Do not equate exact pointwise operators with marginal passing totals or uniformly occupied output addresses. [Consolidation 206](consolidations/206.md).
+
+## 207 · Defeated substitutions
+- Unlabeled callable artifacts are not guaranteed recognizable after actual remount. Taking a physical output as an unordered set cannot answer a future named request.
+- Old rearranged endpoints are not an executable harness. A single maintained plane cannot preserve arbitrary connecting orders while all required old cords remain attached.
+- A single unchanged-name polarity test does not solve general distinctness just by selecting the bits jointly. The separately verified sign-only reduction uses different true comparison records.
+- An archived pool's lack of a safe route is not a physical impossibility, and a perfectly revealing probe needn't be useful if broader conventional search discovers one affordable common action. [Consolidation 207](consolidations/207.md).

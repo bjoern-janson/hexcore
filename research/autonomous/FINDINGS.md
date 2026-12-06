@@ -560,3 +560,9 @@ A carried relative key can replace some central locking limits, but requires phy
 - A genuine positive receipt can replace a separate presence check where the measured contrast has proven common gain and sign scope. True compared signals can share an actual receiver to remove an unknown gain without measuring it independently, but physical routing and continuing power remain.
 - Sharp actual energy bounds distinguish per-world alternatives, true common preconfiguration and genuinely simultaneous demands. Knowing both currently feasible endpoints does not give a feasible intermediate supporting state.
 - Signed missing-address cancellation removes one distinctness tensor use under the exact model and preserved independent selectors; no external bound is applied to Hexcore. [Consolidation 206](consolidations/206.md).
+
+## 207 · Surviving scopes
+- A genuinely callable artifact can preserve options without predicting the request, provided the mapping and authority actually survive. A simple task quotient can make unresolved identities harmless without identifying the full map.
+- Actual first contact fixes later replay reads for a literal path under its pinned contract. Verification and physical enactment stay separate; ordinary symbolic propagation matches the witness.
+- Searching for a joint physical route can remove the task's need for observation. Some newly valid routes come from a single true old-state commutation, but independent geometry often needs a nonlocal change.
+- The narrower external sign-only encoding and explicit witness cost are supported locally, not generalized to the imported geometry. [Consolidation 207](consolidations/207.md).

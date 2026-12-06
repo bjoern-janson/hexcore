@@ -647,3 +647,6 @@ Latest verified [Consolidation 205](consolidations/205.md) ends at 2050. Resume 
 
 ## Current: 2061, can old work expose a genuinely reusable operation?
 Latest verified [Consolidation 206](consolidations/206.md) ends at 2060. Resume the [frozen 2061 protocol](frontier/2061-protocol.md) using an independent finite transducer and real callable authority, separated from old receipts and future unknown relabel. Compare exact conventional planning and causal holdout, predeclare defeat for supplied operator structure. Next consolidation at 2070; routine replay is not a study. External global coefficient verification remains unresolved.
+
+## Current: 2071, does local commutation survive the cart's real footprint?
+Latest verified [Consolidation 207](consolidations/207.md) ends at 2070. Resume the [frozen 2071 protocol](frontier/2071-protocol.md). Search genuine wider occupied geometry, alternate orientation costs and available common motions before adding a recognizer or asserting a new footprint law. Next consolidation at 2080. Upstream external geometric and competing source-to-map certificates remain unresolved.
