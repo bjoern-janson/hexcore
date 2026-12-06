@@ -1,0 +1,11 @@
+{
+  "ident": 2115,
+  "slug": "native-material-robust-event-age",
+  "verdict": "A genuinely independent small elapsed track can complement a damaged event count on composite profiles; exact detection and failures follow physical residue spacing.",
+  "bundle_sha256": "d5dc62120bacb7ad8661ab746a099ef209526d6434c12519146b2e3ee53ba56c",
+  "bytes": 6637,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
