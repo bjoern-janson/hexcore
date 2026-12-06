@@ -1,0 +1,11 @@
+{
+  "ident": 2633,
+  "slug": "native-co-product-drain",
+  "verdict": "One genuine old combined output can replace separate observations if physically downstream of all use. Independent product assembly creates a deadline cost, ordinary barrier ties.",
+  "bundle_sha256": "6a8d700f8f79b1159fd23882ea5d491cc76c373aafb51d4077e77be7933976c8",
+  "bytes": 54002,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
