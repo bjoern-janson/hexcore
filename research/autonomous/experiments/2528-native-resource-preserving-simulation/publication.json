@@ -1,0 +1,11 @@
+{
+  "ident": 2528,
+  "slug": "native-resource-preserving-simulation",
+  "verdict": "same information mapping needs a resource-preserving read; pooled scalar work falsely grants authority",
+  "bundle_sha256": "f8ab6120f54afef40c33f89c049b1de2e2a2be0ce3e2a1f83a7b9f507557a372",
+  "bytes": 71025,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
