@@ -1,0 +1,11 @@
+{
+  "ident": 2123,
+  "slug": "native-material-monotone-support-state",
+  "verdict": "One order-preserving material scalar cannot certify two roles under repeats; verified alternation relocates the requirement into actual contact order.",
+  "bundle_sha256": "b22645070823e446a05a117206dd0c81dd49c36adff80043963052e5fbafb280",
+  "bytes": 6329,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
