@@ -1,0 +1,11 @@
+{
+  "ident": 2532,
+  "slug": "native-structural-negative-dependency",
+  "verdict": "real predecessor wake matches ordinary negative trace; reverse-topology and entry sentinel price it",
+  "bundle_sha256": "1a322faeb312a776639959b4820cd8f18cb14e53e64c6b86185398b011cd2d63",
+  "bytes": 10724,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
