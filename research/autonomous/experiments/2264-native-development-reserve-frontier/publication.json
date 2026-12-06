@@ -1,0 +1,11 @@
+{
+  "ident": 2264,
+  "slug": "native-development-reserve-frontier",
+  "verdict": "Bounded negative",
+  "bundle_sha256": "27c4460f7862a9d654daa841f4f02bf2bb04b431776633612989c87739eb2ab6",
+  "bytes": 143477,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
