@@ -1,0 +1,11 @@
+{
+  "ident": 2217,
+  "slug": "native-side-information-consumption",
+  "verdict": "mixed",
+  "bundle_sha256": "4711dd58719d43239ede778683ce8b9929e3899a8b33ae2f5c826c5c52d6433c",
+  "bytes": 7907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
