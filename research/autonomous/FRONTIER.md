@@ -1,5 +1,9 @@
 # Research frontier
 
+## Development now takes priority
+
+Follow the [developmental research program](DEVELOPMENT.md): advance a saved state through a sequence of challenges instead of replacing the fixture. The remaining 2261 route-work calculation is a bounded closure of Consolidation 226, not a new independent direction. Thereafter use one active developmental checkpoint and only run mechanism tests to resolve concrete developmental bottlenecks.
+
 ## Resume
 
 1. Read the newest rows of the [chronological ledger](LEDGER.md) and check the tip of `autonomous-research`. The current verified consolidation is [226](consolidations/226.md), through Study 2260.
