@@ -1,0 +1,11 @@
+{
+  "ident": 2372,
+  "slug": "native-development-service-export-circulating-authorization",
+  "verdict": "Recycled permits invalidate single-source parity; four states suffice and are needed for unrestricted singleton renewal",
+  "bundle_sha256": "321ebfcdac8e4e21faf62c2502b5cf01f2f371fcc2387e4fcab6e6998cd90337",
+  "bytes": 23380,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
