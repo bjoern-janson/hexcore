@@ -1,0 +1,11 @@
+{
+  "ident": 2087,
+  "slug": "native-sun-whitebox-local-product",
+  "verdict": "Access to true separately bounded factors replaces 15 scalar nodes with 13 bilinear products of a local truncated product. Local bound and global claim remain distinct.",
+  "bundle_sha256": "f12a6e3f21fe7797b5a4b11a8c64af27dead8297c4d404a0c937e7e48f689322",
+  "bytes": 10162,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
