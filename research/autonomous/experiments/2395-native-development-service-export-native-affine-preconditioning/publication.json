@@ -1,0 +1,11 @@
+{
+  "ident": 2395,
+  "slug": "native-development-service-export-native-affine-preconditioning",
+  "verdict": "Early branch-specific physical work can coalesce old words but retains which real actuator was spent",
+  "bundle_sha256": "f9b600bb56908936dad9c462f7ae3f34cf32f8ae446f1e3f35256a65d583621d",
+  "bytes": 137909,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
