@@ -1,0 +1,3 @@
+# Study 3253 — Returning real capacity from an interior tombstone under live old addresses
+
+Take the verified resident-span/logical-load split literally. An interior dead item no longer counts as live, but an ordinary tail writer cannot append into that vacancy without a real route or stable shifting. Test whether a physically earned local detachment port can return stock while preserving both old demand order and old address commitments. Compare ordinary fixed-tail compaction and ordinary indexed free-list with identical torque, time, reads, write slots and routing. Do not equate aggregate spare space to affordable new admissions.

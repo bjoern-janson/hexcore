@@ -1,0 +1,11 @@
+{
+  "ident": 3253,
+  "slug": "native-interior-vacancy-needs-access-and-order",
+  "verdict": "A released site is not append authority without a route and order",
+  "bundle_sha256": "03251206576c5621faa85c67ae050804d38ae131d97f85170e678f26b9c8b606",
+  "bytes": 9500,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

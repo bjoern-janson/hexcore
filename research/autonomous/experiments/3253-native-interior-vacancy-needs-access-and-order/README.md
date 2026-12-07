@@ -1,0 +1,5 @@
+# Study 3253 — A real hole still needs a way in and a place in line
+
+Releasing a dead interior carrier can return storage, but a tail-only writer still cannot use the hole while old anchored positions must stay put. With actual local indexed access to only the removed site and one paid ordering-descriptor step where needed, joint old service plus new append succeeded in 312 four-tick configurations, versus 106 with ordinary stable tail shifts. Wider ordinary indexed access reached 376. The preinstalled descriptor control reached all 376 by tick two instead of three, with the same four-tick reach. No claim that equal route authority or spare installed descriptors are free.
+
+These are 576 bounded plant configurations with one physical action per tick, real anchor restrictions, exact earlier delivery deadlines and strictly ordered old jobs. Physical location and logical order are distinct states; using a hole physically does not make the new job oldest. Independent complete plan recursion agreed on 2,880 mode deadlines. See FIXTURES.md and sh replay.sh.
