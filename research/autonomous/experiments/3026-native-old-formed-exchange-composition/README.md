@@ -1,0 +1,5 @@
+# Study 3026 — Two genuine earlier clips can compose, but equal fixed clips beat them
+
+In the small physical tool-and-rail model, two independently owed real earlier exchanges leave at most two physically usable clips. The formed hardware executes 96 unfamiliar, directed three-cycles within four ticks per rail condition, versus 120 for the strongest globally picked equally stocked fixed hardware and 72 for the preregistered random placement. The ordinary same placement reference gives exactly 96. Removing the latter actual clip leaves zero. Extra real stocked hardware serves 576. Removing a tool-motion edge in this small intact-square family does not affect the measured counts at these deadlines.
+
+This is conventional composition of stocked local operators, not a relevance detector or superior developmental mechanism. Earlier actual approach/installation and late true tool motion and held terminals have been accounted for. Independent literal finite replay verifies 360 cases and the strongest fixed ranking. Run `sh replay.sh` (Python 3 only).

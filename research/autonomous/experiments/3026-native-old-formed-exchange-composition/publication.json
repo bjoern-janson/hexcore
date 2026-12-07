@@ -1,0 +1,11 @@
+{
+  "ident": 3026,
+  "slug": "native-old-formed-exchange-composition",
+  "verdict": "Actual old pairs form broader operator, but strongest equal fixed stock wins.",
+  "bundle_sha256": "5ac3c2147436b343dbad27ec22ef907a152734aa8808084c6e64789d72e91d72",
+  "bytes": 51154,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
