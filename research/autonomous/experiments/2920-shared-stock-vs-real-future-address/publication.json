@@ -1,0 +1,11 @@
+{
+  "ident": 2920,
+  "slug": "shared-stock-vs-real-future-address",
+  "verdict": "Matched fixed material allocation and addressed geometry; past hedge misses feasible future receipt, ordinary exact enough.",
+  "bundle_sha256": "3d4bece3f07e23db271eb65ffc67f47922b8aaf2d6a5e3c81e326621b10cda9b",
+  "bytes": 7814,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

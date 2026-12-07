@@ -3335,3 +3335,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2917 | [Neutral future options can lose live old duty](experiments/2917-neutral-options-lose-live-old-duty/) | Real shared old link shrinks both present admissibility and future options; conditional paid geometry only. |
 | 2918 | [One body with distinct loaded contacts](experiments/2918-shared-body-distinct-contact-loads/) | Shared physical body reduces stock but force/moment limits invalidate individually successful load pairs. |
 | 2919 | [Physical balance can miss the actual address](experiments/2919-balance-misses-real-address/) | Fixed/physical moment minimize 192 vs real legal adjustment 324; native balance is not the new addressed operation. |
+| 2920 | [Same force stock and actual future address](experiments/2920-shared-stock-vs-real-future-address/) | Same old-consistent stock, actual known prior fit transfer before heldout, force balance not new address. |
