@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3276](experiments/3276-native-rerouting-can-help-multi-step-custody-without-new-arcs/)
+- Latest study: [3277](experiments/3277-native-local-live-edits-do-not-reproduce-atomic-switch/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `0cea5519ffe5e467ea691413f2e95c02973e4a8cfe0c9dda64fc647f11e8f07f`
+- Latest evidence SHA-256: `69fd9b7eb16b7c01f2428a2c075c179e1c9ba361aaeba98873fe0d514d2a38fa`
 
-An actual once-only reassignment preserving spare position and owner sped 259 cases at one real setup tick, including 179 newly feasible; no claim that live atomic switch is free or emergent.
+Unit local edits reproduced only nine of 24 selected eventual atomic gains. A genuinely wider reserved edge helps more, but can change the final repair plant as well as setup.
 
-**Next study 3277:** Replace supplied atomic old-route reassignment with real local route-role changes under continuous incumbent delivery and maintained custody. Check which of these gains can actually be built safely.
+**Next study 3278:** Require borrowed edge width to be removed before repair, preserving both old paths and custody at every edit. Separate assistance to reconfiguration from truly different standing capacity.
