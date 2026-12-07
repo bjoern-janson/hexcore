@@ -1,0 +1,11 @@
+{
+  "ident": 2823,
+  "slug": "common-mode-erases-rule54-signal",
+  "verdict": "Paid differential reference produces zero valid timing truth tables even in fresh cases; both reference and test wave get identical desired collision delay.",
+  "bundle_sha256": "750d29e8e9a3e175dbe1ecc2bbd55b01d6b7dd263f51a12db4dad3f58b41688f",
+  "bytes": 20342,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

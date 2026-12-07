@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2822](experiments/2822-rule54-timing-gate-under-old-traffic/)
+- Latest study: [2823](experiments/2823-common-mode-erases-rule54-signal/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `6c799b2c3456611620a002ab47a0bf5e6a0f7680f41485f793a770c5863002bc`
+- Latest evidence SHA-256: `750d29e8e9a3e175dbe1ecc2bbd55b01d6b7dd263f51a12db4dad3f58b41688f`
 
-Reversible Rule 54 old traffic preserves directional delivery counts but generally disrupts a fresh-vacuum deadline gate. Central erasure recovers logic only by sacrificing nonzero old service; no new earned function.
+A paid Rule 54 reference canceled the wanted collision delay in both fresh and historically live tests; later decoding can separate some cases with exact known clocks but does not produce an earned operation.
 
-**Next study 2823:** Price a genuine reference wave on the same living medium, with held-out reversals and exact old duties. Test whether a local relative timing reading removes historical phase dependence, or simply buys a new slot and still suffers differing collisions.
+**Next study 2824:** Retire the reversible-soliton differential timing branch. Test a new actual same-medium formation architectural candidate whose subsequent useful authority is not already a deadline decoder or prelabelled capture fixture.
