@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3229](experiments/3229-native-extra-parity-removes-explicit-phase-marker/)
+- Latest study: [3230](experiments/3230-native-armed-parity-latches-versus-exact-readout/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `90397454f0f1291d58f856c3796fb221ba437bbcdd201bfcfcd6a54bf8dfe5e0`
+- Latest evidence SHA-256: `ec94bb6df8683621c3ded859c813acc5a58e195b6cc1fd8ff161ed71d48849fa`
 
-One physically priced fourth co-sense removes phase receipt without an extra round; invariant measurements alone cannot certify.
+Actual armed parity updates replace central phase marker by local state and propagation. Known timing codes can keep guard exact even where current redundant readout values are not restored.
 
-**Next study 3230:** Try actual armed parity latches updated by real old move, removing separate central phase and fourth reading only if true old event reaches earlier sensor before commit.
+**Next consolidation 323:** Replay 3221–3230 and consolidate actual motion provenance, true cargo markers/freshness, physically scheduled parity and correctness without reconstructing the whole word.

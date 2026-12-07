@@ -1,0 +1,11 @@
+{
+  "ident": 3230,
+  "slug": "native-armed-parity-latches-versus-exact-readout",
+  "verdict": "Physical arm carries true time context and reveals no need for complete readout when decision exact",
+  "bundle_sha256": "ec94bb6df8683621c3ded859c813acc5a58e195b6cc1fd8ff161ed71d48849fa",
+  "bytes": 18098,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
