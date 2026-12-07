@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3345](experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/)
+- Latest study: [3346](experiments/3346-native-common-phase-composes-disjoint-contact-contributions/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `b4f949eba5073ccda25ae8212c4a017d2e5bfa07c29036a77638aa166270b478`
+- Latest evidence SHA-256: `0f41aadd1ce5cb2b7f2bcdf587278e13b9cecac8ff5888a243c287d2a7f9a6f6`
 
-Continuous authentic shadow motion restores all 63496 mismatches without moving pinned old B, but requires 239592 shadow strokes. Missing one event restores only 12170; a stale quiet projection can fail. Matched signed read/write or real refresh restores all.
+Two shared-phase signed summaries restore all 65535 scope histories with half the payload writes of a full shadow. Local per-scope phase loses half, and any omitted or duplicated real B contribution defeats correctness.
 
-**Next study 3346:** Use independent actual old work to cover disjoint contact streams and test whether a common real phase lets signed contributions compose, instead of requiring a continuously tracking extra body. Compare precise ordinary signed summaries, one missed contact, later independent phase shifts and actual physical fanout/coupling costs.
+**Next study 3347:** Test whether one genuine co-observed signed event aligns a second independently mounted accumulator without requiring both to maintain a global absolute phase read. Compare zero payload, phase stability, unknown drift and real value receipt ordering; complete common-phase conventional controls remain.

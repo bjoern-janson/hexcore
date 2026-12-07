@@ -1,0 +1,2 @@
+# Study 3346 — Authentic common phase can let disjoint old contact streams compose without a full duplicate
+Use two actual incumbent service streams to write scoped signed contributions rather than tracking an entire spare point. Determine when two independent physical summaries can drive the same later alignment while primary old B stays pinned. Fixed conventional signed prefix summaries and matched continuously current copies are strongest baseline; cost migration into physical orientation and endpoint access must be explicit.

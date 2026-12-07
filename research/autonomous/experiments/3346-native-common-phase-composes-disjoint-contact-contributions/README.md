@@ -1,0 +1,3 @@
+# Study 3346 — Authentic phase composes actual disjoint contributions
+
+Two genuine incumbent scopes can reconstruct the pinned B pose from shared-phase signed contributions. In 65,535 exact histories this uses 218,454 payload writes versus 436,908 strokes for a full shadow, but true orientation still has to follow all actual accepted contacts. Local self-clock parity certifies only 32,715. Every omitted or duplicated B contribution defeats the tested target; A can have no payload write but remains an actual phase transition. Two retained physical sums, authentic phase fanout, merge authority and actual writes remain priced. Ordinary same-authority signed accumulation matches all results.
