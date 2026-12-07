@@ -1,0 +1,5 @@
+# Study 3118 — An already owed delivery can free ingress, not guarantee old access afterward
+
+A real immediate onward customer frees ingress at the same time as an extra standalone one-tick native handoff, with no second discretionary movement. In the one-spur registered family, 1,440 variants stay jointly feasible when actual old access at the downstream holder is local. One tick of remote delay reduces this to 960, two ticks to 480 under the varied old read deadlines. A true irreversible consumer still frees the port and allows 1,440 final-only variants, but none when the original result must remain available. No actual later customer means no free handoff: the old-use-only arm drops to zero, while a separately occupied, true compatible holder can still recover 1,440.
+
+A delayed genuine customer can be too late even though it would have moved the same material; under the registered one-spur comparison, earlier paid compatible buffering recovers some of those duties. Old result location, actual continued reach, physical occupancy and moment of reuse all remain different. Ordinary pipelining with the same custody exactly matches.

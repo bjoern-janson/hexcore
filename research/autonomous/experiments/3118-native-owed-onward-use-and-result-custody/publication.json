@@ -1,0 +1,11 @@
+{
+  "ident": 3118,
+  "slug": "native-owed-onward-use-and-result-custody",
+  "verdict": "Actually owed downstream use removes extra handoff, but physical erasure defeats live prior access and missing demand provides no free motion.",
+  "bundle_sha256": "544e02568ef9c3983ecef60c84df87b5743def177feab8cf79dba715f33411b1",
+  "bytes": 74826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
