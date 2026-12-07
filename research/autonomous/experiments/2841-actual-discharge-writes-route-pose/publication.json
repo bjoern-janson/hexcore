@@ -1,0 +1,11 @@
+{
+  "ident": 2841,
+  "slug": "actual-discharge-writes-route-pose",
+  "verdict": "A genuine thresholded attributed return sets existing detent in 17 eligible scopes; later true override removes all where no recapture interval.",
+  "bundle_sha256": "1bfca2d28ce693b40b6496c0815352eeec40219bbfd94aaf0db7ec5e47793375",
+  "bytes": 12918,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
