@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3119](experiments/3119-native-parity-sufficient-for-relative-correction/)
+- Latest study: [3120](experiments/3120-native-after-custody-edit-locality/)
 - Latest consolidation: [311](consolidations/311.md)
-- Latest evidence SHA-256: `eaaa3f478ac58b18137ec4de119f3ce844e3725dac199acce559c382efca6d67`
+- Latest evidence SHA-256: `21a1a5313955ef11acef7e275a6eec8b264f4774328f337c4e2fa098ee1ff376`
 
-Ordinary linear sufficient row criterion: toggles preserve old parity row, overwrites replace it; independent port and time still required.
+Ordinary data locality shows which timely operations survive, not just how many; physical truth/old custody still enforced.
 
-**Next study 3120:** Put parity and actual retained A in opposite native positions after upstream delivery, test operation-specific future readiness and paid data-local correction under C312 matched protocol.
+**Next consolidation 312:** Consolidate native operation timing, real old result custody and operation-specific correction after storage relocation. Verify matched 12 decisions per mode.

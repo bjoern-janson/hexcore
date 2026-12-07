@@ -1,0 +1,11 @@
+{
+  "ident": 3120,
+  "slug": "native-after-custody-edit-locality",
+  "verdict": "Swapping actual old record accessibility changes the timely correction subset; genuinely accepting remote outputs allows ordinary data-local response.",
+  "bundle_sha256": "21a1a5313955ef11acef7e275a6eec8b264f4774328f337c4e2fa098ee1ff376",
+  "bytes": 79785,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
