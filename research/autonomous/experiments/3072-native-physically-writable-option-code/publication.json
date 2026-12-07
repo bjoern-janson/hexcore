@@ -1,0 +1,11 @@
+{
+  "ident": 3072,
+  "slug": "native-physically-writable-option-code",
+  "verdict": "Ideal epoch code may be unwritable: actual scope reduces 252 to192 scoped cases; legal extra old cue complementary not universally helpful.",
+  "bundle_sha256": "c5f30f186977f32b4bd9b6eb06670ac418c2e6667f674442636073676d9da989",
+  "bytes": 24997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
