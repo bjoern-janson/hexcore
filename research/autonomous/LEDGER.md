@@ -3315,3 +3315,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2897 | [A lawful read spends the corrective act](experiments/2897-lawful-read-spends-corrective-act/) | Actual after-probe actions fail despite complete information; conventional genuine gate and separately priced time. |
 | 2898 | [Real common prework can occupy the diagnostic berth](experiments/2898-early-common-work-competes-with-read/) | Paid early neutral work helps except when its actual berth competes with the remaining truthful read. |
 | 2899 | [Harmless refusal can spend the prefix](experiments/2899-benign-refusal-can-spend-prefix/) | Both physically safe refusals: staged continuation 99, paid return 81, blocked return 78. |
+| 2900 | [Informative probe versus affordable action](experiments/2900-informative-probe-vs-affordable-action/) | Matched information-rich probe resolves more facts but can preclude genuine work; conventional exact continuation matches. |

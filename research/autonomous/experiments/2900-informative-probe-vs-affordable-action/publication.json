@@ -1,0 +1,11 @@
+{
+  "ident": 2900,
+  "slug": "informative-probe-vs-affordable-action",
+  "verdict": "Matched reality: settles more branch facts, completes fewer actual actions, ordinary resource-constrained selection.",
+  "bundle_sha256": "f80401f834a2d35be8866ef23b7e611a744622e475b361c11fd4804589e4e7cd",
+  "bytes": 9208,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
