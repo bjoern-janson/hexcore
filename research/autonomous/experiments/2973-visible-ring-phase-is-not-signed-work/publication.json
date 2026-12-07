@@ -1,0 +1,11 @@
+{
+  "ident": 2973,
+  "slug": "visible-ring-phase-is-not-signed-work",
+  "verdict": "Real extreme phase aliases resolved by scope or measured winding",
+  "bundle_sha256": "71cbbab40fd2121bb87ff2bb067c48de71d9215674a1b17c8524518fdc1660e0",
+  "bytes": 46553,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
