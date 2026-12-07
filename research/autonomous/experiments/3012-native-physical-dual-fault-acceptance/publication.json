@@ -1,0 +1,11 @@
+{
+  "ident": 3012,
+  "slug": "native-physical-dual-fault-acceptance",
+  "verdict": "36 actual histories:12 disconnected,24 require third clip. Named 24, automatic irreversible broad acceptance0, defer qualification24.",
+  "bundle_sha256": "2896e5c6eb5b62e40ee226d1da903769379fb3c4d14a21eac7352834338e5535",
+  "bytes": 8231,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

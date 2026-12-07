@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3011](experiments/3011-native-physical-repair-fault-transfer/)
+- Latest study: [3012](experiments/3012-native-physical-dual-fault-acceptance/)
 - Latest consolidation: [301](consolidations/301.md)
-- Latest evidence SHA-256: `1c6f421f64ba149e0d1df42331f07573d7d44244ab7f4e29db59937a6e62e004`
+- Latest evidence SHA-256: `2896e5c6eb5b62e40ee226d1da903769379fb3c4d14a21eac7352834338e5535`
 
-Useful previous repairs make repeated failures faster but transfer poorly to genuinely different cuts; matched fixed is stronger. Both still-open cuts defeated all checked H8 branches.
+Third real clip rescues connected dual-fault cases. The stricter automatic early lock in a broadly acceptable role contract destroys all of those schedules despite more eligible outputs.
 
-**Next study 3012:** Identify what actually defeats simultaneous remaining service: topological disconnection, tight time, order/identity on linked routes, or an independently maintained old output. Test genuine interchangeable service only as a distinct contract.
+**Next study 3013:** Find the minimum physically permitted deferral/release that restores the same genuinely broad contract. Compare one fixed local spare, ordinary named delivery, deadline and old independent holding.
