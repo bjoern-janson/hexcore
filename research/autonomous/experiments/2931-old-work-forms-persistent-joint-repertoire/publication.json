@@ -1,0 +1,11 @@
+{
+  "ident": 2931,
+  "slug": "old-work-forms-persistent-joint-repertoire",
+  "verdict": "7 stable, 2 reversing/novel on same actual formed structures; conventional fixed same stock matches, recency consumes real detach authority.",
+  "bundle_sha256": "3659a3419df3e0e20852bd7aa31db2b893653e71c917751b6943bc7add205d97",
+  "bytes": 8843,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

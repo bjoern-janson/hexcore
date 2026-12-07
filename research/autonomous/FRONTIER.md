@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2930](experiments/2930-one-bit-average-vs-guarantee/)
+- Latest study: [2931](experiments/2931-old-work-forms-persistent-joint-repertoire/)
 - Latest consolidation: [293](consolidations/293.md)
-- Latest evidence SHA-256: `954d78152eb09e404888359bafb2ef01ee3b0774f69872d7233a4902f739dc4c`
+- Latest evidence SHA-256: `3659a3419df3e0e20852bd7aa31db2b893653e71c917751b6943bc7add205d97`
 
-Formed operation, relative cancellation, causal phase evidence, safe average versus guarantee all resolved in bounded switch families. Next do persistent developmental workload rather than another static phase variant.
+One persistent physical task sequence retains old couplers but stable success transfers poorly to reversal/unfamiliar. Ordinary prepared same geometry ties.
 
-**Next study 2931:** Freeze one persistent real medium run of multiple genuinely different, reversing, repeated and held-out jobs. At least one real earlier output must alter the reachable operation family, with retained old service, no reset, alternative authority, and exact fixed/adaptive/equal-stock baselines.
+**Next study 2932:** Can independently required subsequent old encounters genuinely expose a new joint without resetting existing cargo, and can it be incorporated without destroying old known operative duties?
