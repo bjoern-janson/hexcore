@@ -1,0 +1,11 @@
+{
+  "ident": 2770,
+  "slug": "dijkstra-relative-receiver-bit",
+  "verdict": "Standard differential coding exposes grouped-write and fault-space costs.",
+  "bundle_sha256": "6023e999c71b1744734084b3345bef3c1cb2d81d7c51bf241d40978c4a21714c",
+  "bytes": 72127,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

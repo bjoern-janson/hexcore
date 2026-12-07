@@ -1,0 +1,7 @@
+# Study 2770: The legal state compresses; the update boundary does not
+
+Two adjacent ordinary nodes in a legitimate Dijkstra ring need only two consecutive color values, encoded as q and q−b mod K. One three-bit base plus one real residual bit replaces two nominal three-bit registers on the tested K=5,6,7 families. This is ordinary relative coding, and a conventional packed 2K-value register matches exactly. Both real jobs, exact old ownership and full incumbent cadence match every independent-register trajectory in all 632 contexts.
+
+At the tighter deadline the alias serves both newcomers in 0 cases while the relative/ordinary baseline serves 316; at the longer deadline the comparison is 0 versus 632. The alias had exactly one owner in all 632 and thus masked the missed role. Grouped update is essential: exposing the base first leaves exactly one claimant but it is wrong in all 1,264 actual boundary tests; exposing the bit first breaks uniqueness in all 1,264. Arbitrary original pair states do not fit; 10/25, 12/36 and 14/49 possible ordered pair values are representable. This limits what exact original fault state can be reported or restored, not a proof of failure to resume some legitimate behavior after every shock.
+
+The saved two bits are real under the closed lawful relation. Independent corruption tolerance and atomic update authority did not disappear. No optimization beyond standard differential coding or new autonomous adaptation was demonstrated.
