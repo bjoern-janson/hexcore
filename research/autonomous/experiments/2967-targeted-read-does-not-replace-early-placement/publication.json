@@ -1,0 +1,11 @@
+{
+  "ident": 2967,
+  "slug": "targeted-read-does-not-replace-early-placement",
+  "verdict": "Exact minimal observable tracked across genuinely hidden older histories",
+  "bundle_sha256": "45f824a75757df5a9a143c47eb07179ceb83fd5baa658b0df699df98b846a6de",
+  "bytes": 14919,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
