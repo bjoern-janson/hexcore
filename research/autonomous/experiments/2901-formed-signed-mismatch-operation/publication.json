@@ -1,0 +1,11 @@
+{
+  "ident": 2901,
+  "slug": "formed-signed-mismatch-operation",
+  "verdict": "True new signed binary comparison becomes emitted XOR-like mismatch only with real two-sided aperture and precisely accounted sources.",
+  "bundle_sha256": "d352fbc9b70afc157b029c6a5167eaa3ebca2e7e904a1602d0dfaeef91b37436",
+  "bytes": 12168,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

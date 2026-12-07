@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2900](experiments/2900-informative-probe-vs-affordable-action/)
+- Latest study: [2901](experiments/2901-formed-signed-mismatch-operation/)
 - Latest consolidation: [290](consolidations/290.md)
-- Latest evidence SHA-256: `f80401f834a2d35be8866ef23b7e611a744622e475b361c11fd4804589e4e7cd`
+- Latest evidence SHA-256: `d352fbc9b70afc157b029c6a5167eaa3ebca2e7e904a1602d0dfaeef91b37436`
 
-A small literal signed operator formed by real earlier work, but receipt scope, retained distinctions, time-to-correct and physical precursors remain separate. Settling more facts can reduce service at equal actual slots.
+A real later mismatch pulse composes two old formed signed links plus known actual two-sided aperture in 26/1152. Ordinary matched aperture fully explains it.
 
-**Next study 2901:** Work on developmental composition without explicit post-task information objective: test whether two kinds of earlier useful output can physically create a distinct reusable operator while old service stays independently correct and future correction remains reachable.
+**Next study 2902:** Can a single actual directional contact replace two stops by passively traversing both polarities during existing old service, with same deadlines and explicit latch/timing costs?
