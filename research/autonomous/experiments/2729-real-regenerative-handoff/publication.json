@@ -1,0 +1,11 @@
+{
+  "ident": 2729,
+  "slug": "real-regenerative-handoff",
+  "verdict": "Particular couplings permit one old load to fund another; ordinary regeneration matches all outcomes and routes depend on actual position.",
+  "bundle_sha256": "08a442c5c21fac44448c1519de40372710830c72f4452c23b69b977461fbf5e3",
+  "bytes": 18366,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

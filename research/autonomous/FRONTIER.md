@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2728](experiments/2728-one-use-reserve-is-local/)
+- Latest study: [2729](experiments/2729-real-regenerative-handoff/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `cb79e20432dcb240fce82da798136d6f1e83e017c09a96d18c60f5a9f90fafe7`
+- Latest evidence SHA-256: `08a442c5c21fac44448c1519de40372710830c72f4452c23b69b977461fbf5e3`
 
-One reserve kit used once is not universal; real mobility, cut lanes, and prior occupancy restrict useful support, and a conventional controller beats local retention.
+Certain prior reciprocal contacts let a real synchronous donor fund the next support switch, but ordinary regeneration matches and different placement changes continuous routing despite equal old service.
 
-**Next study 2729:** Replace idle reserve with an actual jointly load-bearing handoff from independent old products; test whether the same physical aperture can serve coincident old switches without double-counting force, space, or timing.
+**Next study 2730:** Test paid use of an already retained support cavity to hold otherwise sunk work until a later binding receiver, then consolidate. Freeze budget-matched retrospective and forward scopes before outcome.
