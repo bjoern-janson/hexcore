@@ -1,0 +1,11 @@
+{
+  "ident": 2739,
+  "slug": "ordinary-contrast-with-live-count",
+  "verdict": "Ordinary contrast can reveal roles at matched old output under precise access; current service and constructive restoration constrain it independently.",
+  "bundle_sha256": "d8be40d4a59e59b64b399ab2dc2ad64594a5e154b35b097fa4e340de97436e73",
+  "bytes": 16062,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
