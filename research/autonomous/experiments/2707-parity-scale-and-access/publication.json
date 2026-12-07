@@ -1,0 +1,11 @@
+{
+  "ident": 2707,
+  "slug": "parity-scale-and-access",
+  "verdict": "One-marker generalization defeated; real parity replaces one position within scope",
+  "bundle_sha256": "823431ad68ffec105cba10f8b6a240f1f1b017cd8836205f12ff86a658ef65e9",
+  "bytes": 19200,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

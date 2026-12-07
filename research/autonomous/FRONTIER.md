@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2706](experiments/2706-marker-parity-and-live-role/)
+- Latest study: [2707](experiments/2707-parity-scale-and-access/)
 - Latest consolidation: [270](consolidations/270.md)
-- Latest evidence SHA-256: `23e1bcc0e47782c264c77736ea707787bd3ac3ad53aa51ea8b9e531768d6a501`
+- Latest evidence SHA-256: `823431ad68ffec105cba10f8b6a240f1f1b017cd8836205f12ff86a658ef65e9`
 
-One actual marker plus known true parity replaces full viewing history in three slots. Idle stages invalidate that guarantee and inner control is still physical.
+Reaching full connected parity reduces missing positions by one, not arbitrary history; topology changes and limited access defeat old certainty or deployment.
 
-**Next study 2707:** Measure where the three-slot parity economy fails or survives with more independently moving sites and genuine constrained contact access. Compare restricted reachable permutation families rather than assuming full symmetry.
+**Next study 2708:** Hold global budget fixed but grow a real connection through independently useful old work. Test whether that productive encounter can confer a genuinely new observable sufficient for later role coverage without spending extra marks or old service.
