@@ -1,0 +1,11 @@
+{
+  "ident": 2846,
+  "slug": "live-hidden-phase-safe-probe",
+  "verdict": "Old live scope physically forbids all visible identifying motion despite retained hidden phase; real extra phase information only buys 30 operational cases.",
+  "bundle_sha256": "caf5aee95343bd0aac464befb413225802453911fd5d45564e71634f0860cd59",
+  "bytes": 47083,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

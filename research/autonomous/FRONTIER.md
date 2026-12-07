@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2845](experiments/2845-reflected-rail-observable-latent-phase/)
+- Latest study: [2846](experiments/2846-live-hidden-phase-safe-probe/)
 - Latest consolidation: [284](consolidations/284.md)
-- Latest evidence SHA-256: `d7045afef22e02ceef304a023bc5f4abf54bb497433a01712005534e867837f3`
+- Latest evidence SHA-256: `caf5aee95343bd0aac464befb413225802453911fd5d45564e71634f0860cd59`
 
-A real rebound rail retains latent distinctions invisible in terminal pose, but its extra phase and physical read must be priced. Basic invertibility does not prevent merges under differing real interactions.
+All 94 actual retained but visible-aliased phases fail every safe visible probe while the old sector is held. A genuine separate phase read restores real new output in 30; the others lack action, not information alone.
 
-**Next study 2846:** Try an actual safe common movement to reveal a needed orientation without a separate sensor. Require continued old service plus new physical output and real restoration; distinguish knowledge from reachable action.
+**Next study 2847:** Use an authentic released old period rather than invalid motion; verify minimal safe excursion, physically paid compound reading, exact rollback and retained sign authority on reconnection.
