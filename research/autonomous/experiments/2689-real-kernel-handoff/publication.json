@@ -1,0 +1,11 @@
+{
+  "ident": 2689,
+  "slug": "real-kernel-handoff",
+  "verdict": "Known physical common kernel needed, ordinary ties.",
+  "bundle_sha256": "1aa32ddbae2b2cdd5db2a2c843612eec6823b4ae456fc442c7cb5b4e66d9c165",
+  "bytes": 6842,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
