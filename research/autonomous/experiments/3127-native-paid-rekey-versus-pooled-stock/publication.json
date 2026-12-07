@@ -1,0 +1,11 @@
+{
+  "ident": 3127,
+  "slug": "native-paid-rekey-versus-pooled-stock",
+  "verdict": "Real conversion reduces keyed initial stock from97 to81 vs pooled79; arrival-only zero-delay rekey96, ordinary exact tie.",
+  "bundle_sha256": "03a7bcaf8334020dc680e88ca1d10a316560f028fb471a6198da0a0228a1226c",
+  "bytes": 93319,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

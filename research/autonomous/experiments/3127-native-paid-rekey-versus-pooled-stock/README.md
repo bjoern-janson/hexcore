@@ -1,0 +1,5 @@
+# Study 3127 — Real conversion can recover most, not all, of the value of pooling
+
+Across eight matched two-world workload families per busy condition, strict keyed stock totals 97 initial bodies, genuinely interchangeable hardware 79, and one real independent converter 81, with eight paid conversions in the optimal plans. A zero-delay re-key limited to a **currently returning** body only reduces 97 to 96. This illustrates that a powerful timing label is no substitute for which physical records/material it can actually act on. Figures sum minima across separate families, not shared material or another experiment.
+
+The native converter is allowed one paid physical reorientation per tick; one- and two-tick latencies, true one-slot preview and the fully-known-realized-schedule ceiling give the same tested minima. A true converter busy slot also leaves these particular minima unchanged, not a proof contention never matters. Exact ordinary live inventory scheduling matches. Late admitted returns are usable only if the corresponding earlier swaps actually occurred, and initial choice never knows which future is realized.
