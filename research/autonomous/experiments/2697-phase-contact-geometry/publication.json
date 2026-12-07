@@ -1,0 +1,11 @@
+{
+  "ident": 2697,
+  "slug": "phase-contact-geometry",
+  "verdict": "Direct contact defeated; ordinary linked interlock ties",
+  "bundle_sha256": "60fb07744992dadea664cd017af6258fd9525986e01aa4aa35c0ca8f5c6a5207",
+  "bytes": 174181,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

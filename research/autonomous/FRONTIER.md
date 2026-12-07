@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2696](experiments/2696-composed-clearance/)
+- Latest study: [2697](experiments/2697-phase-contact-geometry/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `a55ef73f2ca1dc1cfe69ad0671b1414129184d004aeb2a1b9419ee78b84fe8fb`
+- Latest evidence SHA-256: `60fb07744992dadea664cd017af6258fd9525986e01aa4aa35c0ca8f5c6a5207`
 
-A genuinely committed, known safe first sweep eliminates the need to reserve that tick; the conflicting future tick still costs real scarce authority.
+Useful phase is physically unavailable at every safe direct launch. A timely real neighbor link helps, but only with matching ordinary interlock behavior.
 
-**Next study 2697:** Continue the same physical histories. Test a locally received co-produced phase event or mechanical interlock against a separate preview message, matched conventional receipts, event failure, and timed authority.
+**Next study 2698:** Test creating a mechanically useful offset phase linkage by independently necessary old contact, versus preinstalled, paid late and ordinary linkage. Price future occupancy and range.
