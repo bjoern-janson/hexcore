@@ -1,0 +1,11 @@
+{
+  "ident": 2737,
+  "slug": "stock-geometry-replaces-receipt",
+  "verdict": "Real early preparation can place distinctions in geometry; ordinary planning and resource limits explain all effects.",
+  "bundle_sha256": "6543e414975d7b443c5f1709f9b9a78d238604bab917779ad08b56c76ebe8803",
+  "bytes": 9980,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
