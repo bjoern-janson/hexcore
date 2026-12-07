@@ -1,0 +1,11 @@
+{
+  "ident": 2730,
+  "slug": "retained-work-cavity",
+  "verdict": "An available cavity bridges a late old switch, but conventional regenerative storage matches every maximum at no higher cost.",
+  "bundle_sha256": "b481cc6a0c1a0972f172baaf4762604add2ea78199f195a61719b024621d6f12",
+  "bytes": 46678,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
