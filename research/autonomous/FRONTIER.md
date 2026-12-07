@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2983](experiments/2983-visible-dock-does-not-release-backing/)
+- Latest study: [2984](experiments/2984-native-rated-beam-load-handoff/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `9dc7177f76ae7647782c23fa93fe81f3a07c659da6e63285c18a5a4f98187b7d`
+- Latest evidence SHA-256: `b5159967aebc5a217b13b0e415abae0747533acbb3b33eb92d100b56dcf5fe74`
 
-Same visible old/new seated outputs can require very different physical backing holds. The available future mover is not certified by correct status.
+A real older rated beam may free the trolley early but occupies the mate; after late D's own operating tick those endpoints agree under a two-tick cure.
 
-**Next study 2984:** Can a real shared older supporting beam take that load and free the backing early while leaving neighbor obligations continuously valid? Track where the remaining occupancy moves.
+**Next study 2985:** Test independently needed next physical work during the sole live-loan interval, with the next duty revealed only after support custody has been chosen; distinguish preserving either option from preserving both.

@@ -1,0 +1,11 @@
+{
+  "ident": 2984,
+  "slug": "native-rated-beam-load-handoff",
+  "verdict": "With genuinely spare bearing a one-tick handoff raises H4 true released joint service 2412\u21922874; no rating no gain, independent brace ties. No overlap of visible late completion with remaining loan in fixed two-tick cure.",
+  "bundle_sha256": "b5159967aebc5a217b13b0e415abae0747533acbb3b33eb92d100b56dcf5fe74",
+  "bytes": 40629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

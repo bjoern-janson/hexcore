@@ -1,0 +1,7 @@
+# Study 2984 — A rated older beam can take the real load
+
+Across 1,872 inherited classes × four actual new bays, a one-tick transfer onto a compatible occupied beam with spare rating improved H4 fully released service from 2,412 to 2,874 without changing visible service (3,252). A beam already at its rating had no gain. A dedicated real brace matched the shared beam on these endpoints; it costs additional rated stock and does not occupy the mate. At H9 shared bearing also improved visible service (3,654 to 3,763), consistent with freeing the trolley to do later useful work. This is ordinary load sharing with paid handoff, not a new coordination mechanism.
+
+During the loan, the cargo and the actual supporting mate cannot move. For the frozen two-tick cure and one-active-operation clock, no trace can both show D served and still have a live loan: serving D before transfer uses one cure tick already, and serving D afterward consumes the remaining tick. Thus the measured trolley-free and every-beam-free completion endpoints coincide in this fixture, not as a general equivalence. A concurrent duty before D is a different observation point. Both solvers allow attaching the trolley to a genuinely unaffected cargo during the sole remaining loan tick; no free stock or global release is granted.
+
+The literal custody replay agrees for 29,952 mode/query results, and absent or overloaded transfer reproduces the pinned Study 2983 results. Run `sh replay.sh` with Python 3; no dependencies.
