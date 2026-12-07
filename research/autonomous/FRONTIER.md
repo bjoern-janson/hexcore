@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2993](experiments/2993-native-local-reversible-order-key/)
+- Latest study: [2994](experiments/2994-native-cycle-cut-local-register/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `420969dc9dc5c714b73a7577ba928624dcbff8195328225e0ffc130a2d516fff`
+- Latest evidence SHA-256: `c81692ef2052e1b985a578aeabdb5015381298ccc6c4cf110f7665579c08e563`
 
-A three-state ordinary reversible gate can supplement signed flow and retain real order in hindsight; the short-trained key does not choose that order-sensitive hardware, and key-alone remains insufficient.
+One physical gate covering the real cycle-closing rails suffices for arbitrary closed-history order in this layout, but a new wholly unobserved circuit restores exact ambiguity.
 
-**Next study 2994:** Seek a constructive topology condition replacing dispersed monitoring with one ordered physical gate. Under a common spanning forest, test exact permutation memory and the unnoticed-cycle defeat.
+**Next study 2995:** Can that same register remain valid across a live tree change without full re-identification? Compare stable virtual coordinates, priced extra monitoring, and the minimum real side cue needed to change physical reference.
