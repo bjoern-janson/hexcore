@@ -1,0 +1,3 @@
+# Study 3262 — Can the same physical clamp become two contingent standbys without prior prediction?
+
+After Study 3261, let a real clamp remain mobile until the first late actual target, or seat it only behind real reversible detachment. Then attempt to return and serve a second target under real ongoing old clock duties without spare stock. Compare exact nonanticipative policies, fixed installed branches, ordinary lawful route search, mandatory movement captured for free only where truly useful, and resource-matched failures. Do not equate serving each target individually to guaranteeing the unknown sequence.

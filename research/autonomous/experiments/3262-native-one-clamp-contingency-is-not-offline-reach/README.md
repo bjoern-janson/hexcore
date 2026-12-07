@@ -1,0 +1,5 @@
+# Study 3262 — Offline reach is not a guaranteed way to keep both options
+
+One physical clamp could sometimes wait and move after a real request. Strict stand-by required completing each task's true consecutive hold, not just touching a node by the deadline; the second target was not known until it actually arrived. A valid contingent policy guaranteed both demand branches in 156 of 2,304 plants. No placement of a single fixed clamp guaranteed independent singleton targets. Offline, all target pairs had some legal plan in 412 plants, leaving 256 where different forecasts would work but no single policy survives both.
+
+The optional genuine one-direction old bridge made no additional plant worst-case robust, even with its actual captured direction available. It cannot be used as if both directional returns existed. Ordinary exact contingent routing matches; a two-stock comparison is different physical authority. Verified by exact reveal-time predecessor intersections and physical offline reach. See FIXTURES.md and sh replay.sh.
