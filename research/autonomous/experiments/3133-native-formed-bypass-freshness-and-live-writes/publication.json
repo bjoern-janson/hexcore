@@ -1,0 +1,11 @@
+{
+  "ident": 3133,
+  "slug": "native-formed-bypass-freshness-and-live-writes",
+  "verdict": "A formed bypass serves launch snapshots before a newest-value guarantee is possible. Genuine earlier seal and timing rescue cases; ordinary versioned transport ties.",
+  "bundle_sha256": "72a38992afde35817efc095027a126e84c84d899299ae9d792097e86761e2b2f",
+  "bytes": 50089,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

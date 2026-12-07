@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3132](experiments/3132-native-incumbent-pulse-order-channel/)
+- Latest study: [3133](experiments/3133-native-formed-bypass-freshness-and-live-writes/)
 - Latest consolidation: [313](consolidations/313.md)
-- Latest evidence SHA-256: `1145e0984910a9e534152891bf007dd42c7dc8f892bd9cbced53122cfe672645`
+- Latest evidence SHA-256: `72a38992afde35817efc095027a126e84c84d899299ae9d792097e86761e2b2f`
 
-Ordinary constrained code reuses old pulse-order freedom but cannot furnish guaranteed independent operation across genuinely hard old trajectories or late requests.
+Ordinary versioned transport explains what a formed bypass can deliver; a real cutoff contracts old write authority and still leaves contention.
 
-**Next study 3133:** Return to the earned through-surface and test whether a physically paired corrective command can consume stale or in-flight state safely while later old deliveries continue; compare launch snapshots, local true acknowledgement, ordinary versioned receipt, and live endpoint authority.
+**Next study 3134:** Try turning a real old write acknowledgment into transactional pair completion without freezing legitimate live writes. Compare endpoint-side authoritative update, actual acknowledgment waits, dual versions with charges, and same source current-at-fixed-wall-time contract.
