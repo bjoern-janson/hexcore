@@ -1,0 +1,11 @@
+{
+  "ident": 2713,
+  "slug": "productive-causal-closure",
+  "verdict": "Causal current closure reduces fixed hold; launch-only, stale, and positive-only proofs fail",
+  "bundle_sha256": "a04248db8bd2b51a3fc42d1b6c7a1e6e4bd58028ba69355bad8ee3c8c0eed53a",
+  "bytes": 39572,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

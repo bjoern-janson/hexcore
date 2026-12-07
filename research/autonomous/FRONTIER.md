@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2712](experiments/2712-earned-collision-xor/)
+- Latest study: [2713](experiments/2713-productive-causal-closure/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `d2ddc1919bb09d9e7409028ddc1b3a7e12b602aa40ae8bec3c4f34e72ffcdaae`
+- Latest evidence SHA-256: `a04248db8bd2b51a3fc42d1b6c7a1e6e4bd58028ba69355bad8ee3c8c0eed53a`
 
-Useful simultaneous returns can form ordinary collision logic, but robust XOR costs overlap, buffer time and a real sink.
+Actual epoch-scoped, arrival-ordered closure can remove unnecessary hold but cannot prove capacity is already renewed or that launches in flight have drained.
 
-**Next study 2713:** Test a true pre-existing productive completion event in place of fixed collision hold, especially when no spare pulse occurs, and distinguish fallible or stale receipts from physical closure.
+**Next study 2714:** Test reuse across two independent collision jobs. Contrast actual old work consuming trapped material with a receipt, paid purge, ordinary matched recycling, and extra cavity.
