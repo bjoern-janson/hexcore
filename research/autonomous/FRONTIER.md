@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2803](experiments/2803-portable-late-slack-replaces-lookahead/)
+- Latest study: [2804](experiments/2804-incumbent-slot-can-build-scaffold/)
 - Latest consolidation: [280](consolidations/280.md)
-- Latest evidence SHA-256: `3e3e1b688889afee18cbe563ec0adf2ca0222417fe246944734d67c20cf4c45a`
+- Latest evidence SHA-256: `9af356b8543e5b218f9d9516fb877758844273635314189b27e0075def48d420`
 
-A genuinely movable early slot recovers all 133 previous lookahead-only target cases, matching the carryover oracle with no added total placements. The physical late capacity is essential.
+A genuine compatible incumbent attachment can supply useful scaffold but incurs slot and vacancy costs. Every originally missed pair can be rescued somewhere, not by one unconditioned choice.
 
-**Next study 2804:** Challenge the commute under genuine old service contention or eroding contacts: if an early clock opportunity cannot be carried, does a real supported temporary or shared action recover the gap? Match nonmonotone state and ordinary scheduling, with actual concurrent duty.
+**Next study 2805:** Compare deciding the pad of genuinely fungible old work before or after actual new demand is revealed. Require incumbent accepted pad and real reach, and price the benefit of preserving a choice rather than predicting its use.
