@@ -1,0 +1,11 @@
+{
+  "ident": 3046,
+  "slug": "native-local-conditional-live-expression",
+  "verdict": "On independent selectors static536, one real conditional760, two864 with actual headroom; one true partial hardwired relation reduces maximum to one guard.",
+  "bundle_sha256": "18ee0cc8262f2ad0a98153e94af9de54454ce6c1d311abf64e5d2ba916383654",
+  "bytes": 180026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3045](experiments/3045-native-reuse-acquired-live-operator/)
+- Latest study: [3046](experiments/3046-native-local-conditional-live-expression/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `3a5ab4970f6ec6eef1cd41702993e6d1e155852ee32cf544ad2639c9f9aefea2`
+- Latest evidence SHA-256: `18ee0cc8262f2ad0a98153e94af9de54454ce6c1d311abf64e5d2ba916383654`
 
-Live shared expression can remove some raw drive, but only with real selector scope, timing and further output headroom.
+One or two true current conditional uses can replace known selector relation under charged hardware/drive. Ordinary CSE matches.
 
-**Next study 3046:** Check exactly how much physical selector coupling is necessary. A true conditional raw fallback on unknown/reconfigured selectors may preserve useful overlap without common shaft, but it costs control and continued compatible drive.
+**Next study 3047:** Check if role information needs a separately driven selector wire or can ride as real scoped validity on the active result. Include true zero distinct from no contact, downstream headroom and delayed scope.
