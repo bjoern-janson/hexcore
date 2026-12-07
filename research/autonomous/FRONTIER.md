@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2827](experiments/2827-physical-learning-without-snapshot/)
+- Latest study: [2828](experiments/2828-attributed-current-eliminates-free-phase/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `78c0f270f4b20f29a7832e3b237d14462ab1aff810f0673377740d0617a16ffe`
+- Latest evidence SHA-256: `a21b916400c33c5fdc7c1e766bbb334acb390ca03b1633f317bd224303dfbc38`
 
-One-network no-snapshot in-place contrast matches a weak cutoff but writes twice and slightly worsens error; local aging and conventional target sensing win at tested rates. Rail-swap wrong-pair is a symmetric null, not a robustness result.
+Attributed calibrated current plus ordinary amplitude admission clears 280 held-out checkpoints without a free phase. Tuned ordinary contrast survives many, pooled identical loads fail structurally, and genuine amplitude-pair error fails.
 
-**Next study 2828:** Check whether actual branch current and loaded node voltage are enough to infer targets without a free phase. Separate attributing the target branch, load calibration, and real mixed signals; add genuine phase mismatch and stronger stable-only-tuned conventional controls.
+**Next study 2829:** Test the attributed identity before equilibrium on a continuing RC node. Price truthful same-time measurement, physical displacement current and deadline; an asynchronous sample is a different observation.
