@@ -1,0 +1,11 @@
+{
+  "ident": 3204,
+  "slug": "native-one-shot-coupler-consumes-own-permission",
+  "verdict": "One-shot physical actuation loses the need for timed deactivation, not reset provenance",
+  "bundle_sha256": "27041a4cf4fa1d75dd5ee8bb233984ceee74db9087c97edb6fc589624b7267c8",
+  "bytes": 38871,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
