@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3243](experiments/3243-native-history-bits-migrate-into-observed-old-commands/)
+- Latest study: [3244](experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/)
 - Latest consolidation: [324](consolidations/324.md)
-- Latest evidence SHA-256: `a62f702e5d995ac2b908ac7b3d96e2bda5ed5d3715920eeef1e9ffebd7e4873c`
+- Latest evidence SHA-256: `263092a04c95ef2a14ca150848f636c6c59023c2f297a58880bb0dc42972ff53`
 
-Without command signs, arbitrary later role recovery costs one bit per old assignment; truthful command history can move that cost outside the medium, while a narrower launch-only interface can physically need less.
+Extra old measured relations added no global distinctions but restored local proof routes in 52 of 128 installations versus the best static forest; standard routed XOR explains the advantage.
 
-**Next study 3244:** Allow a late operator to request a relation between older signs, and test whether a legitimate contact can form a smaller reusable physical quotient without knowing future operator classes. Compare exact ordinary equivalence compression and genuine cost of timely retrieving names or parts.
+**Next study 3245:** Compare retaining redundant observations against using the same real stock to move or duplicate independent records into cut-prone future positions. Freeze budgets for encounter visits, writable seats, and future proof transport.

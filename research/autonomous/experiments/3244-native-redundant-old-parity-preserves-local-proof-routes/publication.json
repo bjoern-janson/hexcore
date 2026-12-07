@@ -1,0 +1,11 @@
+{
+  "ident": 3244,
+  "slug": "native-redundant-old-parity-preserves-local-proof-routes",
+  "verdict": "A globally redundant relation can be the only timely local proof",
+  "bundle_sha256": "263092a04c95ef2a14ca150848f636c6c59023c2f297a58880bb0dc42972ff53",
+  "bytes": 10397,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

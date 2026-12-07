@@ -1,0 +1,7 @@
+# Study 3244 — A redundant relation can be the only usable local proof
+
+Redundancy was defined by exact old sign worlds, not by whether proof fragments could meet in time. On three signs, two old pair measurements determine the third. But if both independent records sit at site 0 and site 1 is cut off, an otherwise redundant direct measurement already held at site 1 may be its only timely proof. Choosing another forest can move which query fails without changing global information.
+
+Across 128 old installations and 163,840 routed query fixtures, retaining all true old measurements served 34,568, versus 31,478 for the best *single static* forest per installation, selected with hindsight across the full freeze. A strict gain occurred in 52 installations; the extra records consume real storage and no equal-bit superiority is claimed. Without delivery constraints, both have the same relative information, and the complete informational bound was 100,352. Conventional distributed XOR reduction with the same catalogue, physical records and links explains the result. Physical raw signs were a different-resource control, serving 44,032. Request mask data, active links, deadlines and partial access were charged as specified; this does not generalize to simultaneous demands.
+
+Both actual algebraic subset planning and independent literal sign-world equivalence reproduced the scores. See FIXTURES.md and sh replay.sh.
