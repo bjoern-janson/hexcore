@@ -1,0 +1,11 @@
+{
+  "ident": 2777,
+  "slug": "real-unused-permit-return",
+  "verdict": "Physical return is safe; carefully selected silence may match only with timing guarantees.",
+  "bundle_sha256": "d54e83cd5deb38b05992c126d9f14b616ac2a97aaa4c2319ac477ee73b721802",
+  "bytes": 17659,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

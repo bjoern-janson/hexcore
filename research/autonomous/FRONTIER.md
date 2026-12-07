@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2776](experiments/2776-exclusive-rights-replace-cancellation/)
+- Latest study: [2777](experiments/2777-real-unused-permit-return/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `db26658666d3c4d26c0070bb57fed596f1fa8a95331b1cc1c8e22d8f3a7a7730`
+- Latest evidence SHA-256: `d54e83cd5deb38b05992c126d9f14b616ac2a97aaa4c2319ac477ee73b721802`
 
-Exclusive grant eliminates duplicate production, but can leave no affordable fallback. Readiness notices improve a fixed 144 to 160/192 only under one shared stock.
+Optimized real lease returns improve 432 to 466 of 576 at one stock. Selected silent plans tie under known timing, whereas 742 other plan-world pairs duplicate real production.
 
-**Next study 2777:** Compare a genuinely returned unused local production right with a timed logical expiry that does not prove whether the source consumed it. Include a same-resource exact planner and charge returned permission transport and local stock.
+**Next study 2778:** Derive and falsify the exact latest-arrival condition under which real lease expiry plus continued absence lets the mechanism remove a return carrier. Test hidden variation, missing route, terminal commitment timing and reliable same-resource actual return.
