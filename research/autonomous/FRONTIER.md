@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3209](experiments/3209-native-residual-legacy-capacity-after-first-service/)
+- Latest study: [3210](experiments/3210-native-coupled-donor-restoration-and-route-seat/)
 - Latest consolidation: [320](consolidations/320.md)
-- Latest evidence SHA-256: `fc342479a1d0be4fa9b7c273ac2d413481392f8b055fe1e8770ae2f08c68c465`
+- Latest evidence SHA-256: `93db27f038a049e6f5d285fc61eee64ccabd98293c65b2ed9fdd652ad8df8b64`
 
-Equal current and equal charge can leave different feasible continuations due to real prepared route. Some independently feasible triples cannot share one prestate.
+Actual fused stroke improves clock and some options, but no originally distinct matched triple conflict disappears. Same powered state can still require different first histories.
 
-**Next study 3210:** Try joint physical restoration and route seating only after real request, versus same conventional serial preparation and one-tick-shorter diagnostic. Compare frozen C321 matched profile.
+**Next consolidation 321:** Replay 3201–3210 and consolidate true donor/legacy split, moving contract identity, physical returns and shared residual capacity. Report matched retrospective/forward evidence.
