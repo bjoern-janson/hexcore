@@ -1,0 +1,11 @@
+{
+  "ident": 2934,
+  "slug": "portable-joint-defers-real-role",
+  "verdict": "Real neutral junction supports some later choices, ordinary same fixture ties and static comparison remains stronger aggregate.",
+  "bundle_sha256": "707c9ef15605cb357fb5526430dab37617c1c35de036759af8ee2916181a8124",
+  "bytes": 11091,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
