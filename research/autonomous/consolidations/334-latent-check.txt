@@ -1,0 +1,1 @@
+Physical intermediate pose and exact mask witnesses independently checked all 720 preselected live read scopes.

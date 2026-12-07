@@ -653,3 +653,7 @@ A physically surviving access graph can change early information requirements ev
 ### A correct callable can conceal future corrective authority
 
 [Consolidation 333](consolidations/333.md) gives exact operation and cost obstructions for a fixed blind callable, and a real partial receipt can restore correction without full diagnosis. Capturing the originally omitted distinction takes genuine exposure: exact later history cannot substitute. Classical permutation models and event-driven retention match the verified examples.
+
+### A small terminal answer is not a small ready archive
+
+[Consolidation 334](consolidations/334.md) separates terminal labels, implementable running states, provenance of physical historical anchors and fixed prospective code capacity. Correlated future reads can need more jointly than any one read; genuine guaranteed future observation trades against past retention whereas arbitrary loss cannot. Classical affine and zero-error coding controls explain all demonstrated results.

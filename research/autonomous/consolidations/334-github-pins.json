@@ -1,0 +1,207 @@
+{
+  "base": "11e64521a89cc1fe4394efee68522a722fa65dd3",
+  "tree": "8295cb417d8335b2b8b8ff24d256e373c6abf80f",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3331-native-old-restoring-traces-retain-a-future-gear-effect/PROTOCOL.md",
+      "git_blob_sha1": "0bc48a3e7e0467f2875e763f3bced53f3fe9b012"
+    },
+    {
+      "path": "research/autonomous/experiments/3331-native-old-restoring-traces-retain-a-future-gear-effect/README.md",
+      "git_blob_sha1": "2eee7e57d204c0eac88029bbcd1eed0b3d75b5d1"
+    },
+    {
+      "path": "research/autonomous/experiments/3331-native-old-restoring-traces-retain-a-future-gear-effect/checks.json",
+      "git_blob_sha1": "ff46c6e4c1763cfd6a4b62687e4cd043a376cd6a"
+    },
+    {
+      "path": "research/autonomous/experiments/3331-native-old-restoring-traces-retain-a-future-gear-effect/evidence.zip",
+      "git_blob_sha1": "21f99ee433134b01a08383ad0a9fb222e2b58e45"
+    },
+    {
+      "path": "research/autonomous/experiments/3331-native-old-restoring-traces-retain-a-future-gear-effect/publication.json",
+      "git_blob_sha1": "c546cc9bc886a71ca828dbf4c797cee9dca28b8c"
+    },
+    {
+      "path": "research/autonomous/experiments/3332-native-terminal-archive-needs-real-anchor-for-early-replay/PROTOCOL.md",
+      "git_blob_sha1": "d96ba81c374d3a8f138f91ac3bb95883a4096656"
+    },
+    {
+      "path": "research/autonomous/experiments/3332-native-terminal-archive-needs-real-anchor-for-early-replay/README.md",
+      "git_blob_sha1": "aaf801e4b460011bc83d75f96708786f8c80fac1"
+    },
+    {
+      "path": "research/autonomous/experiments/3332-native-terminal-archive-needs-real-anchor-for-early-replay/checks.json",
+      "git_blob_sha1": "7b948ae359415a8146ceb80d984b267e2f8fa632"
+    },
+    {
+      "path": "research/autonomous/experiments/3332-native-terminal-archive-needs-real-anchor-for-early-replay/evidence.zip",
+      "git_blob_sha1": "135f0043eee718aa728144befc1ed0ef68b44d3a"
+    },
+    {
+      "path": "research/autonomous/experiments/3332-native-terminal-archive-needs-real-anchor-for-early-replay/publication.json",
+      "git_blob_sha1": "038248d6c0be197b14feb8ca97e2033a72ec49ae"
+    },
+    {
+      "path": "research/autonomous/experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/PROTOCOL.md",
+      "git_blob_sha1": "730f98932a30ec0184c55bc4de5105d0136afc84"
+    },
+    {
+      "path": "research/autonomous/experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/README.md",
+      "git_blob_sha1": "fc33792e578add9bd8786a49a52d7d483496246f"
+    },
+    {
+      "path": "research/autonomous/experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/checks.json",
+      "git_blob_sha1": "17cac6f7974a01aba1a25531337e0b8d9c5a5f37"
+    },
+    {
+      "path": "research/autonomous/experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/evidence.zip",
+      "git_blob_sha1": "f944d13cf1c16b7b648ed7aa3184c8ef57559187"
+    },
+    {
+      "path": "research/autonomous/experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/publication.json",
+      "git_blob_sha1": "2ed338b9cdb04821fece504c6961c341c305e275"
+    },
+    {
+      "path": "research/autonomous/experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/PROTOCOL.md",
+      "git_blob_sha1": "eb4cbb073032df3018069477954a5ac9132406da"
+    },
+    {
+      "path": "research/autonomous/experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/README.md",
+      "git_blob_sha1": "4e7ed503edb821eca5db5a4a7c61f8a2562df8f0"
+    },
+    {
+      "path": "research/autonomous/experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/checks.json",
+      "git_blob_sha1": "eea2804a3e407cac5a20e746b0e6838914c62e33"
+    },
+    {
+      "path": "research/autonomous/experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/evidence.zip",
+      "git_blob_sha1": "206784433aa987579474f410b7c574b88f365aaf"
+    },
+    {
+      "path": "research/autonomous/experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/publication.json",
+      "git_blob_sha1": "ca253e41d0efd88334214bd14485f1f9abd4f1d3"
+    },
+    {
+      "path": "research/autonomous/experiments/3335-native-exact-involutive-capture-orbit-bound/PROTOCOL.md",
+      "git_blob_sha1": "c466328c4be5666012dfdfefb638ea5554a94280"
+    },
+    {
+      "path": "research/autonomous/experiments/3335-native-exact-involutive-capture-orbit-bound/README.md",
+      "git_blob_sha1": "265248f2555614b866e7f14d00a5ed15f14dca47"
+    },
+    {
+      "path": "research/autonomous/experiments/3335-native-exact-involutive-capture-orbit-bound/checks.json",
+      "git_blob_sha1": "9d8a3ba88bd1695e885d0d32aa77a4620b96a807"
+    },
+    {
+      "path": "research/autonomous/experiments/3335-native-exact-involutive-capture-orbit-bound/evidence.zip",
+      "git_blob_sha1": "b75f19388d735e56cf9f1decfde01925e1f9b84a"
+    },
+    {
+      "path": "research/autonomous/experiments/3335-native-exact-involutive-capture-orbit-bound/publication.json",
+      "git_blob_sha1": "576f5867bac4c6e79a38ab8194683820cdf3b713"
+    },
+    {
+      "path": "research/autonomous/experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/PROTOCOL.md",
+      "git_blob_sha1": "4bfe588cf52a4adb160bb055b2d4a97c5c7a1fc0"
+    },
+    {
+      "path": "research/autonomous/experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/README.md",
+      "git_blob_sha1": "7d58c9a57381ec5d41f42bf9fa9bf87a55424bb2"
+    },
+    {
+      "path": "research/autonomous/experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/checks.json",
+      "git_blob_sha1": "a46137acfef60eab0e5004b460a025fe22247e77"
+    },
+    {
+      "path": "research/autonomous/experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/evidence.zip",
+      "git_blob_sha1": "011a2bcf11e5a3e7e6671aac5d42561d2b5e91f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/publication.json",
+      "git_blob_sha1": "4a23460de8495c5bbe3625f91bf4d5c5ea084ad2"
+    },
+    {
+      "path": "research/autonomous/experiments/3337-native-interval-conflicts-compress-real-scoped-starts/PROTOCOL.md",
+      "git_blob_sha1": "e57a19ee2743e310ab8770b8e106bc029a2a99f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3337-native-interval-conflicts-compress-real-scoped-starts/README.md",
+      "git_blob_sha1": "bd953774c68e147f4018e00bcadeb8b5f8841b37"
+    },
+    {
+      "path": "research/autonomous/experiments/3337-native-interval-conflicts-compress-real-scoped-starts/checks.json",
+      "git_blob_sha1": "bd8ba52163c92225707ba3c2286bd37048571b4f"
+    },
+    {
+      "path": "research/autonomous/experiments/3337-native-interval-conflicts-compress-real-scoped-starts/evidence.zip",
+      "git_blob_sha1": "4221270500fd9e94172433922dd66a6f3f36dd44"
+    },
+    {
+      "path": "research/autonomous/experiments/3337-native-interval-conflicts-compress-real-scoped-starts/publication.json",
+      "git_blob_sha1": "ae1dfa77645acba5778bb9b3d1c7558455cba27c"
+    },
+    {
+      "path": "research/autonomous/experiments/3338-native-local-contact-limits-can-reduce-required-palette/PROTOCOL.md",
+      "git_blob_sha1": "159034a885a5fa0e26dc8383bfe75cc1432ec87c"
+    },
+    {
+      "path": "research/autonomous/experiments/3338-native-local-contact-limits-can-reduce-required-palette/README.md",
+      "git_blob_sha1": "9458d5c4da023a47a134fbc9752a17387c7063a0"
+    },
+    {
+      "path": "research/autonomous/experiments/3338-native-local-contact-limits-can-reduce-required-palette/checks.json",
+      "git_blob_sha1": "bda13ff9348b3ea7475b4cfc09ffa5953bc14968"
+    },
+    {
+      "path": "research/autonomous/experiments/3338-native-local-contact-limits-can-reduce-required-palette/evidence.zip",
+      "git_blob_sha1": "ea6faed7e7401d3fa09f852ec3256d863a3cba96"
+    },
+    {
+      "path": "research/autonomous/experiments/3338-native-local-contact-limits-can-reduce-required-palette/publication.json",
+      "git_blob_sha1": "71fa9a335b130cef994995bae0699d3352472748"
+    },
+    {
+      "path": "research/autonomous/experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/PROTOCOL.md",
+      "git_blob_sha1": "319c9e7c801546964551f3346ad72e5272a19a2f"
+    },
+    {
+      "path": "research/autonomous/experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/README.md",
+      "git_blob_sha1": "fbdab110a17a747966b0ecca1fa32cc909c1e0d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/checks.json",
+      "git_blob_sha1": "197c1df01b7692bd8e57c73dbafc715d8ecc7f1a"
+    },
+    {
+      "path": "research/autonomous/experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/evidence.zip",
+      "git_blob_sha1": "0929d9ac9a4d7bbee9cf521eb347018232eb357a"
+    },
+    {
+      "path": "research/autonomous/experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/publication.json",
+      "git_blob_sha1": "b908635049527d44c0fa2f86f92d1fcd5d08d424"
+    },
+    {
+      "path": "research/autonomous/experiments/3340-native-only-promised-timely-reads-replace-older-archive/PROTOCOL.md",
+      "git_blob_sha1": "c3a0a58a011eede73d09abc9d7dbd780a991e6c2"
+    },
+    {
+      "path": "research/autonomous/experiments/3340-native-only-promised-timely-reads-replace-older-archive/README.md",
+      "git_blob_sha1": "d7108e9f2a3f334918b219accc89910400691c6b"
+    },
+    {
+      "path": "research/autonomous/experiments/3340-native-only-promised-timely-reads-replace-older-archive/checks.json",
+      "git_blob_sha1": "637e9c5ccc741bc55ee82f784902a157cbfb92b7"
+    },
+    {
+      "path": "research/autonomous/experiments/3340-native-only-promised-timely-reads-replace-older-archive/evidence.zip",
+      "git_blob_sha1": "ce6ab12eb21bc843685b2a87280bedf51a25aea5"
+    },
+    {
+      "path": "research/autonomous/experiments/3340-native-only-promised-timely-reads-replace-older-archive/publication.json",
+      "git_blob_sha1": "0e8fb73fabcae6cfae651546a3a5b98082a1193b"
+    }
+  ],
+  "count": 50
+}
