@@ -1,0 +1,11 @@
+{
+  "ident": 3268,
+  "slug": "native-capacity-does-not-create-independent-fault-domains",
+  "verdict": "Capacity, standby and actual failure independence are different design requirements",
+  "bundle_sha256": "50cd0059a3f484635fdee7821bea60837e79cf57be42dd5b15298b7e0606ddf7",
+  "bytes": 15481,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
