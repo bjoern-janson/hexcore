@@ -1,0 +1,11 @@
+{
+  "ident": 2682,
+  "slug": "real-shared-feed",
+  "verdict": "Only true noninvasive transformation or paid extra feed/actual release allows new route; ordinary ties.",
+  "bundle_sha256": "0809ae2c0aa7c29aaec9f4dbd5876ddbdfdda22411540418c32800ac4b35899f",
+  "bytes": 8301,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
