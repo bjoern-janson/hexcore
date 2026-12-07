@@ -1,0 +1,11 @@
+{
+  "ident": 3190,
+  "slug": "native-unbounded-clean-gap-closure-under-single-controls",
+  "verdict": "Exact clean-mask closure proves unbounded-program minimum shared custody gap",
+  "bundle_sha256": "619162fd5b5c1b5ddf0c30cd227d61b1d56431c3b676c8c8d21bee4243355b04",
+  "bytes": 9061,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
