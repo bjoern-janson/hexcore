@@ -1,0 +1,11 @@
+{
+  "ident": 3059,
+  "slug": "native-relative-reference-from-old-handshake",
+  "verdict": "Physical reference cancels shared attenuation (480 vs0) and contributes energy separately (840), not genuine independent or stale decay.",
+  "bundle_sha256": "63320d664f34a0a81d0b595a1ce08ddbaf2050b1d662952513bcf9d8eed877d3",
+  "bytes": 140389,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

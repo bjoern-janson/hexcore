@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3058](experiments/3058-native-actual-reset-energy-write/)
+- Latest study: [3059](experiments/3059-native-relative-reference-from-old-handshake/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `2db3290c9ac481dc898f230ab50c2c486b05b59cee687826bbf44e7b6ddd8851`
+- Latest evidence SHA-256: `63320d664f34a0a81d0b595a1ce08ddbaf2050b1d662952513bcf9d8eed877d3`
 
-Post-output old reset can redirect real paid energy without changing active waveform, but it does not preserve original value through independent amplitude ambiguity.
+Same physically shared attenuation can cancel artifact loss, but an earlier independent reference is not a universal witness; energy and timing are paid.
 
-**Next study 3059:** Check whether a genuinely earlier necessary reference pulse cancels only common attenuation with actual energy and load paid separately. Test independent histories and true delayed above-rated cases.
+**Next study 3060:** Run frozen paired-reference use and retro matched compensation tests. Test simultaneous genuine shared budget vs independent real capacity before C306.
