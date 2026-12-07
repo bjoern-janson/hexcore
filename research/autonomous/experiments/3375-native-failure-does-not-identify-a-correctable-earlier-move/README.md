@@ -1,0 +1,3 @@
+# Study 3375 — Failure is not a good local instruction
+
+In 9,216 archived continuous holdout episodes, 8,659 were already physically impossible from their actual starting state, even for an informed conventional planner. Of 557 feasible episodes, 495 succeed. The exact first loss of all remaining continuations appears in 62, only 19 of them on the first slot and one due to actual waiting. An actual alternative exists just before each proved loss, but no one-stroke genuine retraction is permitted after those losses: current seats, clock and real held commitments remain in force. No earlier state is secretly restored. Literal independent replay verifies the diagnosis. A failure receipt is neither localized credit assignment nor affordable recovery.

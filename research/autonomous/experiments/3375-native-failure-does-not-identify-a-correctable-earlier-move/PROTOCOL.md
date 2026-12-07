@@ -1,0 +1,2 @@
+# Study 3375 — Can a final failure identify the decision that destroyed a future option?
+Use actual continuous teacher, earliest and learned traces from Study 3374. Distinguish an infeasible starting reality, viable progress followed by a later losing decision, and genuinely irremediable action. Then price a real fallback after the visible failure, not a secretly restored earlier state. Ordinary exact counterfactual reach is an audit, never the learner's signal.

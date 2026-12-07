@@ -1,0 +1,11 @@
+{
+  "ident": 3375,
+  "slug": "native-failure-does-not-identify-a-correctable-earlier-move",
+  "verdict": "A failure receipt often names no avoidable mistake and never restored these actual decisions",
+  "bundle_sha256": "6cfee58af66cd9b51a8552caa5854b9cf95ff550e1dc764dcfb06d8bde0d2313",
+  "bytes": 66850,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
