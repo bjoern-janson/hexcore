@@ -3132,3 +3132,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2714 | Collision reuse material | A correct canceled output hides occupied sink; real old acceptance of both items can restore future pair service without separate purge. |
 | 2715 | Persistent collision workload | Repeated collision readiness follows peak real reflected occupancy, not aggregate balanced work or nominal total split capacity. |
 | 2716 | Typed return memory | Actual ordered old product can carry useful types while releasing the cavity; pooled parity and separately copied information are weaker for physical use. |
+| 2717 | Aggregate versus origin | A pool serves aggregate and fungible tasks without retaining order, but an exact receipt cannot recreate batch origin or physical access. |

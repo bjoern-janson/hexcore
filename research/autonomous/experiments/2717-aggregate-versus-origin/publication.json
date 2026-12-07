@@ -1,0 +1,11 @@
+{
+  "ident": 2717,
+  "slug": "aggregate-versus-origin",
+  "verdict": "No universal order; physical origin and genuine custody defeat receipts",
+  "bundle_sha256": "df8cd96a08e135da8bf5e3fb56c9d8e55c27281fded54fc720d077d9da6a4118",
+  "bytes": 37646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
