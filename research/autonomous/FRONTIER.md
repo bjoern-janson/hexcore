@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2694](experiments/2694-online-vacancy/)
+- Latest study: [2695](experiments/2695-paid-slack-grant/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `d9b4c0bcecaf46574be85c4290acc6a986bea33cf4e727d554eea0d489642776`
+- Latest evidence SHA-256: `9314b649a0d21cc1d74a207ca2e927a6860b4be364568ad0cb82ef6876b45927`
 
-Immediate local and global observations tie. Genuine duration grants help in already feasible subsets only; full ungated itinerary scope is not physically robust.
+One old-slack grant buys genuine options, but requiring a wholly withheld crossing loses valid schedules. A known nonconflicting first tick can combine with a paid remaining hold.
 
-**Next study 2695:** Replace oracle duration grants with paid temporary authority over a real old service slack window. Test simultaneous service under arrivals and whether an actual reserved gate distorts or misses old work.
+**Next study 2696:** Freeze scoped composed clearance with guaranteed real first-tick evidence and a conservation-checked future hold; eliminate unnecessary reservations and test reversal, real authority and missing/false previews.

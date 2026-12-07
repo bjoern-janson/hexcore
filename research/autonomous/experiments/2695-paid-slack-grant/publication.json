@@ -1,0 +1,11 @@
+{
+  "ident": 2695,
+  "slug": "paid-slack-grant",
+  "verdict": "Real one-grant gains; restrictive whole-crossing grant loses old-legal schedules",
+  "bundle_sha256": "9314b649a0d21cc1d74a207ca2e927a6860b4be364568ad0cb82ef6876b45927",
+  "bytes": 158892,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
