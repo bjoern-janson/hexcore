@@ -1,0 +1,11 @@
+{
+  "ident": 3123,
+  "slug": "native-single-use-delta-receipt",
+  "verdict": "Physical single-use replaces receipt IDs only under conservation; real rearm/copy and missing zero certificate expose failures.",
+  "bundle_sha256": "b41bf6012394cf7e5b1ccbf2a1bf3e5caaa74c4fd63a3a3302f9609d797679ef",
+  "bytes": 90270,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
