@@ -1,0 +1,11 @@
+{
+  "ident": 2701,
+  "slug": "writable-phase-transducer",
+  "verdict": "Bounded learned composition, conventional exact learner wins and deployment requires real route",
+  "bundle_sha256": "a956b7febba20115cbdde0f51a40c064b332e007ce5e9ec063899227c676ca42",
+  "bytes": 10421,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2700](experiments/2700-co-moving-live-interface/)
+- Latest study: [2701](experiments/2701-writable-phase-transducer/)
 - Latest consolidation: [270](consolidations/270.md)
-- Latest evidence SHA-256: `de89ef80d4ab8f510502925bed3d8479f3b82678df2fa065721b4415d84a9366`
+- Latest evidence SHA-256: `a956b7febba20115cbdde0f51a40c064b332e007ce5e9ec063899227c676ca42`
 
-C270 closes square fixture variations: scoped co-work saves individual steps, but time, material, continued old duties and independent channel costs remain.
+Local contacts teach a scoped two-layer relation. Ordinary four-bit bijection learning beats larger literal pairs; neither can deploy across a physically blocked seat.
 
-**Next study 2701:** Freeze a changed developmental substrate: genuinely independent daily requests modify one local writable medium. Test held-out operator composition against strong ordinary finite-state learning and matched fixed/readout controls, pricing access and live old obligations.
+**Next study 2702:** Challenge the supplied reversibility and stationarity with genuine independent layer replacement or merging, truthful metadata and real post-change workload. Separate archived knowledge from current authority.
