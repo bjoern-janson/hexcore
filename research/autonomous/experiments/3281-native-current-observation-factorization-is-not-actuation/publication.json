@@ -1,0 +1,11 @@
+{
+  "ident": 3281,
+  "slug": "native-current-observation-factorization-is-not-actuation",
+  "verdict": "A new Boolean output inherits correctness only through the observations actually available",
+  "bundle_sha256": "76312652be28c99b91b7c0999deaffbe738276c3eb243807981cd5f0ca939ede",
+  "bytes": 20840,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
