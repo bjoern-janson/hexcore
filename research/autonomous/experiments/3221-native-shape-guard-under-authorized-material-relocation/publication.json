@@ -1,0 +1,11 @@
+{
+  "ident": 3221,
+  "slug": "native-shape-guard-under-authorized-material-relocation",
+  "verdict": "A new legitimate old operation changes physical evidence requirements for safe release",
+  "bundle_sha256": "ce3d89f3f0580310fbe16f9b0b333013b78f093d9c0ccf5d76e7d52f593fd0a8",
+  "bytes": 23407,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
