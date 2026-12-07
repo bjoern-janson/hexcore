@@ -1,0 +1,11 @@
+3031 f9b49a2207b514a84b75dcb6d23824dff9c938ab Independent explicit world-bitmask finite action closure agrees on all 1,536 decisions.
+3032 225d513b4e2424e53bbe7f3f9ac64d4a828e7ae6 Independent compiled finite transition-mask verification agrees on 9,216 decisions across 576 distinct histories.
+3033 e03fd746e6c09d3b61337e2af35e48ebe88d1061 Independent all-pairs-distance tour check on 3,806 starts and 332 exact literal-permutation controller optima.
+3034 75f8657a2f6bf3e1b63f1e123dcaf56cc0a486e3 Independent explicit permutation / event mask closure checked 16,896 decisions in 768 continuing-service histories.
+3035 db565f0bd8492973db2906434cb3fd8dad62c7d7 Independent material-world bitmask controller verified 101,376 decisions in 4,608 distinct histories.
+3036 9d2807e9ba19e9c470f3c145c75c03de413d2a0b Independent actuator-set/identity-mask verification agrees on 768 guarantee-and-choice records.
+3037 55cd4436350c559f7913b9df17e44a8b354289bc Independent explicit request stack and all simple physical augmentation paths agree on 28,800 records.
+3038 effc637088662c986b6085433429112f39c2a1d9 Independent uncapped named closure matched 46,080 results truncated at the frozen deadline.
+3039 fd70cbc110694db3c3c0570aae6e925a40f6a9e3 Independent explicit action graph matched 9,072 joint guarantee/counterfactual records.
+3040 19fe2f267742037c580ae90ed0c4343a02642a14 Independent natural countdown action graph verified all 512 verdicts and fixed 64-case digest selection.
+Verified 50 pinned files; all ten independent archive replays passed.

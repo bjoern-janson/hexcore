@@ -863,3 +863,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire the strong claim that old co-formed clips prepare a superior structural operation: same physical conventional composition matches and globally selected equal fixed wins (3026).
 - Retire true previous coarse evidence as a diagnosis of a genuinely reconfigured law. Literal undo of an actual old contact need not read global identity under stable wiring; a true attached receiver mark survives some rewiring, but is not a cheap exact locator (3027–3029).
 - Retire unconditional sequential composition of two truthful local marks. In the rewired geometry the time to read, approach and act remains. C303 2356 retrofit shows the complementary bound: paid new read matches the two benefits of exact truth under real held constraints in the 96 selected failed continuations, without supplying any new motion.
+
+## 304: observation, temporary capacity and safe continuation
+- Retire keyed serial fusion and old-trip parked actuation as cures for the tested uncertain short rewire. Covering movement remains real (3031–3033).
+- Retire history-only location coverage and first-hit memory when future reassociation is independent. Even useful real crossing evidence can lose to fixed coverage or ordinary indexing (3034).
+- Retire general identity-free service beyond true interchangeable capacity; a known but physically missing type cannot be commanded into being (3035).
+- Retire choosing a universally safe irrevocable early source against a later matching request and real spare loss; even exact source truth does not give changeover authority (3036).
+- Retire distinct self-scheduling claim for local augmentation or vacancy priority; ordinary matches and true wire scope and search phases retain measurable cost (3037–3038, latent 304).
+- Retire true early vacancy as future reservation and a standby promise as physically delivered service. Real temporary buffer preserves some same-authority foresight cases, not indefinite resources or novelty (3039–3040).

@@ -1,0 +1,3 @@
+H8 archive fails, root-only, all-menu, pre-informed paid: 0 35 52 64
+Saved status wiring without the all-menu verdict changing: 47
+Independent named event stack verified 192 timed values, all 64 fixed case selections, and inherited paid route eligibility.
