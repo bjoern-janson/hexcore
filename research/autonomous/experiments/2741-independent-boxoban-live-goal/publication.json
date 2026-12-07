@@ -1,0 +1,11 @@
+{
+  "ident": 2741,
+  "slug": "independent-boxoban-live-goal",
+  "verdict": "Earlier actual useful work can enable new push signatures, but standard exact planning accounts for the observed developmental reach.",
+  "bundle_sha256": "e2399c5b3621a1c4afb34480b0d2b44fbfe3a1843e2e597df803b86049d4d621",
+  "bytes": 76667,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
