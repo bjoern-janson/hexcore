@@ -1,0 +1,11 @@
+{
+  "ident": 3010,
+  "slug": "native-guarded-live-reconfiguration",
+  "verdict": "128 width3 all verified with real 3-direction guard, no 2D; true source flip defeats sampled donor under even live guard, physical recoupling rescues.",
+  "bundle_sha256": "d02ada17e406ed1b3df1b05bff0071e4d7cca431d06d294192138f4bcb7807ed",
+  "bytes": 33879,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
