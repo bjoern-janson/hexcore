@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2965](experiments/2965-fixed-early-link-beats-portable-late-link/)
+- Latest study: [2966](experiments/2966-true-first-stage-isolation-makes-deferral-useful/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `433b03b7dea948740712534494a76b2c5c5e54e55a758a7caba95b3bf0f00627`
+- Latest evidence SHA-256: `96c86b963501433ad1b7393ce06687a3ef8e78d1eda7a52400bf4d1ee68df07e`
 
-A real early fixed chord can improve both first and later feasible output sets. Equal-stock portable late positioning cannot dominate when even free installation comes after the settled first state.
+Actual prior isolation creates a fair identical first stage. Same-stock paid movable connection now beats globally fixed dormant placement in aggregate; ordinary exact comparator matches.
 
-**Next study 2966:** Introduce a genuine older isolation obligation physically forbidding use of any cross-connector until first outcome. Then test if early fixed dormant and later portable have different protected late scope on an identical first-stage plant.
+**Next study 2967:** Can real occupied geometry select a useful connector without reading omitted payload state from other genuine earlier feasible histories, and when must an actual read be paid before issuing a repair?

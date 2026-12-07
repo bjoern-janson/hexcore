@@ -1,0 +1,11 @@
+{
+  "ident": 2966,
+  "slug": "true-first-stage-isolation-makes-deferral-useful",
+  "verdict": "Matched inactive-first topology reverses the earlier fixed comparison",
+  "bundle_sha256": "96c86b963501433ad1b7393ce06687a3ef8e78d1eda7a52400bf4d1ee68df07e",
+  "bytes": 14651,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
