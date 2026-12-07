@@ -1,0 +1,11 @@
+{
+  "ident": 2990,
+  "slug": "native-common-cam-terminal-custody",
+  "verdict": "All-offset true bearing rises 11\u219229, but no robust strict release before real extra quarter stroke; paid time or actual enlarged stroke restores 29.",
+  "bundle_sha256": "735bff40133a8f2a04a10f4b85a5041e1bb5c6f5095825a213916fd1dc60e019",
+  "bytes": 20963,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
