@@ -3107,3 +3107,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2689 | Real kernel handoff | Two truly earned safe basis directions identify current allowed changes without full physical frame. Unrelated role erases efficacy. |
 | 2690 | Real kernel rescope | Transported current safe basis suffices for unchanged obligations, but later actual new role makes otherwise unused frame evidence relevant. Ordinary matches. |
 | 2691 | Earned joint occupancy | Independent local work grows ordinary distal routes when mounts stay free; real old seat occupancy eliminates tight composition. |
+| 2692 | Inspection handoff | Real early mount frees an old edge only for routes not obstructed by its new seat; inline can lose old options without adding new ones. |

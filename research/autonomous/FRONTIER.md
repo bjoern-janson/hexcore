@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2691](experiments/2691-earned-joint-occupancy/)
+- Latest study: [2692](experiments/2692-inspection-handoff/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `98a752459b4556bdebd5492209b6114b424567038af9a4b80f1bd0255c1fa593`
+- Latest evidence SHA-256: `40b5d3c77266f077bf357332565ba3750026f516f61600a00851efce31bdaee6`
 
-Retained real joints compose after completed local work, but lawful old poses eliminate tight route use. Ordinary weighted routing matches every scope.
+A real paid old handoff releases the original edge, but mounting inline can transfer the obstruction to every newly allowed route; an offset mount pays real space.
 
-**Next study 2692:** Continue from the same inherited square histories. Test actual independently useful handoff of the old held load to another support, with paid authority and simultaneous destination contention.
+**Next study 2693:** Continue from the same inherited routes and test genuinely moving supported old service: can independent ordinary motion clear the inline conflict in time, under live contention?

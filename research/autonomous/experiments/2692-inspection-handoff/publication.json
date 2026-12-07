@@ -1,0 +1,11 @@
+{
+  "ident": 2692,
+  "slug": "inspection-handoff",
+  "verdict": "Offset carry-over survives; inline release defeated; conventional matches",
+  "bundle_sha256": "40b5d3c77266f077bf357332565ba3750026f516f61600a00851efce31bdaee6",
+  "bytes": 83300,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
