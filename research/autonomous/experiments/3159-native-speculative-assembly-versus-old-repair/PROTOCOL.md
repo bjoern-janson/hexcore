@@ -1,0 +1,2 @@
+# Study 3159 — Does prebuilt useful capacity consume the ability to repair an old fault?
+Keep Study 3157's physically earned material and Study 3158's real readiness. Compare raw holding versus eagerly making useful specialized spare products before a different old fault and an independent new request arrive. Attempt actual disassembly/reuse without pretending that one body supports both old restoration and new use. Ask whether affordable correction is worsened even though completed apparatus initially looks more capable.

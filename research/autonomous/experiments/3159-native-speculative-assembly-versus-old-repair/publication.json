@@ -1,0 +1,11 @@
+{
+  "ident": 3159,
+  "slug": "native-speculative-assembly-versus-old-repair",
+  "verdict": "Equal raw and eager spare material has different later repair/operation frontiers. Ordinary exact disassembly ties; no-outage needs separate authority.",
+  "bundle_sha256": "160eaf2afc2e39847bd1210b1b2d535345669ccc0c6a2600993d53359369d319",
+  "bytes": 37885,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
