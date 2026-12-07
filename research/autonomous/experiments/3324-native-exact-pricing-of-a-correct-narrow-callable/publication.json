@@ -1,0 +1,11 @@
+{
+  "ident": 3324,
+  "slug": "native-exact-pricing-of-a-correct-narrow-callable",
+  "verdict": "A correct narrow callable can raise the exact cost of future integration",
+  "bundle_sha256": "8a7348e568864d3bbaf9f303c6339bce92b40332cd83ebb45c16ca25c94c4ba3",
+  "bytes": 7994,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

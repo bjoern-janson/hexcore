@@ -1,0 +1,3 @@
+# Study 3324 — Exact future capacity of a correct narrow callable
+
+Resolve the Study 3323 cutoff on the same persistent register and current occupied permission fixtures. Compute the full finite live-action group under a narrow callable versus selected exposure of existing primitive authority. Keep all old behaviors and storage installed; alter only what later requesters may call. Do not equate late theoretical reach with affordability. Verify exact optima with a structurally independent method. Ordinary interface restriction and shortest-group-word controls stand as comparators, not claimed inventions.
