@@ -1,0 +1,11 @@
+{
+  "ident": 2889,
+  "slug": "old-junction-coupled-shutter",
+  "verdict": "Same-tick shutter matches full permanent reach in all 224; one tick late loses 51, older physical stock remains.",
+  "bundle_sha256": "8f3a0faca1057b8134b71ca509d3c625695b8071f2f2b65281a26f05459aae4a",
+  "bytes": 11173,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
