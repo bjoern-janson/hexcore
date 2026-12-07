@@ -1,0 +1,11 @@
+{
+  "ident": 3291,
+  "slug": "native-one-early-parity-protects-unannounced-affine-family",
+  "verdict": "One early parity bit can preserve all seven unknown later linear queries",
+  "bundle_sha256": "ebad1a95e0a8b2dedbf9faba9287653bf9830e4c2db5fb81fd4e06cd49c2584f",
+  "bytes": 29482,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
