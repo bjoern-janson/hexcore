@@ -1,0 +1,11 @@
+{
+  "ident": 3309,
+  "slug": "native-count-is-not-a-version-for-unordered-real-updates",
+  "verdict": "A truthful completion count cannot identify which record changed",
+  "bundle_sha256": "a9ab589619f148045334505cf9516922e0595f153342860b4fc1d25be31baf5c",
+  "bytes": 5817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

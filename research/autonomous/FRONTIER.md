@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3308](experiments/3308-native-retiring-tree-contact-holds-key-to-new-cut-archive/)
+- Latest study: [3309](experiments/3309-native-count-is-not-a-version-for-unordered-real-updates/)
 - Latest consolidation: [330](consolidations/330.md)
-- Latest evidence SHA-256: `72f385b5887d57e9331a3de18f2f6fa6f77055f42748c6e428fe5044e79209d7`
+- Latest evidence SHA-256: `a9ab589619f148045334505cf9516922e0595f153342860b4fc1d25be31baf5c`
 
-One real exchanged edge replaces its former cut record unchanged and toggles only the genuine remaining cycle cuts by that retained value. Destroying the retiring bit leaves alternative new archives with identical survivors.
+An ordered actual progress count protects both live views with retired bit; unordered updates need a true local version or enough global subset information. Static lazy overlay can avoid rewrites but still requires accessible real retired data.
 
-**Next study 3309:** Keep both old and newly owed cut parity views live during physically separate archive writes. Test lazy read overlay, real per-site epoch and truthful ordered progress versus missed version info.
+**Next study 3310:** Keep both old and new views, and allow genuinely changing new-tree pair operations after exchange. Compare converting records, retaining old coordinates, or keeping a separately anchored phase in a lazy view.
