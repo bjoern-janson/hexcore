@@ -1,0 +1,11 @@
+{
+  "ident": 3318,
+  "slug": "native-first-authentic-visit-can-build-correction-orientation",
+  "verdict": "A real old delivery can build a local forest without predicting later correction",
+  "bundle_sha256": "7324f007bbb0acbe2887c8a42deba0614ef9df7693663fb866f973cd2999e141",
+  "bytes": 9817,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

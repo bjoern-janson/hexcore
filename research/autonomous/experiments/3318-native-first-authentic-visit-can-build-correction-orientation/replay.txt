@@ -1,0 +1,12 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3317.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 454 formed local-route cohorts independently checked by literal chronological delivery and genuine rooted marker motion.
