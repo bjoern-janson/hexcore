@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3099](experiments/3099-native-dual-face-versus-joint-channels/)
+- Latest study: [3100](experiments/3100-native-dormant-module-and-live-body-composition/)
 - Latest consolidation: [309](consolidations/309.md)
-- Latest evidence SHA-256: `3f83e7207fd8a3cd37df62d496669547accb8362a3b33af666f6c2d9ebb5286e`
+- Latest evidence SHA-256: `0aed6527bd057a92f7b9e528e9e777e4c17589f5e7a03ac67d775753fd43a8e7`
 
-Ordinary real two-way support is not independent simultaneous authority. Both choices fit with two ordinary faces; repeated held sign needs additional actual body surfaces.
+Ordinary physical modular support composes in 37 matched contracts, limited by real occupancy and timed deployment; alternative faces are not joint repeat capacity.
 
-**Next study 3100:** Try composing physical offsite retention and genuine old body reuse inside one native patch, with finite unknown release, actual future polarity and old unrelated duty. Match frozen latent rediscovery before scoring.
+**Next consolidation 310:** Consolidate pressure-native growth, actual quiet option loss, permitted future release and joint physical integration. Verify matched all-branch latent result from 3096.

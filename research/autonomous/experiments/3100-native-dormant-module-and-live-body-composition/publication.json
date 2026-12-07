@@ -1,0 +1,11 @@
+{
+  "ident": 3100,
+  "slug": "native-dormant-module-and-live-body-composition",
+  "verdict": "Shared old body and true off-endpoint module jointly preserve 37 of 103 full contracts; independent still-held repeat fails unlike available alternative faces.",
+  "bundle_sha256": "0aed6527bd057a92f7b9e528e9e777e4c17589f5e7a03ac67d775753fd43a8e7",
+  "bytes": 86610,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
