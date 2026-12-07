@@ -1,0 +1,7 @@
+# Study 2985 — A short handoff preserves one immediate duty at the expense of another
+
+With a one-tick deadline, preparation choices jointly cover **neither universal obligation set** in all 1,052 occupied-mate physical contexts: retaining the tether preserves the real mate hinge stroke, while transferring it frees the cart to deliver its existing puck. Every context permits either obligation with separate advance knowledge, but none permits both alternatives from the same prepared configuration. These contexts share a single verified response rule; they are not 1,052 independent effects. 870 other physically arrived poses lacked the necessary mate and were enumerated separately rather than counted as planning failures.
+
+One more response tick restored the common guarantee for both tested cure lengths (2, 3). The charged real dedicated brace restored it in the immediate test, including when the mate had no bearing headroom. It consumes an additional stock piece. A full-rated mate with no spare unit gives no transfer. The nonsharing and shared actions obey the same single-actuation clock. No read, decision rule or improved relevance predictor can remove the failed immediate actuation authority; hindsight and real residual authority must be reported separately. This ordinary physical resource conflict is a cross-check of the contingent-policy criterion, not a new inference or scheduler.
+
+The independent checker re-enumerated the exact unique physical arrivals and branch-by-branch completion costs. Run `sh replay.sh` (Python 3 only).

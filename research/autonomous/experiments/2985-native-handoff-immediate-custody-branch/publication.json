@@ -1,0 +1,11 @@
+{
+  "ident": 2985,
+  "slug": "native-handoff-immediate-custody-branch",
+  "verdict": "1052 actual occupied-mate contexts individually feasible both ways, none common at H1; real extra tick or independently stocked brace restores.",
+  "bundle_sha256": "00672a566c7a70a10c3c5ea5863d9ae19f091ef0f2c8f111ee17e16dac075317",
+  "bytes": 40639,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
