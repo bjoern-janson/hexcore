@@ -1,0 +1,11 @@
+{
+  "ident": 2992,
+  "slug": "native-correction-post-motion-observation",
+  "verdict": "H4 contact feedback 192/216 named vs paid separate read zero, fixed true bit168. With real bridge fixed bit216. Adversarial loss and short deadline still defeat.",
+  "bundle_sha256": "3f60e160d52d4949a5185c6b5f39053836c77cf02e635ae42e334c91aea03094",
+  "bytes": 10550,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
