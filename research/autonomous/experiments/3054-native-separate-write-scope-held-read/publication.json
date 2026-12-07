@@ -1,0 +1,11 @@
+{
+  "ident": 3054,
+  "slug": "native-separate-write-scope-held-read",
+  "verdict": "Separate live read from revocable write preserves312 vs erase156; real prior recipient memory with paid route preserves all468 in shortest cohort.",
+  "bundle_sha256": "734f6d9ae86b78392fdbf6e9c9dd78ba3e8b0cd2e3b311b3ce5daf8cb54f4694",
+  "bytes": 72277,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
