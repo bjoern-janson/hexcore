@@ -1,0 +1,3 @@
+# Study 3379 — The actual returned old shoe may make late choice unnecessary
+
+Six earlier cases required post-reveal choice when only one old supplemental stroke was available. Requiring both genuine old round trips and allowing three or four callback slots removes the distinction: fixed old order and the exact contingent controller both serve every tested branch under the announced schedules. Old returns update the actually traversed directions; there is no dropped old commitment. This is a useful null, not a proof choice never matters. Exact literal replay verifies accepted callbacks and both old deadlines.

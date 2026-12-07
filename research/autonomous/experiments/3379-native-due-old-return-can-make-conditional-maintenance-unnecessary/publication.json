@@ -1,0 +1,11 @@
+{
+  "ident": 3379,
+  "slug": "native-due-old-return-can-make-conditional-maintenance-unnecessary",
+  "verdict": "The genuine old return can eliminate the need to choose maintenance after reveal",
+  "bundle_sha256": "41ad6aeab94d0fc37bb538af51fbd46b60e6619306192e1e01d49310055239b1",
+  "bytes": 80308,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

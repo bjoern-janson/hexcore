@@ -1,0 +1,2 @@
+# Study 3379 — Does deferring an old maintenance choice still work when both old jobs are truly due?
+Continue the actual callback medium. Require completion of both real pending old round trips, not merely permission to use one isolated helpful old stroke. Ask whether authentic old timing slack preserves late optional correction or whether prompt old commitment defeats it. Compare same-resource exact ordinary contingent scheduling.
