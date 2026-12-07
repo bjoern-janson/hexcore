@@ -1,0 +1,11 @@
+{
+  "ident": 2963,
+  "slug": "two-odd-requests-under-real-checkpoints",
+  "verdict": "A marginal first obligation can avoid odd hardware; full first snapshot defeats",
+  "bundle_sha256": "b90940608cea03aeaa1fc2b79336fce32092ef899490ae27a98962668bfe93cb",
+  "bytes": 32431,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
