@@ -1,0 +1,11 @@
+{
+  "ident": 3215,
+  "slug": "native-present-fit-versus-future-complementary-contact",
+  "verdict": "Actual local fit protects some future options but losing dormant alternate mates remains possible",
+  "bundle_sha256": "66bbacb85ca9f1a7d4aa8fa7fef4d9775f2a3a5d993cca0d3d63c4cbd9d29e64",
+  "bytes": 22243,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
