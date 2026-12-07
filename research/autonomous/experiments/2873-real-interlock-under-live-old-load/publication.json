@@ -1,0 +1,11 @@
+{
+  "ident": 2873,
+  "slug": "real-interlock-under-live-old-load",
+  "verdict": "Interlock 174 safe successes, 1143 paid blocks, no overload; ordinary hard interlock exact.",
+  "bundle_sha256": "3252fcfeb5bcb5c2bc9961a97ed8b8ad2f89f8513439e3060a9474765c95140a",
+  "bytes": 12897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

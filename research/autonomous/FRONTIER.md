@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2872](experiments/2872-productive-load-attribution-and-staleness/)
+- Latest study: [2873](experiments/2873-real-interlock-under-live-old-load/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `d320e489a6a663bdf16a9824dabd61b339ad1fce80874959c2748be6894fdd70`
+- Latest evidence SHA-256: `3252fcfeb5bcb5c2bc9961a97ed8b8ad2f89f8513439e3060a9474765c95140a`
 
-A genuine old load plus attributed backup observation can replace the standalone proof only when it exercises the needed branch and state remains current.
+Actual hardware gate avoids stale authorization overload; 174 successful duties but 1,143 blocked spent attempts, exact standard-control tie.
 
-**Next study 2873:** Try replacing the observation with a real continuous mechanical enable at the point of new load; test stale pulse versus live coupling and charged lawful abort.
+**Next study 2874:** Can the same real mechanical engagement suppress repeated futile starts until true re-closure without adding a separate scheduler or powered signal? Price the latch and verify late or missed wake behavior.
