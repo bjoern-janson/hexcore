@@ -1,0 +1,11 @@
+{
+  "ident": 3130,
+  "slug": "native-provisional-rebind-versus-live-matching",
+  "verdict": "Paid provisional rebind matched ordinary augmenting assignment at tick four; actual live attachment requires overlap.",
+  "bundle_sha256": "df1909faf0b4e494e17cf1433b13e6e28833aaaffcfd489eaa7731b6378144e9",
+  "bytes": 28365,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
