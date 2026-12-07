@@ -1,0 +1,11 @@
+{
+  "ident": 3047,
+  "slug": "native-scoped-live-product-validity",
+  "verdict": "Physical absence distinct from real zero/one matches role wire; binary collapse defeats, sign stress needs separate polarity scopes.",
+  "bundle_sha256": "d010da855550b4268d5a9050ebb4b3aadab843efed6fab13c9f5158c9c89adbc",
+  "bytes": 112259,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
