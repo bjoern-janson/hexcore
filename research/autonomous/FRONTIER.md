@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2976](experiments/2976-alternative-old-route-carries-correction/)
+- Latest study: [2977](experiments/2977-locally-right-route-may-lose-later-old-duty/)
 - Latest consolidation: [297](consolidations/297.md)
-- Latest evidence SHA-256: `04d2063807b96287749500458f5278ec42ed7bdd1160a05658a06f0f3256b3c7`
+- Latest evidence SHA-256: `3ef76f1e710946cc70b281e07ffd6d72d4afabf407600a08f2d5b884b06fd947`
 
-Compatible old material routes can support genuine late correction, but a physically committed choice before reveal cuts available scopes.
+Immediate physical correction can misroute the first actual cargo. A true already available side-clearance cue can beat a later more complete inspection under equal deadline.
 
-**Next study 2977:** Can local error-driven routing replace forward planning when the later older carrier's physical route envelope is unknown? Compare actual tactile side clearance, scope cost and real old deadlines.
+**Next study 2978:** Can a real first delivery keep its physical side-effect uncommitted in a held part, while later authentic route constraints turn it into a genuine useful signed action without a prediction?
