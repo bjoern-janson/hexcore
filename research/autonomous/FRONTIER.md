@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3050](experiments/3050-native-attached-context-after-raw-cut/)
+- Latest study: [3051](experiments/3051-native-returned-old-bit-temporal-operator/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `76dd8da0284f6b1594e9bb3d96475868fa342b901ad5bc4d525291d4db07cbf5`
+- Latest evidence SHA-256: `f3c2b825aad84f0185dc52f9c4b701b0b6772922c0a2af910f17e1fbf19c0f73`
 
-Actually acquired operators can reduce raw power and store option-relevant context; ordinary circuits and finite side information explain every tested outcome.
+Genuinely returned old payload forms a reusable temporal state only when timely and scoped; modulo-two can falsely certify stale if a real backlog is possible.
 
-**Next study 3051:** Begin a wider distinct developmental assay: jointly test continuing re-use and repair of formed operators across well separated histories with no advance operation label, physical perturbations beyond observational differences, and true resource accounting.
+**Next study 3052:** Prove the smallest actual event marker necessary given the old physical return lag envelope, compare absolute ordinal and simpler modulus/finite code, and test which savings depend on a real pressure/credit bound rather than global time or external guess.

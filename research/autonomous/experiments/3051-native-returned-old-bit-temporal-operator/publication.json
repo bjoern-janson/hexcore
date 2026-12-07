@@ -1,0 +1,11 @@
+{
+  "ident": 3051,
+  "slug": "native-returned-old-bit-temporal-operator",
+  "verdict": "Old returned payload becomes genuine second delay when timely; independent delay aliases parity, even though exact scope recovers some.",
+  "bundle_sha256": "f3c2b825aad84f0185dc52f9c4b701b0b6772922c0a2af910f17e1fbf19c0f73",
+  "bytes": 70148,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
