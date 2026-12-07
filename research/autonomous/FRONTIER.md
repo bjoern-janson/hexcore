@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3118](experiments/3118-native-owed-onward-use-and-result-custody/)
+- Latest study: [3119](experiments/3119-native-parity-sufficient-for-relative-correction/)
 - Latest consolidation: [311](consolidations/311.md)
-- Latest evidence SHA-256: `544e02568ef9c3983ecef60c84df87b5743def177feab8cf79dba715f33411b1`
+- Latest evidence SHA-256: `eaaa3f478ac58b18137ec4de119f3ce844e3725dac199acce559c382efca6d67`
 
-Already owed real onward flow may free ingress; prior result survives only if its actual later read/custody survives.
+Ordinary linear sufficient row criterion: toggles preserve old parity row, overwrites replace it; independent port and time still required.
 
-**Next study 3119:** Distinguish sufficient residual actual result from raw input retention after release. Test which affine future updates can use the parity alone, and separately count real readable ports and native issue deadline.
+**Next study 3120:** Put parity and actual retained A in opposite native positions after upstream delivery, test operation-specific future readiness and paid data-local correction under C312 matched protocol.

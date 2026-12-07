@@ -1,0 +1,11 @@
+{
+  "ident": 3119,
+  "slug": "native-parity-sufficient-for-relative-correction",
+  "verdict": "Actual held parity suffices for relative toggles, not absolute overwrite. Linear identifiability/actual timed native access verified separately.",
+  "bundle_sha256": "eaaa3f478ac58b18137ec4de119f3ce844e3725dac199acce559c382efca6d67",
+  "bytes": 134735,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
