@@ -1019,3 +1019,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A rooted stock requires actual dual outlet geometry and power. Claimed old-developed geometry fails without genuine compatible releases and physical custody (3265–3266).
 - One real contact can reach an entire pre-existing detached component but does not supply two simultaneous unit routes or survive its own loss. Width and redundant-looking edges on a shared bracket do not imply independent failover (3267–3269).
 - Repairable after physical transit and authentic reveal is not uninterrupted standby. Missing old-service path or late genuine compatible installation defeats the bounded repair (3270).
+
+## 328: Adding obligations can shrink live transition sets while leaving endpoints valid
+- Real earlier staging can worsen repair; physical connection and genuine live movement are distinct, and actual cargo fit/direction matters (3271–3273).
+- Single-root mandatory edges fix their direction, not carrier custody for multistep plans; essential edge identity and fit can still matter. Concatenating individually legal arcs can require prohibited handoff (3274–3276).
+- Atomic rewiring is not generally reproduced by charged local edits. Width that stays through repair is a different plant; require real removal to claim temporary facilitation (3277–3278).
+- Lasting required third output can block an otherwise reversible old edit while both endpoint outcomes remain correct; selected archival null alone does not grant reversible composition (3279–3280).

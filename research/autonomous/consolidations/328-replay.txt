@@ -1,0 +1,11 @@
+3271 d14f07f781471e0937a9afe04c52c2cbf9ad179d All 8448 custody setups and worst actual fault outcomes independently checked using residual flows and explicit tick travel.
+3272 29a32900210b8fe1f2929ac449305adf3688502f All 1880 surviving-old fault/fit/position worlds and genuine deadline differences independently checked.
+3273 8f7b08bf39834f43c872c08d835156dd1b356067 All 3760 fixed/lawful-reconfigured old cargo setups replayed by literal old path and directed delivery steps.
+3274 530c982272930fa28548a11cf5f96337b366afb8 All 8200 feasible old rooted demand cases independently checked by exact tight-cut orientation, with both enumerated scope defeats.
+3275 f4b5cd7a56697c7294e6f405b524059f3a5cc466 All 8196 fixed incumbent carrier/custody fixtures independently verified by actual time-indexed closure and path-disjoint flow.
+3276 0e4f7eb6ca501eaf23c733ebb0b744c0472ef4a6 All 8,196 reassignments and each real setup-cost alternative independently checked by literal old-flow and custody clocks.
+3277 370c5a401ea2b0fa1afc1961248f697ec2dbe816 All 96 preregistered contexts checked with separate path-capacity slack replay and exact tick-layer ownership edits.
+3278 449192422746248299a5591d6bf0ba00c4877d74 All 96 exact cases independently verified; every displayed lease trace preserves both old routes and genuine original-capacity demount.
+3279 ee9509f03139bc37b86ac9966e487ab3892ba8f5 All 90 literal appended third-output choices independently replayed through each physical reverse edit.
+3280 f18cfdb21d7cf311d20184d8d962beed2be1c64c All 32 archived and 32 newly constructed physical masks independently verified by explicit paths and exact single-lease clock expansion.
+Verified 50 pinned files; all ten independent archive replays passed.
