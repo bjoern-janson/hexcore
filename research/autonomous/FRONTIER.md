@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2723](experiments/2723-spent-carrier-placement/)
+- Latest study: [2724](experiments/2724-load-products-residual-routing/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `7edf8473c9131271e3db5a713b127a30add51c118362a31c86b24a3ff088a488`
+- Latest evidence SHA-256: `0ad9f4c28e208df15945fed1e622e8ca3119442c679055237ec86547c090a958`
 
-Retaining charged deliveries creates some spatial affordances, but conventional placement matches or beats them; shared stock cannot support a hidden follow-on after two simultaneous jobs.
+Three actual old load products can jointly route held-out traffic while keeping old work live, exactly explained by spare slots and conventional routing.
 
-**Next study 2724:** Change acquisition architecture: test whether a genuine load-bearing end product of old work can become reusable connection geometry while keeping old work live, with no supplied new task or spare charged data carrier.
+**Next study 2725:** Test whether real ordinary loading can reshape the transfer geometry of surviving products without a separate placement decision, and whether such reshaping is safe for the same old seats under a changing duty envelope.

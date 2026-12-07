@@ -1,0 +1,11 @@
+{
+  "ident": 2724,
+  "slug": "load-products-residual-routing",
+  "verdict": "Three old products enable joint new routes, entirely explained by conventional residual slot routing.",
+  "bundle_sha256": "0ad9f4c28e208df15945fed1e622e8ca3119442c679055237ec86547c090a958",
+  "bytes": 24943,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
