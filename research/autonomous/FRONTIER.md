@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2873](experiments/2873-real-interlock-under-live-old-load/)
+- Latest study: [2874](experiments/2874-pending-carrier-instead-of-retry/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `3252fcfeb5bcb5c2bc9961a97ed8b8ad2f89f8513439e3060a9474765c95140a`
+- Latest evidence SHA-256: `7f5126828894f079411a38cc81fa18097880fb7d6ee8fa169f9a3408733d3594`
 
-Actual hardware gate avoids stale authorization overload; 174 successful duties but 1,143 blocked spent attempts, exact standard-control tie.
+A real pending carrier eliminates 1,143 futile powered attempts for the same 174 uncontended completions; actual shared old-berth use can sharply undo the gain.
 
-**Next study 2874:** Can the same real mechanical engagement suppress repeated futile starts until true re-closure without adding a separate scheduler or powered signal? Price the latch and verify late or missed wake behavior.
+**Next study 2875:** Try preserving partial progress while returning a displaceable physical carrier, with actual shared material, fixed linkage/ordinary queue baseline, no added copy credit and charged new duty.

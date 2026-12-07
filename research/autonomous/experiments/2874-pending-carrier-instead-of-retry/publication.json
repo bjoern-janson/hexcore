@@ -1,0 +1,11 @@
+{
+  "ident": 2874,
+  "slug": "pending-carrier-instead-of-retry",
+  "verdict": "Uncontended 174 all at 1143 fewer charged attempts; old berth needs displace the pending body and remove scope.",
+  "bundle_sha256": "7f5126828894f079411a38cc81fa18097880fb7d6ee8fa169f9a3408733d3594",
+  "bytes": 24021,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
