@@ -1,0 +1,11 @@
+{
+  "ident": 2972,
+  "slug": "interval-scope-changes-minimum-receipt-information",
+  "verdict": "Contiguous sign-run control and exact dose classes",
+  "bundle_sha256": "9037c1c8b981efd6bed37d85f402f89ffc3ef64311a79469d7baf7063e26f6d7",
+  "bytes": 11468,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
