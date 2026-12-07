@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3038](experiments/3038-native-local-vacancy-status-price/)
+- Latest study: [3039](experiments/3039-native-two-real-arrivals-vacancy-defeat/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `6d1f1421d07d1619e580cf3f44f22cf957bdbfd75970ae21fc690d4ceecfbfe3`
+- Latest evidence SHA-256: `30c9ac1b8524f46ba474f8a1dd95c8446f7b26f2e2aa11d9d5b0a79273699084`
 
-Fresh physical vacancy status saves paid search but ordinary priority makes identical use of it. One live request is not a fairness or reservation proof.
+Fresh vacancy covers current collisions, not robust reservation under delayed demand. Actual reversible overlap can salvage part of the diagnosed gap.
 
-**Next study 3039:** Apply the physically attached vacancy and actual make-before-break resource to two genuinely asynchronous late requests. Test whether local claims can reserve shared usable sources without ordering assistance, against ordinary arbitration and full information.
+**Next study 3040:** Freeze matched corpus rediscovery and forward test before scoring 3040; test whether a temporary physical holding source can serve the first job while preserving all ordinary ports until later demand, then price the actual transition and expiry.
