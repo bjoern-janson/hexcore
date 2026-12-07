@@ -1,0 +1,11 @@
+{
+  "ident": 2767,
+  "slug": "dijkstra-exclusive-value-gated-splice",
+  "verdict": "Exclusive selection protects old work; most stale requests must be refused and true data ABA can be valid.",
+  "bundle_sha256": "bea0844d6946b266a99b16d366df0f38c71b36857bc7c5d9a870079f905a9194",
+  "bytes": 96389,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

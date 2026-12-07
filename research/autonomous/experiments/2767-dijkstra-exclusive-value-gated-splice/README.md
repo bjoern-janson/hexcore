@@ -1,0 +1,7 @@
+# Study 2767: Safe admission depends on equality, not age
+
+Run Dijkstra's [K-state ring](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html) live. Prewire a prospective listener and separate opening membership from redirecting the successor. Compare each unguarded ordering to an exclusive one-action selector that checks the real current incoming data but has no clock, and to an ordinary joint fresh copy and switch.
+
+In 7,026 cases the ordinary joint operation works throughout. The exclusive selector always preserves the old service, but only accepts 2,417 splices; it explicitly refuses the others rather than claiming admission. This includes 726 accepted cases after a full old cycle, where the registered and current input values truly agree. A timestamp would reject useful equal values; for topology or source identity changes not present here, stale equality is not generally enough. The two unguarded sequential orders also succeed safely in 2,417 cases, but both can execute an unsafe intermediate state; they are not safe refusal policies. The independent graph replay verifies all states, owner identities and successful new service cycles.
+
+Prewiring removes an atomic two-edge installation only by moving its remaining requirement into an exclusive local receiver selection plus a real equality observation. There is no new adaptive mechanism and no permission to infer that state fits when it has not been compared.
