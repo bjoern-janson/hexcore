@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3208](experiments/3208-native-powered-legacy-terminal-versus-raw-body/)
+- Latest study: [3209](experiments/3209-native-residual-legacy-capacity-after-first-service/)
 - Latest consolidation: [320](consolidations/320.md)
-- Latest evidence SHA-256: `f1d9a9b1cccf9d24f29f99319e7b523aa0adaf7dc67b2b29e6c9ded1d4aad353`
+- Latest evidence SHA-256: `fc342479a1d0be4fa9b7c273ac2d413481392f8b055fe1e8770ae2f08c68c465`
 
-Legacy terminal can preserve real live service via a surviving actual donor, or independent held energy if none. This does not save changing raw body.
+Equal current and equal charge can leave different feasible continuations due to real prepared route. Some independently feasible triples cannot share one prestate.
 
-**Next study 3209:** Measure residual capacity of a charged old terminal after meeting an initial deadline; test whether the same prestate can serve unforeseen continuations with delayed donor return and actual remaining energy.
+**Next study 3210:** Try joint physical restoration and route seating only after real request, versus same conventional serial preparation and one-tick-shorter diagnostic. Compare frozen C321 matched profile.

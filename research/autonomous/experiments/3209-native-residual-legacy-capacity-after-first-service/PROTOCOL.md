@@ -1,0 +1,3 @@
+# Study 3209 — What survives an on-time legacy repair?
+
+A real independent charged support can keep a legacy scalar while both native donors are put into a new state that does not contain that scalar. Compare schedules that all complete the same first task, but leave different actual remaining energy and prepared real routes. At a later genuine notice a new cohort can ask for either real donor to be recovered or neither; it must get the intended continuation without interrupting the still owed legacy terminal. Count which common pre-notice histories preserve affordable conditional policies, not just which endpoint works if the future request were known when preparing. Price paid route prework, standby energy, and actual load transfer in the same medium as Study 3208.

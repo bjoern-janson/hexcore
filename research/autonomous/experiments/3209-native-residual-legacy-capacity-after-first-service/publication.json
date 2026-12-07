@@ -1,0 +1,11 @@
+{
+  "ident": 3209,
+  "slug": "native-residual-legacy-capacity-after-first-service",
+  "verdict": "Same successful output and reserve do not imply shared physical continuation authority",
+  "bundle_sha256": "fc342479a1d0be4fa9b7c273ac2d413481392f8b055fe1e8770ae2f08c68c465",
+  "bytes": 33606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
