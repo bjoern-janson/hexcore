@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3254](experiments/3254-native-old-link-expires-after-real-tail-change/)
+- Latest study: [3255](experiments/3255-native-one-marker-two-roles-can-conflict-at-dock/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `d686a955c38ea4aba27b34752f350c6aa3f8ddce25564864617df845a4f7ad91`
+- Latest evidence SHA-256: `1140c5a217a426f2d58f511af1edc78cba010a34d7248fde6b1f2da169e821a2`
 
-An ordinary useful earlier contact can stock a scoped link, but only a real transferred end marker or paid late refresh survives actual tail change; same-address reuse alone caused wrong append.
+An unkeyed marker matches the wide conventional register aggregate; one-face docking defeats composition and sometimes incumbent attachment. Fixed location alone cannot encode independent phase.
 
-**Next study 3255:** Explore actual minimal return-marker mobility on multiple lawful terminal successors and an unavoidable real contention round; record when a movable end marker composes with previous parity or standby roles rather than equating a reference with a route.
+**Next study 3256:** Allow two physically interchangeable old dock sites for a single logical endpoint. Test whether actual old route choice can encode phase without an orientable marker or extra movement, after charging alternative conditioned topology and output route.

@@ -1,0 +1,5 @@
+# Study 3255 — One physical marker, two duties, incompatible docking faces
+
+A moving tail marker can carry phase on an orientable face, but the two are independent resources. Physical tail location never resolved the phase: histories with the same endpoint allowed both logical values. With every seat accepting both faces, the composite and separately writable ordinary bit each supported 2,016 of 3,072 driven-equivalent trajectories in that profile. This is aggregate parity, not a same-case improvement.
+
+Where every seat required face 0, the composite marker could support only 972 joint cases and physically dock in 2,544, while the ordinary neutral marker could still dock throughout and its separately stocked phase bit supported 2,016. A supplied passive rotation can be useful on aligned real moves; a compulsory rotation can also demand a paid undo or lose incumbent attachment. There is no separate symbolic marker label, but real writable orientation is still retained state. All 12,288 trajectories independently replayed and the late output drive remains separate. See FIXTURES.md and sh replay.sh.

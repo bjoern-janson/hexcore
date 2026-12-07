@@ -1,0 +1,11 @@
+{
+  "ident": 3255,
+  "slug": "native-one-marker-two-roles-can-conflict-at-dock",
+  "verdict": "A single physical end marker can hold phase only where it can dock in both states",
+  "bundle_sha256": "1140c5a217a426f2d58f511af1edc78cba010a34d7248fde6b1f2da169e821a2",
+  "bytes": 47280,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
