@@ -1,0 +1,11 @@
+{
+  "ident": 3176,
+  "slug": "native-opaque-returned-match-sensing-versus-use",
+  "verdict": "Three arbitrary returned bits have an equal pair; two real comparisons identify it but missing physical execution edge defeats. Ordinary exact ties.",
+  "bundle_sha256": "c7b8fe00fb03b137251a819d039144cebf51cb715689a3725769f86fa2673307",
+  "bytes": 11268,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

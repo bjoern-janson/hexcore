@@ -1,0 +1,2 @@
+# Study 3176 — Can real observation turn arbitrary returned bits into a safely prepared pair?
+Study 3175 used guaranteed correlation. Now three genuinely owed returned bits are fully arbitrary. Use only nondestructive local equality comparisons and lawful pair routing to borrow two actually equal sites, run the Study 3174 old-control-preserving operation, return bits, and retain all old obligations. Test whether a physically observed match can replace earlier initialization, and distinguish logically identifying a pair from being able to move/use it on time.
