@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3054](experiments/3054-native-separate-write-scope-held-read/)
+- Latest study: [3055](experiments/3055-native-physical-copy-on-divergence/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `734f6d9ae86b78392fdbf6e9c9dd78ba3e8b0cd2e3b311b3ce5daf8cb54f4694`
+- Latest evidence SHA-256: `9e37c2bb3973d1654832ac390f628f52eeb0f63cd047a75598aea7249281d012`
 
-Sometimes an existing required held output replaces another local latch; never abolishes actual storage/reach or independent bits.
+Sharing true current equal data is possible but split consumes actual hardware, time and spare. First-best can be worse for true future continuation.
 
-**Next study 3055:** Check physical copy-on-divergence: preserve two independent live promises on initially equal data, allocate only when actual new write demands divergence, and compare availability and real structural costs against ordinary COW and fixed duplication.
+**Next study 3056:** Can a simultaneous true old output move to another cell without learning its data, via real non-destructive copy? Compare current source capability, explicit read/write, and genuinely unavailable copy reach while prior output remains live.

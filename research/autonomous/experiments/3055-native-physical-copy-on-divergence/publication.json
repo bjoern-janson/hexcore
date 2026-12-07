@@ -1,0 +1,11 @@
+{
+  "ident": 3055,
+  "slug": "native-physical-copy-on-divergence",
+  "verdict": "Sharing initial storage is ordinary COW and a real spare/path are still needed; one-tick deadlines defeat shared starts.",
+  "bundle_sha256": "9e37c2bb3973d1654832ac390f628f52eeb0f63cd047a75598aea7249281d012",
+  "bytes": 12610,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
