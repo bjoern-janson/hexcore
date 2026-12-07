@@ -1,0 +1,5 @@
+# Study 3274 — One old routing is enough for these co-carriage steps
+
+Where the repair carrier already can use an edge independently without interrupting old work, riding the old path adds no direction. Else the edge is on a tight cut that every feasible single-source old flow saturates outwards. Its physical path direction is therefore fixed. Under edge-based cargo compatibility, picking another lawful old routing cannot add a one-step way to carry the spare. This removes a route-selection requirement under these assumptions, not the underlying old routing or physically compatible cargo seat.
+
+I checked 8,200 feasible rooted graph/demand cases, covering 36,392 true path packs. Independent origins can reverse the chosen compulsory direction, and a cargo fitting tied to a particular old job can make route assignment matter even with one root. Those exact counterexamples are included. This is a deduction from ordinary integral flow; it does not guarantee custody or deadlines across successive old routes. See FIXTURES.md and sh replay.sh.
