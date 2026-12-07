@@ -1,0 +1,7 @@
+# Study 2786: A move signal stops identifying origin at three stations
+
+In a three-station shuttle, a move ending at station 0 may have started at station 1 or 2. Stamping only the now-visible station does not retain origin. We tested the actual shortest route on a direct triangle or a line, pins and different deadlines, with all 19,683 one-trit early receipts exhaustively checked. The first commanded value is supplied equally to all arms; this comparison tests preservation, not how the command was inferred.
+
+For the three independent commands a, b and a+b modulo three, a plain frozen receipt a−b complements every command and reaches all 54 physically feasible cases. A writer is unnecessary. Add a−b itself as a fourth possible command and any immutable receipt loses some case: each two distinct original worlds shares a value under at least one of the four commands. One trit cannot separate all nine worlds. Of 61 physically feasible scopes in this broader family, an immutable receipt reaches 54, move/no-move plus old receipt still reaches 54, a real last-entry position mark 58, and paid old-pose capture 59. Two remaining cases defeat the latter on deadline. Induced physical paths on a line can merge at a common final entry, which explains why terminal direction is not an unlimited old pose sensor.
+
+An action family can leave a complementary code direction unused. This removes a writer more cleanly than a new contact mechanism; when operations expand, ordinary route-derived evidence or actual pre-motion capture becomes useful again.

@@ -1,0 +1,11 @@
+{
+  "ident": 2786,
+  "slug": "ternary-pose-needs-complement-not-guesses",
+  "verdict": "Three commands need no mutable receipt; fourth direction and lost trajectory change the bound.",
+  "bundle_sha256": "d633f7adef2f9f8f4090ba946e8fdac5655e0614683895c217dab634620745dd",
+  "bytes": 81873,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

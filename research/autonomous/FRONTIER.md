@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2785](experiments/2785-real-move-retains-overwritten-pose/)
+- Latest study: [2786](experiments/2786-ternary-pose-needs-complement-not-guesses/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `6375c8c629922938608639535902415a99417c13bb4ba2abe24e19c421c9dcfe`
+- Latest evidence SHA-256: `d633f7adef2f9f8f4090ba946e8fdac5655e0614683895c217dab634620745dd`
 
-A real two-site move can retain the old pose even with an after-move write, because movement makes old pose the complement of current pose. Explicit write ties the optimum. Source aperture and geometry remain binding.
+A three-command ternary family leaves a complementary receipt and needs no writer. Admit all four directions and fixed storage cannot guarantee them; real entry and prior pose evidence help within timed contact.
 
-**Next study 2786:** Challenge the post-move witness on three or more stations, comparing no-motion/motion, actual entry direction, and available complementary encoding. Test added operation directions instead of assuming every expanded goal needs a new mechanism.
+**Next study 2787:** Distinguish choosing a complementary code under a genuine physically persisted closure from predicting which future query matters. Test stable versus reopened or changed ports without treating stale early labels as present authority.
