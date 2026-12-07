@@ -1,0 +1,11 @@
+{
+  "ident": 2678,
+  "slug": "real-output-holder",
+  "verdict": "Withdrawal breaks distinct holder authority, worst-case unchanged without real separate material.",
+  "bundle_sha256": "0eb978e56184c56e06869352f05eeb58f9cc75000a03b443bca0aabcddec3084",
+  "bytes": 16794,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

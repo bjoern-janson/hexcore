@@ -3041,3 +3041,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2675 | Real reverse stock | Do not keep actual charged reverse buffer under free inherited-setting assumption; lower initial lawful position achieves every possible spring gain in same scope. 288 checked. |
 | 2676 | Inherited actual return | Retained real reverse path improves 84 scopes once actual old paid geometry fixes start; conventional matches. 2,304 verified. |
 | 2677 | Inherited joint return | Actual new refill helps later when first output held separately, not on same live coordinate. Individually affordable does not imply joint. |
+| 2678 | Actual output holder | Genuine retained product improves scoped joint outcomes; unknown lawful withdrawal preserves no new guaranteed robust pairs. 2,592 verified. |
