@@ -3137,3 +3137,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2719 | Common early preposition | A genuine earlier stroke can prepay later movement, but if another old task occupies the moved alternate it can reduce future options. |
 | 2720 | Shared standby boundary | Old stock can be both observed and staged only through real continuous coverage of both late branches; anchored read/load distinctions remain. |
 | 2721 | Composed local collision | Three-input parity can emerge after two independent earned modules and a real coupling; old loaded outlet consumes the single available pulse. |
+| 2722 | Live signal and receiver power | Powered relay ties exactly; one loaded pulse may carry its own trigger, but local actuation spends a real receiver reserve. | [Bundle](experiments/2722-live-signal-local-power/) |

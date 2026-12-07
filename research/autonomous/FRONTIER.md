@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2721](experiments/2721-composed-local-collision/)
+- Latest study: [2722](experiments/2722-live-signal-local-power/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `17730b76d37f2b65280432a7a1f7936e2e770ac2eb430985e0ce58cb03ec3f12`
+- Latest evidence SHA-256: `63d9321447c2a0eb6ba0bf7ddac9817289d171787c265c6764367213f12d0626`
 
-Separately formed devices and a real coupling can execute a new three-input parity operation; a loaded old outlet prevents duplicate use of one pulse.
+A high-impedance live-signal path removes a duplicate sender load only with a real timely aperture and independent receiver reserve; ordinary powered relay ties exactly.
 
-**Next study 2722:** Contrast actual co-produced reading of old delivered pulse with a second full output quantum. Test whether a physically nonloading signal can trigger genuine local work at the recipient without borrowing the old load.
+**Next study 2723:** Test cumulative formation of useful cross-stage power placement by ordinary old deliveries, against equal material and conventional adaptive baselines; no further detector variants.

@@ -1,0 +1,11 @@
+{
+  "ident": 2722,
+  "slug": "live-signal-local-power",
+  "verdict": "Ordinary powered relay ties; duplicate sender load removed only with timely aperture and an independent reserve.",
+  "bundle_sha256": "63d9321447c2a0eb6ba0bf7ddac9817289d171787c265c6764367213f12d0626",
+  "bytes": 9639,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
