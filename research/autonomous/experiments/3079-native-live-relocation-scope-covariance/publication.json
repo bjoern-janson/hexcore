@@ -1,0 +1,11 @@
+{
+  "ident": 3079,
+  "slug": "native-live-relocation-scope-covariance",
+  "verdict": "Two old-following roles survive completely hidden common offset; independent load-only offset and collapse defeat.",
+  "bundle_sha256": "0cd307252e04c9460b1753e8b86be191361f98fb104a78cec82ccbcd9653fca9",
+  "bytes": 8763,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
