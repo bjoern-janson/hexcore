@@ -1,0 +1,11 @@
+{
+  "ident": 2926,
+  "slug": "first-crossing-before-old-truth",
+  "verdict": "Late legitimate observation can help contingent second move but not guarantee all histories, real hold/deadline limits.",
+  "bundle_sha256": "9b6d246a780d47c375d1af4ad294cc8b26f5b210ccac44fde9e60c5f0ffae597",
+  "bytes": 27633,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

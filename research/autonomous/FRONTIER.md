@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2925](experiments/2925-individually-valid-phase-windows-conflict/)
+- Latest study: [2926](experiments/2926-first-crossing-before-old-truth/)
 - Latest consolidation: [292](consolidations/292.md)
-- Latest evidence SHA-256: `482b75391a1928a90d257e5a45eb29a2eb587662f87bdfcdf5c92aea3fbd6494`
+- Latest evidence SHA-256: `9b6d246a780d47c375d1af4ad294cc8b26f5b210ccac44fde9e60c5f0ffae597`
 
-48 original-clock old-world groups individually feasible but no common phase interval; late truthful receipt cannot start both steps.
+True before-disclosure physical crossing plus late receipt serves more safe branches, but unchanged all-world groups. A hold berth conflict or one tick destroys gains.
 
-**Next study 2926:** Precommit actual first crossing independent of unknown old future and use physically lawful later receipt for a contingent second crossing, including shared hold stock and deadline.
+**Next study 2927:** Compare actual earlier legitimate route bit versus actual lag bit, time of access and stronger ordinary contingent schedules.
