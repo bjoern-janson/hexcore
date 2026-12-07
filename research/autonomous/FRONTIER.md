@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2974](experiments/2974-neutral-duty-overwrites-unscoped-endpoint-signs/)
+- Latest study: [2975](experiments/2975-actual-old-work-provides-continuous-counter-motion/)
 - Latest consolidation: [297](consolidations/297.md)
-- Latest evidence SHA-256: `3c303e41f021a49c30020905dbd46d4e9714ffe919550fbd5aa35840fd483c1a`
+- Latest evidence SHA-256: `78ac6296aa73507a29746dcfd56a95792c825d5fe17d10da9519ee240e504424`
 
-A physically neutral old duty can invalidate an otherwise sufficient cheap endpoint receipt without changing real sum. Genuine scope or wrap counting recovers.
+Actual synchronized old work can permit a reachable correction without breaking old ring outputs, but requires true compatible signs and available peak authority.
 
-**Next study 2975:** With causal signed target known, can actually owed older ring work provide compatible continuous counter-motion for a lead correction without new separate authority?
+**Next study 2976:** Can different ordinary routes for same genuine old delivery provide needed signed side effects without prior prediction? Compare paid real route reconfiguration, actual late task reveal and continued old deadlines.
