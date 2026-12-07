@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3316](experiments/3316-native-fair-old-contacts-do-not-guarantee-passive-cancellation/)
+- Latest study: [3317](experiments/3317-native-rooted-physical-gate-removes-online-refusal/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `5a4096486099889d0e553c811a7bdf2476c2383291ac6e72b905ff9ecff2d53d`
+- Latest evidence SHA-256: `2e6b54b199033c0987f574a36fba059c4d07819a81073d313ce51260c222f40a`
 
-Mandatory accept-cancel almost never robust in true fair old schedules, while ordinary permission to wait matches offline guarantee after two blocks for all tested even placements.
+Physical child-to-parent orientation plus genuine old coverage guarantees correction in height blocks; 114/243 contexts exceed optimal write count because actual arrivals need not be bundled.
 
-**Next study 3317:** Trade global opportunity prediction for a real fixed local tree orientation and test whether ordinary by-direction movement suffices, measuring real writes and setup/coverage scope.
+**Next study 3318:** Have authentic successive old deliveries form the local parent contacts rather than grant a tree. Test actual reachable coverage, under-addressed sites and independently born roots.

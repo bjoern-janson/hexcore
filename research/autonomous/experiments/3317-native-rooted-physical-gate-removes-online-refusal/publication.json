@@ -1,0 +1,11 @@
+{
+  "ident": 3317,
+  "slug": "native-rooted-physical-gate-removes-online-refusal",
+  "verdict": "A real rooted gate can replace online move refusal, with bounded extra writes",
+  "bundle_sha256": "2e6b54b199033c0987f574a36fba059c4d07819a81073d313ce51260c222f40a",
+  "bytes": 7444,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
