@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3130](experiments/3130-native-provisional-rebind-versus-live-matching/)
+- Latest study: [3131](experiments/3131-native-earned-bypass-live-middle/)
 - Latest consolidation: [313](consolidations/313.md)
-- Latest evidence SHA-256: `df1909faf0b4e494e17cf1433b13e6e28833aaaffcfd489eaa7731b6378144e9`
+- Latest evidence SHA-256: `39928781e9d8d8a3fca6ef726de938ff5611af77ff28ec13719f1dcacf048eb2`
 
-Retained bodies and real reversible release preserve bounded choices, not concurrent live service. Ordinary matching and physical augmenting assignments account for the measured gains.
+Earned route halves can create a true new continuous-service operation over adjacency-only, but ordinary installed topology ties and the dedicated through surface is essential.
 
-**Next study 3131:** In the same retained custody/receipt medium, test whether repeated real old operations leave a coupled physical operator that can execute an unfamiliar later command unsupported by the original or reset components. Freeze equal-authority conventional wiring, fixed installed coupling, random accumulation, no-formation, selective-removal and continuing incumbent loads. Count real operation scope, timing, work, material and coordinates separately.
+**Next study 3132:** Try eliminating the dedicated through surface using an actual middle interaction already serving the old duty; compare matched time division and simultaneous encoding under independent old demand, one-bit physical capacity, and priced alternate level or read aperture.
