@@ -1,0 +1,11 @@
+{
+  "ident": 3299,
+  "slug": "native-future-mode-information-does-not-follow-largest-support",
+  "verdict": "The largest real future mode can understate what one fixed archive must distinguish",
+  "bundle_sha256": "096b89de3a35fb7b8592374318c89a7f3600b8dda3ad9db57dc409ec2a02440f",
+  "bytes": 18822,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3298](experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/)
+- Latest study: [3299](experiments/3299-native-future-mode-information-does-not-follow-largest-support/)
 - Latest consolidation: [329](consolidations/329.md)
-- Latest evidence SHA-256: `38db306cbe01509c2c6be9ab9757d347ab8333e047dcf17101b03fdf0230bec7`
+- Latest evidence SHA-256: `096b89de3a35fb7b8592374318c89a7f3600b8dda3ad9db57dc409ec2a02440f`
 
-All 32 selected sparse gaps work at minimal width with one or two nonlinear gates; widening by one bit requires no gates for these cases. No matched affine output meets narrow width.
+An exact late mode permits shared codes, but an odd cycle of possible cooccurrences needs three outside codes even when each actual mode permits only two. Mode information has real authority.
 
-**Next study 3299:** Explore how actual late mode information about supported alternatives changes the narrow archive guarantee; distinguish each mode's size from collective confusion graph and metadata loss.
+**Next study 3300:** Allow actual coarse later mode plus one physically authorized selective read. Test when task-conditioned late physical access can restore a narrow fixed archive despite lost mode metadata.
