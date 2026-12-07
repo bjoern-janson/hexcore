@@ -1,0 +1,11 @@
+{
+  "ident": 3218,
+  "slug": "native-dormant-reserve-restores-capacity-monotonicity",
+  "verdict": "Optional physical reserve restores baseline privilege that compulsory additions can remove",
+  "bundle_sha256": "621dcf3159147a0b8c9ca459905d63a316c4de13907cb681999208b5c9cd51a6",
+  "bytes": 9640,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
