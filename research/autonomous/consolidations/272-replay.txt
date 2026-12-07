@@ -1,0 +1,11 @@
+2711 55a0ad210f597efb14d3a37322d46de41b873a2a Verified 4608 grouped histories via independent frozen-stock intersections and closed truth tables.
+2712 0ff8b94979f99ac129a0fef81dfc1675b859b3ee Verified 2880 grouped scopes independently by inclusive overlap and actual arrival deadline formulas.
+2713 7884dc80dd3882bb86901849534c64dc0bb312b6 Verified 9072 grouped scopes by independent earliest-proof timing, deadline and real sink-clearance algebra.
+2714 944a235854b8c9894c45d10223e6716e277e6d9d Verified 10368 grouped two-episode scopes independently by physically conserved occupancy and chronological old acceptance.
+2715 854fc326627af9d378eb461b66bbbf253748f9cd Verified 440 grouped scopes across 186,624 independent old/new schedules; peak reflected stock equals maximum contiguous net additions.
+2716 91d9dbe014665595b6072ba29bab772d8126c760 Verified 1728 grouped scopes by independent typed-material partitions, additive old work and real release.
+2717 b586be6e955abf485c343063659382852fe6258c Verified 10944 grouped scopes independently by physically distinct item-assignment witnesses and exact readable-state partitions.
+2718 e3531c610266cdccb9d57c2837763804318db5a0 Verified 2592 grouped scopes by independent labeled inventory and make-before-break source replacement.
+2719 fbb951767598ac3ad5517e2e7015550b65cea6c4 Verified 27648 scopes by independent labeled inventory and actual staged/loaned material accounting.
+2720 6f88414c886dee1eb6c21858ae82272c869a220b Verified 103680 grouped scopes independently via identified material continuity on real read and substitution lanes.
+Verified 10 pinned files; all ten independent archive replays passed.
