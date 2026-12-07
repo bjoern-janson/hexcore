@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2858](experiments/2858-regional-substitution-real-excursion/)
+- Latest study: [2859](experiments/2859-real-old-hold-substitute-contention/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `14e4bb706283b3251a1d192957b31106c3b277875ef62da6662ba3269c40317f`
+- Latest evidence SHA-256: `a80f81bf2f0c4ec887e565bdcde8d58617040a9bee27fba7469dd79064286493`
 
-Requiring old F to serve a disjoint endpoint and return defeats one inner contact entirely; full continuous region delivers 19/291 within 20 slides, conventional unrestricted 67/291.
+Fifteen matched comparisons lose safe replacement within 20 slides after a real third hold, despite unchanged unrestricted minimum cost.
 
-**Next study 2859:** Find whether a fixed regional subset or a prepared ordinary placement preserves the new replacement portfolio and account for its coupled standby cost.
+**Next study 2860:** Compare one fixed archive route, two genuine route witnesses and full contingent planning across surprise held suppliers; freeze paired bias-free retrospective/forward comparison before scoring.
