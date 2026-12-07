@@ -1,0 +1,11 @@
+{
+  "ident": 3367,
+  "slug": "native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work",
+  "verdict": "The small true cue does not transfer unchanged to unfamiliar longer duties",
+  "bundle_sha256": "ec6059ee955b0fd6c48cb5ce9a81bd1009b4533b29e449933bfb042ce84ebf49",
+  "bytes": 8549,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

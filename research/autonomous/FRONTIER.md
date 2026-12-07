@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3366](experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/)
+- Latest study: [3367](experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/)
 - Latest consolidation: [336](consolidations/336.md)
-- Latest evidence SHA-256: `ce3417047f814132b885181032e3c62385bdf0f8c7df6f2bfc94d0eb769a0375`
+- Latest evidence SHA-256: `ec6059ee955b0fd6c48cb5ce9a81bd1009b4533b29e449933bfb042ce84ebf49`
 
-All 3904 feasible cycle histories complete without named roles when the true next old direction is exposed only at swapping-symmetric states. That requires 5248 narrow reads versus 19520 continuously named decisions; an undirected cue leaves 128 independently impossible.
+Across 3906 informed-feasible held-out histories, ternary preview certifies 1920, full old next orientation2612, next extra loaded hop with the small cue3538. Independent literal policy verification defeats unconditional transfer.
 
-**Next study 3367:** Cross an independently constituted geometric and deadline family to test whether scoped real preview still replaces permanent role identity. Preserve actual target/path disclosure rights, record damaged scope and matched ordinary control, and do not infer generalization from a symmetric motif.
+**Next study 3368:** Identify smaller true task cues beyond current contact: immediate return intent, final destination, and granting full next-hop preview only when both current movements physically compete. Compare same exact oracle to avoid mistaking input projection for actuator permission.

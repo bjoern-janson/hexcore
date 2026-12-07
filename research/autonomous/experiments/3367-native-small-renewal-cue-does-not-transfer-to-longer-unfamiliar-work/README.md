@@ -1,0 +1,3 @@
+# Study 3367 — The three-way cue has a held-out boundary
+
+Three previously untested physical graphs and real longer paths give 3,906 individually feasible worlds. Current fields alone certify 996, the previous ternary cue 1,920, and full next-old direction 2,612. One extra actually offered loaded hop alongside the small cue brings 3,538, still short of the matched informed oracle. This is a genuine defeat of unconditional transfer, not a bad copied table: each arm has its own exact ordinary policy. Stronger actuator authority is not inferred from seeing more. Independent literal replay checks frozen old trace sampling, genuinely opposed roles and all policy outcomes.

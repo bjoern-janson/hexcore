@@ -1,0 +1,2 @@
+# Study 3367 — Does the small maintenance cue transfer to real unseen branching geometry and longer duties?
+Challenge the current rail controller with independently constituted star, triangle-tail and new path motifs, and genuine three-hop obligations. Compare exact partially visible policy envelopes under the same narrowed true cue, rather than copying a table whose geometry is already known to differ. The aim is to find boundaries, not tune a policy on the holdout.
