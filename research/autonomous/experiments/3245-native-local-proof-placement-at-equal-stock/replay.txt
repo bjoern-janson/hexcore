@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 32 old authority configurations and 768 late profiles checked against literal sign worlds and actual write, link and XOR availability.

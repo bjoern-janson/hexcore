@@ -1,0 +1,11 @@
+{
+  "ident": 3245,
+  "slug": "native-local-proof-placement-at-equal-stock",
+  "verdict": "A redundant local co-measurement can replace a paid write source and transfer",
+  "bundle_sha256": "45d8982a5fc2a24138da3ae6720e6c7f8454716694b1533d01a8aa544b8d4fe9",
+  "bytes": 7908,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

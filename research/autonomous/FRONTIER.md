@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3244](experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/)
+- Latest study: [3245](experiments/3245-native-local-proof-placement-at-equal-stock/)
 - Latest consolidation: [324](consolidations/324.md)
-- Latest evidence SHA-256: `263092a04c95ef2a14ca150848f636c6c59023c2f297a58880bb0dc42972ff53`
+- Latest evidence SHA-256: `45d8982a5fc2a24138da3ae6720e6c7f8454716694b1533d01a8aa544b8d4fe9`
 
-Extra old measured relations added no global distinctions but restored local proof routes in 52 of 128 installations versus the best static forest; standard routed XOR explains the advantage.
+An actual old local relative measurement enables six tight cases without a real computed transfer; same placed measure gives identical later behavior, and an alternative absolute record often wins across broader queries.
 
-**Next study 3245:** Compare retaining redundant observations against using the same real stock to move or duplicate independent records into cut-prone future positions. Freeze budgets for encounter visits, writable seats, and future proof transport.
+**Next study 3246:** Allow a retained local relation to drive an actual later coupling while a required old output remains live. Distinguish storing the right relation, right live port, pulse/route authority, and interference from rotating or guessing the role.
