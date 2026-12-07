@@ -1,0 +1,3 @@
+# Study 3228 — Fewer parity bits need not mean a faster physical observation
+
+Study 3227 found an exact three-parity certificate with six true bracket taps. Now price the actual co-read geometry. Can the required comparisons fit in one real old contact clock, or do they contend for a node even with fewer report bits? If comparable rounds straddle a real authorized move, test whether actual move site plus a genuine phase marker can repair older parity observations without reading everything again. Distinguish stale evidence, compensating the exact measured function, and changed scope that still needs a real receipt. No free new guard latency or invented parallel actuator. Compare same ordinary local measurements and exact conditional update.

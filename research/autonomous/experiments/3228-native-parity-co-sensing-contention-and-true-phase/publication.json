@@ -1,0 +1,11 @@
+{
+  "ident": 3228,
+  "slug": "native-parity-co-sensing-contention-and-true-phase",
+  "verdict": "Physical aperture limits keep compressed read at multiple real clocks without additional co-capacity",
+  "bundle_sha256": "86df9408b9431de65ab4d14d0f9af5138cb8ff9ae08662e013e59893df463e90",
+  "bytes": 16787,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
