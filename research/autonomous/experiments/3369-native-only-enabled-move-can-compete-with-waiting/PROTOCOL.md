@@ -1,0 +1,2 @@
+# Study 3369 — An enabled move can compete with waiting even when no competing movement is enabled
+Keep the genuinely held-out physical workloads of Study 3367. Examine actual observation classes in which there is at most one enabled move. Test whether a local observer can still need future data to choose between that move and waiting, contrary to triggering observation only at a visible two-move competition.

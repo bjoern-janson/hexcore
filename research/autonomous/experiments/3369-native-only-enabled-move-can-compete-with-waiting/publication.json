@@ -1,0 +1,11 @@
+{
+  "ident": 3369,
+  "slug": "native-only-enabled-move-can-compete-with-waiting",
+  "verdict": "The only enabled loaded move can still conflict with waiting",
+  "bundle_sha256": "fd41a8116d3ef28562b24c72fc644b4e1606f6fb4b580f8611133699b5f5b25e",
+  "bytes": 9170,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

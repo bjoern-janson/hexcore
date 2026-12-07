@@ -1,0 +1,3 @@
+# Study 3369 — Waiting can compete with the only movement
+
+Sixteen genuinely admissible observation classes with exactly one currently enabled loaded move have no move-or-wait choice that permits affordable completion of every compatible history. The true next old direction resolves all of those one-move aliases; it does not resolve every two-move alias. No one-move ambiguity occurs initially in this finite family, so these are physical reached-prefix counterexamples, not root-policy impossibility claims. An independent literal solver checks every observed feasible first-action set and archived proof pair.

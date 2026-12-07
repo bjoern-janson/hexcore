@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3368](experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/)
+- Latest study: [3369](experiments/3369-native-only-enabled-move-can-compete-with-waiting/)
 - Latest consolidation: [336](consolidations/336.md)
-- Latest evidence SHA-256: `0efa9f92a754e7f89a56c708f8150dfc16bd06ba441bd07e0389be99798880d9`
+- Latest evidence SHA-256: `fd41a8116d3ef28562b24c72fc644b4e1606f6fb4b580f8611133699b5f5b25e`
 
-Extra true loaded lookahead certifies 3538 of 3906 feasible holdout histories; restricting it to actual two-move competition drops to3342. True final destination plus small cue reaches3504; full next old stroke plus extra loaded hop reaches3882.
+Sixteen genuinely reached one-move observation classes have incompatible affordable wait/move choices under the coarse cue; genuine full next old direction resolves all 16. No root single-enabled conflict was found in the finite family.
 
-**Next study 3369:** Inspect physically admitted prefixes with zero or one current loaded move. Search for equal-visible cases where an affordable real continuation needs waiting in one world and accepting the only available move in another. Identify which true impending maintenance visibility removes aliases.
+**Next study 3370:** Freeze C337 matched groups and test which narrower actual next-maintenance fields resolve the no-common-action classes. Distinguish sufficient first-action evidence from a complete working policy and actual actuator right.
