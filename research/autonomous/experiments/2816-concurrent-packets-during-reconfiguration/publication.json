@@ -1,0 +1,11 @@
+{
+  "ident": 2816,
+  "slug": "concurrent-packets-during-reconfiguration",
+  "verdict": "Atomic ideal gains 234 contiguous policy scopes at matched timing; staged despite momentary cutoff serves 642. Claimed novelty defeated by standard contingent graph search.",
+  "bundle_sha256": "516113fa89b5bba4ab80455dce7588fd75960e56c2594b6d187266babde58971",
+  "bytes": 18612,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

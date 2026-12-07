@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2815](experiments/2815-adjacent-sockets-vacant-standby-cut/)
+- Latest study: [2816](experiments/2816-concurrent-packets-during-reconfiguration/)
 - Latest consolidation: [281](consolidations/281.md)
-- Latest evidence SHA-256: `7d072bbd4ea9fac905088dcdff38471d93fe4f1190a314bfca6c21e252fd4030`
+- Latest evidence SHA-256: `516113fa89b5bba4ab80455dce7588fd75960e56c2594b6d187266babde58971`
 
-Explicit triangular-grid walls yielded adjacent vacancy sockets whose joint occupation breaks standby. Conventional staged route or actual packet timing can remove some losses, but prior packet test compared flexible staged with fixed atomic on two witnesses.
+Matched exact traffic and contingent timing leave an atomic-only gap in 234 of 1,664 direct transfers. Continuous standby is stronger than actual packet service; advance knowledge slightly overstates either policy's guarantee.
 
-**Next study 2816:** Use exactly matched start options and request access for both mechanisms, with old packet reservations, hard adaptive move deadline and concurrent old traffic. Separate anticipatory schedule from admissible contingent timing; discount geometric standby gains that never alter real service.
+**Next study 2817:** Price one genuine vacant lattice cell as an ordinary rerouting resource. Separately allow only packet traversal or only mobile parking through it, and test whether a standard exact planner buys back the atomic-only outcomes without extra time. Appraise placement with future role concealed, against fixed matched provisions rather than a hindsight cell selector.
