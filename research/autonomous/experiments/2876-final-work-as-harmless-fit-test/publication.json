@@ -1,0 +1,11 @@
+{
+  "ident": 2876,
+  "slug": "final-work-as-harmless-fit-test",
+  "verdict": "Ordinary keyed benign refusal avoids unsafe actions but held deadlines can favor reset or explicit check.",
+  "bundle_sha256": "7d4baea1e6703dfccef848e1a772eda53d5506d217a97ffee029cbb72c77e439",
+  "bytes": 46470,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

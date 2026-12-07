@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2875](experiments/2875-carried-productive-intermediate/)
+- Latest study: [2876](experiments/2876-final-work-as-harmless-fit-test/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `61db5a7cbf3b5e975892a866f66ce8b189d650123c1ad7b2b0c43583e97885a5`
+- Latest evidence SHA-256: `7d4baea1e6703dfccef848e1a772eda53d5506d217a97ffee029cbb72c77e439`
 
-One old berth conflict: actual traveling first-stage shape lifts 72 to 86 completions; separate ordinary retained receiver matches at 525 extra retention ticks; tag alone does not. Remapped repair keeps only 5 gains.
+A real fit refusal removes unsafe stale guesses but costs deadlines on true remap; ordinary keyed guide ties. Compatible old fit sometimes removes dedicated check.
 
-**Next study 2876:** Can already-required second work reveal whether the first shape still fits without a stand-alone read or destructive retry? Preserve live old output, true reversible attempt cost, and compare ordinary physical refusal and restart.
+**Next study 2877:** Attack the need to identify an internal fit at all: model a shared compliant continuation with actual stiffness, load range and old-service constraints, compare ordinary common fit.
