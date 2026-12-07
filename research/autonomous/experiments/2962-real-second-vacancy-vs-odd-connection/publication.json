@@ -1,0 +1,11 @@
+{
+  "ident": 2962,
+  "slug": "real-second-vacancy-vs-odd-connection",
+  "verdict": "True custody markers and early borrowed-site return defeat equivalence",
+  "bundle_sha256": "6a804340c1a651ae73df76d9ef6745460f8fedbd5033926e43107b37b740f22e",
+  "bytes": 41151,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
