@@ -1,0 +1,2 @@
+# Study 3129 — When is an ordinary native-first allocation enough?
+Try eliminating explicit global matching from actual typed inventory with held adapter surfaces. Prove a bounded native-first result for genuinely homogeneous routes, then falsify transfer to shaped physical access. Keep fixed native opportunity sets and intermediate custody. Compare exact ordinary matching and local decisions with actual enough observations to compute them. A selector may be removed only if its replacement truly serves both physical jobs, not if its work was silently moved to a hidden queue.

@@ -1,0 +1,11 @@
+{
+  "ident": 3129,
+  "slug": "native-native-first-matching-geometry",
+  "verdict": "Native-first optimal with universal physical scope; ordinary scarcity-first recovers shaped two-job allocation with real compatibility observations.",
+  "bundle_sha256": "34f91417e03545fccfd18425864c2359fc80060fb91cad3b996c2ff3f4e24a45",
+  "bytes": 27308,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
