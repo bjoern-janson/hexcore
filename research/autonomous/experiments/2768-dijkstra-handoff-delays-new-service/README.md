@@ -1,0 +1,7 @@
+# Study 2768: A real write can carry admission, but who waits?
+
+On Dijkstra's [K-state ring](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html), use the watched predecessor's genuinely scheduled write to admit one newcomer without a separate explicit read. A pre-hook carries the old value and inserts before the write; a post-hook conveys the write's actual result and inserts after it. Both charge a real exclusive topology flip, receiver write and causal event hook. A fixed activation horizon is independent of phase.
+
+Among 1,535 contexts, the pre-hook admits 1,031 and the post-hook 750, all with the same incumbent owner and complete future cycles. Every admitted post-hook preserves each incumbent's next job on time, versus 148 pre-hooks. In all 750 matched scenarios the post-hook makes the newcomer wait exactly one full old rotation longer for its own first job. This is not a permanent lack of service and does not guarantee unchanged later incumbent cadence. A phase-matched conventional explicit copy delivers the same trajectories. A stale unrelated sample admitted 750 but preserved no complete same-owner cycle in this test.
+
+An early reporting attempt failed when formatting the empty successful stale latency range; the frozen protocol and produced raw cases remained unchanged. After reporting correction, independent closed-form state and literal step replay agreed. No freshness comparison is needed only because the actual write supplies the data; this is ordinary paid event-driven handoff, not disappearance of the transferred state.

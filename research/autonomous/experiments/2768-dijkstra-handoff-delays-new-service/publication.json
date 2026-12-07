@@ -1,0 +1,11 @@
+{
+  "ident": 2768,
+  "slug": "dijkstra-handoff-delays-new-service",
+  "verdict": "Actual event data replace a distinct read, but preserving old service postpones first admission work by one rotation.",
+  "bundle_sha256": "55de71530c49a2f4118d428d276a73f4268505198c69dad12c67c909816d9cb7",
+  "bytes": 35099,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
