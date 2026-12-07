@@ -1,0 +1,11 @@
+{
+  "ident": 2789,
+  "slug": "joint-coding-can-need-two-trits",
+  "verdict": "Ordinary exact conflict graphs show a real compositional storage lower bound.",
+  "bundle_sha256": "d84110fba43db913c912e2b51959ce61289429a0ba23fb5c06a8bcfb21a3fd79",
+  "bytes": 5802,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
