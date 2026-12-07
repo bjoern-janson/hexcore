@@ -1,0 +1,11 @@
+{
+  "ident": 2842,
+  "slug": "live-rotor-multiple-true-poses",
+  "verdict": "Exact limited old rotary routes preserve useful output in some live cases without storing a duplicate bit; capacity, time, decoder control all matter.",
+  "bundle_sha256": "56a5ec709521f63e354f7b1ba0eb82fb3e9a6fd3043e92c11aa64e598daa9422",
+  "bytes": 7914,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
