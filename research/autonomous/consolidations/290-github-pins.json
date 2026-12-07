@@ -1,0 +1,47 @@
+{
+  "commit": "7ff111908ddc5ba9c0e86a6a92da1fe3bfc81baf",
+  "tree": "0cd7ea2c4caa3b5d7d5bdef6e47e22f3fbf1034a",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2891-signed-operation-formed-by-old-work/evidence.zip",
+      "git_blob_sha1": "9b9fa3b9ca7a5d0567a8ac5374c42e23c22b26fb"
+    },
+    {
+      "path": "research/autonomous/experiments/2892-true-zero-and-scope-of-old-receipt/evidence.zip",
+      "git_blob_sha1": "e7446caf1628e3ba17b0783ad1beb9009351e6bd"
+    },
+    {
+      "path": "research/autonomous/experiments/2893-old-receipt-proved-by-two-real-gates/evidence.zip",
+      "git_blob_sha1": "f2adce8028a7c025577348a2357cb73ede334f46"
+    },
+    {
+      "path": "research/autonomous/experiments/2894-one-physical-route-bit/evidence.zip",
+      "git_blob_sha1": "45e7f7d01174ee74034a96821ab74690c2614e6d"
+    },
+    {
+      "path": "research/autonomous/experiments/2895-phase-stamp-pays-old-time/evidence.zip",
+      "git_blob_sha1": "da6107659e807c69cb8391410486c9f259a3ed07"
+    },
+    {
+      "path": "research/autonomous/experiments/2896-old-and-bit-future-side-read/evidence.zip",
+      "git_blob_sha1": "45dc9e2f8065041c3dc7f015a43c0f28a5900274"
+    },
+    {
+      "path": "research/autonomous/experiments/2897-lawful-read-spends-corrective-act/evidence.zip",
+      "git_blob_sha1": "e001529647dfeffda62359dda3437898b020e99c"
+    },
+    {
+      "path": "research/autonomous/experiments/2898-early-common-work-competes-with-read/evidence.zip",
+      "git_blob_sha1": "3f1c521acae1647f5082bd7b892bb6e492ba6d3e"
+    },
+    {
+      "path": "research/autonomous/experiments/2899-benign-refusal-can-spend-prefix/evidence.zip",
+      "git_blob_sha1": "d2b5261718a4167f6a3b472c04d35fdb6e8a6d48"
+    },
+    {
+      "path": "research/autonomous/experiments/2900-informative-probe-vs-affordable-action/evidence.zip",
+      "git_blob_sha1": "27a63d6e64a7a128f571ddb694eed333f6a1983c"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+2891 9b9fa3b9ca7a5d0567a8ac5374c42e23c22b26fb Independent physical timed arrival queues and truth-set comparisons verify both old service records, signed output, and leakage/saturation defeat conditions.
+2892 e7446caf1628e3ba17b0783ad1beb9009351e6bd Independent explicit physical timelines and conditional truth partitions verify every observed zero, actual old proof, delayed receipt, and safe or false admission.
+2893 f2adce8028a7c025577348a2357cb73ede334f46 Independent discrete gate-traversal timelines and unlike-load truth checks verify every old delivery, real marker and bypass-induced false certification.
+2894 45e7f7d01174ee74034a96821ab74690c2614e6d Independent actual earliest old-route search and explicit corrupted-observation worlds verify stable bit gains, merge erasure and robust reversal.
+2895 da6107659e807c69cb8391410486c9f259a3ed07 Independent route choice, deadline, timestamp-cell and jitter enumeration verify both physical phase encoders and actual old holding costs.
+2896 45dc9e2f8065041c3dc7f015a43c0f28a5900274 Independent pairwise ambiguity/CaSE partitions verify all 16 one-bit codes, exact prior timings, optional-channel decisions and the four-class lower-bound witness.
+2897 e001529647dfeffda62359dda3437898b020e99c Independent bitmask belief-state policies verify all finite old resource calendars, safe rejection and matched physical completion counts.
+2898 3f1c521acae1647f5082bd7b892bb6e492ba6d3e Independent bitmask state/policy enumeration verifies all prework, real dock conflict, optional read and new launch outcomes.
+2899 d2b5261718a4167f6a3b472c04d35fdb6e8a6d48 Independent bitmask causal policy replay verifies true benign failure, staged or displaced state, lawful return, and all old drive calendars.
+2900 27a63d6e64a7a128f571ddb694eed333f6a1983c Independent bitmask exact policy and branch-certainty scoring verify all held calendars, read budgets, physical actions and matched ranked outcomes.
+Verified 10 pinned files; all ten independent archive replays passed.

@@ -1,0 +1,18 @@
+horizon 2
+AND info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [336, 192, 12, 12, 36, 36, 0]
+A info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [480, 384, 12, 28, 36, 48, 0]
+B info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [480, 384, 12, 28, 36, 48, 0]
+horizon 3
+AND info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [408, 192, 48, 48, 144, 54, 0]
+A info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [528, 384, 48, 112, 144, 72, 0]
+B info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [528, 384, 48, 112, 144, 72, 0]
+horizon 4
+AND info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [456, 240, 82, 82, 198, 66, 12]
+A info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [560, 400, 90, 162, 198, 88, 8]
+B info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [560, 400, 90, 162, 198, 88, 8]
+horizon 5
+AND info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [480, 384, 136, 136, 216, 72, 48]
+A info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [576, 448, 168, 200, 216, 96, 32]
+B info-achieved / info-forward / actual-retro / actual-forward / full info / probes retro-forward [576, 448, 168, 200, 216, 96, 32]
+first displaced action (['11001', 2, 0, 0], [(4, 1), (2, 3), [[-1, 2, 2], [0, 2, 0], [1, 4, 0]], [1, 4, 0], [-1, 2, 2]])
+Independent bitmask exact policy and branch-certainty scoring verify all held calendars, read budgets, physical actions and matched ranked outcomes.
