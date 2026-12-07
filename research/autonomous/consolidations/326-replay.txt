@@ -1,0 +1,11 @@
+3251 75209a837fff2d5763e0c31a2b5a72da78a2db3a All 7133 physical snapshots independently replayed by exact cursor cases and literal ordered unit slides.
+3252 6f512c7d6b3ae063b4916c62a2c42ba500d3799c All 24,576 cut histories checked by literal ordered slot slices and exact observation equivalence; drive gate checked in both states.
+3253 9d5811a05db56b7c7a70b2e23ed69f64cf6237f7 All 576 plant configurations and 2,880 mode deadlines independently checked by literal legal plan recursion.
+3254 6260fa25e66acbcce397fb1ce93e2b7d9ece1953 All 3,840 histories checked by legal stroke timing and literal identity-versus-seat transitions.
+3255 91984c6dc09a1a0b3334e5113aa17f53f49a29bf All 12,288 physical trajectories and actual output permissions independently replayed by literal dock/twist rules.
+3256 0c3560e14462ffcd620016715297112e93cc5ad7 All 24,576 configurations replayed by literal path relations and each actual late outlet; no off-port output credited.
+3257 c7b693ab6e16661f951a4540cd3c2f0525d93368 All 24,576 configurations replayed by exact inverse physical launch windows, incumbent aperture and genuine change cue.
+3258 bf09b3c4588d74b5994925e3d06d1798522dd42b All 220 source-budget cohorts and 29,700 deadline/geometry choices independently checked by difference sets and interval bounds.
+3259 f7e202813cb1e55016a06849d7fe3fefd021068a All 4,800 installed configurations and 105,600 deadline-mode outcomes verified by literal physical gate steps and exact observation sets.
+3260 7179fe70cb28fd42ce9af9ee48f2378cf118a0b1 All 36,288 live configurations and 32+32 matched cohorts checked by literal occupied clocks and exact arrival alternatives.
+Verified 50 pinned files; all ten independent archive replays passed.

@@ -1006,3 +1006,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - A global spanning representation is not a timely local proof after a genuine cut; equal installed evidence removes differences from its source; future unseen request class can reverse optimal preparation (3244–3245).
 - Shared actuator cannot fulfill all independent old movements. Physical split or merged real completion signal is not enough to determine exact effect when isolation, cancellation or coincidence is legal (3246–3248).
 - Extra buffer does not make earlier cutoff recoverable behind unchanged coarse sensor. One authentic occupancy parity is enough only with real processed and dropped accounting (3249–3250).
+
+## 326: An exact stored bit may conflict with the body carrying it
+- Even physical span may encode occupancy, not live slots; odd wrap, authentic tombstones and fixed live positions defeat free logical inference or compaction (3251–3252).
+- Real interior write authority and logical ordering still required; an address can remain after a different predecessor has replaced its old identity (3253–3254).
+- Marker face and actual dock state can conflict; two equivalent seats store phase only until a genuine later port forces them to converge (3255–3256).
+- Old phase versus current phase, arrival classification versus full reach, and real logical cutoff versus latent delay are distinct. Extra travel can reduce successful outputs overall (3257–3258).
+- Truly common release erases upstream timing. A downstream phase delay can occupy required shared old service, and an independent physical berth can move rather than erase that cost (3259–3260).
