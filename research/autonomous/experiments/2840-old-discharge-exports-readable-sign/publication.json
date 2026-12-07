@@ -1,0 +1,11 @@
+{
+  "ident": 2840,
+  "slug": "old-discharge-exports-readable-sign",
+  "verdict": "Two simultaneous old ports leave no robust endpoint read; genuine early attributed discharge with one retained bit serves four of eight feasible old scopes.",
+  "bundle_sha256": "884adea71d496ab2fc6b502c9043d5fc3d91a44e66d2eea9e66a4722786fc99a",
+  "bytes": 11462,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
