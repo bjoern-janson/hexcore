@@ -1,0 +1,5 @@
+# Study 3025 — Co-carrying the real operator did not improve useful reach
+
+The physically integrated holder can co-carry charge and a mounted converter only when that trip feeds an actually due earlier draw, with the draw served immediately on arrival. It changes the reachable prepared states in 44 of 72 real histories. Yet none of the states that actually used the combined trip can guarantee all four future branches. Allowing the joint trip gives the same 30 full contingent histories as keeping charge and actuator trips separate; there is no strict advance in cost. Exact ordinary integrated carriage matches all states.
+
+Real carriage can save path occupancy while changing where the operator is independently ready. In this measured family both resources are needed at distinct late sites, and the extra fixture does not establish a developmental advantage. Older maintenance is not post-hoc cover for a spare trip. The independent physical verification checks 1,008 whole histories. Run `sh replay.sh` (Python 3 only). Retire this converter/co-transport mechanism; do not extend the parameter family.

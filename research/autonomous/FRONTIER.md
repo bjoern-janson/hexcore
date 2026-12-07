@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3024](experiments/3024-native-spatial-typed-authority/)
+- Latest study: [3025](experiments/3025-native-old-trip-operator-carriage/)
 - Latest consolidation: [302](consolidations/302.md)
-- Latest evidence SHA-256: `646ca5f68cf39cdff1beb2fae8906b06b8f0b4695765ab7d7a078d833e7ba327`
+- Latest evidence SHA-256: `c380ada5f05d192280778b7c82f6318dd39707bfb86a0ca3f2098ed59fac40dd`
 
-Reversible type authority does not compose for free with physical reach; fixed placement wins tested demand.
+Paid old co-transport adds true states without improving any useful contingent reach. Retire this converter/carry family.
 
-**Next study 3025:** Retire converter-only variations. Test whether a real later actuator can inherit multiple compatible old operation obligations through an already necessary productive transfer, rather than replaying distinct stores or assuming independent capacity.
+**Next study 3026:** Change substrate: use actual previously successful adjustments to form an assured optional physical transition, then test composition under genuine later live concurrent tasks without paying for a relevance estimator.
