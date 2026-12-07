@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2775](experiments/2775-cancellation-before-production/)
+- Latest study: [2776](experiments/2776-exclusive-rights-replace-cancellation/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `dd6fe288913bb72f4b0ee4786da64f241dfb110240cbb8a82929a28612c71ed8`
+- Latest evidence SHA-256: `db26658666d3c4d26c0070bb57fed596f1fa8a95331b1cc1c8e22d8f3a7a7730`
 
-A timely source cancel reaches 100/216 strict versus 24 for quarantine alone. One anticipatory token helps but shifts work into lane arbitration and earlier source authority.
+Exclusive grant eliminates duplicate production, but can leave no affordable fallback. Readiness notices improve a fixed 144 to 160/192 only under one shared stock.
 
-**Next study 2776:** Try eliminating explicit cancellation with ordinary demand-triggered source authorization, matched lane, release authority and service deadlines. Test whether inherent exclusivity replaces a replacement guess or merely shifts reservation earlier.
+**Next study 2777:** Compare a genuinely returned unused local production right with a timed logical expiry that does not prove whether the source consumed it. Include a same-resource exact planner and charge returned permission transport and local stock.
