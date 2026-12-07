@@ -1,0 +1,3 @@
+# Study 3377 — Forward capability can destroy the usefulness of reverse reserve
+
+Genuinely direction-rated movement changes exact feasible completions from 557 to 2,523 on the same archived starts. The terminal-only directional exception reaches 1,987, but 916 of its new completions have no immediate legal callback even under the best checked terminal posture. A true immediately returning-hop exception reaches 1,943. Each comparison changes a declared real hardware permission and still spends physical seats. Old work and actual holding rule remain unchanged. Current performance is not retained future option capacity; conventional state search and literal independent replay verify all 9,216 cases.

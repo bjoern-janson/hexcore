@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3376](experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/)
+- Latest study: [3377](experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/)
 - Latest consolidation: [337](consolidations/337.md)
-- Latest evidence SHA-256: `4c9d7ac904ca003bbd3ef1cb90f85eb391efcec8f96a782068d3bdaad2b31980`
+- Latest evidence SHA-256: `9b1345e94e7ab60de7b3d2a27dd00e4d8ca8da0ae5724a7c7c3c0f8db104a481`
 
-Actual 557/9216 finite episodes feasible. Paid full pre-renewal gives1386; ideal permanent seats4644; one genuine extra berth795; one extra loaded slot704. Combining ideal resource changes gives6837 but still cannot ignore actual holdings.
+True directional support completes 2523 versus baseline557. Terminal-only directional release completes1987 but 916 of its new completions have no immediate callback option in any checked ending state.
 
-**Next study 3377:** Test whether jointly requiring both directed seats on every loaded step is physically essential under all real roles. Compare genuine one-way-capable material and terminal-only or authentic reverse-only relaxation, without granting invisible support or cancelling old duty. Separate current action reach from later option capacity.
+**Next study 3378:** Test whether preserving either late callback requires a common prior physical ending rather than a union of different successful endings. Compare actual later required old action before versus after demand with same paid stroke and existing held rights.

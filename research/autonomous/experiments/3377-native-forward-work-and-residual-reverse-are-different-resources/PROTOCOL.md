@@ -1,0 +1,2 @@
+# Study 3377 — Does every live movement genuinely need a reserved reverse?
+Change the physical interface deliberately rather than patching learned scheduling. Test where actual separately rated one-direction support can drop the requirement for a reverse seat, and where continued legacy return/holding duties still require that reserve. Track movement, future options and structural authority separately; ordinary same-resource exact control is strongest comparison.

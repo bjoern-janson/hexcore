@@ -1,0 +1,11 @@
+{
+  "ident": 3377,
+  "slug": "native-forward-work-and-residual-reverse-are-different-resources",
+  "verdict": "A genuine one-way actuator can finish more work without preserving a return",
+  "bundle_sha256": "9b1345e94e7ab60de7b3d2a27dd00e4d8ca8da0ae5724a7c7c3c0f8db104a481",
+  "bytes": 87600,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
