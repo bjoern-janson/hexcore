@@ -1,0 +1,11 @@
+{
+  "ident": 3165,
+  "slug": "native-cancelable-preaction-under-hidden-scope",
+  "verdict": "Real one-tick cancel makes earlier lawful no-write prep improve contingent reach in some deadlines; extra cancel cost or lost real authority defeats. Ordinary exact ties.",
+  "bundle_sha256": "75a118aa4dd08bd84f6e01712c4e0f274903e771fcac160381521a3a6754b1ba",
+  "bytes": 11139,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
