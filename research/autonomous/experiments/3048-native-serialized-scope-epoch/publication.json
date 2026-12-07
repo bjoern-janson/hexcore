@@ -1,0 +1,11 @@
+{
+  "ident": 3048,
+  "slug": "native-serialized-scope-epoch",
+  "verdict": "Scoped ternary can use two coherent binary slots in all96; one slot0 unless separately signed physical routes already make absence irrelevant (32 stress cases).",
+  "bundle_sha256": "65cddfe0ccd482316cad55cf2d33a61aaae092c41d9f1b34796d18af3333777a",
+  "bytes": 15075,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
