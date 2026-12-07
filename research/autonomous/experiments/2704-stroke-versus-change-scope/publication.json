@@ -1,0 +1,11 @@
+{
+  "ident": 2704,
+  "slug": "stroke-versus-change-scope",
+  "verdict": "One shared stroke can change two maps or conserve outer behavior; exact local evidence scoped",
+  "bundle_sha256": "5673b9abdace315ae4c0cdd41b941e1a926b21795ae51405d9f8a5527d2fa6aa",
+  "bytes": 11857,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
