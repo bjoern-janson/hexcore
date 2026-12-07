@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3260](experiments/3260-native-timing-phase-can-displace-live-old-corridor-work/)
+- Latest study: [3261](experiments/3261-native-old-transfer-can-seat-an-option-not-all-future-demand/)
 - Latest consolidation: [326](consolidations/326.md)
-- Latest evidence SHA-256: `6a3e5f1f3c1361d3468e6c5f8082325569b90a5a6e67de799374fc8739ebacbb`
+- Latest evidence SHA-256: `3cc2f281ce5b570e9a8a8cc8b84b56df99e408a505195e0905edf3e177ceb59c`
 
-Physical state can carry address or phase only while its required observation and old service remain compatible. Time encoding can move cost into genuine storage, topology or corridor contention.
+Passive mounting earned some joint output over waiting but ordinary equal placement improved it and a single placed clamp could not guarantee both independent singleton future bays.
 
-**Next study 3261:** Test whether a real required old transfer can seat alternate late holding access without a dedicated global controller, then jointly enforce actual old service, coding deadline and competing routes across later reuse.
+**Next study 3262:** Keep the actual carried clamp uncommitted until the first late demand and permit a real later return. Determine when genuine movement slack converts one stock unit into affordable contingent readiness without interrupting old service.

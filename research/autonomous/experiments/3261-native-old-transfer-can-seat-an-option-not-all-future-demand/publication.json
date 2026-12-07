@@ -1,0 +1,11 @@
+{
+  "ident": 3261,
+  "slug": "native-old-transfer-can-seat-an-option-not-all-future-demand",
+  "verdict": "Required old transfers can mount a real option without covering conflicting unseen requests",
+  "bundle_sha256": "3cc2f281ce5b570e9a8a8cc8b84b56df99e408a505195e0905edf3e177ceb59c",
+  "bytes": 9790,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

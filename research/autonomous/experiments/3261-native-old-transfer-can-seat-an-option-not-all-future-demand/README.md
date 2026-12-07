@@ -1,0 +1,5 @@
+# Study 3261 — Old work can mount a reserve without knowing which reserve will matter
+
+A genuine mandatory transport sometimes placed a physically useful off-line hold without a separate mounting stroke, but only where it actually touched a compatible seat and did not need the clamp back. In this freeze, passive first-fit placed 50 old configurations and served 4,288 of 12,800 two-demand profiles. Waiting for the later old move served 3,520; ordinary placement with the same authority reached 4,312, and separately preinstalled stock 4,740.
+
+The later actual old transfer could release, move or destroy the option. A single fixed clamp could not guarantee both jobs when independent singleton demands could require either real bay. This is a material custody and availability result, not a discovery of an adaptive scheduler, and two independent stocks are an explicitly different upper bound. Independent literal custody and placement search verified all 200 setups. See FIXTURES.md and sh replay.sh.
