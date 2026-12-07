@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3115](experiments/3115-native-old-support-extends-physical-window/)
+- Latest study: [3116](experiments/3116-native-released-portable-spur-concurrent-sequel/)
 - Latest consolidation: [311](consolidations/311.md)
-- Latest evidence SHA-256: `378c9466ec2e92567aede160dd8846c1a0b92e1dcf905b87fd48f8f8b84e2214`
+- Latest evidence SHA-256: `ac89c615a85b71ac9cf9852e0e663a5082873e87a12dc738a9aa108899aea572`
 
-Ordinary real support reroute can preserve 15 of 18 before-sensing cases with no extra diagnostic; scope and timing remain.
+Physical old release allows reuse but cannot fix strict time or a previously held result occupying ingress.
 
-**Next study 3116:** Test whether a real diversion spare can return to readiness through its older completion so that the same part supports an independently needed second new window while the first result remains held.
+**Next study 3117:** Try physically preserving the first held answer in a compatible side fixture, freeing its earlier ingress through genuine overlap or direct initial destination.
