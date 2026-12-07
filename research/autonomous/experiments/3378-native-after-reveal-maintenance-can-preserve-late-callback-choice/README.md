@@ -1,0 +1,3 @@
+# Study 3378 — Real old work can preserve the option to answer either callback
+
+In the terminal-only support variant, 75 finite histories can handle either callback in separate runs after allowing one actual nearby old service stroke. Choosing one common old stroke before the independent callback is known preserves both options in 69. A genuine right to choose that same lawful old stroke after the callback is revealed restores all 75 in this fixture. Other cargo continues to hold its accepted position, and no new proof concerns concurrent dual callback. Genuine old time, routing freedom and permitted actuation are explicit, not algorithmic guesses. Literal independent replay verifies all archived scopes.

@@ -1,0 +1,11 @@
+{
+  "ident": 3378,
+  "slug": "native-after-reveal-maintenance-can-preserve-late-callback-choice",
+  "verdict": "Either possible callback can require a real maintenance choice after reveal",
+  "bundle_sha256": "1b668e351dce4a76a8c49cc584e7fd6f59d2e23d9517eb59285398e350a640f9",
+  "bytes": 91994,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

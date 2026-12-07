@@ -1,0 +1,2 @@
+# Study 3378 — Can an old ending preserve either callback without knowing which role asks?
+Continue true separately rated terminal support. Mark both new duties completed genuinely, then reveal one future independently authorized callback. Test joint standby versus union of different earlier ending states. Compare one actually available old maintenance choice before versus after real reveal and ordinary exact catalogues.
