@@ -1,0 +1,11 @@
+{
+  "ident": 2847,
+  "slug": "released-old-window-probe-and-return",
+  "verdict": "Two real ticks with a compound visible read or three separate ticks get a restored observation; later physical service still needs a retained bit and real route.",
+  "bundle_sha256": "408af657b50837304cc285831f17846480373f6a82ad830fe358cb1f4bb796a4",
+  "bytes": 7249,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
