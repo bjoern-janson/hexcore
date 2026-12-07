@@ -1,0 +1,5 @@
+# Study 3018 — Exact mechanical undo does not repay the time
+
+Among 288 real counterfeit prefixes, 48 still admitted a joint finish under the old courier deadline just **before** the wrong acceptance. After that event, neither genuine physical reopening nor exactly undoing it can recover any of those 48 while meeting the existing old deadline. The other 240 predecessors were already too late or obstructed. This separates failure of recovery from choosing a branch that was already unusable.
+
+Removing the older deadline diagnostically (not honoring the unchanged original service) leaves 144 predecessors physically viable: paid mechanical reversal or reopening also restores all 144 eventually, whereas an irrevocable committed error restores none. At intermediate relaxed deadlines the recovered counts genuinely rise. One explicit true route needs 14 beats from avoidance vs 17 from recognized error and physical undo. The operation returns the exact physical state, not the spent receipt opportunity. Independent literal verify includes all 288 real predecessor/aged suffix comparisons at five old cutoffs. Run `sh replay.sh` (Python 3 only).

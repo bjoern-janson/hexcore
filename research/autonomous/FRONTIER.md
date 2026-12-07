@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3017](experiments/3017-native-provisional-receipt-rollback-defeat/)
+- Latest study: [3018](experiments/3018-native-physical-undo-deadline-residual/)
 - Latest consolidation: [301](consolidations/301.md)
-- Latest evidence SHA-256: `79ca79ef4e46008967cfa01fd3773b852cbe437d69129ce85df05aae32058102`
+- Latest evidence SHA-256: `870105aa20eff7ef24e4d860718e7d8b5180fd479f19b37225c54f7061c62bb9`
 
-Reopening a genuine mistaken capture with real grace did not restore the already constrained courier and new tasks before the existing old deadline.
+Actual rollback exactly returns the old physical state but spends the live window; 48 viable predecessors became untimely. Diagnosis separates deadline, route and irreversibility.
 
-**Next study 3018:** Compare each actual bad prefix with its exact lawful predecessor: isolate mechanical reversibility, already-doomed paths, and elapsed deadlines using paid return and real stronger counterfactual controls.
+**Next study 3019:** Can a real boundary event from earlier service prevent counterfeit acceptance without classifying individuals at both ports? Compare actual departure, mere delivery, delayed or stale receipt and remaining true actuation.

@@ -1,0 +1,11 @@
+{
+  "ident": 3018,
+  "slug": "native-physical-undo-deadline-residual",
+  "verdict": "48 still viable before false under old8, none after paid undo; removing actual deadline recover144 vs committed0.",
+  "bundle_sha256": "870105aa20eff7ef24e4d860718e7d8b5180fd479f19b37225c54f7061c62bb9",
+  "bytes": 10545,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
