@@ -1,0 +1,2 @@
+# Study 3363 — Can the small real maintenance cue be acted on without an observation-history controller?
+Reuse the proven task-local ternary preview. Separate how much current evidence is enough from whether inexpensive state-only control suffices. Try a literal stationary or timed action table and compare it to exact finite belief policies, with authentic current state and mechanically genuine task cue instead of unseen future intent.

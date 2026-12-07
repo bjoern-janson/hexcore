@@ -1,0 +1,11 @@
+{
+  "ident": 3363,
+  "slug": "native-current-state-and-small-cue-can-suffice-without-history-or-clock",
+  "verdict": "The small true cue supports a tested controller with no observation history or slot counter",
+  "bundle_sha256": "5a3e3fbf402213e386c9cdd064cb75265e79ce4a2b931dd34d227c112856dd86",
+  "bytes": 17638,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
