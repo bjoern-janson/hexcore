@@ -1,0 +1,11 @@
+{
+  "ident": 2958,
+  "slug": "graded-dose-distinguishes-one-versus-two-moves",
+  "verdict": "Fixed equal stiff gate has exact interval obstruction; mixed old stock helps only with rated dose",
+  "bundle_sha256": "fa3fa8e1daaac4f3f90097f62033d7898de1117d08272662d655113c4c2fb41b",
+  "bytes": 9063,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
