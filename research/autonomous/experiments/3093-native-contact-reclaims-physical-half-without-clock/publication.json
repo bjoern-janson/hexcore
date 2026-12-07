@@ -1,0 +1,11 @@
+{
+  "ident": 3093,
+  "slug": "native-contact-reclaims-physical-half-without-clock",
+  "verdict": "Direct productive displacement drops 95 releases to 5 but more than doubles endpoint occupancy and loses quiet readiness; ordinary callback ties.",
+  "bundle_sha256": "71d703cd0ef5c0ce4e542ee9f776c3f254596e43f0355e4d5136de8362f7293e",
+  "bytes": 125933,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

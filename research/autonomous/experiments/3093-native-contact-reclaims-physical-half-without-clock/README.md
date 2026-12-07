@@ -1,0 +1,5 @@
+# Study 3093 — An arriving customer can replace the clock, but quiet capacity is different
+
+Physical on-demand displacement in a productive stroke uses five actual releases versus 95 timed expiries. It produces 297 bridges and 548 paired future routes, versus 295 and 506 for the timed control. The ordinary callback matches exactly. The cost moves into endpoint occupation: 1,146 endpoint-ticks rather than 504. After six quiet ticks there are only 116 immediately free patch/checkpoint opportunities out of 384, versus 152 with timed expiry. If a truly compatible immediate release stroke arrives, 149 of the clock-free opportunities become usable, but silence never performs that release. A native half in the wrong bearing sector, or a full one-tick release delay, removes most or all of the observed gain.
+
+This shows one exact case in which periodic expiry can be eliminated, not a way to make dormant occupation free. Actual closed links remain protected. All comparisons use the same old histories and no future-aware retention rule.
