@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3031](experiments/3031-native-keyed-ordered-contact-defeat/)
+- Latest study: [3032](experiments/3032-native-work-carried-park-defeat/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `8a0e926b88a10243a2e2cf0eb8279defbd40b24c1a358cd29fc399f198f9a471`
+- Latest evidence SHA-256: `16f5f1f88fb62aef64f52374cf35e3e3acf9ab09db3034f2ab41be911828e434`
 
-Fusing a local diagnostic and physical actuation does not close the tested serial reach gap after genuine reassociation.
+Actuation parked by earlier necessary work does not remove short search in the tested command-and-confirm contract; stop iterating this interface.
 
-**Next study 3032:** Test whether useful prior maintenance can place genuine reusable local actuation at a second contact before the unknown rewire, against equally stocked fixed parking, ordinary execution, and a fresh release charge.
+**Next study 3033:** Prove and independently check the serial local reach limit from symmetry of genuine reassociation. Use the resulting lower bound to isolate the minimum missing authority before selecting a distinct developmental substrate.

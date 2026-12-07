@@ -1,0 +1,11 @@
+{
+  "ident": 3032,
+  "slug": "native-work-carried-park-defeat",
+  "verdict": "576 histories: transported and detached stationary authority does not improve the serial case, even with best parked site.",
+  "bundle_sha256": "16f5f1f88fb62aef64f52374cf35e3e3acf9ab09db3034f2ab41be911828e434",
+  "bytes": 11491,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
