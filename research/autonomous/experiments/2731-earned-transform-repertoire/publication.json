@@ -1,0 +1,11 @@
+{
+  "ident": 2731,
+  "slug": "earned-transform-repertoire",
+  "verdict": "Old productive swaps enlarge achievable permutational repertoire; conventional operation graphs match and irreversible vacancy moves do not acquire a new permutation.",
+  "bundle_sha256": "db635680c2f32eb1e6224872fcb6f6ec7f91110fb6423def9d032b2a414fda91",
+  "bytes": 16477,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
