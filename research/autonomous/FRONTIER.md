@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2952](experiments/2952-loaded-mismatch-selects-actual-formed-member/)
+- Latest study: [2953](experiments/2953-neighbor-reaction-timing-not-free-arbiter/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `8fb7be616e5dfa65e42968c8ba02a405bfa89c5f41f51870ed4313a477e2f4af`
+- Latest evidence SHA-256: `c74bdd49c117b6e3801445ba3950ccd30f9abcdcf87d636d61b283b3057bfc21`
 
-Signed load and one actual shared stroke replace explicit member selection, but exact ordinary one-shot interlock matches, and independent concurrent responses cost or overshoot.
+Local feedback can replace separate arbitration with genuine timely stagger, but equal readiness or late neighbor propagation revokes it.
 
-**Next study 2953:** Can already needed local neighbor load interactions and real physical timing supply safe inhibition without a new common arbiter? Test equal arrivals, stale delayed refusal, and both actual required reactions.
+**Next study 2954:** Can already owed old work create the required physical phase separation without a new controller or extra ongoing operations? Price actual old scheduling, travel, live old deadlines and continuation.

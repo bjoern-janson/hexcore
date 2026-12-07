@@ -1,0 +1,11 @@
+{
+  "ident": 2953,
+  "slug": "neighbor-reaction-timing-not-free-arbiter",
+  "verdict": "Equal launches and delayed reaction defeat useful local no-arbiter policy",
+  "bundle_sha256": "c74bdd49c117b6e3801445ba3950ccd30f9abcdcf87d636d61b283b3057bfc21",
+  "bytes": 57339,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
