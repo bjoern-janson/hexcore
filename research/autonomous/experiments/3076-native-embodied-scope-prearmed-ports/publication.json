@@ -1,0 +1,11 @@
+{
+  "ident": 3076,
+  "slug": "native-embodied-scope-prearmed-ports",
+  "verdict": "Actually armed old port substitutes for numeric label under true stable scope; independent cut/reassociation separates shape, information and authority.",
+  "bundle_sha256": "41bdff562485bb570f51403e13d42910ae177574fce3997f71764052c5dde54c",
+  "bytes": 14936,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

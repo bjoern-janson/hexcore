@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3075](experiments/3075-native-true-meter-wrong-scope/)
+- Latest study: [3076](experiments/3076-native-embodied-scope-prearmed-ports/)
 - Latest consolidation: [307](consolidations/307.md)
-- Latest evidence SHA-256: `649f504a09b4fb0759dda828015262262ffd62bdfb14c0f108fc9199e247b067`
+- Latest evidence SHA-256: `41bdff562485bb570f51403e13d42910ae177574fce3997f71764052c5dde54c`
 
-Sometimes real power gauge is useful side information; physically adding an independent pledged stock to display can erase that benefit without changing available work.
+Actually prepared hardware can embody a safe prior scope, but a real cut can erase encoded distinction without replacing configuration.
 
-**Next study 3076:** Check if retaining earlier distinctions physically in appropriately armed real actuators instead of a separate reading preserves choices after true late changes; distinguish lost information from losing the thing that could act.
+**Next study 3077:** Check what happens when the first real use consumes the scope-marked readiness. Can current held occupancy serve as side information for a second later role, or did the action irreversibly erase a useful distinction?
