@@ -1,0 +1,11 @@
+{
+  "ident": 3223,
+  "slug": "native-genuine-old-report-under-marked-or-silent-loss",
+  "verdict": "Physical report with loss cannot assume missing evidence means no event",
+  "bundle_sha256": "73547e6e9087fd2d884bc1a77d5e04cb0111903f31479fae826697b651e68340",
+  "bytes": 16049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

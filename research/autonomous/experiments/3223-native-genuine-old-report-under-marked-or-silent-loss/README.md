@@ -1,0 +1,5 @@
+# Study 3223 — The missing old report is not a no-move report
+
+With no wire loss, two actual binary ribbons encode the exact useful three event classes. With any one timely **marked** erasure, three ribbons can still authorize all 1,379 safe cases; two can authorize 1,376. With unmarked silent-zero loss, even optimized three ribbons still authorize only 1,376, not all. Treating an absent optional presence pulse as an authentic no-move report incorrectly authorizes eight unsafe instances.
+
+The clean comparison assumes physical co-carriage before release, not free independent transport or another observation tick. A separate report that actually arrives too late is unusable, and a marked erasure relies on a real recognizable channel state. Existing mandatory traffic can house a report, but cannot make absence truthful by naming it a return. Independent exact literal enumeration amongst all physically fixed origin-site code assignments checks all nine width/noise optima. These are service-case counts in the frozen material model, not an analog wire reliability assertion.

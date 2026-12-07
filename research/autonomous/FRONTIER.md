@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3222](experiments/3222-native-actual-relocation-site-replaces-reference-shadow/)
+- Latest study: [3223](experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `01d044f0f7f7d0fbcc3d65d1c8a55d7394deefaffaa9baf1d468cb685883ee1b`
+- Latest evidence SHA-256: `73547e6e9087fd2d884bc1a77d5e04cb0111903f31479fae826697b651e68340`
 
-Current physical shape plus literal relocation site suffices in expanded finite model. Authentic touch alone is not enough and no event-only binary code is exact.
+A real ternary-context report can protect the physical guard, but lost silence cannot stand in for no movement; genuine marked truth/route costs matter.
 
-**Next study 3223:** Try physically conveying actual event context on obligatory old return with known/unknown optional channel loss. Separate true no-move, lost receipt, and genuine time-channel/route cost.
+**Next study 3224:** Try conservation of ordinary mandatory returned payload to supply marked/flagged evidence without a separate heartbeat. Distinguish genuine fixed stock and geometry from a hidden free extra report.
