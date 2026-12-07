@@ -1,0 +1,11 @@
+{
+  "ident": 2709,
+  "slug": "contact-selected-custody",
+  "verdict": "No universal late pair guarantee; real co-produced contact and ordinary contingent routing tie",
+  "bundle_sha256": "3baf66f33e0212a7a8894ea3af2fe6e000ebd22fbbfd153dc6f837d43757a60e",
+  "bytes": 7122,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

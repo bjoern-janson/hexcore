@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2708](experiments/2708-productive-exchange-custody/)
+- Latest study: [2709](experiments/2709-contact-selected-custody/)
 - Latest consolidation: [270](consolidations/270.md)
-- Latest evidence SHA-256: `7c6c1b2e8ab556cc57a0d95678d986f4633e808f40b0620c2d7f0402c5cd010a`
+- Latest evidence SHA-256: `3baf66f33e0212a7a8894ea3af2fe6e000ebd22fbbfd153dc6f837d43757a60e`
 
-One authorized productive exchange leaves exact bank-membership custody, not exact locations or additional port capacity; independently repeating the exchange invalidates stale facts.
+A co-produced named contact routes the first request but cannot certify later independent custody and does not add bank ports.
 
-**Next study 2709:** Compare real contact-selected following of available worn keys or custody indications to the strongest conventional one-read contingent controller, with both restored/joined cases and live service commitments.
+**Next study 2710:** Freeze C271 matched retrospective/forward comparison first. Separate extra current contact from capacity released by actually delivering old stored work, with previously live outputs still owed.
