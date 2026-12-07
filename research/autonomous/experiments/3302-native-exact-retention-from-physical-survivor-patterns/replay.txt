@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 4,954 real survivor-menu cases checked by explicit color assignments and every small case by arbitrary archive partitions.

@@ -1,0 +1,11 @@
+{
+  "ident": 3302,
+  "slug": "native-exact-retention-from-physical-survivor-patterns",
+  "verdict": "Equal healthy-pin counts can require a different early archive",
+  "bundle_sha256": "4dda180f88d4a4bd2b353e063cc9ae73290d154c6a06a13347c7431c80806281",
+  "bytes": 23254,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
