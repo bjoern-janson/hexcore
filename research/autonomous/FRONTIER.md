@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3026](experiments/3026-native-old-formed-exchange-composition/)
+- Latest study: [3027](experiments/3027-native-paid-early-bank-evidence/)
 - Latest consolidation: [302](consolidations/302.md)
-- Latest evidence SHA-256: `5ac3c2147436b343dbad27ec22ef907a152734aa8808084c6e64789d72e91d72`
+- Latest evidence SHA-256: `3383c82f2c2e6aad2c216499854e16a7d0cea544d9665d7ee8ae82c65917bcf2`
 
-Useful earlier physical exchanges form reusable composable contacts, but conventional same placements tie and best equal fixed beats them.
+Useful previous evidence can support some physically reachable repairs but only given stable actual association; conventional control explains it.
 
-**Next study 3027:** Use an independently grounded numerical failure phenotype: test when actual prior contact has reusable evidence only to diagnose structural recovery, and when simultaneous independent action authority still prevents later repair.
+**Next study 3028:** Test when evidence for a legitimate coarse work role is enough, and what irrevocable custody or unresolved identity a later named obligation exposes.

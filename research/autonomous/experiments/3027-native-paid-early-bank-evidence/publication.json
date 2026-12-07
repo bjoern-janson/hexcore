@@ -1,0 +1,11 @@
+{
+  "ident": 3027,
+  "slug": "native-paid-early-bank-evidence",
+  "verdict": "An actual older coarse receipt helps bounded stable repair but ordinary controls match.",
+  "bundle_sha256": "3383c82f2c2e6aad2c216499854e16a7d0cea544d9665d7ee8ae82c65917bcf2",
+  "bytes": 13106,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
