@@ -1,0 +1,11 @@
+{
+  "ident": 3074,
+  "slug": "native-information-spends-constructive-work",
+  "verdict": "Initial2 exact independent102, shared43, true recharge76. Truthful physical budget gauge shrinks code in38 matched adaptive settings.",
+  "bundle_sha256": "fed0a4b5b3517f57d1690da6b35733522b543efc577875aaf9ef44fc04c95cf0",
+  "bytes": 21663,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

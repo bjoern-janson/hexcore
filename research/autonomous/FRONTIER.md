@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3073](experiments/3073-native-online-writer-phase-control/)
+- Latest study: [3074](experiments/3074-native-information-spends-constructive-work/)
 - Latest consolidation: [307](consolidations/307.md)
-- Latest evidence SHA-256: `877d189de2192117819ed69dd8e401f3a6932980049deaaa33dbed79a7b53551`
+- Latest evidence SHA-256: `fed0a4b5b3517f57d1690da6b35733522b543efc577875aaf9ef44fc04c95cf0`
 
-External real phase can replace internal writer states; physical ability to see earlier input remains separate from final label size.
+Accuracy can increase at the cost of constructive work. Actual residual power sometimes serves as side information, prices genuine resources.
 
-**Next study 3074:** Check if earlier input acquisition spends actual work later needed for the repair, including adaptive stopping, true earlier recharge and separate remaining power indication.
+**Next study 3075:** Check how that useful stock side information dissipates under independent actual earlier use or a true meter that combines accessible and already pledged stock.
