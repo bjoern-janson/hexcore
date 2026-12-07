@@ -1,0 +1,5 @@
+# Study 3099 — Two faces are not two held output channels
+
+With a compatible old body live and a three-tick deadline, the single real swivel guarantees either unknown polarity in 1,092 weighted contracts, two actual cut faces guarantee 1,638, and free choice of one earlier pose never guarantees both. The swivel is a physically separate control dependency. In the shorter two-tick family where setup is already possible, two exposed faces retain 1,092 guarantees while the one swivel cannot buy an extra tick. Historical orientation cannot choose an independent later sign.
+
+If a second opposite request arrives while the first must remain held, two faces on one channel guarantee nothing, while two independent actual channels recover 1,638 contracts at the three-tick first deadline. If the second true request can repeat the first sign, even that matched two-face structure cannot promise both: its single real surface for that sign is already held. Separate native two-body ceiling faces the same one-per-sign limit, consumes another local endpoint, and serves fewer otherwise compatible bodies. Ordinary independent hardware ties exactly.

@@ -1,0 +1,11 @@
+{
+  "ident": 3099,
+  "slug": "native-dual-face-versus-joint-channels",
+  "verdict": "Two real faces give either request; independent opposite held use needs two channels, and unknown repeated same sign defeats the one-per-polarity pair.",
+  "bundle_sha256": "3f83e7207fd8a3cd37df62d496669547accb8362a3b33af666f6c2d9ebb5286e",
+  "bytes": 30941,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
