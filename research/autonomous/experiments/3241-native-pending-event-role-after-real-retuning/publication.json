@@ -1,0 +1,11 @@
+{
+  "ident": 3241,
+  "slug": "native-pending-event-role-after-real-retuning",
+  "verdict": "A pending event does not retain its earlier physical address",
+  "bundle_sha256": "48d4486cea3fa9c14345cd8e0b56ee19d1acf06164d1e4a4a1937cd74cdc29d7",
+  "bytes": 12339,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
