@@ -1,0 +1,11 @@
+{
+  "ident": 3282,
+  "slug": "native-factorable-new-logic-can-block-live-edits-by-fanout",
+  "verdict": "A new output can be logically free yet block existing physical rewrites",
+  "bundle_sha256": "e736803938bae99d337843a3f92bbac481ba8ce73acce5e9a6f6354c8123f2f7",
+  "bytes": 7525,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

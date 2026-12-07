@@ -1,0 +1,5 @@
+# Study 3282 — The logic still works, but the live rewrite stops working
+
+The new XOR needed only the two correct old Boolean signals, so it added no new information requirement. Yet it consumed real drive at both taps. All 432 old-only circuit profiles could swap their selected drivers with local edits. Once XOR stayed live, 132 of those paths disappeared even though both endpoint circuits still computed all three functions exactly.
+
+A genuine temporary loading boost, counted against root power and removed at the ordinary final state, restored 124 of those 132. An independently supplied paired atomic selector update restored all (different hardware). This transfers the distinction from shared routing into a literal finite Boolean circuit interface: semantic correctness, physical feed and live editability have separate resource requirements. Every profile independently checked at all four input values. This is discrete stable-state evaluation, not analog switching assurance. See FIXTURES.md and sh replay.sh.
