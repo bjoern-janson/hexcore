@@ -1,0 +1,11 @@
+{
+  "ident": 3272,
+  "slug": "native-connected-spare-can-be-on-incumbents-last-path",
+  "verdict": "A connected spare may be unreachable without interrupting old output",
+  "bundle_sha256": "9a8c6b126d04b85edd56aaa5229cb6788616c7cc6bfe753c65b023f0d071a5a8",
+  "bytes": 18015,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
