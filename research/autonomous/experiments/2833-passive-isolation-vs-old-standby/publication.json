@@ -1,0 +1,11 @@
+{
+  "ident": 2833,
+  "slug": "passive-isolation-vs-old-standby",
+  "verdict": "An actual dormant node retains more analog precision but loses readiness; ordinary stored rows retain more coarse joint opportunities.",
+  "bundle_sha256": "da684738dc9c6b231a4c4b5f0ad0ffc7382cb59a8673e4d9f436c6e21c871864",
+  "bytes": 1661272,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
