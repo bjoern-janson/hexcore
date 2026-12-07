@@ -1,0 +1,2 @@
+# Study 3186 — Do two previously true match receipts authorize a simultaneous later lease?
+Continue the same physically separate equal-pair actuators. Both requested pair matches can be genuinely observed while old authorized writes continue, but the new commitment is later. test whether old equality remains simultaneously constructive, distinguish genuine late full reservation, physically early hold, and broad versus scoped invalidate-on-write. Truthful rejection and timely useful execution are separate outcomes.

@@ -1,0 +1,11 @@
+{
+  "ident": 3186,
+  "slug": "native-local-pair-proof-versus-joint-lease",
+  "verdict": "Stale receipt admission fails; ordinary atomic matches; paid longer holding sometimes helps",
+  "bundle_sha256": "8f59aa3aad39dc228ac7150da4d4ba1a51a61cafda2644cd33f84c0bc9f612ef",
+  "bytes": 13739,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
