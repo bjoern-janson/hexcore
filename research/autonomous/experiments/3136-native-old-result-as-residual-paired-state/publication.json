@@ -1,0 +1,11 @@
+{
+  "ident": 3136,
+  "slug": "native-old-result-as-residual-paired-state",
+  "verdict": "An owed true original bit can replace private scratch only when physically reachable and usable; ordinary matched packet ties.",
+  "bundle_sha256": "a064cde16179d6619a4697b6e5ff56a09c522090f8fe6c2d012ffb8c352ce3de",
+  "bytes": 9828,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3135](experiments/3135-native-joint-prestate-versus-serial-composition/)
+- Latest study: [3136](experiments/3136-native-old-result-as-residual-paired-state/)
 - Latest consolidation: [313](consolidations/313.md)
-- Latest evidence SHA-256: `aa779078ff8554fe955d930aa7d671806e290a8f1664b39876e23a56a9c4d7af`
+- Latest evidence SHA-256: `a064cde16179d6619a4697b6e5ff56a09c522090f8fe6c2d012ffb8c352ce3de`
 
-The jointly requested prestate update is singular although its component operations are reversible; same-medium growth pays in simultaneous authority or retained residual distinction.
+An old result may move a corrective distinction out of private storage; independent actual service determines if changing the original endpoints is lawful.
 
-**Next study 3136:** Test whether a real outgoing incumbent result (not a private scratch bit) carries that residual distinction and stays reachable for a later unfamiliar inverse or corrective command, with matching conventional bounded transport and strict old duty.
+**Next study 3137:** Replace the overly strict per-register old duty with actual output functions under the same retained pair. Test exact same-observation connectivity for restored worlds and genuine atomic paired transitions with ordinary finite safe paths.
