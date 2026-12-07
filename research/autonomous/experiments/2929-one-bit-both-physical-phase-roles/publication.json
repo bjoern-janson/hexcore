@@ -1,0 +1,11 @@
+{
+  "ident": 2929,
+  "slug": "one-bit-both-physical-phase-roles",
+  "verdict": "True early one-bit scope fits many actual later roles; full exact knowledge helps but does not solve timing, ordinary controls.",
+  "bundle_sha256": "ab19011c583dbbdbee30320e3db3ba7bf370d82b6edfa59be267ad1acdad90c9",
+  "bytes": 19658,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

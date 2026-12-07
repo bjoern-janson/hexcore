@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2928](experiments/2928-truthful-fork-to-fixed-detent/)
+- Latest study: [2929](experiments/2929-one-bit-both-physical-phase-roles/)
 - Latest consolidation: [292](consolidations/292.md)
-- Latest evidence SHA-256: `6933f760feeb185fd1c5f5e7591db6cf71d75bed60103eaf77ee5ae4117b6241`
+- Latest evidence SHA-256: `ab19011c583dbbdbee30320e3db3ba7bf370d82b6edfa59be267ad1acdad90c9`
 
-Direct old physical route truth can trigger a preset latch but does not choose safe timing for known-but-incomplete future scope.
+Same logical one-bit capacity competes across distinct actual desired normal/inverse operations, and physical timing/knowledge of encoded fact are separate premises.
 
-**Next study 2929:** Check whether one retained old bit can support two physically different later target operations under actual read time; use strongest static before-reveal encoding and exact genuine downstream authority.
+**Next study 2930:** Matched latent route meaning vs equal-budget ordinary fitted code under truly changed held-out old timing and choice semantics, among real currently available encoder inputs.
