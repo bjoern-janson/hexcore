@@ -1,0 +1,208 @@
+{
+  "branch": "autonomous-research",
+  "commit": "47fe421231a4a10722fa822942efc09a738d545e",
+  "tree": "b183650aaf845db2635d073f8926d83eb9e6ca5a",
+  "count": 50,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3001-native-formed-sparse-signal-operations/PROTOCOL.md",
+      "git_blob_sha1": "8427f933d4bfa31924531c7f986570feb30350ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3001-native-formed-sparse-signal-operations/README.md",
+      "git_blob_sha1": "850d7af0ba364cf2669e8ed2d42de157127bc111"
+    },
+    {
+      "path": "research/autonomous/experiments/3001-native-formed-sparse-signal-operations/checks.json",
+      "git_blob_sha1": "d078a2e134bf853ae603b5101ff90c45bf0f8027"
+    },
+    {
+      "path": "research/autonomous/experiments/3001-native-formed-sparse-signal-operations/evidence.zip",
+      "git_blob_sha1": "3b10d593f7db1ff3cf8d9abf48a136c670f6f412"
+    },
+    {
+      "path": "research/autonomous/experiments/3001-native-formed-sparse-signal-operations/publication.json",
+      "git_blob_sha1": "d8c93bc6164bce828668b0e49053043e76991977"
+    },
+    {
+      "path": "research/autonomous/experiments/3002-native-correlated-source-restore-repeat/PROTOCOL.md",
+      "git_blob_sha1": "eca701a4a4afd5fd84c71a007982272684935775"
+    },
+    {
+      "path": "research/autonomous/experiments/3002-native-correlated-source-restore-repeat/README.md",
+      "git_blob_sha1": "d935f46de6410e105f344317feb1240298f98860"
+    },
+    {
+      "path": "research/autonomous/experiments/3002-native-correlated-source-restore-repeat/checks.json",
+      "git_blob_sha1": "6ad006091bfcd187f5a4bcb03cc657f4ccd2b79f"
+    },
+    {
+      "path": "research/autonomous/experiments/3002-native-correlated-source-restore-repeat/evidence.zip",
+      "git_blob_sha1": "6eac0b91b02e9bed0989cf8fdd12a9f49538d304"
+    },
+    {
+      "path": "research/autonomous/experiments/3002-native-correlated-source-restore-repeat/publication.json",
+      "git_blob_sha1": "5fd571f8ad5fb9edb37d6d67c5b89ef151f44716"
+    },
+    {
+      "path": "research/autonomous/experiments/3003-native-common-mode-late-operation/PROTOCOL.md",
+      "git_blob_sha1": "d9ff86172cfa738820cfcb0c9fc4135767905883"
+    },
+    {
+      "path": "research/autonomous/experiments/3003-native-common-mode-late-operation/README.md",
+      "git_blob_sha1": "f06af194ec50ae68d233ba036182ca9682b67ec7"
+    },
+    {
+      "path": "research/autonomous/experiments/3003-native-common-mode-late-operation/checks.json",
+      "git_blob_sha1": "5d570206e42aac83b78631535d6452b2326b2636"
+    },
+    {
+      "path": "research/autonomous/experiments/3003-native-common-mode-late-operation/evidence.zip",
+      "git_blob_sha1": "bfc8e52ead921712b8a1fc8e795c1fa83d19169d"
+    },
+    {
+      "path": "research/autonomous/experiments/3003-native-common-mode-late-operation/publication.json",
+      "git_blob_sha1": "61c9c279fd4f4b1282668a469a2326c38f02260c"
+    },
+    {
+      "path": "research/autonomous/experiments/3004-native-live-syndrome-compensation/PROTOCOL.md",
+      "git_blob_sha1": "d39804989c24eaacc9d5fd6bce68f732ce5948ac"
+    },
+    {
+      "path": "research/autonomous/experiments/3004-native-live-syndrome-compensation/README.md",
+      "git_blob_sha1": "d710728094b8caf2e9054d55562a58c420faec00"
+    },
+    {
+      "path": "research/autonomous/experiments/3004-native-live-syndrome-compensation/checks.json",
+      "git_blob_sha1": "5c1dc52d9a1d690e8cec019d67061f41d711c8e7"
+    },
+    {
+      "path": "research/autonomous/experiments/3004-native-live-syndrome-compensation/evidence.zip",
+      "git_blob_sha1": "27cd7b1a0f6ae1a6185675b3fca37fb30cc3fa93"
+    },
+    {
+      "path": "research/autonomous/experiments/3004-native-live-syndrome-compensation/publication.json",
+      "git_blob_sha1": "4453b56874ec79694b156dc7e19c0ab55323c64e"
+    },
+    {
+      "path": "research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/PROTOCOL.md",
+      "git_blob_sha1": "1f7ee644fd0d113ae32646ffff64793e43a6cf11"
+    },
+    {
+      "path": "research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/README.md",
+      "git_blob_sha1": "e27e787f1b45644b83b81991741e71b20970f874"
+    },
+    {
+      "path": "research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/checks.json",
+      "git_blob_sha1": "18b903a1063cbfe9d1d46b4a100de1ff15d9b290"
+    },
+    {
+      "path": "research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/evidence.zip",
+      "git_blob_sha1": "12bc105961f8fcaf8e9c01c18be9299ed7691a21"
+    },
+    {
+      "path": "research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/publication.json",
+      "git_blob_sha1": "cde6d8e65424c552deaa3c3767e2c2100ba3a941"
+    },
+    {
+      "path": "research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/PROTOCOL.md",
+      "git_blob_sha1": "5fd63cbe06cab5fdcf16d4da9b5f0a70780ce7ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/README.md",
+      "git_blob_sha1": "9d5a52379793e194132002f645bd4e42777e3819"
+    },
+    {
+      "path": "research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/checks.json",
+      "git_blob_sha1": "21878438add834e782d7e08e22bd5cbb835325b8"
+    },
+    {
+      "path": "research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/evidence.zip",
+      "git_blob_sha1": "6ee28566f3c970b79c8fb09d3a782a4b47f86062"
+    },
+    {
+      "path": "research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/publication.json",
+      "git_blob_sha1": "cc871ffd3eeab16d311e0fe3a5db3eba433f677c"
+    },
+    {
+      "path": "research/autonomous/experiments/3007-native-role-donor-late-output/PROTOCOL.md",
+      "git_blob_sha1": "78c1c995e06300e5b27da244c90eef4b7d7b4815"
+    },
+    {
+      "path": "research/autonomous/experiments/3007-native-role-donor-late-output/README.md",
+      "git_blob_sha1": "8f776444d567a38fe4393ca4a75cc4b2628cfc7a"
+    },
+    {
+      "path": "research/autonomous/experiments/3007-native-role-donor-late-output/checks.json",
+      "git_blob_sha1": "6157f4fd666d4acc7fb955a2e7d20db63e5bc1f3"
+    },
+    {
+      "path": "research/autonomous/experiments/3007-native-role-donor-late-output/evidence.zip",
+      "git_blob_sha1": "79fffa204db53d6ac9ab8b091943f9aa8addeb73"
+    },
+    {
+      "path": "research/autonomous/experiments/3007-native-role-donor-late-output/publication.json",
+      "git_blob_sha1": "2900b7fc5c8d22de3cf3810d03d20b96b3420309"
+    },
+    {
+      "path": "research/autonomous/experiments/3008-native-retie-reversible-prep-bound/PROTOCOL.md",
+      "git_blob_sha1": "23ad5ef3185de91ec81cdee31c7d8dfcd0389066"
+    },
+    {
+      "path": "research/autonomous/experiments/3008-native-retie-reversible-prep-bound/README.md",
+      "git_blob_sha1": "4984d1a996e6c39716d24311bf6dbc6524d38baa"
+    },
+    {
+      "path": "research/autonomous/experiments/3008-native-retie-reversible-prep-bound/checks.json",
+      "git_blob_sha1": "0319f80bbf5c0e0fe8278a7e045d8b8dff1cd00b"
+    },
+    {
+      "path": "research/autonomous/experiments/3008-native-retie-reversible-prep-bound/evidence.zip",
+      "git_blob_sha1": "fb0aebecd1a21ae31b25942e246178d6550a2eb1"
+    },
+    {
+      "path": "research/autonomous/experiments/3008-native-retie-reversible-prep-bound/publication.json",
+      "git_blob_sha1": "8abe5804ffbe17a3ca24c9987fba4d92168969f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3009-native-formed-atomic-driver-authority/PROTOCOL.md",
+      "git_blob_sha1": "78ad8c36542ee00baab73e93673d9e6e43fa78f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3009-native-formed-atomic-driver-authority/README.md",
+      "git_blob_sha1": "eaa3721cfa970b78a3cd86ab98115dcc99e3fc8b"
+    },
+    {
+      "path": "research/autonomous/experiments/3009-native-formed-atomic-driver-authority/checks.json",
+      "git_blob_sha1": "53f077d6f9ef94142804cf520db8f74abad6f47d"
+    },
+    {
+      "path": "research/autonomous/experiments/3009-native-formed-atomic-driver-authority/evidence.zip",
+      "git_blob_sha1": "cb734465e8870541cc530c025eaa860062e8e502"
+    },
+    {
+      "path": "research/autonomous/experiments/3009-native-formed-atomic-driver-authority/publication.json",
+      "git_blob_sha1": "6333b5559a0dbadd9997fbd33536bb248ee35df8"
+    },
+    {
+      "path": "research/autonomous/experiments/3010-native-guarded-live-reconfiguration/PROTOCOL.md",
+      "git_blob_sha1": "12d43e0ac5828c6fe33b43d314c653e7f09f95e3"
+    },
+    {
+      "path": "research/autonomous/experiments/3010-native-guarded-live-reconfiguration/README.md",
+      "git_blob_sha1": "538af301ec26b1d58d5fba23052ad6bdb879e3ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3010-native-guarded-live-reconfiguration/checks.json",
+      "git_blob_sha1": "5431ac3506673394e06dd4b8dc6971dc6cd4570a"
+    },
+    {
+      "path": "research/autonomous/experiments/3010-native-guarded-live-reconfiguration/evidence.zip",
+      "git_blob_sha1": "6b682ff17126d02f023902b37ffe2bf9936a9eb0"
+    },
+    {
+      "path": "research/autonomous/experiments/3010-native-guarded-live-reconfiguration/publication.json",
+      "git_blob_sha1": "76d4cf51dc23c6717c4f4bbc8b93468d1e7299c3"
+    }
+  ]
+}

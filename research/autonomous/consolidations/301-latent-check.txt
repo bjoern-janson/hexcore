@@ -1,0 +1,11 @@
+('existing primitive count', 2) 192
+('existing primitive count', 3) 64
+('taps alone', 3) 256
+('taps with raw', 2) 256
+('with phase', 2) 256
+all minimal masks require raw 256
+some minimum mask requires raw 256
+strict phase helps 0
+Independent actual phase/input-pair conflicts: 256 original circuit barriers and every physical stateless aperture.
+Forward native primary+verification elapsed 199 ms
+Retrospective native primary+verification elapsed 588 ms

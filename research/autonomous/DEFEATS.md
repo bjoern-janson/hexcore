@@ -840,3 +840,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire exact live vacancy census where a true cut-side bit suffices, and timely cut-side report where a genuinely measured late parity plus transported pair suffices (2995–2996). Retire ordinary elapsed ticks as a substitute.
 - Retire independent stored flags as required for unknown possible cuts, and direct inference of actual feasible action from a retained physical latch (2997). Retire staging, old completed dispatch and one true terminal parity as unconditional fixes for return, current-side evidence, or multi-change composition (2998–3000).
 - Retrospective 2353: retire third reader as required for all H4 read-only bits on tested contexts, but not as generally dispensable for equally timed actual returned tokens.
+
+## 301: ordinary live actuator formation, output maps and guard costs
+- Retire unconditionally beneficial older stock formation where ordinary fixed and random same-stock operations do better; power and actual usable contact still explain new reach (3001, 3009).
+- Retire the inference that equal source waves preserve earlier independent capacity or timing; copying and riding physically different progress disturb rehearsal or later restored result (3002–3003).
+- Retire standby helper based only on membership in one protected channel, or steady correct outputs despite actually occupied/inflexible helper. Reusable zero or coherent compensating old work can permit a particular live retie (3004–3006), not guarantee future actual operation.
+- Retire earlier named donor substitution and late side-information as maintaining an already committed action; newly protected true output can separately defeat later repeat (3007).
+- Retire spending reversible preparation before an intrinsically inadequate boundary if the required output stays live and actual boundary repertoire is fixed; same output rank is not same physical output image (3008).
+- Retire claim that serial guarding eliminates true concurrent effects, required access, or current data dependence. Retrospective 1805 needs two additional real taps with actual raw output across all 256; prospective 3010 sampled donor state fails on genuine helper edit despite guard observing current helper (301).

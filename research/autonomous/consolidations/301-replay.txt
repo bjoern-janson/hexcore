@@ -1,0 +1,11 @@
+3001 3b10d593f7db1ff3cf8d9abf48a136c670f6f412 Independent exact truth-table dynamic verification: 299 real installed layouts and 1884 actual old-use histories; checks all 16 unseen input assignments at each new operation step.
+3002 6eac0b91b02e9bed0989cf8fdd12a9f49538d304 Literal independent trace replay: 504 world/timing/stock cases; no unprovisioned historic read or hidden write.
+3003 bfc8e52ead921712b8a1fc8e795c1fa83d19169d Independent collision-class and physical-pulse check: 2880 priced output/side/power cases; exhaustive all binary common-mode maps.
+3004 27cd7b1a0f6ae1a6185675b3fca37fb30cc3fa93 Independent stable-before/after literal 32-world audit: 1008 named target pairs; both real observable outputs and helper ownership preserved at each operation.
+3005 12bc105961f8fcaf8e9c01c18be9299ed7691a21 Literal every-input/all-beat verification: 8064 named target/historical donor/occupancy cases; no forced-high retie or held helper miscredited.
+3006 6ee28566f3c970b79c8fb09d3a782a4b47f86062 Literal independent 32-input per-beat validator: 8064 named old work and late target assignments; exact synchronous vs separate action and repeated availability.
+3007 79fffa204db53d6ac9ab8b091943f9aa8addeb73 Literal independent check: 2016 independent third-output scenarios, all true input assignments, actual fixed/role choices and later pulses.
+3008 fb0aebecd1a21ae31b25942e246178d6550a2eb1 Independent literal 32-world audit: 2304 matrix changes, exact atomic subset oracle, spans and compensated erase; sampled all permitted safe primitives.
+3009 cb734465e8870541cc530c025eaa860062e8e502 Independent whole-world physical verification: 13824 real old use/future switch conditions; exact bus, stock, and strongest fixed.
+3010 6b682ff17126d02f023902b37ffe2bf9936a9eb0 Literal independent check: 256 real reties with every current input and optional genuine mid-guard source changes; exact guarded timing.
+Verified 50 pinned files; all ten independent archive replays passed.
