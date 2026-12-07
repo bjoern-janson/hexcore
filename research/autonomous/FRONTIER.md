@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3200](experiments/3200-native-one-bit-scope-report-versus-pairwise-overclaim/)
+- Latest study: [3201](experiments/3201-native-wide-halfspace-removes-one-robust-pair-at-width-four/)
 - Latest consolidation: [320](consolidations/320.md)
-- Latest evidence SHA-256: `b3aa52f7f1591ff52e4452d1e378ba1d8aafb9e76f02fe020ce7b2b5903a5ce5`
+- Latest evidence SHA-256: `9cc8df54e31030e39cece8f727f29df63e2daf764229329cf0c58b4e5cf5fb1d`
 
-The medium can reuse required seating and substitute a coarse real receipt for identification in verified cases, but topology, live vetoes, clocks and simultaneous authority bound those savings.
+Width-four transfer disproves generality of the width-three broad-hardware null. True independently verified 22 versus 21-plus-existing-wide threshold under unknown old vetoes.
 
-**Next study 3201:** Independently verify width-four transfer of the width-three robust-resource null. Seek nearby physical paired-cube constructions where a real already-present broad primitive eliminates a pair contact; separate proven lower bounds from feasible witnesses and charged cost.
+**Next study 3202:** Test whether the one-operation hardware saving survives incumbent continuous possession of the indispensable wide gate, actual release latency, and independent ongoing load under matched conventional timing.
