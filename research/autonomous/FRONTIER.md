@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2751](experiments/2751-baba-four-token-scope-menu/)
+- Latest study: [2752](experiments/2752-baba-chain-net-edits/)
 - Latest consolidation: [275](consolidations/275.md)
-- Latest evidence SHA-256: `b5c08dac22c73b37cbf2f15936d651e49dc02d41c27f11319eba15694a93ae64`
+- Latest evidence SHA-256: `52a74088b39017f5082d1b21b55f936d33d0ecf5a6f98ef42abbf24de136c1e7`
 
-Four fixed physical color words are sufficient and necessary to make any of three scoped pairs selectable by one actual tail under this compiler and geometry; physical reach and intermediate protections also bind.
+A whole contiguous chain translates into one new occupancy position, so it cannot substitute for independently scoped update authority. A real separate actor succeeds in the common compiler phase.
 
-**Next study 2752:** Test when a real push moving a chain of syntax words can create several new clause activations at once, pricing overlap between before/after positions instead of equating number of moving words with independent edits.
+**Next study 2753:** Challenge the supplied same-tick visibility: compare real independently delayed clause publication and whether a shared physical event or useful old work can preserve all protections without a separate global update.

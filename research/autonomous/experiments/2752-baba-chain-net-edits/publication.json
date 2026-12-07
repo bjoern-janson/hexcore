@@ -1,0 +1,11 @@
+{
+  "ident": 2752,
+  "slug": "baba-chain-net-edits",
+  "verdict": "One real chain move changes only one new occupied position; separate same-tick actuator is a distinct resource.",
+  "bundle_sha256": "52a74088b39017f5082d1b21b55f936d33d0ecf5a6f98ef42abbf24de136c1e7",
+  "bytes": 34344,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
