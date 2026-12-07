@@ -1,0 +1,11 @@
+3181 c11ca38f4471a3043c4a6baef083c25a3af17e5a 60 actual physical timing/scope profiles independently verified via world-bitmask safety/admission and fixed search
+3182 1296560236e10ccde3dfbf1e4febfe719a7ee34c 33864 simple graphs verified by actual adjacent-color witness assignments; safe first classification equals residual topology
+3183 5f4eb9e2e96c6c779554200cf4e076ac61c5f6d2 432 literal physical color worlds in five graph fixtures; exact residual topology and larger counterexample independently verified
+3184 25aeb361af2818d90cb04acc24171f8c63390479 18 true one-edge additions and four physical comparison budgets verified independently on literal prior/remaining color assignments
+3185 037b1a1205d2e305b4f569a7fd469ab26ceb1677 24 literal policy cases verified with actual irreversibility, rollback clocks and retained/forgotten outcomes
+3186 7f9289a9235f5a349f89f42a4fd0d6e06021fc32 18144 literal conditioned worlds; all scopes verify prior equality separately from later actual lock and old deadline
+3187 19ac11d6ae07cb21150b6d0d1ec3c716fe7b99ac 1152 literal placements verified by token-origin permutations; 60 arrival/slack contracts and exact serial-equivalence controls verified
+3188 e4e583e0d96f561648f7519d51f6c6ba2c23339f 18432 literal arm outcomes and clocks; full physical certificate iff insertion safe at every interior boundary
+3189 c656d3f80bb0bb551d0648344999e99422d9669a All symbolic reach and clock certificates independently verified as 32-row truth functions, with clean-segment lower bounds
+3190 4969d03f0960bfc9e0f4377b51bb54dfdfe5faad All segment distances, exact transition budgets, 16-mask closures, witnesses and relabeling identities verified as literal truth functions
+Verified 50 pinned files; all ten independent archive replays passed.

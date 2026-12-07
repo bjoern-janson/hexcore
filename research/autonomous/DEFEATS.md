@@ -965,3 +965,8 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Independently authored target conserving weight is not equivalent to pure coordinate rotation, nor same-weight foil as ordinary gate reach (3171); arbitrarily many dirty lines restored do not fix fixed gate parity, and a clean sign-compatible partial map does not synthesize itself (3172).
 - One useful part can be temporarily borrowed only if it is not also owed as a raw live observable (3173–3174); two separately true readings need not be equal and equal bodies may not be legally reusable (3175).
 - Genuine known pair premises require both real comparison and real fit, not either alone (3176–3177); guaranteed singles are not two disjoint simultaneous roles (3178); exact topology proof doesn't pay sensor clock, or override cut (3179–3180).
+
+## 319: Endpoints and certificates do not eliminate live authority
+- Static safe-first whitelist and truthful greedy acquisition defeated by odd subdivision unless earlier evidence or rollback is paid (3181–3185).
+- Reusing genuine old pair proofs without joint recheck defeated; whole-job commutation does not establish mid-word service (3186–3187). Same-pair equality is not a correct readiness test; original evidence relocated and still costs access (3188).
+- Extra same-arity corridors and arbitrary word length do not remove the ≤4-clean-commit no-go; true mixed authority or honest alternate physical partition must change the resource model (3189–3190).

@@ -1,0 +1,1 @@
+All segment distances, exact transition budgets, 16-mask closures, witnesses and relabeling identities verified as literal truth functions
