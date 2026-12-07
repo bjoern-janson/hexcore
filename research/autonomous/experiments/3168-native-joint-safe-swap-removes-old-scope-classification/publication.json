@@ -1,0 +1,11 @@
+{
+  "ident": 3168,
+  "slug": "native-joint-safe-swap-removes-old-scope-classification",
+  "verdict": "A true conditional swap preserves both old observables and restores all 96 joint functions without identity. Ordinary exact ties and raw x duty defeats extra gate.",
+  "bundle_sha256": "e3c92656854d09b39159e312b9d079d6949a0efc79943083ef8920cd9febbee4",
+  "bytes": 10749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
