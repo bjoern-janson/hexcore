@@ -1,0 +1,11 @@
+{
+  "ident": 2879,
+  "slug": "physical-rail-bounds-prior-bias",
+  "verdict": "Symmetric stop improves reversal over centered but loses stable options and may not physically fit permissible envelope.",
+  "bundle_sha256": "a68810476d07a24cf2729bcb96dce2b7cd5b8a3f1c7b4cc7b9f3fc3b17048020",
+  "bytes": 22670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -3294,3 +3294,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2876 | [Genuine final work as a fit test](experiments/2876-final-work-as-harmless-fit-test/) | Harmless refusal avoids bad attempts, but may spend last useful tick. Conventional good fit gate exact. |
 | 2877 | [Ordinary compliant common fit](experiments/2877-common-compliant-fit-not-prediction/) | k2 has 382 spring-only and 330 rigid-only pairs, no universal advantage, bare physical intersection explains. |
 | 2878 | [Old load centering under reversal](experiments/2878-prior-force-bias-and-reversal/) | Ordinary prior load helps stable and hurts reversing; live old survival is not repaired retroactively. |
+| 2879 | [Physical rail bounds inherited bias](experiments/2879-physical-rail-bounds-prior-bias/) | Symmetric installed limit improves reversing centering, not fixed zero; if common old interval absent no guarantee exists. |
