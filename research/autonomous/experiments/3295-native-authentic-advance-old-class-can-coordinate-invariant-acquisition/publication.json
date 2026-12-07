@@ -1,0 +1,11 @@
+{
+  "ident": 3295,
+  "slug": "native-authentic-advance-old-class-can-coordinate-invariant-acquisition",
+  "verdict": "Knowing which old operation will occur can schedule reads without knowing its data",
+  "bundle_sha256": "b4639ba87c263d866289d13dd3dcc7bfcf38fae5dc84aea75fcaf8c460b76a6a",
+  "bytes": 11941,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
