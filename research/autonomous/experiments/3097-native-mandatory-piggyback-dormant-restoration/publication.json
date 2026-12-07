@@ -1,0 +1,11 @@
+{
+  "ident": 3097,
+  "slug": "native-mandatory-piggyback-dormant-restoration",
+  "verdict": "Real mandatory return can replace an extra trip; paid spare cargo, local buffering and actual overlap remain.",
+  "bundle_sha256": "f8aa6992f83b98ea7576737f8ce3e10bedb6444cda4d8aedca70f96091a4b2d1",
+  "bytes": 106903,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

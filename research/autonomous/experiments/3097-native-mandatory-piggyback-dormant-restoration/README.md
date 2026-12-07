@@ -1,0 +1,5 @@
+# Study 3097 — Old work can carry the part, not conjure space for it
+
+With a real mandatory one-hop return at time zero and a co-located drop buffer, ordinary piggyback gives 3,254 joint outcomes versus 2,082 for paying an extra delivery from the original bay. Without the buffer the same old returning trip gives only 1,627. If the trip actually spans two hops, the no-buffer and local-buffer joint counts are 2,506 and 2,668, respectively, versus 694 with a separate retrieval after release. These are counts over the same exactly weighted branch set. With the old cargo slot already occupied, off-path, or truly no return, piggyback cures none.
+
+A second trip has been eliminated under the admitted physical path, but the original trip still runs and its existing/removable spare cargo slot or separately paid compartment is real. Unknown later releases do not cancel the past incurred carrying commitment. A co-located buffer still needs a native unload and holds real material. The ordinary same-path consolidation matches, exact. The model fixes drive costs independent of cargo; it does not infer a real loaded vehicle would use the same joules.
