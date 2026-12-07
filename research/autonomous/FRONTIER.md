@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2737](experiments/2737-stock-geometry-replaces-receipt/)
+- Latest study: [2738](experiments/2738-nondestructive-physical-count/)
 - Latest consolidation: [273](consolidations/273.md)
-- Latest evidence SHA-256: `6543e414975d7b443c5f1709f9b9a78d238604bab917779ad08b56c76ebe8803`
+- Latest evidence SHA-256: `03e6f6f410ce326f404b61acdde531a6265a11d8bdb58ef310119c58d2ac529b`
 
-Real preparation can replace a separate late receipt only by preserving its distinctions in physically reachable geometry; old locks, encoder and timing costs remain.
+One conventional common analogue read can preserve original stocks while conveying only exact count. Extra identification needs physical precision, connectivity, or a separately paid read channel.
 
-**Next study 2738:** Challenge the alternate old count interface itself: determine whether ordinary loading can deliver stock count nondestructively in one physically paid observation while preserving original role use, under matched parallelism, perturbation and state precision.
+**Next study 2739:** Test whether actual ordinary changes to contribution weights give affordable new information without modifying the old output, comparing passive contrast with exactly matched conventional differential sensing.

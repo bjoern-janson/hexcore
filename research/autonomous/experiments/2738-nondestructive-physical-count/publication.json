@@ -1,0 +1,11 @@
+{
+  "ident": 2738,
+  "slug": "nondestructive-physical-count",
+  "verdict": "One real additive observation can deliver exact old count independently of preserving origin, fully matched by ordinary aggregation.",
+  "bundle_sha256": "03e6f6f410ce326f404b61acdde531a6265a11d8bdb58ef310119c58d2ac529b",
+  "bytes": 10065,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
