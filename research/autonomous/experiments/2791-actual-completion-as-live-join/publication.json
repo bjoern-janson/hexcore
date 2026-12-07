@@ -1,0 +1,11 @@
+{
+  "ident": 2791,
+  "slug": "actual-completion-as-live-join",
+  "verdict": "Stale acknowledgement is not real new work. Ordinary masked earliest admission wins.",
+  "bundle_sha256": "1ea6301a24cb95ef7cae5a9a56513da21903808140f6d0f93e7541c477086342",
+  "bytes": 215735,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

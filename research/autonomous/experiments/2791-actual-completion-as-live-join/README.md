@@ -1,0 +1,7 @@
+# Study 2791: A useful completion can admit a newcomer, at the price of old wait
+
+Using the ordinary Muller completion element familiar from [Sutherland's Micropipelines](https://doi.org/10.1145/63526.63532), join a third branch to two live old consumers. The older request's real acknowledgement is its irrevocable external completion. A high flag left by another request is not actual new work. Same-time before and after ordering, true reset and two independent deadlines are priced.
+
+Across 9,072 scenarios, blind live insertion emits 1,068 premature acknowledgements and initiates 648 unauthorized late current jobs. Ordinary quiescent wait avoids those failures but misses joint obligations in many cases, giving 3,282 successes. Early masked phase-aware joining produces 5,266 joints without false or unauthorized claims; waiting for the real last old completion to do the admission yields 4,624, exactly matching a conventional hook at that boundary. The hook pays more old latency (12,852 total delay ticks across declared contexts versus 5,844 for the immediate masked arm). These are finite event counts, not hardware timings. A safe gate may withhold old acknowledgement until genuinely added work completes; that is not free old service.
+
+No distinct mechanism survives: actual causal membership matters, ordinary masked admission wins, and existing completion cannot be used to claim already-retired payload.

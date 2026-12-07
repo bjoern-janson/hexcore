@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2790](experiments/2790-motion-pays-real-receipt-write/)
+- Latest study: [2791](experiments/2791-actual-completion-as-live-join/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `f87fe8e46135c5c817ce49a99576a62dce62a8140d7cecf21319d0f285b1c57b`
+- Latest evidence SHA-256: `1ea6301a24cb95ef7cae5a9a56513da21903808140f6d0f93e7541c477086342`
 
-Retiring authority need not delete evidence. Early action and later recovery are jointly costlier under fixed pose, but legitimate physical transfer may buy 21 delayed outcomes without extra retained bits.
+A genuine old completion is an observable membership boundary, but waiting for it delays old work and ordinary masked admission wins. Stale high and after-commit claiming are unsafe.
 
-**Next study 2791:** Pivot to independently defined asynchronous completion elements and live branch admission. Compare joining a live handshake through ordinary useful completion against standard quiescent and masked joins. Distinguish current old request ownership, exactly-once and later new branch service.
+**Next study 2792:** Distinguish retiring an old transaction from physically erasing its payload in an ordinary elastic latch. Test actual next overwrite and old throughput, separately renewed authority, and matched conventional buffering.
