@@ -1,0 +1,11 @@
+{
+  "ident": 3161,
+  "slug": "native-exhaustive-operator-closure-with-live-observers",
+  "verdict": "Fitted gate inventory grows unprotected closure to all 40320, but genuine continuously held old functions remove most native generators. Ordinary exact ties.",
+  "bundle_sha256": "4854877882e71b0b5a7eefaed60d95dafe60e2e362c62298f36c2be096d37b69",
+  "bytes": 15213,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3160](experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/)
+- Latest study: [3161](experiments/3161-native-exhaustive-operator-closure-with-live-observers/)
 - Latest consolidation: [316](consolidations/316.md)
-- Latest evidence SHA-256: `be49c0aa01018f8e4a04a37fe694e5087cd116ff8830c13ccd78a14aa8224e9d`
+- Latest evidence SHA-256: `4854877882e71b0b5a7eefaed60d95dafe60e2e362c62298f36c2be096d37b69`
 
-Retire repeated two-module scheduling/stock variants. Reachable joint and contingent sets, not count or separate feasibility, measure developmental progress. Matched ordinary explanations survive.
+Exhaustive reversible operator family grows under real new gate inventory, but continued old output restricts physically available generators far below final-only reach; ordinary exact matches.
 
-**Next study 3161:** Move to exhaustive three-bit reversible function-family reachability in the single retained contact medium, using real accumulated operations, credible held-out full function classes and exact conventional synthesis. Preserve live old observation, measure timing/memory/storage and ablate prewired physical roles before claiming developmental expansion.
+**Next study 3162:** Try physically genuine simultaneous paired action that respects live parity when ordered components cannot. Test minimum physically matched fitted gate set to recover the full parity-preserving group, distinct dual authority and cuts.
