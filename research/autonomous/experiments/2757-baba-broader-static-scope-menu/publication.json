@@ -1,0 +1,11 @@
+{
+  "ident": 2757,
+  "slug": "baba-broader-static-scope-menu",
+  "verdict": "Broader fixed-role release demands need six color words, not four; budgeted physical access remains independently limiting.",
+  "bundle_sha256": "a857a132ee14e48f1f46fb6e855872657ff9858ce2a9d4339b2db59820dcda0d",
+  "bytes": 37902,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
