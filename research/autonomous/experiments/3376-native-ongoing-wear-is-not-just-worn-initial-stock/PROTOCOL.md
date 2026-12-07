@@ -1,0 +1,2 @@
+# Study 3376 — Which physical limit makes the archived learning episodes unobtainable?
+Keep the actual persistent states and actor paths, not a resampled favorable task stream. Probe which real resources would open a feasible action where no controller currently can. Distinguish worn initial permissions, necessary continued wear, one extra berth, and one genuine added opportunity slot. Conventional exact planning serves only as an audit of the specified physical authority.

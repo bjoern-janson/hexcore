@@ -1,0 +1,11 @@
+{
+  "ident": 3376,
+  "slug": "native-ongoing-wear-is-not-just-worn-initial-stock",
+  "verdict": "A fresh initial stock does not remove continuing support limits",
+  "bundle_sha256": "4c9d7ac904ca003bbd3ef1cb90f85eb391efcec8f96a782068d3bdaad2b31980",
+  "bytes": 74727,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

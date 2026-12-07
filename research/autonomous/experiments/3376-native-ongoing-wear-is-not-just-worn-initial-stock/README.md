@@ -1,0 +1,3 @@
+# Study 3376 — Fresh stock is not the same as continuing authority
+
+Of the 9,216 archived actual holdout episodes, exact informed planning can finish 557 as found. A genuine eight-stroke pre-sweep raises that to 1,386, whereas ideal permanent support gives 4,644. A true extra fixed berth gives 795, and one real extra opportunity slot gives 704. Combining ideal permanent seats, berth and time yields 6,837, still limited by actual holding semantics. This is a finite diagnostic over repeated controller settings, not physical measurements. A large share of the difference lies in ongoing capacity, not just initialization, feasibility inference or training. Literal replay verifies every preserved starting state and allowed alternative.
