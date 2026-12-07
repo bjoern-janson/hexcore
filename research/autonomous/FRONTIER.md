@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3191](experiments/3191-native-incumbent-discharge-forms-mixed-gate-seat/)
+- Latest study: [3192](experiments/3192-native-exact-causal-scheduling-of-earned-actuator/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `845d998bc3535715f36a1b6bebe6933516c0d2c6d713470039032534fe678355`
+- Latest evidence SHA-256: `9bb4092ebcf506d7245a806381a5fba1e4f2a7eba09124cbbbb1a3c0978bb6e0`
 
-Already required actual old seating motion can mount a new mixed-control interface, exactly matched by an ordinary integrated latch; mobility supplies no two-ready stock.
+Exact cohort-constrained scheduling preserves the physical saving from a shared stroke. Even offline separately paid installation trails causal fitted geometry; ordinary same geometry ties.
 
-**Next study 3192:** Use exact legal scheduling under matched physical actions to determine which seat benefits survive an optimizing conventional baseline instead of three causal dispatch heuristics. Separate future-known upper bounds from executable causal decision rules.
+**Next study 3193:** Try physically separating durable formed geometry from mobile actuation authority, keeping the first seat after the required cam departs. Price any passive anchor, real energy path and simultaneous obligation; compare ordinary shared drive and independent stock.

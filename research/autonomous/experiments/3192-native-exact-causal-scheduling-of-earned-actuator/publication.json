@@ -1,0 +1,11 @@
+{
+  "ident": 3192,
+  "slug": "native-exact-causal-scheduling-of-earned-actuator",
+  "verdict": "Exact causal waiting and paid ordinary prep do not erase cost of separate installing",
+  "bundle_sha256": "9bb4092ebcf506d7245a806381a5fba1e4f2a7eba09124cbbbb1a3c0978bb6e0",
+  "bytes": 56237,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
