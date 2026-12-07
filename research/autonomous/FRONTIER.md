@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2683](experiments/2683-real-live-projection/)
+- Latest study: [2684](experiments/2684-real-live-invariance/)
 - Latest consolidation: [268](consolidations/268.md)
-- Latest evidence SHA-256: `f50b4fff33b5038eed7f72f1f44010293665e8c9418c684106c05715dcae0c29`
+- Latest evidence SHA-256: `e46539f413920e6e13ae6193cbe5c4d3a137b8e301381d4ff0d35caf57db86c6`
 
-Actual current old-service invariance can be decided by one real bit even when the recipient itself is not identified; past truth can fail after actual replacement.
+A safe change that must leave the protected output identical cannot identify which protected projection is active from that same output. Real productive observations or alternative current evidence matter.
 
-**Next study 2684:** Test whether real ordinary ongoing contact can physically reveal the current invariant before the shared input is rewritten, rather than provisioning a separate probe. Compare true co-produced interpretation, report-only, detached fixture, and actual unchanged old service through two sequential independent new requests.
+**Next study 2685:** Test whether real ordinary older transfers can change the set of allowable future shared representations by physically making an independent claim already fulfilled, rather than trying to learn over a protected live projection. Compare an actual completed receipt, partial old obligation and competing later physical use.

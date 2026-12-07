@@ -1,0 +1,11 @@
+{
+  "ident": 2684,
+  "slug": "real-live-invariance",
+  "verdict": "Different genuine work can give useful extra contrasts; ordinary exact ties.",
+  "bundle_sha256": "e46539f413920e6e13ae6193cbe5c4d3a137b8e301381d4ff0d35caf57db86c6",
+  "bytes": 7101,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
