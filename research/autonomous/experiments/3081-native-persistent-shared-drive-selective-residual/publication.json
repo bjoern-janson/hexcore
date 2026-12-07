@@ -1,0 +1,11 @@
+{
+  "ident": 3081,
+  "slug": "native-persistent-shared-drive-selective-residual",
+  "verdict": "Paid ordinary clipping adds two joint one-tick operations at 126 checkpoints, loses two selective options, and defeats selective-first order at three ticks.",
+  "bundle_sha256": "9db127672d94602df53355c212317471fd2e26df66d75b7d119118126a8489be",
+  "bytes": 28370,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
