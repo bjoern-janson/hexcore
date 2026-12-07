@@ -1,0 +1,11 @@
+{
+  "ident": 3014,
+  "slug": "native-local-arrival-acceptance-interlock",
+  "verdict": "Direction OR other true occupancy 24/24 at H8 without manual action; missing real cue0; ordinary same rule, false controller-free without hardware.",
+  "bundle_sha256": "0237ebc4b4f8be4e4d9941b9a3592d93cc640a8ee3a6c2a51dd25f48b814f4aa",
+  "bytes": 9760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -3429,3 +3429,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3011 | Actual repair history speeds recurrence but not distinct fault | H6 recurring8/8 vs fixed4/8; distinct H8 inherited8 vs fixed12/24; unresolved dual faults none. | [Study](experiments/3011-native-physical-repair-fault-transfer/) |
 | 3012 | Dual-fault reach separates real clips and premature acceptance | Third clip recovers24 named; broad automatic locking0 vs genuine deferred24. | [Study](experiments/3012-native-physical-dual-fault-acceptance/) |
 | 3013 | One correctly placed refusal restores the physical option | One physical deferral0→24; fixed or paid movable12 at H8; accepted body stays. | [Study](experiments/3013-native-one-real-acceptance-deferral/) |
+| 3014 | Local physical arrival interlock recovers all passing options | 24/24 with true orientation/other occupancy; missing cue0. | [Study](experiments/3014-native-local-arrival-acceptance-interlock/) |
