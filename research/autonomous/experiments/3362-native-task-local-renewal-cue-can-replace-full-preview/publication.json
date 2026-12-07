@@ -1,0 +1,11 @@
+{
+  "ident": 3362,
+  "slug": "native-task-local-renewal-cue-can-replace-full-preview",
+  "verdict": "A three-valued task-local cue can replace the full maintenance announcement",
+  "bundle_sha256": "15acceb59ece2934fba73c86cf71a7f2dfed446b822c45958556e800fbd43079",
+  "bytes": 7906,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

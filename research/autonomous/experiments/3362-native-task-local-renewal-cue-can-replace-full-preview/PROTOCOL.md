@@ -1,0 +1,2 @@
+# Study 3362 — How much of a truthful next old stroke needs to be announced?
+Keep the living local rail medium and true roles from Study 3361. Test whether a genuine coarse relation to the upcoming old stroke substitutes for full directional announcement in an exact affordable whole policy. Prioritize eliminating unnecessary observation fields. Price old-side actuation, what a local signal actually carries, and ordinary policy computation separately.
