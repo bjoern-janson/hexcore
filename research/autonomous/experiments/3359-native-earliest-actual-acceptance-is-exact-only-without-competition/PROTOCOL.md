@@ -1,0 +1,2 @@
+# Study 3359 — Is earliest actual acceptance enough when maintenance is independent and only one itinerary needs service?
+Use the same consumable local permission rule in small line and cycle motifs. Determine an exact scope where a separate planner or relevance predictor is unnecessary, then introduce genuine shared occupancy with two independent itineraries. Test physical readiness, not a sensor value obtained for free. Ordinary monotone scheduling and exact finite search are matched controls.

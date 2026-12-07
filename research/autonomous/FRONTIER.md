@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3358](experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/)
+- Latest study: [3359](experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/)
 - Latest consolidation: [335](consolidations/335.md)
-- Latest evidence SHA-256: `dca1f7e3454a7471cd679d29e4e602dbd6fef25a1f966a13785aad9ff6898e17`
+- Latest evidence SHA-256: `6e50aebd623b1502c8f04760e7a7ffdaaceffe833b2281e213e4e3bbd340db5e`
 
-At six free strokes wear-local dispatch reaches 2212 vs fixed endpoint order 2198, preselected ordinary best fixed across topology contexts 2530, and a per-role exact order oracle3096. Local improves the preselected aggregate in just four scopes overall.
+Proved and exactly verified earliest enabled stroke optimal at every horizon for a single fixed itinerary with independent old renewal. Coupled berth/permission competition defeats fixed priority: 3352 versus 3936 joint completions at five slots across the two motifs.
 
-**Next study 3359:** Identify where an actual local rule is enough rather than tuning wear scores. For a single fixed itinerary, test/prove whether accepting the earliest real renewed stroke is optimal. Contrast truly concurrent itineraries whose allocation conflicts with that invariant.
+**Next study 3360:** Freeze C336 matched prior paired witnesses. Determine whether actual current next-hop conflict observation can replace lookahead for genuine coupled duties. Search indistinguishable first-fork cases whose affordable winning first actions are incompatible, with independent physical paths and no free future intent.

@@ -1,0 +1,11 @@
+{
+  "ident": 3359,
+  "slug": "native-earliest-actual-acceptance-is-exact-only-without-competition",
+  "verdict": "Earliest physical acceptance needs no planner for a single fixed itinerary",
+  "bundle_sha256": "6e50aebd623b1502c8f04760e7a7ffdaaceffe833b2281e213e4e3bbd340db5e",
+  "bytes": 6369,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
