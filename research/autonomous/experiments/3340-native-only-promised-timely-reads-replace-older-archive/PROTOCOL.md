@@ -1,0 +1,2 @@
+# Study 3340 — Reusing a real late observation is valuable only to the extent it is promised
+Keep the same minimal carriage and actual delivery cassettes. Allow an incumbent activity to expose the true position immediately after the first real contact. Test which causal guarantees about this opportunity are enough to replace older retained distinctions without assuming future sensor success. Ordinary exact coloring with available observations remains the baseline. Freeze matched latent comparison before running.

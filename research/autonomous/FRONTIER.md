@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3339](experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/)
+- Latest study: [3340](experiments/3340-native-only-promised-timely-reads-replace-older-archive/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `bc0fcab568b964086b399cbf4ad10f0b62e1a61805a2bb787014c7f05b02706f`
+- Latest evidence SHA-256: `b4355c534fc8309710200305bb9371057445dca0b97694715be26a499273e108`
 
-Three actual old prefixes form pairwise confusable histories across two real later delivery scopes, though any one observed end aliases at most two. The smallest prospective archive needs three labels in that witness, and the full exact family peaks at four.
+Guaranteed actual timely direction sensing cuts the worst archive from four labels to two; arbitrary late loss leaves all prior robust requirements unchanged. One signed direction alone can suffice if the real timely presence indication is trustworthy.
 
-**Next study 3340:** Freeze C334 matched latent and forward work before 3340 scoring. Reuse all genuine cassette contexts where prospective coloring exceeds per-observation fiber. Compare conditional and worst-case archive size when direction is reliably revealed, only conditionally revealed, actually unavailable before an independent deadline, or available through reused authentic work. Preserve the same physical costs and no foreknowledge of eventual availability.
+**Next consolidation 334:** Consolidate Studies 3331–3340 with frozen latent comparison. Include physical recorder state vs terminal alphabet, real action scope, historical anchor requirements and guaranteed observer-path effects. Identify where to transfer actual exposed actions to a mutable multi-role medium without simply revising the cassette model.

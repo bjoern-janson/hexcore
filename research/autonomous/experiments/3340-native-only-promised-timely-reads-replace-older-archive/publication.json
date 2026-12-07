@@ -1,0 +1,11 @@
+{
+  "ident": 3340,
+  "slug": "native-only-promised-timely-reads-replace-older-archive",
+  "verdict": "A future read saves past storage only to the extent it is promised",
+  "bundle_sha256": "b4355c534fc8309710200305bb9371057445dca0b97694715be26a499273e108",
+  "bytes": 11132,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
