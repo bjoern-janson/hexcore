@@ -1,0 +1,207 @@
+{
+  "base": "d68274c03e3dda2f66c80959e4228f0e928ccf61",
+  "tree": "251b9dddafed849bb16b2609659fd5a5f1a600db",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3141-native-incumbent-refusal-nonaffine-toggle/PROTOCOL.md",
+      "git_blob_sha1": "3188aa9f5b0a45d882ea12727a0146686369f95c"
+    },
+    {
+      "path": "research/autonomous/experiments/3141-native-incumbent-refusal-nonaffine-toggle/README.md",
+      "git_blob_sha1": "4009942c9d276a780aa5ce1bb3db17a52b637aa2"
+    },
+    {
+      "path": "research/autonomous/experiments/3141-native-incumbent-refusal-nonaffine-toggle/checks.json",
+      "git_blob_sha1": "77a26d2d1f30bf0b3e7b5b5831e84fedcc19943a"
+    },
+    {
+      "path": "research/autonomous/experiments/3141-native-incumbent-refusal-nonaffine-toggle/evidence.zip",
+      "git_blob_sha1": "2d16f253622a5241855debd5ec28e78253d96242"
+    },
+    {
+      "path": "research/autonomous/experiments/3141-native-incumbent-refusal-nonaffine-toggle/publication.json",
+      "git_blob_sha1": "8fbd3d95210dd4df38d63d033ae78cc4d2484988"
+    },
+    {
+      "path": "research/autonomous/experiments/3142-native-subgroup-contact-under-unrelated-occupancy/PROTOCOL.md",
+      "git_blob_sha1": "1ad1bd027e706023d70b1315dbda12efe101fe7b"
+    },
+    {
+      "path": "research/autonomous/experiments/3142-native-subgroup-contact-under-unrelated-occupancy/README.md",
+      "git_blob_sha1": "eac292bc75533c180a83a11e5b7d0ce3224ddb64"
+    },
+    {
+      "path": "research/autonomous/experiments/3142-native-subgroup-contact-under-unrelated-occupancy/checks.json",
+      "git_blob_sha1": "df6d2a1bc676df7dd2fa5f1a76350184d771e868"
+    },
+    {
+      "path": "research/autonomous/experiments/3142-native-subgroup-contact-under-unrelated-occupancy/evidence.zip",
+      "git_blob_sha1": "6d71e420c95b8e2dd5caa70ebad76ae32b3d085a"
+    },
+    {
+      "path": "research/autonomous/experiments/3142-native-subgroup-contact-under-unrelated-occupancy/publication.json",
+      "git_blob_sha1": "709715a5f53a3f35288d51bcaf297aafa92f7a07"
+    },
+    {
+      "path": "research/autonomous/experiments/3143-native-repeated-mark-age-versus-true-cohort-key/PROTOCOL.md",
+      "git_blob_sha1": "1e9236cd7dd03781b5503f5117d8e615c0505644"
+    },
+    {
+      "path": "research/autonomous/experiments/3143-native-repeated-mark-age-versus-true-cohort-key/README.md",
+      "git_blob_sha1": "6defe82d280a402b71e208c0e3015e9305de4c41"
+    },
+    {
+      "path": "research/autonomous/experiments/3143-native-repeated-mark-age-versus-true-cohort-key/checks.json",
+      "git_blob_sha1": "ec181c4ae19704910bc5fb69eb8e0d72e062f08c"
+    },
+    {
+      "path": "research/autonomous/experiments/3143-native-repeated-mark-age-versus-true-cohort-key/evidence.zip",
+      "git_blob_sha1": "70fe643ac6b85db1a5b470ccae1f8f1c319b5799"
+    },
+    {
+      "path": "research/autonomous/experiments/3143-native-repeated-mark-age-versus-true-cohort-key/publication.json",
+      "git_blob_sha1": "d1d7ed24dc6164c45caa3e140b510e8527122e12"
+    },
+    {
+      "path": "research/autonomous/experiments/3144-native-true-release-versus-generation-and-age/PROTOCOL.md",
+      "git_blob_sha1": "8e4b97dbe40c4e9d2f115dedb7f6ee7138d28f6d"
+    },
+    {
+      "path": "research/autonomous/experiments/3144-native-true-release-versus-generation-and-age/README.md",
+      "git_blob_sha1": "103ee73d36410ed18c910a2fdd7a6c7f6b929e2b"
+    },
+    {
+      "path": "research/autonomous/experiments/3144-native-true-release-versus-generation-and-age/checks.json",
+      "git_blob_sha1": "ca249453b3e2d45eb9900c08fc9285be733bfded"
+    },
+    {
+      "path": "research/autonomous/experiments/3144-native-true-release-versus-generation-and-age/evidence.zip",
+      "git_blob_sha1": "f4cfd669d86d916694aa36010c8d05cf196bb1f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3144-native-true-release-versus-generation-and-age/publication.json",
+      "git_blob_sha1": "60bc88e1f44ae1f91ae7bb327c4fb3fa6259f02b"
+    },
+    {
+      "path": "research/autonomous/experiments/3145-native-open-audience-and-true-material-closure/PROTOCOL.md",
+      "git_blob_sha1": "d630c523c57872e1f259c2c2efbd189eba0ce588"
+    },
+    {
+      "path": "research/autonomous/experiments/3145-native-open-audience-and-true-material-closure/README.md",
+      "git_blob_sha1": "39bdd199696dac04a90b96c6ebf2cda5780a0459"
+    },
+    {
+      "path": "research/autonomous/experiments/3145-native-open-audience-and-true-material-closure/checks.json",
+      "git_blob_sha1": "344b60cdef17a5849906e9fafbe62b0e6a748baf"
+    },
+    {
+      "path": "research/autonomous/experiments/3145-native-open-audience-and-true-material-closure/evidence.zip",
+      "git_blob_sha1": "9c8fda5f469b829d5fbbc54821bc145acd579146"
+    },
+    {
+      "path": "research/autonomous/experiments/3145-native-open-audience-and-true-material-closure/publication.json",
+      "git_blob_sha1": "a064c77bcc338cf1b0e8b1678a145bb9f3576339"
+    },
+    {
+      "path": "research/autonomous/experiments/3146-native-source-seal-versus-inflight-drain/PROTOCOL.md",
+      "git_blob_sha1": "e1dcd4a845f2eb1b87b45698c67912eae0a10904"
+    },
+    {
+      "path": "research/autonomous/experiments/3146-native-source-seal-versus-inflight-drain/README.md",
+      "git_blob_sha1": "aa71baeb0f73198e45b1541781e8049b478117f2"
+    },
+    {
+      "path": "research/autonomous/experiments/3146-native-source-seal-versus-inflight-drain/checks.json",
+      "git_blob_sha1": "2eccd4b4577cf0e5190993fabcd57ecaec36f316"
+    },
+    {
+      "path": "research/autonomous/experiments/3146-native-source-seal-versus-inflight-drain/evidence.zip",
+      "git_blob_sha1": "a38d82b4c09878049f73dcf3e2ab069a470eab20"
+    },
+    {
+      "path": "research/autonomous/experiments/3146-native-source-seal-versus-inflight-drain/publication.json",
+      "git_blob_sha1": "96b953d06e0de23d193610377918d4c535dd57b3"
+    },
+    {
+      "path": "research/autonomous/experiments/3147-native-two-scope-closure-traveler-versus-absorbers/PROTOCOL.md",
+      "git_blob_sha1": "99db49afb7e758ee580601c2481a21da8f7d32f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3147-native-two-scope-closure-traveler-versus-absorbers/README.md",
+      "git_blob_sha1": "472e1725516ec1a427ea7a3e743dfc3d1be6a0f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3147-native-two-scope-closure-traveler-versus-absorbers/checks.json",
+      "git_blob_sha1": "054edcbcb128292bfde09b076e168de7a551a60a"
+    },
+    {
+      "path": "research/autonomous/experiments/3147-native-two-scope-closure-traveler-versus-absorbers/evidence.zip",
+      "git_blob_sha1": "e98beeedd43b26d1b6349841045cce1e5858a0c3"
+    },
+    {
+      "path": "research/autonomous/experiments/3147-native-two-scope-closure-traveler-versus-absorbers/publication.json",
+      "git_blob_sha1": "835ab1cc3a6eb9897b208ea2e53c124bcdb3d35e"
+    },
+    {
+      "path": "research/autonomous/experiments/3148-native-dual-material-return-and-keyed-operation/PROTOCOL.md",
+      "git_blob_sha1": "1a3a905276e58815e9a44d4ba89871a5b561047b"
+    },
+    {
+      "path": "research/autonomous/experiments/3148-native-dual-material-return-and-keyed-operation/README.md",
+      "git_blob_sha1": "1d5181920888967f35f94ca8b5fb2401194e5e8e"
+    },
+    {
+      "path": "research/autonomous/experiments/3148-native-dual-material-return-and-keyed-operation/checks.json",
+      "git_blob_sha1": "e53d61a015e321964e8bc0f7fadd25d0715e37b4"
+    },
+    {
+      "path": "research/autonomous/experiments/3148-native-dual-material-return-and-keyed-operation/evidence.zip",
+      "git_blob_sha1": "086441ee1efe82cc267949dd2a80931e0d6eb062"
+    },
+    {
+      "path": "research/autonomous/experiments/3148-native-dual-material-return-and-keyed-operation/publication.json",
+      "git_blob_sha1": "ff9e7486e38b8d459130659e2edbaaff82548d88"
+    },
+    {
+      "path": "research/autonomous/experiments/3149-native-reorient-loaded-earned-operation/PROTOCOL.md",
+      "git_blob_sha1": "aea1660337bb3f81114a6d8b247e6c0cd2a33649"
+    },
+    {
+      "path": "research/autonomous/experiments/3149-native-reorient-loaded-earned-operation/README.md",
+      "git_blob_sha1": "1eb5597eaf94cc84834c0edfcfdb1c136cd0c8b2"
+    },
+    {
+      "path": "research/autonomous/experiments/3149-native-reorient-loaded-earned-operation/checks.json",
+      "git_blob_sha1": "a4aa11f9ad6042b614469ddbdd05ab89969d8d0a"
+    },
+    {
+      "path": "research/autonomous/experiments/3149-native-reorient-loaded-earned-operation/evidence.zip",
+      "git_blob_sha1": "12de849d78ae842e64c905159f1bb96a31cdd7c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3149-native-reorient-loaded-earned-operation/publication.json",
+      "git_blob_sha1": "764e9dfe2bdf1830cd65254ea41348b933b1fef7"
+    },
+    {
+      "path": "research/autonomous/experiments/3150-native-surplus-return-drives-earned-pivot/PROTOCOL.md",
+      "git_blob_sha1": "1a48ca579b2bcea510ef560ef2ebb838e88dac9a"
+    },
+    {
+      "path": "research/autonomous/experiments/3150-native-surplus-return-drives-earned-pivot/README.md",
+      "git_blob_sha1": "422d4364ca371b785d5513b30664a59d793084f5"
+    },
+    {
+      "path": "research/autonomous/experiments/3150-native-surplus-return-drives-earned-pivot/checks.json",
+      "git_blob_sha1": "e35a9351b43ed0f8a1d6d1c0f99eddf06429fcc1"
+    },
+    {
+      "path": "research/autonomous/experiments/3150-native-surplus-return-drives-earned-pivot/evidence.zip",
+      "git_blob_sha1": "0c8901fb849499fb937723a2a48c4dbf6bf216ad"
+    },
+    {
+      "path": "research/autonomous/experiments/3150-native-surplus-return-drives-earned-pivot/publication.json",
+      "git_blob_sha1": "b0e91e4ef1230b66d8379a911a11680d780545c9"
+    }
+  ],
+  "count": 50
+}

@@ -1,0 +1,11 @@
+3141 2d16f253622a5241855debd5ec28e78253d96242 20160 literal event/occupancy/output profiles checked; all 16 affine candidates defeated; physically matched ordinary interlock identical
+3142 6d71e420c95b8e2dd5caa70ebad76ae32b3d085a 77760 literal presence/admission/return truth worlds; active/bay comparator exactly matches
+3143 70fe643ac6b85db1a5b470ccae1f8f1c319b5799 2592 repeated native episode profiles; every full A/B history verified via literal finite holdings and latest valid real mark
+3144 f4cfd669d86d916694aa36010c8d05cf196bb1f1 155520 literal admission/read/release provenance arms checked; honest slot lower bound equals true interval peak
+3145 9c8fda5f469b829d5fbbc54821bc145acd579146 7168 literal independent interval/ownership cases; physical owner+readers equals ordinary open-count closure
+3146 a38d82b4c09878049f73dcf3e2ab069a470eab20 24192 literal independent interval/fence cases; authentic count tied ordinary termination
+3147 e98beeedd43b26d1b6349841045cce1e5858a0c3 22680 literal scoped-closure timetable cases; final parallel physically matches ordinary scoped accounting
+3148 086441ee1efe82cc267949dd2a80931e0d6eb062 96768 physical shape/arrival/opposite scope timelines independently checked; ordinary exact one-intake tied
+3149 12de849d78ae842e64c905159f1bb96a31cdd7c6 1344 literal target/transition/old read cases checked; matched ordinary rotation ties exactly
+3150 0c8901fb849499fb937723a2a48c4dbf6bf216ad 1728 literal energy, eligible transition and old duty profiles independently verified, with exact ordinary coupling tie
+Verified 50 pinned files; all ten independent archive replays passed.

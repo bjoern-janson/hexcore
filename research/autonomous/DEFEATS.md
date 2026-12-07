@@ -943,3 +943,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Same-prestate paired output as reversible clean serial moves (3135); duplicated parity or erased receipt as original distinction, and known original as authority to overwrite a live endpoint (3136).
 - Old nonconstant physical observable unchanged for universal two-endpoint restore (3137); two exact private local parity outputs plus lossless original in the same two bits (3138).
 - Final parity replay as continuous service, and an incumbent trip as an extra physical retained copy for free (3139); costless retiming without actual slack or route (3140). Matched conventional implementations defeat distinct novelty.
+
+## 315: physical witnessing is scoped
+- Generic refusal as proof of the intended group (3141), unreachable waiting observation as additional truthful old service (3142), and authentic old clear as authorization to erase a later or still-owed mark (3143).
+- Periodic expiry, numeric cycling or silence as authorization to reuse a true held ticket (3144); currently empty audience as closed, and first success as final release (3145).
+- Raw source seal as drain under actual flight (3146); first branch receipt as complete composition, or a stale true previous receipt surviving legitimate reopen (3147).
+- Counting arbitrary returned objects as executable keyed fit (3148); physical continuity as automatic final compatibility (3149); power already allocated to old work as a free surplus (3150). Ordinary matched material accounting explains every surviving benefit.
