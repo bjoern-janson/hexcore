@@ -1,0 +1,5 @@
+# Study 3005 — Zero makes a spare reusable, and a real release earns that zero
+
+The same physically equipped mutable helper covers all 666 nonempty unknown target menus when truly zero, versus 594 for the best single fixed syndrome. This uses all three mounted alternatives, a real retie tick when needed, and both actual paired writes. An occupied helper can change old outputs just by changing its connections; the false terminal-only arm claims 3,168 high-helper successes that break the held output. When a separate old duty pins the helper, no actual use is possible even if mounting matches.
+
+A legitimately owed old donor/helper pulse can create safe zero without a special prediction. It rehabilitates 360 of the otherwise mismatched high/donor assignments (432 genuine high assignments including already matched), but arbitrary donor changes do not qualify. This is paid work and a known lawful physical effect, not a sensor creating remediation authority. Dedicated separately placed stock remains the materially stronger comparator. All 8,064 actual cases checked over every input and beat. Run `sh replay.sh` (Python 3 only).

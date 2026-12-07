@@ -1,0 +1,11 @@
+{
+  "ident": 3005,
+  "slug": "native-zero-live-helper-reconfiguration",
+  "verdict": "Mutable zero covers666 menus vs fixed594; forced-high3168 false, 360 legit old release donor assignments restore.",
+  "bundle_sha256": "65c62bf2400b4c6778cebb2ba2e52aeeac43729391c9243289afaf5b12399ed0",
+  "bytes": 19617,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

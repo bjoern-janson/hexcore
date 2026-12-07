@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3004](experiments/3004-native-live-syndrome-compensation/)
+- Latest study: [3005](experiments/3005-native-zero-live-helper-reconfiguration/)
 - Latest consolidation: [300](consolidations/300.md)
-- Latest evidence SHA-256: `efbbfdd12c694e0e097cb8c4cf461b3e407dbd41f1c9bfc7a814e201fc712aad`
+- Latest evidence SHA-256: `65c62bf2400b4c6778cebb2ba2e52aeeac43729391c9243289afaf5b12399ed0`
 
-One physically live spare can substitute locally only where both old channels see the same effects and neither old holder pins its value. Multi-menu stock can need distinct compensating types.
+Rewiring an actual zero helper can switch types without disturbing either old channel. An independently owed lawful release may provide real zero; forcing a high retie breaks service.
 
-**Next study 3005:** Can the same real spare line change its role during an already safe zero phase, without predicting later demanded syndrome or breaking old outputs while the spare remains occupied?
+**Next study 3006:** Can a real independently owed concurrent old pulse pay the topology-change syndrome directly, allowing an occupied retie without pre-zero, and does live occupancy still defeat later reuse?
