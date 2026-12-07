@@ -1,0 +1,11 @@
+{
+  "ident": 2793,
+  "slug": "last-feasible-latch-hold",
+  "verdict": "Equal short intervals, real contention and old deadlines fully explain the two-reader result.",
+  "bundle_sha256": "0d6e2625acb00a2dcad35c528ac1907f35113401f9f11e58e44ace3c1bf26f92",
+  "bytes": 37977,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

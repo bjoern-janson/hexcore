@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2792](experiments/2792-acknowledgement-retires-authority-not-data/)
+- Latest study: [2793](experiments/2793-last-feasible-latch-hold/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `2aaac63f184b1a06badbc468f8916a0f694e01845a53ce9aac77b745279f3b42`
+- Latest evidence SHA-256: `0d6e2625acb00a2dcad35c528ac1907f35113401f9f11e58e44ace3c1bf26f92`
 
-Retiring authority can leave physical data temporarily readable. Protected ordinary latch gives 744 exact jobs without storage; a real extent hold gives 96 more; separate buffer costs one bit and reaches 2160.
+Two readers and equal shortest holds give exact tie for last-feasible interval; early first-contact binding loses 107 real reads. Ordinary timing, not additional information, explains it.
 
-**Next study 2793:** Challenge causal locality: late physical contact may itself consume or extend ordinary latch lifetime. Test under overlapping incumbent demand, role-selective read, and one shared reserve. Compare strong ordinary buffering and planned holds.
+**Next study 2794:** Increase to three readers and vary actual holding lengths. Separate reservation at first contact from physical capture at latest activation, compare earliest-finish optimum and find minimal long-interval counterexample.
