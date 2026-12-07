@@ -1,0 +1,11 @@
+{
+  "ident": 2672,
+  "slug": "real-task-sufficient-load",
+  "verdict": "Ordinary pair response supplies relation; direction and deployable material are distinct.",
+  "bundle_sha256": "e7bba5a0364bcb0744184e0fcbf416021d821ace1dce0e35d8c7a33650a4055f",
+  "bytes": 7999,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
