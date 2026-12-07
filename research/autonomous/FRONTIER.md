@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2992](experiments/2992-native-correction-post-motion-observation/)
+- Latest study: [2993](experiments/2993-native-local-reversible-order-key/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `3f60e160d52d4949a5185c6b5f39053836c77cf02e635ae42e334c91aea03094`
+- Latest evidence SHA-256: `420969dc9dc5c714b73a7577ba928624dcbff8195328225e0ffc130a2d516fff`
 
-Useful correction movements can produce enough genuine feedback to replace a separate reader trip, but timing, physical authority, and adversarial report loss still matter.
+A three-state ordinary reversible gate can supplement signed flow and retain real order in hindsight; the short-trained key does not choose that order-sensitive hardware, and key-alone remains insufficient.
 
-**Next study 2993:** Can one genuinely local reversible material key, changed by ordinary old contact, preserve order hidden from full signed flow without explicit labels or a full retained trace? Examine exact limits for two and three states and matched baselines.
+**Next study 2994:** Seek a constructive topology condition replacing dispersed monitoring with one ordered physical gate. Under a common spanning forest, test exact permutation memory and the unnoticed-cycle defeat.

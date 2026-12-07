@@ -1,0 +1,11 @@
+{
+  "ident": 2993,
+  "slug": "native-local-reversible-order-key",
+  "verdict": "2790 fixed devices. Reversible binary none; offline trinary+flow splits all24; short trained trinary splits none. Key alone not a terminal record.",
+  "bundle_sha256": "420969dc9dc5c714b73a7577ba928624dcbff8195328225e0ffc130a2d516fff",
+  "bytes": 13678,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
