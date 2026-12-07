@@ -1,0 +1,11 @@
+{
+  "ident": 3080,
+  "slug": "native-two-held-old-placement-scope",
+  "verdict": "Exact causal placement removes benefit of named scope on all 36 feasible unrestricted and 15 constrained two-world pairs; shared blocked contact makes 21 constrained pairs physically impossible.",
+  "bundle_sha256": "f15237a08dc873803d9b886c99d1b18fb9a706cb9b194edba147ce06ce104bb9",
+  "bytes": 12080,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
