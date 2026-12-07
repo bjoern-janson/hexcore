@@ -1,0 +1,11 @@
+{
+  "ident": 2706,
+  "slug": "marker-parity-and-live-role",
+  "verdict": "True parity removes path history; idle, missing access and anchored old roles defeat",
+  "bundle_sha256": "23e1bcc0e47782c264c77736ea707787bd3ac3ad53aa51ea8b9e531768d6a501",
+  "bytes": 13179,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
