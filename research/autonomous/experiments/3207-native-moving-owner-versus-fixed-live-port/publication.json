@@ -1,0 +1,11 @@
+{
+  "ident": 3207,
+  "slug": "native-moving-owner-versus-fixed-live-port",
+  "verdict": "Material ownership is a different physical old contract from literal raw output continuity",
+  "bundle_sha256": "94a64bf061ba2472afbda1a69ff80b549c30ca10d2cb348d59cd68674acd8989",
+  "bytes": 19814,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

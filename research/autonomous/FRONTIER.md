@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3206](experiments/3206-native-output-snapshot-versus-prior-physical-fulfillment/)
+- Latest study: [3207](experiments/3207-native-moving-owner-versus-fixed-live-port/)
 - Latest consolidation: [320](consolidations/320.md)
-- Latest evidence SHA-256: `c4e974818a4f6f5a24d028c545d9af7e2629ef5f779e92479d2120f7c45bdb8e`
+- Latest evidence SHA-256: `94a64bf061ba2472afbda1a69ff80b549c30ca10d2cb348d59cd68674acd8989`
 
-Current output is not proof of actual ordered service; a real retained bit can resolve ambiguity but added authority may be required even under full observation.
+Material-addressed duties can follow a real moving owner, but this neither preserves literal fixed output port scope nor creates remote authority. Paid compensation fails under genuine continuous raw duty.
 
-**Next study 3207:** Try physically following a moving owner with an old written operation rather than compensating at the fixed coordinate. Check when a changed contract silently removes the cost and when actual role-following genuinely composes.
+**Next study 3208:** Try a genuinely supported legacy terminal as distinct physical interface, without adding a copy unless actual donor geometry cannot hold the old scalar. Check continuous handover, source availability, real routing and late repair.
