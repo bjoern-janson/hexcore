@@ -1,0 +1,11 @@
+{
+  "ident": 3187,
+  "slug": "native-commuting-whole-tasks-interfere-on-borrowed-rails",
+  "verdict": "Whole serial orders commute; shared-rail intermediate steps do not",
+  "bundle_sha256": "84ff879c51d9645d81361ffdf7a4ae1c4a72703ddd3c5ef5096a0eb6f08a1e1f",
+  "bytes": 13366,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
