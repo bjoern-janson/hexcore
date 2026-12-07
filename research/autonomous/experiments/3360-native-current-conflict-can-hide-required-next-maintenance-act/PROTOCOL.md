@@ -1,0 +1,2 @@
+# Study 3360 — Does seeing an actual next-hop conflict eliminate concurrent priority control?
+Use the same living rail module. Exact earliest acceptance needs no planner for one physical itinerary with independent old renewal. In genuine two-body contention, test a local guard using only actual presently pending hops, and determine whether any such first-fork policy can be guaranteed. A fixed sequence is not secretly available to the first policy. Strong ordinary finite planning and explicit observation comparators are mandatory.

@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C336-MATCHED.md: OK
+archive-3359.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Independent recursive physical acceptance checks, matched selection and truly indistinguishable no-common-first-move witnesses verified.
