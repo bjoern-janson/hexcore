@@ -1,0 +1,11 @@
+{
+  "ident": 3254,
+  "slug": "native-old-link-expires-after-real-tail-change",
+  "verdict": "A formerly correct append link can become stale at the same address",
+  "bundle_sha256": "d686a955c38ea4aba27b34752f350c6aa3f8ddce25564864617df845a4f7ad91",
+  "bytes": 19068,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

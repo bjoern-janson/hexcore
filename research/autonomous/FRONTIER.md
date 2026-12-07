@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3253](experiments/3253-native-interior-vacancy-needs-access-and-order/)
+- Latest study: [3254](experiments/3254-native-old-link-expires-after-real-tail-change/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `03251206576c5621faa85c67ae050804d38ae131d97f85170e678f26b9c8b606`
+- Latest evidence SHA-256: `d686a955c38ea4aba27b34752f350c6aa3f8ddce25564864617df845a4f7ad91`
 
-At four ticks, lawful local reuse joins 312 cases versus 106 for shifting tail, wider ordinary indexed access 376; preinstalled order speeds earliest use without adding four-tick reach.
+An ordinary useful earlier contact can stock a scoped link, but only a real transferred end marker or paid late refresh survives actual tail change; same-address reuse alone caused wrong append.
 
-**Next study 3254:** Allow actual old service to install the index/link only when an independently useful predecessor receipt occurs; check whether future reuse preserves old logical order and cut accessibility across a second departure without maintaining a global free list.
+**Next study 3255:** Explore actual minimal return-marker mobility on multiple lawful terminal successors and an unavoidable real contention round; record when a movable end marker composes with previous parity or standby roles rather than equating a reference with a route.

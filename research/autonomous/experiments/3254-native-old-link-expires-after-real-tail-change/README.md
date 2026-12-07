@@ -1,0 +1,5 @@
+# Study 3254 — A found append link can expire without changing its address
+
+Genuine old work stocked a useful local order link only if it actually touched the current tail with the right connector and write stock. Later old activity could move the same carrier, install a new tail, or lawfully empty the queue. A same-address replacement did not preserve the link's original identity: an unchecked stored address produced four wrong earliest outputs in each deadline cohort.
+
+In the one-tick cohort, a verified unchanged link worked in four worlds. A real surviving end marker with separately stocked movement worked in twelve, versus 240 fully authorized current-knowledge worlds. At two ticks a real paid refresh alone reached 120; combining it with the moving marker reached 126. Ordinary exact link validation and passing the same physically provisioned end marker explain every gain. No attack, selector ambiguity, or outside deployment is asserted. All 3,840 worlds independently checked for real late strokes and exact identity. See FIXTURES.md and sh replay.sh.
