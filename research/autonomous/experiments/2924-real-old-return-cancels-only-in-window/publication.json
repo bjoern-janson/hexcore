@@ -1,0 +1,11 @@
+{
+  "ident": 2924,
+  "slug": "real-old-return-cancels-only-in-window",
+  "verdict": "Both real contacts cancel conditionally and redistribute success at equal overall count; actual scope and delay explicit.",
+  "bundle_sha256": "93dfcd188f96ce4520504a8cd9c423fc81b5d90f8825449237ccf405d4ab8975",
+  "bytes": 430254,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
