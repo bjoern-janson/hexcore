@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2950](experiments/2950-required-workpiece-change-spends-local-authority/)
+- Latest study: [2951](experiments/2951-two-independently-finished-bodies-form-new-link/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `7ac0dbb13610ae655ccdcf02c383c3f312e448f53fadcacb88b3511af3820051`
+- Latest evidence SHA-256: `ce833e2ee9f91138ebdda34a166206843af6f4d0ef2d84cefc2fa6af1210053b`
 
-C295 separates shaped retention from information, actual diagnostic interaction from readout, and identity spent by genuine work from separately authenticated freshness.
+Two separately work-formed stock pieces genuinely compose a new protected cross-link with a blank brace, but ordinary use matches and late turns cost.
 
-**Next study 2951:** Pivot away from supplied keyed socket variants. Test whether independent useful loaded routes can create a transferable relation used by a previously unseen third coupling with no future address supplied; compare ordinary explicit relation and equal-stock fixed/prepared controls.
+**Next study 2952:** Can real mismatch loading move the correct physical member without reading both shapes, while one actual energy/abutment prevents an unneeded second simultaneous movement?

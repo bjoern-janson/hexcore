@@ -1,0 +1,11 @@
+{
+  "ident": 2951,
+  "slug": "two-independently-finished-bodies-form-new-link",
+  "verdict": "Ordinary blank buttress composes real shaped stock, with load and orientation deficits",
+  "bundle_sha256": "ce833e2ee9f91138ebdda34a166206843af6f4d0ef2d84cefc2fa6af1210053b",
+  "bytes": 28062,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
