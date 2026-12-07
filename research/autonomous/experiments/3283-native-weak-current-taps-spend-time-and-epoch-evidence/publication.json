@@ -1,0 +1,11 @@
+{
+  "ident": 3283,
+  "slug": "native-weak-current-taps-spend-time-and-epoch-evidence",
+  "verdict": "A lower-load read can replace fanout only if its actual age still supports the required function",
+  "bundle_sha256": "29c35df161866de56572e25858e9d787bef4502e9754779301642c14175c7f34",
+  "bytes": 290335,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
