@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3340](experiments/3340-native-only-promised-timely-reads-replace-older-archive/)
+- Latest study: [3341](experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `b4355c534fc8309710200305bb9371057445dca0b97694715be26a499273e108`
+- Latest evidence SHA-256: `f37383dce296bf274cb9603ab9139e858bda67554db5e20fb89b44533895cf96`
 
-A small terminal answer is not a small running or ready archive. Actual guaranteed future observation trades against retention; uncertain release or a narrow old interface can conceal future corrective authority.
+In all 153 audited contexts, either contact order can materialize the exact final palette without a larger live intermediate alphabet using installed local rules. Raw affine interaction fails at that minimum in 92, and no coefficient pair serves all through six states.
 
-**Next study 3341:** Transfer prospective coding and actionable residual access to a distinct persistent multi-role substrate with actual incumbent work, not a rescaled cassette. Test one minimal read or control removal that matters under genuine new pending duties, scoped native authority and conventional matched service without providing future relevance.
+**Next study 3342:** Test whether real old anchored pose can physically normalize the source pitch before the two contacts, rather than supplying a new lookup table. Compare raw and normalized affine coupling, declared local carry law, measured event/capture writes, access to authentic parity, and need for a live extra state when old anchor is lost.

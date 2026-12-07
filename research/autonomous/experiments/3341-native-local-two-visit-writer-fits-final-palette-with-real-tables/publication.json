@@ -1,0 +1,11 @@
+{
+  "ident": 3341,
+  "slug": "native-local-two-visit-writer-fits-final-palette-with-real-tables",
+  "verdict": "A local two-visit writer can fit the final palette, but raw coupling often cannot",
+  "bundle_sha256": "f37383dce296bf274cb9603ab9139e858bda67554db5e20fb89b44533895cf96",
+  "bytes": 11682,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
