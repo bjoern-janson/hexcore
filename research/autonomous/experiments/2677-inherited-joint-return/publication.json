@@ -1,0 +1,11 @@
+{
+  "ident": 2677,
+  "slug": "inherited-joint-return",
+  "verdict": "Refill only helps when genuine independently held first output frees actual axis.",
+  "bundle_sha256": "7791a416921c5f647c634f4e2c40ecab4ac0718e8f95f73f94b9f2da37656b8d",
+  "bytes": 11129,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
