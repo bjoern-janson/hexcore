@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3371](experiments/3371-native-successful-trace-does-not-certify-portable-action/)
+- Latest study: [3372](experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/)
 - Latest consolidation: [337](consolidations/337.md)
-- Latest evidence SHA-256: `0da1eabae848364150194f711eb23913970e58d0e1f8d3b9c49e59f038bea054`
+- Latest evidence SHA-256: `40001410225a90fbae30887ff28f28f2b9318494a48696a689ed5c1603af4071`
 
-In held-out cycle cases the vote over successful observed random trials raises completion from 1272 to 1432 of 1488, yet 52 of 160 genuine positive local action/key pairs fail at another independently viable history sharing the same observation.
+After 1024 actual nonresetting trials only twelve completed, creating 52 learned entries. On shared continuous-state checkpoints learned tables tie earliest at39 stable completions and fall to34 versus earliest39 on reversal. Own-state totals differ with physically available workload.
 
-**Next study 3372:** Use the frozen continuously mutable battery without any free physical reset between actual episodes. Compare identical real experienced outcomes and persistence, truly held-out old orientation changes, and same-physical-state ordinary informed benchmark rather than silently changing available resources.
+**Next study 3373:** Ask whether actual necessary renewal of material availability is the bottleneck to getting informative experience. Compare same-cost physically real closed old service sweeps and ordinary opportunity-matched recovery before updating a learner; do not artificially reset or manufacture samples.

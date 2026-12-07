@@ -1,0 +1,11 @@
+{
+  "ident": 3372,
+  "slug": "native-success-memory-loses-transfer-with-physical-persistence",
+  "verdict": "Successful trace memory loses its apparent gain when physical states persist",
+  "bundle_sha256": "40001410225a90fbae30887ff28f28f2b9318494a48696a689ed5c1603af4071",
+  "bytes": 63066,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,2 @@
+# Study 3372 — Learn from actual service without a free physical restart
+Advance from disconnected trace calibration to one continuously mutable medium. Test whether a minimal successful-episode recorder improves later service when both accepted and failed decisions change the material state that the next episode inherits. Keep strong ordinary policy and informed same-state physical upper bounds. No privileged assignment of causal safety to moves in unsuccessful episodes.
