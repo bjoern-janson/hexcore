@@ -1,0 +1,11 @@
+{
+  "ident": 2699,
+  "slug": "co-carried-phase-coupler",
+  "verdict": "Marginal role-neutral gain; concurrent anchored service defeats one bar",
+  "bundle_sha256": "8a4332cfb2630b0b2601e39c367d7007f159225abae9cd2dbae63528102c67c9",
+  "bytes": 191324,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

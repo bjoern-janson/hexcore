@@ -3114,3 +3114,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2696 | Composed clearance | A committed natural first sweep plus real suffix hold beats a whole grant; a position report cannot establish commitment. |
 | 2697 | Phase contact geometry | The swept old part can carry true phase and preclude every direct safe reader; a real timely neighboring link restores access. |
 | 2698 | Earned side coupler | Real available stock can be left by old work for later phase access, but symmetric preinstalled layouts cover more. |
+| 2699 | Co-carried phase coupler | Real old work can relocate one coupling without a separate tick, but loses nearly as many options and cannot maintain anchored duty. |

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2698](experiments/2698-earned-side-coupler/)
+- Latest study: [2699](experiments/2699-co-carried-phase-coupler/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `9e8fcca144980c528569f729408952ca6c335e179d484e12f430dc705445f911`
+- Latest evidence SHA-256: `8a4332cfb2630b0b2601e39c367d7007f159225abae9cd2dbae63528102c67c9`
 
-Useful phase coupling can be inherited from actual old local work, but same-stock fixed placements cover more and ordinary attachment explains the gain.
+One actual coupler can move with old work, but cannot leave itself behind; against retention, gainer/loss turnover nearly cancels and anchored live duty prevents lawful movement.
 
-**Next study 2699:** Continue from exactly those stock and capture states. Ask whether sustaining old service at a genuinely changed local seat can relocate one real phase part without a separate transfer, paid additional authority or loss of the old linkage.
+**Next study 2700:** Freeze C270 matched pass first. Test genuinely retained old service where its real counterpart either follows the moving carrier or remains anchored, without hidden overlap or premature acceptance.
