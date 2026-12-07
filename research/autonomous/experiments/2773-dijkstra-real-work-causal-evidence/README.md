@@ -1,0 +1,7 @@
+# Study 2773: Valid state cannot certify that work happened
+
+An actual transfer either happened or did not. The final actuator must forward completed work or perform missing work, never duplicate or skip it. The state may suffer a bit upset that looks exactly like a legal stage advance. We compare passive induced Gray words, the ordinary parity baseline, an issued command, reuse of the real old output as a receipt, a one-tick independent probe and an oracle.
+
+Across 1,296 contexts and 19,440 hidden worlds, guaranteed isolated receipts that arrive before the action deadline solve all 2,592 such worlds, compared with 1,728 for passive readout. A one-tick probe cannot solve every same-boundary case. A truthfully caused but late receipt, or a common-mode output echoing the data, adds no resolving power to passive Gray. Loss-only and stale-only promises each solve 3,024 of 3,888 timely worlds; absence or presence is safe evidence only on its respective trusted side. Passive Gray validity and ordinary parity detect different conditions but tie on achievable decisions under the specified single upset. The parity comparison was corrected during implementation to use the exact archived matched five-bit code, rather than incorrectly appending a bit to the already five-bit coil.
+
+Reuse of a required delivered output can remove a second observer, but ownership of the causal receipt and its actual delivery time remain. A class with two incompatible final actions cannot safely be guessed. This is ordinary exactly-once evidence, not a new inference mechanism.

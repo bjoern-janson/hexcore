@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2772](experiments/2772-dijkstra-induced-gray-rejects-shortcuts/)
+- Latest study: [2773](experiments/2773-dijkstra-real-work-causal-evidence/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `9875efe696267cd4cd44a3063c89b25bb81ce6ef6a269e2b079bcc8fe257a3e2`
+- Latest evidence SHA-256: `3508585e6c0b2b04613860a4933105726d22f2982895c2c7b11da7b617bd9a24`
 
-A fifth bit gives an induced Gray cycle and eliminates 3584 shortcut false accepts with one-bit legal writes; adjacent states are still causally ambiguous. Full parity detection needs grouped two-bit writes.
+Reused actual output can replace an independent probe when its isolated receipt is guaranteed and timely. Wrong but legal data, a stale receipt or common-mode report cannot generally authorize irreversible work.
 
-**Next study 2773:** Use an independently required old service output as a possible causal witness for one Gray update. Compare lost, delayed, stale or common-mode receipts and exact two-world impossibilities against separate observer and passive readouts. Price actual effect provenance and delivery.
+**Next study 2774:** Try eliminating the observer rather than adding certification: compare causal downstream gating of final work by actual productive transfer to observing a receipt then acting, under an independently altered contention/failure model. Price place, timing, exclusivity and storage.

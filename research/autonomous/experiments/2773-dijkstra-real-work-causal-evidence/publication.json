@@ -1,0 +1,11 @@
+{
+  "ident": 2773,
+  "slug": "dijkstra-real-work-causal-evidence",
+  "verdict": "Timely independent old output removes a separate probe; valid data or common-mode reports are insufficient.",
+  "bundle_sha256": "3508585e6c0b2b04613860a4933105726d22f2982895c2c7b11da7b617bd9a24",
+  "bytes": 22961,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
