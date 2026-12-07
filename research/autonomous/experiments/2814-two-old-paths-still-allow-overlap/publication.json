@@ -1,0 +1,11 @@
+{
+  "ident": 2814,
+  "slug": "two-old-paths-still-allow-overlap",
+  "verdict": "Conventional atomic and literal staged reach tied; 150 checked transitions had safe midpoints; no general guarantee under nonmonotone service.",
+  "bundle_sha256": "ef7739d18c2ceb6be61c58c99f59e9ff88eba6dff593d8c8dd48bb58b1ad5d2f",
+  "bytes": 10292,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
