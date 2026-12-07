@@ -1,0 +1,2 @@
+# Study 3373 — Does real material renewal improve the evidence a persistent learner can acquire?
+Continue the same ongoing rail learner without a reset. Test whether useful genuine old circulation, rather than a new relevance or credit mechanism, improves experience by reopening actually worn actions. Compare real equal-cost old work with narrower coverage and a true local failure trigger. Keep persistent outcomes and same-state feasibility distinct.

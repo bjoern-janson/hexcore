@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3372](experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/)
+- Latest study: [3373](experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/)
 - Latest consolidation: [337](consolidations/337.md)
-- Latest evidence SHA-256: `40001410225a90fbae30887ff28f28f2b9318494a48696a689ed5c1603af4071`
+- Latest evidence SHA-256: `5538eb968296737fd0e702c00942892c1a60618bdeec5437b1e77c60c705610d`
 
-After 1024 actual nonresetting trials only twelve completed, creating 52 learned entries. On shared continuous-state checkpoints learned tables tie earliest at39 stable completions and fall to34 versus earliest39 on reversal. Own-state totals differ with physically available workload.
+Full old circulation raises physically feasible training episodes from 70 to90 but actual random completions only12 to13. Learned vote still ties earliest at forty stable common checkpoints and loses35 versus36 after reversal; equal paid bounce or stall-triggered maintenance provides no strong gain.
 
-**Next study 3373:** Ask whether actual necessary renewal of material availability is the bottleneck to getting informative experience. Compare same-cost physically real closed old service sweeps and ordinary opportunity-matched recovery before updating a learner; do not artificially reset or manufacture samples.
+**Next study 3374:** Separate insufficient physical access from weak demonstration quality: compare actual continuously enacted random, ordinary earliest and informed current-world teacher histories, then transfer each learned table on the same inherited physical checkpoints. The teacher may supply real trajectories but never per-action oracle labels.

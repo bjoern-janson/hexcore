@@ -1,0 +1,11 @@
+{
+  "ident": 3373,
+  "slug": "native-paid-renewal-grows-feasibility-not-useful-learning",
+  "verdict": "Paid genuine renewal creates more feasible experience, not a better learned policy",
+  "bundle_sha256": "5538eb968296737fd0e702c00942892c1a60618bdeec5437b1e77c60c705610d",
+  "bytes": 140414,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

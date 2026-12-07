@@ -1,0 +1,3 @@
+# Study 3373 — Actual material renewal does not by itself teach a better rule
+
+Full genuine bidirectional old circulation makes 90 instead of 70 training episodes physically feasible, but random attempted work completes only 13 instead of 12. On common inherited checkpoints, learned vote ties earliest at 40 stable completions, and loses 35 to 36 after actual reversal. Narrow equal-cost bounce and reactive full circulation provide no strong benefit. Each paid maintenance pass uses eight real old strokes; no cargo state or latch is freely reset. The persistent no-maintenance arm independently replays the prior archive exactly. Reopening a possible job is not the same as learning how to perform it.
