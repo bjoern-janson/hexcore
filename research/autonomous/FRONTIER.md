@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2686](experiments/2686-real-live-retrieval/)
+- Latest study: [2687](experiments/2687-real-future-retrieval/)
 - Latest consolidation: [268](consolidations/268.md)
-- Latest evidence SHA-256: `54d5aeb4b09b278c9fb07cb87b26b90ec7fefa4e2a03f12efce4f0170e9b5e07`
+- Latest evidence SHA-256: `88437b42a3c73926fb6adb0b2408a9839dec9e92d222ae2b60a6fbf8b7e70b46`
 
-Bounded noninvasive retrieval of current live constraints can restore exact safe decisions, but one bit per owner cannot certify if one responsible owner is unreachable or unqueried.
+One authentic bit is enough for the same repeated unchanged scope; real broader evidence preserves independently different later decisions, provided the actual role remains.
 
-**Next study 2687:** Test repeated and different later actions after the first real query; compare narrow current response to stored broader authentic scope and actual partial replacement or unreachable future owner. Separate single-use bandwidth from preserving future qualified options.
+**Next study 2688:** Challenge the use of old archived scope after actual role replacements. Can a legitimate handoff prove a lawfully narrow lineage or current equality without preserving every detailed state or paying for an independent new query? Distinguish genuine immutable material from truthful but insufficient labels and unknown new scope.
