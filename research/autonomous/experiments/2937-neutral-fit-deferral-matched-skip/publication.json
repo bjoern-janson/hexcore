@@ -1,0 +1,11 @@
+{
+  "ident": 2937,
+  "slug": "neutral-fit-deferral-matched-skip",
+  "verdict": "Strong ordinary skip comparator still loses the unknown-label portfolio; hindsight containment certified",
+  "bundle_sha256": "caabd8e2748a2a07683d43879b52849e2300192da7b9bf54b0231435f4284710",
+  "bytes": 8398,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
