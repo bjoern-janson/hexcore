@@ -1,0 +1,47 @@
+{
+  "commit": "014072a2b03481f43798ad26e603922f427e7395",
+  "tree": "5dc1be51102dab3549592b6d131a964381f912bf",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2731-earned-transform-repertoire/evidence.zip",
+      "git_blob_sha1": "2767ab606080f045ca07719038f46bafebb4f972"
+    },
+    {
+      "path": "research/autonomous/experiments/2732-earned-output-vacancy/evidence.zip",
+      "git_blob_sha1": "89b090123c945a36774ef6151d2c6d648db15e69"
+    },
+    {
+      "path": "research/autonomous/experiments/2733-restored-mass-lost-origin/evidence.zip",
+      "git_blob_sha1": "73f05fab31a172a0bf59a9f36998b052b0bd4a9d"
+    },
+    {
+      "path": "research/autonomous/experiments/2734-fresh-departure-role-receipt/evidence.zip",
+      "git_blob_sha1": "da09d1e8a7704fddf30483e711715b29c2ad3071"
+    },
+    {
+      "path": "research/autonomous/experiments/2735-ordinary-work-rearms-mark/evidence.zip",
+      "git_blob_sha1": "5175eae8aa01bf0ffa6883f5542cb168461302bd"
+    },
+    {
+      "path": "research/autonomous/experiments/2736-receipt-after-operation-extension/evidence.zip",
+      "git_blob_sha1": "d7d75ffd43dd7357b7173c319e21570048be7262"
+    },
+    {
+      "path": "research/autonomous/experiments/2737-stock-geometry-replaces-receipt/evidence.zip",
+      "git_blob_sha1": "699875c19578b8b282d5fd323a776aa72df44830"
+    },
+    {
+      "path": "research/autonomous/experiments/2738-nondestructive-physical-count/evidence.zip",
+      "git_blob_sha1": "6faa67404265da0320a046999cd8bc46663ad007"
+    },
+    {
+      "path": "research/autonomous/experiments/2739-ordinary-contrast-with-live-count/evidence.zip",
+      "git_blob_sha1": "3994a53f4f840b5d1be0ccbd4be23e501c9cb8d2"
+    },
+    {
+      "path": "research/autonomous/experiments/2740-current-count-with-real-gates/evidence.zip",
+      "git_blob_sha1": "a67d248acaa7894fa80e15a815428e5bad2619e9"
+    }
+  ]
+}

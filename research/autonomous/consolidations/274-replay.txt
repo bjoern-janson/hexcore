@@ -1,0 +1,11 @@
+2731 2767ab606080f045ca07719038f46bafebb4f972 Independently enumerated explicit words and single-input branches at each physical topology: 275 topologies, four lock classes.
+2732 89b090123c945a36774ef6151d2c6d648db15e69 Independent labeled-position state search verifies 13,980 scenarios across 233 physical topologies and 4,608 real formation histories.
+2733 73f05fab31a172a0bf59a9f36998b052b0bd4a9d Independent marked-token records, causal world partitions, and literal reset replay agree in 192 scopes, 8 arms, and 4 hidden input worlds each.
+2734 da09d1e8a7704fddf30483e711715b29c2ad3071 Independent marked occupancy and weighted cohort search verify all 108 profiles and both real logger episodes.
+2735 5175eae8aa01bf0ffa6883f5542cb168461302bd Independent event-calendar and ordinary physical motion verify 192 scopes, each with 512 three-episode histories and two correction-route conditions.
+2736 d7d75ffd43dd7357b7173c319e21570048be7262 Truth-table history, all observed-stock equivalence partitions, and physically legal word replay agree for every scope.
+2737 699875c19578b8b282d5fd323a776aa72df44830 Independent selection of physical trajectories, input partitions and late common actions agrees in 144 scopes.
+2738 6faa67404265da0320a046999cd8bc46663ad007 All 128 matched scopes verified with exact observation overlap tests, old-load margins, reachable roles, and ordinary Pareto controls.
+2739 3994a53f4f840b5d1be0ccbd4be23e501c9cb8d2 All 1,920 scopes reproduced by independent triplet states, paired error sets and literal common correction tests.
+2740 a67d248acaa7894fa80e15a815428e5bad2619e9 All 576 configurations verified by independent bit-triplet transitions, observation collisions, and real physical delivery deadlines.
+Verified 10 pinned files; all ten independent archive replays passed.
