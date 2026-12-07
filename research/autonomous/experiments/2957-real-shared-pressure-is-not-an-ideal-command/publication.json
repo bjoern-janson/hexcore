@@ -1,0 +1,11 @@
+{
+  "ident": 2957,
+  "slug": "real-shared-pressure-is-not-an-ideal-command",
+  "verdict": "Selective physical conductance suppresses starvation and distinguishes equal aggregate effects",
+  "bundle_sha256": "e2389b57c64ce6cfe6abbc045bd0e7fc8aa680518c8b95cdcc6ea6b7e39c14d3",
+  "bytes": 10749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
