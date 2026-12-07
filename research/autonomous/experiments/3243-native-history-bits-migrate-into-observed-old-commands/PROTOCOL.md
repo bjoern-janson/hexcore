@@ -1,0 +1,3 @@
+# Study 3243 — An exact cut between retaining a live history and borrowing it from old command evidence
+
+Extend Studies 3241 and 3242 to arbitrarily selected late historical launch roles after a sequence of real useful overwrites. Distinguish paying for a persistent command history from the lab evaluator declaring it. Compare lane-local first-displaced part, latest-displaced part, full ordered undo, stored raw history and an exact coding bound. Counting retained bits only with exactly stated external cue. Future epoch requested after progression, not predetermined. Do not recast an ordinary undo log as novel; prove what one genuine old cue removes and what it moves into an observation history.

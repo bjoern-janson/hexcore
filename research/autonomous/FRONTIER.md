@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3242](experiments/3242-native-displaced-live-parts-are-conditional-undo-state/)
+- Latest study: [3243](experiments/3243-native-history-bits-migrate-into-observed-old-commands/)
 - Latest consolidation: [324](consolidations/324.md)
-- Latest evidence SHA-256: `2f399a224f0310ce47ed469284923bb22b898fd6a8fd3b1197086a6fc2413395`
+- Latest evidence SHA-256: `a62f702e5d995ac2b908ac7b3d96e2bda5ed5d3715920eeef1e9ffebd7e4873c`
 
-An unordered pool matched exact address memory on repeated same-lane writes; it recovered only half of physically feasible requests on cross-lane writes. Equal ordinary undo matched a physical rail.
+Without command signs, arbitrary later role recovery costs one bit per old assignment; truthful command history can move that cost outside the medium, while a narrower launch-only interface can physically need less.
 
-**Next study 3243:** Test whether first displaced part in each lane remains sufficient once the late task can request any intermediate launch role after a longer unknown sequence of compulsory replacements, and whether local original-seat return can avoid an explicit epoch tag without hiding constraints.
+**Next study 3244:** Allow a late operator to request a relation between older signs, and test whether a legitimate contact can form a smaller reusable physical quotient without knowing future operator classes. Compare exact ordinary equivalence compression and genuine cost of timely retrieving names or parts.

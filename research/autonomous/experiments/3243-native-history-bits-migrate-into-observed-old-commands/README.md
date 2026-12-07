@@ -1,0 +1,7 @@
+# Study 3243 — Retention can migrate into the supplied command history
+
+For two binary sign lanes with n known-lane overwrites, arbitrary late exact historical roles require n extra retained bits when only the current signs are observable. The sharp bound is the number of variables that a legal late query can see but that neither the current signs nor external cues expose. Fixing external evidence yields a distinct required behavior for each assignment of those missing bits; keeping those bits attains the bound.
+
+If every assigned sign is externally retained and truthfully delivered, only the first displaced value in each touched lane remains necessary in the medium. This moves retention and delivery cost into the exposed command history. Restricting queries to the initial role genuinely lowers the local requirement to at most two bits without that history, but gives up future access to intermediate states. Four writes with all historical epochs admissible require four bits without the cues in every tested lane pattern; with all cues the local width is one or two. An ordinary undo record meets the no-cue bound. This is a fixed-width, exact-storage result under given lane order and timely access, not an end-to-end hardware comparison.
+
+A complete literal partition enumeration independently agrees with the symbolic time-index model in all 1,023 summaries. See FIXTURES.md and sh replay.sh.

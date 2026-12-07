@@ -1,0 +1,11 @@
+{
+  "ident": 3243,
+  "slug": "native-history-bits-migrate-into-observed-old-commands",
+  "verdict": "Exact late role storage is set by the unknown variables the future operation may read",
+  "bundle_sha256": "a62f702e5d995ac2b908ac7b3d96e2bda5ed5d3715920eeef1e9ffebd7e4873c",
+  "bytes": 10352,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
