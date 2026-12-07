@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2892](experiments/2892-true-zero-and-scope-of-old-receipt/)
+- Latest study: [2893](experiments/2893-old-receipt-proved-by-two-real-gates/)
 - Latest consolidation: [289](consolidations/289.md)
-- Latest evidence SHA-256: `80bc468723a5e4caad1904a1744c54837ea662261b3668dab08ca9d925e343e8`
+- Latest evidence SHA-256: `1099c856c4c92576c13644e9381d60a34b3def96ca642c5b752159e94d46d4bf`
 
-A real old same-path receipt can certify new data; lawful old fork gives 54 false admissions if treated identically. Real marker latency trades scope.
+One truly gated serial receipt can replace two markers on some deadlines only at old task/cargo cost; honest independent bypass destroys privilege.
 
-**Next study 2893:** Can a single already-required old receipt cover two needed new branches via actual causal prerequisite structure, and what deadline/bypass costs replace separate markers?
+**Next study 2894:** Can current physical egress stamp the actual route with one stored bit without forcing old work to take an unnecessary path, and does reset remove its value?
