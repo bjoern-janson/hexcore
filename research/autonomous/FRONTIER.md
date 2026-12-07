@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3001](experiments/3001-native-formed-sparse-signal-operations/)
+- Latest study: [3002](experiments/3002-native-correlated-source-restore-repeat/)
 - Latest consolidation: [300](consolidations/300.md)
-- Latest evidence SHA-256: `b1f26dedbf0f670438b383ae5e95dc9252791720908e28c9710e84e70e7087e2`
+- Latest evidence SHA-256: `42b3a0639981f7894027a1ad7a2361056bd850a26f65bb8339332872f10a224d`
 
-Useful old clips can support new exact gate sequences, but fixed and even random equal-stock beat this history-independent request family. Genuine coherent two-write power protects the real held parity.
+Actual equal sources can replace shared line but forced equality erases an independent bit; actual recovery exposes incompatibility of next repeat without new line or existing common source.
 
-**Next study 3002:** Can real prior work's persistent source correlation replace a shared branching link without hiding control, information erasure or lost independent capacity? Test simultaneous and asynchronous old-duty enforcement.
+**Next study 3003:** Can the physical live parity bus's rewritable common mode carry the surrendered bit without extra storage, and which truly unknown later physical operations fail when an old common-mode bit is no longer retained?

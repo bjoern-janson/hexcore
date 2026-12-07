@@ -1,0 +1,11 @@
+{
+  "ident": 3002,
+  "slug": "native-correlated-source-restore-repeat",
+  "verdict": "Copy protects shared operation across16 but erases old value; real record restores B, only8 can repeat A while B held; true new clip or original common-source recovers all.",
+  "bundle_sha256": "42b3a0639981f7894027a1ad7a2361056bd850a26f65bb8339332872f10a224d",
+  "bytes": 27749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
