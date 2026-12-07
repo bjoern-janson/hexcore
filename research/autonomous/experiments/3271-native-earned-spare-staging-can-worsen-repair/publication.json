@@ -1,0 +1,11 @@
+{
+  "ident": 3271,
+  "slug": "native-earned-spare-staging-can-worsen-repair",
+  "verdict": "A real prior delivery can stage a useful spare or strand it",
+  "bundle_sha256": "d4aaec27bc83ea247572357789e90ce176766f36bf7df191b33c7686ec6656ab",
+  "bytes": 32457,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

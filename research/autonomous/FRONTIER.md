@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3270](experiments/3270-native-after-fault-repair-is-not-continuous-ready/)
+- Latest study: [3271](experiments/3271-native-earned-spare-staging-can-worsen-repair/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `d7180a6d6fe0f39ae5a2557a57f6d047cdf99cfcb361f393c67711a977614108`
+- Latest evidence SHA-256: `d4aaec27bc83ea247572357789e90ce176766f36bf7df191b33c7686ec6656ab`
 
-Real nonanticipative policies, simultaneous independent reserve and later physical repair are distinct. Authentic first clue or genuine alternate route can remove different bottlenecks.
+Passive release on an actual old route shortened worst repair in 120 setups but worsened it in 762. Optional same-authority placement can decline to move and preserve the original fallback.
 
-**Next study 3271:** Test whether true old work can progressively form useful spare placement without forecasting future cuts, while preserving old duties and counting authentic dispatch/fit/custody.
+**Next study 3272:** Identify a mechanism for safe optional deposition based on actual motion-authorized components under future authentic faults, and distinguish unchanged eventual reach from a strict deadline guarantee.
