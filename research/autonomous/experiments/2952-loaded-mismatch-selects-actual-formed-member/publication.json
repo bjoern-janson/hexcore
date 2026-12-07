@@ -1,0 +1,11 @@
+{
+  "ident": 2952,
+  "slug": "loaded-mismatch-selects-actual-formed-member",
+  "verdict": "Common signed reaction and actual shared gate replace reading both shapes",
+  "bundle_sha256": "8fb7be616e5dfa65e42968c8ba02a405bfa89c5f41f51870ed4313a477e2f4af",
+  "bytes": 62207,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

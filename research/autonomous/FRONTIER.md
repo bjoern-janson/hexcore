@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2951](experiments/2951-two-independently-finished-bodies-form-new-link/)
+- Latest study: [2952](experiments/2952-loaded-mismatch-selects-actual-formed-member/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `ce833e2ee9f91138ebdda34a166206843af6f4d0ef2d84cefc2fa6af1210053b`
+- Latest evidence SHA-256: `8fb7be616e5dfa65e42968c8ba02a405bfa89c5f41f51870ed4313a477e2f4af`
 
-Two separately work-formed stock pieces genuinely compose a new protected cross-link with a blank brace, but ordinary use matches and late turns cost.
+Signed load and one actual shared stroke replace explicit member selection, but exact ordinary one-shot interlock matches, and independent concurrent responses cost or overshoot.
 
-**Next study 2952:** Can real mismatch loading move the correct physical member without reading both shapes, while one actual energy/abutment prevents an unneeded second simultaneous movement?
+**Next study 2953:** Can already needed local neighbor load interactions and real physical timing supply safe inhibition without a new common arbiter? Test equal arrivals, stale delayed refusal, and both actual required reactions.
