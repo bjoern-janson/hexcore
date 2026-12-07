@@ -1,0 +1,11 @@
+{
+  "ident": 2978,
+  "slug": "first-delivery-can-leave-deferred-physical-side-effect",
+  "verdict": "Real held optionality survives only with capacity, no concurrent old proof",
+  "bundle_sha256": "7fd4d66511fe9b94e391d3b051edcc954eae441ce4836e8b5430178cde51995e",
+  "bytes": 11178,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
