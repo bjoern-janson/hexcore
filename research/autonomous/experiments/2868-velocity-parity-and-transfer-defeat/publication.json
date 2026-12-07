@@ -1,0 +1,11 @@
+{
+  "ident": 2868,
+  "slug": "velocity-parity-and-transfer-defeat",
+  "verdict": "Position retains exact low velocity parity, but one higher bit fails on original and held-out traces.",
+  "bundle_sha256": "80cc6705d2b8a0236a89706fd6d3d2e1c5a822453388fe25be488d2300048a15",
+  "bytes": 20744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

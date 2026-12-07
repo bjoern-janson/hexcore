@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2867](experiments/2867-safe-admission-hidden-feasibility/)
+- Latest study: [2868](experiments/2868-velocity-parity-and-transfer-defeat/)
 - Latest consolidation: [286](consolidations/286.md)
-- Latest evidence SHA-256: `b7443a3eae8c106daec2fac85eae7054a0aa85dd451aee28ce7d425275d15351`
+- Latest evidence SHA-256: `80cc6705d2b8a0236a89706fd6d3d2e1c5a822453388fe25be488d2300048a15`
 
-Position-only safely admits 20/64 instead of all recoverable exact wide cases once feasibility is hidden. Calibrated extra bit restores all; fixed sign restores 46.
+Position encodes velocity parity exactly at this time discretization; proposed next single bit fails even originals. Held-out early wide needs three tested arithmetic bits.
 
-**Next study 2868:** Recover the position-alias velocity spacing as a latent arithmetic law without mandatory table; test transfer on independently chosen changed pulse magnitudes and schedule family.
+**Next study 2869:** Try a real second local position observation under paid latency and known/unknown old force rather than a calibrated velocity encoding.
