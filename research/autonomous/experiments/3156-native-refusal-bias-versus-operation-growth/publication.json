@@ -1,0 +1,11 @@
+{
+  "ident": 3156,
+  "slug": "native-refusal-bias-versus-operation-growth",
+  "verdict": "Actual refusal can bias next physical phase but does not expand simultaneous capability; ordinary local retry matches. True idle neutral preparation trades time.",
+  "bundle_sha256": "a7df63aaff82140a073a76e02a1632224419c53d71df456e05de19c8a567768e",
+  "bytes": 20961,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
