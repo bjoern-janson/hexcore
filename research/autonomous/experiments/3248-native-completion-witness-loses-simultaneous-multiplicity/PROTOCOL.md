@@ -1,0 +1,3 @@
+# Study 3248 — Can a real completion witness compose when old outputs overlap?
+
+Persistent two-lane shared medium after Study 3247. A legal true effective old change would directly toggle relative parity. Test whether a physically formed common completion record can replace a dedicated detector/controller through old cancellations and truly concurrent service, or whether the local witness loses multiplicity. Compare ordinary parity reduction, serial pulses, exact commit bus, one merged completion pulse, and split return sockets at matched authority and costs. Preserve real incumbents and require actual late output.

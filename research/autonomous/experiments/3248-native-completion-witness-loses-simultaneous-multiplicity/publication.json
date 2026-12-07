@@ -1,0 +1,11 @@
+{
+  "ident": 3248,
+  "slug": "native-completion-witness-loses-simultaneous-multiplicity",
+  "verdict": "A combined completion pulse can lose the exact stable effect",
+  "bundle_sha256": "b9122846363b62766a50d93b50767f9f2e08b91924f0a9d0f1d69cdeeba59783",
+  "bytes": 36476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
