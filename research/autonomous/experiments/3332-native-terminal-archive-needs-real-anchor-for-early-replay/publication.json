@@ -1,0 +1,11 @@
+{
+  "ident": 3332,
+  "slug": "native-terminal-archive-needs-real-anchor-for-early-replay",
+  "verdict": "A small terminal archive does not preserve early constructive replay",
+  "bundle_sha256": "599e378730fb42e31893e5d26f9c0e85fe96f440d6541773e14bdf7bcee32802",
+  "bytes": 17559,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
