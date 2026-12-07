@@ -1,0 +1,11 @@
+{
+  "ident": 3368,
+  "slug": "native-pending-move-competition-is-not-a-sufficient-read-trigger",
+  "verdict": "A visible movement fork is not a sufficient trigger for acquiring later task information",
+  "bundle_sha256": "0efa9f92a754e7f89a56c708f8150dfc16bd06ba441bd07e0389be99798880d9",
+  "bytes": 9212,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

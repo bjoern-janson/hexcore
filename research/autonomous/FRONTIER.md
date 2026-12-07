@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3367](experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/)
+- Latest study: [3368](experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/)
 - Latest consolidation: [336](consolidations/336.md)
-- Latest evidence SHA-256: `ec6059ee955b0fd6c48cb5ce9a81bd1009b4533b29e449933bfb042ce84ebf49`
+- Latest evidence SHA-256: `0efa9f92a754e7f89a56c708f8150dfc16bd06ba441bd07e0389be99798880d9`
 
-Across 3906 informed-feasible held-out histories, ternary preview certifies 1920, full old next orientation2612, next extra loaded hop with the small cue3538. Independent literal policy verification defeats unconditional transfer.
+Extra true loaded lookahead certifies 3538 of 3906 feasible holdout histories; restricting it to actual two-move competition drops to3342. True final destination plus small cue reaches3504; full next old stroke plus extra loaded hop reaches3882.
 
-**Next study 3368:** Identify smaller true task cues beyond current contact: immediate return intent, final destination, and granting full next-hop preview only when both current movements physically compete. Compare same exact oracle to avoid mistaking input projection for actuator permission.
+**Next study 3369:** Inspect physically admitted prefixes with zero or one current loaded move. Search for equal-visible cases where an affordable real continuation needs waiting in one world and accepting the only available move in another. Identify which true impending maintenance visibility removes aliases.

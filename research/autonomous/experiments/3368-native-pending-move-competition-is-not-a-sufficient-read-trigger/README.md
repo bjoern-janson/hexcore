@@ -1,0 +1,3 @@
+# Study 3368 — Two enabled moves are not the only reason to read ahead
+
+In the independently frozen holdout, an always available extra true loaded hop plus the narrow old cue certifies 3,538 cases. Reading that hop only when both current movements are physically enabled certifies 3,342. A genuinely declared final destination with the narrow cue reaches 3,504; a real return flag reaches 2,716. Full next old orientation plus one additional actual loaded hop reaches 3,882 of 3,906 feasible histories. Ordinary exact policies, not a copied heuristic, score each field. Real visibility, gating, occupancy and later actuation are separate.

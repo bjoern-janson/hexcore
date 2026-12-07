@@ -1,0 +1,2 @@
+# Study 3368 — Can genuine return or destination rights replace a longer instruction preview?
+Use the independent held-out motifs where the small maintenance cue alone failed. Test whether a physically declared intention to return, or true final destination, is enough without supplying all upcoming loaded movements. Also test whether real contention can decide when to acquire the stronger preview. Strong ordinary exact contingent planning remains baseline.
