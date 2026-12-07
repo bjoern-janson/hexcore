@@ -1,0 +1,11 @@
+3091 3f6884e0b990cb333d7e8c4442b25635f7502a65 6144 actual old episodes and 2048 persistent checkpoints independently replayed using literal simple paths, distinct-pair edge matching, and active-link cuts
+3092 ff4d3c2e8a981c966b975b9e10d485a69df53af2 76110 native occupancy-time records, 46080 original productive arrivals and 12 real incompatible contacts independently replayed
+3093 20842c4c24e906377c26286c166d7a9cd28d9c63 14175 native records independently checked, including every hold and displaced endpoint
+3094 c951635aa42f1f268af83d8d2bd4c95b78a8df5a 1492992 literal time/resource/actuation completions independently checked by forward scheduled-state enumeration
+3095 675c89a165461c5fa551e2bea91f18dc70403196 24300 independently reconstructed native receipt, closed-lock, local displacement and old retirement states
+3096 4f5eefd52d86c6ae046744694960fb46d35a0e3f 278100 concrete old release, stored material, competition and native timed restoration cases independently validated
+3097 7f2910e7d252e0a1cd01b2e4160a36811c335144 97200 exact native travel, old cargo and late duty completions independently validated with literal release/attach/bind/drive ticks
+3098 13a33f1ce176f2aab00ff54ef80bddd5b70abf5a 23328 exact inherited-capacity, orientation and occupied-timeline verdicts independently verified
+3099 674b7334dec86ca352710910a13b304675986bf8 18468 finite original-body/face/capability timelines verified with independent legal working-surface and holding tests
+3100 8cd6c269f7a01ed5641f34fe4bf7b2c33f78af84 2160 exact native body/mount calendars plus 206 prospective inherently different all-world decisions independently verified
+Verified 50 pinned files; all ten independent archive replays passed.

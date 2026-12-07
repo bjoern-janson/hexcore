@@ -1,0 +1,207 @@
+{
+  "base": "82e6dba0a7befb332de49240ce4ff5cf0353685d",
+  "tree": "6c5101c4e7563610707e07ddadae738693b57159",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3091-native-contact-formed-live-six-patch-network/PROTOCOL.md",
+      "git_blob_sha1": "f7b2d75df71e562207fffaf96313ff5376feaaf7"
+    },
+    {
+      "path": "research/autonomous/experiments/3091-native-contact-formed-live-six-patch-network/README.md",
+      "git_blob_sha1": "f03fef67bf7f829ad8b15a5075c5ff32fd8f56da"
+    },
+    {
+      "path": "research/autonomous/experiments/3091-native-contact-formed-live-six-patch-network/checks.json",
+      "git_blob_sha1": "ac568dfbde20ba8fb381307237baaecd9a70488b"
+    },
+    {
+      "path": "research/autonomous/experiments/3091-native-contact-formed-live-six-patch-network/evidence.zip",
+      "git_blob_sha1": "3f6884e0b990cb333d7e8c4442b25635f7502a65"
+    },
+    {
+      "path": "research/autonomous/experiments/3091-native-contact-formed-live-six-patch-network/publication.json",
+      "git_blob_sha1": "a32e53456b5a35db33f688abae20555ff25370b2"
+    },
+    {
+      "path": "research/autonomous/experiments/3092-native-asynchronous-half-contact-formation/PROTOCOL.md",
+      "git_blob_sha1": "3569529a10cd9f4b1b7a7b6ed089e7e1631e06d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3092-native-asynchronous-half-contact-formation/README.md",
+      "git_blob_sha1": "39e42b2688474dbfe43d45fc1cbf4b54f7561ae4"
+    },
+    {
+      "path": "research/autonomous/experiments/3092-native-asynchronous-half-contact-formation/checks.json",
+      "git_blob_sha1": "64bd0b2e49908dbfef906fb1c84af08847a1690b"
+    },
+    {
+      "path": "research/autonomous/experiments/3092-native-asynchronous-half-contact-formation/evidence.zip",
+      "git_blob_sha1": "ff4d3c2e8a981c966b975b9e10d485a69df53af2"
+    },
+    {
+      "path": "research/autonomous/experiments/3092-native-asynchronous-half-contact-formation/publication.json",
+      "git_blob_sha1": "03d7937190e835cdca35a61008d054241a93ccc5"
+    },
+    {
+      "path": "research/autonomous/experiments/3093-native-contact-reclaims-physical-half-without-clock/PROTOCOL.md",
+      "git_blob_sha1": "b64d08e413fa841bd7905a28527260b2c1348dc5"
+    },
+    {
+      "path": "research/autonomous/experiments/3093-native-contact-reclaims-physical-half-without-clock/README.md",
+      "git_blob_sha1": "1fad2ab792134c7f75810eb66d213f97bc52f23f"
+    },
+    {
+      "path": "research/autonomous/experiments/3093-native-contact-reclaims-physical-half-without-clock/checks.json",
+      "git_blob_sha1": "d184a489e9a23d4e7f77499c8e64f89b0970c889"
+    },
+    {
+      "path": "research/autonomous/experiments/3093-native-contact-reclaims-physical-half-without-clock/evidence.zip",
+      "git_blob_sha1": "20842c4c24e906377c26286c166d7a9cd28d9c63"
+    },
+    {
+      "path": "research/autonomous/experiments/3093-native-contact-reclaims-physical-half-without-clock/publication.json",
+      "git_blob_sha1": "7ad18b56d08658759673a9c2bd629fbac58b4ed8"
+    },
+    {
+      "path": "research/autonomous/experiments/3094-native-quiet-half-actual-new-visitor/PROTOCOL.md",
+      "git_blob_sha1": "acf045d6202f8fbe373cb9a5b8f24e61df198eb1"
+    },
+    {
+      "path": "research/autonomous/experiments/3094-native-quiet-half-actual-new-visitor/README.md",
+      "git_blob_sha1": "943cf0669f87ba53c6fa64760a30462779b749fc"
+    },
+    {
+      "path": "research/autonomous/experiments/3094-native-quiet-half-actual-new-visitor/checks.json",
+      "git_blob_sha1": "c03b2b6caf031b3770075dced9321cf072445b9c"
+    },
+    {
+      "path": "research/autonomous/experiments/3094-native-quiet-half-actual-new-visitor/evidence.zip",
+      "git_blob_sha1": "c951635aa42f1f268af83d8d2bd4c95b78a8df5a"
+    },
+    {
+      "path": "research/autonomous/experiments/3094-native-quiet-half-actual-new-visitor/publication.json",
+      "git_blob_sha1": "afde61863cde32d6999aa388d3761ece8cf90fe9"
+    },
+    {
+      "path": "research/autonomous/experiments/3095-native-far-closed-refusal-and-later-release/PROTOCOL.md",
+      "git_blob_sha1": "918e403c0e8c32f514b7f951a4d9ed838c86f238"
+    },
+    {
+      "path": "research/autonomous/experiments/3095-native-far-closed-refusal-and-later-release/README.md",
+      "git_blob_sha1": "3575f3521c6dfd1dca6cfa893390b4a2103769de"
+    },
+    {
+      "path": "research/autonomous/experiments/3095-native-far-closed-refusal-and-later-release/checks.json",
+      "git_blob_sha1": "a7a30c23cedc3efa093f1d8d0624e3b547667b6f"
+    },
+    {
+      "path": "research/autonomous/experiments/3095-native-far-closed-refusal-and-later-release/evidence.zip",
+      "git_blob_sha1": "675c89a165461c5fa551e2bea91f18dc70403196"
+    },
+    {
+      "path": "research/autonomous/experiments/3095-native-far-closed-refusal-and-later-release/publication.json",
+      "git_blob_sha1": "468aa2cd53d1f9f3430532caff693a7eb34ae92d"
+    },
+    {
+      "path": "research/autonomous/experiments/3096-native-off-endpoint-dormant-real-half/PROTOCOL.md",
+      "git_blob_sha1": "02ae960fa84d368a068775d4ecb3114686a8d515"
+    },
+    {
+      "path": "research/autonomous/experiments/3096-native-off-endpoint-dormant-real-half/README.md",
+      "git_blob_sha1": "a5ff52392596e3fc2741ef25cb02faaa12ee7a98"
+    },
+    {
+      "path": "research/autonomous/experiments/3096-native-off-endpoint-dormant-real-half/checks.json",
+      "git_blob_sha1": "188a2f84a17c02ee5607ffb25978f2c3bf0b8de7"
+    },
+    {
+      "path": "research/autonomous/experiments/3096-native-off-endpoint-dormant-real-half/evidence.zip",
+      "git_blob_sha1": "4f5eefd52d86c6ae046744694960fb46d35a0e3f"
+    },
+    {
+      "path": "research/autonomous/experiments/3096-native-off-endpoint-dormant-real-half/publication.json",
+      "git_blob_sha1": "01aa06b3b07f030b8515e2c64a9d34007231f8ea"
+    },
+    {
+      "path": "research/autonomous/experiments/3097-native-mandatory-piggyback-dormant-restoration/PROTOCOL.md",
+      "git_blob_sha1": "0b326c89356ab1fa1cb3bcbb9f84e68d8b825ad2"
+    },
+    {
+      "path": "research/autonomous/experiments/3097-native-mandatory-piggyback-dormant-restoration/README.md",
+      "git_blob_sha1": "5a14214c06aedfde23f09ae5f995ade5711082f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3097-native-mandatory-piggyback-dormant-restoration/checks.json",
+      "git_blob_sha1": "6dd7bc343448c6fc2070da4747fbe1640e8c3402"
+    },
+    {
+      "path": "research/autonomous/experiments/3097-native-mandatory-piggyback-dormant-restoration/evidence.zip",
+      "git_blob_sha1": "7f2910e7d252e0a1cd01b2e4160a36811c335144"
+    },
+    {
+      "path": "research/autonomous/experiments/3097-native-mandatory-piggyback-dormant-restoration/publication.json",
+      "git_blob_sha1": "9343321addc5a55cb94b822475ad295f61fb6bed"
+    },
+    {
+      "path": "research/autonomous/experiments/3098-native-dual-function-live-old-parcel/PROTOCOL.md",
+      "git_blob_sha1": "7c57ed533ce5236366ce295a91776b0885409831"
+    },
+    {
+      "path": "research/autonomous/experiments/3098-native-dual-function-live-old-parcel/README.md",
+      "git_blob_sha1": "cc94abce9583aa74440f8b6257544d39203ce747"
+    },
+    {
+      "path": "research/autonomous/experiments/3098-native-dual-function-live-old-parcel/checks.json",
+      "git_blob_sha1": "a3aae1b4fede7bfa5d5de3863efd18a3c39115b5"
+    },
+    {
+      "path": "research/autonomous/experiments/3098-native-dual-function-live-old-parcel/evidence.zip",
+      "git_blob_sha1": "13a33f1ce176f2aab00ff54ef80bddd5b70abf5a"
+    },
+    {
+      "path": "research/autonomous/experiments/3098-native-dual-function-live-old-parcel/publication.json",
+      "git_blob_sha1": "920eaa28f666d18713e89c164a136ff0ce88798f"
+    },
+    {
+      "path": "research/autonomous/experiments/3099-native-dual-face-versus-joint-channels/PROTOCOL.md",
+      "git_blob_sha1": "43961de8603f7e979890cbfebcb3e8ecda8c723b"
+    },
+    {
+      "path": "research/autonomous/experiments/3099-native-dual-face-versus-joint-channels/README.md",
+      "git_blob_sha1": "484bd0fd12e17b3b8fe1474bdf06ca89922640a1"
+    },
+    {
+      "path": "research/autonomous/experiments/3099-native-dual-face-versus-joint-channels/checks.json",
+      "git_blob_sha1": "717f72143d6d8fc85bb23ac95f657c605c8507ea"
+    },
+    {
+      "path": "research/autonomous/experiments/3099-native-dual-face-versus-joint-channels/evidence.zip",
+      "git_blob_sha1": "674b7334dec86ca352710910a13b304675986bf8"
+    },
+    {
+      "path": "research/autonomous/experiments/3099-native-dual-face-versus-joint-channels/publication.json",
+      "git_blob_sha1": "99dd278383f3118a1ddb52e432c426408e362671"
+    },
+    {
+      "path": "research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/PROTOCOL.md",
+      "git_blob_sha1": "77af51d0f4ac6e2f1916d3f9d7193f8ef76ceb21"
+    },
+    {
+      "path": "research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/README.md",
+      "git_blob_sha1": "31d484320bfb6301300fecb765bf4be117e431e1"
+    },
+    {
+      "path": "research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/checks.json",
+      "git_blob_sha1": "f4b2361acd03d4cf0cef7ee9e7202df478e8b35c"
+    },
+    {
+      "path": "research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/evidence.zip",
+      "git_blob_sha1": "8cd6c269f7a01ed5641f34fe4bf7b2c33f78af84"
+    },
+    {
+      "path": "research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/publication.json",
+      "git_blob_sha1": "912925db5b3e9fd09eb7c5224c7f2e3a93d21119"
+    }
+  ],
+  "count": 50
+}

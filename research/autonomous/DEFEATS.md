@@ -911,3 +911,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire waiting for full identification as essential to all movement and a sensor at an informative event as adequate if its actual report is late (3087–3088).
 - Retire local sensing as uniquely necessary in the stronger actuation regime, and treating initial placement as equivalent to an extra late drive opportunity (3089–3090).
 - Retire this ring-sensing family as an independent developmental mechanism. Keep the bounded material, timing, and residual-choice results.
+
+## 310: retaining more parked structure is not guaranteed developmental capacity
+- Retire contact-only latch as architectural novelty on matched ordinary tie and defeat by degree-matched fixed placement. Known real async counterparts remove rendezvous but not endpoint capital, timing, or stale geometry (3091–3092).
+- Retire clock-free expiry as zero-cost maintenance and quietly retained halves as necessarily ready. Real incoming displacement is a new task-dependent physical action (3093–3094).
+- Retire truthful current lock as a permanent proof when an old real release is a newly admissible operation. Off-endpoint physical retention can preserve some options but must pay bay and reconstruction scope (3095–3096).
+- Retire spare cargo and buffer as implied by an ordinary returning trip, and one occupied body as two independently usable degrees of freedom without true compatibility (3097–3098).
+- Retire two labels/two faces as automatically two live match channels or a repeated quota. Composition with a live old socket can lose majority of storage-only guarantees (3099–3100).
