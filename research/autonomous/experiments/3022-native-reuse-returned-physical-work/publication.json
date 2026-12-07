@@ -1,0 +1,11 @@
+{
+  "ident": 3022,
+  "slug": "native-reuse-returned-physical-work",
+  "verdict": "Fungible charge discards job label, real types/capacity stay; every pooled trace equals ordinary regeneration; no unique mechanism.",
+  "bundle_sha256": "5b6535b4aa353fa3e1f95f0c12127aa32cfa55ef53becea3c63d1ef2310fc695",
+  "bytes": 45744,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

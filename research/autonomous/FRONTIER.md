@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3021](experiments/3021-native-return-pulse-rotor-defeat/)
+- Latest study: [3022](experiments/3022-native-reuse-returned-physical-work/)
 - Latest consolidation: [302](consolidations/302.md)
-- Latest evidence SHA-256: `c577ae123c86aebd36ccb512f2ef84bbb56954745cb49941dc36348700a538fd`
+- Latest evidence SHA-256: `5b6535b4aa353fa3e1f95f0c12127aa32cfa55ef53becea3c63d1ef2310fc695`
 
-Actual returned work can actuate local route changes, but ordinary local rotor matches every result and changed workloads never meet both real deadlines.
+Fungible returned work can legitimately lose its command tag while keeping capacity; ordinary exact regeneration matches. Type and time make source pooling nonmonotone.
 
-**Next study 3022:** Retire the rotor branch. Ask whether genuine co-repair can create a shareable physical operation with no supplied new command encoding, and whether it survives actual combined duties and an unfamiliar target under comparable conventional controls.
+**Next study 3023:** Find a genuine constructive transfer test where physical placement can preserve different later operations without identifying them, rather than tune a return or simple buffer.
