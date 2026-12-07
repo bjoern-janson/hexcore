@@ -1,0 +1,11 @@
+{
+  "ident": 2922,
+  "slug": "two-real-passes-cancel-old-phase",
+  "verdict": "52 rapid vs40 delayed true return, old phase common-mode cancellation costs second real move; standard reversible echo matches.",
+  "bundle_sha256": "d7714f7e6ffc79d59bfe721210e761641f9ad4b2b320e381ec25ca7b153650c4",
+  "bytes": 35840,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
