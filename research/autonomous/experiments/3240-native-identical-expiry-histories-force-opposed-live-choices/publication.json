@@ -1,0 +1,11 @@
+{
+  "ident": 3240,
+  "slug": "native-identical-expiry-histories-force-opposed-live-choices",
+  "verdict": "Identical truthful coarse histories can require opposite actions",
+  "bundle_sha256": "33c5648c318375f1702dda1f5e73fd2baf0e71bf75f3328cac399bafa7a81b22",
+  "bytes": 15176,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
