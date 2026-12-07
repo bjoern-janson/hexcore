@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3057](experiments/3057-native-old-pulse-powers-state-write/)
+- Latest study: [3058](experiments/3058-native-actual-reset-energy-write/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `cf6dfd6aa90537811613ef6cf3a69ab093df549b3c05ddf894a786bcde7dc444`
+- Latest evidence SHA-256: `2db3290c9ac481dc898f230ab50c2c486b05b59cee687826bbf44e7b6ddd8851`
 
-Same useful pulse can power state formation only from physically available old tolerance; unchanged waveform removes its saving.
+Post-output old reset can redirect real paid energy without changing active waveform, but it does not preserve original value through independent amplitude ambiguity.
 
-**Next study 3058:** Check if an obligatory post-service reset can instead release genuine paid stored energy to power a write after the old output, preserving actual old waveform and new current deadline.
+**Next study 3059:** Check whether a genuinely earlier necessary reference pulse cancels only common attenuation with actual energy and load paid separately. Test independent histories and true delayed above-rated cases.

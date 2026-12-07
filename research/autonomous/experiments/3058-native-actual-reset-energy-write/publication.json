@@ -1,0 +1,11 @@
+{
+  "ident": 3058,
+  "slug": "native-actual-reset-energy-write",
+  "verdict": "Real post-service reset can power a latch without loading live waveform; missing data distinction or late reset defeats.",
+  "bundle_sha256": "2db3290c9ac481dc898f230ab50c2c486b05b59cee687826bbf44e7b6ddd8851",
+  "bytes": 150427,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
