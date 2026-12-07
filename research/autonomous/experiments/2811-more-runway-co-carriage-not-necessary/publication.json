@@ -1,0 +1,11 @@
+{
+  "ident": 2811,
+  "slug": "more-runway-co-carriage-not-necessary",
+  "verdict": "Physical convergence can enable shared movement without expanding the feasible set.",
+  "bundle_sha256": "17452cf82634f7c507e30f85f6bf7b8c86c19056860ba15c50575ee3199162b3",
+  "bytes": 293620,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2810](experiments/2810-active-old-packet-cannot-reach-new-port/)
+- Latest study: [2811](experiments/2811-more-runway-co-carriage-not-necessary/)
 - Latest consolidation: [281](consolidations/281.md)
-- Latest evidence SHA-256: `c38bca32a7d918a765c36d0e4072ccb09d5b41d2eefda423f82d5487ee4a4c9a`
+- Latest evidence SHA-256: `17452cf82634f7c507e30f85f6bf7b8c86c19056860ba15c50575ee3199162b3`
 
-Useful work makes physically new interfaces, but spends others. Portable late time eliminates speculation, actual path+feed can compose, and old cargo without a useful rendezvous adds nothing.
+Extended horizon gives thousands of genuine useful shared trigger paths, yet no new reachable outputs. A feasibility tie does not prove equal cost.
 
-**Next study 2811:** Challenge the co-carriage null with just enough independent real runway beyond the old edge. Freeze larger lead/obstruction scopes and test reachable one-signal co-work against ordinary identical payload routing, then decide whether to pivot substrates rather than tune the same fixture.
+**Next study 2812:** Price minimum dedicated trigger hops for identical successful outputs, same deadline and real tile budget. Compare actual paid old co-carriage bit with cheapest independent schedule and a paid-sample control.
