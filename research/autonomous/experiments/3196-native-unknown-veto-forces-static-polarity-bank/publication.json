@@ -1,0 +1,11 @@
+{
+  "ident": 3196,
+  "slug": "native-unknown-veto-forces-static-polarity-bank",
+  "verdict": "Unknown old veto imposes exact fixed singleton-bank thresholds under restricted real actuators",
+  "bundle_sha256": "e185d48a27cfd8818ad4453e8a55eb6a79e663a34c45e2394b626d8ffee77fcd",
+  "bytes": 14427,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
