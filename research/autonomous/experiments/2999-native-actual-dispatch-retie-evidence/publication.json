@@ -1,0 +1,11 @@
+{
+  "ident": 2999,
+  "slug": "native-actual-dispatch-retie-evidence",
+  "verdict": "930 real same-epoch qualified vs fixed root155; one actual follow-on slide makes728 stale and440 ambiguous despite observed gate word.",
+  "bundle_sha256": "bf9fb186d04e42357d2efce047ff3b00bee9652386bc3f8c63e17034fc283735",
+  "bytes": 16903,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

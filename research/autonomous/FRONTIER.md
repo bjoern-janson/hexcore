@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2998](experiments/2998-native-known-side-staging-restoration/)
+- Latest study: [2999](experiments/2999-native-actual-dispatch-retie-evidence/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `7e4c46562911414987c3050e06b6d07a309bde621c19fa703ab83bbc1367cc57`
+- Latest evidence SHA-256: `bf9fb186d04e42357d2efce047ff3b00bee9652386bc3f8c63e17034fc283735`
 
-Actual staging can put the cut on a known side without a separate read, but costs slides and may permanently remove a return path.
+Useful ordinary arrival can provide positioning and correct side at same epoch, but depends on genuine actuation location and becomes stale under ongoing useful work.
 
-**Next study 2999:** Can real already-owed delivery stage the cut without those extra movements? Limit credit to authenticated current arrival, then test genuine intervening work and timely completion.
+**Next study 3000:** Compose two actual topology reties. Determine when one late true motion parity can still close both missing live reference changes and when an independent old completion receipt or more authority is indispensable.
