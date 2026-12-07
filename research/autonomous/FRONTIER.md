@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2999](experiments/2999-native-actual-dispatch-retie-evidence/)
+- Latest study: [3000](experiments/3000-native-two-retie-parity-composition/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `bf9fb186d04e42357d2efce047ff3b00bee9652386bc3f8c63e17034fc283735`
+- Latest evidence SHA-256: `f4fb06d88e7d5f6c0707d83c30302498d1cb437a74fe23a076a82d56a6430034`
 
-Useful ordinary arrival can provide positioning and correct side at same epoch, but depends on genuine actuation location and becomes stale under ongoing useful work.
+One lateness-safe parity does not compose across two changes unless their transported actions coincide; real routed intermediate side evidence restores exact order.
 
-**Next study 3000:** Compose two actual topology reties. Determine when one late true motion parity can still close both missing live reference changes and when an independent old completion receipt or more authority is indispensable.
+**Next consolidation 300:** Consolidate verified 2991–3000, match the independently frozen Study 2353 retrospective to physical two-change composition, and select the next discriminating developmental architecture rather than vary the same fixture.

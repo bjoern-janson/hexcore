@@ -1,0 +1,11 @@
+{
+  "ident": 3000,
+  "slug": "native-two-retie-parity-composition",
+  "verdict": "Both true variants one parity12/120; only same transported pair survives. Actual equal-duration opposite orders; authentic one-side receipt+parity120.",
+  "bundle_sha256": "f4fb06d88e7d5f6c0707d83c30302498d1cb437a74fe23a076a82d56a6430034",
+  "bytes": 23284,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

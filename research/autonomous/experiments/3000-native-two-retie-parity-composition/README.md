@@ -1,0 +1,7 @@
+# Study 3000 — Two changes defeat a single true parity unless their effects coincide
+
+One true late parity works across a single hidden chart change; it is not generally composable across two. For both actual second-change variants, one parity resolves only **12 of 120** possible measured intermediate products. Those are exactly the cases where the first correction, transported by the middle motion, is the same transposition as the second correction. In the other 108, histories can have the same measured directional word, same true slide parity and same final vacancy but different tray order. The independent replay also equalizes their actual duration with real silent inverse moves. So adding an elapsed clock would not solve these counterexamples.
+
+An authenticated side receipt for either one of the two reties, plus true parity, correctly decodes all 120 in each variant. This is a conditional resource comparison: a physically valid existing delivery sometimes provides that receipt, not guaranteed availability. The proof uses genuine realized order, not a fictional pair of arbitrary switches. The construction generated all 120 actual intermediate register elements and independently replayed 960 full physical histories. Equal middle transpositions collapse one degree of freedom, while different transported corrections restore it. Never credit this decoder for creating physical paths, appointments or continuous service.
+
+Run `sh replay.sh` (Python 3 only).
