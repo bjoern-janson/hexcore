@@ -1,0 +1,11 @@
+{
+  "ident": 2808,
+  "slug": "real-trigger-needs-propagation",
+  "verdict": "Real lead, directly reused graph, and late physical storage remain priced.",
+  "bundle_sha256": "262171f3660745d2988d2ebf17181db105853cdac05fd49bc5d7442688226de7",
+  "bytes": 335760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
