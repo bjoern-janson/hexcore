@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3165](experiments/3165-native-cancelable-preaction-under-hidden-scope/)
+- Latest study: [3166](experiments/3166-native-neutral-prime-versus-typed-under-scope/)
 - Latest consolidation: [316](consolidations/316.md)
-- Latest evidence SHA-256: `75a118aa4dd08bd84f6e01712c4e0f274903e771fcac160381521a3a6754b1ba`
+- Latest evidence SHA-256: `47146060b325e55c79737bdebbd5eabd5f80d734ebe7895a803daa2d54fb7d42`
 
-Cancelable actuator prep buys real timing at an occupied device and actual release cost; ordinary matched exact ties.
+Genuinely neutral powered prep preserves alternatives but mating/expiry often erase gain versus physical typed prep. Ordinary same neutral matches.
 
-**Next study 3166:** Try genuine fungible neutral pre-instruction force from an old useful return, transferable to either already legal post-notice scope. Compare same availability typed prep, real mating cost, held in flight, physical cut and ordinary matched coupling.
+**Next study 3167:** Try real typed incumbent scope contact selecting one locally prepared first gate before remote recognition. Compare actual two alternatives, one shared prepared gate, ordinary local selector and remote latency without hidden scope access.
