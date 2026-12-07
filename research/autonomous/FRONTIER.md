@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3077](experiments/3077-native-consumed-ready-scope-held-action/)
+- Latest study: [3078](experiments/3078-native-occupied-action-as-code/)
 - Latest consolidation: [307](consolidations/307.md)
-- Latest evidence SHA-256: `c341a508ebc9a7e552807ebef8837bd371cac3062466b3aca9bfa07c2c23727c`
+- Latest evidence SHA-256: `d3b581942a1ff269afa5d08ad63942be8d3d7add4d92789edb70666b462f3022`
 
-Executing first genuine action can erase the physical context needed for a second; actual observable occupancy sometimes preserves it.
+Old service-equivalent placement can encode future actionable scope without separate label, under complete early evidence and stable observable geometry.
 
-**Next study 3078:** Check if an earlier required service-equivalent placement can deliberately write a useful physical context without prediction and where occupying the site consumes the needed future option.
+**Next study 3079:** Separate necessary exposure of old occupancy from necessary preservation of its label by testing whether lawful physical relocation transfers context while keeping service live.

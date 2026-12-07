@@ -1,0 +1,11 @@
+{
+  "ident": 3078,
+  "slug": "native-occupied-action-as-code",
+  "verdict": "Visible synthesized actual old placement can replace numeric labels but consumes authority; exact causal placement ties.",
+  "bundle_sha256": "d3b581942a1ff269afa5d08ad63942be8d3d7add4d92789edb70666b462f3022",
+  "bytes": 15957,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
