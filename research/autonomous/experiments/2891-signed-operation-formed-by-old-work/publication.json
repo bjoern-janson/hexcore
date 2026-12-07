@@ -1,0 +1,11 @@
+{
+  "ident": 2891,
+  "slug": "signed-operation-formed-by-old-work",
+  "verdict": "36/576 exact composed new signed comparisons, none without both; ordinary assembled superposition exact.",
+  "bundle_sha256": "549e89e31d112fa43f3a289ae78da59dd9d391464e4bbe63057285ec0ea3e1cb",
+  "bytes": 10305,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
