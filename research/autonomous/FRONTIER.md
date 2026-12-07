@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3194](experiments/3194-native-earned-signed-gate-transfers-across-target-masks/)
+- Latest study: [3195](experiments/3195-native-rekeyable-gate-bank-versus-old-standby/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `b18c8c5cd1ec066e57db1e43e55ea82ad6fea6041d80f5e4862c17028323a2c7`
+- Latest evidence SHA-256: `344fcf92ffa1b38c5b58d4e6a2a25035a89c782b3baba1029e69ff263b39a8d8`
 
-Compiled coset transfer lets any physically mounted mixed polarity work without predicting the requested one, unless true continuous old scope forbids a required generator.
+One rekeyable can replace four fixed orientations only with paid clock and no old standby; strict old readiness needs two mutable or five fixed seats.
 
-**Next study 3195:** Compare the smallest fixed versus finitely rekeyable physical mixed-actuator banks under unexpected old branch scope, including real contact steps and fixed old standby co-use.
+**Next study 3196:** Generalize the exact fixed-bank threshold to n protected controls; distinguish known old scope from unknown future veto and static seat count from actuation complexity.

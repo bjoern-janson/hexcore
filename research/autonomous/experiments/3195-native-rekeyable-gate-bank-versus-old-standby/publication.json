@@ -1,0 +1,11 @@
+{
+  "ident": 3195,
+  "slug": "native-rekeyable-gate-bank-versus-old-standby",
+  "verdict": "Rekeying reduces installed copies only while paying time and preserving true old standby",
+  "bundle_sha256": "344fcf92ffa1b38c5b58d4e6a2a25035a89c782b3baba1029e69ff263b39a8d8",
+  "bytes": 23796,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
