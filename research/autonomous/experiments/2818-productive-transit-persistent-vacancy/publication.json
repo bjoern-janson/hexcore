@@ -1,0 +1,11 @@
+{
+  "ident": 2818,
+  "slug": "productive-transit-persistent-vacancy",
+  "verdict": "Contact-retained geometry transfers despite some training failures, but ordinary fixed one-vacancy control wins under matched held-out planning.",
+  "bundle_sha256": "9f0b6d17d660278009124d8d29695bddd85c45597b92247d6faa84b61fd15621",
+  "bytes": 15674,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

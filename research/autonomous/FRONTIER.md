@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2817](experiments/2817-paid-vacancy-vs-atomic-motion/)
+- Latest study: [2818](experiments/2818-productive-transit-persistent-vacancy/)
 - Latest consolidation: [281](consolidations/281.md)
-- Latest evidence SHA-256: `b0c9cffb4ec3448323c37c62f85262e9d5d6ccf5b4b6ab480564129e0cfc4f9f`
+- Latest evidence SHA-256: `9f0b6d17d660278009124d8d29695bddd85c45597b92247d6faa84b61fd15621`
 
-Ordinary detours recovered 42 of 234 direct-motion atomic-only cases. A purpose-placed cell recovered up to another 146; the best fixed coordinate only 33. Ordinary geometry explains benefits.
+Production can leave useful durable geometry even after failure, but fixed installed vacancy beat all formative arms, and nothing was learned beyond a door state.
 
-**Next study 2818:** Leave the single-retrofit sweep. Design a repeated developmental history where paid productive traffic can leave one persistent vacancy provision, then test composition under reversal and unseen paired jobs without foreknowledge; compare reset, matched static provision, random and ordinary adaptive local controls.
+**Next study 2819:** Challenge persistent door/cradle readiness with a held old access commitment and then an unforeseen different waypoint or opposite traffic while the same cradle is occupied. Explicitly compare standing reach, concurrent actual traffic and rollback without making memory mean mere speculative door selection.
