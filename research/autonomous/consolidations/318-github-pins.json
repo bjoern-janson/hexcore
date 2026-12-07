@@ -1,0 +1,207 @@
+{
+  "base": "ca8b588bd750edc7fcaaa1c28daba42c25af7be5",
+  "tree": "d5e009db1b37ca3d979de73c6f6844b0af99d737",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3171-native-revlib-hwb4-under-live-weight/PROTOCOL.md",
+      "git_blob_sha1": "07f4fc4cc8f202b7aa0f9a2ef3f713e9fc8d1f45"
+    },
+    {
+      "path": "research/autonomous/experiments/3171-native-revlib-hwb4-under-live-weight/README.md",
+      "git_blob_sha1": "917c04b943eb270d32c5b1b669065b7bba83b9e0"
+    },
+    {
+      "path": "research/autonomous/experiments/3171-native-revlib-hwb4-under-live-weight/checks.json",
+      "git_blob_sha1": "b667a89b1c5d3e3ff8cb68ab1ffd28c751854191"
+    },
+    {
+      "path": "research/autonomous/experiments/3171-native-revlib-hwb4-under-live-weight/evidence.zip",
+      "git_blob_sha1": "3d5bfc40d35b8c3a4432d6ed50dac3ef2b699f99"
+    },
+    {
+      "path": "research/autonomous/experiments/3171-native-revlib-hwb4-under-live-weight/publication.json",
+      "git_blob_sha1": "b96200a32ba67b85b27307c78d942676d7a6c3f7"
+    },
+    {
+      "path": "research/autonomous/experiments/3172-native-conservative-dirty-aux-layer-obstruction/PROTOCOL.md",
+      "git_blob_sha1": "318c0f59ba40743c2df043c155184de698b187f3"
+    },
+    {
+      "path": "research/autonomous/experiments/3172-native-conservative-dirty-aux-layer-obstruction/README.md",
+      "git_blob_sha1": "6e1e44f5820d9702135d65eefc48ae73c6833271"
+    },
+    {
+      "path": "research/autonomous/experiments/3172-native-conservative-dirty-aux-layer-obstruction/checks.json",
+      "git_blob_sha1": "e4e359ed3e65ee99f4b13f268b12b15de63960b6"
+    },
+    {
+      "path": "research/autonomous/experiments/3172-native-conservative-dirty-aux-layer-obstruction/evidence.zip",
+      "git_blob_sha1": "0a72a2ae7552de91f1c7f158fda42635137992c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3172-native-conservative-dirty-aux-layer-obstruction/publication.json",
+      "git_blob_sha1": "7584ae0c0d52e05353614434450a3aea0faa641f"
+    },
+    {
+      "path": "research/autonomous/experiments/3173-native-prepared-auxiliary-conservative-construction/PROTOCOL.md",
+      "git_blob_sha1": "0f119c4ab5a10f011e6837476195609dfbe4b851"
+    },
+    {
+      "path": "research/autonomous/experiments/3173-native-prepared-auxiliary-conservative-construction/README.md",
+      "git_blob_sha1": "d6befac7456083e37a439597aa326fed6cf3eb09"
+    },
+    {
+      "path": "research/autonomous/experiments/3173-native-prepared-auxiliary-conservative-construction/checks.json",
+      "git_blob_sha1": "e34c1a2c1ccb38b90d7ec60cb651e343a5febdfe"
+    },
+    {
+      "path": "research/autonomous/experiments/3173-native-prepared-auxiliary-conservative-construction/evidence.zip",
+      "git_blob_sha1": "9273fa1a6b7739060d96d436e0f2e182693e2ae0"
+    },
+    {
+      "path": "research/autonomous/experiments/3173-native-prepared-auxiliary-conservative-construction/publication.json",
+      "git_blob_sha1": "9ad26da22d3011271ab1544bfd51e76afa18bd9f"
+    },
+    {
+      "path": "research/autonomous/experiments/3174-native-minimum-scratch-under-protected-controls/PROTOCOL.md",
+      "git_blob_sha1": "d87d566e57ab117d5c46c3fa49c4b847ef3412fa"
+    },
+    {
+      "path": "research/autonomous/experiments/3174-native-minimum-scratch-under-protected-controls/README.md",
+      "git_blob_sha1": "2f2d48167a147e759f0be4dea8ba427557bee472"
+    },
+    {
+      "path": "research/autonomous/experiments/3174-native-minimum-scratch-under-protected-controls/checks.json",
+      "git_blob_sha1": "4dd85b4b76835379cdf5369e8cf2bab40c71f0e7"
+    },
+    {
+      "path": "research/autonomous/experiments/3174-native-minimum-scratch-under-protected-controls/evidence.zip",
+      "git_blob_sha1": "1f2255564ccf1441c8fa58ecc7fac12443027758"
+    },
+    {
+      "path": "research/autonomous/experiments/3174-native-minimum-scratch-under-protected-controls/publication.json",
+      "git_blob_sha1": "54c307514b349ae869274b0e6a4d92a93decb70e"
+    },
+    {
+      "path": "research/autonomous/experiments/3175-native-correlated-old-receipts-as-prepared-scratch/PROTOCOL.md",
+      "git_blob_sha1": "f43d3aef06c0ebfcab0c123e36ed461bde73a393"
+    },
+    {
+      "path": "research/autonomous/experiments/3175-native-correlated-old-receipts-as-prepared-scratch/README.md",
+      "git_blob_sha1": "560ec0d983b682af4c2e996bae836b378ae4c12d"
+    },
+    {
+      "path": "research/autonomous/experiments/3175-native-correlated-old-receipts-as-prepared-scratch/checks.json",
+      "git_blob_sha1": "aba2e1c8aeeb045b4ea9c626fecc13869b7ba031"
+    },
+    {
+      "path": "research/autonomous/experiments/3175-native-correlated-old-receipts-as-prepared-scratch/evidence.zip",
+      "git_blob_sha1": "3706f5056ce1e275a6244b987e8ad3027aa4084c"
+    },
+    {
+      "path": "research/autonomous/experiments/3175-native-correlated-old-receipts-as-prepared-scratch/publication.json",
+      "git_blob_sha1": "099111f1ea1110b02d4723415f96c20accd388ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3176-native-opaque-returned-match-sensing-versus-use/PROTOCOL.md",
+      "git_blob_sha1": "4ee0f8cb8adaa82ec247c9aea3c7103108c5ce66"
+    },
+    {
+      "path": "research/autonomous/experiments/3176-native-opaque-returned-match-sensing-versus-use/README.md",
+      "git_blob_sha1": "e6355ff54f7a582740b0c305d8521c7f9001382d"
+    },
+    {
+      "path": "research/autonomous/experiments/3176-native-opaque-returned-match-sensing-versus-use/checks.json",
+      "git_blob_sha1": "e2bc8781f6d52916bf976950f04d76ebc39c260d"
+    },
+    {
+      "path": "research/autonomous/experiments/3176-native-opaque-returned-match-sensing-versus-use/evidence.zip",
+      "git_blob_sha1": "b436e67676ba7865e12d92d57e15bb117d9052c8"
+    },
+    {
+      "path": "research/autonomous/experiments/3176-native-opaque-returned-match-sensing-versus-use/publication.json",
+      "git_blob_sha1": "2066f063c862a0130b0be12917e6e5af80c3fe24"
+    },
+    {
+      "path": "research/autonomous/experiments/3177-native-odd-cycle-within-real-comparison-components/PROTOCOL.md",
+      "git_blob_sha1": "59d7ba312b7d65275aacb3a22430b8ebeda10497"
+    },
+    {
+      "path": "research/autonomous/experiments/3177-native-odd-cycle-within-real-comparison-components/README.md",
+      "git_blob_sha1": "ca9788a7bca23bcf41923e5cb86788fdcaa42da5"
+    },
+    {
+      "path": "research/autonomous/experiments/3177-native-odd-cycle-within-real-comparison-components/checks.json",
+      "git_blob_sha1": "70b06d998448870996046060d4c75f463ac72c5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3177-native-odd-cycle-within-real-comparison-components/evidence.zip",
+      "git_blob_sha1": "4831c4b350092fb558e9844c4e0bce8a8c10d212"
+    },
+    {
+      "path": "research/autonomous/experiments/3177-native-odd-cycle-within-real-comparison-components/publication.json",
+      "git_blob_sha1": "0e30def0970cc400bb71f7adfc5641d9ff938637"
+    },
+    {
+      "path": "research/autonomous/experiments/3178-native-two-disjoint-equalities-composition-criterion/PROTOCOL.md",
+      "git_blob_sha1": "aff53b208ccb79cae17feaa5720005fe8174b52b"
+    },
+    {
+      "path": "research/autonomous/experiments/3178-native-two-disjoint-equalities-composition-criterion/README.md",
+      "git_blob_sha1": "24051c8ac9de180735a6033c33a6a2485cf444b9"
+    },
+    {
+      "path": "research/autonomous/experiments/3178-native-two-disjoint-equalities-composition-criterion/checks.json",
+      "git_blob_sha1": "2aa7d3c557f5e3cb2b9f4b8544a3ee9929e99060"
+    },
+    {
+      "path": "research/autonomous/experiments/3178-native-two-disjoint-equalities-composition-criterion/evidence.zip",
+      "git_blob_sha1": "09185286e9e6acf5d0e32655dd783e4dd788c214"
+    },
+    {
+      "path": "research/autonomous/experiments/3178-native-two-disjoint-equalities-composition-criterion/publication.json",
+      "git_blob_sha1": "702cee1a172a4080d722dcd97abb9a19eaa1b9ae"
+    },
+    {
+      "path": "research/autonomous/experiments/3179-native-two-pair-sensing-time-and-disjoint-surfaces/PROTOCOL.md",
+      "git_blob_sha1": "12bdf65193c4a7e4dcf7ebe45d6a24cc95a944b4"
+    },
+    {
+      "path": "research/autonomous/experiments/3179-native-two-pair-sensing-time-and-disjoint-surfaces/README.md",
+      "git_blob_sha1": "89d08110253cc6fed18f5475c19a92bec48fea40"
+    },
+    {
+      "path": "research/autonomous/experiments/3179-native-two-pair-sensing-time-and-disjoint-surfaces/checks.json",
+      "git_blob_sha1": "19853fddf60c26bcadef4f40d4a86608a5355a4c"
+    },
+    {
+      "path": "research/autonomous/experiments/3179-native-two-pair-sensing-time-and-disjoint-surfaces/evidence.zip",
+      "git_blob_sha1": "baddd4a085b23f23d0b3eba9b0472aea6bb6e6aa"
+    },
+    {
+      "path": "research/autonomous/experiments/3179-native-two-pair-sensing-time-and-disjoint-surfaces/publication.json",
+      "git_blob_sha1": "298ea955b30cc5084ca935a5bb3088c10fb2193f"
+    },
+    {
+      "path": "research/autonomous/experiments/3180-native-one-real-comparison-bridge-and-late-choice/PROTOCOL.md",
+      "git_blob_sha1": "e5b211d9298c157a0fcaa47eca3924ac95085f0b"
+    },
+    {
+      "path": "research/autonomous/experiments/3180-native-one-real-comparison-bridge-and-late-choice/README.md",
+      "git_blob_sha1": "d12c10e9615922f3e5a4473b6de0cdca4aa9ed25"
+    },
+    {
+      "path": "research/autonomous/experiments/3180-native-one-real-comparison-bridge-and-late-choice/checks.json",
+      "git_blob_sha1": "0200d00ed2fa7d6b24368c8fe08b9472c5904379"
+    },
+    {
+      "path": "research/autonomous/experiments/3180-native-one-real-comparison-bridge-and-late-choice/evidence.zip",
+      "git_blob_sha1": "a3b0c869a800acd7718861ac7088253e28a3da3a"
+    },
+    {
+      "path": "research/autonomous/experiments/3180-native-one-real-comparison-bridge-and-late-choice/publication.json",
+      "git_blob_sha1": "b2508ff9148a673c28a31d770717069fdbb1add6"
+    }
+  ],
+  "count": 50
+}

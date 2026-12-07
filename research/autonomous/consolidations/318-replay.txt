@@ -1,0 +1,11 @@
+3171 3d5bfc40d35b8c3a4432d6ed50dac3ef2b699f99 12 four-bit target/authority cases; independent bounded right-composition balls and exact parity certificates verified
+3172 0a72a2ae7552de91f1c7f158fda42635137992c6 9 literal gate/target parity tables; all dirty fail, all nonzero clean sizes permit some algebraic extension only, matching real mixed extra directly
+3173 9273fa1a6b7739060d96d436e0f2e182693e2ae0 all 16 data worlds in each literal prepared/cut trajectory; exact partial-input distance balls through 4 gates and affine two-site route exclusion
+3174 1f2255564ccf1441c8fa58ecc7fac12443027758 whole-world continuous proof timelines, exact both-live one-line affine exclusion and two equal unknown seeds independently checked
+3175 3706f5056ce1e275a6244b987e8ad3027aa4084c 3780 exact returned-correlated resource/timing cases independently checked with literal live old signal trajectories
+3176 b436e67676ba7865e12d92d57e15bb117d9052c8 160 optimal comparison/usable-route budgets plus 384 literal selected auxiliary trajectories
+3177 4831c4b350092fb558e9844c4e0bce8a8c10d212 4204 graph pairs; independent bipartition/BFS, explicit comparison fibers and tight finite budget where configured
+3178 09185286e9e6acf5d0e32655dd783e4dd788c214 1102 actual graph fixtures; every binary seed matching checked independently by combinations, and structural vertex/triangle obstruction tied exactly
+3179 baddd4a085b23f23d0b3eba9b0472aea6bb6e6aa 24 literal adaptive and fixed joint-selection frontiers verified including real disjoint comparison authority
+3180 a3b0c869a800acd7718861ac7088253e28a3da3a 32 exact bridge placement and alternative timing cases independently verified by deadline-bounded observation-fiber policies
+Verified 50 pinned files; all ten independent archive replays passed.

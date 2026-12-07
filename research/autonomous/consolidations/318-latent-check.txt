@@ -1,0 +1,2 @@
+32 balanced unique observation/action graph pairs and 64 primary verdicts per mode independently checked
+retrospective actual pair / identifiable; prospective unchanged/real at overhead4 [32, 0, 0, 16]

@@ -960,3 +960,8 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Nominally universal supply implies continuous old scope (3161); serialized update can mimic truly atomic pair under old parity (3162); positive-only conjugation can stand in for legitimate signed access while old AND sees every commit (3163).
 - Final compatibility ensures an affordable common prefix under unknown scope (3164); theoretical cancellation, mating or a favorable notion of free warm-up is genuine hardware authority (3165–3166); physical local cue proves remote timely completed result (3167).
 - Conditional shape safe under the parity/AND pair remains safe under extra raw x scope or serial writes (3168); a true old read is authoritative for an arbitrarily later changing use (3169); version-only safety refusal is constructive recovery (3170). Equal ordinary models all tie.
+
+## 318: Known preparation and actual physically usable matching are distinct
+- Independently authored target conserving weight is not equivalent to pure coordinate rotation, nor same-weight foil as ordinary gate reach (3171); arbitrarily many dirty lines restored do not fix fixed gate parity, and a clean sign-compatible partial map does not synthesize itself (3172).
+- One useful part can be temporarily borrowed only if it is not also owed as a raw live observable (3173–3174); two separately true readings need not be equal and equal bodies may not be legally reusable (3175).
+- Genuine known pair premises require both real comparison and real fit, not either alone (3176–3177); guaranteed singles are not two disjoint simultaneous roles (3178); exact topology proof doesn't pay sensor clock, or override cut (3179–3180).
