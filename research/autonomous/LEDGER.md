@@ -3450,3 +3450,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3032 | Work-paid stationary authority still does not beat serial command and confirmation | 576 histories, equal across all arms including hindsight park. | [Study](experiments/3032-native-work-carried-park-defeat/) |
 | 3033 | Ordinary covering-walk bound on serial first repair | Exact covering walk plus n, n=4 square H7; actual crossed contact H5. | [Study](experiments/3033-native-serial-rewire-cover-bound/) |
 | 3034 | Useful crossings pay for evidence only while its scope holds | Stable32, delayed/global16, independent0; ordinary ties and fixed wins some. | [Study](experiments/3034-native-useful-crossing-coverage-validity/) |
+| 3035 | Generic continuity can bypass identity, not real typed supply | Formed 252 generic joint equals truth; same-count best270, all typed guaranteed0. | [Study](experiments/3035-native-substitutable-service-formed-reserve/) |
