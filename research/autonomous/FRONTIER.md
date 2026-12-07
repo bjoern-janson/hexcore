@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3338](experiments/3338-native-local-contact-limits-can-reduce-required-palette/)
+- Latest study: [3339](experiments/3339-native-correlated-deliveries-separate-online-code-from-any-one-view/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `4910d0c9c1f1ed9d1650bb996400b1e28f3f482b4d87a8a52a4c365fcd709435`
+- Latest evidence SHA-256: `bc0fcab568b964086b399cbf4ad10f0b62e1a61805a2bb787014c7f05b02706f`
 
-Across 1356 verified scopes a known genuine cap can reduce palette; the tight symmetric cap saves labels in 48 contexts. Not knowing the cap restores the larger code. Disclosing run state does not improve counts here, and observation-fiber lower bounds remain tight.
+Three actual old prefixes form pairwise confusable histories across two real later delivery scopes, though any one observed end aliases at most two. The smallest prospective archive needs three labels in that witness, and the full exact family peaks at four.
 
-**Next study 3339:** Use genuine indivisible positive/negative old delivery strokes of one or two scales, not arbitrary synthetic observation subsets. Test whether a single prospective code under unannounced correlated ending alternatives can need more labels than even the largest single observed end fiber. Contrast one known cassette, actual later mode disclosure and full direction read.
+**Next study 3340:** Freeze C334 matched latent and forward work before 3340 scoring. Reuse all genuine cassette contexts where prospective coloring exceeds per-observation fiber. Compare conditional and worst-case archive size when direction is reliably revealed, only conditionally revealed, actually unavailable before an independent deadline, or available through reused authentic work. Preserve the same physical costs and no foreknowledge of eventual availability.

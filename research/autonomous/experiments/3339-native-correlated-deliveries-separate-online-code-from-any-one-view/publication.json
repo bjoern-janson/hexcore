@@ -1,0 +1,11 @@
+{
+  "ident": 3339,
+  "slug": "native-correlated-deliveries-separate-online-code-from-any-one-view",
+  "verdict": "A real future delivery can force more retained labels than any one read needs",
+  "bundle_sha256": "bc0fcab568b964086b399cbf4ad10f0b62e1a61805a2bb787014c7f05b02706f",
+  "bytes": 16305,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

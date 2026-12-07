@@ -1,0 +1,2 @@
+# Study 3339 — Correlated actual endings can make a joint archive larger than any one read suggests
+Reuse the same geared medium and two actual start snapshots. Replace unrestricted future motion with an actual incumbent delivery cassette that advances one or two steps, in an independently demanded direction, before the next read. Test the smallest prospective code before the causal scope is known. Compare exact ordinary confusability coloring and fixed revealed cassettes, not a deliberately weak decoder.
