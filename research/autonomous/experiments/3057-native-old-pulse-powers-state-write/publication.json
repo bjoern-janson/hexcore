@@ -1,0 +1,11 @@
+{
+  "ident": 3057,
+  "slug": "native-old-pulse-powers-state-write",
+  "verdict": "Old pulse supports real write with series or parallel loads only using genuine output margin; unchanged old waveform defeats both.",
+  "bundle_sha256": "cf6dfd6aa90537811613ef6cf3a69ab093df549b3c05ddf894a786bcde7dc444",
+  "bytes": 53205,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
