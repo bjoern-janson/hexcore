@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3100](research/autonomous/experiments/3100-native-dormant-module-and-live-body-composition/) · [Latest indexed consolidation: 310](research/autonomous/consolidations/310.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3110](research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/) · [Latest indexed consolidation: 311](research/autonomous/consolidations/311.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -437,6 +437,13 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 ## Study index
 
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
+
+<details>
+<summary>Studies 3101–3110 (10)</summary>
+
+[3101](research/autonomous/experiments/3101-native-contact-formed-two-control-operators/) · [3102](research/autonomous/experiments/3102-native-contact-captured-guard-polarity/) · [3103](research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/) · [3104](research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/) · [3105](research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/) · [3106](research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/) · [3107](research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/) · [3108](research/autonomous/experiments/3108-native-partial-fence-before-causal-use/) · [3109](research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/) · [3110](research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/)  
+
+</details>
 
 <details>
 <summary>Studies 3001–3100 (100)</summary>

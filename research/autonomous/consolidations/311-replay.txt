@@ -1,0 +1,11 @@
+3101 3795bc3c1b0deb83fe68588e926e728b391ea790 1920 persistent truth-table and work checkpoints, 6144 genuine old training visits, independently checked by enumerating physical routes on each input
+3102 ba66e94003e843c08988bf1cac14735989e0a05d 2240 precise checkpoint truth/propagation values and 7168 real source encounters independently checked
+3103 c3023530bc76e994b2162156b7e5ce6fced9ea17 2240 held-out joint truth/propagation values and 7168 real lane-specific old encounters independently checked
+3104 598060673392f69a667b21ead6a5dbd7888465c0 12288 exact time-dependent endpoint function/work verdicts independently verified with literal per-tick occupancy and propagation
+3105 6ebfecfeb26603bd49350597a7171b10a46e8c1f 786432 exact causal endpoint decisions and physical unit-accounting rows independently verified; unchanged references match on 131072 applicable fields
+3106 8b1e48388e6ca4cc9c0c8e8f4aa54f8cedf86040 172032 exact stale/fresh fields independently reconstructed from true path layers and physical branch timing
+3107 208ffa5dac315b9bf62c19354e79431d14d25bf6 9216 installed-queue deadline tables and 44064 literal old/control transmission assignments independently checked
+3108 eea54c631d5eaae0fa59623897d50eb3e91fb729 245760 native partial/admission-hold endpoint-mask records verified with literal timestamps tracked on both physical traces
+3109 120b2da5d8de5f1a12b9d7da517a0cbd368f7a33 768 exact parity/unate and resource-limited whole-layout reconstructions verified by selecting real gate sites first and enumerating independent native paths
+3110 12c5ed1cf7f01302706ef99017c6e26559dee2ca 18432 exact two-phase old-live/cross-input world timelines independently verified; both archived directions checked with no hidden A release time
+Verified 50 pinned files; all ten independent archive replays passed.

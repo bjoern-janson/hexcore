@@ -1,0 +1,207 @@
+{
+  "base": "a042a22383ec854b2bad85036ede75200c0cb107",
+  "tree": "c94bf892a798685f037a7020baaa04d1e55a9970",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3101-native-contact-formed-two-control-operators/PROTOCOL.md",
+      "git_blob_sha1": "f88e3b678d826ca5549c15cdbea106afb366f647"
+    },
+    {
+      "path": "research/autonomous/experiments/3101-native-contact-formed-two-control-operators/README.md",
+      "git_blob_sha1": "c4f2c9643207a03d0ee8e98ad5697285f684fbcb"
+    },
+    {
+      "path": "research/autonomous/experiments/3101-native-contact-formed-two-control-operators/checks.json",
+      "git_blob_sha1": "cec56d755e8b427343e0baf22fb8254877149b2e"
+    },
+    {
+      "path": "research/autonomous/experiments/3101-native-contact-formed-two-control-operators/evidence.zip",
+      "git_blob_sha1": "3795bc3c1b0deb83fe68588e926e728b391ea790"
+    },
+    {
+      "path": "research/autonomous/experiments/3101-native-contact-formed-two-control-operators/publication.json",
+      "git_blob_sha1": "0801814cf1a715f594e1a04b93e662802b1c77aa"
+    },
+    {
+      "path": "research/autonomous/experiments/3102-native-contact-captured-guard-polarity/PROTOCOL.md",
+      "git_blob_sha1": "242cd6a312a8e67b8659d594489716136c023fd7"
+    },
+    {
+      "path": "research/autonomous/experiments/3102-native-contact-captured-guard-polarity/README.md",
+      "git_blob_sha1": "48d3f9eec9205d05c2719a657d46dda9430aada6"
+    },
+    {
+      "path": "research/autonomous/experiments/3102-native-contact-captured-guard-polarity/checks.json",
+      "git_blob_sha1": "7d5cc51c76a4ca30863f59f99a91f810d37f8bbe"
+    },
+    {
+      "path": "research/autonomous/experiments/3102-native-contact-captured-guard-polarity/evidence.zip",
+      "git_blob_sha1": "ba66e94003e843c08988bf1cac14735989e0a05d"
+    },
+    {
+      "path": "research/autonomous/experiments/3102-native-contact-captured-guard-polarity/publication.json",
+      "git_blob_sha1": "1a57e9bfd032a1377d6a82c25fa966b07b302e60"
+    },
+    {
+      "path": "research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/PROTOCOL.md",
+      "git_blob_sha1": "4c1c2e30fc837bbe265f50f9fa763b736fa095d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/README.md",
+      "git_blob_sha1": "5b51df091b8320052a3691efa1f5263b5d1611b5"
+    },
+    {
+      "path": "research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/checks.json",
+      "git_blob_sha1": "6394f364382fb11d7b410301b8aa427e452993cf"
+    },
+    {
+      "path": "research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/evidence.zip",
+      "git_blob_sha1": "c3023530bc76e994b2162156b7e5ce6fced9ea17"
+    },
+    {
+      "path": "research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/publication.json",
+      "git_blob_sha1": "bcbf573397cf8a25b4a929de1dc81bc1379e3b56"
+    },
+    {
+      "path": "research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/PROTOCOL.md",
+      "git_blob_sha1": "5c32bc91d47027b35f123e0a379038b18ce1eae3"
+    },
+    {
+      "path": "research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/README.md",
+      "git_blob_sha1": "f6e3713620ed5fb88b0e64cc83abfeaf763efb9d"
+    },
+    {
+      "path": "research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/checks.json",
+      "git_blob_sha1": "a14047ac196aab29c6c1a906bd1382e4734c5957"
+    },
+    {
+      "path": "research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/evidence.zip",
+      "git_blob_sha1": "598060673392f69a667b21ead6a5dbd7888465c0"
+    },
+    {
+      "path": "research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/publication.json",
+      "git_blob_sha1": "befab0ffc75177458af474057f37aa3e6e8ecdfb"
+    },
+    {
+      "path": "research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/PROTOCOL.md",
+      "git_blob_sha1": "3e983bcb2cf7fbce59fb6b3a52cb040b50d73141"
+    },
+    {
+      "path": "research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/README.md",
+      "git_blob_sha1": "23b378716e408b38650f853d3dd6979fd076f2f0"
+    },
+    {
+      "path": "research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/checks.json",
+      "git_blob_sha1": "3c70c7d95b34cc0fd43701403401fa0802f930c3"
+    },
+    {
+      "path": "research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/evidence.zip",
+      "git_blob_sha1": "6ebfecfeb26603bd49350597a7171b10a46e8c1f"
+    },
+    {
+      "path": "research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/publication.json",
+      "git_blob_sha1": "6cbc024cc15322c036b2a69d914dcb2ffab09381"
+    },
+    {
+      "path": "research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/PROTOCOL.md",
+      "git_blob_sha1": "95d9f1dd7fae7fcec6942abcaf80c136a278abdf"
+    },
+    {
+      "path": "research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/README.md",
+      "git_blob_sha1": "f68bde0da882524fbfb1ac4dc54d335c0a6181c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/checks.json",
+      "git_blob_sha1": "f884ef046d96dfc199cdd5d188d36113870fff01"
+    },
+    {
+      "path": "research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/evidence.zip",
+      "git_blob_sha1": "8b1e48388e6ca4cc9c0c8e8f4aa54f8cedf86040"
+    },
+    {
+      "path": "research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/publication.json",
+      "git_blob_sha1": "0b1829b3802212265e5be562537ec54b5693d795"
+    },
+    {
+      "path": "research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/PROTOCOL.md",
+      "git_blob_sha1": "1c0634fcd2f6ec7278d35297eefebf664c39f9e8"
+    },
+    {
+      "path": "research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/README.md",
+      "git_blob_sha1": "58f0bdaf781d02695180931353148776319fd224"
+    },
+    {
+      "path": "research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/checks.json",
+      "git_blob_sha1": "86db265e8021473412f5fed6da15d9b6f137d1bb"
+    },
+    {
+      "path": "research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/evidence.zip",
+      "git_blob_sha1": "208ffa5dac315b9bf62c19354e79431d14d25bf6"
+    },
+    {
+      "path": "research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/publication.json",
+      "git_blob_sha1": "37ebb2ef4d3373318494d73aba0f8145daa4afc4"
+    },
+    {
+      "path": "research/autonomous/experiments/3108-native-partial-fence-before-causal-use/PROTOCOL.md",
+      "git_blob_sha1": "287d858f4fbe6eccfaa7866ed312afe5908047ee"
+    },
+    {
+      "path": "research/autonomous/experiments/3108-native-partial-fence-before-causal-use/README.md",
+      "git_blob_sha1": "ae428639617e86f781d76626dc150a311dc22fe2"
+    },
+    {
+      "path": "research/autonomous/experiments/3108-native-partial-fence-before-causal-use/checks.json",
+      "git_blob_sha1": "651ae5414b7651e47fd68f2ced2bf7716fb6e008"
+    },
+    {
+      "path": "research/autonomous/experiments/3108-native-partial-fence-before-causal-use/evidence.zip",
+      "git_blob_sha1": "eea54c631d5eaae0fa59623897d50eb3e91fb729"
+    },
+    {
+      "path": "research/autonomous/experiments/3108-native-partial-fence-before-causal-use/publication.json",
+      "git_blob_sha1": "de2aff18752b52a02b3a82d3bc9ffb8df7fa179a"
+    },
+    {
+      "path": "research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/PROTOCOL.md",
+      "git_blob_sha1": "424705dc6501a38e6452b06b3513afe98e06fca6"
+    },
+    {
+      "path": "research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/README.md",
+      "git_blob_sha1": "9269954ccb77b40c9e5d53c311cd41c585dabbba"
+    },
+    {
+      "path": "research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/checks.json",
+      "git_blob_sha1": "fd0d78fbb23b6701d370e7be7e05048a4017ce93"
+    },
+    {
+      "path": "research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/evidence.zip",
+      "git_blob_sha1": "120b2da5d8de5f1a12b9d7da517a0cbd368f7a33"
+    },
+    {
+      "path": "research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/publication.json",
+      "git_blob_sha1": "efe46d7e58a11da3e2326f45e44e0ba59c558669"
+    },
+    {
+      "path": "research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/PROTOCOL.md",
+      "git_blob_sha1": "aa569534704f211964fdea81b8257238060a8c1a"
+    },
+    {
+      "path": "research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/README.md",
+      "git_blob_sha1": "b44e80580a6f3cbdc2040fbfc60d99a50a125bc0"
+    },
+    {
+      "path": "research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/checks.json",
+      "git_blob_sha1": "87c52dd85b7cf50f5ea828c8af24e2c3fb9c0c39"
+    },
+    {
+      "path": "research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/evidence.zip",
+      "git_blob_sha1": "12c5ed1cf7f01302706ef99017c6e26559dee2ca"
+    },
+    {
+      "path": "research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/publication.json",
+      "git_blob_sha1": "663a547b5334b8c1068bcdaaa674fcaa0d80aec7"
+    }
+  ],
+  "count": 50
+}

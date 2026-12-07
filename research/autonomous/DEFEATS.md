@@ -918,3 +918,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire truthful current lock as a permanent proof when an old real release is a newly admissible operation. Off-endpoint physical retention can preserve some options but must pay bay and reconstruction scope (3095–3096).
 - Retire spare cargo and buffer as implied by an ordinary returning trip, and one occupied body as two independently usable degrees of freedom without true compatibility (3097–3098).
 - Retire two labels/two faces as automatically two live match channels or a repeated quota. Composition with a live old socket can lose majority of storage-only guarantees (3099–3100).
+
+## 311: operator composition still needs physical semantics, refresh and branch state
+- Retire "real contact composed a table" as evidence it invented native guard law. Polarity and lane can be chosen through productive events but require actual independent pin apparatus and ordinary matching controls (3101–3103).
+- Retire eliminating an explicit guard as eliminating its operation. Full staffed competing occupancy does the same work; sparse or transient bodies lose real coverage (3104).
+- Retire passive guard state as intrinsically fresh and a truthful issued invalidation as timely received. Real refresh travel, status cuts and old traffic determine the option (3105–3107).
+- Retire a single global halt as necessary when truly early physical scoped isolation is admitted, without treating that capability as free (3108).
+- Retire static one-sign-per-input as sufficient for passive parity and individual reach sets as one layout. Timed sequential state can reproduce the truth result, paying time and actual working geometry (3109–3110).

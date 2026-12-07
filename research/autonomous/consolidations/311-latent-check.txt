@@ -1,0 +1,2 @@
+original parity-shaped / one-guard-passive exact reconstruction: [2, 0]
+4 primary archival parity witness/bounded impossibility decisions independently checked
