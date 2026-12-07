@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3192](experiments/3192-native-exact-causal-scheduling-of-earned-actuator/)
+- Latest study: [3193](experiments/3193-native-durable-passive-seats-versus-live-drive/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `9bb4092ebcf506d7245a806381a5fba1e4f2a7eba09124cbbbb1a3c0978bb6e0`
+- Latest evidence SHA-256: `012c99bfdd9aabebc1f4eebb9de86e3b3a9875b08a833c3bdb9ff71192e0f972`
 
-Exact cohort-constrained scheduling preserves the physical saving from a shared stroke. Even offline separately paid installation trails causal fitted geometry; ordinary same geometry ties.
+Physical seat persistence avoids reattachment in four timed cases but often loses range; true continuous service remains constrained by driven or precharged resources.
 
-**Next study 3193:** Try physically separating durable formed geometry from mobile actuation authority, keeping the first seat after the required cam departs. Price any passive anchor, real energy path and simultaneous obligation; compare ordinary shared drive and independent stock.
+**Next study 3194:** Stop retuning the drive geometry. Test if required physically directional old encounters can form signed actuation authority that transfers to genuinely unfamiliar Boolean requests without target labels or rewriting continuously protected controls.

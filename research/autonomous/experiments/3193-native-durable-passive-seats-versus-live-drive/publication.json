@@ -1,0 +1,11 @@
+{
+  "ident": 3193,
+  "slug": "native-durable-passive-seats-versus-live-drive",
+  "verdict": "Passive seats retain physical readiness, not dual active power",
+  "bundle_sha256": "012c99bfdd9aabebc1f4eebb9de86e3b3a9875b08a833c3bdb9ff71192e0f972",
+  "bytes": 33679,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
