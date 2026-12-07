@@ -1,0 +1,11 @@
+2961 64baed8521b34279b3a59281537c71ff50e7c418 Independently checked 2400 actual old vacancy migrations and 136800 later reach/distance cases with original vacancy restored and physical original output protected when required.
+2962 e83465d4988917d248ef009502e27c78011d1dbb Independently checked 54000 new borrowed vacancy distances, including real early return and original carrier identity.
+2963 a96c6cd04f45293e69ab88d63fb6bc2d70d69790 Independently checked 1980 two-stage contingent boundary classes with complete ordinary movement, actual late-motion and both hold variants.
+2964 cbf240f775f43533a47a4e70e53f534451308734 Independently checked 1200 physically returned checkpoint and unforeseen read families; all early choices precede probe disclosure.
+2965 1a0f94466dbbb7787e4b47370ec4a88bcd15ac2f Independently checked 1200 physical network/audit policy cases and every charged carrier reach; future audit labels never choose installation.
+2966 1cf498b618c4f10778740d957a95fd15a2ff2163 Independently checked 1500 physical network/audit policy cases after identical genuinely isolated first phase; both opening and carrier movement charged.
+2967 c38d81f51b6be17f385767293b10679b573f1ccc Independently checked 768 causal sensing/placement policy cases against full literal pose replay and all attainable hidden histories.
+2968 e78f8ce884f7d26f27e1e1a55a57ac8839ff3ec7 Independently checked 1152 actual coded state classes and paid timing choices against full literal move replay.
+2969 3bd1a40cd7ccf31a1339832534767d69f939be13 Independently checked 480 observer/case families including exact legal collision witnesses and paid repair policy scope.
+2970 46509021465e1e9661bbdcacae3f35bc41e40908 Independently checked 420 observer/case families, prior marks and actual neutral extra movements with restored payload.
+Verified 10 pinned files; all ten independent archive replays passed.

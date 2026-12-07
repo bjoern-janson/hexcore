@@ -1,0 +1,8 @@
+Independently checked 420 observer/case families, prior marks and actual neutral extra movements with restored payload.
+0 actual neutral excursions 5184 collision families [3540, 1020, 660, 0, 0, 0, 0]
+4 guaranteed [1260, 3780, 4140, 4140, 4140, 4140, 4140]
+8 guaranteed [1620, 4140, 4140, 4380, 4380, 4380, 4380]
+1 actual neutral excursions 1056 collision families [0, 0, 0, 0, 0, 0, 0]
+4 guaranteed [720, 720, 720, 720, 720, 720, 720]
+8 guaranteed [900, 900, 900, 900, 900, 900, 900]
+factored old checkpoints 240 actual changes 6240
