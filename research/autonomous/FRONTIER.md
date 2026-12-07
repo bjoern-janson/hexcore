@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3044](experiments/3044-native-work-carried-live-lead/)
+- Latest study: [3045](experiments/3045-native-reuse-acquired-live-operator/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `104627217a9031c3d9db906af7917b379c451082a47ae048767ce29dcc80094d`
+- Latest evidence SHA-256: `3a5ab4970f6ec6eef1cd41702993e6d1e155852ee32cf544ad2639c9f9aefea2`
 
-Known correlated recurrence lets real old work pay prepositioning; independent cuts and newly separated write reach retain the paid motion lower bound.
+Live shared expression can remove some raw drive, but only with real selector scope, timing and further output headroom.
 
-**Next study 3045:** Eliminate the remaining mobile-lead refinements. Test whether a genuinely acquired same-medium operator can reduce raw input fanout by preserving its actual current output as a computational intermediate, and when intermediate retention displaces rather than removes physical drive/read cost.
+**Next study 3046:** Check exactly how much physical selector coupling is necessary. A true conditional raw fallback on unknown/reconfigured selectors may preserve useful overlap without common shaft, but it costs control and continued compatible drive.

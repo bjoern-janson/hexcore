@@ -3460,3 +3460,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3042 | A fungible real reservoir can lose one outlet in shared geometry | Pooled1600 vs typed200 joint, single outlet exact, ordinary matches. | [Study](experiments/3042-native-pooled-live-write-reserve/) |
 | 3043 | Paid cold moving lead can replace a second fixed outlet if continuity fits | Dual75 at H7; one-tick lead H8; two-tick H9; fixed singleton0. | [Study](experiments/3043-native-cold-outlet-reconnection/) |
 | 3044 | Actual return can carry cold support, no gain on independent robust future | Narrow supported H5 slice 200 vs100; independently cut/split worst-case unchanged. | [Study](experiments/3044-native-work-carried-live-lead/) |
+| 3045 | Acquired live logic can act as a genuine intermediate subject to scope | Shared 864 vs664, independent536 matched; ordinary reuse exact; stale/late defeats. | [Study](experiments/3045-native-reuse-acquired-live-operator/) |

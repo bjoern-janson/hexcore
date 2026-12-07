@@ -1,0 +1,11 @@
+{
+  "ident": 3045,
+  "slug": "native-reuse-acquired-live-operator",
+  "verdict": "A true live reusable output gives 864 vs direct664 under physically shared selectors; independent/reconfigured selectors defeat; ordinary exact CSE matches.",
+  "bundle_sha256": "3a5ab4970f6ec6eef1cd41702993e6d1e155852ee32cf544ad2639c9f9aefea2",
+  "bytes": 179265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
