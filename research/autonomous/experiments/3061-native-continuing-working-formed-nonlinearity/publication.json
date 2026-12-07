@@ -1,0 +1,11 @@
+{
+  "ident": 3061,
+  "slug": "native-continuing-working-formed-nonlinearity",
+  "verdict": "Genuine non-affine function grows but held-out composite formed1005 vs blind1014 and strongest fixed1206; architectural route retired.",
+  "bundle_sha256": "88ad47f476c04827cc4dcb19fd237b4022586858e280ed7ef942172e4d05e593",
+  "bytes": 199701,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
