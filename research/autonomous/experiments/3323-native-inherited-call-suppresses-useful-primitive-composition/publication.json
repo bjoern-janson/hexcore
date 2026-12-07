@@ -1,0 +1,11 @@
+{
+  "ident": 3323,
+  "slug": "native-inherited-call-suppresses-useful-primitive-composition",
+  "verdict": "A correct inherited call can hide primitive authority needed for a later operation",
+  "bundle_sha256": "a7c2fa73bd7699883f8619dff368936e452204939d8bd60aac0ad55f582af190",
+  "bytes": 7371,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

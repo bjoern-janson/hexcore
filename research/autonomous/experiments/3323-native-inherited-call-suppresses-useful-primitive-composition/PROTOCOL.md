@@ -1,0 +1,3 @@
+# Study 3323 — Does an inherited two-contact call remain operationally useful after a third contact?
+
+Resume the actual successful state of the finite register medium from Study 3322; predeclare three pending control bits independent of old activity. A third old test can seat another separately scoped permission. Challenge the same persistent trit operation by requesting a three-control rotation on its original trio. Compare literal inherited calls, shortest ordinary programs, and plain expanded programs under the same offered actuator rights. Treat macro storage as a representation cost, never as new primitive actuation. Distinguish shared physical geometry, time, and state. No claim beyond this small permutation model.

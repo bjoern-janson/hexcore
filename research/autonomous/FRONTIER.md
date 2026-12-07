@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3322](experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/)
+- Latest study: [3323](experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `52081e4fc48d6c41b59d16dc909ba5e0aa7b9538f800bb14c31489a35595b3f1`
+- Latest evidence SHA-256: `a7c2fa73bd7699883f8619dff368936e452204939d8bd60aac0ad55f582af190`
 
-In 17648 exact profiles, blind two-control calls form a held-out three-cycle only when both seats share a noncommuting triple inside one old label block. Four strokes each way suffice in 108 full-seat cases; selective loss defeats. The ordinary same-authority permutation program matches and no read-window advantage survives.
+Both requested three-control orientations cost 8 or 10 blind primitive strokes in 12 of 15 full-permission fixtures. Three fresh exterior contacts support a 10-stroke flat solution but no inherited-only solution within 12; loss of old live-label fit defeats the corresponding fresh permissions. Ordinary exact programs match.
 
-**Next study 3323:** Keep the same successful ternary medium and install an independently earned third contact. Test the literal composed call and strongest ordinary minimal sequence for a three-control operation under all hidden-input worlds, preserving old live labels. Check whether retention of a computed callable changes reachable functions, execution budget, or merely control encoding, without crediting a supplied macro as emergent.
+**Next study 3324:** Close the remaining reachability question without a time cutoff: compute the weighted complete group of residual actions with the inherited interface exposed alone, and compare what structural criterion permits or blocks future conjunction requests. Seek a compact exact proof, not another unconstrained search. Then test a real access structure between full exposure and monolithic call.
