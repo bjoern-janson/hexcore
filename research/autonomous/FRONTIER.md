@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2947](experiments/2947-common-preparation-under-hidden-receiver-law/)
+- Latest study: [2948](experiments/2948-loaded-fit-commits-and-protects-two-port-work/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `b30bf75806579e0c683ff99a0eea1b8b86ca795be8e202fc6ffeaaca95af1bc4`
+- Latest evidence SHA-256: `06b9974d88aad8b0a5bb73cd797d49d6edd98bac4d21f18fea5b33dbc373f298`
 
-Common pre-shaping handles a genuinely hidden healthy/overshoot law but not joint hard-stop possibility: physical observation can beat real paid law identification if time remains.
+One loaded common displacement can do both authorized fitting and real payload work; an actual passive latch prevents a duplicate from undoing it, under rated aligned conditions.
 
-**Next study 2948:** Compose two actual receiver operations through one physical cassette, with unknown independent roles and retained first outputs; test local self-limiting commitment against exact ordinary serialized controls and real load headroom.
+**Next study 2949:** Can a real reopening/rearm distinguish late duplicate from a new identical demand? Test authenticated physical stock and ordinary monotonic or bounded request references under delayed prior pulses and still-held old supports.
