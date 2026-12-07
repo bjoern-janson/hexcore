@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2897](experiments/2897-lawful-read-spends-corrective-act/)
+- Latest study: [2898](experiments/2898-early-common-work-competes-with-read/)
 - Latest consolidation: [289](consolidations/289.md)
-- Latest evidence SHA-256: `bb546418033c10beae5aa494fec3a48f7310818870a1d4eba1e3f131a81266f6`
+- Latest evidence SHA-256: `09a375ff25777a55ee0ccf8577c8c0c7a15f06994f2d7a0d876ba130f996375a`
 
-One probe can buy full query information yet spend real launch slot; separate actuator or true gated attempt can recover only within matched model ability.
+Real early branch-neutral entry preserves scope, but holding same dock can prevent later lawful probe. Separate actuator extra cost.
 
-**Next study 2898:** Can real common prefix work advance the carrier before the load identity is known without spending authority for actual later repair? Compare ordinary contingent prework, overlap, and cost.
+**Next study 2899:** Combine real shared entry with benign but displacing wrong attempt; price actual suffix resumption/return instead of assuming partial work survives.

@@ -1,0 +1,11 @@
+{
+  "ident": 2898,
+  "slug": "early-common-work-competes-with-read",
+  "verdict": "Branch-neutral paid early entry helps, but real occupied dock narrows shared probe. Exact ordinary control.",
+  "bundle_sha256": "09a375ff25777a55ee0ccf8577c8c0c7a15f06994f2d7a0d876ba130f996375a",
+  "bytes": 6367,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

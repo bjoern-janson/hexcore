@@ -3313,3 +3313,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2895 | [Physical phase stamp pays in old time](experiments/2895-phase-stamp-pays-old-time/) | Fixed time-division scopes consume old dwell and lose safe results; true storage and clock are not interchangeable for free. |
 | 2896 | [Old AND bit and genuinely later side question](experiments/2896-old-and-bit-future-side-read/) | Four same-time physical scopes beat any single unconditional bit; legal extra local read changes sufficiency. |
 | 2897 | [A lawful read spends the corrective act](experiments/2897-lawful-read-spends-corrective-act/) | Actual after-probe actions fail despite complete information; conventional genuine gate and separately priced time. |
+| 2898 | [Real common prework can occupy the diagnostic berth](experiments/2898-early-common-work-competes-with-read/) | Paid early neutral work helps except when its actual berth competes with the remaining truthful read. |
