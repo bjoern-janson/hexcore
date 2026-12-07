@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2750](experiments/2750-baba-work-formed-rule-junction/)
+- Latest study: [2751](experiments/2751-baba-four-token-scope-menu/)
 - Latest consolidation: [275](consolidations/275.md)
-- Latest evidence SHA-256: `6f62300883926fde9b637cbe71779eb98a75dc12d34c9f8343bfbbf92f502385`
+- Latest evidence SHA-256: `b5c08dac22c73b37cbf2f15936d651e49dc02d41c27f11319eba15694a93ae64`
 
-C275 closes fixed push/mapping variants and verifies actual earned shared-rule composition for one physically prepared role, not general unknown-role retargeting.
+Four fixed physical color words are sufficient and necessary to make any of three scoped pairs selectable by one actual tail under this compiler and geometry; physical reach and intermediate protections also bind.
 
-**Next study 2751:** Test whether the same already-working rule junction can be physically re-scoped for independently realized future roles, with old protection maintained and inventories measured; compare orthodox dynamic planning and fixed replication.
+**Next study 2752:** Test when a real push moving a chain of syntax words can create several new clause activations at once, pricing overlap between before/after positions instead of equating number of moving words with independent edits.

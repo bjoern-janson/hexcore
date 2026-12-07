@@ -1,0 +1,11 @@
+{
+  "ident": 2751,
+  "slug": "baba-four-token-scope-menu",
+  "verdict": "One physically moved STOP selects any of three opening roles with four fixed color words, not three or six; actual motion constraints remain.",
+  "bundle_sha256": "b5c08dac22c73b37cbf2f15936d651e49dc02d41c27f11319eba15694a93ae64",
+  "bytes": 37853,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
