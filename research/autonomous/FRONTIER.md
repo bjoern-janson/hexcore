@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2711](experiments/2711-productive-wear-logic/)
+- Latest study: [2712](experiments/2712-earned-collision-xor/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `254124f6995e4a6ff3389b845966870d2a797dcb615bf751ed19f6f42a6cc0ad`
+- Latest evidence SHA-256: `d2ddc1919bb09d9e7409028ddc1b3a7e12b602aa40ae8bec3c4f34e72ffcdaae`
 
-Useful deliveries can trap local contacts that allow new composed threshold operations. Conventional preinstallation ties or exceeds it; nonlinear readout and spare work are real resources.
+Useful simultaneous returns can form ordinary collision logic, but robust XOR costs overlap, buffer time and a real sink.
 
-**Next study 2712:** Try genuine physical reciprocal-contact growth during real old work for nonmonotone suppression, with ordinary collision and band-pass controls. Test equal old loads and loss of alignment.
+**Next study 2713:** Test a true pre-existing productive completion event in place of fixed collision hold, especially when no spare pulse occurs, and distinguish fallible or stale receipts from physical closure.

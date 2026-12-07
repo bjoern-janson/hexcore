@@ -1,0 +1,11 @@
+{
+  "ident": 2712,
+  "slug": "earned-collision-xor",
+  "verdict": "Co-produced physical nonlinearity can compute scoped XOR but paid overlap and ordinary control govern",
+  "bundle_sha256": "d2ddc1919bb09d9e7409028ddc1b3a7e12b602aa40ae8bec3c4f34e72ffcdaae",
+  "bytes": 17621,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
