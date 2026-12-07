@@ -1,0 +1,2 @@
+# Study 3357 — Can a local worn-contact signal improve renewal without choosing future work?
+Continue the consumable seating substrate. Some incumbent deliveries have several genuine shortest routes. Let the old shoe prefer an actually depleted local directional seat when equally fast, using no future loaded-role target. Test whether this interaction-born preference improves the concurrent return repertoire without extra old strokes, and compare the ordinary exact minimum-time incumbent path envelope.

@@ -1,0 +1,11 @@
+{
+  "ident": 3357,
+  "slug": "native-local-worn-first-routing-does-not-improve-return-duty",
+  "verdict": "A local worn-contact route preference did not improve real return duty",
+  "bundle_sha256": "9e3c5ad9750dbf367f911e8da93f127e66bfb1774416c04bfa6765286436bb5e",
+  "bytes": 17678,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,3 @@
+# Study 3357 — A worn local contact was not enough to improve routing
+
+Given the real shortest-next-hop interface, preferring a currently worn preinstalled direction has exactly the same outcomes as lexicographic choice across 864 scopes. At six free loaded strokes both finish 2,198 duty sets, while the actual shortest-hop oracle allowed to plan both loaded roles finishes 2,285. No old job travels farther. Genuine unchanged incumbent timing, still-live occupancy and simultaneous return responsibilities remain. The local wear heuristic is defeated on these fixtures; the oracle is a distinct capability and not credited as emergent control.
