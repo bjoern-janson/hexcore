@@ -1,0 +1,11 @@
+{
+  "ident": 2788,
+  "slug": "supplied-target-is-not-emergent-action",
+  "verdict": "Knowing after movement does not establish choosing before movement with the same state.",
+  "bundle_sha256": "115a9c6489c52e0d3ee076d69ee6e66a24ab7a6a9dcf3977b366c6064bb31cc5",
+  "bytes": 15100,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

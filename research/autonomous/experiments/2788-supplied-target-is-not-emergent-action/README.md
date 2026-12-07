@@ -1,0 +1,7 @@
+# Study 2788: Naming an operation does not supply its output
+
+Earlier studies tested reconstruction once a correct destination was already supplied. That does not prove a system can choose and reach it from the same retained state. This follow-up forces real output selection, time, motion and a later independent audit, without smuggling the correct destination into the controller.
+
+In the compelled-pose case p=a, with the old code r=a, no independent b and four ticks, an externally supplied correct target makes all three currently admitted commands feasible and recoverable. The actual system cannot choose any of those three commands from just the duplicate description of a. A present independent old b can restore that option; a similarly useful but late object cannot. More broadly, with one optional explicit receipt write at four ticks, the same early-closure code serves all 20 whole menus with present old material versus 15 without it under the compelled endpoint. A defensible affine baseline that chooses its archive and pose before individual queries can cover all 20 under the same resource/time budget. That is not evidence that the preferred early-closure code itself could do so.
+
+This extends, not overwrites, the earlier post-action reconstruction results. Exact paired replay checks 768 operations and 960 menus. A fresh operation label, an available answer after movement and a genuinely executable first action remain distinct.
