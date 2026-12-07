@@ -1,0 +1,11 @@
+{
+  "ident": 3148,
+  "slug": "native-dual-material-return-and-keyed-operation",
+  "verdict": "Two real old returns enforce physical keyed fit without a separate count gate. Ordinary exact matches and old concurrent use defeats shared material.",
+  "bundle_sha256": "0ef4f12a2f996f2cea6e260de8350918c945096595117c138b1631073da6e12b",
+  "bytes": 90762,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
