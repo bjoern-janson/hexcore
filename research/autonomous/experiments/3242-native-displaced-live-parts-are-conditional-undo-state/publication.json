@@ -1,0 +1,11 @@
+{
+  "ident": 3242,
+  "slug": "native-displaced-live-parts-are-conditional-undo-state",
+  "verdict": "Compulsory replacements leave useful but sometimes ambiguous undo parts",
+  "bundle_sha256": "2f399a224f0310ce47ed469284923bb22b898fd6a8fd3b1197086a6fc2413395",
+  "bytes": 35473,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
