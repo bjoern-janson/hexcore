@@ -1,0 +1,11 @@
+{
+  "ident": 2927,
+  "slug": "early-scoped-bit-beats-later-receipt",
+  "verdict": "Early physical route scope improves all-world opportunities vs same bit later; exact ordinary planning suffices.",
+  "bundle_sha256": "a2758e241d5c6ddaafe953cf0b24e336441497a85357e0330fe60c09638f1405",
+  "bytes": 17203,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

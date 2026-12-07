@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2926](experiments/2926-first-crossing-before-old-truth/)
+- Latest study: [2927](experiments/2927-early-scoped-bit-beats-later-receipt/)
 - Latest consolidation: [292](consolidations/292.md)
-- Latest evidence SHA-256: `9b6d246a780d47c375d1af4ad294cc8b26f5b210ccac44fde9e60c5f0ffae597`
+- Latest evidence SHA-256: `a2758e241d5c6ddaafe953cf0b24e336441497a85357e0330fe60c09638f1405`
 
-True before-disclosure physical crossing plus late receipt serves more safe branches, but unchanged all-world groups. A hold berth conflict or one tick destroys gains.
+Local old route bit before action beats one-hop same bit and full late scope; genuinely earlier crossing authority binding.
 
-**Next study 2927:** Compare actual earlier legitimate route bit versus actual lag bit, time of access and stronger ordinary contingent schedules.
+**Next study 2928:** Replace transported bit with direct physical fork-to-timing detent under identical scope and test whether fixed wiring or physical coupling losses explain what remains.
