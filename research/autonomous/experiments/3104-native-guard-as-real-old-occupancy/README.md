@@ -1,0 +1,5 @@
+# Study 3104 — A gate can disappear into a real occupied aperture
+
+Full ordinary occupation throughout the three-tick assay reproduces all 1,024 endpoint truth tables of explicit static guards, including all 88 both-dependent ones. The explicit Boolean test is unnecessary in that admitted mechanical topology. The price is real local old staffing: 130 physical reservations and 390 occupied actor-ticks across 64 fixtures. This is native mutual exclusion, not an algorithm freely manufacturing replicas of one load.
+
+One actual moving body per input covers only part of the accepted footprint and reproduces 856 of the table identities, with 30 both-dependent responses in that separately declared sparse duty family. A single first-tick or last-tick occupation reproduces 762 identities and only one both-dependent response. If the multiple old full-coverage duties are part of the contract, sparse staffing cannot be taken as an equally valid service. Time-dependent pulse waits and old physical reservation are charged. Static equivalence here holds only because the old occupation is itself genuinely sourced, present, and covers the complete interval.

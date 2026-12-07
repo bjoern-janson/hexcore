@@ -1,0 +1,11 @@
+{
+  "ident": 3104,
+  "slug": "native-guard-as-real-old-occupancy",
+  "verdict": "Full old physical station coverage replaces explicit gate evaluation; sparse real bodies/short occupation lose most composition.",
+  "bundle_sha256": "9f0551a523b5b603e7ec5a40f4a3e9b16489f9d37acc47afad13aa2e25ddc7b1",
+  "bytes": 66601,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
