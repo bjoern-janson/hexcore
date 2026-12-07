@@ -1,0 +1,11 @@
+{
+  "ident": 2819,
+  "slug": "inherited-live-traffic-cradle-contention",
+  "verdict": "One cradle 230 of 324 contingent scopes, two 324; old-waypoint restriction does not explain the gap. Releasing old waypoint intentionally changes duty.",
+  "bundle_sha256": "34dce277421738dbb3a2e19008731f07dccc35a8c30a6d33a7e07b98ba838b77",
+  "bytes": 16599,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
