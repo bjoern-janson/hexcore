@@ -1,0 +1,11 @@
+{
+  "ident": 3134,
+  "slug": "native-migrating-custody-versus-live-writes",
+  "verdict": "Migrating physical authority gives a current endpoint view but moves or delays old write service. Matched ordinary mobile-primary does the same.",
+  "bundle_sha256": "5d467c5b0ce8414f4eae20df74d67b79ebc687619ba3841ffea98e559ee0dc4f",
+  "bytes": 15947,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
