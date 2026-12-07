@@ -1,0 +1,11 @@
+{
+  "ident": 2778,
+  "slug": "safe-silence-after-real-bound",
+  "verdict": "Real expiry and latest physical arrival, not a quiet proxy, authorize recovery.",
+  "bundle_sha256": "937da22bf3e718d4cc957ffaf0bd522aed9daec02d986f8f1e072f67aab2c0ec",
+  "bytes": 55142,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
