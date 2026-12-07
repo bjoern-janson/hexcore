@@ -1,0 +1,11 @@
+{
+  "ident": 2756,
+  "slug": "old-load-exposes-cause",
+  "verdict": "Actual compatible old load can eliminate separate cause writes, but detection and actual role discrimination remain paid.",
+  "bundle_sha256": "6723987e9be804068e9031f003a376303917fb634d2c30b3cedabdc1d7a6abfc",
+  "bytes": 32382,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
