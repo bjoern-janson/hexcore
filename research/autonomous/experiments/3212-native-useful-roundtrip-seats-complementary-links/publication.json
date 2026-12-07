@@ -1,0 +1,11 @@
+{
+  "ident": 3212,
+  "slug": "native-useful-roundtrip-seats-complementary-links",
+  "verdict": "Actual useful round trip can supply opposite roles, with detour clock/capacity real",
+  "bundle_sha256": "5209a3eb994e14609faeb90fd92ae159874a84ac7c7d565b9f79cefc34f94b24",
+  "bytes": 168054,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
