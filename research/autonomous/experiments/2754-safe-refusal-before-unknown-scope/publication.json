@@ -1,0 +1,11 @@
+{
+  "ident": 2754,
+  "slug": "safe-refusal-before-unknown-scope",
+  "verdict": "Physically safe refusal can preserve later options without reading negative feedback; exact ordinary interlock search matches.",
+  "bundle_sha256": "3dea6574525488b4d810ad0092d277405b0cc13abf547aaa1fcdb2284fe16f58",
+  "bytes": 15689,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
