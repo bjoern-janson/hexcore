@@ -1,0 +1,11 @@
+{
+  "ident": 3062,
+  "slug": "native-role-symmetry-and-physical-availability",
+  "verdict": "Symmetry can eliminate full ID, but safe availability and current old parity can selectively solve noninvariant cases, with real old headroom.",
+  "bundle_sha256": "f6a9f488df9451bea1d66176cf23c341950f5b3aba85b9c9ced1f3a70b58dd81",
+  "bytes": 14616,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

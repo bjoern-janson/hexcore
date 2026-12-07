@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3061](experiments/3061-native-continuing-working-formed-nonlinearity/)
+- Latest study: [3062](experiments/3062-native-role-symmetry-and-physical-availability/)
 - Latest consolidation: [306](consolidations/306.md)
-- Latest evidence SHA-256: `88ad47f476c04827cc4dcb19fd237b4022586858e280ed7ef942172e4d05e593`
+- Latest evidence SHA-256: `f6a9f488df9451bea1d66176cf23c341950f5b3aba85b9c9ced1f3a70b58dd81`
 
-Retire the allocation rule: real formed logic extends concrete affordance but loses against fixed and ordinary resources in a genuinely continued two-stage test.
+Logical symmetry eliminates name dependence only for real symmetric tasks; available-drive behavior can itself reveal a narrower scope without reading the full map.
 
-**Next study 3062:** Change premise: actual task symmetry can make the identity lost under real rewire irrelevant. Test meaningful invariant functions with the same protected old functions, physical required source contacts and true power, rather than adding a re-identification mechanism.
+**Next study 3063:** Prove a physically informative refusal is supplied by persistent old scope rather than arbitrary denied read. Test independent nuisance load, actual refusal-kind measurement and genuine release timing as resources.
