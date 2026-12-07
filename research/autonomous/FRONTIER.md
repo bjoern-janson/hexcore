@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3095](experiments/3095-native-far-closed-refusal-and-later-release/)
+- Latest study: [3096](experiments/3096-native-off-endpoint-dormant-real-half/)
 - Latest consolidation: [309](consolidations/309.md)
-- Latest evidence SHA-256: `5e186fad85b272eaa863668d90642cebe7f9b170642d42ae8b56d6f4276e0213`
+- Latest evidence SHA-256: `e74c030c774f9eb3ff3a39b80cb822a470d17c34509c645c60b345407459fa68`
 
-Certified current permanently held lock can prevent dead occupation under current operation set. Real later release exposes losses of discarded state.
+Off-endpoint physical retention can preserve joint optionality when local travel is sufficiently cheap; ordinary deferred attachment matches.
 
-**Next study 3096:** Try moving the actual refused material into a dormant off-endpoint bay instead of dropping or leaving an occupied endpoint; price retention and rearm after genuine later opening.
+**Next study 3097:** Test whether an already-required returning old stroke can physically carry off-endpoint matter back, removing extra deployment time without predicting which mate will come.

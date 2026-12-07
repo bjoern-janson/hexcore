@@ -1,0 +1,11 @@
+{
+  "ident": 3096,
+  "slug": "native-off-endpoint-dormant-real-half",
+  "verdict": "Co-located real bay gives more joint options than continued endpoint hold; one actual travel tick flips advantage, receipt alone cannot act.",
+  "bundle_sha256": "e74c030c774f9eb3ff3a39b80cb822a470d17c34509c645c60b345407459fa68",
+  "bytes": 144076,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
