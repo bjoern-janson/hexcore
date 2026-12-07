@@ -1,0 +1,11 @@
+{
+  "ident": 3203,
+  "slug": "native-mandatory-cofire-versus-true-selectable-coupling",
+  "verdict": "Compulsory shared effect exchanges options; a paid selector restores the union under time limits",
+  "bundle_sha256": "78416aa53e1117a04bb75aac7b494bb15609b58d0b2a9964a45f28a0ae580034",
+  "bytes": 25473,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
