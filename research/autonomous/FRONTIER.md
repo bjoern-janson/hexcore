@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2793](experiments/2793-last-feasible-latch-hold/)
+- Latest study: [2794](experiments/2794-equal-holds-are-special/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `0d6e2625acb00a2dcad35c528ac1907f35113401f9f11e58e44ace3c1bf26f92`
+- Latest evidence SHA-256: `253e463397a18e9ef7eb837acae494133c528536c4570a90a0bacae71d6e4292`
 
-Two readers and equal shortest holds give exact tie for last-feasible interval; early first-contact binding loses 107 real reads. Ordinary timing, not additional information, explains it.
+Equal deadlines/durations let earliest actual activation match offline finish-first. Unequal durations produce 432 strict losses for the same local acquisition scheme.
 
-**Next study 2794:** Increase to three readers and vary actual holding lengths. Separate reservation at first contact from physical capture at latest activation, compare earliest-finish optimum and find minimal long-interval counterexample.
+**Next study 2795:** Freeze an indistinguishable early admission fork, then test genuine supported preemption and cleanup vs predicting future holds. Separate harmless cancellation of speculative work from breaching prior obligations.

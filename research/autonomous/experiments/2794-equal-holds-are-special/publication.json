@@ -1,0 +1,11 @@
+{
+  "ident": 2794,
+  "slug": "equal-holds-are-special",
+  "verdict": "Ordinary interval scheduling matches the positive case and explains the shortest unequal failure.",
+  "bundle_sha256": "253e463397a18e9ef7eb837acae494133c528536c4570a90a0bacae71d6e4292",
+  "bytes": 117479,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
