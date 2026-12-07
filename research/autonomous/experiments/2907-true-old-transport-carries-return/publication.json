@@ -1,0 +1,11 @@
+{
+  "ident": 2907,
+  "slug": "true-old-transport-carries-return",
+  "verdict": "Real shared compatible old cargo improves timely new work; fixed geometry and routing determine who returns.",
+  "bundle_sha256": "f8d0e8987ad7289bf4a04f9e48e54dbc836b25400473bfed39b75bb631472c85",
+  "bytes": 143939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
