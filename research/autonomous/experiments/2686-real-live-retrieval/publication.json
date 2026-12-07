@@ -1,0 +1,11 @@
+{
+  "ident": 2686,
+  "slug": "real-live-retrieval",
+  "verdict": "Only with authentic reachable owners; matched ordinary ties.",
+  "bundle_sha256": "54d5aeb4b09b278c9fb07cb87b26b90ec7fefa4e2a03f12efce4f0170e9b5e07",
+  "bytes": 7741,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
