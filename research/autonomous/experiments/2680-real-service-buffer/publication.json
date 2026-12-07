@@ -1,0 +1,11 @@
+{
+  "ident": 2680,
+  "slug": "real-service-buffer",
+  "verdict": "Stored deliverable work can continue despite a new axis pose; live geometry not and duration costs real.",
+  "bundle_sha256": "ddbc52a6507f6aace0b1020bef15f7d99f29debc4f2eb0f1a4f33d4e5839be99",
+  "bytes": 13003,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -3043,3 +3043,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2677 | Inherited joint return | Actual new refill helps later when first output held separately, not on same live coordinate. Individually affordable does not imply joint. |
 | 2678 | Actual output holder | Genuine retained product improves scoped joint outcomes; unknown lawful withdrawal preserves no new guaranteed robust pairs. 2,592 verified. |
 | 2679 | Real detachable holder | Rated offcut and true narrower recipient support concurrent progress; no-continuous-overlap and full product demand defeat. 1,728 checks. |
+| 2680 | Real service buffer | Genuine finite work frees physical axis only under legitimate work-kind contract and enough duration, not pose. Same standard buffering, 1,536 checks. |
