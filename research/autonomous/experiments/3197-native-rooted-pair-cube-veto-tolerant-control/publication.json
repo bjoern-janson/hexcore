@@ -1,0 +1,11 @@
+{
+  "ident": 3197,
+  "slug": "native-rooted-pair-cube-veto-tolerant-control",
+  "verdict": "Lower-arity pair geometry substitutes for fixed full-key mounts under actual vetoes",
+  "bundle_sha256": "86175f5696e77d29e4c01080344516e4218a1ea4da0c1f0a16833d83df75599b",
+  "bytes": 13225,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
