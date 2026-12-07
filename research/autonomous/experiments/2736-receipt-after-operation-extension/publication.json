@@ -1,0 +1,11 @@
+{
+  "ident": 2736,
+  "slug": "receipt-after-operation-extension",
+  "verdict": "The one-bit real departure receipt solves a narrow role now but cannot support all later moves; ordinary partitions and physical routing explain the limits.",
+  "bundle_sha256": "86187a9cc479a725a672f19e9df9d06bbb593eff7bf64421f8c46a84f98fa903",
+  "bytes": 9873,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
