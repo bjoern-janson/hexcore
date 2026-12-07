@@ -1,0 +1,5 @@
+# Study 3103 — Old contact can choose the native lane as well as the pose
+
+Across the same 64 continuing schedule families, a real qualified visit chooses an independently present input pin and its actual physical pose. This yields 88 both-dependent held-out endpoint tables, compared with 42 for a fixed first pin and 62 for random admissible pin exposure. Ordinary exact local capture matches. With the same realized contacts but no physical condition, or with receipt-only/nonconducting traces, there are no two-input-dependent operators.
+
+Real source rewire can change what an installed path means without removing its material. Under hardware A/B swap, 36 of the 88 named tables remain unchanged; either individual input reversal preserves none; the tested swap-plus-both-reversed mapping preserves 52. This is native selection within previously installed candidate physical routes. It did not synthesize independent inputs, the actual route choices, the jaw law, or a predictive relevance rule. Every alternate trace and real native guard remains a resource.

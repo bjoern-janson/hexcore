@@ -1,0 +1,11 @@
+{
+  "ident": 3103,
+  "slug": "native-contact-captured-input-pin-and-pose",
+  "verdict": "Real productive visit can select physically available native lane and sign; both-dependent88 vs fixed42, ordinary tie, supplied wires remain.",
+  "bundle_sha256": "c94b5d3fe87c7d6205445ed45d4999d63e6c09532929e9b0670a74b83bdf5022",
+  "bytes": 125541,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

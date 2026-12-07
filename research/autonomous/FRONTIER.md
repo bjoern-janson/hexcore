@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3102](experiments/3102-native-contact-captured-guard-polarity/)
+- Latest study: [3103](experiments/3103-native-contact-captured-input-pin-and-pose/)
 - Latest consolidation: [310](consolidations/310.md)
-- Latest evidence SHA-256: `a34402f5f5c706cf2e09c9a5fd0c2735a97783c22564768d36accb8862505517`
+- Latest evidence SHA-256: `c94b5d3fe87c7d6205445ed45d4999d63e6c09532929e9b0670a74b83bdf5022`
 
-Ordinary real pose imprint replaces hard-coded polarity, not native input identity or guard law.
+Ordinary true selection of physically present pin and pose can compose useful two-input operators, but native gating and independent route options remain supplied.
 
-**Next study 3103:** Try allowing genuine old contact to select the actual source input lane as well as native sign, while pricing each physical route and controlling swapped meanings.
+**Next study 3104:** Try replacing evaluated guard with direct real occupancy by productive old work. Separate real conflicting load and timing from supplied truth bit.
