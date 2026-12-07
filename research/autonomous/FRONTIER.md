@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2937](experiments/2937-neutral-fit-deferral-matched-skip/)
+- Latest study: [2938](experiments/2938-loaded-stroke-engages-shared-rocker/)
 - Latest consolidation: [293](consolidations/293.md)
-- Latest evidence SHA-256: `caabd8e2748a2a07683d43879b52849e2300192da7b9bf54b0231435f4284710`
+- Latest evidence SHA-256: `9485f0cb90a632324f101b693029ea0010b598f855a61d5d5d3e5e5e2256b465`
 
-One actually portable joint beats fully matched ordinary skip-or-fit online. Every win lies within earlier choice with impossible future knowledge. Conventional mobile fixture explains it.
+A shaped two-seat shared bearing lets ordinary payload stroke engage directly without setup; insufficient old force/moment capacity defeats both seats.
 
-**Next study 2938:** Try removing the dedicated late mounting step by constructing a passive shared receiver out of the same actually attained housing, not by granting free reset or increasing work peak. Compare exact ordinary direct linkage and real simultaneous old loads.
+**Next study 2939:** Distinguish removing an explicit fitting event from the additional compositional power of two physically usable seats. Compare fresh fitting, load-first fixed seating, actual paid re-seat, and certified shared contact witnesses.

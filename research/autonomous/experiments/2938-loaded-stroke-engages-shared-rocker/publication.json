@@ -1,0 +1,11 @@
+{
+  "ident": 2938,
+  "slug": "loaded-stroke-engages-shared-rocker",
+  "verdict": "Shaped ordinary geometry saves fitting only under available load capacity",
+  "bundle_sha256": "9485f0cb90a632324f101b693029ea0010b598f855a61d5d5d3e5e5e2256b465",
+  "bytes": 9583,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
