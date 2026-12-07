@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3143](experiments/3143-native-repeated-mark-age-versus-true-cohort-key/)
+- Latest study: [3144](experiments/3144-native-true-release-versus-generation-and-age/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `f719fc9406f99abba8b57831196753bd0487f43a2edfeae12bb96e63bdd3222d`
+- Latest evidence SHA-256: `f7d70232b02de2e4fcb87b9c6949a56a4a976399bf460e206fbaf81cb31693bb`
 
-A real boundary can destroy still-useful data; keyed slots help only if credentials are truly issued and preserved. Missing boundary or late old receipt remains physical.
+Physical custody and true release replace periodic aging; no claim that a real seat receipt equals completion of every obligation, or that unacknowledged stock is reusable.
 
-**Next study 3144:** Try replacing cohort clock, keys and periodic clear with a true locally released material slot. Test variable lifetimes, actual acknowledgments, finite stock, and ordinary equal authority reservation.
+**Next study 3145:** Test whether a material ticket can encode closure under multiple legitimate consumers without a separate counter or global objective. Refusal, unknown membership, real returned permits and ordinary matched reference counting.

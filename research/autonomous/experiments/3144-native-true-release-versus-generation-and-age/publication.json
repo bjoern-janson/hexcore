@@ -1,0 +1,11 @@
+{
+  "ident": 3144,
+  "slug": "native-true-release-versus-generation-and-age",
+  "verdict": "Actual held seat and rightful release remove periodic aging/generation bookkeeping but not ownership, interval peak stock, or real cancellation.",
+  "bundle_sha256": "f7d70232b02de2e4fcb87b9c6949a56a4a976399bf460e206fbaf81cb31693bb",
+  "bytes": 292334,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
