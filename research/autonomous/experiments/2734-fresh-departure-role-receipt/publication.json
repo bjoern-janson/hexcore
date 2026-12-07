@@ -1,0 +1,11 @@
+{
+  "ident": 2734,
+  "slug": "fresh-departure-role-receipt",
+  "verdict": "Fresh overwrite distinguishes restored roles; stale latches and some physical key constraints fall short.",
+  "bundle_sha256": "10f89b9b49f0c16b50686c34b5fdebaea780af1eb56ca4ba99eafe7348e103a5",
+  "bytes": 12006,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
