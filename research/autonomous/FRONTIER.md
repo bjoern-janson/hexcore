@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2902](experiments/2902-time-shared-aperture-stable-window/)
+- Latest study: [2903](experiments/2903-reversible-preload-before-consumption/)
 - Latest consolidation: [290](consolidations/290.md)
-- Latest evidence SHA-256: `084c408964071060ca10a77ecc4835b0dd22def5d9eb85e0800f129330e312d6`
+- Latest evidence SHA-256: `66ee5f9f638480b7471e41ad67cfa0242a98f8ade8d6f4085307bd0434aac3d7`
 
-One physical directional stop time-shared with old reversal and actual latch works in ten compared with 26 simultaneous; real transient gives a verified false inequality.
+A real reversible early preload matches delayed control only with actual late consumer and withdrawal authority. Irreversible early use cannot be rolled back.
 
-**Next study 2903:** Can a naturally aligned signed phase or physically reversible output withdrawal replace a permanently latched early false positive without spoiling old output? Compare conventional transactional publication and real withheld actuator, not assumed rollback.
+**Next study 2904:** Can an old physical consumer take only an actually stable local output without a separate readiness proof, using coupling itself while preserving genuine early liabilities?

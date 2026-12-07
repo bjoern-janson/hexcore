@@ -1,0 +1,11 @@
+{
+  "ident": 2903,
+  "slug": "reversible-preload-before-consumption",
+  "verdict": "Actual late release or enough real withdrawal authority admits all 26 valid final controls; early consumption permanently defeats it.",
+  "bundle_sha256": "66ee5f9f638480b7471e41ad67cfa0242a98f8ade8d6f4085307bd0434aac3d7",
+  "bytes": 44340,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
