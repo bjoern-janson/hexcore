@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3027](experiments/3027-native-paid-early-bank-evidence/)
+- Latest study: [3028](experiments/3028-native-relational-physical-undo/)
 - Latest consolidation: [302](consolidations/302.md)
-- Latest evidence SHA-256: `3383c82f2c2e6aad2c216499854e16a7d0cea544d9665d7ee8ae82c65917bcf2`
+- Latest evidence SHA-256: `bc1194bdd7e0d1e157a9c036a6ecbed4d5d17ee51e6962b986a0b4ba66ba949a`
 
-Useful previous evidence can support some physically reachable repairs but only given stable actual association; conventional control explains it.
+Retaining the actual physical operation solves bounded stable direct undo without exact rail identity; old wiring reassociation makes that mark stale.
 
-**Next study 3028:** Test when evidence for a legitimate coarse work role is enough, and what irrevocable custody or unresolved identity a later named obligation exposes.
+**Next study 3029:** Can a genuinely retained physical reference move with the actuated body across later reconfiguration? Compare stale contact, retained operand-linked resource, mandatory earlier service and exact existing control.

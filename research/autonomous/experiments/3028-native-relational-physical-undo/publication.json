@@ -1,0 +1,11 @@
+{
+  "ident": 3028,
+  "slug": "native-relational-physical-undo",
+  "verdict": "True stable-reference undo need not know rail name but reassociation defeats it.",
+  "bundle_sha256": "bc1194bdd7e0d1e157a9c036a6ecbed4d5d17ee51e6962b986a0b4ba66ba949a",
+  "bytes": 9725,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

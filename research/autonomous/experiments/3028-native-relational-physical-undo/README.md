@@ -1,0 +1,5 @@
+# Study 3028 — A physical undo reference is not a named destination
+
+For true undo of an earlier actual pulse, the retained physical contact or merely staying there suffices under stable wiring in both prior families; the actor never needs to know the hidden rail's name. At the original contact, both reachable cases execute in one tick. After actual relocation to a common port, retaining the action mark still rescues both by H4, and the same ordinary attribute succeeds. Erasing the mark while relocating reduces that to zero. A wider customer's genuinely acceptable bank is a distinct, less restrictive request; an exact named new rail is not solved by assuming it means undo. Independent reassociation defeats all of the uninstrumented undo references even when exact old command remains known. An oracle that knows both wirings can still lose to a physically blocked actuator.
+
+Evidence concerns the same prior operation, not a discovery of arbitrary reusable identity. Independent literal finite-state closure agrees across 168 cases. Run `sh replay.sh` (Python 3 only).

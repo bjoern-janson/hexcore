@@ -3443,3 +3443,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3025 | Carry an operator on a genuine old maintenance trip | Real combined prefix reach44; full joint30 equals separate, no combined-act prefix guarantees all. | [Study](experiments/3025-native-old-trip-operator-carriage/) |
 | 3026 | Two actual earlier clips can compose | Formed 96 later, strongest fixed 120 for equal stock; ordinary tie. | [Study](experiments/3026-native-old-formed-exchange-composition/) |
 | 3027 | Actual earlier work leaves bounded diagnosis | Stable rotations H4 receipt30 vs erase0 and exact-wiring64; reassociation defeats. | [Study](experiments/3027-native-paid-early-bank-evidence/) |
+| 3028 | Command reference is not named identity | Actual stable undo succeeds with prior contact, independent reassociation defeats. | [Study](experiments/3028-native-relational-physical-undo/) |
