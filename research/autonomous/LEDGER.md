@@ -3348,3 +3348,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2930 | [One real bit can improve average and lose guarantees](experiments/2930-one-bit-average-vs-guarantee/) | Matched calibrated bit raises aggregate but loses all-world guarantees under actual old coupling. |
 | 2931 | [Old work forms a persistent joint repertoire](experiments/2931-old-work-forms-persistent-joint-repertoire/) | Same medium old formed stock reaches some new tasks, fixed conventional matches; robust transfer negative. |
 | 2932 | [Later actual exposure can reduce repertoire](experiments/2932-later-exposure-can-reduce-repertoire/) | Later paid physical detach/remount can gain distinct tasks while losing more actual established scope. |
+| 2933 | [Real compound retooling and persistent scope](experiments/2933-compound-old-retool-still-loses-stock-scope/) | Genuine old cargo makes recency less costly; conventional fixed/known old plan still retains more scope. |

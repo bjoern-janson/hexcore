@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2932](experiments/2932-later-exposure-can-reduce-repertoire/)
+- Latest study: [2933](experiments/2933-compound-old-retool-still-loses-stock-scope/)
 - Latest consolidation: [293](consolidations/293.md)
-- Latest evidence SHA-256: `1765ab0b66bf983569b27f913dc0bb25749305feaf1f97fa97fc64347d47a32b`
+- Latest evidence SHA-256: `6f5f592186381f9ef7bd7b416b61121b3404cd49ddd9404f000c7df5e4663b9a`
 
-Later physically exposed sites don't automatically improve actual inherited repertoire. Real detach/remount loses more obligations than wins; ordinary fixed same stock ties exact old-only control.
+Compatible old compound actual retool improves local recency but doesn't beat conventional previously fixed scope; losses vs revised options both preserved.
 
-**Next study 2933:** Model true movable or recyclable joint which can detach and reattach through the same actual productive old contact stroke under explicit transit, compare paid decay/vacancy and missed old readiness.
+**Next study 2934:** Can a real oriented persistent auxiliary carrier keep two genuinely different future joint roles cheaply without predicting demands, and when old continuity forbids its custody?

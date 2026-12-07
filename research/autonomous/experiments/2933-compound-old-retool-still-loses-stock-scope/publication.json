@@ -1,0 +1,11 @@
+{
+  "ident": 2933,
+  "slug": "compound-old-retool-still-loses-stock-scope",
+  "verdict": "Fewer powered replacement acts improve local rule but actual fixed same task portfolios still stronger aggregate.",
+  "bundle_sha256": "6f5f592186381f9ef7bd7b416b61121b3404cd49ddd9404f000c7df5e4663b9a",
+  "bytes": 12711,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
