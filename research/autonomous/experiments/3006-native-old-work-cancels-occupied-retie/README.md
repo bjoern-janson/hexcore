@@ -1,0 +1,5 @@
+# Study 3006 — Actual old work can pay a nonzero retie, not later occupancy
+
+With a helper carrying one, changing its coupling has an actual two-output effect. If a truly owed independent donor pulse supplies exactly that syndrome in the same physically coherent event, the two real effects cancel. This rescues 360 high-state assignments that neither serial ordering can serve. It uses old real donor work, not an arbitrary extra toggle. A single observed old output would falsely approve 1,056 assignments across both occupancy states.
+
+A safe retie is not availability: keeping the helper independently held after the event defeats all follow-on target operations in the held arm, including 864 safe reties. A dedicated setup with genuinely separate stock offers a stronger upper, not free capacity. The benefit is ordinary physical coherent composition of actual work and coupling, conditional on real effect, synchronization and permission. Literal independent replay checked all 8,064 jobs on every 32-input world at each physical beat. Run `sh replay.sh` (Python 3 only).

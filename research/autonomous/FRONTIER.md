@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3005](experiments/3005-native-zero-live-helper-reconfiguration/)
+- Latest study: [3006](experiments/3006-native-old-work-cancels-occupied-retie/)
 - Latest consolidation: [300](consolidations/300.md)
-- Latest evidence SHA-256: `65c62bf2400b4c6778cebb2ba2e52aeeac43729391c9243289afaf5b12399ed0`
+- Latest evidence SHA-256: `eac42ababafc575ad859555a37bc2aa75cf9657ff683166eeb492e9df2729fc4`
 
-Rewiring an actual zero helper can switch types without disturbing either old channel. An independently owed lawful release may provide real zero; forcing a high retie breaks service.
+One actually owed concurrent pulse can safely retie a high helper if its exact full syndrome cancels the real physical wiring effect. Helper availability remains a separate future bottleneck.
 
-**Next study 3006:** Can a real independently owed concurrent old pulse pay the topology-change syndrome directly, allowing an occupied retie without pre-zero, and does live occupancy still defeat later reuse?
+**Next study 3007:** Can a genuinely interchangeable old service leave a usable alternative donor when a new independent physical output constraint arrives, without pretending that an already fixed named duty can change?

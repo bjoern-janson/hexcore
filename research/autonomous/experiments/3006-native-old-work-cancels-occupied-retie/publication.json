@@ -1,0 +1,11 @@
+{
+  "ident": 3006,
+  "slug": "native-old-work-cancels-occupied-retie",
+  "verdict": "Genuine overlap salvages360 high where serial impossible; one projected channel falsely1056; all864 safe-held later operations fail.",
+  "bundle_sha256": "eac42ababafc575ad859555a37bc2aa75cf9657ff683166eeb492e9df2729fc4",
+  "bytes": 32951,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
