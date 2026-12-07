@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2963](experiments/2963-two-odd-requests-under-real-checkpoints/)
+- Latest study: [2964](experiments/2964-unpromised-motion-and-later-physical-audit/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `b90940608cea03aeaa1fc2b79336fce32092ef899490ae27a98962668bfe93cb`
+- Latest evidence SHA-256: `043be7c89fdbd3faf7ef18841d3bcb96edc6b8c5576341924edcc9725a720c04`
 
-Relaxing a physical intermediate obligation to its actual observed endpoints makes ordinary parity-compensated two-stage closure possible; requiring full old state or actual later touched cargo tightens it.
+Immediate future audit reach can be separately feasible but not jointly guaranteed by one physically honest first output. Real time and live output constraints determine affordable contingent scope.
 
-**Next study 2964:** Test when earlier unconstrained cells become physically relevant by unforeseen local read, with and without actual affordable time and held protection to relocate compensating motion.
+**Next study 2965:** Compare one always installed extra connection with a portable same-budget connection linked into a usable unheld subgraph after the first actual requirement is known, before the next checks are disclosed.
