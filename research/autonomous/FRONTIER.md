@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2828](experiments/2828-attributed-current-eliminates-free-phase/)
+- Latest study: [2829](experiments/2829-rc-before-equilibrium-attributed-evidence/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `a21b916400c33c5fdc7c1e766bbb334acb390ca03b1633f317bd224303dfbc38`
+- Latest evidence SHA-256: `1a4225630d49548216ef8ba8cf994b0b48fa008a8dc42bf0a8090a25910279df`
 
-Attributed calibrated current plus ordinary amplitude admission clears 280 held-out checkpoints without a free phase. Tuned ordinary contrast survives many, pooled identical loads fail structurally, and genuine amplitude-pair error fails.
+Same-time pure branch observation needs no equilibrium. Displacement and stale evidence can pass weak accuracy yet be physically incorrect; paid derivative restores all exact cases and aggregate alias remains.
 
-**Next study 2829:** Test the attributed identity before equilibrium on a continuing RC node. Price truthful same-time measurement, physical displacement current and deadline; an asynchronous sample is a different observation.
+**Next study 2830:** Run the frozen C283 matched comparison: use the same trained RC stories to expose misleading weak task checks and test whether a physically justified conserved-load model replaces a second voltage observation, or fails when scope changes.

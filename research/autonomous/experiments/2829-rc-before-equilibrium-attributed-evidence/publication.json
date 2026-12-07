@@ -1,0 +1,11 @@
+{
+  "ident": 2829,
+  "slug": "rc-before-equilibrium-attributed-evidence",
+  "verdict": "Pure simultaneous branch read no equilibrium; timestamp and displacement change exactness, measured derivative restores all, aggregate alias survives.",
+  "bundle_sha256": "1a4225630d49548216ef8ba8cf994b0b48fa008a8dc42bf0a8090a25910279df",
+  "bytes": 44026,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
