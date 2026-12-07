@@ -1,0 +1,11 @@
+{
+  "ident": 3094,
+  "slug": "native-quiet-half-actual-new-visitor",
+  "verdict": "45 quiet halves add no tight capabilities; true reclaim restores missed longer-deadline work at extra cost; receipt does not act.",
+  "bundle_sha256": "46876f4bc1b24824717682eeb3326bcf2576662b9cd7bd70cec13c9793e983cd",
+  "bytes": 47664,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
