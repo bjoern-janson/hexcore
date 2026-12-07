@@ -3336,3 +3336,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2918 | [One body with distinct loaded contacts](experiments/2918-shared-body-distinct-contact-loads/) | Shared physical body reduces stock but force/moment limits invalidate individually successful load pairs. |
 | 2919 | [Physical balance can miss the actual address](experiments/2919-balance-misses-real-address/) | Fixed/physical moment minimize 192 vs real legal adjustment 324; native balance is not the new addressed operation. |
 | 2920 | [Same force stock and actual future address](experiments/2920-shared-stock-vs-real-future-address/) | Same old-consistent stock, actual known prior fit transfer before heldout, force balance not new address. |
+| 2921 | [Old work forms a true controlled exchange](experiments/2921-old-work-forms-controlled-exchange/) | Two true earlier physical components compose conditional operation; old parity scope and ordinary native switch explicit. |

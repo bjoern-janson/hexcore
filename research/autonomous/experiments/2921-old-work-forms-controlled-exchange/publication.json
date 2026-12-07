@@ -1,0 +1,11 @@
+{
+  "ident": 2921,
+  "slug": "old-work-forms-controlled-exchange",
+  "verdict": "Both actually formed parts allow 44 exact conditional outputs; old phase and timing limit ordinary mechanical switch rather than new controller.",
+  "bundle_sha256": "cec3a4ac2a46634a4bd1baa1db1241afc96e30a2ce83e0b7322b3cda9d52a2d6",
+  "bytes": 19640,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
