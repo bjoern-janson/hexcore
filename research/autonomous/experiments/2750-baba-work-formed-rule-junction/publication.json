@@ -1,0 +1,11 @@
+{
+  "ident": 2750,
+  "slug": "baba-work-formed-rule-junction",
+  "verdict": "Two real prior jobs can place syntax useful for one future request, but true geometry and supplied rule semantics constrain generality.",
+  "bundle_sha256": "6f62300883926fde9b637cbe71779eb98a75dc12d34c9f8343bfbbf92f502385",
+  "bytes": 38732,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

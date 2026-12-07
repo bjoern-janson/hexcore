@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2749](experiments/2749-baba-shared-word-atomic-switch/)
+- Latest study: [2750](experiments/2750-baba-work-formed-rule-junction/)
 - Latest consolidation: [274](consolidations/274.md)
-- Latest evidence SHA-256: `e92dd6536bc09fc10b8f6ff1af91ca6ec6ba32b6b6e1a1db920b3e5e0de99763`
+- Latest evidence SHA-256: `6f62300883926fde9b637cbe71779eb98a75dc12d34c9f8343bfbbf92f502385`
 
-One actually moved syntax token coactivates two genuinely protecting rules in an aligned synthetic junction; no success survives broken physical access or unsupported logical semantics.
+Two real old color deliveries can leave a true physical shared rule interface only under matching docks; it opens one of the three hidden roles, not a general adaptive capability.
 
-**Next study 2750:** Require actual independently useful earlier deliveries to supply the eligible color terms; test the shared syntax assembly when late target is unknown and preserve the frozen C275 latent comparison.
+**Next consolidation 275:** Replay all pinned studies, execute the frozen matched C275 budget, and separate independently earned motion from supplied syntax and physical role authority.
