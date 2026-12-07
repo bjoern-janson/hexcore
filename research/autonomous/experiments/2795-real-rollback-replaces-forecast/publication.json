@@ -1,0 +1,11 @@
+{
+  "ident": 2795,
+  "slug": "real-rollback-replaces-forecast",
+  "verdict": "Irrevocable online fork fails; conditional rollback needs genuine execution and lead.",
+  "bundle_sha256": "1ea26e992bfcbef731bddc5f00f21085b805a692bedf2665efbd62217b5d7e67",
+  "bytes": 5991,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

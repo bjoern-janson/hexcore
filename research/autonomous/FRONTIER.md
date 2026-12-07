@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2794](experiments/2794-equal-holds-are-special/)
+- Latest study: [2795](experiments/2795-real-rollback-replaces-forecast/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `253e463397a18e9ef7eb837acae494133c528536c4570a90a0bacae71d6e4292`
+- Latest evidence SHA-256: `1ea26e992bfcbef731bddc5f00f21085b805a692bedf2665efbd62217b5d7e67`
 
-Equal deadlines/durations let earliest actual activation match offline finish-first. Unequal durations produce 432 strict losses for the same local acquisition scheme.
+Actual cancellation replaces foresight in the optional prefix family iff genuine warning covers physical cleanup; a promised duty cannot be discarded.
 
-**Next study 2795:** Freeze an indistinguishable early admission fork, then test genuine supported preemption and cleanup vs predicting future holds. Separate harmless cancellation of speculative work from breaching prior obligations.
+**Next study 2796:** Distinguish a promised final output from needing continuous physical hold. Test true resumable partial progress, saved input only, reattachment cost and eventual real old deadline using an exact conventional causal policy.
