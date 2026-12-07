@@ -1,0 +1,11 @@
+{
+  "ident": 2965,
+  "slug": "fixed-early-link-beats-portable-late-link",
+  "verdict": "Early installed geometry changes attainable first results; ordinary matched portability ties",
+  "bundle_sha256": "433b03b7dea948740712534494a76b2c5c5e54e55a758a7caba95b3bf0f00627",
+  "bytes": 36805,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

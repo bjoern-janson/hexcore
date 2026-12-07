@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2964](experiments/2964-unpromised-motion-and-later-physical-audit/)
+- Latest study: [2965](experiments/2965-fixed-early-link-beats-portable-late-link/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `043be7c89fdbd3faf7ef18841d3bcb96edc6b8c5576341924edcc9725a720c04`
+- Latest evidence SHA-256: `433b03b7dea948740712534494a76b2c5c5e54e55a758a7caba95b3bf0f00627`
 
-Immediate future audit reach can be separately feasible but not jointly guaranteed by one physically honest first output. Real time and live output constraints determine affordable contingent scope.
+A real early fixed chord can improve both first and later feasible output sets. Equal-stock portable late positioning cannot dominate when even free installation comes after the settled first state.
 
-**Next study 2965:** Compare one always installed extra connection with a portable same-budget connection linked into a usable unheld subgraph after the first actual requirement is known, before the next checks are disclosed.
+**Next study 2966:** Introduce a genuine older isolation obligation physically forbidding use of any cross-connector until first outcome. Then test if early fixed dormant and later portable have different protected late scope on an identical first-stage plant.
