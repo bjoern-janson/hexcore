@@ -1,0 +1,11 @@
+2881 63618edfb436b6cf330ea8a478224cd470b4db55 Independent time-expanded path search verifies all physical transfer counts, continuous old traffic and joint need for both formed links.
+2882 3865712115a5e2a72f5b1343f9a8fefdf76da670 Independent authentic unload and exact later spacetime path checks verify all bridge lengths and identical elapsed cost after dead-end strip removal.
+2883 9365950f2112adec14779b22a296852bb5a05508 Independent literal-coordinate time BFS verifies all double transfers, anti-swap constraints, exact full/trimmed times and constructive overhang witness.
+2884 1cfe032fde3882ca22345e118534a555f668c920 Independent literal-coordinate time BFS verifies all no-extra, physical left/right, fixed-one and hindsight portfolio costs.
+2885 3a4ee645adb4ba4c2cb4b96c9b7a16db986fda0f Independent literal-coordinate state/time search verifies all three-carrier schedulability counts, old continuity and the extra-depth witness.
+2886 2d040750df75de35d07a7874f376f631a01615a1 Independent literal-coordinate time BFS verifies all honest old grace schedules and exact new joint completion profiles.
+2887 33699b528167b4211087b47a079703c54cf02268 Independent unordered-state enumeration with identity-multiplicity argument verifies all counts, legal transitions and true old junction counterexample.
+2888 d85e03a7174a57f56110a3fbec9f6d090e6d3857 Independent explicit old through-service and exact new joint time search verify all slot profiles and actual lost-and-restored schedule.
+2889 289534f47b1eeb214dcdc4c5f1e47b28bdc3f5bd Independent literal-coordinate time BFS verifies all exact shutter windows, time-of-use counts, physical path legality and lag defeat.
+2890 16436b9d1ee17549ed139d3ebc1c042b7ff780b6 Independent queue enumeration, exact literal path checks, and sealed earlier source portfolio verify every public claim and search-resource count.
+Verified 10 pinned files; all ten independent archive replays passed.

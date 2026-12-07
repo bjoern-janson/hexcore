@@ -1,0 +1,3 @@
+same-old project-valid / forward-reachable / project-earliest 43 43 43 projection edges / exact replanning candidates 580 340475 bounded apt / truncations 0 43
+changed-old project-valid / forward-reachable / project-earliest 0 41 0 projection edges / exact replanning candidates 580 312088 bounded apt / truncations 0 43
+Independent queue enumeration, exact literal path checks, and sealed earlier source portfolio verify every public claim and search-resource count.
