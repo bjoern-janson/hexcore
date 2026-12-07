@@ -1,0 +1,11 @@
+{
+  "ident": 2766,
+  "slug": "dijkstra-live-splice-predecessor",
+  "verdict": "Ordinary timely state copy preserves the old owner; stale and blind recipes can be unsafe before eventual recovery.",
+  "bundle_sha256": "8b3a3237da12628f7c2345564995a0c265e9265bc5e01723a80a04000f9d852a",
+  "bytes": 31396,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
