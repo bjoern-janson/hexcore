@@ -1,0 +1,11 @@
+{
+  "ident": 3034,
+  "slug": "native-useful-crossing-coverage-validity",
+  "verdict": "Work crossings: stable and exact scoped32/128 joint; late/global16, independent0. Ordinary exact ties and some fixed pairs win.",
+  "bundle_sha256": "495ffa67ad9f13c816f2d9077cad03f9e300829684b65e10f75ce80cd5bfdca0",
+  "bytes": 24457,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
