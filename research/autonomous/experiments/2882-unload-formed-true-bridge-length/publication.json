@@ -1,0 +1,11 @@
+{
+  "ident": 2882,
+  "slug": "unload-formed-true-bridge-length",
+  "verdict": "Width-two piece matches exact whole strip on all single-transfer costs; strict reach limits remove some options.",
+  "bundle_sha256": "cd15bbb23b878827987c5c60f30a65d6bbb6fa17c9e6d1e71208405d4b99673c",
+  "bytes": 128256,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
