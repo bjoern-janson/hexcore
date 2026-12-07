@@ -1,0 +1,11 @@
+3151 89ff87d5dc036e7a6299597f2f6ce570fb9e3c43 11520 literal physical old-part/operation histories and graph timings; ordinary equal formation exact tie
+3152 159d193b60d0390db4305d39c91236e3a564a223 720 exact policy profiles independently verified by winning-set intersections and fixed product-world paths
+3153 744f538e9732288aabb1c59b0da5394197c3b55b 5760 exact live-old policy frontiers independently verified in full observation-partitioned product worlds
+3154 083f44fd361578579d168535df426a97a08e7e7a 6912 local-priority policy arms verified in independent restricted-observation physical belief states
+3155 d77fe7a5e05e855e8816af10e34e02eb6c43cb17 6912 physical pulse-brace policy arms independently checked; exact ordinary nonpreemptible tie
+3156 9f5a5e79e7da9e1bb2af95d7027e9436107266b0 6912 literal within-episode material and later reachable-operation profiles checked; ordinary equal retry exact tie
+3157 683428610291a6cfcf86812cb481531a07f02619 15360 literal matched material/stock deadline cases; exact physical assembly comparator ties
+3158 56a15a96f6542654e67cf839579221323bb23bec 64800 literal physical readiness/calendar profiles independently enumerated; actual timed material ordinary comparator ties
+3159 7e1730313d9391645056480050e1522967a8d367 50400 literal whole/fragment work calendars independently checked; exact ordinary reversible assembly ties
+3160 a19789e0b60ebff9bde3f956df6500c379a24640 192 physical staged/fused material and deadline schedules checked, with exact ordinary matched fusion
+Verified 50 pinned files; all ten independent archive replays passed.

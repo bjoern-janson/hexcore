@@ -949,3 +949,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Periodic expiry, numeric cycling or silence as authorization to reuse a true held ticket (3144); currently empty audience as closed, and first success as final release (3145).
 - Raw source seal as drain under actual flight (3146); first branch receipt as complete composition, or a stale true previous receipt surviving legitimate reopen (3147).
 - Counting arbitrary returned objects as executable keyed fit (3148); physical continuity as automatic final compatibility (3149); power already allocated to old work as a free surplus (3150). Ordinary matched material accounting explains every surviving benefit.
+
+## 316: Retained capability is not repaired by favorable isolated labels
+- Counting a compound operation as pure addition despite taking the sink's old inlet (3151); using one possible arrival or separately informed schedules as proof of robust contingent capability (3152–3153).
+- Granting remote early information because an independent local act exists, treating priority as harmless, or assuming a real brace reads deadline/relevance rather than physical pulse presence (3154–3155).
+- Refusal orientation as growth in actual concurrent authority (3156); using old held actuator or printed material promise as an independent new spare (3157–3158).
+- Assuming more useful preassembled devices weakly improve all future corrective sets, ignoring real recovery and continuous old authority (3159); fused selective removal justified without real shape access, inventory and held-role constraints (3160). Ordinary same-resource models defeat unique mechanism claims.

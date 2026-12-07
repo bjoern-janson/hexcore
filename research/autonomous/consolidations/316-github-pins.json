@@ -1,0 +1,207 @@
+{
+  "base": "e5f15bf0384169ee3dacfbd848044e601a4f9a7b",
+  "tree": "395d6a519eea71d297189ca20e7470d606dec2e8",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3151-native-earned-cascade-gains-and-loses-operations/PROTOCOL.md",
+      "git_blob_sha1": "2e037d48287e9f938ff71bd8d76e1f76e602f730"
+    },
+    {
+      "path": "research/autonomous/experiments/3151-native-earned-cascade-gains-and-loses-operations/README.md",
+      "git_blob_sha1": "5daa9b1f12263afbd9743be70cc9a9b334d23067"
+    },
+    {
+      "path": "research/autonomous/experiments/3151-native-earned-cascade-gains-and-loses-operations/checks.json",
+      "git_blob_sha1": "7fbf52aa8e2435a099755fe8683e2e40b9cb1f8f"
+    },
+    {
+      "path": "research/autonomous/experiments/3151-native-earned-cascade-gains-and-loses-operations/evidence.zip",
+      "git_blob_sha1": "89ff87d5dc036e7a6299597f2f6ce570fb9e3c43"
+    },
+    {
+      "path": "research/autonomous/experiments/3151-native-earned-cascade-gains-and-loses-operations/publication.json",
+      "git_blob_sha1": "1203cda736e0412c059a9acc62bb2d61388382b9"
+    },
+    {
+      "path": "research/autonomous/experiments/3152-native-contingent-cascade-and-old-inlet/PROTOCOL.md",
+      "git_blob_sha1": "9201b60f90e617872c79377b506c8193ef6a8fc1"
+    },
+    {
+      "path": "research/autonomous/experiments/3152-native-contingent-cascade-and-old-inlet/README.md",
+      "git_blob_sha1": "2b8a0c73944e98f2a0c889c5ccaa6144719ff412"
+    },
+    {
+      "path": "research/autonomous/experiments/3152-native-contingent-cascade-and-old-inlet/checks.json",
+      "git_blob_sha1": "83d64f4a448607068c36224723f1a36009306f25"
+    },
+    {
+      "path": "research/autonomous/experiments/3152-native-contingent-cascade-and-old-inlet/evidence.zip",
+      "git_blob_sha1": "159d193b60d0390db4305d39c91236e3a564a223"
+    },
+    {
+      "path": "research/autonomous/experiments/3152-native-contingent-cascade-and-old-inlet/publication.json",
+      "git_blob_sha1": "d2ea2d289cd7940eb69c3592ff48fc9f9f39a8c5"
+    },
+    {
+      "path": "research/autonomous/experiments/3153-native-multiarrival-contingency-gap/PROTOCOL.md",
+      "git_blob_sha1": "41f605b9faed64331af6c28ee6385a90bb858e42"
+    },
+    {
+      "path": "research/autonomous/experiments/3153-native-multiarrival-contingency-gap/README.md",
+      "git_blob_sha1": "08ab5285273cff33616e0906b9534d061077086c"
+    },
+    {
+      "path": "research/autonomous/experiments/3153-native-multiarrival-contingency-gap/checks.json",
+      "git_blob_sha1": "b54f381b8c9cacf2c6ab8064cddb18a5fa0f056e"
+    },
+    {
+      "path": "research/autonomous/experiments/3153-native-multiarrival-contingency-gap/evidence.zip",
+      "git_blob_sha1": "744f538e9732288aabb1c59b0da5394197c3b55b"
+    },
+    {
+      "path": "research/autonomous/experiments/3153-native-multiarrival-contingency-gap/publication.json",
+      "git_blob_sha1": "578390473d81dfe6520be380f33be043fee4baaf"
+    },
+    {
+      "path": "research/autonomous/experiments/3154-native-local-priority-before-remote-notice/PROTOCOL.md",
+      "git_blob_sha1": "8775b611a9c5a028e823294faddf2e96b2bedee2"
+    },
+    {
+      "path": "research/autonomous/experiments/3154-native-local-priority-before-remote-notice/README.md",
+      "git_blob_sha1": "52cfa86c82bbe91ec8ab6ba3d24d94347b42b427"
+    },
+    {
+      "path": "research/autonomous/experiments/3154-native-local-priority-before-remote-notice/checks.json",
+      "git_blob_sha1": "a9510062ba0c3f21de30d109cc91824634d98863"
+    },
+    {
+      "path": "research/autonomous/experiments/3154-native-local-priority-before-remote-notice/evidence.zip",
+      "git_blob_sha1": "083f44fd361578579d168535df426a97a08e7e7a"
+    },
+    {
+      "path": "research/autonomous/experiments/3154-native-local-priority-before-remote-notice/publication.json",
+      "git_blob_sha1": "6d7348d66db86bd1450e3eabf0912d395fcc98ba"
+    },
+    {
+      "path": "research/autonomous/experiments/3155-native-intermediate-brace-preserves-old-and-new/PROTOCOL.md",
+      "git_blob_sha1": "e3bf8d91a04c7fc765b5ed4b0f41dbeeb4a9e8ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3155-native-intermediate-brace-preserves-old-and-new/README.md",
+      "git_blob_sha1": "70eb39b912672998e4faa66bbc2a65835655ae2a"
+    },
+    {
+      "path": "research/autonomous/experiments/3155-native-intermediate-brace-preserves-old-and-new/checks.json",
+      "git_blob_sha1": "9e4837323cc0b228e4846e41cba9c8fe656a58f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3155-native-intermediate-brace-preserves-old-and-new/evidence.zip",
+      "git_blob_sha1": "d77fe7a5e05e855e8816af10e34e02eb6c43cb17"
+    },
+    {
+      "path": "research/autonomous/experiments/3155-native-intermediate-brace-preserves-old-and-new/publication.json",
+      "git_blob_sha1": "4c99e0c587e93cbdb21ba8452c5a3f4aa0d977c1"
+    },
+    {
+      "path": "research/autonomous/experiments/3156-native-refusal-bias-versus-operation-growth/PROTOCOL.md",
+      "git_blob_sha1": "181ed55b32435020461c0b2edebdca76b52d7035"
+    },
+    {
+      "path": "research/autonomous/experiments/3156-native-refusal-bias-versus-operation-growth/README.md",
+      "git_blob_sha1": "992fe91019c0d002a41b147178ea22bc0a69694c"
+    },
+    {
+      "path": "research/autonomous/experiments/3156-native-refusal-bias-versus-operation-growth/checks.json",
+      "git_blob_sha1": "51ead9f7da4e4816720dd53772c4f979c69b62d4"
+    },
+    {
+      "path": "research/autonomous/experiments/3156-native-refusal-bias-versus-operation-growth/evidence.zip",
+      "git_blob_sha1": "9f5a5e79e7da9e1bb2af95d7027e9436107266b0"
+    },
+    {
+      "path": "research/autonomous/experiments/3156-native-refusal-bias-versus-operation-growth/publication.json",
+      "git_blob_sha1": "9e01d73a801939f69ae5aacbf091936f04e31e34"
+    },
+    {
+      "path": "research/autonomous/experiments/3157-native-earned-new-stock-while-old-remains-loaded/PROTOCOL.md",
+      "git_blob_sha1": "93512675719eefa2f3b21aab775cf75bc8e7829d"
+    },
+    {
+      "path": "research/autonomous/experiments/3157-native-earned-new-stock-while-old-remains-loaded/README.md",
+      "git_blob_sha1": "0f2156d6ce7b46eaafabb309b61e6a6bcc269583"
+    },
+    {
+      "path": "research/autonomous/experiments/3157-native-earned-new-stock-while-old-remains-loaded/checks.json",
+      "git_blob_sha1": "c82c5f2222ab1619759c31f8a3c8b7bdc2208ad3"
+    },
+    {
+      "path": "research/autonomous/experiments/3157-native-earned-new-stock-while-old-remains-loaded/evidence.zip",
+      "git_blob_sha1": "683428610291a6cfcf86812cb481531a07f02619"
+    },
+    {
+      "path": "research/autonomous/experiments/3157-native-earned-new-stock-while-old-remains-loaded/publication.json",
+      "git_blob_sha1": "fd490675d0cd6c9de36e19fc44b1454e862368ba"
+    },
+    {
+      "path": "research/autonomous/experiments/3158-native-pending-material-versus-actual-availability/PROTOCOL.md",
+      "git_blob_sha1": "c6f76a44e6574a8894c7d1696171d07ed77aee93"
+    },
+    {
+      "path": "research/autonomous/experiments/3158-native-pending-material-versus-actual-availability/README.md",
+      "git_blob_sha1": "b8bea7c1b6017903c332a68d47a2b5a795b4c2ac"
+    },
+    {
+      "path": "research/autonomous/experiments/3158-native-pending-material-versus-actual-availability/checks.json",
+      "git_blob_sha1": "c331e35528df9a6a34970d491cf3da97e5f30768"
+    },
+    {
+      "path": "research/autonomous/experiments/3158-native-pending-material-versus-actual-availability/evidence.zip",
+      "git_blob_sha1": "56a15a96f6542654e67cf839579221323bb23bec"
+    },
+    {
+      "path": "research/autonomous/experiments/3158-native-pending-material-versus-actual-availability/publication.json",
+      "git_blob_sha1": "7d67f4aeda5736f11daa6577c106bf2120429ea1"
+    },
+    {
+      "path": "research/autonomous/experiments/3159-native-speculative-assembly-versus-old-repair/PROTOCOL.md",
+      "git_blob_sha1": "fb31ca2becf6c08c0d4d7fb1e792256f66f1f6f2"
+    },
+    {
+      "path": "research/autonomous/experiments/3159-native-speculative-assembly-versus-old-repair/README.md",
+      "git_blob_sha1": "dcfbbfabb20e04e8884748c46b7c02dac9de062e"
+    },
+    {
+      "path": "research/autonomous/experiments/3159-native-speculative-assembly-versus-old-repair/checks.json",
+      "git_blob_sha1": "03afe681b10512c8255d0b5041ae786b922cbd24"
+    },
+    {
+      "path": "research/autonomous/experiments/3159-native-speculative-assembly-versus-old-repair/evidence.zip",
+      "git_blob_sha1": "7e1730313d9391645056480050e1522967a8d367"
+    },
+    {
+      "path": "research/autonomous/experiments/3159-native-speculative-assembly-versus-old-repair/publication.json",
+      "git_blob_sha1": "aec920de411804446574f90509bc9986408e4a49"
+    },
+    {
+      "path": "research/autonomous/experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/PROTOCOL.md",
+      "git_blob_sha1": "c9200ffab8ac05276fca93bd4bfd762f672b3895"
+    },
+    {
+      "path": "research/autonomous/experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/README.md",
+      "git_blob_sha1": "56e42d1a0a4fe6c7d7219eced307d453d786339c"
+    },
+    {
+      "path": "research/autonomous/experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/checks.json",
+      "git_blob_sha1": "e718746105894c746ef5f32b1ae515023361c10d"
+    },
+    {
+      "path": "research/autonomous/experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/evidence.zip",
+      "git_blob_sha1": "a19789e0b60ebff9bde3f956df6500c379a24640"
+    },
+    {
+      "path": "research/autonomous/experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/publication.json",
+      "git_blob_sha1": "e27efb4b17fa924f2eaeb9c6559230e8b9b5354e"
+    }
+  ],
+  "count": 50
+}

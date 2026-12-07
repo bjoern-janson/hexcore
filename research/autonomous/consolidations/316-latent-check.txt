@@ -1,0 +1,2 @@
+32 balanced unique physical signatures and 64 primary verdicts per mode independently checked
+retrospective raw/eager, prospective staged/fitted [16, 16, 16, 27]
