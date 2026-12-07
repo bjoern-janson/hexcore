@@ -1,0 +1,5 @@
+# Study 3009 — Old work can enlarge the actual actuator set, but fixed stock still wins
+
+Two genuine prior service toggles can leave mounted drivers that make formerly unavailable live changes executable. In the two-job cohort, formed stock supports 5,760 future exact physical changes. Capping its common source at two writes, or leaving the real old driver plates electrically independent, each drops this to 5,184; 576 require genuine wider coordinated authority. Those are not computations that became easier solely because safe reversible state changed. The actual action repertoire changed.
+
+Equal-stock strongest fixed and predeclared pseudo-random each achieve 6,144 on the same two-job cohort; ordinary identical contact-programming and exact synthesis match. No autonomous causal relevance advantage follows. Old service events genuinely supplied stock/setup but did not make their placements superior under requests independent of earlier work. Independent whole-world verification covers 13,824 real history/request opportunities and exact every-state chip legality. Run `sh replay.sh` (Python 3 only).

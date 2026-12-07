@@ -3424,3 +3424,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3006 | Actual concurrent old work can cancel occupied retie | 360 high rescued by actual concurrent effect, later independent hold still blocks all. | [Study](experiments/3006-native-old-work-cancels-occupied-retie/) |
 | 3007 | Interchangeable old donor protects late channel only when truly allowed | Role full288 vs fixed144; authentic timing and constructive limits remain. | [Study](experiments/3007-native-role-donor-late-output/) |
 | 3008 | Safe reversible prep cannot pay missing atomic retie effect | Same images2016 but existing role inadequate288; exact cancellation theorem and literal sentinel. | [Study](experiments/3008-native-retie-reversible-prep-bound/) |
+| 3009 | Old work expands physical atomic repertoire but fixed stock still wins | Formed5760 vs width-capped5184; fixed/random6144 at same stock. | [Study](experiments/3009-native-formed-atomic-driver-authority/) |

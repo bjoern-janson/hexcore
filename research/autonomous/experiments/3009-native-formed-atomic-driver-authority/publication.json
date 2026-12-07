@@ -1,0 +1,11 @@
+{
+  "ident": 3009,
+  "slug": "native-formed-atomic-driver-authority",
+  "verdict": "Formed5760 vs power-capped5184; fixed and random6144, ordinary matches. Strong negative for autonomous preparation under independent demand.",
+  "bundle_sha256": "d729e384970a5115fdaf98cdd9662c75825bbcb3bbd2b122c3034d267fcc9d48",
+  "bytes": 31991,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
