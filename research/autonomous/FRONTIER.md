@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3233](experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/)
+- Latest study: [3234](experiments/3234-native-same-epoch-old-receipts-arm-new-work/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `d6a63fbd9e6eb49510259549cff024383f9149897068cb52130469f73911beda`
+- Latest evidence SHA-256: `cc2a5fc52a882d839eafcad4e4bdcfdc7af6222503c514f52335cf2b513864bc`
 
-One physically funded true conjunction latch plus actual later headroom suffices for known delayed AND. It does not preserve the constituent original factors under expanded request scope.
+Actual same-epoch old receipts can set delayed new duty without peak power, with real retention/scope; mixing true separate arrivals false-positive.
 
-**Next study 3234:** Try arming from genuinely required older physical acknowledgments, not a separately powered set. Test exact same-event conjunction versus unsynchronized but authentic later returns.
+**Next study 3235:** Try multiple genuine delayed conjunction obligations under the same root. Test actual one-shot capacity vs real queued bodies, due-time order and feasibility.

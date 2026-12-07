@@ -1,0 +1,11 @@
+{
+  "ident": 3234,
+  "slug": "native-same-epoch-old-receipts-arm-new-work",
+  "verdict": "Genuine scoped old receipts can replace a separate powered set only with real temporal retention",
+  "bundle_sha256": "cc2a5fc52a882d839eafcad4e4bdcfdc7af6222503c514f52335cf2b513864bc",
+  "bytes": 112490,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
