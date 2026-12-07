@@ -1,0 +1,11 @@
+{
+  "ident": 2760,
+  "slug": "baba-rearm-and-next-role",
+  "verdict": "Planning the real first route and rearm preserves later scope only by paying more first and having sufficient late time.",
+  "bundle_sha256": "f6466d92a77677fe5f5965b45faf3da1c053e943d9bde0a75c038d0881860823",
+  "bytes": 43646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
