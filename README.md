@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3300](research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/) · [Latest indexed consolidation: 330](research/autonomous/consolidations/330.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3310](research/autonomous/experiments/3310-native-lazy-cut-overlay-moves-write-cost-into-new-edge-use/) · [Latest indexed consolidation: 331](research/autonomous/consolidations/331.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -437,6 +437,13 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 ## Study index
 
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
+
+<details>
+<summary>Studies 3301–3310 (10)</summary>
+
+[3301](research/autonomous/experiments/3301-native-authentic-surviving-pin-label-can-preserve-narrow-record/) · [3302](research/autonomous/experiments/3302-native-exact-retention-from-physical-survivor-patterns/) · [3303](research/autonomous/experiments/3303-native-adaptive-second-read-broadens-some-archive-codes-not-all-guarantees/) · [3304](research/autonomous/experiments/3304-native-new-physical-regions-can-create-unknown-invariants/) · [3305](research/autonomous/experiments/3305-native-new-region-information-rank-understates-raw-tap-cost/) · [3306](research/autonomous/experiments/3306-native-tree-edge-changes-maintain-one-local-future-cut-bit/) · [3307](research/autonomous/experiments/3307-native-exact-fixed-memory-frontier-between-local-writes-and-cut-reads/) · [3308](research/autonomous/experiments/3308-native-retiring-tree-contact-holds-key-to-new-cut-archive/) · [3309](research/autonomous/experiments/3309-native-count-is-not-a-version-for-unordered-real-updates/) · [3310](research/autonomous/experiments/3310-native-lazy-cut-overlay-moves-write-cost-into-new-edge-use/)  
+
+</details>
 
 <details>
 <summary>Studies 3201–3300 (100)</summary>

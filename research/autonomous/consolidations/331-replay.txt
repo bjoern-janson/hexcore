@@ -1,0 +1,11 @@
+3301 e63f7ff8d8340c74c60f0fa992bc29c1bee1e111 All 5,760 genuine early-access and late common-fault profiles independently checked by partitions of actual old sensor fibers.
+3302 1734b859f10266ce0d6828a599447b8aa4de61ee All 4,954 real survivor-menu cases checked by explicit color assignments and every small case by arbitrary archive partitions.
+3303 b0f44620b1d3258f90eeb22d63efbf3da65046a2 All 65,792 early functions in each matched survivor regime independently replayed from literal allowable decision-tree truth tables.
+3304 a0034f737bfaacac6056c06b8410fb00f1d7974d All 2,959 old/new component transitions independently replayed by literal pair-flip dynamics and archived phase classes.
+3305 98e7c473b2d64d5840314dd56847383fb9b2a694 All 20042 physically accessible local-read cases independently checked by literal old-coset observation collisions.
+3306 fdd38c1cdde82f6a8b545ee11e2f894084df6485 All 1,441 labeled physical trees independently checked by literal edge removal, parity worlds and actual path distance.
+3307 810f80adbfc3629a897e60a7d416ce25fa47ca10 All 36 Pareto contexts and every full archive basis independently checked from inverse literal encoding maps.
+3308 6440136a64dbc7de9a86d6c95b9e1394f0c4d18a All 36894 exact tree exchanges verified by literal cut removal and two indistinguishable states after retired record loss.
+3309 eb092b6557ca03d48be8046260901260c8c3fdd7 All 72 observation/control profiles and genuine subset progress-bit lower bounds independently verified by actual supported update flags.
+3310 2cb8b543e6bd2b5e8c15660101b9b9facf3d9880 All 3432 literal new-edge traces and 32+32 matched controls verified by fresh coordinate recoding at each actual event.
+Verified 50 pinned files; all ten independent archive replays passed.

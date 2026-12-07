@@ -1037,3 +1037,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Conserved final parity need not be acquirable from real serial reads. Advance work-class and authentic phase correction have different operational authority (3294–3295).
 - Rank bound depends on actual change support and old sender visibility. Low width may require nonlinear logic or greater real early source reach. Sparse observations without authentic domain constraint are not a guarantee (3296–3298).
 - Side-information width cannot be set by largest individual context alone; task-conditioned physical reads require whole-cell consistency and genuinely available pins, not merely pairwise distinguishability (3299–3300).
+
+## 331: Static read equivalence does not grant live update locality
+- Genuine survivor combinations and access differ even at equal healthy count. Adaptivity may improve particular queries without lowering universal fixed storage (3301–3303).
+- Newly conserved region parity can be unknown. Actual raw taps and access may cost more than information rank; old moves need not reveal it (3304–3305).
+- One local write for all future cuts assumes actual tree-supported old operations. Chords can force multiple genuinely distinct updates; moving old representation can trade reads against writes, not remove both (3306–3307).
+- Retiring a contact can erase a still-needed record; count alone cannot describe arbitrary out-of-order versions. Deferred logical decoding may still require many subsequent physical updates when native operations change (3308–3310).

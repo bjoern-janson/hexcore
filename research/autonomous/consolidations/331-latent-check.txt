@@ -1,0 +1,1 @@
+All 3432 literal new-edge traces and 32+32 matched controls verified by fresh coordinate recoding at each actual event.
