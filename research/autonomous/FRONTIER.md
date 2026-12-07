@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3144](experiments/3144-native-true-release-versus-generation-and-age/)
+- Latest study: [3145](experiments/3145-native-open-audience-and-true-material-closure/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `f7d70232b02de2e4fcb87b9c6949a56a4a976399bf460e206fbaf81cb31693bb`
+- Latest evidence SHA-256: `735842c5c7c13a219c2e8afa1912d8e54463fbe7e262ff91edfaa5db8f50c0a1`
 
-Physical custody and true release replace periodic aging; no claim that a real seat receipt equals completion of every obligation, or that unacknowledged stock is reusable.
+True zero outstanding permits cannot release a still-open audience. Physical owner seal matches ordinary open/closed reference accounting; real stock pays for overlap.
 
-**Next study 3145:** Test whether a material ticket can encode closure under multiple legitimate consumers without a separate counter or global objective. Refusal, unknown membership, real returned permits and ordinary matched reference counting.
+**Next study 3146:** Extend to actual in-flight old permits not yet seen at the receiving slot. Test real producer closure versus drained channel using tail marker, cutoff, old return and ordinary termination accounting.

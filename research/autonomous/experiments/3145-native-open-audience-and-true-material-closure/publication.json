@@ -1,0 +1,11 @@
+{
+  "ident": 3145,
+  "slug": "native-open-audience-and-true-material-closure",
+  "verdict": "Physical owner permit and actual reader returns reproduce ordinary open-count closure. No outstanding permits is not authorization to release a still-open scope.",
+  "bundle_sha256": "735842c5c7c13a219c2e8afa1912d8e54463fbe7e262ff91edfaa5db8f50c0a1",
+  "bytes": 13557,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
