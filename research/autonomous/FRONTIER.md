@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2960](experiments/2960-retained-pressure-can-misdirect-new-work/)
+- Latest study: [2961](experiments/2961-old-work-forms-permutation-capability/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `fc24de03d505aa11b8a453153e3ebf63063595d27d462a155b5ebfdc0f3d452b`
+- Latest evidence SHA-256: `bbbfa604bf21914e4683f85d97046453ff0b4dfb98b17d80b9f2337a946013b8`
 
-C296 separates real physical direction, priority/phase, dormant storage, selective feed and independent input/output peak. Ordinary matched hardware accounts for all bounded results.
+Real earlier contact can create an otherwise impossible odd permutation under single vacancy, but actual held geometry governs capability and optimal fixed graph wins broad scope.
 
-**Next study 2961:** Pivot from pressure gates. In one continuing generic mutable medium, freeze independent old productive paths and unseen true operator/readdressing tests. Test capability growth from material interaction without preformed function-specific pathways or supplied late labels.
+**Next study 2962:** Compare an actually borrowed second empty berth with a work-formed odd contact as distinct constructive resources. Include real return to original vacancy/buffer layout and an already claimed older hold.
