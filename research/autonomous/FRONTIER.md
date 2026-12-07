@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2830](experiments/2830-conserved-load-replaces-a-read/)
+- Latest study: [2831](experiments/2831-aggregate-rank-from-real-loads/)
 - Latest consolidation: [283](consolidations/283.md)
-- Latest evidence SHA-256: `ca1e264d3bbe2f752b9ee8f4a8a4e3efbb790e3429109365363ac0441374febe`
+- Latest evidence SHA-256: `46b174fbc38d7496f298f0354d4a078949798acfc571869b583a2532779d31d2`
 
-C283: actual trained endpoints matter more than online selector in shutter; quiet phase reference cancels signal; current attribution and valid physical law can remove observations while exactness remains scope-limited.
+Independently weighted genuine co-service produces rank without a direct source sensor. Stale rows can look consistent yet point to the wrong role. No explicit row baseline did not exploit continuing node memory.
 
-**Next study 2831:** Continue physical developmental composition rather than sweep the prior substrates. Test whether a small independently acquired correlation can be given a reusable physical interface without relying on trusted old complement after new load roles appear.
+**Next study 2832:** Use the physical node voltage as an implicit earlier equation, compare exact and finite-resolution observability at real idle durations and false stable assumptions, and price known history or actual saved initial charge.

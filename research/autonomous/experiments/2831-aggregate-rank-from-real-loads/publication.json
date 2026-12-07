@@ -1,0 +1,11 @@
+{
+  "ident": 2831,
+  "slug": "aggregate-rank-from-real-loads",
+  "verdict": "Known genuine relative load change improves readiness when actual episode scope preserved; stale rows can carry wrong apparently valid solutions.",
+  "bundle_sha256": "46b174fbc38d7496f298f0354d4a078949798acfc571869b583a2532779d31d2",
+  "bytes": 31803,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
