@@ -3305,3 +3305,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2887 | [Rank compression borrows the junction](experiments/2887-rank-compression-borrows-junction/) | Exact rank projection with k−1 uses unclaimed junction; k does not borrow it; standard elementary order mechanics. |
 | 2888 | [Actual old traffic spends the borrowed slot](experiments/2888-old-junction-spends-borrowed-slot/) | Exact through-traffic makes predicted borrowing fail as actual service in 51/112; k-tail maintains scope. |
 | 2889 | [Old occupancy genuinely exposes the final slot](experiments/2889-old-junction-coupled-shutter/) | Actual old arrival opens pre-existing last site in time, not one tick later. All 224 exact always-open costs reproduced. |
+| 2890 | [Reusing exact paths under actual old phase](experiments/2890-reusing-paths-under-live-old-phase/) | 43/43 original optimum retained by geometric reuse, 0/43 after actual phase shift; exact replanning 41. |

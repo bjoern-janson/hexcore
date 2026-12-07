@@ -1,0 +1,11 @@
+{
+  "ident": 2890,
+  "slug": "reusing-paths-under-live-old-phase",
+  "verdict": "Proof-carrying rank projection matches 43 earliest under exact old obligations; genuine one-tick phase eliminates all 43 reuse while conventional replanning finds 41.",
+  "bundle_sha256": "6620c592d2e52270522bf4274ccbb601283a305986e42eb343b65b608ad444b3",
+  "bytes": 12531,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
