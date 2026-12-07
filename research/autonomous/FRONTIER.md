@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3037](experiments/3037-native-live-local-augmenting-transfer/)
+- Latest study: [3038](experiments/3038-native-local-vacancy-status-price/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `b7e97464f2d6a39dc922eb09c0f40a7ce041b9bdea71c83de7625f9cd5c28662`
+- Latest evidence SHA-256: `6d1f1421d07d1619e580cf3f44f22cf957bdbfd75970ae21fc690d4ceecfbfe3`
 
-Live augmentation can run through actual contact, but ordinary search matches and the cost of trying busy routes can dominate.
+Fresh physical vacancy status saves paid search but ordinary priority makes identical use of it. One live request is not a fairness or reservation proof.
 
-**Next study 3038:** Test real no-follow local availability before paid recursion, versus the strongest conventional free-first order and truthful versus delayed reservation status; distinguish removing path search from physical spare-contact access.
+**Next study 3039:** Apply the physically attached vacancy and actual make-before-break resource to two genuinely asynchronous late requests. Test whether local claims can reserve shared usable sources without ordering assistance, against ordinary arbitration and full information.

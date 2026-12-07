@@ -1,0 +1,11 @@
+{
+  "ident": 3038,
+  "slug": "native-local-vacancy-status-price",
+  "verdict": "A true standing vacancy wire buys 2816/3840 cut H8 vs 2368 for paid scan memory; ordinary priority exact and paid snapshots lose.",
+  "bundle_sha256": "6d1f1421d07d1619e580cf3f44f22cf957bdbfd75970ae21fc690d4ceecfbfe3",
+  "bytes": 45009,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
