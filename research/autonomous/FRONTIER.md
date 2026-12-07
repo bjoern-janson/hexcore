@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3089](experiments/3089-native-moving-local-courier-observation/)
+- Latest study: [3090](experiments/3090-native-paid-earlier-placement-before-reanchor/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `fef709946e9e6739ab4417c3b4e2aa18b96756a429750fbf5dbf8502a07ee523`
+- Latest evidence SHA-256: `8b64d67d8eaba401d505f3ac05e45bc1488686294ae0f519806a6e6bb6b94c33`
 
-Moving local observation helps two native or ten wider cases; all 23 become feasible with genuinely stronger late drive plus legal pre-movement.
+Ordinary genuine earlier placement rescues 13 of 23; exact unavailable future-phase choice rescues all. No universal equality with late actuation.
 
-**Next study 3090:** Try moving actual old placement by one native hop before any report (not supplying faster late drive), and compare the matched latent one-stride reconstruction at C309.
+**Next consolidation 309:** Consolidate integrated real command/energy, scope/reanchor, observation/timing and motion/payoff results; compare frozen latent extra post-receipt hop to 3090 actual early placement.

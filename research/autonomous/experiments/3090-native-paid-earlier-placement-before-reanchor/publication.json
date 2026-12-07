@@ -1,0 +1,11 @@
+{
+  "ident": 3090,
+  "slug": "native-paid-earlier-placement-before-reanchor",
+  "verdict": "One real old preparation hop rescues 13 of 23 timed ambiguous reanchors; actual center move adds none, unreachable ideal phase-indexed choices cover all.",
+  "bundle_sha256": "8b64d67d8eaba401d505f3ac05e45bc1488686294ae0f519806a6e6bb6b94c33",
+  "bytes": 25453,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
