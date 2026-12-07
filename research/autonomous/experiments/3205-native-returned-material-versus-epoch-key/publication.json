@@ -1,0 +1,11 @@
+{
+  "ident": 3205,
+  "slug": "native-returned-material-versus-epoch-key",
+  "verdict": "Physical stock substitutes for epoch key, not request fulfillment boundary",
+  "bundle_sha256": "f52b5b6f1859d759c4ef1e14ea37c3d13bec0ad7aa9f2fb7d384639a9342490e",
+  "bytes": 34795,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
