@@ -1,0 +1,11 @@
+{
+  "ident": 3001,
+  "slug": "native-formed-sparse-signal-operations",
+  "verdict": "Length-three formed H4 2790 with 276 genuinely not directly wired; fixed equal-stock7800, old parity requires actual common two-write power.",
+  "bundle_sha256": "b1f26dedbf0f670438b383ae5e95dc9252791720908e28c9710e84e70e7087e2",
+  "bytes": 33831,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

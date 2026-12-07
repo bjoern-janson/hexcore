@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3000](experiments/3000-native-two-retie-parity-composition/)
+- Latest study: [3001](experiments/3001-native-formed-sparse-signal-operations/)
 - Latest consolidation: [300](consolidations/300.md)
-- Latest evidence SHA-256: `f4fb06d88e7d5f6c0707d83c30302498d1cb437a74fe23a076a82d56a6430034`
+- Latest evidence SHA-256: `b1f26dedbf0f670438b383ae5e95dc9252791720908e28c9710e84e70e7087e2`
 
-Local exact order can survive actual topology changes, but small late receipts compose only under real dependence. Physically sharing read apertures can preserve read-only operations without preserving returns.
+Useful old clips can support new exact gate sequences, but fixed and even random equal-stock beat this history-independent request family. Genuine coherent two-write power protects the real held parity.
 
-**Next study 3001:** Change substrate: use one evolving finite mutable signal medium in which normal old work might leave a new usable contact operation, then test genuine unfamiliar requested computations under per-step live obligations with fixed, reset and conventional exact controls.
+**Next study 3002:** Can real prior work's persistent source correlation replace a shared branching link without hiding control, information erasure or lost independent capacity? Test simultaneous and asynchronous old-duty enforcement.
