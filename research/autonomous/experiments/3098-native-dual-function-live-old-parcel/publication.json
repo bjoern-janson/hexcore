@@ -1,0 +1,11 @@
+{
+  "ident": 3098,
+  "slug": "native-dual-function-live-old-parcel",
+  "verdict": "One true old body saves an extra carrying compartment and local port only under physically compatible surface/key; old completion may permit paid conversion.",
+  "bundle_sha256": "0e2960820381d32fa1c6829859a0258ebedbd045a3bce88e505583f1730bd470",
+  "bytes": 113405,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

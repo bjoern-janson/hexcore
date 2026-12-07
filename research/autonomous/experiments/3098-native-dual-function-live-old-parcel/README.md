@@ -1,0 +1,5 @@
+# Study 3098 — One body can do two jobs only if the physical uses coexist
+
+With the original output held indefinitely, a physically compatible independent flange on its actual body gives 1,815 simultaneous successes in the matched geometry/key cohort, versus 666 with a separately transported spare requiring a second native socket. It eliminates that separate body, compartment and occupied socket in the compatible model, not the independent working surface. With either incompatible old geometry or genuinely wrong orientation, the same embedded part gives zero under the held obligation. When old completion really happens at tick2, legal conversion recovers 1,701 joint outcomes in these otherwise incompatible cohorts; tick4 leaves only 495 in the tighter fixture. This is actual paid return of a useful degree of freedom, not a notification that it is available.
+
+Ordinary matched dual-function structure ties exactly. An unintended old failure because the courier cannot dock is never silently accepted. Actual work, one real carrying compartment, extra flange surface, held old endpoint and later conversion are separate resources.
