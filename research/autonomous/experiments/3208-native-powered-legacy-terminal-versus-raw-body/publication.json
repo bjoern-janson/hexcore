@@ -1,0 +1,11 @@
+{
+  "ident": 3208,
+  "slug": "native-powered-legacy-terminal-versus-raw-body",
+  "verdict": "True routed terminal shares existing scalar only when present and powered",
+  "bundle_sha256": "f1d9a9b1cccf9d24f29f99319e7b523aa0adaf7dc67b2b29e6c9ded1d4aad353",
+  "bytes": 10975,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
