@@ -1,0 +1,11 @@
+{
+  "ident": 3117,
+  "slug": "native-handoff-frees-held-result-ingress",
+  "verdict": "True side holder plus actual overlap recovers later ingress only with time, earlier permitted direct placement can help more.",
+  "bundle_sha256": "b8556b9ab8298e114788372956928780db9185bc92712518a92533ad8bb39616",
+  "bytes": 13724,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
