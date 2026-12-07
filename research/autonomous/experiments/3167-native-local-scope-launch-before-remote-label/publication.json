@@ -1,0 +1,11 @@
+{
+  "ident": 3167,
+  "slug": "native-local-scope-launch-before-remote-label",
+  "verdict": "Authentic local pre-fitted authority can launch earlier than remote notice, with real ready clips and receipts. Ordinary exact ties.",
+  "bundle_sha256": "ee6879452ad449af2c2e22cb2dc1ee9df597d84996ea918fa0a5c1ef3ae36c7c",
+  "bytes": 18800,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
