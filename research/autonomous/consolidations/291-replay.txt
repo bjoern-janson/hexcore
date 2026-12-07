@@ -1,0 +1,11 @@
+2901 2135e685ba200d78af89d865b6ad5940b76efdc2 Independent event-summed charge and physical threshold emission verify every binary input, formed state, old current and signed mismatch deadline.
+2902 0798867a5de64f724b28d5ed78798ed6a3202bd6 Independent signed arrival-prefix integration and truth tables verify every late cancellation false positive and physical aperture configuration.
+2903 df9d0a0f2ce3289d5fcae9305142f89bc42d0fe6 Independent consuming-event timeline verifies actual irrevocable earlier pickup, physically allowed late withdrawal, actuator failure and diagnostic impossible undo.
+2904 afca7e3ad5884af8faa8ab38c870db4deceada46 Independent sorted event joins and literal signed output checks verify real contemporaneous old stroke, duplicate, stale-scope and safe release conditions.
+2905 beaac7def2ff1139f576a02adc76e4a5f398393a Independent queued material event replay verifies both signed representative traces, every true joint outcome, returned stock, and actual reset timing.
+2906 7f0c5334e3841b2e75062d54513fc97444787c93 Independent return-event queue verifies true material availability, attempted versus deferred admissions, pair outputs and end readiness.
+2907 3e2b07fef3992dfb0012708094e3726545f33284 Independent scheduled-event feeder, berth and return queues verify every old transit authority and actual output pair.
+2908 9edf53c41b3ab0899ff43e389f03eb57da4eb69c Independent breadthwise physical transition verification matches all queue policies and exact retained readiness and cargo budget.
+2909 125b3f7e1104f0539f3c020075ee8c850409e80b Independent literal terminal-state and continued timed control confirms all source optimizers, genuine stock, late arrivals and scoped cargo budgets without reset.
+2910 e29a36b7d077f3d8f5ba0b66986e049e10652917 Independent exact old frontier and shifted literal-time continuation verify every paired before-reveal selection, training limit, paid cargo and heldout outcome.
+Verified 10 pinned files; all ten independent archive replays passed.

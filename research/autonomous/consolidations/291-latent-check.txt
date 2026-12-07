@@ -1,0 +1,7 @@
+patterns / candidates / required shared training calls 384 1344 10752
+different prefix selected 146 paid prior cargo [211, 204]
+held deadline, true old phase 10 7 retrospective / forward [609, 665] different 64
+held deadline, true old phase 12 7 retrospective / forward [1486, 1523] different 39
+held deadline, true old phase 10 9 retrospective / forward [870, 939] different 71
+held deadline, true old phase 12 9 retrospective / forward [1478, 1519] different 43
+Independent exact old frontier and shifted literal-time continuation verify every paired before-reveal selection, training limit, paid cargo and heldout outcome.
