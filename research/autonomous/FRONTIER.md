@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3342](experiments/3342-native-true-pose-normalizes-coupled-archive-writes/)
+- Latest study: [3343](experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `6f6dab637444e7dd5399360b269338262d7d92629f97cc8d0518f8407a0f1f26`
+- Latest evidence SHA-256: `f67322bc04692df4121224284452e79f3672fb47c0b0e806fcd8eaef97491526`
 
-True anchored pose normalization makes affine writing attain the exact alphabet in every one of 153 scopes. One uniform normalized setting first works at six states, versus seven raw. A single event of pose lag defeats 91 scopes throughout tested capacities.
+All 29688 common-origin histories are recoverable with no absolute origin read. Independent reference eliminates guarantees in 84 cut families; a truthful unsigned mismatch still leaves 20 ambiguous, while signed correspondence or authentic one-way rebase guarantees all.
 
-**Next study 3343:** Allow an unknown but common physical origin across start captures and final field, versus genuine independent rebase at one source; test whether the same actual pose can drive normalized capture without knowing absolute origin. Keep legitimate alignment and permitted write controls explicit.
+**Next study 3344:** Test whether real ordinary contact at a future common phase can reacquire the needed signed relative alignment without reading either absolute origin, and whether the same actual visit that writes the archive can make it available in time. Compare literal dual-coordinate measurement, authentic scoped relative contact and a paid separate replay; do not assume future rendezvous.

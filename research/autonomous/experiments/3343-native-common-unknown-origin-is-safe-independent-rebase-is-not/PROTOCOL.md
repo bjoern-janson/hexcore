@@ -1,0 +1,2 @@
+# Study 3343 — A shared physical origin need not be known; a different origin must be accounted for
+Keep the same two local sources and later relative actions. Test whether a true pose-coupled normalized writer still works under an unknown common starting pose, and what actually breaks if one source uses a genuinely different live reference. Compare ordinary relative capture, physical alignment, and actual signed versus unsigned alignment receipts. No assumed global coordinate reset.

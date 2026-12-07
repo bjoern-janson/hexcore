@@ -1,0 +1,11 @@
+{
+  "ident": 3343,
+  "slug": "native-common-unknown-origin-is-safe-independent-rebase-is-not",
+  "verdict": "A common unknown origin cancels; an independent rebase does not",
+  "bundle_sha256": "f67322bc04692df4121224284452e79f3672fb47c0b0e806fcd8eaef97491526",
+  "bytes": 9523,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
