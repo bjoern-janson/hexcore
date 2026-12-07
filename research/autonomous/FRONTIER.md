@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3182](experiments/3182-native-safe-first-edge-versus-greedy-pair-admission/)
+- Latest study: [3183](experiments/3183-native-odd-subdivision-defeats-static-safe-whitelist/)
 - Latest consolidation: [318](consolidations/318.md)
-- Latest evidence SHA-256: `82d41494cab84fda66a8166eb71ddc2b5682118175511fb26544196aaaa6e9ed`
+- Latest evidence SHA-256: `3373a3b54a5bdd1ba42e95552547798aae22ba8b97386a19fca644659569fc7b`
 
-Safe first edges are characterized by actual residual odd cycle but whether the whitelist itself always covers joint feasibility is unresolved beyond small test.
+Robust per-world simultaneous uses need not admit any static universally safe first-port whitelist. Actual earlier information or material authority must be priced.
 
-**Next study 3183:** Try an odd subdivision of K4 as an independently constructed larger counterexample to universal safe-first whitelist coverage, then test what real observation/action restores joint work.
+**Next study 3184:** Measure what actual one-edge topological additions or a small number of truthful early comparisons can repair the exact eight-node counterexample, versus same-scope and time limits.

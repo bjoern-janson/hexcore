@@ -1,0 +1,11 @@
+{
+  "ident": 3183,
+  "slug": "native-odd-subdivision-defeats-static-safe-whitelist",
+  "verdict": "Eight-site actual matching guarantee holds in every world but no universally safe fixed first-edge whitelist has exhaustive coverage.",
+  "bundle_sha256": "3373a3b54a5bdd1ba42e95552547798aae22ba8b97386a19fca644659569fc7b",
+  "bytes": 10717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

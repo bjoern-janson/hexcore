@@ -1,0 +1,2 @@
+# Study 3183 — Does a static safe-first gate always preserve globally possible two-use work?
+Study 3182 found no counterexample up to six receipt sites. Test an independently derived larger graph rather than extrapolating. Two direct pair admissions each appear risky in some unseen worlds; a physically restricted static whitelist may exclude them both even where they are the only genuinely equal disjoint pair. Verify joint possibility, honest early risk and lack of coverage through literal all-world evidence and proof.
