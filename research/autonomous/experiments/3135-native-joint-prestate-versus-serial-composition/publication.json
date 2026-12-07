@@ -1,0 +1,11 @@
+{
+  "ident": 3135,
+  "slug": "native-joint-prestate-versus-serial-composition",
+  "verdict": "Individually reversible directional XORs have a jointly singular prestate update. Paid dirty scratch preserves lost distinction; real two-write broadcast ties conventional.",
+  "bundle_sha256": "aa779078ff8554fe955d930aa7d671806e290a8f1664b39876e23a56a9c4d7af",
+  "bytes": 8055,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

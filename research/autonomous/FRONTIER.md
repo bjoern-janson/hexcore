@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3134](experiments/3134-native-migrating-custody-versus-live-writes/)
+- Latest study: [3135](experiments/3135-native-joint-prestate-versus-serial-composition/)
 - Latest consolidation: [313](consolidations/313.md)
-- Latest evidence SHA-256: `5d467c5b0ce8414f4eae20df74d67b79ebc687619ba3841ffea98e559ee0dc4f`
+- Latest evidence SHA-256: `aa779078ff8554fe955d930aa7d671806e290a8f1664b39876e23a56a9c4d7af`
 
-One physically moved authoritative body buys endpoint freshness at the expense of source writers and in-flight accessibility; ordinary single-primary and asynchronous replicas explain the boundary.
+The jointly requested prestate update is singular although its component operations are reversible; same-medium growth pays in simultaneous authority or retained residual distinction.
 
-**Next study 3135:** In the same directional through medium, test composing two independently earned directed capabilities while keeping original duties live and returning each physical body. Contrast a genuinely shared actuator, reversible reorientation, and two independent through surfaces with priced intermediate bounds.
+**Next study 3136:** Test whether a real outgoing incumbent result (not a private scratch bit) carries that residual distinction and stays reachable for a later unfamiliar inverse or corrective command, with matching conventional bounded transport and strict old duty.
