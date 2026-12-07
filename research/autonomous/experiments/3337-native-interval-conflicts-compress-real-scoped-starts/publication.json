@@ -1,0 +1,11 @@
+{
+  "ident": 3337,
+  "slug": "native-interval-conflicts-compress-real-scoped-starts",
+  "verdict": "A real end-read aperture can reduce what must be kept from both starts",
+  "bundle_sha256": "6598f19d6434ea56e8976c5fb465fe176086354743a6befe5d32ded6f694b90b",
+  "bytes": 9155,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

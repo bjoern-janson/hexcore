@@ -1,0 +1,2 @@
+# Study 3337 — Can the same bounded material law compress two scoped starts online?
+Continue the same ongoing geared-carriage recording medium. At the second real request boundary, encode the two captured starts without knowing the final actual window length. Test whether the separately feasible terminal information bound is implementable, or whether conflicting later possible ends require more stored labels. Use exact ordinary graph coloring, complete trace replay and strongest ordinary scoped snapshots.

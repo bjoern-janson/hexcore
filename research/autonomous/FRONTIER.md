@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3336](experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/)
+- Latest study: [3337](experiments/3337-native-interval-conflicts-compress-real-scoped-starts/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `6a8e9abceaed396219fee7b1ceb201ad29f8de131f6dc54a0fda6ef153331b00`
+- Latest evidence SHA-256: `6598f19d6434ea56e8976c5fb465fe176086354743a6befe5d32ded6f694b90b`
 
-One continuing rack with two real captures resolves all 14844 actual cut histories; keeping just older or newer misses 2524 or 1300. Relative real pose reads cancel unknown common initial pose. One anchor serves coincident cuts, not arbitrary independently placed starts.
+An ordinary interval code fixes labels at the second actual start and attains the exact four-label peak lower bound. One new physically permitted tick breaks the old local code in 40 of 113 side contexts although global peak remains four.
 
-**Next study 3337:** Use exact conflicts under future ending landmarks to see whether real bounded intermediate contact work supports fewer than two indexed capture values. Contrast genuine online coloring, possible one shared cut, arbitrary hidden gap, and stated responsibility for preserving both before reveal.
+**Next study 3338:** Perturb the actual old contact grammar with independently real reuse limits or concurrent old service, not synthetically adversarial observations. Check whether final alternatives remain interval-ranked, whether a single prospective code still equals retrospective information width, and whether protecting both claims needs more state before the condition is known.
