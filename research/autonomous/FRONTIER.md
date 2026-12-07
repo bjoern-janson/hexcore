@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3108](experiments/3108-native-partial-fence-before-causal-use/)
+- Latest study: [3109](experiments/3109-native-one-guard-per-input-passive-bound/)
 - Latest consolidation: [310](consolidations/310.md)
-- Latest evidence SHA-256: `07e9277caf3175db16e9c4672dc2c2b7da030387c9cc1e1f0cf675bc52bfbdc3`
+- Latest evidence SHA-256: `4ced453f80692de9d24738c2bf41fd42b199292a1edd724f58cd9517011588d9`
 
-Ordinary genuine preinstalled scope fence can preserve unaffected paths while globally acknowledged halt loses most early availability. Not free targeting.
+Ordinary passive monotonicity obstructs XNOR with one fixed sign per input. Many individually recoverable templates do not compose on one layout.
 
-**Next study 3109:** Try reducing status/fence duplication by having only one true guarded edge per actual input. Check inherited truth functions and the monotonicity obstruction, not only layout counts.
+**Next study 3110:** Try sequential genuine probes with actual retained old working position as a bit, without another static guard per input. Freeze C311 matched two witness comparison.

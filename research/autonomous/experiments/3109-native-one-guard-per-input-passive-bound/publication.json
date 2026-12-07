@@ -1,0 +1,11 @@
+{
+  "ident": 3109,
+  "slug": "native-one-guard-per-input-passive-bound",
+  "verdict": "Classical passive unateness prevents the two inherited XNOR directions under one guard per input; independent exact placement checks retain most unreserved individual duties, not all joint layouts.",
+  "bundle_sha256": "4ced453f80692de9d24738c2bf41fd42b199292a1edd724f58cd9517011588d9",
+  "bytes": 113323,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
