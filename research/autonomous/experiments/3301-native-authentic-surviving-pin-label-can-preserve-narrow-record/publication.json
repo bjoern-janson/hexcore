@@ -1,0 +1,11 @@
+{
+  "ident": 3301,
+  "slug": "native-authentic-surviving-pin-label-can-preserve-narrow-record",
+  "verdict": "A narrower record survives pin loss only when a genuine useful pin can still be selected",
+  "bundle_sha256": "66da44b2f9ad94cb43388f0819b15c068614a990919bf456d5a4767890e14298",
+  "bytes": 19796,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3300](experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/)
+- Latest study: [3301](experiments/3301-native-authentic-surviving-pin-label-can-preserve-narrow-record/)
 - Latest consolidation: [330](consolidations/330.md)
-- Latest evidence SHA-256: `f60934384c8e5d5120c00f937210120fb622549b9ae38e414f2a13b766871187`
+- Latest evidence SHA-256: `66da44b2f9ad94cb43388f0819b15c068614a990919bf456d5a4767890e14298`
 
-A query-independent archive is possible for a bounded family but depends on genuine earlier synthesis, timing, mode receipts and physical late observation. Pairwise distinguishability is weaker than a lawful conditional read.
+An actual known surviving low pin preserves two-bit read-based coverage across all 32 cases, while hiding which survives defeats it. Real joint loss defeats that fallback even when disclosed.
 
-**Next study 3301:** Test whether real correlated pin loss defeats a fixed archive with otherwise valid task-conditioned sensing; compare actual independent failure domains, authentic survivor labels and minimal fallback stock.
+**Next study 3302:** Generalize the one-read archive guarantee to arbitrary genuine (overlapping) survivor sets, and identify what statistic of read geometry matters beyond minimum count of healthy pins.
