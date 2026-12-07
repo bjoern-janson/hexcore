@@ -1,0 +1,11 @@
+{
+  "ident": 3320,
+  "slug": "native-bridge-timing-changes-constructed-correction-reach",
+  "verdict": "A real bridge can be useful before aggregation and useless after",
+  "bundle_sha256": "8013a7f45f99393e3e8b3b5fe4eef57e062eed1ea1da62b0ec754dc6168e6e1d",
+  "bytes": 13242,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

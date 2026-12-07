@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3319](experiments/3319-native-interior-bridge-does-not-release-a-root-bound-marker/)
+- Latest study: [3320](experiments/3320-native-bridge-timing-changes-constructed-correction-reach/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `657b1e3304b40480a5d871f7e33048eeb2fc53377d5d9c42dfa833f18fb4a4a6`
+- Latest evidence SHA-256: `8013a7f45f99393e3e8b3b5fe4eef57e062eed1ea1da62b0ec754dc6168e6e1d`
 
-Direct formed gates merge 272 of 480 bridge/lock conditions. A genuine allowed reroot rescues 104, but actual root-ward orientation leaves the rest stranded under locks.
+Across 510 verified time/custody contexts, 240 were robust with the earliest passive crossing, 203 with the latest, and 67 worked late but not early. Genuine allowed hold raised the late total to 317. Actual position and timing, not graph connectivity alone, govern correction.
 
-**Next study 3320:** Keep the same actual bridge and expose it before versus after original aggregation. Can a true old crossing catch the marker while still physically in reach, without reversing old contacts?
+**Next consolidation 332:** Consolidate Studies 3311–3320; compare the frozen retrospective and forward bridge controls and audit locality, actual history, and genuine orientation costs.

@@ -1,0 +1,3 @@
+# Study 3320 — Bridge timing and actual custody
+
+The same bridge can catch moving correction before local aggregation and miss it after; the reverse timing advantage is also possible. Across 510 exact cases, 240 supported robust earliest passive use, 203 robust latest use, and 67 worked late but not early. Real hold authority raised the late count to 317. In the preselected matched comparison, the old root-bound case needed a paid reroot in all 32 cases, while the paired earlier material placement could use its bridge before aggregation in 32 of 32 and after aggregation in none. The matched cases were selected for diagnosis, not prevalence. See FIXTURES.md and sh replay.sh.
