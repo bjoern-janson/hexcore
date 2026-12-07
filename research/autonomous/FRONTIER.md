@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2870](experiments/2870-within-tick-sampling-replaces-force-receipt/)
+- Latest study: [2871](experiments/2871-formed-support-motion-and-hidden-slip/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `5155133e410764cf6ee6f8c28ee58e0164b0417b5b165a151386542784d3f605`
+- Latest evidence SHA-256: `4d27d910804c981ea25498b28189d80d7e5098fbfaf0e253bfadd47387d8c381`
 
-Resolved which geometry, physical force history, and exact timing can replace active setup or extra observation. Negative results include restorative scope, safe admission, and coarse/shifted sampling.
+Integrated powered old movement proves contact when hardware known healthy; hidden independent slip defeats all motion-only certification, physical proof reaches 25/100 actual expanded duties.
 
-**Next study 2871:** Try composing contact-formed standby and a lawful early in-motion sample in one unchanged physical cycle, without free reading phase or a supplied distinguishing geometry. Compare installing a conventional clip and using ordinary timed observation at identical costs.
+**Next study 2872:** Make retention matter to an actual already-required old load instead of adding a diagnostic. Check which real old demand witnesses a usable engagement and how many cases still require a separately paid test.

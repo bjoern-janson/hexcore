@@ -1,0 +1,11 @@
+{
+  "ident": 2871,
+  "slug": "formed-support-motion-and-hidden-slip",
+  "verdict": "Healthy formation observed in every feasible signed case; real hidden slip invisible to all movement snapshots; priced proof salvages a quarter.",
+  "bundle_sha256": "4d27d910804c981ea25498b28189d80d7e5098fbfaf0e253bfadd47387d8c381",
+  "bytes": 124531,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
