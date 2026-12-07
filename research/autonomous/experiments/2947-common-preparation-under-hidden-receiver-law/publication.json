@@ -1,0 +1,11 @@
+{
+  "ident": 2947,
+  "slug": "common-preparation-under-hidden-receiver-law",
+  "verdict": "Fixed centering works on a true two-law envelope, but all laws need a richer opportunity",
+  "bundle_sha256": "b30bf75806579e0c683ff99a0eea1b8b86ca795be8e202fc6ffeaaca95af1bc4",
+  "bytes": 12523,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

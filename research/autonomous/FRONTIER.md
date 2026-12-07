@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2946](experiments/2946-blind-physical-progress-without-contour-read/)
+- Latest study: [2947](experiments/2947-common-preparation-under-hidden-receiver-law/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `0534f0148a993113ee00f1fd8f1f02a9e10a90714cd9b57f7e8df6d5eb3d6223`
+- Latest evidence SHA-256: `b30bf75806579e0c683ff99a0eea1b8b86ca795be8e202fc6ffeaaca95af1bc4`
 
-Healthy physical contact can replace transmitting the direction or returned shape; common centering handles overshoot only if actual plant supports it, blocked direction changes the reachable portfolio.
+Common pre-shaping handles a genuinely hidden healthy/overshoot law but not joint hard-stop possibility: physical observation can beat real paid law identification if time remains.
 
-**Next study 2947:** Hold contact plant law genuinely hidden and test the strongest common physical preparation and affordable policy. Compare proof by conventional reachability and a real diagnostic using the same two units, old work and time.
+**Next study 2948:** Compose two actual receiver operations through one physical cassette, with unknown independent roles and retained first outputs; test local self-limiting commitment against exact ordinary serialized controls and real load headroom.
