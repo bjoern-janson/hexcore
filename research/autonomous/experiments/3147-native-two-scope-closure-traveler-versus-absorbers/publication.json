@@ -1,0 +1,11 @@
+{
+  "ident": 3147,
+  "slug": "native-two-scope-closure-traveler-versus-absorbers",
+  "verdict": "Genuine closure per scope, shared real receiver and elapsed physical authority determine joint release. Ordinary final accounting exactly ties.",
+  "bundle_sha256": "f060f15bb48947670014302386ef8654044a4acb31b424b3de4f6e7c73c01c60",
+  "bytes": 25208,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

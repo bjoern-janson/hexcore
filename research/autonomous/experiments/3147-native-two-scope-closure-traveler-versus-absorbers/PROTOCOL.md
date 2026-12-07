@@ -1,0 +1,2 @@
+# Study 3147 — Can two closure operations compose in one material return without false global release?
+Keep two independently earned carrier/drain scopes from Study 3146, both holding one old shared result. Compare two authentic concurrently carried closure receipts, a single conserving traveler which actually visits and reads both, and ordinary matched conjunctive accounting. Test which observer authority and time replace extra receipt storage under genuinely final drain, and what happens if one branch can accept further legitimate old work before the root acts.
