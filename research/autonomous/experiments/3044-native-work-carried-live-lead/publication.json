@@ -1,0 +1,11 @@
+{
+  "ident": 3044,
+  "slug": "native-work-carried-live-lead",
+  "verdict": "Real productive return can preposition free lead, but gains require matched recurrence; independent split and cut frontier unchanged.",
+  "bundle_sha256": "104627217a9031c3d9db906af7917b379c451082a47ae048767ce29dcc80094d",
+  "bytes": 37953,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

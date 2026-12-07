@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3043](experiments/3043-native-cold-outlet-reconnection/)
+- Latest study: [3044](experiments/3044-native-work-carried-live-lead/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `4ca2de19aec1f4afcf6566e34a98b3130ad5bea359b446cfcc361882847403ad`
+- Latest evidence SHA-256: `104627217a9031c3d9db906af7917b379c451082a47ae048767ce29dcc80094d`
 
-Fixed outlet duplication can be traded for timed real cold motion only if true write reach and appropriate physical stock survive.
+Known correlated recurrence lets real old work pay prepositioning; independent cuts and newly separated write reach retain the paid motion lower bound.
 
-**Next study 3044:** Test whether publicly useful earlier work can pay one genuine cold handoff without foreseeing future wiring, and compare its real persistent routing side effects with fixed start, paid cold handoff, and true independently chosen later authority.
+**Next study 3045:** Eliminate the remaining mobile-lead refinements. Test whether a genuinely acquired same-medium operator can reduce raw input fanout by preserving its actual current output as a computational intermediate, and when intermediate retention displaces rather than removes physical drive/read cost.
