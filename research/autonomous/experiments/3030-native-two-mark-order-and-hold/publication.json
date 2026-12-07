@@ -1,0 +1,11 @@
+{
+  "ident": 3030,
+  "slug": "native-two-mark-order-and-hold",
+  "verdict": "Two truthful marks do not guarantee short sequential undo after real rewire; exact locator admits some with same actuator.",
+  "bundle_sha256": "395294f10afed83a9748a8fd3e5771982f0692a8d38bff73ef3e974321b90fad",
+  "bytes": 7702,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

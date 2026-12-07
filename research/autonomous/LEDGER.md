@@ -3445,3 +3445,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3027 | Actual earlier work leaves bounded diagnosis | Stable rotations H4 receipt30 vs erase0 and exact-wiring64; reassociation defeats. | [Study](experiments/3027-native-paid-early-bank-evidence/) |
 | 3028 | Command reference is not named identity | Actual stable undo succeeds with prior contact, independent reassociation defeats. | [Study](experiments/3028-native-relational-physical-undo/) |
 | 3029 | Actual receiver mark can follow the body | Stable prior address fails genuine rewire; physically retained tag restores bounded undo. | [Study](experiments/3029-native-carried-physical-reference/) |
+| 3030 | Two authentic marks do not meet short ordered undo | Rewired all marker arms0 vs exact locator12 joint under actual holds. | [Study](experiments/3030-native-two-mark-order-and-hold/) |
