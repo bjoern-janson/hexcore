@@ -1,0 +1,11 @@
+{
+  "ident": 3140,
+  "slug": "native-incumbent-trip-slack-versus-extra-dispatch",
+  "verdict": "One genuine allowed incumbent retime substitutes for one extra dispatch in one selected case; same old service and ordinary schedule ties.",
+  "bundle_sha256": "ec64dbb504abd778eba0d98e494ba4fbb30fd0e8ef8f27d72590d02c8f3d0c36",
+  "bytes": 7570,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
