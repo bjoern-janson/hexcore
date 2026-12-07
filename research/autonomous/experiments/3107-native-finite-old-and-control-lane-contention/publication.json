@@ -1,0 +1,11 @@
+{
+  "ident": 3107,
+  "slug": "native-finite-old-and-control-lane-contention",
+  "verdict": "Shared one-slot physical arbitration creates real timeliness/old-service tradeoff; same-direction explicit merge has bounded gains.",
+  "bundle_sha256": "9772d90f161e6407231e58c28977c66aa2d86963568541a23b632c5ea8ef328a",
+  "bytes": 111842,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

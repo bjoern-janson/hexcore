@@ -1,0 +1,5 @@
+# Study 3107 — A shared link cannot deliver both urgent kinds of work for free
+
+With two actual changed sources and the fully scheduled old packet load, one shared old-first or ordinary deadline-priority lane preserves all 378 old deadlines and makes 102 revocations timely by tick four. Control-first makes 118 timely but misses 255 of those old deadlines. Installing a separate status lane attains 118 with no old misses; separately usable per-source resources reach 121. One shared scoped merge improves 102 to 104 with old service intact and an actual two-scope record; it cannot merge opposite directions or unpredictably remove all contention.
+
+The generic all-clear can close additional gates but also clears unrelated scope in single-change cases, and it retains actual routing metadata in this comparison. The assay measures actual local issued service and revocation latency, not extra simultaneously admitted new payloads. Ordinary arbitration and transmission match; no physical lane can be credited from equal packet names.
