@@ -1,0 +1,11 @@
+{
+  "ident": 3088,
+  "slug": "native-courier-crossing-sensor-propagation",
+  "verdict": "Ideal true bit23; instantaneous best actual source-touch monitor20; ordinary unit propagation single and array rescue zero.",
+  "bundle_sha256": "2bd8437c22cae004edf9d7d2b5a60e260759fc653481c4ee121064388ee30d81",
+  "bytes": 27640,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

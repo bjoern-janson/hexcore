@@ -1,0 +1,5 @@
+# Study 3088 — Seeing an early event is not the same as receiving it in time
+
+Every one of the 23 residual contracts from 3087 can be repaired with a suitably chosen truthful bit known at time zero. With zero propagation delay, an actual incoming crossing alone rescues 12 contracts at individually chosen ports, while including a true source touch raises that to 20; an ideal simultaneous array with source touch rescues all 23. One common normalized monitor covers 19 in that ideal stronger arm. So the physical event really can distinguish useful cases.
+
+Under ordinary one-hop-per-tick delivery from contact to receiver, neither a single new monitor nor the whole array rescues any of the 23. The latched positive-only terminal read also rescues none. This is a timing negative, not proof the needed fact is unobservable or that polling is necessary. Timing predictions must not be credited as native receipts. Installed surfaces, actual crossing reports, control deadlines and old confinement are all kept separate.

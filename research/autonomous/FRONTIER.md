@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3087](experiments/3087-native-safe-work-before-courier-receipt/)
+- Latest study: [3088](experiments/3088-native-courier-crossing-sensor-propagation/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `db1540c59082ec1f6ee2871e9707904a0a717ce4e19276d84610a686c62868f5`
+- Latest evidence SHA-256: `2bd8437c22cae004edf9d7d2b5a60e260759fc653481c4ee121064388ee30d81`
 
-Ordinary causal prefix recovers 263 contracts without prediction but 23 cases require an earlier real distinction or stronger joint motion.
+Actual contact can carry useful evidence but unit propagation defeats all residual contracts. No sensor deployment without real authority.
 
-**Next study 3088:** Test whether a real localized crossing observation by the already traveling ordinary courier can distinguish the needed early movement within a true propagation budget.
+**Next study 3089:** Compare a genuinely local moving callback against stronger paths and paid post-receipt actuation to see whether removing the timing obstruction needs new information, new motion, or both.
