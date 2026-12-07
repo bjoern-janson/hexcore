@@ -504,3 +504,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### The operation that erases a distinction can be its last usable source
 [Consolidation 284](consolidations/284.md) shows that the physical old current can sometimes export a signed distinction before both live nodes become terminally correct and uninformative. Ordinary readout plus one retained bit suffices in the tested cases; pooled effects, weak sensing or a late sampler miss it. Real positive relaxations also enforce a bound between common readiness and retained signed contrast in the same passive medium. Known weighting history, resolution, actual port authority and retained identity remain conditions, not extra credit.
+
+### A real distinction can survive without any currently lawful means of finding it
+[Consolidation 285](consolidations/285.md) checks actual older work that keeps two hidden phases but forbids every visible identifying move. A truthful physical gap permits some probes and a priced receipt preserves their value, without making every later output reachable. Earlier communication can be strictly less informative when different physical scopes coalesce at its boundary; the gain from a typed notice disappears if it arrives after the necessary act.

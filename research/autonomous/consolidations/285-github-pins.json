@@ -1,0 +1,47 @@
+{
+  "commit": "0988992ac7fea38989c018bb3b0605cb531755cb",
+  "tree": "775c2035424e4a7fb184a3b17b7936696c55e4f3",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2841-actual-discharge-writes-route-pose/evidence.zip",
+      "git_blob_sha1": "99bb6a66852d24a35dc2a1c1b853e4a4524fdf58"
+    },
+    {
+      "path": "research/autonomous/experiments/2842-live-rotor-multiple-true-poses/evidence.zip",
+      "git_blob_sha1": "547066f9bb2d642c0aae29da8708b53ae20f1d6e"
+    },
+    {
+      "path": "research/autonomous/experiments/2843-old-impulses-form-rotor-pose/evidence.zip",
+      "git_blob_sha1": "fc5861006c67c449fbd185279d2d87078ffca69e"
+    },
+    {
+      "path": "research/autonomous/experiments/2844-equal-authority-retains-or-merges/evidence.zip",
+      "git_blob_sha1": "3a7599d2e880779dbac79fcb679e296ed5383e55"
+    },
+    {
+      "path": "research/autonomous/experiments/2845-reflected-rail-observable-latent-phase/evidence.zip",
+      "git_blob_sha1": "281abcce52060623a06640d80c51ec8ce9f51e5f"
+    },
+    {
+      "path": "research/autonomous/experiments/2846-live-hidden-phase-safe-probe/evidence.zip",
+      "git_blob_sha1": "e04cbc7c9f0f534cbb2fd027ca90c0be97d8c6bb"
+    },
+    {
+      "path": "research/autonomous/experiments/2847-released-old-window-probe-and-return/evidence.zip",
+      "git_blob_sha1": "11c62c20b6a4721a641c5ccebf45bb2489af0b94"
+    },
+    {
+      "path": "research/autonomous/experiments/2848-quiet-not-a-time-lease/evidence.zip",
+      "git_blob_sha1": "d35fa120676215f0e41807445095ad046559ea4c"
+    },
+    {
+      "path": "research/autonomous/experiments/2849-true-closing-warning-and-rollback/evidence.zip",
+      "git_blob_sha1": "0c4f3a6eda886d978018d4b9cb530ea7a3d1d05e"
+    },
+    {
+      "path": "research/autonomous/experiments/2850-typed-early-notice-vs-clipped-scope/evidence.zip",
+      "git_blob_sha1": "78f1e39795826630f0a317eb463451e03e56d62e"
+    }
+  ]
+}
