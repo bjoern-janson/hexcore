@@ -1,0 +1,11 @@
+{
+  "ident": 2839,
+  "slug": "terminal-duty-physical-residual-port",
+  "verdict": "Exact one-port selection preserves latent readable state in 19 scopes; physically joint old duty leaves none even with shared access.",
+  "bundle_sha256": "57b8d3c3456d7cf2c9433db347ea7a891c921185b6c6dca3ce64f42047e8689b",
+  "bytes": 7704,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
