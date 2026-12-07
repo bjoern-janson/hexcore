@@ -1,0 +1,11 @@
+{
+  "ident": 3313,
+  "slug": "native-retiring-edge-history-needs-a-real-return-path",
+  "verdict": "A retired edge can be erased only if its actual effect is preserved elsewhere",
+  "bundle_sha256": "ce92907d6acbe12c9c0a206e06c2a9c25ebd68adf379913a288d8f29af9039da",
+  "bytes": 25027,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

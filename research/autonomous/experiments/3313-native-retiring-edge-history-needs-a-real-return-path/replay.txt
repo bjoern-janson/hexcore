@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 5325 physical retirement cases independently replayed by minimum genuine residual edge subsets and literal current decoding.

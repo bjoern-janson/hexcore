@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3312](experiments/3312-native-cycles-force-history-for-one-bit-local-maintenance/)
+- Latest study: [3313](experiments/3313-native-retiring-edge-history-needs-a-real-return-path/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `3100e6fb3ecbc839e3d3e90a87195519fd2737f0ce44b2e8f0f3134d64fe8372`
+- Latest evidence SHA-256: `ce92907d6acbe12c9c0a206e06c2a9c25ebd68adf379913a288d8f29af9039da`
 
-Fixed injective current-state encoding permits one write per true pair operation iff the graph is a forest. A real edge-history lift works with exactly one bit per genuine move; cycle-rank excess pays for those histories.
+Erasing real edge history1 without altering current state costs shortest genuine return-path writes, or is impossible on a bridge under fixed origin. A newly authorized unused edge starts at zero without converting old archive.
 
-**Next study 3313:** Allow actual add/remove of old actuators after a true cycle has been used. Test how genuine stored history on a retired edge can be safely moved into the remaining graph without changing live answers.
+**Next study 3314:** Maintain current decoded output during actual sequential write transfer. Test whether a genuine moving reference and local coupled update can replace a supplied simultaneous rewrite.
