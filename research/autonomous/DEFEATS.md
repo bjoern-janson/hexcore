@@ -994,3 +994,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Silent loss, genuinely marked hole, and authentic stale earlier return have different authority. Keeping custody has an old capacity cost; source expiration is a genuine extra actuation (3223–3226).
 - Few parity bits do not imply few physical taps or concurrent read nodes. Invariant-only measurements fail and separate phase metadata can instead be carried by extra physical redundancy or by actual arm-and-touch state (3227–3229).
 - Correct decision need not recover a whole readout. A fixed sufficiently characterized timing family is still an assumption; actual line cut and unarmed arrival defeat exactness (3230).
+
+## 324: A simpler clock signal is a claim about real actuators and obligations
+- Shared and independent unknown lags create different observation classes; exact full state needn't be reconstructed if action still fixed (3231).
+- Earned series contacts do not create power: true conjunction coincides with consumed old supply. One real pending event can defer an owed output, not preserve arbitrary original bits or safely pair unrelated later receipts (3232–3234).
+- Real multiple obligations cannot coalesce into one result. Expiry-only may be exact only under true older timing and deadline gap; fixed urgency/history alone does not generally substitute (3235–3239).
+- No robust action can bridge opposed required choices at physically identical coarse history and future power (3240). Higher threshold is actual information authority, not a free estimator.

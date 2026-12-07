@@ -1,0 +1,207 @@
+{
+  "base": "e988e297a7f3b1f622190f4d831e80c9ed3dee37",
+  "tree": "980e7487b94ba78a9ba74d6fb3c6a91e6bbd0607",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3231-native-shared-versus-independent-unknown-readout-delay/PROTOCOL.md",
+      "git_blob_sha1": "3669b5c83efbb7fd469382e994f16a7f21cf92ad"
+    },
+    {
+      "path": "research/autonomous/experiments/3231-native-shared-versus-independent-unknown-readout-delay/README.md",
+      "git_blob_sha1": "1e1ade797c9681e44fce27d93492fa06de2f5d59"
+    },
+    {
+      "path": "research/autonomous/experiments/3231-native-shared-versus-independent-unknown-readout-delay/checks.json",
+      "git_blob_sha1": "258b3d609e9becaaf2f25c128b8e36241638e80e"
+    },
+    {
+      "path": "research/autonomous/experiments/3231-native-shared-versus-independent-unknown-readout-delay/evidence.zip",
+      "git_blob_sha1": "b1a80fbe39ffe1ba46cbdc91c06164ad2135c634"
+    },
+    {
+      "path": "research/autonomous/experiments/3231-native-shared-versus-independent-unknown-readout-delay/publication.json",
+      "git_blob_sha1": "c3c860ba461ba9138b1325db4719d70ed50b1a78"
+    },
+    {
+      "path": "research/autonomous/experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/PROTOCOL.md",
+      "git_blob_sha1": "e8e825e26f3006429d78e049817a9400a6c28344"
+    },
+    {
+      "path": "research/autonomous/experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/README.md",
+      "git_blob_sha1": "b83fdab6a84b6cfdb16caae27c2855366b1b3009"
+    },
+    {
+      "path": "research/autonomous/experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/checks.json",
+      "git_blob_sha1": "6ab202188fdff640226773d9b6950a4d6c8c86e1"
+    },
+    {
+      "path": "research/autonomous/experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/evidence.zip",
+      "git_blob_sha1": "c9dab8da0ec75b861425e6c01695040ebb377019"
+    },
+    {
+      "path": "research/autonomous/experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/publication.json",
+      "git_blob_sha1": "b0d4d0daaa1a2375672ab5e6d00c4c12959b4cfc"
+    },
+    {
+      "path": "research/autonomous/experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/PROTOCOL.md",
+      "git_blob_sha1": "259a03c10854c85c9e7a562adf277a2a184f16c1"
+    },
+    {
+      "path": "research/autonomous/experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/README.md",
+      "git_blob_sha1": "066c8837a5c1fde62f43d7858fb35cff18c5f147"
+    },
+    {
+      "path": "research/autonomous/experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/checks.json",
+      "git_blob_sha1": "891b754bbd0296910cd3ddf83682b1536c2d5a1d"
+    },
+    {
+      "path": "research/autonomous/experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/evidence.zip",
+      "git_blob_sha1": "9bf6612f1158655bae65fd9c5ada0eda3c29c972"
+    },
+    {
+      "path": "research/autonomous/experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/publication.json",
+      "git_blob_sha1": "7dcf1287c89efba653bb0c7ff769ef765b032a33"
+    },
+    {
+      "path": "research/autonomous/experiments/3234-native-same-epoch-old-receipts-arm-new-work/PROTOCOL.md",
+      "git_blob_sha1": "984c93ec506ab5b7e861cd2430b5098ca88c6919"
+    },
+    {
+      "path": "research/autonomous/experiments/3234-native-same-epoch-old-receipts-arm-new-work/README.md",
+      "git_blob_sha1": "9ce6f448ffe66dc4620d28afdc9974f0f8d283af"
+    },
+    {
+      "path": "research/autonomous/experiments/3234-native-same-epoch-old-receipts-arm-new-work/checks.json",
+      "git_blob_sha1": "06e7342f3bf3847f5e6b617f27ffe73869ac6807"
+    },
+    {
+      "path": "research/autonomous/experiments/3234-native-same-epoch-old-receipts-arm-new-work/evidence.zip",
+      "git_blob_sha1": "98b14615359e7e1a50d1eaa75e58befea1aa1709"
+    },
+    {
+      "path": "research/autonomous/experiments/3234-native-same-epoch-old-receipts-arm-new-work/publication.json",
+      "git_blob_sha1": "b82691a3a50f52c76581d2b7645c05d07284d72d"
+    },
+    {
+      "path": "research/autonomous/experiments/3235-native-multiple-real-conjunction-obligations-queue/PROTOCOL.md",
+      "git_blob_sha1": "0e95a4aa9052d24cedba72db275d23d12e94c1e6"
+    },
+    {
+      "path": "research/autonomous/experiments/3235-native-multiple-real-conjunction-obligations-queue/README.md",
+      "git_blob_sha1": "2194aa4932eecc172a25c64864bbeec5e3646505"
+    },
+    {
+      "path": "research/autonomous/experiments/3235-native-multiple-real-conjunction-obligations-queue/checks.json",
+      "git_blob_sha1": "e2b4163abca68f04815af0a2250b0c397469fdf4"
+    },
+    {
+      "path": "research/autonomous/experiments/3235-native-multiple-real-conjunction-obligations-queue/evidence.zip",
+      "git_blob_sha1": "b45be192fa6be5549a515089eda584a9ff0ac2cd"
+    },
+    {
+      "path": "research/autonomous/experiments/3235-native-multiple-real-conjunction-obligations-queue/publication.json",
+      "git_blob_sha1": "57cfd9f558990fa4beeefa648792f16df04dd629"
+    },
+    {
+      "path": "research/autonomous/experiments/3236-native-due-now-pulse-versus-full-deadline-record/PROTOCOL.md",
+      "git_blob_sha1": "69b23cdee3fe9cda31e68632da161354c479dfd6"
+    },
+    {
+      "path": "research/autonomous/experiments/3236-native-due-now-pulse-versus-full-deadline-record/README.md",
+      "git_blob_sha1": "a5fcda4d1955d6260039f8a3cfc1cec060b451b8"
+    },
+    {
+      "path": "research/autonomous/experiments/3236-native-due-now-pulse-versus-full-deadline-record/checks.json",
+      "git_blob_sha1": "232d7ae004901e228c8d03fddeea60cdca919b07"
+    },
+    {
+      "path": "research/autonomous/experiments/3236-native-due-now-pulse-versus-full-deadline-record/evidence.zip",
+      "git_blob_sha1": "32602d106427ef41dd2418e6b4b1336cdeb1af81"
+    },
+    {
+      "path": "research/autonomous/experiments/3236-native-due-now-pulse-versus-full-deadline-record/publication.json",
+      "git_blob_sha1": "b6f80ea6189a931205f4b1e1172797e14910c241"
+    },
+    {
+      "path": "research/autonomous/experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/PROTOCOL.md",
+      "git_blob_sha1": "dd05a931db5ec31f174bb84579424d4d7ce807b8"
+    },
+    {
+      "path": "research/autonomous/experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/README.md",
+      "git_blob_sha1": "c67c51aa26b95558381a0f4caebdf5ff2c515d5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/checks.json",
+      "git_blob_sha1": "aac086f67ae1348ebe881bf27d7184f4380687ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/evidence.zip",
+      "git_blob_sha1": "9bca8c9040fdff7565562c54f4149d1fecdc007b"
+    },
+    {
+      "path": "research/autonomous/experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/publication.json",
+      "git_blob_sha1": "0c242d319ad26c330a76d8a7aadc1e7258cecdea"
+    },
+    {
+      "path": "research/autonomous/experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/PROTOCOL.md",
+      "git_blob_sha1": "4bd240ccac0e40a89c88c574b8164c4abcdccdea"
+    },
+    {
+      "path": "research/autonomous/experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/README.md",
+      "git_blob_sha1": "1cc3c99be5a86849e5c9cb6f038f041dc1fe305b"
+    },
+    {
+      "path": "research/autonomous/experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/checks.json",
+      "git_blob_sha1": "c716844e0da5173b097a2e30ba406ef12bee9a98"
+    },
+    {
+      "path": "research/autonomous/experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/evidence.zip",
+      "git_blob_sha1": "e695c87ca4b45172ee5620d8c0d31c4bdbbe6ab2"
+    },
+    {
+      "path": "research/autonomous/experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/publication.json",
+      "git_blob_sha1": "a52745108b1679f9c0bbb7ff4da013874e2ca92a"
+    },
+    {
+      "path": "research/autonomous/experiments/3239-native-real-concurrency-increases-required-deadline-resolution/PROTOCOL.md",
+      "git_blob_sha1": "8ae4ad2ad754e8ac3796527e6fdf50b1c6683b41"
+    },
+    {
+      "path": "research/autonomous/experiments/3239-native-real-concurrency-increases-required-deadline-resolution/README.md",
+      "git_blob_sha1": "a8d0f9dbd5139d8dea20fb8823b6152b4c592b4a"
+    },
+    {
+      "path": "research/autonomous/experiments/3239-native-real-concurrency-increases-required-deadline-resolution/checks.json",
+      "git_blob_sha1": "1c9a84c7367b3a5a5b992864ca931238d750ffe4"
+    },
+    {
+      "path": "research/autonomous/experiments/3239-native-real-concurrency-increases-required-deadline-resolution/evidence.zip",
+      "git_blob_sha1": "8738e06272c11a80a3639d4c278ac576a248451a"
+    },
+    {
+      "path": "research/autonomous/experiments/3239-native-real-concurrency-increases-required-deadline-resolution/publication.json",
+      "git_blob_sha1": "3c4714f124b8c7afd6964fcc439440251705f0b1"
+    },
+    {
+      "path": "research/autonomous/experiments/3240-native-identical-expiry-histories-force-opposed-live-choices/PROTOCOL.md",
+      "git_blob_sha1": "2b77972bcb5fb1fa3df91ee86c2717128057c374"
+    },
+    {
+      "path": "research/autonomous/experiments/3240-native-identical-expiry-histories-force-opposed-live-choices/README.md",
+      "git_blob_sha1": "7e01ef8eaa1be87d6b581966bbdedd28d53cd166"
+    },
+    {
+      "path": "research/autonomous/experiments/3240-native-identical-expiry-histories-force-opposed-live-choices/checks.json",
+      "git_blob_sha1": "65a671b0db1657c290568232ffc68b727977e923"
+    },
+    {
+      "path": "research/autonomous/experiments/3240-native-identical-expiry-histories-force-opposed-live-choices/evidence.zip",
+      "git_blob_sha1": "13ddbd95127bfe9f7f9fdd9c911dad83785a7671"
+    },
+    {
+      "path": "research/autonomous/experiments/3240-native-identical-expiry-histories-force-opposed-live-choices/publication.json",
+      "git_blob_sha1": "d7c8b549ec09e813751917867bc2c0a2b29406e1"
+    }
+  ],
+  "count": 50
+}

@@ -1,0 +1,1 @@
+Literal two-world observation histories, real interval allocations and common-policy impossibilities verified for every configuration

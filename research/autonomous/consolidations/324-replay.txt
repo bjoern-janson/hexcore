@@ -1,0 +1,11 @@
+3231 b1a80fbe39ffe1ba46cbdc91c06164ad2135c634 All nineteen real delay/loss/observation families independently recertified by complete literal pulse-set enumeration
+3232 c9dab8da0ec75b861425e6c01695040ebb377019 301056 literal formative series trials independently checked with actual per-interval old current and genuine t2 new demand
+3233 9bf6612f1158655bae65fd9c5ada0eda3c29c972 All actual known and future-query marginal histories independently verified with real power accounting and literal retained information
+3234 98b14615359e7e1a50d1eaa75e58befea1aa1709 165888 literal real receipt generation, capture, and capacity timing outcomes independently checked
+3235 b45be192fa6be5549a515089eda584a9ff0ac2cd 1216 exact scheduling rows independently verified with literal actual role-to-time assignments and separate energy budget
+3236 32602d106427ef41dd2418e6b4b1336cdeb1af81 8512 literal clock, stock, old duty and local expiry schedules independently verified
+3237 9bca8c9040fdff7565562c54f4149d1fecdc007b 15 selected minimal counterexample traces, 648 independent actual schedules, and structural due-now bound verified
+3238 e695c87ca4b45172ee5620d8c0d31c4bdbbe6ab2 All explicit two-job lower witnesses and all feasible pair ordering inequalities independently verified through max slack twelve
+3239 8738e06272c11a80a3639d4c278ac576a248451a Literal actual supply, minimal separate bucket witness, and all pair-ordering constraints independently verified
+3240 13ddbd95127bfe9f7f9fdd9c911dad83785a7671 Literal two-world observation histories, real interval allocations and common-policy impossibilities verified for every configuration
+Verified 50 pinned files; all ten independent archive replays passed.
