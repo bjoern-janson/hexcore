@@ -1,0 +1,11 @@
+{
+  "ident": 3290,
+  "slug": "native-inter-frame-change-breaks-static-adaptive-read-savings",
+  "verdict": "A cheaper sequential observation can fail when its two reads straddle a genuine change",
+  "bundle_sha256": "d03558c6a065124085775036027b28b437971761520b3ca9c8c5ea68be59b406",
+  "bytes": 23314,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
