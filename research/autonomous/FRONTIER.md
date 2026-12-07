@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3028](experiments/3028-native-relational-physical-undo/)
+- Latest study: [3029](experiments/3029-native-carried-physical-reference/)
 - Latest consolidation: [302](consolidations/302.md)
-- Latest evidence SHA-256: `bc1194bdd7e0d1e157a9c036a6ecbed4d5d17ee51e6962b986a0b4ba66ba949a`
+- Latest evidence SHA-256: `3df0398829108c03a9e29c8ee327aecf7814f313e21b66f09da6df1faa60aa10`
 
-Retaining the actual physical operation solves bounded stable direct undo without exact rail identity; old wiring reassociation makes that mark stale.
+A genuine attached receiver reference restores some rewired undo, but local reads, time and true actuator availability remain. Ordinary marked-token control matches.
 
-**Next study 3029:** Can a genuinely retained physical reference move with the actuated body across later reconfiguration? Compare stale contact, retained operand-linked resource, mandatory earlier service and exact existing control.
+**Next study 3030:** Compose two actual older retained references under ordered later physical holds and compare one or two independently stored marks. Freeze an equal-budget retrospective before scoring.

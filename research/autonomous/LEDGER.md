@@ -3444,3 +3444,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3026 | Two actual earlier clips can compose | Formed 96 later, strongest fixed 120 for equal stock; ordinary tie. | [Study](experiments/3026-native-old-formed-exchange-composition/) |
 | 3027 | Actual earlier work leaves bounded diagnosis | Stable rotations H4 receipt30 vs erase0 and exact-wiring64; reassociation defeats. | [Study](experiments/3027-native-paid-early-bank-evidence/) |
 | 3028 | Command reference is not named identity | Actual stable undo succeeds with prior contact, independent reassociation defeats. | [Study](experiments/3028-native-relational-physical-undo/) |
+| 3029 | Actual receiver mark can follow the body | Stable prior address fails genuine rewire; physically retained tag restores bounded undo. | [Study](experiments/3029-native-carried-physical-reference/) |

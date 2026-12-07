@@ -1,0 +1,11 @@
+{
+  "ident": 3029,
+  "slug": "native-carried-physical-reference",
+  "verdict": "Authentic carried receiver mark survives rewire with local time and actuator; ordinary matches.",
+  "bundle_sha256": "3df0398829108c03a9e29c8ee327aecf7814f313e21b66f09da6df1faa60aa10",
+  "bytes": 7509,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
