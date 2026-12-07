@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2726](experiments/2726-binding-duty-handoff-windows/)
+- Latest study: [2727](experiments/2727-early-clue-competes-with-action/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `c82d730640d1b0073f0ac91d17fa5de8d11bdcd364624ff7625809eb0425d864`
+- Latest evidence SHA-256: `ab0e424a1f5025173b2f30fef4b8de68edec35bd53d216c9a911a14f06f5ed19`
 
-Binding old receiver changes make adaptation real; ordinary deadline-first preserves old work optimally in this family, but conventional contingent joint routing preserves more physically possible concurrent work.
+A timely physical bit recovers half the finite pairing gap only with separate access; one actual use of extra movement authority matches the continuously available second kit under instantaneous placement assumptions.
 
-**Next study 2727:** Locate and test an exact witness for the one-kit causal versus advance-information gap while removing future labels and charging any physical early observation or actionable reserve.
+**Next study 2728:** Challenge the instantaneous reserve assumption: test whether a physically retained old-work support can substitute for the one used overlap kit across independent demand sites with real travel and interference.

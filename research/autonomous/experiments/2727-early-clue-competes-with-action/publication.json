@@ -1,0 +1,11 @@
+{
+  "ident": 2727,
+  "slug": "early-clue-competes-with-action",
+  "verdict": "Independent early approach buys two rescued pairing obligations; same read competing with the sole physical kit buys none.",
+  "bundle_sha256": "ab0e424a1f5025173b2f30fef4b8de68edec35bd53d216c9a911a14f06f5ed19",
+  "bytes": 13935,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
