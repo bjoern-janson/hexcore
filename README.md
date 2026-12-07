@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3200](research/autonomous/experiments/3200-native-one-bit-scope-report-versus-pairwise-overclaim/) · [Latest indexed consolidation: 320](research/autonomous/consolidations/320.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3210](research/autonomous/experiments/3210-native-coupled-donor-restoration-and-route-seat/) · [Latest indexed consolidation: 321](research/autonomous/consolidations/321.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -437,6 +437,13 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 ## Study index
 
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
+
+<details>
+<summary>Studies 3201–3210 (10)</summary>
+
+[3201](research/autonomous/experiments/3201-native-wide-halfspace-removes-one-robust-pair-at-width-four/) · [3202](research/autonomous/experiments/3202-native-wide-actuator-actual-old-occupancy/) · [3203](research/autonomous/experiments/3203-native-mandatory-cofire-versus-true-selectable-coupling/) · [3204](research/autonomous/experiments/3204-native-one-shot-coupler-consumes-own-permission/) · [3205](research/autonomous/experiments/3205-native-returned-material-versus-epoch-key/) · [3206](research/autonomous/experiments/3206-native-output-snapshot-versus-prior-physical-fulfillment/) · [3207](research/autonomous/experiments/3207-native-moving-owner-versus-fixed-live-port/) · [3208](research/autonomous/experiments/3208-native-powered-legacy-terminal-versus-raw-body/) · [3209](research/autonomous/experiments/3209-native-residual-legacy-capacity-after-first-service/) · [3210](research/autonomous/experiments/3210-native-coupled-donor-restoration-and-route-seat/)  
+
+</details>
 
 <details>
 <summary>Studies 3101–3200 (100)</summary>

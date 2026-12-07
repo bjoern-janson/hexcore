@@ -1,0 +1,11 @@
+3201 12270affa7ba806fbad8a450bdaef49dbeab9184 0 complete degree-tight pair-only candidates independently failed; 137 scopes replayed for each real witness and halfspace lower-bound predicates verified
+3202 97d337ab45ad30e6b47c3d4ba0328737262fa930 64 timed masks independently checked by physical subset costs and real first admissible wide intervals; one-tick aperture no-ever-use
+3203 5e8fb056de50a5a91732bb4dceed481e166f3720 61440 literal old-stroke and timed true-coupling truths verified at the early two deadlines; full coset invariant checked
+3204 d17e90602b7479cfce400c58a3a5136e1c90e863 27648 persistent device traces verified against independently ordered literal physical events; protected scopes preserved
+3205 fb6faea997029261a0423bfee1ae81ab1ecac069 16128 literal material/actuator event traces audited with no-clone count and exact physical Boolean gate
+3206 45ae329f8103e5e63c03d06599a5f4b28c25d527 13320 exact policy arm records independently verified via literal world intersections on actual two-bit operator
+3207 31dbbf8d447350e4c4d71ba8b79d439d3240f0a5 7776 literal two-body traces independently verified with physical site and moving body contracts distinct
+3208 56a47497d83679845aede12de60ddc51cd95f998 1152 literal legacy terminal continuity/clock verdicts independently checked, including powered boundary and raw-body cut
+3209 9501d7806d743dffba6b7f7fabeb66cd65f4b38b 48 predeclared full shared-prestate and exact later policies independently verified in both physical arms
+3210 9dc5422406fc6cd6772759115ed0ea23eaa3fc26 471 literal physical prestate readiness arrays verified across the frozen 32 and named witnesses
+Verified 50 pinned files; all ten independent archive replays passed.

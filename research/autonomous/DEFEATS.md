@@ -976,3 +976,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Exact target polarity may be unnecessary given a real composable bank; changing old live scope cuts the generator set. Shared rekey cannot move a genuinely reserved sole seat for free (3194–3196).
 - Literal contact with each component is insufficient; deployed broad supports can help without reducing worst-case mounted resources (3197–3198).
 - Full old observer identity is not always necessary. Entire report classes require a shared safe word, not independent pair certificates or a binary code with no actual sensing route (3199–3200).
+
+## 321: Operating option versus stored or mandatory action
+- Broad hardware null was width-specific; real available wide actuation can replace one pair part, occupation or short windows defeat it (3201–3202).
+- Compulsory co-fire is not freely selectable work. One-shot removes manual cutoff timing but not real rearm or release. Conserved fungible pieces remove identity only if physical fit is sufficient (3203–3205).
+- Correct-looking output cannot establish past service. Real identification alone cannot grant a missing conjugate, address a raw port with a moved body, or power a source destroyed by the new target (3206–3208).
+- Equal output/charge and separately possible futures do not guarantee a shared preparation, and a useful fused clock change does not necessarily remove that obstruction (3209–3210).
