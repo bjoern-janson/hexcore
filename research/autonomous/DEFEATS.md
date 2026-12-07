@@ -1025,3 +1025,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Single-root mandatory edges fix their direction, not carrier custody for multistep plans; essential edge identity and fit can still matter. Concatenating individually legal arcs can require prohibited handoff (3274–3276).
 - Atomic rewiring is not generally reproduced by charged local edits. Width that stays through repair is a different plant; require real removal to claim temporary facilitation (3277–3278).
 - Lasting required third output can block an otherwise reversible old edit while both endpoint outcomes remain correct; selected archival null alone does not grant reversible composition (3279–3280).
+
+## 329: Correct logic does not supply the physical read, safe transition, or time
+- Instantaneously factorable truth does not survive inaccessible or stale reads. New load can block old-safe edits even when every endpoint output remains correct (3281–3282).
+- Lighter taps use real settling time. Both modes can be safe while intermediate mixed epochs are not; independent changes defeat stale invariance except with authenticated correction (3283–3285).
+- One real retained invariant plus a true current read can preserve a bounded task family, but capture/overlap/actuator stock and a new physical expression do not come for free (3286).
+- Every affine query with its own legal panel is weaker than full state; simple nonlinear tasks defeat a fixed panel, though exact stable-frame contingent reads can be cheaper. Real drift across those reads defeats the credit without additional actual evidence (3287–3290).

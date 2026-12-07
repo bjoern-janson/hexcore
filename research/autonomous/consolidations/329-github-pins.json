@@ -1,0 +1,207 @@
+{
+  "base": "1460e4c0cbedeae1d0acf7eade0d0df9bbbe80c9",
+  "tree": "85ecbaabb84bf7108fc0cacb5f3780d6ff99cf2e",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3281-native-current-observation-factorization-is-not-actuation/PROTOCOL.md",
+      "git_blob_sha1": "1a3edb66d08dc62620ff837c5adb15be9eb89e52"
+    },
+    {
+      "path": "research/autonomous/experiments/3281-native-current-observation-factorization-is-not-actuation/README.md",
+      "git_blob_sha1": "a8881267f75341c5465fde5405ee62e60e85b977"
+    },
+    {
+      "path": "research/autonomous/experiments/3281-native-current-observation-factorization-is-not-actuation/checks.json",
+      "git_blob_sha1": "6247e3d2db8010e78960ef5839ab40896744953a"
+    },
+    {
+      "path": "research/autonomous/experiments/3281-native-current-observation-factorization-is-not-actuation/evidence.zip",
+      "git_blob_sha1": "d27e1814e7ead216dbe60debc032605d45c7a184"
+    },
+    {
+      "path": "research/autonomous/experiments/3281-native-current-observation-factorization-is-not-actuation/publication.json",
+      "git_blob_sha1": "4bf273c3fb8dfc85bfa45da155f55b404bfd31f7"
+    },
+    {
+      "path": "research/autonomous/experiments/3282-native-factorable-new-logic-can-block-live-edits-by-fanout/PROTOCOL.md",
+      "git_blob_sha1": "79ddf65396e471e9164e043a664d90d9e08b4521"
+    },
+    {
+      "path": "research/autonomous/experiments/3282-native-factorable-new-logic-can-block-live-edits-by-fanout/README.md",
+      "git_blob_sha1": "c4e2a86f621794dd13615df76d42888b77f40096"
+    },
+    {
+      "path": "research/autonomous/experiments/3282-native-factorable-new-logic-can-block-live-edits-by-fanout/checks.json",
+      "git_blob_sha1": "b5feda38b4c707ccd6d8610022e45b9e77027003"
+    },
+    {
+      "path": "research/autonomous/experiments/3282-native-factorable-new-logic-can-block-live-edits-by-fanout/evidence.zip",
+      "git_blob_sha1": "bcbc71e26c5a53cdac38b86707ccd05917e47358"
+    },
+    {
+      "path": "research/autonomous/experiments/3282-native-factorable-new-logic-can-block-live-edits-by-fanout/publication.json",
+      "git_blob_sha1": "bfda1a9dc1b9a2af97fd96c609c72adf1016c1ca"
+    },
+    {
+      "path": "research/autonomous/experiments/3283-native-weak-current-taps-spend-time-and-epoch-evidence/PROTOCOL.md",
+      "git_blob_sha1": "f5ed258b5fda3444b13997e1e60f202df2352f47"
+    },
+    {
+      "path": "research/autonomous/experiments/3283-native-weak-current-taps-spend-time-and-epoch-evidence/README.md",
+      "git_blob_sha1": "9b8a9efe608a95b6e6b13a18c73275aa96f08285"
+    },
+    {
+      "path": "research/autonomous/experiments/3283-native-weak-current-taps-spend-time-and-epoch-evidence/checks.json",
+      "git_blob_sha1": "a32a411da4bf78fcf0f336bba48d8ccb78a50d64"
+    },
+    {
+      "path": "research/autonomous/experiments/3283-native-weak-current-taps-spend-time-and-epoch-evidence/evidence.zip",
+      "git_blob_sha1": "1962244e0b0cfea369b24964c9ecc348e1e85e9f"
+    },
+    {
+      "path": "research/autonomous/experiments/3283-native-weak-current-taps-spend-time-and-epoch-evidence/publication.json",
+      "git_blob_sha1": "5190492904e7c001c16a42f3020e314718514272"
+    },
+    {
+      "path": "research/autonomous/experiments/3284-native-safe-weak-mode-can-have-no-safe-local-entry/PROTOCOL.md",
+      "git_blob_sha1": "2f6b1d8e5c88c0e5f57161bc151691227623c94f"
+    },
+    {
+      "path": "research/autonomous/experiments/3284-native-safe-weak-mode-can-have-no-safe-local-entry/README.md",
+      "git_blob_sha1": "542267d92d717bf22806a3804091fc0c8c961096"
+    },
+    {
+      "path": "research/autonomous/experiments/3284-native-safe-weak-mode-can-have-no-safe-local-entry/checks.json",
+      "git_blob_sha1": "bb4b42c4cefba37f78ce3556646750898166653e"
+    },
+    {
+      "path": "research/autonomous/experiments/3284-native-safe-weak-mode-can-have-no-safe-local-entry/evidence.zip",
+      "git_blob_sha1": "be5a25eaba22882ae177cf2cb499d980415859ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3284-native-safe-weak-mode-can-have-no-safe-local-entry/publication.json",
+      "git_blob_sha1": "f04cc9363d8cf209d10facd7bd8d6beeda23f6d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3285-native-held-invariant-output-allows-live-rewire/PROTOCOL.md",
+      "git_blob_sha1": "c406ce179f22c1b03c5ada569777523dd85143d3"
+    },
+    {
+      "path": "research/autonomous/experiments/3285-native-held-invariant-output-allows-live-rewire/README.md",
+      "git_blob_sha1": "a5353535fce01d0307ce15fc8cfb7c7c6c508189"
+    },
+    {
+      "path": "research/autonomous/experiments/3285-native-held-invariant-output-allows-live-rewire/checks.json",
+      "git_blob_sha1": "2c0094daaf1571cc89828794353d6beb6961ff56"
+    },
+    {
+      "path": "research/autonomous/experiments/3285-native-held-invariant-output-allows-live-rewire/evidence.zip",
+      "git_blob_sha1": "7bec52eab308acac394be7990cadabc433f0d2f8"
+    },
+    {
+      "path": "research/autonomous/experiments/3285-native-held-invariant-output-allows-live-rewire/publication.json",
+      "git_blob_sha1": "18eeed9c37902ad29003df665737cdf1a6cb0d4d"
+    },
+    {
+      "path": "research/autonomous/experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/PROTOCOL.md",
+      "git_blob_sha1": "09929c2469d49cc88d57ec366cec877ffe85f6b6"
+    },
+    {
+      "path": "research/autonomous/experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/README.md",
+      "git_blob_sha1": "2c4c8355714049dcab51cc82442ba00364bdbf62"
+    },
+    {
+      "path": "research/autonomous/experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/checks.json",
+      "git_blob_sha1": "22e537a095d054f374e454c5eec1927442876b1b"
+    },
+    {
+      "path": "research/autonomous/experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/evidence.zip",
+      "git_blob_sha1": "1286e7f706f707d2979f7f008e700043917c14b8"
+    },
+    {
+      "path": "research/autonomous/experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/publication.json",
+      "git_blob_sha1": "5ef952a2f4551494aaafec8c9d2501ea519db656"
+    },
+    {
+      "path": "research/autonomous/experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/PROTOCOL.md",
+      "git_blob_sha1": "d078b22e791fe2246268762bbbee9f72d4ad2398"
+    },
+    {
+      "path": "research/autonomous/experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/README.md",
+      "git_blob_sha1": "3d4678a65554142ad94076f18a15bb0e24b4b049"
+    },
+    {
+      "path": "research/autonomous/experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/checks.json",
+      "git_blob_sha1": "1657521b9f35c0e9246a52bf2501101b9addb24f"
+    },
+    {
+      "path": "research/autonomous/experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/evidence.zip",
+      "git_blob_sha1": "cab4572c49d31b2c35699843e8644ab104072d46"
+    },
+    {
+      "path": "research/autonomous/experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/publication.json",
+      "git_blob_sha1": "f86fb6b4cec88ce49aa826f0347e01eecda27de7"
+    },
+    {
+      "path": "research/autonomous/experiments/3288-native-small-quadratic-query-can-force-full-static-reconstruction/PROTOCOL.md",
+      "git_blob_sha1": "83964fc15876660c78b0c4b003a8e07e9197e9d2"
+    },
+    {
+      "path": "research/autonomous/experiments/3288-native-small-quadratic-query-can-force-full-static-reconstruction/README.md",
+      "git_blob_sha1": "5a0a91eaa64ba399f0218f4de8460ce3c17fd9be"
+    },
+    {
+      "path": "research/autonomous/experiments/3288-native-small-quadratic-query-can-force-full-static-reconstruction/checks.json",
+      "git_blob_sha1": "b5c2015eaec0fef49fb59f3f74eafde3f7ff048f"
+    },
+    {
+      "path": "research/autonomous/experiments/3288-native-small-quadratic-query-can-force-full-static-reconstruction/evidence.zip",
+      "git_blob_sha1": "8a7bbb96f65f567c2bf0bcc78e89695d03a4c5c5"
+    },
+    {
+      "path": "research/autonomous/experiments/3288-native-small-quadratic-query-can-force-full-static-reconstruction/publication.json",
+      "git_blob_sha1": "51b703f5a2b0d3107e706d19ce4b92c718da1d5c"
+    },
+    {
+      "path": "research/autonomous/experiments/3289-native-contingent-reads-beat-static-reconstruction-bound/PROTOCOL.md",
+      "git_blob_sha1": "27a7a6ef90759b0900977735117d9c681a13a33f"
+    },
+    {
+      "path": "research/autonomous/experiments/3289-native-contingent-reads-beat-static-reconstruction-bound/README.md",
+      "git_blob_sha1": "b43a75eeb545c3567d9e136138e1c2571cddce3c"
+    },
+    {
+      "path": "research/autonomous/experiments/3289-native-contingent-reads-beat-static-reconstruction-bound/checks.json",
+      "git_blob_sha1": "90becb2f114c5a51692f42dde8cb3b167320d9ff"
+    },
+    {
+      "path": "research/autonomous/experiments/3289-native-contingent-reads-beat-static-reconstruction-bound/evidence.zip",
+      "git_blob_sha1": "039bda04cb3556ed8b7e3fc4cb3275d51c075abb"
+    },
+    {
+      "path": "research/autonomous/experiments/3289-native-contingent-reads-beat-static-reconstruction-bound/publication.json",
+      "git_blob_sha1": "9a39a63efadcae7c6e2208aad9d8f8875fe3fc3f"
+    },
+    {
+      "path": "research/autonomous/experiments/3290-native-inter-frame-change-breaks-static-adaptive-read-savings/PROTOCOL.md",
+      "git_blob_sha1": "0aa3cf5143a96ca8a906943a9a110e4dc0babd75"
+    },
+    {
+      "path": "research/autonomous/experiments/3290-native-inter-frame-change-breaks-static-adaptive-read-savings/README.md",
+      "git_blob_sha1": "c2ba1ef0bdeb3772ca249d71c6f106b15435fdf3"
+    },
+    {
+      "path": "research/autonomous/experiments/3290-native-inter-frame-change-breaks-static-adaptive-read-savings/checks.json",
+      "git_blob_sha1": "f96cc1999fbdf0e2663e3a5b2fd8d0e56d803e8c"
+    },
+    {
+      "path": "research/autonomous/experiments/3290-native-inter-frame-change-breaks-static-adaptive-read-savings/evidence.zip",
+      "git_blob_sha1": "ea85f40b6954a02a77199004877148f85676f606"
+    },
+    {
+      "path": "research/autonomous/experiments/3290-native-inter-frame-change-breaks-static-adaptive-read-savings/publication.json",
+      "git_blob_sha1": "9f3306d92d824c917520a89b5df3f2d0a0dd7d9e"
+    }
+  ],
+  "count": 50
+}
