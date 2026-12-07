@@ -1,0 +1,11 @@
+{
+  "ident": 2955,
+  "slug": "dormant-ordered-berth-preserves-ready-work",
+  "verdict": "Two stored berths help without idle work; conventional event-driven FIFO matches",
+  "bundle_sha256": "563d1de29b4e174c68e639095792b7f4f63c11bee3c889d91648b349d89e6959",
+  "bytes": 13144,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

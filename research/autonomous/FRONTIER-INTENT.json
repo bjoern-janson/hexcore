@@ -1,2 +1,2 @@
-{"schema":1,"based_on_study":2954,"next_kind":"study","next_number":2955,"summary":"Retiming real older cargo can improve later local phase without more bench work, but consumes old elapsed slack/hold; ordinary scheduling accounts for the benefit.",
-"next_task":"Can already returned stock physically preserve arrival order through an idle interval and re-use it to serialize later load, without phase synchronization or constant work? Compare ordinary FIFO and genuine release/removal failures."}
+{"schema":1,"based_on_study":2955,"next_kind":"study","next_number":2956,"summary":"Ordered physical stand-by can preserve phase without idle compute under real two-berth topology; ordinary event-driven FIFO matches, and head refusal can cost a useful tick.",
+"next_task":"Can a real supported but refusing head route the same delivered pressure to an available rear body without moving old support or spending a second stroke, and what force/territory makes that possible?"}
