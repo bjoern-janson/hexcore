@@ -1,0 +1,11 @@
+{
+  "ident": 2895,
+  "slug": "phase-stamp-pays-old-time",
+  "verdict": "Both strictly conservative real timing codes miss old deadlines and lose exact safe admissions.",
+  "bundle_sha256": "d04a426bb6f082c9583e884131ed0be19ae5d4557389aa6b91fa5d34f571411b",
+  "bytes": 42056,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
