@@ -1,0 +1,11 @@
+{
+  "ident": 3270,
+  "slug": "native-after-fault-repair-is-not-continuous-ready",
+  "verdict": "A movable genuine spare restores some routes after loss, not continuous standby",
+  "bundle_sha256": "d7180a6d6fe0f39ae5a2557a57f6d047cdf99cfcb361f393c67711a977614108",
+  "bytes": 15570,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

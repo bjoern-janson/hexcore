@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C327-MATCHED.md: OK
+archive-3268.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 44 stocked plants, individual faults and 32+32 matched cases independently verified by actual movement with uninterrupted old paths.

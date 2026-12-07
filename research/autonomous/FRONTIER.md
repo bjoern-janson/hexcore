@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3269](experiments/3269-native-fault-reserve-must-exist-on-each-obligated-cut/)
+- Latest study: [3270](experiments/3270-native-after-fault-repair-is-not-continuous-ready/)
 - Latest consolidation: [326](consolidations/326.md)
-- Latest evidence SHA-256: `528e19941792906cfb543959a80d6c04096b4ea4d1a14ab6440e4573f610442d`
+- Latest evidence SHA-256: `d7180a6d6fe0f39ae5a2557a57f6d047cdf99cfcb361f393c67711a977614108`
 
-At least three independent unit attachments are needed for joint fault survival in the tested detached region; some bases need four, while complete common brackets cannot help.
+One real spare and genuine time repaired 18/32 matched plans after either added edge loss by three ticks, but none preserved concurrent service continuously. Preservation across all old/new faults remains much narrower.
 
-**Next study 3270:** Allow a lawful bounded recovery window for new jobs but no interruption of old service. Test genuine spare physically carried for post-fault placement against strict continuous standby.
+**Next consolidation 327:** Consolidate and replay Studies 3261–3270, compare 32 matched archival versus forward profiles and separate motion, early evidence, live capacity, failure domain and actual bounded restoration.
