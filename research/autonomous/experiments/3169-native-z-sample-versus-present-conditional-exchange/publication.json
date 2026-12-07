@@ -1,0 +1,11 @@
+{
+  "ident": 3169,
+  "slug": "native-z-sample-versus-present-conditional-exchange",
+  "verdict": "Actual stable sample with ordinary swap composes to all 96, but hidden old writes defeat temporal substitution unless current source or other actual authority exists.",
+  "bundle_sha256": "1ba33660d5ad2e5d8bb4f6b7d03d026099d4d5fb7d7d0543c33cc6982aa18e99",
+  "bytes": 14565,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
