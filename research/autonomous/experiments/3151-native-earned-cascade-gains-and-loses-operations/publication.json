@@ -1,0 +1,11 @@
+{
+  "ident": 3151,
+  "slug": "native-earned-cascade-gains-and-loses-operations",
+  "verdict": "Old material builds a cubic cascade but exclusive coupling consumes a prior standalone operation. Real switch time or second inlet preserves options; ordinary equal ties.",
+  "bundle_sha256": "f6e9fed1921a313f3f22fd89a7563c9edc1c4159219b13641d332d7b6c7cf977",
+  "bytes": 35599,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

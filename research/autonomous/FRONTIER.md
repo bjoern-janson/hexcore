@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3150](experiments/3150-native-surplus-return-drives-earned-pivot/)
+- Latest study: [3151](experiments/3151-native-earned-cascade-gains-and-loses-operations/)
 - Latest consolidation: [315](consolidations/315.md)
-- Latest evidence SHA-256: `392f2385a0211a45bac7efb294b32b61654309dd847f49c93687f06a077f2853`
+- Latest evidence SHA-256: `f6e9fed1921a313f3f22fd89a7563c9edc1c4159219b13641d332d7b6c7cf977`
 
-Material replaces explicit bookkeeping only under actual ownership, scope, continuity and accessible force. Retire repeated generic TTL/closure/phase-control variants; tested ordinary baselines tie.
+Compound formation changes which operations can run; a fixed interstage connector replaces native input, while physical reversibility and real second port incur remaining costs.
 
-**Next study 3151:** Integrate attributable nonlinear contact with real earned keyed material in one medium across retained, reversed and combined old encounters, so output must enact an unfamiliar operation. Match ordinary preinstalled equal material, no formation, randomized accumulation, genuine topology cut and continuing old duty.
+**Next study 3152:** Test whether neutral coupling preserves meaningful affordable contingent choices under real later old arrivals and repeat use, rather than only a benchmark menu of individual operations.
