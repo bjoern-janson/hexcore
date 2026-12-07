@@ -1,0 +1,11 @@
+{
+  "ident": 2732,
+  "slug": "earned-output-vacancy",
+  "verdict": "A real old delivery creates useful vacancy for ordinary AND/OR, but input and sold-output replenishment are not free.",
+  "bundle_sha256": "3a21fec28c22532de633661ba72357539a1c308ec8fa019faf24c8baf4c51c22",
+  "bytes": 28419,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
