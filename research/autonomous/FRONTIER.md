@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3140](experiments/3140-native-incumbent-trip-slack-versus-extra-dispatch/)
+- Latest study: [3141](experiments/3141-native-incumbent-refusal-nonaffine-toggle/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `ec64dbb504abd778eba0d98e494ba4fbb30fd0e8ef8f27d72590d02c8f3d0c36`
+- Latest evidence SHA-256: `69f2e70a0f409c118c01adbc092140603dbf5f0d34c420c94de15cfa1643fb33`
 
-Retire repeated parity freshness variants as a distinct mechanism. Old-service locality independently constrains residual state and on-time corrective authority even with exact information.
+Non-affine conditional authority arises as actual occupation/refusal, not from unconditioned affine operations; attributable coincidence, non-destructive return and real stock are essential.
 
-**Next study 3141:** In the same old-return medium test a genuinely incumbent shared-contact refusal as a source of observable non-affine operation authority over separately formed channels. Freeze affine-only, ordinary interlock, no-refusal, shared physical occupancy and real old-service interference controls before any new development claim.
+**Next study 3142:** Try eliminating independent incumbent-occupancy read by making a real old admission transfer exactly one authority tag or routing proof. Test truthful subgroup attribution, false shared refusal from an unrelated old body, and ordinary matched local arbiter.

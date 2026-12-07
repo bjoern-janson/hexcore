@@ -1,0 +1,11 @@
+{
+  "ident": 3141,
+  "slug": "native-incumbent-refusal-nonaffine-toggle",
+  "verdict": "Actual genuine refusal supplies non-affine conditional authority without consuming the rejected body, tied by ordinary matched occupancy interlock.",
+  "bundle_sha256": "69f2e70a0f409c118c01adbc092140603dbf5f0d34c420c94de15cfa1643fb33",
+  "bytes": 22813,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
