@@ -1,0 +1,11 @@
+{
+  "ident": 3069,
+  "slug": "native-buffer-before-physical-scope",
+  "verdict": "Staged real buffered transfer at H5 true onset2 makes70 vs full pre-sensing10 cases; direct locked75, absent query0, permanent spare100.",
+  "bundle_sha256": "9ea178ecc55d7ebb89cfe8c929c9aa13970dc42880360b5597337f6757f8f728",
+  "bytes": 43067,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
