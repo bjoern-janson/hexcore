@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2837](experiments/2837-retimed-old-work-signed-authority/)
+- Latest study: [2838](experiments/2838-spare-power-receipt-contingency/)
 - Latest consolidation: [283](consolidations/283.md)
-- Latest evidence SHA-256: `f5b4faf6893ccbf049977c0e05858d57d2658f3d6989802c642fd8b9759ef138`
+- Latest evidence SHA-256: `50536e300e2d4fd2453025ff6d2c861b1cfc68832833cd08718658e118833771`
 
-Retiming real incumbent jobs raises signed work coverage 22→28 under honest two-tick windows; independent conventional control still covers 48.
+Fixed and contingent power scheduling give exactly the same 26 scopes despite timely real receipt; independent power enables 48. One old shift improves, no extra strokes/reach.
 
-**Next study 2838:** Use timed physical receipt to select a contingent legitimate continuation when which unit of spare power is absent is not yet known. Compare delayed receipt and truthful shared prefix.
+**Next study 2839:** Return to physical developmental scope: can the same two nodes preserve old ready output and readable latent contrast when the future actual old interface is one of two ports, not a simultaneous mean? Price genuine separate accessible mode and shared actuator.

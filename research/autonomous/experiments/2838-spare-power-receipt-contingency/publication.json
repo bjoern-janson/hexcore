@@ -1,0 +1,11 @@
+{
+  "ident": 2838,
+  "slug": "spare-power-receipt-contingency",
+  "verdict": "Timely real power availability receipt saves one shift but does not expand guaranteed joint scopes versus fixed old schedule under matched uncertainty.",
+  "bundle_sha256": "50536e300e2d4fd2453025ff6d2c861b1cfc68832833cd08718658e118833771",
+  "bytes": 10653,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
