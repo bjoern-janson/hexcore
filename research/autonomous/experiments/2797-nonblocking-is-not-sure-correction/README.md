@@ -1,0 +1,7 @@
+# Study 2797: Nonblocking does not guarantee affordable correction
+
+We compared the known-state safe graph's possible completion to an adversarial deadline game with physical outlet readiness, paid observation, independent actuator rights and a possible common corrective action. This distinguishes [Ramadge and Wonham's nonblocking setting](https://doi.org/10.1137/0325013) from [sure-winning imperfect-information strategies](https://lmcs.episciences.org/1094); it is not a claim that either literature overlooks the difference.
+
+Of 1,280 finite registered cases, 600 have a nonblocking known-state safe graph, but 373 of those have no sure contingent deadline policy. In 45 cases fully informed causal control works while the available observations do not suffice. Fifteen genuine contingent wins cannot be produced by a fixed open-loop word. In 96 cases no exact historical identification is needed or possible, yet a common physically available repair succeeds. Actual outlet closure, irreversible missing actuation and observation cost are independent constraints.
+
+The belief solution uses deterministic, bounded, adversarial play with observable physical readiness and exact terminal outcomes. It is not a claim that beliefs alone suffice for arbitrary stochastic or infinite-time games. Independent closed-form thresholds match all cases. These are familiar distinctions made explicit under a single matched resource model, not a new game-theoretic result.

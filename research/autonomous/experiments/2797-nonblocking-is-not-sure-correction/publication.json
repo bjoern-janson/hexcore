@@ -1,0 +1,11 @@
+{
+  "ident": 2797,
+  "slug": "nonblocking-is-not-sure-correction",
+  "verdict": "Standard safety games separate possibility, information and physical reach.",
+  "bundle_sha256": "8b07d6a5ef85fe8219a3461798cb651143dfe12158b99a7df84122a548b77492",
+  "bytes": 11039,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
