@@ -1,0 +1,2 @@
+# Study 3335 — Exact capture capacity when history must follow real inverse contacts
+Keep the same staggered-read carriage. Require that a recorder driven by either actual reflection also undoes itself when that same contact is repeated, not merely when an external controller runs arbitrary other transitions. Determine the exact physical orbit size needed for preserving blind unknown gaps, and separate this from arbitrary reversible or irreversible finite automata. Strong ordinary dihedral representation is the baseline.

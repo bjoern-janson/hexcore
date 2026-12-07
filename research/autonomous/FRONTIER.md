@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3334](experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/)
+- Latest study: [3335](experiments/3335-native-exact-involutive-capture-orbit-bound/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `973656f8295d375d15fcb8495ddf4d649a191aa0d8d415b2d2c64133849db8c5`
+- Latest evidence SHA-256: `a10b6bafc51d707e14787a18a5bfec3fab46f1538494c4004b7cf47abfcaaf0f`
 
-At gap three, final affine action needs just two abstract record labels but no two-state fixed streaming recorder suffices. At gap six four general states work, yet reversible recording needs five. All 255 gap words and the finite transition spaces were independently verified.
+An involutive recorder preserves every allowed gap iff lcm(2,orbit)>K or the future gear portfolio divides that period. Verified all 38493 small initialized pairs against literal reduced-word replay; matched ordinary dihedral racks attain the minimum.
 
-**Next study 3335:** Use the certified minimal streaming recorders as actual competing mutable media. Test whether a physically authentic early release before the next old action can reuse a terminal code while avoiding a permanent time counter, or whether the old controller supplies width or reversible reset. Challenge mixed duty, lost events and independent local release.
+**Next study 3336:** Keep the actual minimum physical rack live across overlapping independently requested gaps instead of resetting it per request. Test whether a genuine already-retained read can substitute for each historical anchor, what coverage a single shared checkpoint buys, and which overlap topologies force another anchored state or per-request observation.

@@ -1,0 +1,11 @@
+{
+  "ident": 3335,
+  "slug": "native-exact-involutive-capture-orbit-bound",
+  "verdict": "True inverse contact reactions impose an exact observation-orbit bound",
+  "bundle_sha256": "a10b6bafc51d707e14787a18a5bfec3fab46f1538494c4004b7cf47abfcaaf0f",
+  "bytes": 6828,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
