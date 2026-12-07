@@ -1,0 +1,11 @@
+{
+  "ident": 3092,
+  "slug": "native-asynchronous-half-contact-formation",
+  "verdict": "A true held endpoint removes simultaneous rendezvous but consumes time and capacity; ordinary queue matches and longer holds can hurt.",
+  "bundle_sha256": "97e276b9cd2c6bf8d88936c2149f2848284f703080b4f00d917c5159138e1121",
+  "bytes": 139776,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
