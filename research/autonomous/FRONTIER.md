@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3335](experiments/3335-native-exact-involutive-capture-orbit-bound/)
+- Latest study: [3336](experiments/3336-native-a-live-rack-reuses-reset-not-independent-anchors/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `a10b6bafc51d707e14787a18a5bfec3fab46f1538494c4004b7cf47abfcaaf0f`
+- Latest evidence SHA-256: `6a8e9abceaed396219fee7b1ceb201ad29f8de131f6dc54a0fda6ef153331b00`
 
-An involutive recorder preserves every allowed gap iff lcm(2,orbit)>K or the future gear portfolio divides that period. Verified all 38493 small initialized pairs against literal reduced-word replay; matched ordinary dihedral racks attain the minimum.
+One continuing rack with two real captures resolves all 14844 actual cut histories; keeping just older or newer misses 2524 or 1300. Relative real pose reads cancel unknown common initial pose. One anchor serves coincident cuts, not arbitrary independently placed starts.
 
-**Next study 3336:** Keep the actual minimum physical rack live across overlapping independently requested gaps instead of resetting it per request. Test whether a genuine already-retained read can substitute for each historical anchor, what coverage a single shared checkpoint buys, and which overlap topologies force another anchored state or per-request observation.
+**Next study 3337:** Use exact conflicts under future ending landmarks to see whether real bounded intermediate contact work supports fewer than two indexed capture values. Contrast genuine online coloring, possible one shared cut, arbitrary hidden gap, and stated responsibility for preserving both before reveal.

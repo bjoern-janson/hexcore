@@ -1,0 +1,11 @@
+{
+  "ident": 3336,
+  "slug": "native-a-live-rack-reuses-reset-not-independent-anchors",
+  "verdict": "A live rack can remove separate resets but not independent start evidence",
+  "bundle_sha256": "6a8e9abceaed396219fee7b1ceb201ad29f8de131f6dc54a0fda6ef153331b00",
+  "bytes": 8350,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

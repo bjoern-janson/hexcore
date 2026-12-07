@@ -1,0 +1,2 @@
+# Study 3336 — A live inverse-coupled recorder can eliminate a reset but not necessarily a historical anchor
+Keep the same real continuously running mod-five recorder. Allow two independently started, overlapping retrospective requests with a common later read. Determine when one older authentic artifact serves both and when missing start-specific evidence defeats shared standby. Compare ordinary scoped snapshots and relative group coding at matched real reads and writes. No assumed reset, extra live rack, or knowledge of future target width.
