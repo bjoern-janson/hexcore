@@ -3324,3 +3324,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2906 | [Empty seats before physical return](experiments/2906-empty-seats-return-material-later/) | Empty/elapsed cause 4,032 false acquisitions; true independent return beats unnecessarily waiting for both. |
 | 2907 | [Actual old transit carries a waiting flag](experiments/2907-true-old-transport-carries-return/) | Real cargo space saves transit, old physical compatibility plus ordering still limit return scope. |
 | 2908 | [Return order under genuine future need](experiments/2908-return-order-and-real-future-need/) | True future arrival info improves real exact return allocation; backlog can hide priority; no independent predictor. |
+| 2909 | [Cheap prior work can close the next task](experiments/2909-cheapest-prefix-can-close-next-task/) | Same old two jobs and real continuing material: 0 vs 230 early next tasks from min cargo vs partial ready. |

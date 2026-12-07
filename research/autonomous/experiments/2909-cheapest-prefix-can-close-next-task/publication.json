@@ -1,0 +1,11 @@
+{
+  "ident": 2909,
+  "slug": "cheapest-prefix-can-close-next-task",
+  "verdict": "All exact original policies complete both; cargo-minimal leaves no early third routes, partial stock admits 230.",
+  "bundle_sha256": "c3f1d2161696a4bd19000b62ce77301e9cf3bc917ee3da7c32f44431c073acbf",
+  "bytes": 103760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

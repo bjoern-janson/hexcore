@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2908](experiments/2908-return-order-and-real-future-need/)
+- Latest study: [2909](experiments/2909-cheapest-prefix-can-close-next-task/)
 - Latest consolidation: [290](consolidations/290.md)
-- Latest evidence SHA-256: `7cf9102da3cad0a979f413eaf1c9a332d1192514b2b31eef2e255e9797847dd9`
+- Latest evidence SHA-256: `c3f1d2161696a4bd19000b62ce77301e9cf3bc917ee3da7c32f44431c073acbf`
 
-Actual local backlog FIFO ties on completion; ordinary forward schedule sees more options and fewer demanded cargo strokes when optimized only to declared horizon.
+Same original completed work leaves 0, 8, or 230 early third jobs depending on true material returned by cutoff and physical cargo retained.
 
-**Next study 2909:** Continue from exact same physical token and queues, reveal a genuine new third task after old decision cutoff, and determine whether earlier activity savings preserve joint standby.
+**Next study 2910:** Matched latent partial-stock selector versus training-based selector on physically changed independent third demand and renewed old phase. Same feasible original prefixes and no step reset.
