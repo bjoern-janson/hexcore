@@ -1,0 +1,7 @@
+# Study 2780: Real unused authority on a report is different from old report order
+
+Reuse the 1,392 physical cases from Study 2779, unchanged old report timing and product paths. Add one bit from the real source custody of the still-unused production right to the independently required report. The bit can safely carry the decision across express overtaking or a dropped already-committed part if it belongs to the current source checkout. It cannot deliver that missing part. Observable stale cache can carry either bit.
+
+Sound old observation gives 792 joint completions, compared with 814 using the state bit at maximum eligible stale age four and a two-bit epoch, and 826 with perfectly discriminated current reports. The extra 22 cases are eight overtaking and fourteen permissive-drop contexts. The other 12 require current identity. One-bit epoch matches the current-report bound only through age one; two bits match through age two in this suite, but an older report can alias at age four. Naive use of its bit would produce unsafe attempts in 12 scopes. These effects use the same report packet and timing, but require one real custody bit and protection for its identity. There is no claim of zero bandwidth, no extra observer in the specified matched data path, and no coding contribution beyond ordinary exactly-once evidence.
+
+An independent partial-observation check covers both contradictory stale payloads and all eligible ages without selecting only failed or favorable scopes.

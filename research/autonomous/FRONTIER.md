@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2779](experiments/2779-fifo-old-report-is-barrier/)
+- Latest study: [2780](experiments/2780-actual-unused-bit-needs-current-identity/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `682961c6ea1e521ab97c89fae34f5b4b2f922b25dc662f14319033e2f6293936`
+- Latest evidence SHA-256: `f00803069cfa7dcf1555d66c8eca3f6b2b971f8d6bc95b5562bcf0f6166cd246`
 
-Reused actual old FIFO report removes standalone delay (120 faithful useful outcomes against 87) but can falsely authorize fallback with overtaking, drop or stale delivery.
+One real unused right bit on the same incumbent report restores 22 lawful service cases. Unresolved stale identity remains after two-bit wrap.
 
-**Next study 2780:** Freeze C278 matched scopes before executing the prospective assay: compare old report order against a single physically justified unused state bit on the same incumbent report across changing order and stale identity. Carry no counterfeit report credit.
+**Next consolidation 278:** Replay pinned 2771–2780 and complete frozen C278 paired retrospective report proxy and forward actual-unused bit comparison. Keep old transport, source custody, stale identity and production costs separate.

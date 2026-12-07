@@ -1,0 +1,11 @@
+{
+  "ident": 2780,
+  "slug": "actual-unused-bit-needs-current-identity",
+  "verdict": "Same old report can carry an authoritative source bit while stale identity remains binding.",
+  "bundle_sha256": "f00803069cfa7dcf1555d66c8eca3f6b2b971f8d6bc95b5562bcf0f6166cd246",
+  "bytes": 23660,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
