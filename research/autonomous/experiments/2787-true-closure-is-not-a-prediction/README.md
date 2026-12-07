@@ -1,0 +1,7 @@
+# Study 2787: A real closed port is a constraint, not a prediction
+
+A ternary receiver can choose a complementary receipt for three offered command directions if it knows which fourth direction is genuinely excluded. Testing all 19,683 codes confirms the result independent of the affine construction. The old contact can supply the needed configuration read without any prediction of the particular later query; a paid persistent physical fence can make that condition true.
+
+On the four stable cases the correct early cue guarantees all four final menus, versus one for the best unconditioned fixed code. On the twelve changed cases where a different direction is unavailable, the same early cue guarantees none of the final menus, though still covers 24 of 36 individual directions. Even a policy optimized specifically for that changed regime guarantees four menus; knowledge of the actual final menu would allow twelve. Ambiguous old labeling cuts stable whole-menu success to four of eight. If all four commands become physically open, no matched retained trit can protect every later original-data query, even with full knowledge of the menu.
+
+Known persistent exclusion can remove a writer because fewer operations are actually allowed. That is not free adaptability when the restriction later changes. The cost moved into certified observation, enforced topology and foregone action options.

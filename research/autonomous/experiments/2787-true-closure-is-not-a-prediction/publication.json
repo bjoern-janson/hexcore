@@ -1,0 +1,11 @@
+{
+  "ident": 2787,
+  "slug": "true-closure-is-not-a-prediction",
+  "verdict": "Physical exclusion conditions a simpler code without forecasting the particular request.",
+  "bundle_sha256": "47eb6d8aeff99d05f57b3912b7e23dbd2e9a01b71c57c66e16e9e95857da76d4",
+  "bytes": 83325,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

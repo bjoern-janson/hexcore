@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2786](experiments/2786-ternary-pose-needs-complement-not-guesses/)
+- Latest study: [2787](experiments/2787-true-closure-is-not-a-prediction/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `d633f7adef2f9f8f4090ba946e8fdac5655e0614683895c217dab634620745dd`
+- Latest evidence SHA-256: `47eb6d8aeff99d05f57b3912b7e23dbd2e9a01b71c57c66e16e9e95857da76d4`
 
-A three-command ternary family leaves a complementary receipt and needs no writer. Admit all four directions and fixed storage cannot guarantee them; real entry and prior pose evidence help within timed contact.
+A true persistent closed port removes a writer without predicting the request. If hidden reconnection changes the final menu, the same early cue preserves no whole changed menu.
 
-**Next study 2787:** Distinguish choosing a complementary code under a genuine physically persisted closure from predicting which future query matters. Test stable versus reopened or changed ports without treating stale early labels as present authority.
+**Next study 2788:** Distinguish a genuinely afforded repair after re-opening from a recoder that merely sees the new operation label. Compare recoverable side evidence held in actual old work versus irrevocable loss, with same storage and paid contact.
