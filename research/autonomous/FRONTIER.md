@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3346](experiments/3346-native-common-phase-composes-disjoint-contact-contributions/)
+- Latest study: [3347](experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `0f41aadd1ce5cb2b7f2bcdf587278e13b9cecac8ff5888a243c287d2a7f9a6f6`
+- Latest evidence SHA-256: `f5f6dd55802d29b205f44f728a4d750c4de9fdb4d0f5f4802a1def852d7dc1e2`
 
-Two shared-phase signed summaries restore all 65535 scope histories with half the payload writes of a full shadow. Local per-scope phase loses half, and any omitted or duplicated real B contribution defeats correctness.
+Two scheduled physical co-observations certify 1912/2032 stable histories, not those left without useful sign. With independent remount, even perfectly known both signs leave 784/4064 unresolved if the two older sums were merged; separate epoch sums restore all with true signs.
 
-**Next study 3347:** Test whether one genuine co-observed signed event aligns a second independently mounted accumulator without requiring both to maintain a global absolute phase read. Compare zero payload, phase stability, unknown drift and real value receipt ordering; complete common-phase conventional controls remain.
+**Next study 3348:** Price an archive that must preserve actual signed contributions before an unknown physical mounting boundary or target width is chosen. Compare all-shared mounting, one known or unknown switch, and genuinely isolated epochs, with exact finite quotients and a proof of when rank forces retained distinctions.

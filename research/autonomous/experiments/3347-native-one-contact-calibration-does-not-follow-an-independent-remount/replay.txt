@@ -1,0 +1,12 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3346.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Literal full-carriage action and independent calibration groups verify 280 real ownership, epoch and read scopes.

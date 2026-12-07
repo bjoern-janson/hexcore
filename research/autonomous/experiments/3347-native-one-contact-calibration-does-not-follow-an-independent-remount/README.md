@@ -1,0 +1,3 @@
+# Study 3347 — A real overlap calibrates a scope, not a missing epoch
+
+Actual co-observation can reveal the true relative sign if the shared contact has nonzero payload. Two scheduled visits certify 1,912 of 2,032 stable-mount histories, not every zero-payload case. In the independent-remount arm, perfectly knowing both signs still certifies only 3,280 of 4,064 if the epoch contributions were merged; storing two real epoch sums raises that to all with true signs. Genuine old phase authority, calibration visits, boundaries and separate state cost remain. Independent literal checker covers 280 scope profiles. Matched classical signed reconstruction explains the verified outcomes.

@@ -1,0 +1,2 @@
+# Study 3347 — A real overlap contact calibrates a scoped contribution only within its mounting epoch
+Use the existing pinned track and two incumbent-held signed sums. Replace perfect universal phase access by one actual signed overlap at an independently scheduled old contact. Test when local relative phase may be calibrated without separately observing every contribution and when an unknown actual re-mount makes the older accumulator unrecoverable. Ordinary signed time-series/rebase reconstruction is the matched baseline.

@@ -1,0 +1,11 @@
+{
+  "ident": 3347,
+  "slug": "native-one-contact-calibration-does-not-follow-an-independent-remount",
+  "verdict": "A real overlap can calibrate a stable scope but cannot unmix across remounts",
+  "bundle_sha256": "f5f6dd55802d29b205f44f728a4d750c4de9fdb4d0f5f4802a1def852d7dc1e2",
+  "bytes": 8343,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
