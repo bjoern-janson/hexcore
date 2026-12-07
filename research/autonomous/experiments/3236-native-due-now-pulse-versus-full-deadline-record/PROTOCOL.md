@@ -1,0 +1,3 @@
+# Study 3236 — Can real expiry dynamics replace deadline labels?
+
+Study 3235 found ordinary FIFO can fail literal mixed-deadline work while true earliest-deadline allocation succeeds. Try replacing explicit timestamp sorting with locally observable real expiry state in the same time- and power-constrained old stream. Compare coarse pressure/expiry indications and genuine physical ticking versus aging driven only by already-supplied old events. Distinguish eliminating per-item deadline metadata from relocating objective time into actual environmental dynamics. Count true old powered service and all individually owed new outputs; no guessed successful observations after a request physically expired.

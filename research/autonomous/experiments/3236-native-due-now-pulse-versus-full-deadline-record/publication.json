@@ -1,0 +1,11 @@
+{
+  "ident": 3236,
+  "slug": "native-due-now-pulse-versus-full-deadline-record",
+  "verdict": "Due-now observability can replace full order record for limited physical coupled arrival family",
+  "bundle_sha256": "722f59d140ddd2589e7ae60a58a203bf5842fc912066eec74d5267ce88aca4e5",
+  "bytes": 35832,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

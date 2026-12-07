@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3235](experiments/3235-native-multiple-real-conjunction-obligations-queue/)
+- Latest study: [3236](experiments/3236-native-due-now-pulse-versus-full-deadline-record/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `2a52a3c86c91945c574d66023a7f50d798732f718ea7ae9810fff53adf3a4886`
+- Latest evidence SHA-256: `722f59d140ddd2589e7ae60a58a203bf5842fc912066eec74d5267ce88aca4e5`
 
-One stored event does not queue genuine simultaneous distinct obligations. Actual deadline semantics, competing power and conserved receipt stock independently change feasible old service.
+Truthful due-now indication matches full deadline sort in the frozen coupled family, not a proof wall-clock or true current contract can be forgotten.
 
-**Next study 3236:** Try genuine local expiry dynamics or coarse time cue instead of full deadline sorting. Compare old-stroke-only aging against actual wall phase.
+**Next study 3237:** Broaden actual slack, extra incumbent blockers, and allow true spare on creation tick. Find smaller counterexample and identify structural cause.
