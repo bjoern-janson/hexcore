@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2869](experiments/2869-two-position-observation-loaded-probe/)
+- Latest study: [2870](experiments/2870-within-tick-sampling-replaces-force-receipt/)
 - Latest consolidation: [286](consolidations/286.md)
-- Latest evidence SHA-256: `574a65b9749017298dbdc15156de6c36fc0f4ba85288081160229d94a2f2048f`
+- Latest evidence SHA-256: `5155133e410764cf6ee6f8c28ee58e0164b0417b5b165a151386542784d3f605`
 
-Wider known-force position pairs equal full late control; waiting costs scope and real unobserved signed old forcing cuts 46 loaded late jobs to 14.
+Finer within-tick position can replace a separate force receipt; same-budget selections tie and can fail under pulse transfer; coarse early sample independently defeats gains.
 
-**Next study 2870:** Test fractional physical sample phase as a no-new-sensor decoding control at identical actuation time; count precision and matched held-out transfer.
+**Next consolidation 287:** Consolidate 2861–2870 with exact canonical replay and the matched latent-versus-forward phase decision. Preserve retained force path, finite return and sensor cost migrations, including the failed arithmetic hypothesis.

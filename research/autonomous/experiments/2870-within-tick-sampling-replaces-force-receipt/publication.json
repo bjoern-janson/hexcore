@@ -1,0 +1,11 @@
+{
+  "ident": 2870,
+  "slug": "within-tick-sampling-replaces-force-receipt",
+  "verdict": "Exact early observation can replace force receipt; costs move to phase and resolution; training arms tie and heldout rejects universal phase.",
+  "bundle_sha256": "5155133e410764cf6ee6f8c28ee58e0164b0417b5b165a151386542784d3f605",
+  "bytes": 25097,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
