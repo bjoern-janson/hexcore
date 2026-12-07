@@ -3430,3 +3430,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3012 | Dual-fault reach separates real clips and premature acceptance | Third clip recovers24 named; broad automatic locking0 vs genuine deferred24. | [Study](experiments/3012-native-physical-dual-fault-acceptance/) |
 | 3013 | One correctly placed refusal restores the physical option | One physical deferral0→24; fixed or paid movable12 at H8; accepted body stays. | [Study](experiments/3013-native-one-real-acceptance-deferral/) |
 | 3014 | Local physical arrival interlock recovers all passing options | 24/24 with true orientation/other occupancy; missing cue0. | [Study](experiments/3014-native-local-arrival-acceptance-interlock/) |
+| 3015 | Unrelated traffic counterfeits local acceptance cue | Reachable unsafe prefixes despite same optimal throughput; real older departure required. | [Study](experiments/3015-native-unrelated-traffic-counterfeit-cue/) |

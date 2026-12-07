@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3014](experiments/3014-native-local-arrival-acceptance-interlock/)
+- Latest study: [3015](experiments/3015-native-unrelated-traffic-counterfeit-cue/)
 - Latest consolidation: [301](consolidations/301.md)
-- Latest evidence SHA-256: `0237ebc4b4f8be4e4d9941b9a3592d93cc640a8ee3a6c2a51dd25f48b814f4aa`
+- Latest evidence SHA-256: `d019425e8a76fa21146913c3c8c20258631adcf932c1bb161d6746800bc49851`
 
-A fixed physical approach/other-port interlock eliminates conscious deferral decisions for all connected two-body cases. Actual other occupancy sufficed only under those restricted roles.
+An unrelated actual courier can counterfeit occupancy and force false receipt. Optimal routing can avoid the unsafe interleavings in this family; old physical departure remains a true bottleneck.
 
-**Next study 3015:** Challenge the physical signal with genuinely independent old traffic touching an opposite port. Distinguish actual membership/receipt evidence from coincident occupation without adding an unnecessary controller.
+**Next study 3016:** Can a surface record tied to an actual recent crossing and continuous custody reject unrelated traffic without a separate identity estimator? Test ordinary causal provenance and a genuinely crossing unrelated courier.

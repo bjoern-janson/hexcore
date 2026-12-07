@@ -1,0 +1,11 @@
+{
+  "ident": 3015,
+  "slug": "native-unrelated-traffic-counterfeit-cue",
+  "verdict": "Actual false receipt prefixes48 per condition, none finish. Exact planner avoids them, same shortest throughput with real scoped/unspecified occupancy until older physical egress.",
+  "bundle_sha256": "d019425e8a76fa21146913c3c8c20258631adcf932c1bb161d6746800bc49851",
+  "bytes": 13375,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
