@@ -1,0 +1,11 @@
+{
+  "ident": 2710,
+  "slug": "managed-port-release",
+  "verdict": "Read authority and real old release jointly necessary; ordinary acceptance ties",
+  "bundle_sha256": "d92ddeb918922f7d6ebe27020a63f79b1ce4c8360c0b14d7912d20d46ad28899",
+  "bytes": 12310,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
