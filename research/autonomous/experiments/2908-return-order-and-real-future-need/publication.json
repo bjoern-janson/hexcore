@@ -1,0 +1,11 @@
+{
+  "ident": 2908,
+  "slug": "return-order-and-real-future-need",
+  "verdict": "Same local backlog no gain; known future exact timing can save actual joint work and bounded cargo beyond FIFO.",
+  "bundle_sha256": "7cf9102da3cad0a979f413eaf1c9a332d1192514b2b31eef2e255e9797847dd9",
+  "bytes": 199615,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
