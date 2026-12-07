@@ -1,0 +1,11 @@
+{
+  "ident": 3110,
+  "slug": "native-parity-via-old-held-one-bit-state",
+  "verdict": "Timed true working state restores both inherited XNOR directions with one gate per input; no state fails and ordinary scratch ties.",
+  "bundle_sha256": "482fe94f093f6e754354c9078d38875c050fad044ff58066b2c14e71a6e7e3c6",
+  "bytes": 25343,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

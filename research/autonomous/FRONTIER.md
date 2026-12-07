@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3109](experiments/3109-native-one-guard-per-input-passive-bound/)
+- Latest study: [3110](experiments/3110-native-parity-via-old-held-one-bit-state/)
 - Latest consolidation: [310](consolidations/310.md)
-- Latest evidence SHA-256: `4ced453f80692de9d24738c2bf41fd42b199292a1edd724f58cd9517011588d9`
+- Latest evidence SHA-256: `482fe94f093f6e754354c9078d38875c050fad044ff58066b2c14e71a6e7e3c6`
 
-Ordinary passive monotonicity obstructs XNOR with one fixed sign per input. Many individually recoverable templates do not compose on one layout.
+Ordinary real timed working state restores XNOR outside the passive gate unateness premise. Native clock and old-position authority paid.
 
-**Next study 3110:** Try sequential genuine probes with actual retained old working position as a bit, without another static guard per input. Freeze C311 matched two witness comparison.
+**Next consolidation 311:** Consolidate old contact formation, supplied condition use, passive state freshness, finite notifications, and measured parity time/state trade. Verify matched two-witness archive.
