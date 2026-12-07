@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3198](experiments/3198-native-component-parity-quotient-for-wide-control/)
+- Latest study: [3199](experiments/3199-native-causal-common-prework-before-live-scope-receipt/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `dabef41be1e5a85d6e0c457e49f42530090676e88ec2b956b4b45faf0405ada2`
+- Latest evidence SHA-256: `affa3b962a282dfa42cf6cbd2a96eda8677cf671dff5b8a95c0193a5c8894ab5`
 
-Quotient parity permits some unanchored scope cases but restoring all broad gates does not reduce worst-case fixed material here. Aggregate time improves.
+Real common-safe gate work and no-write reorientation can compose before timely actual scope disclosure. Costs are physical, not a relevance prediction.
 
-**Next study 3199:** Treat old raw scope as active but hidden until a real receipt. Compare safe causal prework, no-write rekey plus waiting, and ordinary exact scheduling under matched physical clocks.
+**Next study 3200:** Measure whether direct one-bit membership reporting can replace full observer identity, and whether pairwise compatible result groups are genuinely safe. Freeze matched latent comparison.

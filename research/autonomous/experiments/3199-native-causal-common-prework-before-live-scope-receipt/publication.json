@@ -1,0 +1,11 @@
+{
+  "ident": 3199,
+  "slug": "native-causal-common-prework-before-live-scope-receipt",
+  "verdict": "Common-safe movement and writes compose before a real observer notice",
+  "bundle_sha256": "affa3b962a282dfa42cf6cbd2a96eda8677cf671dff5b8a95c0193a5c8894ab5",
+  "bytes": 216655,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
