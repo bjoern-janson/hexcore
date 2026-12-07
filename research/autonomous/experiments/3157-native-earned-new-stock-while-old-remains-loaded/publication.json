@@ -1,0 +1,11 @@
+{
+  "ident": 3157,
+  "slug": "native-earned-new-stock-while-old-remains-loaded",
+  "verdict": "Real additional old spare parts create new concurrent roles without consuming actual old operator. Ordinary equal assembly matches, and material/access are essential.",
+  "bundle_sha256": "2876678bd8d21093339ca98f733d2282874ec4e1b47c74d24f062b2e72e1805f",
+  "bytes": 18723,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

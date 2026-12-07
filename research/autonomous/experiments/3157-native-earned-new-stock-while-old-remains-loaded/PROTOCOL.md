@@ -1,0 +1,2 @@
+# Study 3157 — Can actual old material returns enlarge live concurrent scope?
+Keep an already loaded useful operator and its continuous old duty. Use additional genuine returns from other independently useful old work to see whether a second or third lawful stroke can be formed without cannibalizing that operator. Compare persistent material accumulation and true independently held output with reset, exclusively reorienting one occupied body, and exact ordinary assembly using the same timed returns. Unfamiliar late demand can request either directional role or both at once.
