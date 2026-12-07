@@ -1,0 +1,11 @@
+{
+  "ident": 2936,
+  "slug": "old-cargo-returns-portable-joint",
+  "verdict": "Real return via old cargo exchanges peak drive for tighter latency",
+  "bundle_sha256": "83e312b1247efd666d1f6251e35c077becd93e9101cfacd04cae76e01b38e9dc",
+  "bytes": 22184,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
