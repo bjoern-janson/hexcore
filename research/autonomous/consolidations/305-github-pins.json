@@ -1,0 +1,207 @@
+{
+  "base": "ade6498e8110f6520a040b7a6b38849b1e36328a",
+  "tree": "6023a99a56a281f674f9744c957cf4dbb0423a25",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3041-native-live-buffer-built-operators/PROTOCOL.md",
+      "git_blob_sha1": "d71c561cbd7c49f6f9ab31f8796c45699b82c16c"
+    },
+    {
+      "path": "research/autonomous/experiments/3041-native-live-buffer-built-operators/README.md",
+      "git_blob_sha1": "f218bf79dd15d30de082a5b2650a491786cdf933"
+    },
+    {
+      "path": "research/autonomous/experiments/3041-native-live-buffer-built-operators/checks.json",
+      "git_blob_sha1": "245b65961edfc6aaafa8726a9fd9299d17dafabd"
+    },
+    {
+      "path": "research/autonomous/experiments/3041-native-live-buffer-built-operators/evidence.zip",
+      "git_blob_sha1": "2af475416653144c21b9f6cd356909f3da08225d"
+    },
+    {
+      "path": "research/autonomous/experiments/3041-native-live-buffer-built-operators/publication.json",
+      "git_blob_sha1": "5545961daf0f20f1726ea124563b80f7eff5743a"
+    },
+    {
+      "path": "research/autonomous/experiments/3042-native-pooled-live-write-reserve/PROTOCOL.md",
+      "git_blob_sha1": "200555c804ff9462fdcab7c810b497e41700306f"
+    },
+    {
+      "path": "research/autonomous/experiments/3042-native-pooled-live-write-reserve/README.md",
+      "git_blob_sha1": "f1fe492cebce5434949fd8ceaa369e249f54e0b9"
+    },
+    {
+      "path": "research/autonomous/experiments/3042-native-pooled-live-write-reserve/checks.json",
+      "git_blob_sha1": "3cc3885a12254afa96807a3826d5251314c53918"
+    },
+    {
+      "path": "research/autonomous/experiments/3042-native-pooled-live-write-reserve/evidence.zip",
+      "git_blob_sha1": "72f07c78f9b6f1723b65d8fa14490e849354e1ce"
+    },
+    {
+      "path": "research/autonomous/experiments/3042-native-pooled-live-write-reserve/publication.json",
+      "git_blob_sha1": "ce4befee8aa79b0c1f05a04935f28b2de01ffec2"
+    },
+    {
+      "path": "research/autonomous/experiments/3043-native-cold-outlet-reconnection/PROTOCOL.md",
+      "git_blob_sha1": "ce1e7762ca5ad9cb9711a8ec2ecc22b2f1f435a9"
+    },
+    {
+      "path": "research/autonomous/experiments/3043-native-cold-outlet-reconnection/README.md",
+      "git_blob_sha1": "ab225266650cc7d066353f7b42907285f40574c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3043-native-cold-outlet-reconnection/checks.json",
+      "git_blob_sha1": "d9d59b50e653d2520535308782775d4ffeb7df64"
+    },
+    {
+      "path": "research/autonomous/experiments/3043-native-cold-outlet-reconnection/evidence.zip",
+      "git_blob_sha1": "ddadc99086adecbafa4c47a3daa2be8754cead32"
+    },
+    {
+      "path": "research/autonomous/experiments/3043-native-cold-outlet-reconnection/publication.json",
+      "git_blob_sha1": "08af3bf12cc2f0c9752273007e0b5413ad736013"
+    },
+    {
+      "path": "research/autonomous/experiments/3044-native-work-carried-live-lead/PROTOCOL.md",
+      "git_blob_sha1": "9d3f34b342a7d93b83cf9a4cd906ece31ea064a8"
+    },
+    {
+      "path": "research/autonomous/experiments/3044-native-work-carried-live-lead/README.md",
+      "git_blob_sha1": "87f30ff82a7ddce31267f17d3558327413b39f43"
+    },
+    {
+      "path": "research/autonomous/experiments/3044-native-work-carried-live-lead/checks.json",
+      "git_blob_sha1": "3974590cc7aa6c2ac02e41044b47935d69c9f48f"
+    },
+    {
+      "path": "research/autonomous/experiments/3044-native-work-carried-live-lead/evidence.zip",
+      "git_blob_sha1": "ad8f8080e6122ecfa4e87222340f949ca106cd39"
+    },
+    {
+      "path": "research/autonomous/experiments/3044-native-work-carried-live-lead/publication.json",
+      "git_blob_sha1": "1970bb3ad6ee358e395a4af1039175e20a463b08"
+    },
+    {
+      "path": "research/autonomous/experiments/3045-native-reuse-acquired-live-operator/PROTOCOL.md",
+      "git_blob_sha1": "7f3030f39c8d74da51f4b4d1f5768b0ea65d3a39"
+    },
+    {
+      "path": "research/autonomous/experiments/3045-native-reuse-acquired-live-operator/README.md",
+      "git_blob_sha1": "2d790587d2fc5177f20b3a7ec1e27e9b61a4d53a"
+    },
+    {
+      "path": "research/autonomous/experiments/3045-native-reuse-acquired-live-operator/checks.json",
+      "git_blob_sha1": "60e9f2e24344cfe6f14f7d2f9380a3c6ec00513f"
+    },
+    {
+      "path": "research/autonomous/experiments/3045-native-reuse-acquired-live-operator/evidence.zip",
+      "git_blob_sha1": "f1c85281bded218f0333d4fcb3521cf174d0d86e"
+    },
+    {
+      "path": "research/autonomous/experiments/3045-native-reuse-acquired-live-operator/publication.json",
+      "git_blob_sha1": "29feda81850b638be69a7b82aebba4272593ec22"
+    },
+    {
+      "path": "research/autonomous/experiments/3046-native-local-conditional-live-expression/PROTOCOL.md",
+      "git_blob_sha1": "9ff69dbcaffe09159f6e0f009746926594df635f"
+    },
+    {
+      "path": "research/autonomous/experiments/3046-native-local-conditional-live-expression/README.md",
+      "git_blob_sha1": "657b00c1168345c76c37ff20e12d30b98b858c60"
+    },
+    {
+      "path": "research/autonomous/experiments/3046-native-local-conditional-live-expression/checks.json",
+      "git_blob_sha1": "5fcdb734cfd049276de2c7002806118328d38e6f"
+    },
+    {
+      "path": "research/autonomous/experiments/3046-native-local-conditional-live-expression/evidence.zip",
+      "git_blob_sha1": "eeb97caa215b192b9c40175b6a663cb5d209dfac"
+    },
+    {
+      "path": "research/autonomous/experiments/3046-native-local-conditional-live-expression/publication.json",
+      "git_blob_sha1": "b1f66348b359aac6241c6b7df16ab1dd5805f934"
+    },
+    {
+      "path": "research/autonomous/experiments/3047-native-scoped-live-product-validity/PROTOCOL.md",
+      "git_blob_sha1": "b17fa33e94afc6473262d2b65343ea5a78446a8c"
+    },
+    {
+      "path": "research/autonomous/experiments/3047-native-scoped-live-product-validity/README.md",
+      "git_blob_sha1": "9b204809d2737352afc9fbcc3a859842e0a5d2e9"
+    },
+    {
+      "path": "research/autonomous/experiments/3047-native-scoped-live-product-validity/checks.json",
+      "git_blob_sha1": "80e61fc759baf024a050477cdb0f3f4dc2e61527"
+    },
+    {
+      "path": "research/autonomous/experiments/3047-native-scoped-live-product-validity/evidence.zip",
+      "git_blob_sha1": "7e2f87ef5c705adf53fd0888df78a85f068a52f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3047-native-scoped-live-product-validity/publication.json",
+      "git_blob_sha1": "3ff3b57c65b0f2570ea99b567e9d785b59789035"
+    },
+    {
+      "path": "research/autonomous/experiments/3048-native-serialized-scope-epoch/PROTOCOL.md",
+      "git_blob_sha1": "e2505ca194d3074d6a0b1cf589f2de518d76080c"
+    },
+    {
+      "path": "research/autonomous/experiments/3048-native-serialized-scope-epoch/README.md",
+      "git_blob_sha1": "5b5dba3ea6b7df436a80e15ac0cdf750960cc678"
+    },
+    {
+      "path": "research/autonomous/experiments/3048-native-serialized-scope-epoch/checks.json",
+      "git_blob_sha1": "65cc33bc9f0a7203ccd835a843c40edb3bc04052"
+    },
+    {
+      "path": "research/autonomous/experiments/3048-native-serialized-scope-epoch/evidence.zip",
+      "git_blob_sha1": "d12b5009540b7e2e53015d94dafe18e15e8a8f0f"
+    },
+    {
+      "path": "research/autonomous/experiments/3048-native-serialized-scope-epoch/publication.json",
+      "git_blob_sha1": "fb97f6885a649a79d893ee6c2e4c430c83da8a3e"
+    },
+    {
+      "path": "research/autonomous/experiments/3049-native-source-resolve-late-clause/PROTOCOL.md",
+      "git_blob_sha1": "a4037392b1968260bdad4e3e9b2322c3029318d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3049-native-source-resolve-late-clause/README.md",
+      "git_blob_sha1": "a3a2f795bafc86d45fcfcedbfcee3fa1cc258648"
+    },
+    {
+      "path": "research/autonomous/experiments/3049-native-source-resolve-late-clause/checks.json",
+      "git_blob_sha1": "cf071d8dc276d4aebed674a4658e7d590fbc6732"
+    },
+    {
+      "path": "research/autonomous/experiments/3049-native-source-resolve-late-clause/evidence.zip",
+      "git_blob_sha1": "f1ed4491434f57c8ed0934862286da29f821a784"
+    },
+    {
+      "path": "research/autonomous/experiments/3049-native-source-resolve-late-clause/publication.json",
+      "git_blob_sha1": "2de239d9f0a6e8d3a00eaed83c9b68d80faceaec"
+    },
+    {
+      "path": "research/autonomous/experiments/3050-native-attached-context-after-raw-cut/PROTOCOL.md",
+      "git_blob_sha1": "c28ee5f0eae701531791c4b5abd57d300ec364ee"
+    },
+    {
+      "path": "research/autonomous/experiments/3050-native-attached-context-after-raw-cut/README.md",
+      "git_blob_sha1": "f134f6bfdae35b3a0578437cbaa680db95fd36a6"
+    },
+    {
+      "path": "research/autonomous/experiments/3050-native-attached-context-after-raw-cut/checks.json",
+      "git_blob_sha1": "e4553dfc4a8b79954ff6f9cf6a1f39e47dfd8136"
+    },
+    {
+      "path": "research/autonomous/experiments/3050-native-attached-context-after-raw-cut/evidence.zip",
+      "git_blob_sha1": "d2bcec920adbd57591b7572ef86391a0aa662bbb"
+    },
+    {
+      "path": "research/autonomous/experiments/3050-native-attached-context-after-raw-cut/publication.json",
+      "git_blob_sha1": "ab44786017a04213b55f580219a042ae830365c9"
+    }
+  ],
+  "count": 50
+}

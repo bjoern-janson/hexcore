@@ -1,0 +1,4 @@
+Instantaneous binary A collapse rescue by extra drive (either polarity): 0 10 48 64
+Best single margin: 58
+Directly solvable under a selected single margin: 58
+Independent load/voltage table confirms 768 verdicts and fixed 64-case digest selection.

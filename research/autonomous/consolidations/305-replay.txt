@@ -1,0 +1,11 @@
+3041 2af475416653144c21b9f6cd356909f3da08225d Independent truth-input and partition-of-writes verification agrees on 245,760 records across 24,576 configurations.
+3042 72f07c78f9b6f1723b65d8fa14490e849354e1ce Independent per-tick conserved-stock transition and live fanout verification agreed on 1,179,648 verdicts.
+3043 ddadc99086adecbafa4c47a3daa2be8754cead32 Independent per-tick borrowing, lead travel, signal-fanout and continuity matched 100,800 verdicts.
+3044 ad8f8080e6122ecfa4e87222340f949ca106cd39 Independent per-tick transition and original phase-1 pin agree on 76,800 four-environment records.
+3045 f1c85281bded218f0333d4fcb3521cf174d0d86e 24 true acquired starting states; 124416 independent branch truth-mask, physical-load and timing records agree.
+3046 eeb97caa215b192b9c40175b6a663cb5d209dfac Independent exhaustive branch-pair truth and load checker matched 349920 values.
+3047 7e2f87ef5c705adf53fd0888df78a85f068a52f4 Independent voltage/absence/source vector check agreed on 25,920 records.
+3048 d12b5009540b7e2e53015d94dafe18e15e8a8f0f Independently enumerated physical receiver word and source-drive tables verify 896 verdicts and fixed digest selection.
+3049 f1ed4491434f57c8ed0934862286da29f821a784 Independent receiver-action compatibility and sender-equivalence partition checked 1,152 values.
+3050 d2bcec920adbd57591b7572ef86391a0aa662bbb Independent explicit binary encodings and arbitrary genuine reassociation verify 576 outcome records.
+Verified 50 pinned files; all ten independent archive replays passed.

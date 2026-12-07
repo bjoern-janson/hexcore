@@ -871,3 +871,10 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire choosing a universally safe irrevocable early source against a later matching request and real spare loss; even exact source truth does not give changeover authority (3036).
 - Retire distinct self-scheduling claim for local augmentation or vacancy priority; ordinary matches and true wire scope and search phases retain measurable cost (3037–3038, latent 304).
 - Retire true early vacancy as future reservation and a standby promise as physically delivered service. Real temporary buffer preserves some same-authority foresight cases, not indefinite resources or novelty (3039–3040).
+
+## 305: shared control, actual physical context and scoped information
+- Retire superior development by branch-typed local deposition; fixed concentration and ordinary equally supplied writing expose distinct stock and capability limits (3041–3042).
+- Retire unconditional removal of a second power outlet. Real common active write authority can make one outlet sufficient, while actual cut, reduced writer reach or a short paid transition breaks it (3042–3044).
+- Retire unconditional sharing of a current logic intermediate when selectors, drive, physical scope, or epoch can diverge (3045–3046).
+- Retire claim that removing an explicit role wire removes the information dependency. True qualification encodes it in link state or signed topology; serialized replacement needs a real frame and cohort. Extra fallback drive can nullify the original need for ternary in matched archival cases (3047–3048, latent 305).
+- Retire source-side resolution as free access to native fallback, or a one-result code as preserving alternative future clauses. The loss of actually attached role defeats some retained result pairs even before there is a downstream actuator issue (3049–3050).
