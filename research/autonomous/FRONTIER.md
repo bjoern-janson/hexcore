@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2795](experiments/2795-real-rollback-replaces-forecast/)
+- Latest study: [2796](experiments/2796-promised-output-resumable-progress/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `1ea26e992bfcbef731bddc5f00f21085b805a692bedf2665efbd62217b5d7e67`
+- Latest evidence SHA-256: `177a0ceaaae3f525e8e6444c02e48291ad952b0530bacf5fa9bdc97e0188563b`
 
-Actual cancellation replaces foresight in the optional prefix family iff genuine warning covers physical cleanup; a promised duty cannot be discarded.
+Saved real incumbent progress reaches informed performance when physical reattachment is free in the model; saved input does not. A paid setup restores a gap even with a final-only promised deadline.
 
-**Next study 2796:** Distinguish a promised final output from needing continuous physical hold. Test true resumable partial progress, saved input only, reattachment cost and eventual real old deadline using an exact conventional causal policy.
+**Next study 2797:** Externally calibrate against classical supervisory-control nonblocking and partial-observation reachability. Build a minimal independent plant where possible completion, guaranteed contingent completion and apparent retained information disagree under a real deadline.

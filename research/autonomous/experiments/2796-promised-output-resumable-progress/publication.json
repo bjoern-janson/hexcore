@@ -1,0 +1,11 @@
+{
+  "ident": 2796,
+  "slug": "promised-output-resumable-progress",
+  "verdict": "Real retained work, rather than a copy of the input, provides ordinary preemptibility.",
+  "bundle_sha256": "177a0ceaaae3f525e8e6444c02e48291ad952b0530bacf5fa9bdc97e0188563b",
+  "bytes": 9930,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
