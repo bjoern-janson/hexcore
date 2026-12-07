@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3159](experiments/3159-native-speculative-assembly-versus-old-repair/)
+- Latest study: [3160](experiments/3160-native-fitted-old-extraction-versus-staged-disassembly/)
 - Latest consolidation: [315](consolidations/315.md)
-- Latest evidence SHA-256: `160eaf2afc2e39847bd1210b1b2d535345669ccc0c6a2600993d53359369d319`
+- Latest evidence SHA-256: `be49c0aa01018f8e4a04a37fe694e5087cd116ff8830c13ccd78a14aa8224e9d`
 
-Preassembly may consume real time and authority for future old repair, despite equal stock. Ordinary reversible repair matches; raw is not universally better.
+Physically attached selective extraction changes achievable old repair sequences under fixed material, not information or stock. Matched ordinary fit explains all gains.
 
-**Next study 3160:** Try physically fusing a real old repair contact with selective spare extraction under the same eager assembly, matched balanced 32 historical divergence cases and equal ordinary comparator.
+**Next consolidation 316:** Replay 3151–3160 and compare balanced archival raw/preassembly losses with native physically fused repair on same tasks. Retire repeated stock/status variants and select a real larger architecture test.

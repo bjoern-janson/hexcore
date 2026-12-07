@@ -1,0 +1,11 @@
+{
+  "ident": 3160,
+  "slug": "native-fitted-old-extraction-versus-staged-disassembly",
+  "verdict": "A true fitted old extraction plus repair can replace a separate disassembly step; conservation and exact ordinary same fit remain.",
+  "bundle_sha256": "be49c0aa01018f8e4a04a37fe694e5087cd116ff8830c13ccd78a14aa8224e9d",
+  "bytes": 9568,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
