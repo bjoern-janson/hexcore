@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C326-MATCHED.md: OK
+archive-3259.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 36,288 live configurations and 32+32 matched cohorts checked by literal occupied clocks and exact arrival alternatives.

@@ -1,0 +1,5 @@
+# Study 3260 — Timing can carry the phase and still block old work
+
+After an actual older gate supplied a common origin, the slow timed route stayed in the downstream corridor longer. On the matched 32 settings, late timed coding was otherwise exact for 24 but none could run in-line without colliding with new mandatory old corridor service. A real separate waiting seat freed the corridor and recovered the same 24. This uses a genuine extra berth, not a free computation trick.
+
+Across 36,288 live configurations, an installed berth did not make parking universally superior: 1,772 supported only parking, 1,490 only in-line, and 3,886 both, within the installed-berth cohort. Independently reserved bay workloads explain a reverse trade. Ordinary stocked side pin, actual timed hold, and concrete route service are priced comparison mechanisms. The equal 32+32 matched replay is comparable fixture count and selection scope, not equal research cost. All legal outcomes checked by explicitly enumerating actual occupied ticks. See FIXTURES.md and sh replay.sh.

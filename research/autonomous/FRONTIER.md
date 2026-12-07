@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3259](experiments/3259-native-common-old-gate-can-provide-or-erase-timing-origin/)
+- Latest study: [3260](experiments/3260-native-timing-phase-can-displace-live-old-corridor-work/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `8f12fe6181995dd982d0e66583e11681d9c5c60cac153e3ff03e44e77648123d`
+- Latest evidence SHA-256: `6a3e5f1f3c1361d3468e6c5f8082325569b90a5a6e67de799374fc8739ebacbb`
 
-Real common old blocking helps only where buffered release precedes differential marking; downstream post timing won more exact guarded outputs but physical reach can favor the other order.
+Real off-corridor waiting preserves the matched timing code under downstream old contention, but genuinely occupied bays defeat it in a different family. Resource costs move rather than vanish.
 
-**Next study 3260:** Keep the true shared gate and let its older service continue on the downstream timing corridor after release. Test whether a physically possible timing code remains compatible with its new incumbent duties or merely moved cost into that route.
+**Next consolidation 326:** Consolidate and replay Studies 3251–3260; distinguish preserved phase, route, logical order, observation, delayed evidence, and actual continuous service in a single growing medium.
