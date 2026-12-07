@@ -1,0 +1,11 @@
+{
+  "ident": 3247,
+  "slug": "native-common-link-and-isolation-ambiguity",
+  "verdict": "A real split is not always evidence that the relative role changed",
+  "bundle_sha256": "0564eb34814f1446c366a63779c7e9bd9095326c3be22f0373c7ddcaee826cd0",
+  "bytes": 36499,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

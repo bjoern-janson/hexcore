@@ -1,0 +1,3 @@
+# Study 3247 — Physical common-mode formation can remove the need to log changes, but may remove useful old moves
+
+A retained relative role survives shared retuning in Study 3246. Instead of assuming correlated disturbances, require the same mutable medium to construct that correlation through real coupling installed during ordinary old work. Test whether a shared actuator can continue serving independently demanded old role changes, and whether a reversible split can save old service without losing the next new relative operation. Compare independent ordinary actuation with a one-bit mutation parity record and a matched powered split/routing control.
