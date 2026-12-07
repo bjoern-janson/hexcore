@@ -3123,3 +3123,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2705 | Physical co-motion compensation | A genuine common middle part eliminates separate synchronization for exterior service, not for separately held old internal coordinates. |
 | 2706 | Marker parity and live role | One endpoint marker plus true known sign suffices in three slots; idle time, detached evidence and anchored inner loads defeat wider claims. |
 | 2707 | Parity scale and access | Proper sign and current positions resolve two remaining slots; added topology or restricted contact defeats inherited or physical guarantees. |
+| 2708 | Productive exchange custody | One real exchange can certify future arbitrary bank memberships without predicting relevance, but extra exchanges, fine placement and joint port capacity remain. |

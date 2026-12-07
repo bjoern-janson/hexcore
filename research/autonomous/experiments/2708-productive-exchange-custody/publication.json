@@ -1,0 +1,11 @@
+{
+  "ident": 2708,
+  "slug": "productive-exchange-custody",
+  "verdict": "Bounded custody learned; exact local position and service contention separate",
+  "bundle_sha256": "7c6c1b2e8ab556cc57a0d95678d986f4633e808f40b0620c2d7f0402c5cd010a",
+  "bytes": 7476,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
