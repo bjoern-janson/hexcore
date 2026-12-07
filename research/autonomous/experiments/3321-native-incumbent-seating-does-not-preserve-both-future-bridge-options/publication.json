@@ -1,0 +1,11 @@
+{
+  "ident": 3321,
+  "slug": "native-incumbent-seating-does-not-preserve-both-future-bridge-options",
+  "verdict": "Incumbent seating does not preserve both future bridge options",
+  "bundle_sha256": "befc9a89251b1db6b0a68e197a57a422228a34f0a946ce817a1fb69d824cf7be",
+  "bytes": 13568,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

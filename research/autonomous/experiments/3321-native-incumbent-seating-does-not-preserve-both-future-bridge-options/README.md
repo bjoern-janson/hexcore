@@ -1,0 +1,3 @@
+# Study 3321 — Actual incumbent seating does not cover both late bridge choices
+
+An old delivery can leave a clamp at its true contact without predicting the future target. Ordinary one-seat reservation with identical rights ties in all 512 exact profiles. Paid pre-reveal motion helps some requests individually, never both tight branches under one history. With one post-reveal stroke, neither placement can later move the clamp and finish the other site. Blocked sites genuinely remove authority. The 128 joint successes occur with two available task strokes and both sites open; they also occur with no preparation. Counts use repeated diagnostic fixtures, not independent samples.

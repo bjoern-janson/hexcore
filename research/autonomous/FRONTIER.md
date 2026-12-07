@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3320](experiments/3320-native-bridge-timing-changes-constructed-correction-reach/)
+- Latest study: [3321](experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `8013a7f45f99393e3e8b3b5fe4eef57e062eed1ea1da62b0ec754dc6168e6e1d`
+- Latest evidence SHA-256: `befc9a89251b1db6b0a68e197a57a422228a34f0a946ce817a1fb69d824cf7be`
 
-Cyclic pair flips require history for a unit-write coding. Actual old traffic can form useful direction but bridge timing and physical custody constrain retirement.
+Actual incumbent clamp seating ties ordinary one-seat reservation on all 512 verified profiles. Extra paid physical mobility expands some individually possible branches but cannot put the single clamp at both sites before reveal; none of the tight cases has an affordable common preparation.
 
-**Next study 3321:** Test whether real incumbent service can form a useful bridging opportunity transferable to an unannounced interface without extra selection authority. Compare ordinary phase-aware routing and count all physical seating and hold costs.
+**Next study 3322:** Exit the repeated bridge-scheduling family. Test independently constituted operation formation in a rewriting-medium substrate: whether mandatory old service leaves genuinely new callable state-transition authority, rather than only a faster prepared initial state. Compare ordinary rule installation, pay real interface and state and check a held-out operation demand before accepting distinctiveness.

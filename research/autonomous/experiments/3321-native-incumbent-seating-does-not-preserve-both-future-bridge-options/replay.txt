@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3319.json: OK
+archive-3318.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 512 geometry, custody, stock and deadline profiles verified by physical-seat history enumeration. Matched reservation ties; no single tight placement serves both future branches.
