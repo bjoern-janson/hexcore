@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2849](experiments/2849-true-closing-warning-and-rollback/)
+- Latest study: [2850](experiments/2850-typed-early-notice-vs-clipped-scope/)
 - Latest consolidation: [284](consolidations/284.md)
-- Latest evidence SHA-256: `d834226821718d4faf9c549cd6c8f488e813168fa5c924f7553e22b55d5c95d1`
+- Latest evidence SHA-256: `14254ed7e7e90ffc8264219ffdcf90bd2a9c838333cd25e64813b2afeda8d4a6`
 
-One authentic notice can recover a real return opportunity when the available actuator can move. Nominally earlier warning can lose distinctions by clipping physical notice to entry.
+Earlier clipping aliases different real safe durations. One authentic type bit on time recovers the two lost worlds; delayed typing or unavailable mechanical work does not. Matched result independently verified.
 
-**Next study 2850:** Run C285's frozen matched comparison. Check whether a genuinely typed early warning removes the lost ambiguity promptly, and prove that delayed or unavailable motor authority cannot be repaired by data alone.
+**Next consolidation 285:** Consolidate and replay all ten pinned 2841–2850 studies; refresh the authoritative grouped study index. Record genuine early observation and validated time scope alongside preservation and action limits.

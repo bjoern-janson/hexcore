@@ -1,0 +1,11 @@
+{
+  "ident": 2850,
+  "slug": "typed-early-notice-vs-clipped-scope",
+  "verdict": "Truthful duration typing restores two cases lost to clipped early messages, while delayed typing and true motor loss remain limiting.",
+  "bundle_sha256": "14254ed7e7e90ffc8264219ffdcf90bd2a9c838333cd25e64813b2afeda8d4a6",
+  "bytes": 10386,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
