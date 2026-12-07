@@ -1,0 +1,11 @@
+2811 d6bf3bdbfef33c6b523831564606f57a26d00fb1 Independent pulse-location, partner-tag and literal placement replay verifies both genuine time extensions in all 37,116 scopes.
+2812 51c70b982122b1aa764431b28f09c0e9922cb7ad Independent pulse-and-flag event replay verifies both time horizons, both tile caps and exact minimum dedicated movement budgets for every target.
+2813 55bb999ee3715b43dfe774783d9eff182601fdaa Independent expanded/contracted state replay confirms every two-tick slide endpoint and live microstep.
+2814 c6fec65374082dd6e148738c8e84514338adb05d Coordinate replay independently matches both search frontiers, including released and held obligations.
+2815 0a116e28f315451228b58fd5661cc0053559c3f6 Width 3 independent geometry and packet states match. Longer than 3 slides: 0
+2816 8b07b1ca66bedbc11c1c9e8f6034d021a1fb1b06 Independent fixed-start path enumeration and prefix joining match all 1664 paired schedule scopes.
+2817 7335a53f44b896c91359b24360886a12171962ce Independent complete legal schedules joined at shared physical prefix matched every opening, role and original geometry.
+2818 ac5d021a8fba30c33f3a293d9c76dd4912d4cbc0 Independent coordinate BFS confirms all deadlines, exact arm optima, physically executed training actions and test outcomes.
+2819 a175813c7c2eb884722baebdd9c698d4b9fe7f51 Independent backward cost dynamic programming matches every concurrent contingent physical scope and work bound.
+2820 12e5a19e98ec8f0d642087fcb14d1fcc78a41a11 Independent backward compound-action and mandatory action accounting matched all prospective scopes and both retrospective comparisons.
+Verified 10 pinned files; all ten independent archive replays passed.

@@ -1,0 +1,2 @@
+Independent backward compound-action and mandatory action accounting matched all prospective scopes and both retrospective comparisons.
+Sequential guarded arm also matches the original frozen 2819 records exactly.
