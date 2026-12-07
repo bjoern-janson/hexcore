@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2915](experiments/2915-equal-totals-different-real-roles/)
+- Latest study: [2916](experiments/2916-neutral-berth-preserves-delayed-choice/)
 - Latest consolidation: [291](consolidations/291.md)
-- Latest evidence SHA-256: `426a72a97801d445f18d152fe9e834a24b526ace0e7a70642a3c82b11bdd8409`
+- Latest evidence SHA-256: `cb4914b8f73571710cb16bc4194e49423cee387e4dc5eef73e47cb2cb1648b1b`
 
-Same prior act and identical aggregate next-job scores conceal 416 physically different costs; restoration shifts which genuine operation is reachable in one tick.
+Actual neutral fitting loses one-tick range but raises two-tick paired roles 360→568 with same tool stock; added fitting and powered attachment remain.
 
-**Next study 2916:** Ask whether a strategically neutral genuinely in-transit tool preserves unknown selectable next operations better than either dormant installed role, at the same original old protection.
+**Next study 2917:** Ask whether independent actual older roles that require placed tool when future operation arrives defeat neutral, and whether a temporarily displaced true held output or different physical geometry provides an honest cheaper compromise.

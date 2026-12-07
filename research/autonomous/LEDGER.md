@@ -3331,3 +3331,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2913 | [Movable coupler loans the old link](experiments/2913-movable-coupler-loans-old-link/) | Outer exchange at 3 vs hardware restoration 5; same stock can't preserve old live link when truly demanded. |
 | 2914 | [An old move carries the actual coupler install](experiments/2914-old-route-carries-coupler-install/) | Compatible old trip raises legal new actions; true direction, state readiness and old timing decisive. |
 | 2915 | [Equal totals hide different real roles](experiments/2915-equal-totals-different-real-roles/) | Identical aggregate future counts conceal distinct old vs outer physical options and time, no new predictor. |
+| 2916 | [A neutral berth preserves delayed choice](experiments/2916-neutral-berth-preserves-delayed-choice/) | One shared tool and true neutral fitting adds two-tick paired options, not one-tick readiness; conventional control exact. |
