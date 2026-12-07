@@ -1,0 +1,11 @@
+{
+  "ident": 2853,
+  "slug": "restored-endpoint-vs-continuous-old-service",
+  "verdict": "Six short opportunities require actual temporary old displacement despite precise final restoration; direct release is substantially different.",
+  "bundle_sha256": "00c4681d2bef328104785b0905e1cb237921133fbe9267bf2b14a40c527a212a",
+  "bytes": 18428,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

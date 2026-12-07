@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2852](experiments/2852-joint-sliding-old-commitments/)
+- Latest study: [2853](experiments/2853-restored-endpoint-vs-continuous-old-service/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `70e6de82148367a75b81016c771e998ade1a12a6b62e721e20ed1681873a791c`
+- Latest evidence SHA-256: `00c4681d2bef328104785b0905e1cb237921133fbe9267bf2b14a40c527a212a`
 
-Actual A and F remain put after two tasks. Both held allow 133 later outcomes versus 197 after real release. Hindsight buys four more than actual fastest state; generic extra training matches only the total.
+Endpoint restoration adds six twelve-slide opportunities beyond true old hold, all with genuine away time. Full releases add much more and are a different contract.
 
-**Next study 2853:** Measure exactly what temporary old movement followed by restoration admits, compared with true continuous hold and actual release. Count exposure as well as physically returned endpoints.
+**Next study 2854:** Measure whether a genuinely preserved old contact region, with no gaps, lets a different physical support cover the old role. Separate unchanged named anchor from a real replacement, and prove one exact cell cannot change bodies under these unit moves.
