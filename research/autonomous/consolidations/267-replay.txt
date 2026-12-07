@@ -1,0 +1,11 @@
+2661 0727afb6ae294c605b921fc607b1b6824a2f797e Verified 12,960 cases by committed-window macro recursion and exact old custody times.
+2662 96f205defd7c3c5d6ce0e8c225805843021a6705 Verified 540 cells by independent pre-job histories and bounded post-job continuation.
+2663 8925e26f757678b672432cca53689d2ae3cdd2d1 Verified 1,536 cells by independent physically reachable state sets before and after the true lead.
+2664 78a51ee73c42fd285eda23de33c09979557e2c8a Verified 4,608 cells by independent physical chronology and future-role recursion.
+2665 cb044850220524ef29f50ff6f91c259ce91dac5b Verified 2,304 cells via exhaustive actual equilibrium and service-coordinate checks.
+2666 04b1e1ebe9b9935ac0b04572dc1a64e305a4d0c4 Verified 640 cells by independent physical time-expansion and overlap occupancy.
+2667 268dc69d6ae7a7a5f06a88c1fa4be2d895d83aa2 Verified 4,608 cells by independent physical pre-receipt trajectory and true qualified output checks.
+2668 64b011e4c8e9e1052855f63f3d8de084028de74f Verified 7,680 cells via independent local state evolution and round-trip custody.
+2669 2f5d6935f361962407e4e22a3c1eb99a956a9222 Verified 512 cells via independent safe world-mask enumeration.
+2670 66485a05b8c72938db5752cd8ee0ff206e231bb2 Verified 384 cells by independent physical deadline windows and authentic observation partitions.
+Verified 10 pinned files; all ten independent archive replays passed.

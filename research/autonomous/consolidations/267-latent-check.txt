@@ -1,0 +1,3 @@
+Verified 16 archival and 16 prospective verdicts by independent physical deadline and reuse bounds.
+Archived bench/proof safe worlds: [20, 18]
+Forward witness/receipt safe worlds: [3, 0]

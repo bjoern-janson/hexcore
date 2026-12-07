@@ -1,0 +1,118 @@
+{
+  "retrospective": [
+    {
+      "original": 3,
+      "backup": 0,
+      "scope": "high",
+      "bench": 2,
+      "proof": 2
+    },
+    {
+      "original": 3,
+      "backup": 0,
+      "scope": "hidden",
+      "bench": 4,
+      "proof": 4
+    },
+    {
+      "original": 3,
+      "backup": 1,
+      "scope": "high",
+      "bench": 2,
+      "proof": 2
+    },
+    {
+      "original": 3,
+      "backup": 1,
+      "scope": "hidden",
+      "bench": 4,
+      "proof": 4
+    },
+    {
+      "original": 99,
+      "backup": 0,
+      "scope": "high",
+      "bench": 1,
+      "proof": 0
+    },
+    {
+      "original": 99,
+      "backup": 0,
+      "scope": "hidden",
+      "bench": 3,
+      "proof": 2
+    },
+    {
+      "original": 99,
+      "backup": 1,
+      "scope": "high",
+      "bench": 1,
+      "proof": 1
+    },
+    {
+      "original": 99,
+      "backup": 1,
+      "scope": "hidden",
+      "bench": 3,
+      "proof": 3
+    }
+  ],
+  "prospective": [
+    {
+      "regime": "same",
+      "backup": 0,
+      "deadline": 2,
+      "witness": 0,
+      "receipt": 0
+    },
+    {
+      "regime": "same",
+      "backup": 0,
+      "deadline": 4,
+      "witness": 1,
+      "receipt": 0
+    },
+    {
+      "regime": "same",
+      "backup": 1,
+      "deadline": 2,
+      "witness": 1,
+      "receipt": 0
+    },
+    {
+      "regime": "same",
+      "backup": 1,
+      "deadline": 4,
+      "witness": 1,
+      "receipt": 0
+    },
+    {
+      "regime": "replacement",
+      "backup": 0,
+      "deadline": 2,
+      "witness": 0,
+      "receipt": 0
+    },
+    {
+      "regime": "replacement",
+      "backup": 0,
+      "deadline": 4,
+      "witness": 0,
+      "receipt": 0
+    },
+    {
+      "regime": "replacement",
+      "backup": 1,
+      "deadline": 2,
+      "witness": 0,
+      "receipt": 0
+    },
+    {
+      "regime": "replacement",
+      "backup": 1,
+      "deadline": 4,
+      "witness": 0,
+      "receipt": 0
+    }
+  ]
+}
