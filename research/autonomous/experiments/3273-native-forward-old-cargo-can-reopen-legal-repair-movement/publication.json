@@ -1,0 +1,11 @@
+{
+  "ident": 3273,
+  "slug": "native-forward-old-cargo-can-reopen-legal-repair-movement",
+  "verdict": "Actual old cargo can reopen a motion arc without an extra competing trip",
+  "bundle_sha256": "9ddfb5fdb71b58050e8a5641e15c881f61f11a9f8e6be84406355c5553f02103",
+  "bytes": 18517,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
