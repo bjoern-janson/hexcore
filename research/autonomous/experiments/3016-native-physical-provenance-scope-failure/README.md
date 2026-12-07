@@ -1,0 +1,5 @@
+# Study 3016 — True contact history can still have the wrong scope
+
+An actually witnessed cross-tie traversal is stronger history than mere occupancy, and a fresh custody mark removes stale departures. Nevertheless the unrelated old courier can legally cross that same tie, leaving the same useful-looking fresh signal. The raw, sticky and fresh unscoped versions each allow false acceptance prefixes in 48 framed stock-three cases per reported condition. Keeping a mark only for genuinely eligible new role traffic, or using the actual scoped new receipt, removes those errors. No earliest successful route is faster in the exact benchmark: all reach the same 12 after real old exit, and none of the counterfeit prefixes finish.
+
+No claim that new identifiers are always necessary. This shows that physical history, while truthful, lacks the particular duty scope in this substrate. A physical acquisition that enforces scope (keyed receipt/policy) still costs genuine authority. Compare both which schedules are safe and which schedules an omniscient search can avoid. Independent three-body replay covers 1,728 exact stated conditions. Run `sh replay.sh` (Python 3 only).

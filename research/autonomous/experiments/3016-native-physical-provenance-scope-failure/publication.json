@@ -1,0 +1,11 @@
+{
+  "ident": 3016,
+  "slug": "native-physical-provenance-scope-failure",
+  "verdict": "Real courier cross fools fresh and sticky trace alike. Genuine role-qualified receipt removes errors; ordinary exact throughput unchanged.",
+  "bundle_sha256": "11b9ad5cecc249031bc25a24370163e62e4189e05e2e8c3acca45bf9f0c05d8c",
+  "bytes": 15591,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
