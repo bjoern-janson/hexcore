@@ -1,0 +1,11 @@
+{
+  "ident": 2942,
+  "slug": "old-clearance-offcut-retains-constructive-shape",
+  "verdict": "Ordinary oriented cassette ties; pooled stock and record recover with time",
+  "bundle_sha256": "9e00e2f496181883e7c847344413d63825b09b1cb9b4e450f41a361416f7df46",
+  "bytes": 27363,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
