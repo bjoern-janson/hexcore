@@ -1,0 +1,11 @@
+{
+  "ident": 2705,
+  "slug": "physical-co-motion-compensation",
+  "verdict": "Shared physical reference preserves outer service; live separate coordinates do not",
+  "bundle_sha256": "512ad23afe1a922137039cbe521149cf0783969d6d1513013250bc61ad75fd71",
+  "bytes": 8895,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

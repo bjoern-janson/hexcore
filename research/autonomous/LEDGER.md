@@ -3120,3 +3120,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2702 | Physical rebind envelope | Stale bijection is unsafe after a merge; real fresh observation can localize one permitted change and legitimate old evidence survives elsewhere. |
 | 2703 | Consumed change permit | Truthful upstream contradiction and one real shared change authority preserve downstream use; a resettable or per-layer permit does not. |
 | 2704 | Stroke versus change scope | One real stroke and identical live upstream output can leave all downstream answers possible or preserve the whole distal operator under genuine compensation. |
+| 2705 | Physical co-motion compensation | A genuine common middle part eliminates separate synchronization for exterior service, not for separately held old internal coordinates. |
