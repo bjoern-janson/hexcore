@@ -1,0 +1,11 @@
+{
+  "ident": 2690,
+  "slug": "real-kernel-rescope",
+  "verdict": "Physically learned frame and relevant projection separate; ordinary ties.",
+  "bundle_sha256": "7938fd51b46d3d3e9b796b378c67670cf41972d88f4435fca780ea2f472216f4",
+  "bytes": 7588,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

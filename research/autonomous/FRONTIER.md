@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2689](experiments/2689-real-kernel-handoff/)
+- Latest study: [2690](experiments/2690-real-kernel-rescope/)
 - Latest consolidation: [268](consolidations/268.md)
-- Latest evidence SHA-256: `1aa32ddbae2b2cdd5db2a2c843612eec6823b4ae456fc442c7cb5b4e66d9c165`
+- Latest evidence SHA-256: `7938fd51b46d3d3e9b796b378c67670cf41972d88f4435fca780ea2f472216f4`
 
-A real transported basis of safe directions can preserve all current invariance without identifying the whole actual frame; independent role replacement invalidates it.
+A transported safe basis can replace whole-frame knowledge for unchanged role, but actual new role exposes physically unobserved directions in that earlier compact state.
 
-**Next study 2690:** Freeze C269 matched pass before outputs. Test if kernel-only transported current action authorization still supports independently future operations that change which obligation lives, rather than carry whole frame or presuppose unchanging role.
+**Next consolidation 269:** Run the predeclared matched archive/forward comparison, replay all ten candidate archives, and consolidate physical scope, old-obligation retirement, selective retrieval, basis transport and retained independent role needs. Then change architecture away from more variations over the same GF2 frame model.
