@@ -1,0 +1,11 @@
+{
+  "ident": 3086,
+  "slug": "native-courier-embodied-phase-and-arrival",
+  "verdict": "Paid timing plus approach recovers phase without carried label, but true motion deadline and physically independent remapping defeat.",
+  "bundle_sha256": "56f411bc5f2de5d4362037694efeccb2fa0f6f3eef091a439875f0b78de3fae8",
+  "bytes": 47116,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
