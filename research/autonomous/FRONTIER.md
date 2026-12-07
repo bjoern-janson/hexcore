@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2893](experiments/2893-old-receipt-proved-by-two-real-gates/)
+- Latest study: [2894](experiments/2894-one-physical-route-bit/)
 - Latest consolidation: [289](consolidations/289.md)
-- Latest evidence SHA-256: `1099c856c4c92576c13644e9381d60a34b3def96ca642c5b752159e94d46d4bf`
+- Latest evidence SHA-256: `d7639e5cce21c4e63038acb13d27fe07598398ef355cd7430226d4117e59c473`
 
-One truly gated serial receipt can replace two markers on some deadlines only at old task/cargo cost; honest independent bypass destroys privilege.
+One real old route scope bit brings 176 additional safe completions; actual erasure or uncontrolled inversion returns to time-only.
 
-**Next study 2894:** Can current physical egress stamp the actual route with one stored bit without forcing old work to take an unnecessary path, and does reset remove its value?
+**Next study 2895:** Try physical delivery phase as a substitute for one route stamp, with actual paid hold and realistic clock uncertainty and old deadline costs.

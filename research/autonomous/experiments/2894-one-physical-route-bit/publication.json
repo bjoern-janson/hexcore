@@ -1,0 +1,11 @@
+{
+  "ident": 2894,
+  "slug": "one-physical-route-bit",
+  "verdict": "A stable true one-bit record adds 176 safe admissions over exact old timing; uncontrolled erase/flip defeat extra scope.",
+  "bundle_sha256": "d7639e5cce21c4e63038acb13d27fe07598398ef355cd7430226d4117e59c473",
+  "bytes": 33670,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
