@@ -1,0 +1,5 @@
+# Study 3083 — Saving a command did not remove the work
+
+At all six unique inherited poses (126 checkpoints), one external work unit per tick cannot guarantee both live orders in two ticks without actual reserve, even with the long two-direction bridge. The total load work is three, not two. With one physically preloaded unit, the long bridge guarantees both orders in two ticks. The adjacent-only bridge with the same unit guarantees joint-first, but still loses selective-first when the old movement creates a real gap. An early disposable second input can be captured during selective service and then spent after the real later direction arrives, with no free work: that two-tick recovery still needs the long bridge. Ordinary separate parallel drive otherwise supplies missing path authority only in its explicitly stronger, two-command arm.
+
+The prior pulse count was a command saving, not an energy saving. Neither charge without contact nor contact without charge solves the full task. The bridge was installed for this test, so this is not evidence that the necessary span forms autonomously.

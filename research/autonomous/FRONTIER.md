@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3082](experiments/3082-native-one-way-yielding-shared-drive/)
+- Latest study: [3083](experiments/3083-native-shared-drive-energy-and-bridge-span/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `74a63e011aea89bdf0eadd16923a749f2d11e82f30201a9258861f3a8bd1b443`
+- Latest evidence SHA-256: `55921a087cf93ddec9862fba85c66d5f1fda34aabb50065328d84a3a8d2dd86a`
 
-Ordinary one-way slip eliminates powered release; direction count and time to recover load-bearing contact are still physical costs.
+Ordinary long bridge plus real earlier extra energy admits both orderings; command reduction is not energy reduction and the bridge was installed.
 
-**Next study 3083:** Test whether a real same-medium second path can be prepositioned and moved by productive selective work so that both contingent joint directions remain affordable after the live first action, without a new actuator.
+**Next study 3084:** Test whether productive selective motion can form the missing real span while preserving enough of the same extra work to later drive both loads. Compare real stored spare, charge sharing and same-cost ordinary paid setup.

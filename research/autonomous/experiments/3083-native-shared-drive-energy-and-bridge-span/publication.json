@@ -1,0 +1,11 @@
+{
+  "ident": 3083,
+  "slug": "native-shared-drive-energy-and-bridge-span",
+  "verdict": "One-command joint move still needs work on both loads; true spare and true bridge span are independently necessary at a tight deadline.",
+  "bundle_sha256": "55921a087cf93ddec9862fba85c66d5f1fda34aabb50065328d84a3a8d2dd86a",
+  "bytes": 25209,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
