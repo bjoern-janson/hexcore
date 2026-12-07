@@ -1,0 +1,5 @@
+# Study 3263 — The missing bit arrived before the first move, not the second
+
+In the archived 256 plants with physical plans for every complete target history but no single causal guarantee, telling the controller the real first destination at clock 0 rescued all 256 at the same movement authority. Moving only the second destination clue earlier rescued none. Task service still could not start before its true release; the cue only supported prep. This diagnoses the actual first-action ambiguity in this finite family, not a universal scheduling theorem.
+
+Real reverse authority separately helped: at original reveal clocks an authentic two-way bridge gave 240 robust plants instead of156, including 56 archived causal failures and 28 previously lacking offline coverage for every history. Earlier first and second clues together with the bidirectional route gave 522 plants. Earlier second information pays only where the new physical option makes it relevant. No inference benefit implies a free sensor or a genuine reverse old trip. All 27,648 plant/authority variants independently verified against exact information-set predecessors. See FIXTURES.md and sh replay.sh.

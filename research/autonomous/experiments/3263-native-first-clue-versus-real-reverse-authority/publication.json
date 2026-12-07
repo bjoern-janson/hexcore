@@ -1,0 +1,11 @@
+{
+  "ident": 3263,
+  "slug": "native-first-clue-versus-real-reverse-authority",
+  "verdict": "The early missing clue was first destination, not the later destination",
+  "bundle_sha256": "e77f5463148d2eed8360dba992b7c780ebe5be8b0cc33234009083d2c098e768",
+  "bytes": 21221,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
