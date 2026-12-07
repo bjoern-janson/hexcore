@@ -1,0 +1,2 @@
+Both individually H3; true joint: [54, 59, 64, 64]
+Independent physical engage/release trace matches all 256 joint timing records and singleton qualifications.

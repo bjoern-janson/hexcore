@@ -1,0 +1,207 @@
+{
+  "base": "62f059dc773d7e28bd53c4b06168026c9e3dfb71",
+  "tree": "ff10aa713bb9e7a54400f21c0af482c8aa6d5b15",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3061-native-continuing-working-formed-nonlinearity/PROTOCOL.md",
+      "git_blob_sha1": "3061d3bf80a38ceae4cf9ea3cfb032d5bfca1b07"
+    },
+    {
+      "path": "research/autonomous/experiments/3061-native-continuing-working-formed-nonlinearity/README.md",
+      "git_blob_sha1": "c1babce11ae8728ffcf1e3a9006f6a173b89974b"
+    },
+    {
+      "path": "research/autonomous/experiments/3061-native-continuing-working-formed-nonlinearity/checks.json",
+      "git_blob_sha1": "5ef57f413acbfa2dc393e5167d88eefb2f8a5161"
+    },
+    {
+      "path": "research/autonomous/experiments/3061-native-continuing-working-formed-nonlinearity/evidence.zip",
+      "git_blob_sha1": "6877b580eeb0f257c9185a15614a68ff47874dd7"
+    },
+    {
+      "path": "research/autonomous/experiments/3061-native-continuing-working-formed-nonlinearity/publication.json",
+      "git_blob_sha1": "110117f9db638f0c2f70f87b5349d8224f4b9713"
+    },
+    {
+      "path": "research/autonomous/experiments/3062-native-role-symmetry-and-physical-availability/PROTOCOL.md",
+      "git_blob_sha1": "8a693dad20f6ac423af7854ba1683f3109a9038c"
+    },
+    {
+      "path": "research/autonomous/experiments/3062-native-role-symmetry-and-physical-availability/README.md",
+      "git_blob_sha1": "af8edc5db5eecb44fe9adbea0635fad52434e90c"
+    },
+    {
+      "path": "research/autonomous/experiments/3062-native-role-symmetry-and-physical-availability/checks.json",
+      "git_blob_sha1": "4ade3c920fde56328ff93eefe4ea882dac203120"
+    },
+    {
+      "path": "research/autonomous/experiments/3062-native-role-symmetry-and-physical-availability/evidence.zip",
+      "git_blob_sha1": "40ee96bc77cc0d0ab37f4358e1f7518245382420"
+    },
+    {
+      "path": "research/autonomous/experiments/3062-native-role-symmetry-and-physical-availability/publication.json",
+      "git_blob_sha1": "70a6ae7fb3011e021fd439035f68468bec383660"
+    },
+    {
+      "path": "research/autonomous/experiments/3063-native-refusal-scope-under-real-old-duty/PROTOCOL.md",
+      "git_blob_sha1": "3d73031f9386bb01234fb126dbee4702bd786569"
+    },
+    {
+      "path": "research/autonomous/experiments/3063-native-refusal-scope-under-real-old-duty/README.md",
+      "git_blob_sha1": "1637a2bdf60b1d107cd53d133ce0b52a1b8928c1"
+    },
+    {
+      "path": "research/autonomous/experiments/3063-native-refusal-scope-under-real-old-duty/checks.json",
+      "git_blob_sha1": "8b2e7155fefaab96e68ce66924c77e5b59b54fbd"
+    },
+    {
+      "path": "research/autonomous/experiments/3063-native-refusal-scope-under-real-old-duty/evidence.zip",
+      "git_blob_sha1": "e28bb0f446bff7f6f0b822fff7d861ed7709a5e5"
+    },
+    {
+      "path": "research/autonomous/experiments/3063-native-refusal-scope-under-real-old-duty/publication.json",
+      "git_blob_sha1": "cf55ae08eee56b66677c9570de582031fd2d8455"
+    },
+    {
+      "path": "research/autonomous/experiments/3064-native-actual-old-relief-enables-read/PROTOCOL.md",
+      "git_blob_sha1": "6cdf0d1d084da8f5bcfc4135c6ee87ac61ac8dfa"
+    },
+    {
+      "path": "research/autonomous/experiments/3064-native-actual-old-relief-enables-read/README.md",
+      "git_blob_sha1": "8cc769e6f98696525cf9e1099f33dc6fd6a8b4c3"
+    },
+    {
+      "path": "research/autonomous/experiments/3064-native-actual-old-relief-enables-read/checks.json",
+      "git_blob_sha1": "802df52414eacbc450ae00e1e057807d591c0e98"
+    },
+    {
+      "path": "research/autonomous/experiments/3064-native-actual-old-relief-enables-read/evidence.zip",
+      "git_blob_sha1": "71b8327a7444da5bca4b5014e2746971f8760d46"
+    },
+    {
+      "path": "research/autonomous/experiments/3064-native-actual-old-relief-enables-read/publication.json",
+      "git_blob_sha1": "d4cee83d77758c9d15a9f43d85996c812d6ca462"
+    },
+    {
+      "path": "research/autonomous/experiments/3065-native-paid-old-progress-before-new-operator/PROTOCOL.md",
+      "git_blob_sha1": "53c6e639f9ed9657c8d1cab4ad47b3933e18e0bf"
+    },
+    {
+      "path": "research/autonomous/experiments/3065-native-paid-old-progress-before-new-operator/README.md",
+      "git_blob_sha1": "b11a231fd62923600b338c8631cbf0dad4c75e13"
+    },
+    {
+      "path": "research/autonomous/experiments/3065-native-paid-old-progress-before-new-operator/checks.json",
+      "git_blob_sha1": "d278c0797c9ede8986ee51f0bb8b47b162104737"
+    },
+    {
+      "path": "research/autonomous/experiments/3065-native-paid-old-progress-before-new-operator/evidence.zip",
+      "git_blob_sha1": "bae4e08d3bf15fe1b56c32d595fd8e13e58b0313"
+    },
+    {
+      "path": "research/autonomous/experiments/3065-native-paid-old-progress-before-new-operator/publication.json",
+      "git_blob_sha1": "7e11833d434628e3af0052a37b8e79725ea52b79"
+    },
+    {
+      "path": "research/autonomous/experiments/3066-native-minimal-incompatible-late-family/PROTOCOL.md",
+      "git_blob_sha1": "8ee9c454163e516c7424f7c8aff6d2b22400f2eb"
+    },
+    {
+      "path": "research/autonomous/experiments/3066-native-minimal-incompatible-late-family/README.md",
+      "git_blob_sha1": "35409e5d67fbe6361041b50665c9c01733381990"
+    },
+    {
+      "path": "research/autonomous/experiments/3066-native-minimal-incompatible-late-family/checks.json",
+      "git_blob_sha1": "a41e2ecf636ab376f57a5b09f3d9f7bcd83e539b"
+    },
+    {
+      "path": "research/autonomous/experiments/3066-native-minimal-incompatible-late-family/evidence.zip",
+      "git_blob_sha1": "daec7bc94b4ce8b52af49ef1ff27dc52bc86fb98"
+    },
+    {
+      "path": "research/autonomous/experiments/3066-native-minimal-incompatible-late-family/publication.json",
+      "git_blob_sha1": "43f09b6d8a6f0b98da9ced9d1ac95fa0db630195"
+    },
+    {
+      "path": "research/autonomous/experiments/3067-native-minimum-physical-scope-before-lock/PROTOCOL.md",
+      "git_blob_sha1": "57edf72044c97d9115c624299b873017546d8bad"
+    },
+    {
+      "path": "research/autonomous/experiments/3067-native-minimum-physical-scope-before-lock/README.md",
+      "git_blob_sha1": "6d109e1fc010b05d5c807aa5388e689116be8ea2"
+    },
+    {
+      "path": "research/autonomous/experiments/3067-native-minimum-physical-scope-before-lock/checks.json",
+      "git_blob_sha1": "b9ee6e661e8a006cc5ec1fb443d2e3fcf36e82aa"
+    },
+    {
+      "path": "research/autonomous/experiments/3067-native-minimum-physical-scope-before-lock/evidence.zip",
+      "git_blob_sha1": "2e2f5b7eb41c2737fe8fcfcf8802c3bee5c0b0af"
+    },
+    {
+      "path": "research/autonomous/experiments/3067-native-minimum-physical-scope-before-lock/publication.json",
+      "git_blob_sha1": "a6273ef9687b2cacdabdc1c0b9068d21424403b0"
+    },
+    {
+      "path": "research/autonomous/experiments/3068-native-observation-occupies-its-own-dock/PROTOCOL.md",
+      "git_blob_sha1": "6241f5c10bcd3ff0a41f925b9cf6e4b7ee37288a"
+    },
+    {
+      "path": "research/autonomous/experiments/3068-native-observation-occupies-its-own-dock/README.md",
+      "git_blob_sha1": "90785b3086ad74e6626084bf816783164a5b8ea4"
+    },
+    {
+      "path": "research/autonomous/experiments/3068-native-observation-occupies-its-own-dock/checks.json",
+      "git_blob_sha1": "2acfcb47f41ceabd0dee7a1aea2b574a7514ccf2"
+    },
+    {
+      "path": "research/autonomous/experiments/3068-native-observation-occupies-its-own-dock/evidence.zip",
+      "git_blob_sha1": "4dcdcaa206d83404920fa2940ef161526086356d"
+    },
+    {
+      "path": "research/autonomous/experiments/3068-native-observation-occupies-its-own-dock/publication.json",
+      "git_blob_sha1": "cfcf116773f3716b7cae14067fa2e64fbea5caaa"
+    },
+    {
+      "path": "research/autonomous/experiments/3069-native-buffer-before-physical-scope/PROTOCOL.md",
+      "git_blob_sha1": "8f005f441619ed31cc00d7142eda15a21e40be1a"
+    },
+    {
+      "path": "research/autonomous/experiments/3069-native-buffer-before-physical-scope/README.md",
+      "git_blob_sha1": "11139012fec90880595d7c1476c1d67c5112121e"
+    },
+    {
+      "path": "research/autonomous/experiments/3069-native-buffer-before-physical-scope/checks.json",
+      "git_blob_sha1": "63252580568dff2e8ec6748eb0ff66e544c874d2"
+    },
+    {
+      "path": "research/autonomous/experiments/3069-native-buffer-before-physical-scope/evidence.zip",
+      "git_blob_sha1": "1570dbb3ad3ac423ca59f3eeb580e10d36e002a4"
+    },
+    {
+      "path": "research/autonomous/experiments/3069-native-buffer-before-physical-scope/publication.json",
+      "git_blob_sha1": "f704571246953040df773c40b9749014b587144c"
+    },
+    {
+      "path": "research/autonomous/experiments/3070-native-two-pending-roles-distinct-capacity/PROTOCOL.md",
+      "git_blob_sha1": "eb4d3786c17dc477443e3fa64578aaa7d79b3ab5"
+    },
+    {
+      "path": "research/autonomous/experiments/3070-native-two-pending-roles-distinct-capacity/README.md",
+      "git_blob_sha1": "fb11959a6ec91428fa7427e865d7fec11421b017"
+    },
+    {
+      "path": "research/autonomous/experiments/3070-native-two-pending-roles-distinct-capacity/checks.json",
+      "git_blob_sha1": "bae9bb0bc19ada40cafc24dabebf33cb8d667687"
+    },
+    {
+      "path": "research/autonomous/experiments/3070-native-two-pending-roles-distinct-capacity/evidence.zip",
+      "git_blob_sha1": "f65dd4775d9cd572a2831d12771394e6b45f3ddf"
+    },
+    {
+      "path": "research/autonomous/experiments/3070-native-two-pending-roles-distinct-capacity/publication.json",
+      "git_blob_sha1": "1101407b7509061d2c6ed4d8ea565d7db4f85fc1"
+    }
+  ],
+  "count": 50
+}

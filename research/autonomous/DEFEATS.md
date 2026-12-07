@@ -886,3 +886,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire unknown value identity readout as necessary for physical copy; do not retire real source eye, fanout, compatible destination and old preserving rebind (3056).
 - Retire no-extra-branch-current as proof of same old waveform or power neutrality. Physical supply gain and actual after-service isolation change distinct premises (3057–3058, latent 306).
 - Retire an ordinary retained reference as a certainty under independent decay or stale timing. Individual feasible read pairs do not imply joint shared energy or admission (3059–3060).
+
+## 307: the irreducibility of joint continuation
+- Retire strong developmental allocation from the tested continuing formed clip architecture. The non-affine reachable function is genuine but a native threshold was supplied, matched ordinary formation ties, and blind/fixed positions do better (3061).
+- Retire identity elimination alone as implying physical affordance. Truthful current refusal has only actual cause scope; unobserved nuisance and omitted real read drive defeat (3062–3063).
+- Retire identification of an owner as the fix for blocked stock. Actual older lawful completion can release real physical authority; cost and joint alternative recipient constraints remain (3064–3065).
+- Retire bounded subset witnessing of robust future guarantee independent of number of physical layouts; a real minimal obstruction may require one alternative per layout (3066).
+- Retire more local observations as automatically useful. One genuine read can replace earlier spare only while a pending scope actually exists and the resulting action remains physically free. Old activation might occupy the helpful dock (3067–3068).
+- Retire true availability for each individual purpose as joint capacity; physically timed temporary holds can help but cannot produce distinct sockets or an unformed request (3069–3070, latent 307).
