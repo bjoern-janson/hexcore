@@ -1,0 +1,11 @@
+{
+  "ident": 2976,
+  "slug": "alternative-old-route-carries-correction",
+  "verdict": "Two lawful continuity-correct side effects and real scope before reveal",
+  "bundle_sha256": "04d2063807b96287749500458f5278ec42ed7bdd1160a05658a06f0f3256b3c7",
+  "bytes": 30199,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

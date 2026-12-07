@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2975](experiments/2975-actual-old-work-provides-continuous-counter-motion/)
+- Latest study: [2976](experiments/2976-alternative-old-route-carries-correction/)
 - Latest consolidation: [297](consolidations/297.md)
-- Latest evidence SHA-256: `78ac6296aa73507a29746dcfd56a95792c825d5fe17d10da9519ee240e504424`
+- Latest evidence SHA-256: `04d2063807b96287749500458f5278ec42ed7bdd1160a05658a06f0f3256b3c7`
 
-Actual synchronized old work can permit a reachable correction without breaking old ring outputs, but requires true compatible signs and available peak authority.
+Compatible old material routes can support genuine late correction, but a physically committed choice before reveal cuts available scopes.
 
-**Next study 2976:** Can different ordinary routes for same genuine old delivery provide needed signed side effects without prior prediction? Compare paid real route reconfiguration, actual late task reveal and continued old deadlines.
+**Next study 2977:** Can local error-driven routing replace forward planning when the later older carrier's physical route envelope is unknown? Compare actual tactile side clearance, scope cost and real old deadlines.
