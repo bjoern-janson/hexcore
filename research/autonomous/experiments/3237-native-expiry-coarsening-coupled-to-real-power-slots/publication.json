@@ -1,0 +1,11 @@
+{
+  "ident": 3237,
+  "slug": "native-expiry-coarsening-coupled-to-real-power-slots",
+  "verdict": "Coarse due-now works because arrivals actually block service and slack is bounded",
+  "bundle_sha256": "5e4f48d57dd687347a9d8eb2b2e817bda3b6516b362e81fbd8df1b30b445533e",
+  "bytes": 8637,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

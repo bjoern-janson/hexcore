@@ -1,0 +1,3 @@
+# Study 3237 — Why was a due-now pulse enough to replace a full deadline sort?
+
+Study 3236 found that observing only actual expiry at the current clock matched EDF in the finite driven queue, even though FIFO failed. Test whether this is a genuine structural property of energy-triggered arrivals and limited deadline gaps or a narrow enumeration artifact. Change the physical relationship between creating a positive job and whether a spare service unit exists, and independently widen true deadline slack. No extrapolation to all queues. Seek a short proved sufficient condition, explicit minimal failures and genuine additional observation needed. Ordinary optimum remains the correctness control.

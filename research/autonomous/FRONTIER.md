@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3236](experiments/3236-native-due-now-pulse-versus-full-deadline-record/)
+- Latest study: [3237](experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `722f59d140ddd2589e7ae60a58a203bf5842fc912066eec74d5267ce88aca4e5`
+- Latest evidence SHA-256: `5e4f48d57dd687347a9d8eb2b2e817bda3b6516b362e81fbd8df1b30b445533e`
 
-Truthful due-now indication matches full deadline sort in the frozen coupled family, not a proof wall-clock or true current contract can be forgotten.
+Extra old blockers do not break M≤3 coupled; broad slack or spare at trigger can break degree of acuity.
 
-**Next study 3237:** Broaden actual slack, extra incumbent blockers, and allow true spare on creation tick. Find smaller counterexample and identify structural cause.
+**Next study 3238:** Prove tight minimum ordered expiry bins with real source availability and explicit lower witnesses.
