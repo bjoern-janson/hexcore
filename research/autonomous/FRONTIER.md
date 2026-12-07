@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2918](experiments/2918-shared-body-distinct-contact-loads/)
+- Latest study: [2919](experiments/2919-balance-misses-real-address/)
 - Latest consolidation: [291](consolidations/291.md)
-- Latest evidence SHA-256: `9b10085dd0f1248f303c4cd2fbc6d5636a3824aeb9b287af018fca60811162b6`
+- Latest evidence SHA-256: `8c34c0087843ae59069c15f67098045c0c1bd38493345e90944605cf7936b590`
 
-One common real pivot replaces a body with force/moment limits; 48 and 42 separately feasible pairs overload joint in two placements.
+Local exact lowest moment serves 192 (fixed short equal aggregate), paid one adjustment 324, genuine addressed capacity 432; lowest force proxy misses target.
 
-**Next study 2919:** Can real permitted fixed geometric lever change retain more later joint roles without reading or independently actuating new loads? Test joint work and old force history as a physical shaping input.
+**Next study 2920:** Matched structural reserve hedge vs earlier validation training for physical new force/moment rating and addressed tasks. Same true old support and budget, held-out sign/address/calendar.

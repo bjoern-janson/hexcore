@@ -1,0 +1,11 @@
+{
+  "ident": 2919,
+  "slug": "balance-misses-real-address",
+  "verdict": "Balancing minimizes real moment while missing useful new task targets; genuine paid adjustment and addressed evidence separate.",
+  "bundle_sha256": "8c34c0087843ae59069c15f67098045c0c1bd38493345e90944605cf7936b590",
+  "bytes": 14437,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
