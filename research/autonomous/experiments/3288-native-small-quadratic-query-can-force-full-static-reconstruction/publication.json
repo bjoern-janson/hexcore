@@ -1,0 +1,11 @@
+{
+  "ident": 3288,
+  "slug": "native-small-quadratic-query-can-force-full-static-reconstruction",
+  "verdict": "A small nonlinear task can force full static reconstruction",
+  "bundle_sha256": "5dcde75ee25896f20935514455d88398e48ed51711865cf35275b7943ebf3a7e",
+  "bytes": 62930,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
