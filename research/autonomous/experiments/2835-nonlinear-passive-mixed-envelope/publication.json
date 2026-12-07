@@ -1,0 +1,11 @@
+{
+  "ident": 2835,
+  "slug": "nonlinear-passive-mixed-envelope",
+  "verdict": "Ordinary monotone comparison extends to bounded nonlinear laws. Local cross-drop actuator fits some axes, none of the true mixture envelopes.",
+  "bundle_sha256": "81d9e0b846cb092e1a259493d10420fca57247510c188efbfbcaf4d51f67d96a",
+  "bytes": 44824,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
