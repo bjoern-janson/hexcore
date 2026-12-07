@@ -1,0 +1,11 @@
+{
+  "ident": 3246,
+  "slug": "native-retained-relative-role-does-not-create-a-live-port",
+  "verdict": "A retained relative role survives shared retuning but cannot supply live authority",
+  "bundle_sha256": "999594c1293541a065e480a0ee5f1e09e77c1873668a765e8bdb86ca9c88acec",
+  "bytes": 25003,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

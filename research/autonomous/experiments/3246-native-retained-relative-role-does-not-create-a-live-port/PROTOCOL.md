@@ -1,0 +1,3 @@
+# Study 3246 — Does an archived relative role become a usable new coupling under live old service?
+
+Compose real old local comparison, retained bit, uncertain retuning, and a useful live new signed operation. Require genuine current signals, correct signed transfer for current input, and prior outputs on their original clocks. A preserved relation is not itself a new operator if timely pulse or safe port is missing. Compare standard common-mode parity, fresh exact tap, direct routed signed transfer, spare powered coupling and no-coupling; no credit for a standard parity stage, supplied topology or extra amplifier.

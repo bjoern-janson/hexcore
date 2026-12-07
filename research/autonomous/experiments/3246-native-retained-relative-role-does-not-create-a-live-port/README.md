@@ -1,0 +1,5 @@
+# Study 3246 — A correct old relation is not a new output port
+
+An authentic XOR between two old signs survives any shared reversal of both signs. With a real spare output drive it supported every one of 256 common-mode relative operations, without an additional tap. An absolute command still failed: both current signs can reverse while the old relation remains identical. Even two exact stored old signs and mutation parity did not identify that absolute current orientation.
+
+Independent retuning broke the one-bit relative result; a valid mutation-parity cue recovered it wherever the cue and drive existed. A real fresh read required an isolated branch, valid loading and read headroom, and even the fully informed upper control could not deliver without current actuation. Ordinary parity and a matched conditional sign inverter explain the result. No analog transfer or device claim. Grouped belief and independent affine verification agreed across all 4,608 fixtures and 27,648 controller outcomes. See FIXTURES.md and sh replay.sh.
