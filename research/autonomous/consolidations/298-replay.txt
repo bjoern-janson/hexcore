@@ -1,0 +1,11 @@
+2971 442f41fe782af1e89da8ff4a214a1f027fce18d8 Independently checked 12288 actual signed request cases and all 60 literal rigid carried payloads with known versus scoped trace.
+2972 d4d27e3f8fd246a1bdd150d4f265e6299b99be59 Independently checked 3024 true finite scope policy masks and exact distinct earlier aggregate positions.
+2973 bc198f7ac1c6400cd718d5bd8033356d5036e39f Independently checked 80896 true wrap/hold/horizon cases; only net signed motion restores both coupled physical outputs.
+2974 40deb2d88a67ceaf716ab84220e1ead3ca004491 Independently checked 45504 actual neutral physical movement histories and audit aliases; every real output remains unchanged by probe insertion.
+2975 bf8b098ea26e5d25c62b0f62b7ec08e72b632944 Independently checked 3780 executable lead trajectories with genuine older receiver outputs and continuous versus endpoint ring hold.
+2976 f244d9964082509f51719d311477c900b12e904e Independently checked 3748 true protected old-route and unrealized-label prefix case groups, with necessary lead counter-motion at each tick.
+2977 299a479bc76ee2613c9745408b91b0d74a2074c5 Independently checked 400 actual controlled older route contexts with hidden next carrier mask and time to inspect it.
+2978 3ec34eaddbf917736e91d2ac68cee03ad1592399 Independently checked 400 actual deferred output cases with genuinely present capacity, occupied route and continuous signed counter-drive.
+2979 47c76cedaf8a42f0a3c945d62d65349e7e51cb6b Independently checked 400 actual shared cradle cases including lost alternate and physically valid dual-occupancy exceptions.
+2980 c8abbc55a8a0c0ce575bd62a1101501e31e64e50 Independently checked 400 actual shared cradle/carry variants with genuine all-time output and matched latent contrast.
+Verified 10 pinned files; all ten independent archive replays passed.

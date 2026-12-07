@@ -1,0 +1,46 @@
+{
+  "source_commit": "0b1056e471d136a2fdedaf68ea70c57f0ee3de76",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2971-one-scoped-bite-and-aggregate-recover-two-work-receipts/evidence.zip",
+      "git_blob_sha1": "442f41fe782af1e89da8ff4a214a1f027fce18d8"
+    },
+    {
+      "path": "research/autonomous/experiments/2972-interval-scope-changes-minimum-receipt-information/evidence.zip",
+      "git_blob_sha1": "d4d27e3f8fd246a1bdd150d4f265e6299b99be59"
+    },
+    {
+      "path": "research/autonomous/experiments/2973-visible-ring-phase-is-not-signed-work/evidence.zip",
+      "git_blob_sha1": "bc198f7ac1c6400cd718d5bd8033356d5036e39f"
+    },
+    {
+      "path": "research/autonomous/experiments/2974-neutral-duty-overwrites-unscoped-endpoint-signs/evidence.zip",
+      "git_blob_sha1": "40deb2d88a67ceaf716ab84220e1ead3ca004491"
+    },
+    {
+      "path": "research/autonomous/experiments/2975-actual-old-work-provides-continuous-counter-motion/evidence.zip",
+      "git_blob_sha1": "bf8b098ea26e5d25c62b0f62b7ec08e72b632944"
+    },
+    {
+      "path": "research/autonomous/experiments/2976-alternative-old-route-carries-correction/evidence.zip",
+      "git_blob_sha1": "f244d9964082509f51719d311477c900b12e904e"
+    },
+    {
+      "path": "research/autonomous/experiments/2977-locally-right-route-may-lose-later-old-duty/evidence.zip",
+      "git_blob_sha1": "299a479bc76ee2613c9745408b91b0d74a2074c5"
+    },
+    {
+      "path": "research/autonomous/experiments/2978-first-delivery-can-leave-deferred-physical-side-effect/evidence.zip",
+      "git_blob_sha1": "3ec34eaddbf917736e91d2ac68cee03ad1592399"
+    },
+    {
+      "path": "research/autonomous/experiments/2979-escrow-occupies-next-old-cradle/evidence.zip",
+      "git_blob_sha1": "47c76cedaf8a42f0a3c945d62d65349e7e51cb6b"
+    },
+    {
+      "path": "research/autonomous/experiments/2980-actual-next-cart-supplies-transient-custody/evidence.zip",
+      "git_blob_sha1": "c8abbc55a8a0c0ce575bd62a1101501e31e64e50"
+    }
+  ]
+}
