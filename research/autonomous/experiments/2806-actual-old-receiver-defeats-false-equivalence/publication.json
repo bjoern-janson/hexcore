@@ -1,0 +1,11 @@
+{
+  "ident": 2806,
+  "slug": "actual-old-receiver-defeats-false-equivalence",
+  "verdict": "Literal signal connectivity sharply reduces apparently interchangeable incumbent pads.",
+  "bundle_sha256": "715e9aeded81d62f35b5837d95192f01f6855f8ad03236ebc0cbd936ccb11eda",
+  "bytes": 168045,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
