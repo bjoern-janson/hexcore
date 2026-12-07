@@ -1,0 +1,11 @@
+{
+  "ident": 2782,
+  "slug": "inert-receipts-still-have-future-value",
+  "verdict": "One-use work can retire actual authority without deleting future-readable knowledge.",
+  "bundle_sha256": "a7965d73547848c775743920b0dd0368b971572ea663c768a86de724e21e55b4",
+  "bytes": 113903,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

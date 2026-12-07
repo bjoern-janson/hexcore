@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2781](experiments/2781-retire-executable-copies-not-history/)
+- Latest study: [2782](experiments/2782-inert-receipts-still-have-future-value/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `d67f9b0bdc552de0586a6194cac4ee7c4e58edd4b883155bc2ffe1cec88b89cc`
+- Latest evidence SHA-256: `a7965d73547848c775743920b0dd0368b971572ea663c768a86de724e21e55b4`
 
-Retiring actual executable copies permits zero-tag admission when time and custody allow; preserving disarmed records causes no conflict. Unknown activatable copies defeat it.
+Retiring actual old rights and keeping dormant receipts preserves future knowledge. With hidden executable copy, inert records alone do not prove physical retirement.
 
-**Next study 2782:** Can already-required disposal or delivery remove executable authority without deleting the associated knowledge? Compare genuine physical retirement to report-only archiving under changing ingress and incumbent occupancy; match ordinary reclamation.
+**Next study 2783:** Challenge selective archive preservation in a later operation requiring an unforeseen combined function of several prior records and a separate newly offered right. Test whether local contact/placement rather than classification can remove a retrieval stage without harming old live service.
