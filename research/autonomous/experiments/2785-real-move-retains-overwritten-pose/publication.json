@@ -1,0 +1,11 @@
+{
+  "ident": 2785,
+  "slug": "real-move-retains-overwritten-pose",
+  "verdict": "Even after the move, occurrence can encode origin in a two-site system.",
+  "bundle_sha256": "6375c8c629922938608639535902415a99417c13bb4ba2abe24e19c421c9dcfe",
+  "bytes": 27300,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
