@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2931](experiments/2931-old-work-forms-persistent-joint-repertoire/)
+- Latest study: [2932](experiments/2932-later-exposure-can-reduce-repertoire/)
 - Latest consolidation: [293](consolidations/293.md)
-- Latest evidence SHA-256: `3659a3419df3e0e20852bd7aa31db2b893653e71c917751b6943bc7add205d97`
+- Latest evidence SHA-256: `1765ab0b66bf983569b27f913dc0bb25749305feaf1f97fa97fc64347d47a32b`
 
-One persistent physical task sequence retains old couplers but stable success transfers poorly to reversal/unfamiliar. Ordinary prepared same geometry ties.
+Later physically exposed sites don't automatically improve actual inherited repertoire. Real detach/remount loses more obligations than wins; ordinary fixed same stock ties exact old-only control.
 
-**Next study 2932:** Can independently required subsequent old encounters genuinely expose a new joint without resetting existing cargo, and can it be incorporated without destroying old known operative duties?
+**Next study 2933:** Model true movable or recyclable joint which can detach and reattach through the same actual productive old contact stroke under explicit transit, compare paid decay/vacancy and missed old readiness.

@@ -1,0 +1,11 @@
+{
+  "ident": 2932,
+  "slug": "later-exposure-can-reduce-repertoire",
+  "verdict": "True recency pays physical replacement and loses more than it gains under fixed persistent stock; standard fixed control ties.",
+  "bundle_sha256": "1765ab0b66bf983569b27f913dc0bb25749305feaf1f97fa97fc64347d47a32b",
+  "bytes": 9780,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
