@@ -1,0 +1,11 @@
+{
+  "ident": 3279,
+  "slug": "native-tested-reverse-leases-preserve-newly-live-third-role",
+  "verdict": "The archived live reversals survived adding a third output in this cohort",
+  "bundle_sha256": "8ba871ccfdd1289de15c0afcca9e3a89f6a3b29b46c1f0007f8a026563302fdc",
+  "bytes": 7907,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

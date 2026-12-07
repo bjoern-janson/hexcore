@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3278](experiments/3278-native-temporary-wide-lease-can-help-then-be-withdrawn/)
+- Latest study: [3279](experiments/3279-native-tested-reverse-leases-preserve-newly-live-third-role/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `efeebf119d2b2a5d31f9166c6c76cd1de0e8f2c35b9b5bdeaacd86d4b6cb3adc`
+- Latest evidence SHA-256: `8ba871ccfdd1289de15c0afcca9e3a89f6a3b29b46c1f0007f8a026563302fdc`
 
-Temporary width followed by real removal restores 15 selected eventual contexts beyond unit edits, but none of the formerly faster ones. Wider standing hardware was responsible for all 24 new eventual outcomes in the prior negative stratum.
+Of 90 reachable fit choices, only 51 operate the new role under actual lease assignments; all 51 kept it during literal reverse. This selected null does not imply general compositional reversibility.
 
-**Next study 3279:** Keep the repaired third output genuinely live and test whether the same physical reverse edit can still run, or whether accumulation makes old reversibility unusable.
+**Next study 3280:** Construct the strongest genuine adversarial rooted bottleneck: both end states support all roles, but acquiring the replacement old wing can consume the new role at intermediate ticks. Check exact optional bypass controls.
