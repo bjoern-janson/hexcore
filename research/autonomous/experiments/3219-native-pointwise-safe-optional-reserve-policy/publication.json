@@ -1,0 +1,11 @@
+{
+  "ident": 3219,
+  "slug": "native-pointwise-safe-optional-reserve-policy",
+  "verdict": "One genuine paid reserve policy preserves each original option while exploiting some new stock",
+  "bundle_sha256": "e730c6a0792991f9caa1ee85006d195ae552f409c4aafbb84e434747cc3b842c",
+  "bytes": 9712,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
