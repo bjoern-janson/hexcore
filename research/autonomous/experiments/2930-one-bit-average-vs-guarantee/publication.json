@@ -1,0 +1,11 @@
+{
+  "ident": 2930,
+  "slug": "one-bit-average-vs-guarantee",
+  "verdict": "Exact timed families show aggregate gains with smaller worst-case all-world scope under physically changed old couplings.",
+  "bundle_sha256": "954d78152eb09e404888359bafb2ef01ee3b0774f69872d7233a4902f739dc4c",
+  "bytes": 16499,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
