@@ -1,0 +1,208 @@
+{
+  "branch": "autonomous-research",
+  "commit": "e06288e75afba6e1ac673208cdc119e43fe2b9b8",
+  "tree": "1afd7dd275a3df735447436ff834a83d399eedfe",
+  "count": 50,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/PROTOCOL.md",
+      "git_blob_sha1": "e4831dbff8f400849dda2fd76ba6547bd1f226b1"
+    },
+    {
+      "path": "research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/README.md",
+      "git_blob_sha1": "c6bd24b001e3d9eacb8f0cfdd3e327ac4a887e5c"
+    },
+    {
+      "path": "research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/checks.json",
+      "git_blob_sha1": "65101abef1b345c0d6bc3badf28dabe77790cc06"
+    },
+    {
+      "path": "research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/evidence.zip",
+      "git_blob_sha1": "ecc5002febbe71696f8c4afe2efddae6badd2540"
+    },
+    {
+      "path": "research/autonomous/experiments/2981-work-formed-docking-can-expand-matching-scope/publication.json",
+      "git_blob_sha1": "b9ace3a7cb29ed4b493714a28c34cee9575f3734"
+    },
+    {
+      "path": "research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/PROTOCOL.md",
+      "git_blob_sha1": "d0c48056d53ee73b4510c8bf74db4a2b2f4d3653"
+    },
+    {
+      "path": "research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/README.md",
+      "git_blob_sha1": "1c32662963d96a295aaf3b4e4ed510287b0a3ada"
+    },
+    {
+      "path": "research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/checks.json",
+      "git_blob_sha1": "52187977a99041704599272011f90861cb458f84"
+    },
+    {
+      "path": "research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/evidence.zip",
+      "git_blob_sha1": "932bdbabc2b099bd2679283bff53d1344d425aee"
+    },
+    {
+      "path": "research/autonomous/experiments/2982-supported-carriage-makes-some-matching-moves-real/publication.json",
+      "git_blob_sha1": "e7f7a2b5a4b16a0fdc768eb683cc7fb897903c19"
+    },
+    {
+      "path": "research/autonomous/experiments/2983-visible-dock-does-not-release-backing/PROTOCOL.md",
+      "git_blob_sha1": "067a20072d8ffce3a7cd641d78a434046ec10ec8"
+    },
+    {
+      "path": "research/autonomous/experiments/2983-visible-dock-does-not-release-backing/README.md",
+      "git_blob_sha1": "8990ef52c7729ec28d714ac652eb8b6a2aff08f1"
+    },
+    {
+      "path": "research/autonomous/experiments/2983-visible-dock-does-not-release-backing/checks.json",
+      "git_blob_sha1": "244efe35e096626858f7a32ab8196df9ace121ad"
+    },
+    {
+      "path": "research/autonomous/experiments/2983-visible-dock-does-not-release-backing/evidence.zip",
+      "git_blob_sha1": "896b9cfde915f2ed2758ec2a2307666cd6fd5bec"
+    },
+    {
+      "path": "research/autonomous/experiments/2983-visible-dock-does-not-release-backing/publication.json",
+      "git_blob_sha1": "378b95ec138cc020b3f1fb7d8e396b62f25caf16"
+    },
+    {
+      "path": "research/autonomous/experiments/2984-native-rated-beam-load-handoff/PROTOCOL.md",
+      "git_blob_sha1": "a9afe9e56e0510fc71ef5b375f54ab72350864a7"
+    },
+    {
+      "path": "research/autonomous/experiments/2984-native-rated-beam-load-handoff/README.md",
+      "git_blob_sha1": "96f62aba40f7b6d63648fd87c7ffc99c60db6881"
+    },
+    {
+      "path": "research/autonomous/experiments/2984-native-rated-beam-load-handoff/checks.json",
+      "git_blob_sha1": "4d50e78d821e68fbd1e5938efb2c4f9c74f4174f"
+    },
+    {
+      "path": "research/autonomous/experiments/2984-native-rated-beam-load-handoff/evidence.zip",
+      "git_blob_sha1": "f018aefddce8a4ad11af5ac09cb9fa56872afb87"
+    },
+    {
+      "path": "research/autonomous/experiments/2984-native-rated-beam-load-handoff/publication.json",
+      "git_blob_sha1": "e9e834ed1592fb6785f1a960bbc84d339ab11850"
+    },
+    {
+      "path": "research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/PROTOCOL.md",
+      "git_blob_sha1": "6c7d371b8aafd1b59f8942b8c1c5b6f247ff7da5"
+    },
+    {
+      "path": "research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/README.md",
+      "git_blob_sha1": "1472d21baa9492c49c0dd123deb807f777ef788e"
+    },
+    {
+      "path": "research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/checks.json",
+      "git_blob_sha1": "a51be3d1d5eade8d5d2cee1cb1c65233ffce66af"
+    },
+    {
+      "path": "research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/evidence.zip",
+      "git_blob_sha1": "95cfff0725f115c011f210a71adbfbff916d5100"
+    },
+    {
+      "path": "research/autonomous/experiments/2985-native-handoff-immediate-custody-branch/publication.json",
+      "git_blob_sha1": "0e0bf1532bc9d46c719a5b23590e9bd36bb935c1"
+    },
+    {
+      "path": "research/autonomous/experiments/2986-native-loaded-sliding-support/PROTOCOL.md",
+      "git_blob_sha1": "ff9c72c630cc5aa1cc4cab18637f08c6ae72c6f8"
+    },
+    {
+      "path": "research/autonomous/experiments/2986-native-loaded-sliding-support/README.md",
+      "git_blob_sha1": "636b8bfa8406fea617a1593cea34faabbcc11a15"
+    },
+    {
+      "path": "research/autonomous/experiments/2986-native-loaded-sliding-support/checks.json",
+      "git_blob_sha1": "e20bafb5f5af8f90d1547f527bdef32496196d8c"
+    },
+    {
+      "path": "research/autonomous/experiments/2986-native-loaded-sliding-support/evidence.zip",
+      "git_blob_sha1": "e05efd8c467d24582eb8de7512525cc6d26700a5"
+    },
+    {
+      "path": "research/autonomous/experiments/2986-native-loaded-sliding-support/publication.json",
+      "git_blob_sha1": "a69ed51a8dd20425491cf2a4600c4bc24b37bf21"
+    },
+    {
+      "path": "research/autonomous/experiments/2987-native-co-laid-continuous-bearing/PROTOCOL.md",
+      "git_blob_sha1": "3161c8f700752f1384204e8b1dff2cc844f9a7ec"
+    },
+    {
+      "path": "research/autonomous/experiments/2987-native-co-laid-continuous-bearing/README.md",
+      "git_blob_sha1": "37b4f410dc91687b7c5803649d440291448044dd"
+    },
+    {
+      "path": "research/autonomous/experiments/2987-native-co-laid-continuous-bearing/checks.json",
+      "git_blob_sha1": "4bb4b50677c35ebf505fc95aa84935960239d966"
+    },
+    {
+      "path": "research/autonomous/experiments/2987-native-co-laid-continuous-bearing/evidence.zip",
+      "git_blob_sha1": "d01bb7266cd7c81f6e7f47dd3c95f732973e6705"
+    },
+    {
+      "path": "research/autonomous/experiments/2987-native-co-laid-continuous-bearing/publication.json",
+      "git_blob_sha1": "75f5b7fdcc8b4a11343bf7dec03c32cfb8fa17b3"
+    },
+    {
+      "path": "research/autonomous/experiments/2988-native-co-laid-junction-composition/PROTOCOL.md",
+      "git_blob_sha1": "8391dd20627ab24d8f0838c2f9307878d6be849a"
+    },
+    {
+      "path": "research/autonomous/experiments/2988-native-co-laid-junction-composition/README.md",
+      "git_blob_sha1": "b2bf732397b302b54f30dcd2ba6db5b85a838493"
+    },
+    {
+      "path": "research/autonomous/experiments/2988-native-co-laid-junction-composition/checks.json",
+      "git_blob_sha1": "1d8d0b730cc366270446098acea77809dd51a2db"
+    },
+    {
+      "path": "research/autonomous/experiments/2988-native-co-laid-junction-composition/evidence.zip",
+      "git_blob_sha1": "4e11631f3931f8d09cdfe59fd101c1f45df2a3da"
+    },
+    {
+      "path": "research/autonomous/experiments/2988-native-co-laid-junction-composition/publication.json",
+      "git_blob_sha1": "7851bcd2f196ab0026d9b8f4f7e6ac218cae5989"
+    },
+    {
+      "path": "research/autonomous/experiments/2989-native-progressive-seam-bearing/PROTOCOL.md",
+      "git_blob_sha1": "2ead77cf4c9d7b341fe794c90d4f8d334a8413d4"
+    },
+    {
+      "path": "research/autonomous/experiments/2989-native-progressive-seam-bearing/README.md",
+      "git_blob_sha1": "12c54cfc27a98e0d159465e0a23e91c7f3f52af6"
+    },
+    {
+      "path": "research/autonomous/experiments/2989-native-progressive-seam-bearing/checks.json",
+      "git_blob_sha1": "eb57e67ffab866107901c66f270681d29e40e9bc"
+    },
+    {
+      "path": "research/autonomous/experiments/2989-native-progressive-seam-bearing/evidence.zip",
+      "git_blob_sha1": "c3704f2e52825d83c5d3f185540364caf4357306"
+    },
+    {
+      "path": "research/autonomous/experiments/2989-native-progressive-seam-bearing/publication.json",
+      "git_blob_sha1": "cc4194682bd67e8fed4f73e0e234a60f4eab90cf"
+    },
+    {
+      "path": "research/autonomous/experiments/2990-native-common-cam-terminal-custody/PROTOCOL.md",
+      "git_blob_sha1": "38d8912df3770c7ea494f9705ed7d6af7061dd9f"
+    },
+    {
+      "path": "research/autonomous/experiments/2990-native-common-cam-terminal-custody/README.md",
+      "git_blob_sha1": "fa7fb3e316f293127c0df8bea685b4a22eb45233"
+    },
+    {
+      "path": "research/autonomous/experiments/2990-native-common-cam-terminal-custody/checks.json",
+      "git_blob_sha1": "6eac78ca00969224f4172750955c994c1b4ff49f"
+    },
+    {
+      "path": "research/autonomous/experiments/2990-native-common-cam-terminal-custody/evidence.zip",
+      "git_blob_sha1": "6a44bf958a4f0630d93fa9229e37da78498d9629"
+    },
+    {
+      "path": "research/autonomous/experiments/2990-native-common-cam-terminal-custody/publication.json",
+      "git_blob_sha1": "08be29f0ede65c6433479130ea8a777f193df24e"
+    }
+  ]
+}

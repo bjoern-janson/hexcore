@@ -1,0 +1,8 @@
+quotient and basis 15 (1, 5, 10) [(2, 3), (2, 4), (2, 5)]
+all contexts inverse-insertion traces 60 6240 weighted released full guarantees {4: 4140, 8: 4380}
+primary context class counts 144 collision checks base/inspection/long 0 0 6 secondary long collision contexts 6
+explicit long defeat [3, -1, (1, 4), [((0, 4, 5, 3, 1, 2), (0, 5, 2, 1, 0, 4, 2, 1, 0, 3)), ((5, 4, 2, 3, 1, 0), (2, 1, 0, 4, 2, 1, 0, 5, 2, 3)), (-2, 0, 1, 1, -2, 0, -1, -1)]]
+Literal independent check: 6240 cursor crossings with inverse variations, exhaustive smaller affine quotients on the stated coordinates, and a real longer exact-flux collision.
+Forward native primary+verification elapsed 175 ms
+Retrospective native primary elapsed 881 ms
+Retrospective native independent verification elapsed 1439 ms

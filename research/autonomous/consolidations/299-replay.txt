@@ -1,0 +1,11 @@
+2981 ecc5002febbe71696f8c4afe2efddae6badd2540 Independently checked 4368 actual late allocation/distances, old cargo moves and stronger feasible matching bounds.
+2982 932bdbabc2b099bd2679283bff53d1344d425aee Independently checked 1872 actual dock and held-running-support classes using literal engage/transport/disengage moves.
+2983 896b9cfde915f2ed2758ec2a2307666cd6fd5bec Independently checked 22464 actual late service/dwell outcomes; zero-dwell released cases exactly match pinned prior timing.
+2984 f018aefddce8a4ad11af5ac09cb9fa56872afb87 Independently checked 29952 literal custody histories; unrated and absent takeover match, no-transfer reproduces all pinned two-tick results.
+2985 95cfff0725f115c011f210a71adbfbff916d5100 Literal independent check: 1922 unique physically arrived seats, 12 rating/cure/stock schedules per eligible seat; pinned no-transfer initial phase.
+2986 e05efd8c467d24582eb8de7512525cc6d26700a5 Independently checked 1052 actual head classes, each across four exact force envelopes and twelve stock/contract controls.
+2987 d01bb7266cd7c81f6e7f47dd3c95f732973e6705 Literal independent check: 1052 held-out arrived heads; genuine prior visits, exact fixed global and leave-one-word-out optima, both evidence-scope aliases.
+2988 4e11631f3931f8d09cdfe59fd101c1f45df2a3da Independently checked 33664 actual port/deadline/load verdicts and fixed optimum subsets.
+2989 c3704f2e52825d83c5d3f185540364caf4357306 Independent exact rational threshold/limit verification: 576 profiles; also matched 1052 old physical topology heads.
+2990 6a44bf958a4f0630d93fa9229e37da78498d9629 Independent exact rational follower, force, and terminal-custody replay: 1008 alternatives.
+Verified 50 pinned files; all ten independent archive replays passed.
