@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2760](experiments/2760-baba-rearm-and-next-role/)
+- Latest study: [2761](experiments/2761-hpp-productive-flow-turning/)
 - Latest consolidation: [276](consolidations/276.md)
-- Latest evidence SHA-256: `f6466d92a77677fe5f5965b45faf3da1c053e943d9bde0a75c038d0881860823`
+- Latest evidence SHA-256: `f942eea2e3bbaa960871df6985cef5590ed625f08f7420a56cbf669cab7dbb8f`
 
-Rearmed structure can leave no affordable next action. Ordinary joint planning and physically typed reserve explain the measured gains, not a new emergence mechanism.
+Useful flow left rare one-input turns under the standard HPP rule (40 of 2496), all accounted for by its conserved moving state and phase-aware route geometry.
 
-**Next study 2761:** Pivot from tuning rule syntax: try an independently defined same-medium family where useful old work creates a genuinely new usable operation. Require conventional resource-matched planning or compilation, a sham old history, novel request generation before trial, and independent physical verification.
+**Next study 2762:** Price whether the two old product packets can perform more than one later useful turn while a named old detector obligation must be restored, without relying on fixed phase or extra injected support. Use an exact conventional reach/continuation control and abandon if merely ordinary paid routing.
