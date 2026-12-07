@@ -1,0 +1,11 @@
+{
+  "ident": 3150,
+  "slug": "native-surplus-return-drives-earned-pivot",
+  "verdict": "One genuine old surplus stroke can replace a powered impulse but cannot change physical compatibility or timing. Matched ordinary coupling ties.",
+  "bundle_sha256": "392f2385a0211a45bac7efb294b32b61654309dd847f49c93687f06a077f2853",
+  "bytes": 8794,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

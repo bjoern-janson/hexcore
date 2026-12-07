@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3149](experiments/3149-native-reorient-loaded-earned-operation/)
+- Latest study: [3150](experiments/3150-native-surplus-return-drives-earned-pivot/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `26f8e5a71ab92807eb32becc4a0302982693383ebc1d7d725a796027cd097091`
+- Latest evidence SHA-256: `392f2385a0211a45bac7efb294b32b61654309dd847f49c93687f06a077f2853`
 
-Actual continuous contact and final old compatibility are independent. Additional true hold or material can preserve old phase under new demand, not just a different switch schedule.
+Old surplus can replace independent drive but service and physical compatibility are not eliminated.
 
-**Next study 3150:** Try a genuine useful return stroke as the powered reorientation instead of a separate trigger, using matched frozen scope and two primary verdicts per retrospective/forward physical signature.
+**Next consolidation 315:** Replay 3141–3150 and compare archival final/path constraint against actual redundant-return drive on the same 24 eligible shape signatures; distinguish cost migration and assess the next cumulative architecture.
