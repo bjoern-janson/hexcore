@@ -1,0 +1,11 @@
+{
+  "ident": 3155,
+  "slug": "native-intermediate-brace-preserves-old-and-new",
+  "verdict": "An existing actual intermediate can physically inhibit destructive preemption, with ordinary nonpreemptible equivalence. Added urgency/automatic final did not independently improve.",
+  "bundle_sha256": "fa877fedab504eea1775113425d0346a0a25bf9c1308413c81c4d4c58f7e0989",
+  "bytes": 11036,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
