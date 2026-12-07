@@ -1,0 +1,11 @@
+{
+  "ident": 3170,
+  "slug": "native-old-write-result-directs-late-conditional-commit",
+  "verdict": "Authentic written value can retarget a genuinely late selectable actuator; bare/version-only receipt can safely refuse but not construct the required result.",
+  "bundle_sha256": "94a518ca9ca552e049dcf10f715b189b2f2523e027bcbbf4bb93bcb182af0b02",
+  "bytes": 9114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3169](experiments/3169-native-z-sample-versus-present-conditional-exchange/)
+- Latest study: [3170](experiments/3170-native-old-write-result-directs-late-conditional-commit/)
 - Latest consolidation: [316](consolidations/316.md)
-- Latest evidence SHA-256: `1ba33660d5ad2e5d8bb4f6b7d03d026099d4d5fb7d7d0543c33cc6982aa18e99`
+- Latest evidence SHA-256: `94a518ca9ca552e049dcf10f715b189b2f2523e027bcbbf4bb93bcb182af0b02`
 
-Ordinary read+swap is the same safe operation only while its condition is authoritative. Hidden real old changes recreate a timing/actuation gap.
+Authoritative old result can retarget real late selection; authentic timeout or version mismatch only protects safety.
 
-**Next study 3170:** Try an authentic old-written-value receipt with genuinely late selectable exchange, under 32 matched historical freshness-only defeats and unchanged actual old writer.
+**Next consolidation 317:** Replay 3161–3170 and compare exact bounded observer/gate advancement; matched 32 freshness-only defeats and true one-tick retargeting. Plan independently grounded larger benchmark rather than more three-bit repeats.
