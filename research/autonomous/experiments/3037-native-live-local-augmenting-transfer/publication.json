@@ -1,0 +1,11 @@
+{
+  "ident": 3037,
+  "slug": "native-live-local-augmenting-transfer",
+  "verdict": "True request-driven transfer preserves both incumbents; local ties ordinary and loses large short-budget coverage to stronger exact route control.",
+  "bundle_sha256": "b7e97464f2d6a39dc922eb09c0f40a7ce041b9bdea71c83de7625f9cd5c28662",
+  "bytes": 29880,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

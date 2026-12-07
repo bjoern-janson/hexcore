@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3036](experiments/3036-native-live-overlap-restores-typed-reserve/)
+- Latest study: [3037](experiments/3037-native-live-local-augmenting-transfer/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `4036d7f488edecc5973843daee331c070568198bab57b1c1fdcc765731e697be`
+- Latest evidence SHA-256: `b7e97464f2d6a39dc922eb09c0f40a7ce041b9bdea71c83de7625f9cd5c28662`
 
-Physical overlap can preserve options when exact diagnosis cannot. It consumes an eligible source and live coupling authority; ordinary interlocking explains the effect.
+Live augmentation can run through actual contact, but ordinary search matches and the cost of trying busy routes can dominate.
 
-**Next study 3037:** Test whether a real requested flow can generate a bounded augmenting transfer without an external scheduler, then confront two genuine held duties, shared spare and independent late contention. Compare paid ordinary local/central matching.
+**Next study 3038:** Test real no-follow local availability before paid recursion, versus the strongest conventional free-first order and truthful versus delayed reservation status; distinguish removing path search from physical spare-contact access.
