@@ -1,0 +1,11 @@
+{
+  "ident": 3019,
+  "slug": "native-one-way-old-service-scope-gate",
+  "verdict": "True actual arrival/exit clear removes errors and retains 12 at H12; stale raw48 bad prefixes, missing receipt causes safe refusal no completion.",
+  "bundle_sha256": "6601695e55599e95d4de67190fbe781d5c64a3918ef94d5035baefa46e18d598",
+  "bytes": 19177,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

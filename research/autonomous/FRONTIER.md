@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3018](experiments/3018-native-physical-undo-deadline-residual/)
+- Latest study: [3019](experiments/3019-native-one-way-old-service-scope-gate/)
 - Latest consolidation: [301](consolidations/301.md)
-- Latest evidence SHA-256: `870105aa20eff7ef24e4d860718e7d8b5180fd479f19b37225c54f7061c62bb9`
+- Latest evidence SHA-256: `6601695e55599e95d4de67190fbe781d5c64a3918ef94d5035baefa46e18d598`
 
-Actual rollback exactly returns the old physical state but spends the live window; 48 viable predecessors became untimely. Diagnosis separates deadline, route and irreversibility.
+A real monotonic earlier left event makes later raw occupancy valid in the one-way courier family, with no identity check at either accepting port.
 
-**Next study 3019:** Can a real boundary event from earlier service prevent counterfeit acceptance without classifying individuals at both ports? Compare actual departure, mere delivery, delayed or stale receipt and remaining true actuation.
+**Next study 3020:** Challenge composition by independent new older bookings after first clearance. Compare permanent closure, genuinely revocable admission, parked waiting and ordinary scoped receipt with all real workloads.
