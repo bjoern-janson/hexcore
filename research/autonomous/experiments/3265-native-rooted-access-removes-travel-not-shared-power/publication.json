@@ -1,0 +1,11 @@
+{
+  "ident": 3265,
+  "slug": "native-rooted-access-removes-travel-not-shared-power",
+  "verdict": "A rooted supply can replace prepositioning only with real endpoint reach",
+  "bundle_sha256": "26ca1822077bf3d002347911673bedca88653296b97ebfe5bc4b3610f07311bb",
+  "bytes": 17341,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
