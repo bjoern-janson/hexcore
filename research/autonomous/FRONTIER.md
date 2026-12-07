@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3293](experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/)
+- Latest study: [3294](experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/)
 - Latest consolidation: [329](consolidations/329.md)
-- Latest evidence SHA-256: `109a0d1709816b679c27e529832ddb6759fc93dcf58df99ceef673b773f33b8e`
+- Latest evidence SHA-256: `bc99fd33ca58551bdc96a20c797b8fd2b5b74e8b3312140f7810f1507b9571cc`
 
-An unseen coordinate costs a real late read on every branch that needs it; universal affine service reduces exactly to the seen subsystem with that budget removed. A truly erased omitted pin defeats all early widths.
+Current parity is exactly recoverable across genuine independent changes only when each sampled prefix is invariant to its next allowed update. Even a conserved final parity can fail every feasible serial read schedule.
 
-**Next study 3294:** Price real earlier read timing when building a useful preserved invariant. Can serial old contact acquire parity even when the final invariant mathematically survives changes but the sampled prefixes are not invariant?
+**Next study 3295:** Allow actual old workload type to restrict different clock gaps, with genuine advance notice or late proof. Test whether a truthful change-class cue alone can open a physically affordable parity acquisition without reading the full state.

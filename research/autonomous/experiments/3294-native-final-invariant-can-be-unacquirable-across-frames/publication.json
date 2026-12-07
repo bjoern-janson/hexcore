@@ -1,0 +1,11 @@
+{
+  "ident": 3294,
+  "slug": "native-final-invariant-can-be-unacquirable-across-frames",
+  "verdict": "A real invariant can remain conserved yet be unobservable through serial reads",
+  "bundle_sha256": "bc99fd33ca58551bdc96a20c797b8fd2b5b74e8b3312140f7810f1507b9571cc",
+  "bytes": 23849,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
