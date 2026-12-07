@@ -1,0 +1,11 @@
+{
+  "ident": 2812,
+  "slug": "same-outputs-fewer-dedicated-transmissions",
+  "verdict": "Real co-carriage improves some costs but does not expand coverage.",
+  "bundle_sha256": "15006596bd4b5b5af9dfbf0cd5f5108bf856f7da507774f50808a63e0b4d8574",
+  "bytes": 437673,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

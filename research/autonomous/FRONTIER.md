@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2811](experiments/2811-more-runway-co-carriage-not-necessary/)
+- Latest study: [2812](experiments/2812-same-outputs-fewer-dedicated-transmissions/)
 - Latest consolidation: [281](consolidations/281.md)
-- Latest evidence SHA-256: `17452cf82634f7c507e30f85f6bf7b8c86c19056860ba15c50575ee3199162b3`
+- Latest evidence SHA-256: `15006596bd4b5b5af9dfbf0cd5f5108bf856f7da507774f50808a63e0b4d8574`
 
-Extended horizon gives thousands of genuine useful shared trigger paths, yet no new reachable outputs. A feasibility tie does not prove equal cost.
+Useful shared transport improves exact separate-hop cost while leaving coverage tied. An added extraction operation can eliminate the measured advantage.
 
-**Next study 2812:** Price minimum dedicated trigger hops for identical successful outputs, same deadline and real tile budget. Compare actual paid old co-carriage bit with cheapest independent schedule and a paid-sample control.
+**Next study 2813:** Pivot from monotone assembly to independently described expand/contract particle motion. Test whether local temporary overlap lets useful earlier work keep old connectivity, set up later roles, or simply relocate cost into footprint and time.
