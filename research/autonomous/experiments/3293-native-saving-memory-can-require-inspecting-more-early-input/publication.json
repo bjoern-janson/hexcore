@@ -1,0 +1,11 @@
+{
+  "ident": 3293,
+  "slug": "native-saving-memory-can-require-inspecting-more-early-input",
+  "verdict": "Saving early memory can require observing every raw input earlier",
+  "bundle_sha256": "109a0d1709816b679c27e529832ddb6759fc93dcf58df99ceef673b773f33b8e",
+  "bytes": 13111,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
