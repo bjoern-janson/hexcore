@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3297](experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/)
+- Latest study: [3298](experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/)
 - Latest consolidation: [329](consolidations/329.md)
-- Latest evidence SHA-256: `0e93ec715bf2483a872f7adc7947f30ac7a2c4b35ca6099a7d9b8f2cd904ce69`
+- Latest evidence SHA-256: `38db306cbe01509c2c6be9ab9757d347ab8333e047dcf17101b03fdf0230bec7`
 
-For 7,168 genuine sparse supports an exact arbitrary code is narrower than every linear receipt. In 10,669 supports source still needs all four actual raw measurements to distinguish possible worlds.
+All 32 selected sparse gaps work at minimal width with one or two nonlinear gates; widening by one bit requires no gates for these cases. No matched affine output meets narrow width.
 
-**Next study 3298:** Price real two-gate encoder synthesis at the exact narrower widths, and distinguish count compression from cheaply available computation or bandwidth.
+**Next study 3299:** Explore how actual late mode information about supported alternatives changes the narrow archive guarantee; distinguish each mode's size from collective confusion graph and metadata loss.

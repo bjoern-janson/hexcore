@@ -1,0 +1,11 @@
+{
+  "ident": 3298,
+  "slug": "native-one-less-archive-bit-can-cost-encoder-gates",
+  "verdict": "A narrower receipt can buy one stored bit at the price of real earlier logic",
+  "bundle_sha256": "38db306cbe01509c2c6be9ab9757d347ab8333e047dcf17101b03fdf0230bec7",
+  "bytes": 56794,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
