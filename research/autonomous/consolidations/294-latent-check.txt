@@ -1,0 +1,7 @@
+Retrospective: 60 matched packets; min three payload moves with two genuine seat changes; five paid actions on all; literal words tested 3720
+Forward: 60 matched packets, both directions, actual primary transitions 11520
+Independently checked 960 shortest paths or failures, with both genuine old custody and new payload output.
+4 0 cases 60 latched / separate / departure-authorized / false either direction 0 0 0 60 enumerated transitions 2640
+4 1 cases 60 latched / separate / departure-authorized / false either direction 0 0 60 60 enumerated transitions 3120
+5 0 cases 60 latched / separate / departure-authorized / false either direction 0 60 0 60 enumerated transitions 2640
+5 1 cases 60 latched / separate / departure-authorized / false either direction 0 60 60 60 enumerated transitions 3120
