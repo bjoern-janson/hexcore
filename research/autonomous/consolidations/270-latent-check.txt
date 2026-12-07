@@ -1,0 +1,2 @@
+retro checked 8 pairs; regime totals 79872 80192 10304 9984
+forward checked 8 pairs; regime totals 39936 42624 7680 4992

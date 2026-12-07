@@ -1,0 +1,11 @@
+2691 c7f9626e8b77cb2b3080249be2ea63a629363a2b Verified 3072 scopes by independent two-simple-path bit masks. Earned successes: {'complete': 480, 'first': 192, 'even': 128, 'all': 0}.
+2692 58a1d736df76eab45b4fceff07d6f866f424a3eb Verified 24576 legal scopes by independent directed two-path enumeration.
+2693 64f69505636521b4ebe8bae65a23703bf54f02e1 Verified 41472 scopes by independent bounded action-word enumeration, including waits and loops.
+2694 a354d7bd9f08314280e05f3ddefdb49f3c360f0b Verified 9216 scopes by independent bit-masked transition and observation table.
+2695 4e15233d76367a8bf7fa2e1eb3861fde47ea2892 Verified 49152 complete scopes with independently enumerated traveler words and pairs of old stroke times.
+2696 92225aa7444b0c5242c2fe6ad275d7a055998cd3 Verified 49152 complete scopes via enumerated old stroke pairs and traveler action words.
+2697 abcc900cdea7829ad483a43402867ffe33d1e3d6 Verified 221184 registered layer cases with ordinary interlock truth table; direct launch-port contact infeasible in every potentially useful route.
+2698 98d6b68405f506eb7c7c55185ff9dae04cc794d4 Verified 294912 stock-placement/orientation worlds with independent physical-port truth tables.
+2699 5bc6ee629631610ad4757cf54d9804d455eec90d Verified 1359872 captured-coupler/stroke histories by independent endpoint sequencing.
+2700 f8c8cbe224d8a49973bd87e3e259cf55c0a4bd33 Verified 1792 grouped service scopes by independently enumerating stock, actual transmitter, edge contacts and 1-bit capacity.
+Verified 10 pinned files; all ten independent archive replays passed.
