@@ -1,0 +1,2 @@
+# Study 3370 — Can a physically small old gesture cue resolve choosing between the only move and waiting?
+Continue the real held-out work with one enabled move. Establish which genuinely obtainable next-maintenance information restores an affordable first action in the exact ambiguous classes. Compare naturally local one-bit cues, a single static old-direction bit code chosen before any new duty, and the full signed event. Do not equate knowing enough for the next action with full policy completion.

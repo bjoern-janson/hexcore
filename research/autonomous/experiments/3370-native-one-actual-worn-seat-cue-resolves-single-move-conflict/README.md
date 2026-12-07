@@ -1,0 +1,3 @@
+# Study 3370 — One worn-seat bit can explain when waiting is useful
+
+In the 16 held-out classes with exactly one move currently enabled and otherwise ambiguous wait/move affordability, a truthful yes/no cue of whether the next real old stroke restores a presently worn seat resolves all 16. The reverse-of-live-hop and endpoint-touch cues resolve none. Fixed binary directed-event codes also exist in each affected geometry. This is a first-action reconstruction result, not a whole-policy or actuator claim. The four frozen archived witness pairs and all physically reachable one-move classes are independently verified. Not knowing the real impending stroke, or treating the same currently enabled move as automatically useful, defeats the proposed simplification.

@@ -1,0 +1,11 @@
+{
+  "ident": 3370,
+  "slug": "native-one-actual-worn-seat-cue-resolves-single-move-conflict",
+  "verdict": "One actual worn-seat cue resolves the tested wait-versus-move conflicts",
+  "bundle_sha256": "5d644103ce639c7c6ce29597f65f254a4843124040715521ce75274e19c272c7",
+  "bytes": 11031,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

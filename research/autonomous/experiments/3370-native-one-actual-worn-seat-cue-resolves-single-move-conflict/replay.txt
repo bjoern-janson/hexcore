@@ -1,0 +1,14 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C337-MATCHED.md: OK
+FAMILIES.json: OK
+archive-3369.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Independent literal records confirm physical cue sufficiency, four matched cases, and all static binary partitions.
