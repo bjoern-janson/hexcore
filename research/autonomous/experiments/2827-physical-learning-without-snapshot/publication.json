@@ -1,0 +1,11 @@
+{
+  "ident": 2827,
+  "slug": "physical-learning-without-snapshot",
+  "verdict": "In-place signed phase learning replaces saved squares with twice the writes, matches a weak cutoff and loses to ordinary one-phase aging and direct measured target.",
+  "bundle_sha256": "78c0f270f4b20f29a7832e3b237d14462ab1aff810f0673377740d0617a16ffe",
+  "bytes": 44626,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
