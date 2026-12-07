@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2744](experiments/2744-boxoban-coded-footprint/)
+- Latest study: [2745](experiments/2745-boxoban-equal-history-null/)
 - Latest consolidation: [274](consolidations/274.md)
-- Latest evidence SHA-256: `07b273c8feac5ccc1b83f47478c572b0958c20d5a017528f4c79f0751666b5a6`
+- Latest evidence SHA-256: `448f87ce227eacf8842a0e10509ae4eb422c2c083c69546ea17a3af0e35bc5a5`
 
-A standard replayable path encoding fits complete physical observation history at a lower budget in these cases. Selective exposure saves some read context, not reconstruction or proven token/runtime cost.
+Retained prior observations help, but on frozen independent boards alternative paths of the same length to the same physical end offer no evaluated advantage.
 
-**Next study 2745:** Hold real ending geometry and first movement cost fixed; test whether choosing among equally productive real first routes preserves later useful observation without forecasting which future goal will matter.
+**Next study 2746:** Use an independently binding two-goal old workload to test genuine ordering freedom, keeping both first goals continuously protected after acceptance and preventing horizon or costs from being relabeled.

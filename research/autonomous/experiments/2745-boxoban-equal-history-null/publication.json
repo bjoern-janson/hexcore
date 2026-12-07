@@ -1,0 +1,11 @@
+{
+  "ident": 2745,
+  "slug": "boxoban-equal-history-null",
+  "verdict": "Different equal real traces sometimes retain different maps but no frozen later goal improves.",
+  "bundle_sha256": "448f87ce227eacf8842a0e10509ae4eb422c2c083c69546ea17a3af0e35bc5a5",
+  "bytes": 23368,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
