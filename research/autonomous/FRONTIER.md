@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2883](experiments/2883-trimmed-strip-joint-berth-loss/)
+- Latest study: [2884](experiments/2884-one-physical-passing-berth/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `939394917fde91979adb27ebe01f091902be6d86044923d5724e594d13125469`
+- Latest evidence SHA-256: `9f04e697431e0873e9ebb2db9ca771019eb3ff48f0a34c47886553cc17447c4e`
 
-Same strip removal that preserved every single-job time loses two-package concurrent capacity despite strongest explicit wait/scheduling baseline. Overhang is actual passing space.
+One fixed geometry-only genuine overhang matches all 5,832 full-strip dual schedules; zero fails. Exact conventional capacity accounts for it.
 
-**Next study 2884:** Can one genuinely installed side berth retain both-direction timed scope, or do different time-critical workloads require it on opposite edges?
+**Next study 2885:** Add an independent third simultaneous new carrier to test whether minimal two-job passing reserve is still adequate without adding any other mechanism.

@@ -1,0 +1,11 @@
+{
+  "ident": 2884,
+  "slug": "one-physical-passing-berth",
+  "verdict": "Fixed physical side rule exactly matches all 5,832 two-carrier full-strip portfolios; geometry not a predictive selector.",
+  "bundle_sha256": "9f04e697431e0873e9ebb2db9ca771019eb3ff48f0a34c47886553cc17447c4e",
+  "bytes": 44048,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
