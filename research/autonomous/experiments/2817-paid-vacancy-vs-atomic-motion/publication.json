@@ -1,0 +1,11 @@
+{
+  "ident": 2817,
+  "slug": "paid-vacancy-vs-atomic-motion",
+  "verdict": "Strengthened ordinary detours recover 42 atomic-only direct controls; one hindsight-placed cell up to 146 more, one fixed coordinate only 33.",
+  "bundle_sha256": "b0c9cffb4ec3448323c37c62f85262e9d5d6ccf5b4b6ab480564129e0cfc4f9f",
+  "bytes": 13249,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
