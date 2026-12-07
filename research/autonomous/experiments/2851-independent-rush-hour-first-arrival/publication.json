@@ -1,0 +1,11 @@
+{
+  "ident": 2851,
+  "slug": "independent-rush-hour-first-arrival",
+  "verdict": "Five original board geometries; generic alternate old path scarcely helps live future service despite much expanded endpoint set.",
+  "bundle_sha256": "9866aeb564725addd729ff3577cb9b80ddb16ba2379692d49da8e6fa556b0308",
+  "bytes": 18458,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
