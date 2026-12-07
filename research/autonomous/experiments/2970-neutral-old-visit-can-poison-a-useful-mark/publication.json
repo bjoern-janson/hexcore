@@ -1,0 +1,11 @@
+{
+  "ident": 2970,
+  "slug": "neutral-old-visit-can-poison-a-useful-mark",
+  "verdict": "Verified standard physical cancellation and real alias defeats",
+  "bundle_sha256": "8b89478906b43e5167e2e3290b75ff64bc134b482adda0a85543d4c8f2e226a4",
+  "bytes": 14012,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

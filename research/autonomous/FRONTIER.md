@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2969](experiments/2969-older-physical-motion-traces-can-carry-useful-mark/)
+- Latest study: [2970](experiments/2970-neutral-old-visit-can-poison-a-useful-mark/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `b51492d26a609a9d57d76bcbadcfbeb53ef90c3e35e93c3309f04176125c60b7`
+- Latest evidence SHA-256: `8b89478906b43e5167e2e3290b75ff64bc134b482adda0a85543d4c8f2e226a4`
 
-Integer visit counts in bounded earlier movement can encode the useful pose without separate read; first/last and parity count alias even initially.
+Integer visit counts can lose their sufficiency even though an actual added prior operation restores the entire pose. Verified physically marked inverse transaction or rich ordered history restores in this family.
 
-**Next study 2970:** Freeze C297 matched comparison, then test one real extra required return trip restoring material pose but changing physical traces. Check whether honest boundary-local cancellation can save a useful compact record.
+**Next consolidation 297:** Fresh clean replay all ten exact studies, consolidate matched retrospective versus forward, update generated navigation, and pivot beyond a hand-picked temporary vacancy relation.
