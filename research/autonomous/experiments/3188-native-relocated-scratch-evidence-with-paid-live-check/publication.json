@@ -1,0 +1,11 @@
+{
+  "ident": 3188,
+  "slug": "native-relocated-scratch-evidence-with-paid-live-check",
+  "verdict": "Relocated physical evidence exactly replaces a history copy, not a timed readiness check",
+  "bundle_sha256": "0486c9ded067110a9729f43cf48072573db13dd564826f9720718810cb7c178c",
+  "bytes": 23134,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
