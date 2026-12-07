@@ -3330,3 +3330,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2912 | [Retiming the old spatial route after phase shift](experiments/2912-retime-old-spatial-route-after-phase-shift/) | Literal negative retained; 35/41 regain capability with genuine waits, six routes still physically fail. |
 | 2913 | [Movable coupler loans the old link](experiments/2913-movable-coupler-loans-old-link/) | Outer exchange at 3 vs hardware restoration 5; same stock can't preserve old live link when truly demanded. |
 | 2914 | [An old move carries the actual coupler install](experiments/2914-old-route-carries-coupler-install/) | Compatible old trip raises legal new actions; true direction, state readiness and old timing decisive. |
+| 2915 | [Equal totals hide different real roles](experiments/2915-equal-totals-different-real-roles/) | Identical aggregate future counts conceal distinct old vs outer physical options and time, no new predictor. |

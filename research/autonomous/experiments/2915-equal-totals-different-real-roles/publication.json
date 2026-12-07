@@ -1,0 +1,11 @@
+{
+  "ident": 2915,
+  "slug": "equal-totals-different-real-roles",
+  "verdict": "Same 720 and1080 totals under different old restore, but 416 exact timed differences across real future roles.",
+  "bundle_sha256": "426a72a97801d445f18d152fe9e834a24b526ace0e7a70642a3c82b11bdd8409",
+  "bytes": 13792,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
