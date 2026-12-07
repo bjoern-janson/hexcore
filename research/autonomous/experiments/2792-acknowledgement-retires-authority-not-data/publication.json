@@ -1,0 +1,11 @@
+{
+  "ident": 2792,
+  "slug": "acknowledgement-retires-authority-not-data",
+  "verdict": "Same latch can retain data without preserving execution rights.",
+  "bundle_sha256": "2aaac63f184b1a06badbc468f8916a0f694e01845a53ce9aac77b745279f3b42",
+  "bytes": 43954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

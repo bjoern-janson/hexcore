@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2791](experiments/2791-actual-completion-as-live-join/)
+- Latest study: [2792](experiments/2792-acknowledgement-retires-authority-not-data/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `1ea6301a24cb95ef7cae5a9a56513da21903808140f6d0f93e7541c477086342`
+- Latest evidence SHA-256: `2aaac63f184b1a06badbc468f8916a0f694e01845a53ce9aac77b745279f3b42`
 
-A genuine old completion is an observable membership boundary, but waiting for it delays old work and ordinary masked admission wins. Stale high and after-commit claiming are unsafe.
+Retiring authority can leave physical data temporarily readable. Protected ordinary latch gives 744 exact jobs without storage; a real extent hold gives 96 more; separate buffer costs one bit and reaches 2160.
 
-**Next study 2792:** Distinguish retiring an old transaction from physically erasing its payload in an ordinary elastic latch. Test actual next overwrite and old throughput, separately renewed authority, and matched conventional buffering.
+**Next study 2793:** Challenge causal locality: late physical contact may itself consume or extend ordinary latch lifetime. Test under overlapping incumbent demand, role-selective read, and one shared reserve. Compare strong ordinary buffering and planned holds.
