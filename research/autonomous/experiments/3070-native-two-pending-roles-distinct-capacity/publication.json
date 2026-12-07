@@ -1,0 +1,11 @@
+{
+  "ident": 3070,
+  "slug": "native-two-pending-roles-distinct-capacity",
+  "verdict": "64 actual paired tasks: paid serial3, two real interfaces17, individually possible25 but may collide, exact both known all64.",
+  "bundle_sha256": "eb75a12820bbe2384f58ed03eac1a8734aa4f0f832084f0a6b96e523460041c3",
+  "bytes": 38128,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

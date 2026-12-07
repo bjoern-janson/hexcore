@@ -3485,3 +3485,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3067 | A genuine earlier inquiry can substitute for increasing spare capacity | Exact truthful max(0,n-r-k+1); complement needs1 only if request exists; faulty2–3. | [Study](experiments/3067-native-minimum-physical-scope-before-lock/) |
 | 3068 | Productive sensing can use up the authority needed to act on it | Locked piggyback0/20; early lawful rebind at H4 gives20; ordinary exact. | [Study](experiments/3068-native-observation-occupies-its-own-dock/) |
 | 3069 | Real temporary old service can stage commitment before a later true scope read | H5 onset2 staged70 vs entirely preobserve10; direct75, true absence0. | [Study](experiments/3069-native-buffer-before-physical-scope/) |
+| 3070 | Both individually usable is not joint distinct capacity | Serial3, physically paired17, individually25, late-exact64. | [Study](experiments/3070-native-two-pending-roles-distinct-capacity/) |
