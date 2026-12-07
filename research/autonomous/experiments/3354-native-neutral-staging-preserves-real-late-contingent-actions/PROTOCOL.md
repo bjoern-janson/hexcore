@@ -1,0 +1,2 @@
+# Study 3354 — A late revealed destination needs an affordable contingent continuation
+Reuse genuine regenerated rails while actual old service remains live. The second loaded body is physically present, but its destination is revealed after one or two real free slots. Test whether a frozen common prefix can preserve affordable branches even when individual informed schedules exist. Compare ordinary exact contingent planning and explicitly grant or deny authentic neutral staging authority.

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3353](experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/)
+- Latest study: [3354](experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/)
 - Latest consolidation: [335](consolidations/335.md)
-- Latest evidence SHA-256: `37c9fbe6762f1ae7139013a2bba2b2d7e860759680cebaa06dae82e745fa008f`
+- Latest evidence SHA-256: `d4a0de1f83380d2c1053a76a34b46501986d4acf91b6a2234b95d2ff4058f5bc`
 
-Across 864 authentic scopes, lex-old history gives 36864 separate job-pair certificates, 15928 with shared stroke accounting, but only 9000 with genuine holding/berth constraints. A real added berth raises to 11008. The optimistic history union exceeds best single history in 44 scopes.
+Pinned second body allows 26052 individually feasible target families but only 25238 share an affordable prefix across branches. Genuine neutral staging expands robust reach to 35544, priced as authority rather than advance knowledge; waiting reaches 6453.
 
-**Next study 3354:** Make the second job's destination genuinely late while its body is already present. Compare exact contingent policies to clairvoyant per-branch feasibility and actual paid preauthorized staging; preserve the first job and old incumbent without borrowing capacity.
+**Next study 3355:** Make loaded motions physically wear their permission. Test whether real recurring old directed strokes can renew exhausted choices in time while both new duties and genuine incumbent service continue. Compare ordinary event-driven resource tracking and fixed reserve under true seat costs.
