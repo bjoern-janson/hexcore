@@ -1,0 +1,3 @@
+# Study 3325 — Exact boundary of concealed callable composition
+
+Generalize the no-cutoff exterior-contact scope from Study 3324. Freeze two genuine contact generators, one old cyclic callable and one new exterior swap, whose local latches are independent. Compare the exact set of effects possible only when both latches are on, exact weighted cost of preserving the old rotation behind the new guard, and the conventional contingent alternative if the new latch can actually be read. Use compact proof plus bounded full independent closure. This is a declared family generalization, not evidence that wider old callables developed spontaneously.

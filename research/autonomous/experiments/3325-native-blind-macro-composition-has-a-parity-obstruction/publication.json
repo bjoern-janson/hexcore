@@ -1,0 +1,11 @@
+{
+  "ident": 3325,
+  "slug": "native-blind-macro-composition-has-a-parity-obstruction",
+  "verdict": "A blind narrow callable can turn physical delay into a hard parity constraint",
+  "bundle_sha256": "47ee7f8f7a0ff01670d3c11aafe20fc51b53c6e52e267c384e4f2a83020b9b44",
+  "bytes": 11415,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
