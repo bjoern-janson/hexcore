@@ -1,0 +1,11 @@
+{
+  "ident": 3138,
+  "slug": "native-parity-reader-locality-and-reversible-code",
+  "verdict": "Two strict local parity reads consume both binary symbols. A real shared/cross read restores ordinary reversible coding but pays read access and timing.",
+  "bundle_sha256": "3a2908d99eb09a57adbac6f09684f719614e9ac76d203096712b659a0e6cbd88",
+  "bytes": 21400,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
