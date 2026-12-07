@@ -1,0 +1,11 @@
+{
+  "ident": 3137,
+  "slug": "native-undo-versus-live-observer-invariant",
+  "verdict": "Universal undo connects all four states so nonconstant old endpoint-only observables cannot stay unchanged; true atomic writes fix only path obstacles.",
+  "bundle_sha256": "9849cab548ef0d8e2b65f8db220add1852e0f8fff856a68ceac34ce09bae233f",
+  "bytes": 7491,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
