@@ -1,0 +1,11 @@
+{
+  "ident": 3068,
+  "slug": "native-observation-occupies-its-own-dock",
+  "verdict": "True free piggyback status0 if it locks needed dock; paid independent15 or preserving rebind20 within actual added action window.",
+  "bundle_sha256": "773b6851412a9022d13689f37a8299521f89f6b915f69af4cebb18d682aa8822",
+  "bytes": 13278,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
