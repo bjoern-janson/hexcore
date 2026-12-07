@@ -1,0 +1,11 @@
+{
+  "ident": 2969,
+  "slug": "older-physical-motion-traces-can-carry-useful-mark",
+  "verdict": "Short bounded count signature sufficient; coarse markers have exact ambiguity",
+  "bundle_sha256": "b51492d26a609a9d57d76bcbadcfbeb53ef90c3e35e93c3309f04176125c60b7",
+  "bytes": 11473,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

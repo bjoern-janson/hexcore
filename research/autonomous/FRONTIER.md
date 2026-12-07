@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2968](experiments/2968-tiny-early-mark-keeps-late-placement-options/)
+- Latest study: [2969](experiments/2969-older-physical-motion-traces-can-carry-useful-mark/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `bc8b4317bd82aea99f28b5dd5e6d8f9da7df364ac091c6aa46ac77014a634828`
+- Latest evidence SHA-256: `b51492d26a609a9d57d76bcbadcfbeb53ef90c3e35e93c3309f04176125c60b7`
 
-A timely three-position old mark fully identifies the relevant residual class under the site constraint; the same late record misses placement benefit.
+Integer visit counts in bounded earlier movement can encode the useful pose without separate read; first/last and parity count alias even initially.
 
-**Next study 2969:** Can ordinary older movement itself supply this physical mark from local motion traces, and what information or genuine first act is essential?
+**Next study 2970:** Freeze C297 matched comparison, then test one real extra required return trip restoring material pose but changing physical traces. Check whether honest boundary-local cancellation can save a useful compact record.
