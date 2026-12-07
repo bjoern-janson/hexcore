@@ -1,0 +1,11 @@
+{
+  "ident": 3285,
+  "slug": "native-held-invariant-output-allows-live-rewire",
+  "verdict": "A genuinely invariant output can stay live while its sensing route changes",
+  "bundle_sha256": "e044cdf953cbb7fb5df6217e1df594b874d9fc6eeebf742f10e8deea89cc3261",
+  "bytes": 11619,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
