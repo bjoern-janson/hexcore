@@ -1,0 +1,11 @@
+{
+  "ident": 3007,
+  "slug": "native-role-donor-late-output",
+  "verdict": "Role rather than named gets1584 vs1008 reties, full288 vs144; 1296 valid retie but no full later program.",
+  "bundle_sha256": "0bc87f199890317e6b75de376e5119145c78696bb8309a619f4039c7efb6adf3",
+  "bytes": 30976,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
