@@ -1,0 +1,11 @@
+{
+  "ident": 2799,
+  "slug": "old-actuator-spend-narrows-future",
+  "verdict": "Ordinary causal allocation cannot combine incompatible per-world schedules.",
+  "bundle_sha256": "d3aa5ddeb3c879e83d375b5c76d7da4ba8f6b46148ed5ea0d88e9f1c5a5fb817",
+  "bytes": 10248,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

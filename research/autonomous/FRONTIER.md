@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2798](experiments/2798-old-work-reveals-and-spends/)
+- Latest study: [2799](experiments/2799-old-actuator-spend-narrows-future/)
 - Latest consolidation: [279](consolidations/279.md)
-- Latest evidence SHA-256: `dc6b1c5a0896649cf84399285e0493ce5a0681c8e2e3441c587056bd53cbd5bc`
+- Latest evidence SHA-256: `d3aa5ddeb3c879e83d375b5c76d7da4ba8f6b46148ed5ea0d88e9f1c5a5fb817`
 
-Same-work receipt adds 32 joint successes over separate probes; 162 truthful-output cases are still physically impossible even fully informed.
+26 scope-wise oracle gains do not form causal policies when old actuation irrevocably spends a resource before the actual role is disclosed.
 
-**Next study 2799:** If old work has several actually available actuator routes, test selecting among them without predicting the later role. Compare actual cue timing and reserve exhaustion; then test physically returning a spent-looking actuator only where real custody permits.
+**Next study 2800:** Freeze C280 matched old/forward analysis, then compare actual physical reusability after old service to irreversible spend, delayed return and an unbacked return claim.
