@@ -3038,3 +3038,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2672 | Task-sufficient real load | Pair difference controls all trims despite hidden parts; actual stronger use cannot borrow inference. Ordinary ties, 96 exact scopes. |
 | 2673 | Real common-part drift | Bounded real drift can make 57/63 exact relations unknowable yet all 63 safely correctable. Genuine fresh repeat helps larger drift at cost. |
 | 2674 | Real contingent correction | Myopic safe first choice can block lawful later action; actual old residual plus prepared remaining movement changes reachable policies. Ordinary ties. |
+| 2675 | Real reverse stock | Do not keep actual charged reverse buffer under free inherited-setting assumption; lower initial lawful position achieves every possible spring gain in same scope. 288 checked. |
