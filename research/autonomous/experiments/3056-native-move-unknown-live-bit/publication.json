@@ -1,0 +1,11 @@
+{
+  "ident": 3056,
+  "slug": "native-move-unknown-live-bit",
+  "verdict": "Direct old copy H3 movable4 vs paid read0 given actual headroom; exact truth8, real missing geometry defeats; ordinary DMA equivalent.",
+  "bundle_sha256": "e54442f0c56c2f7c47191724ed127da91128e8e48f113e50e0b05bd548707960",
+  "bytes": 11513,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3055](experiments/3055-native-physical-copy-on-divergence/)
+- Latest study: [3056](experiments/3056-native-move-unknown-live-bit/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `9e37c2bb3973d1654832ac390f628f52eeb0f63cd047a75598aea7249281d012`
+- Latest evidence SHA-256: `e54442f0c56c2f7c47191724ed127da91128e8e48f113e50e0b05bd548707960`
 
-Sharing true current equal data is possible but split consumes actual hardware, time and spare. First-best can be worse for true future continuation.
+Same live old value can physically move without a numerical report using genuine non-destructive path, while missing reach defeats.
 
-**Next study 3056:** Can a simultaneous true old output move to another cell without learning its data, via real non-destructive copy? Compare current source capability, explicit read/write, and genuinely unavailable copy reach while prior output remains live.
+**Next study 3057:** Test whether the only independent source unit can be freed by physically phased handoff at a genuine existing output draw; distinguish true transient relative capacity from heat/lag/unpaid fanout.
