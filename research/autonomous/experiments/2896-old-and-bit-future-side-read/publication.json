@@ -1,0 +1,11 @@
+{
+  "ident": 2896,
+  "slug": "old-and-bit-future-side-read",
+  "verdict": "The true AND alone doesn't identify either branch; timely physical read and orthogonal bit rescue all tested classifications.",
+  "bundle_sha256": "5f055da5d6b2c338f3d5606e86a09f87eba4848e523ee2de94841046ec9d9de8",
+  "bytes": 6663,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
