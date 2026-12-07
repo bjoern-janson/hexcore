@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3213](experiments/3213-native-local-dangling-material-reuse-without-ranking/)
+- Latest study: [3214](experiments/3214-native-dormant-material-equivalence-under-new-operations/)
 - Latest consolidation: [321](consolidations/321.md)
-- Latest evidence SHA-256: `e38741a4b5309886cacd88ccb632faab3f8d7ee37f3ad16c6faa98721b21d0c0`
+- Latest evidence SHA-256: `807671bc1a9f570355a42c6fb8bbf5dee8d14dd8f762910611619c00d4c61b09`
 
-Physical local dangling reuse can monotonically extend fixed nonremoving topology in this scope without a ranking. Comparison does not establish best subset under new action sets.
+Physical states equivalent for every allowed old contact can diverge once one actual mate becomes reachable. Logical compression is not physical erasure.
 
-**Next study 3214:** Use exact transducer equivalence to test which dormant physical distinctions are indistinguishable now under restricted old encounter languages and whether true added operations split those classes.
+**Next study 3215:** Try requiring actual present fit before local reclaim versus eager safe unpaired reuse, and measure regret from future unannounced mates and the true cost of getting fit evidence.

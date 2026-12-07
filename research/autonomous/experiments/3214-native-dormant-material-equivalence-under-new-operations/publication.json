@@ -1,0 +1,11 @@
+{
+  "ident": 3214,
+  "slug": "native-dormant-material-equivalence-under-new-operations",
+  "verdict": "True dormant-state equivalence is conditional on authorized operation family",
+  "bundle_sha256": "807671bc1a9f570355a42c6fb8bbf5dee8d14dd8f762910611619c00d4c61b09",
+  "bytes": 15072,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
