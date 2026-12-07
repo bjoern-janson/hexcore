@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3315](experiments/3315-native-local-cancellation-can-remove-need-to-know-original-pairs/)
+- Latest study: [3316](experiments/3316-native-fair-old-contacts-do-not-guarantee-passive-cancellation/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `f70d0e7894f53b406334c70055eba62d733724464cbf6c26cf351d2ca01206e3`
+- Latest evidence SHA-256: `5a4096486099889d0e553c811a7bdf2476c2383291ac6e72b905ff9ecff2d53d`
 
-Anonymous physical boundary correction succeeds in 2,211 exact cases where original separately labeled routes cannot. It is cheaper in 5,973 common-success cases; provenance-sensitive objectives are separate.
+Mandatory accept-cancel almost never robust in true fair old schedules, while ordinary permission to wait matches offline guarantee after two blocks for all tested even placements.
 
-**Next study 3316:** Use genuine continuing old contact opportunities instead of global planned paired travel. Test whether passive local annihilation converges and whether a real local ability to wait expands certified robust scope.
+**Next study 3317:** Trade global opportunity prediction for a real fixed local tree orientation and test whether ordinary by-direction movement suffices, measuring real writes and setup/coverage scope.

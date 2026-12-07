@@ -1,0 +1,11 @@
+{
+  "ident": 3316,
+  "slug": "native-fair-old-contacts-do-not-guarantee-passive-cancellation",
+  "verdict": "Every edge being useful does not guarantee passive repair converges",
+  "bundle_sha256": "5a4096486099889d0e553c811a7bdf2476c2383291ac6e72b905ff9ecff2d53d",
+  "bytes": 5865,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
