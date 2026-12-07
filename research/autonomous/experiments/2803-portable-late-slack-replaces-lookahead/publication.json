@@ -1,0 +1,11 @@
+{
+  "ident": 2803,
+  "slug": "portable-late-slack-replaces-lookahead",
+  "verdict": "Ordinary monotone exchange plus physically portable capacity accounts for all recovered scopes.",
+  "bundle_sha256": "3e3e1b688889afee18cbe563ec0adf2ca0222417fe246944734d67c20cf4c45a",
+  "bytes": 66243,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

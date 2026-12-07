@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2802](experiments/2802-early-scaffold-spends-later-vacancy/)
+- Latest study: [2803](experiments/2803-portable-late-slack-replaces-lookahead/)
 - Latest consolidation: [280](consolidations/280.md)
-- Latest evidence SHA-256: `015f8c718eeb3e2997efa8aaf7d825207f8abe170f52dadcaa3ec0512acd487e`
+- Latest evidence SHA-256: `3e3e1b688889afee18cbe563ec0adf2ca0222417fe246944734d67c20cf4c45a`
 
-A fastest first route covers 4533 real late sites. Best blind early extra preparation adds no pooled scope; target-specific early preparation adds 133 at real material cost.
+A genuinely movable early slot recovers all 133 previous lookahead-only target cases, matching the carryover oracle with no added total placements. The physical late capacity is essential.
 
-**Next study 2803:** Can postponing optional first scaffolds instead remove the lookahead requirement when unused late authority can carry over? Verify monotone commute proof, same total paid tile budget, and genuine fixed late-window defeat.
+**Next study 2804:** Challenge the commute under genuine old service contention or eroding contacts: if an early clock opportunity cannot be carried, does a real supported temporary or shared action recover the gap? Match nonmonotone state and ordinary scheduling, with actual concurrent duty.
