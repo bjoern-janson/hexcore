@@ -1,0 +1,11 @@
+2831 e1ae77e52746366e00c6961000ed145ea681df6c Independent exact RC solutions, bounded line intervals, physical current attribution and real row-rank evidence match all cases.
+2832 5a92653d287178d71553eac0ddd82e7808bfa035 Independent closed-form RC and synthetic basis response verify inherited-state observability, retrospective receipt, and fixed-row controls.
+2833 83da0e6ed396d9542737eafad2382b4dbd712add Independent closed-form active trajectories and direct factor compositions verify readiness, memory and physical costs.
+2834 9b791d6db065dee7d6d35047ea24c3d9347263bc Independent exact matrix powering verified every matched static and real switched schedule, plus the distinct signed and stock controls.
+2835 9ce8310685aa1f3bd078bf1714152bcd38b4c9bf Independent exact common/difference recurrence matches all nonlinear trajectories and scored witnesses.
+2836 a7f8a08347bb0251f48ec691ea69dec7633e5235 Independent exact impulse-response bounds and schedule combinatorics verify all signed action, time and old-service rows.
+2837 8d0e477762e1cecdcd52a51748ee56d7c4ec3534 Independent exact interval assignment and closed modal envelope reproduce all real old-work and charge optima.
+2838 0a5981f31d2971b55a19d5c23645ca41b3ef8535 Independent tick-wise old-job search and exact shared-continuation joining verify counts, times and minimum worst workload.
+2839 b653695ae1bd175abeaad915e72c6690dce2fb7e Exact backward integer scheduling verifies every old and combined readiness optima independently.
+2840 876be62fbd495123f9423125dd15a7982fe078ba Independent exact interval margins and old discrete placements verify both matched comparisons and every receipt.
+Verified 10 pinned files; all ten independent archive replays passed.

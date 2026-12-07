@@ -1,0 +1,47 @@
+{
+  "commit": "de49c44c05719eb91cc6775b318962ab811d19a2",
+  "tree": "7f5057d910eec52bdf4ac17301c569f63b744283",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2831-aggregate-rank-from-real-loads/evidence.zip",
+      "git_blob_sha1": "e1ae77e52746366e00c6961000ed145ea681df6c"
+    },
+    {
+      "path": "research/autonomous/experiments/2832-physical-node-as-hidden-equation/evidence.zip",
+      "git_blob_sha1": "5a92653d287178d71553eac0ddd82e7808bfa035"
+    },
+    {
+      "path": "research/autonomous/experiments/2833-passive-isolation-vs-old-standby/evidence.zip",
+      "git_blob_sha1": "83da0e6ed396d9542737eafad2382b4dbd712add"
+    },
+    {
+      "path": "research/autonomous/experiments/2834-positive-transport-ready-average-bound/evidence.zip",
+      "git_blob_sha1": "9b791d6db065dee7d6d35047ea24c3d9347263bc"
+    },
+    {
+      "path": "research/autonomous/experiments/2835-nonlinear-passive-mixed-envelope/evidence.zip",
+      "git_blob_sha1": "9ce8310685aa1f3bd078bf1714152bcd38b4c9bf"
+    },
+    {
+      "path": "research/autonomous/experiments/2836-intermittent-signed-work-budget/evidence.zip",
+      "git_blob_sha1": "a7f8a08347bb0251f48ec691ea69dec7633e5235"
+    },
+    {
+      "path": "research/autonomous/experiments/2837-retimed-old-work-signed-authority/evidence.zip",
+      "git_blob_sha1": "8d0e477762e1cecdcd52a51748ee56d7c4ec3534"
+    },
+    {
+      "path": "research/autonomous/experiments/2838-spare-power-receipt-contingency/evidence.zip",
+      "git_blob_sha1": "0a5981f31d2971b55a19d5c23645ca41b3ef8535"
+    },
+    {
+      "path": "research/autonomous/experiments/2839-terminal-duty-physical-residual-port/evidence.zip",
+      "git_blob_sha1": "b653695ae1bd175abeaad915e72c6690dce2fb7e"
+    },
+    {
+      "path": "research/autonomous/experiments/2840-old-discharge-exports-readable-sign/evidence.zip",
+      "git_blob_sha1": "876be62fbd495123f9423125dd15a7982fe078ba"
+    }
+  ]
+}

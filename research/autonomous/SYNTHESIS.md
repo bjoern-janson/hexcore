@@ -501,3 +501,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### Hold actual antecedents fixed before treating a capability as intrinsic
 [Consolidation 283](consolidations/283.md) separates online authority from trained pose, counted cost from apparent feasibility and exact physical evidence from a bounded task pass. An ordinary local phase read can cancel the desired timing signal; one valid physical conservation relation can remove a second measurement but makes correction depend on that law remaining true. Repeat performance can rise at the expense of reversal without more joint readiness.
+
+### The operation that erases a distinction can be its last usable source
+[Consolidation 284](consolidations/284.md) shows that the physical old current can sometimes export a signed distinction before both live nodes become terminally correct and uninformative. Ordinary readout plus one retained bit suffices in the tested cases; pooled effects, weak sensing or a late sampler miss it. Real positive relaxations also enforce a bound between common readiness and retained signed contrast in the same passive medium. Known weighting history, resolution, actual port authority and retained identity remain conditions, not extra credit.
