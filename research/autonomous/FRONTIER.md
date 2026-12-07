@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3216](experiments/3216-native-causal-score-versus-union-of-physical-options/)
+- Latest study: [3217](experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/)
 - Latest consolidation: [321](consolidations/321.md)
-- Latest evidence SHA-256: `8cdbf04f308d80049e7a4106fec010da32c41b90e5dc7361fa45119dfb4ae4b0`
+- Latest evidence SHA-256: `b36973c689239daef28c7f7855d1527410d63d6b0f559c043a32ea6a3737fb27`
 
-Exact value-equivalent causal decisions need not preserve all supported scopes. A literal forced early choice and two different benchmarks separate unknown contact from true joint stock impossibility.
+Paid local hinge changes physical configuration but not residual absolute-joint reach in this model. Added automatically seating material can remove baseline options.
 
-**Next study 3217:** Try genuine neutral mount of the one same physical clip at local node so actual later request may select one bracket without copying it. Charge hardware and handover through live old duty.
+**Next study 3218:** Try actual fifth clip in dormant physical reserve with optional paid release or fit-triggered genuine closure. Distinguish loss of earlier policy simulation from true resource monotonicity.

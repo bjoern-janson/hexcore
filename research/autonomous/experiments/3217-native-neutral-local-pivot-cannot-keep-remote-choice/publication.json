@@ -1,0 +1,11 @@
+{
+  "ident": 3217,
+  "slug": "native-neutral-local-pivot-cannot-keep-remote-choice",
+  "verdict": "Neutral local geometry cannot defer a remote detachment; automatic material changes available actions",
+  "bundle_sha256": "b36973c689239daef28c7f7855d1527410d63d6b0f559c043a32ea6a3737fb27",
+  "bytes": 9684,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
