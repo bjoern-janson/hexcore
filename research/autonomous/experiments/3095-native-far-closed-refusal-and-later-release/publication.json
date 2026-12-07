@@ -1,0 +1,11 @@
+{
+  "ident": 3095,
+  "slug": "native-far-closed-refusal-and-later-release",
+  "verdict": "True far lock suppresses wasted holding under immutable rules; actual allowed later lock release reveals lost short continuations.",
+  "bundle_sha256": "5e186fad85b272eaa863668d90642cebe7f9b170642d42ae8b56d6f4276e0213",
+  "bytes": 92158,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

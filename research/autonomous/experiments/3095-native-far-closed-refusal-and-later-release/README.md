@@ -1,0 +1,5 @@
+# Study 3095 — A correct refusal under today's operations can discard tomorrow's working half
+
+With closed old bridges immutable, a true far closed-lock reading reduces dormant endpoint occupation from 1,146 to 292 endpoint-ticks while keeping the same final 297 closed bridges and 1,188 next short deliveries. It consumes 368 actual status reads, so neither sensing nor infrastructure is free. The same ordinary admission controller ties. An honest one-tick-late read needs 385 endpoint-ticks and 93 actual cancellations, not the same scope as rejecting before storing. Local closed occupancy does not substitute for the far reading.
+
+Allow actual old completion to release closed links at the two frozen ticks and the law changes: the same lock-specific policy leaves 276 closed bridges versus 277 without suppression, and the next short-delivery count is 1,110 versus 1,115. Those are net differences over the same workloads, not a claim that every refusal harmed. The truthful current lock did not guarantee permanent obstruction once the operation set included an old release. Preserve the distinction between an immutable obstruction and a current state.
