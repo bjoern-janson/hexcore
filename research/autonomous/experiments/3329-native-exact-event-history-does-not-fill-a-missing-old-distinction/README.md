@@ -1,0 +1,3 @@
+# Study 3329 — Complete event history cannot fill a missing initial distinction
+
+After a real full old sweep, a motion flag is not an unconditional record of old Y. Across 2,232 finite material and toggle histories, separate true toggle parities match the full chronological event log for tight corrective decisions. Both leave 690 histories in groups where neither doing nothing nor calling Q is guaranteed. An actually read endpoint category reduces that count to 450 but not zero. A truthful old Y value plus actual Y toggle parity, or a genuine current Y read, resolves all. Shared event parity and omitted channels do not supply scope. These are counts of repeated finite branches, not physical rates.
