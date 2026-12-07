@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3318](experiments/3318-native-first-authentic-visit-can-build-correction-orientation/)
+- Latest study: [3319](experiments/3319-native-interior-bridge-does-not-release-a-root-bound-marker/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `7324f007bbb0acbe2887c8a42deba0614ef9df7693663fb866f973cd2999e141`
+- Latest evidence SHA-256: `657b1e3304b40480a5d871f7e33048eeb2fc53377d5d9c42dfa833f18fb4a4a6`
 
-Genuine first-contact binding provides direction exactly on the actually visited reachable structure. Full single-root coverage guarantees even correction, whereas independently born roots can strand odd subtotals despite total coverage.
+Direct formed gates merge 272 of 480 bridge/lock conditions. A genuine allowed reroot rescues 104, but actual root-ward orientation leaves the rest stranded under locks.
 
-**Next study 3319:** Allow a real later work contact to bridge two independent formed roots. Test root-to-interior and interior-to-interior contacts, and whether actual route reversals, not mere graph connectivity, are needed to unite parity.
+**Next study 3320:** Keep the same actual bridge and expose it before versus after original aggregation. Can a true old crossing catch the marker while still physically in reach, without reversing old contacts?

@@ -1,0 +1,11 @@
+{
+  "ident": 3319,
+  "slug": "native-interior-bridge-does-not-release-a-root-bound-marker",
+  "verdict": "A real bridge can connect the forests without releasing their actual root markers",
+  "bundle_sha256": "657b1e3304b40480a5d871f7e33048eeb2fc53377d5d9c42dfa833f18fb4a4a6",
+  "bytes": 9955,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
