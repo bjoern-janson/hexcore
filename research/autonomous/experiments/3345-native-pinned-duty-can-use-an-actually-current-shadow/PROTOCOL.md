@@ -1,0 +1,2 @@
+# Study 3345 — A real spare witness can leave the live member pinned, but only if it stays aligned
+Advance the mounted writer/logger layer: the primary B member must maintain its old absolute duty. Test whether a genuine auxiliary moved by old work can later convey signed calibration with no new observation of B, and what missed real events do to that right. Strong same-resource replica and calibrated read/write controls apply.

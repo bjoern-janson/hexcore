@@ -1,0 +1,12 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3344.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Literal independent shadow path, co-seat, pinning and retained-pointer history checked all seven arms.

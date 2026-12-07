@@ -1,0 +1,11 @@
+{
+  "ident": 3345,
+  "slug": "native-pinned-duty-can-use-an-actually-current-shadow",
+  "verdict": "A pinned old duty can keep running while a real current shadow calibrates its archive",
+  "bundle_sha256": "b4f949eba5073ccda25ae8212c4a017d2e5bfa07c29036a77638aa166270b478",
+  "bytes": 7514,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
