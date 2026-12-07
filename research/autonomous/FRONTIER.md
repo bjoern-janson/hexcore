@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3048](experiments/3048-native-serialized-scope-epoch/)
+- Latest study: [3049](experiments/3049-native-source-resolve-late-clause/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `65cddfe0ccd482316cad55cf2d33a61aaae092c41d9f1b34796d18af3333777a`
+- Latest evidence SHA-256: `5cb9b9e1950db868a36f4e29cae45084d34dbd250e1f02848eba98f670937721`
 
-Time and coherent capture replace real third state only with paid architecture. Genuine covering sign scope can make absence irrelevant in another family.
+One bit at source can replace scope if it already has correct local computation; independently chosen later meanings can be physically underobserved.
 
-**Next study 3049:** Check if actual sender-side fallback can resolve a named target before one bit is sent, and where independent later target or missing local drive forces a larger physically accessible code.
+**Next study 3050:** Run the frozen prospective actual stored product/complement pair and matched retrospective physical fallback drive ablation before Consolidation 305. Demand comes after raw-source cut.

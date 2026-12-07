@@ -1,0 +1,11 @@
+{
+  "ident": 3049,
+  "slug": "native-source-resolve-late-clause",
+  "verdict": "With true fallback and early clause one bit reaches86/96; late independent clause63 with no receiver raw,85 with it; wider signal cannot fix genuine access loss.",
+  "bundle_sha256": "5cb9b9e1950db868a36f4e29cae45084d34dbd250e1f02848eba98f670937721",
+  "bytes": 10032,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
