@@ -1,0 +1,11 @@
+{
+  "ident": 3075,
+  "slug": "native-true-meter-wrong-scope",
+  "verdict": "Truthful total loses all27 code-size benefits with same102 actual feasibility; true debit drops feasibility74.",
+  "bundle_sha256": "649f504a09b4fb0759dda828015262262ffd62bdfb14c0f108fc9199e247b067",
+  "bytes": 18714,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
