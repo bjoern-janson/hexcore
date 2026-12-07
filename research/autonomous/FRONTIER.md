@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2882](experiments/2882-unload-formed-true-bridge-length/)
+- Latest study: [2883](experiments/2883-trimmed-strip-joint-berth-loss/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `cd15bbb23b878827987c5c60f30a65d6bbb6fa17c9e6d1e71208405d4b99673c`
+- Latest evidence SHA-256: `939394917fde91979adb27ebe01f091902be6d86044923d5724e594d13125469`
 
-One bridge spanning actual earlier unloads matches all 804 elapsed full-strip successes at width 2. Unused middle dead ends genuinely removable for one packet; short bridge defeats some.
+Same strip removal that preserved every single-job time loses two-package concurrent capacity despite strongest explicit wait/scheduling baseline. Overhang is actual passing space.
 
-**Next study 2883:** Hold simultaneous independent new obligations after same earlier work; test whether the removed dead ends become actual passing/standby bays, including controlled delayed admission and exact matched planning.
+**Next study 2884:** Can one genuinely installed side berth retain both-direction timed scope, or do different time-critical workloads require it on opposite edges?

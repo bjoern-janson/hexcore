@@ -1,0 +1,11 @@
+{
+  "ident": 2883,
+  "slug": "trimmed-strip-joint-berth-loss",
+  "verdict": "194 vs 78 simultaneous opposite successes by 8 on full/trimmed; prior single-job equivalence fails at true joint work.",
+  "bundle_sha256": "939394917fde91979adb27ebe01f091902be6d86044923d5724e594d13125469",
+  "bytes": 24077,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
