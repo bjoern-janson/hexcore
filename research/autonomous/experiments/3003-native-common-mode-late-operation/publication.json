@@ -1,0 +1,11 @@
+{
+  "ident": 3003,
+  "slug": "native-common-mode-late-operation",
+  "verdict": "All16 deterministic one-bit maps cannot preserve both; XOR recovers either with real other, but busy physical output and repeated dual-write remain actual requirements.",
+  "bundle_sha256": "d810f708dece344ff07ea527c55042c2cea19d6213fb79cf9f52f55fb96ce6d0",
+  "bytes": 11652,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

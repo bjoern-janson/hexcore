@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3002](experiments/3002-native-correlated-source-restore-repeat/)
+- Latest study: [3003](experiments/3003-native-common-mode-late-operation/)
 - Latest consolidation: [300](consolidations/300.md)
-- Latest evidence SHA-256: `42b3a0639981f7894027a1ad7a2361056bd850a26f65bb8339332872f10a224d`
+- Latest evidence SHA-256: `d810f708dece344ff07ea527c55042c2cea19d6213fb79cf9f52f55fb96ce6d0`
 
-Actual equal sources can replace shared line but forced equality erases an independent bit; actual recovery exposes incompatibility of next repeat without new line or existing common source.
+Reusing live bus common mode supplies one retained distinction. It cannot grant independent old values and physical future operation power without true extra side/access.
 
-**Next study 3003:** Can the physical live parity bus's rewritable common mode carry the surrendered bit without extra storage, and which truly unknown later physical operations fail when an old common-mode bit is no longer retained?
+**Next study 3004:** Can an already useful physical compensation line substitute for genuinely simultaneous writes across multiple live old duties, or does held occupancy/syndrome mismatch restore the power requirement?
