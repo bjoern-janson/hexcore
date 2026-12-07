@@ -1,0 +1,11 @@
+{
+  "ident": 2943,
+  "slug": "first-fit-changes-affordable-distinction",
+  "verdict": "Same-width code and real fitting feedback choose affordable contingent repairs",
+  "bundle_sha256": "e4429aa2280f8628554dc85784bc9d32899ff85d0a8a0d7a93f9525ae30d7f8d",
+  "bytes": 18516,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
