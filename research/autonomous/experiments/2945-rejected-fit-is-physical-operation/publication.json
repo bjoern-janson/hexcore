@@ -1,0 +1,11 @@
+{
+  "ident": 2945,
+  "slug": "rejected-fit-is-physical-operation",
+  "verdict": "True diagnosis can advance, trap, or lose actual material",
+  "bundle_sha256": "4377d8b665787660498a29c3091ad2170248b27b51b6e3795df04373b764681c",
+  "bytes": 13150,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
