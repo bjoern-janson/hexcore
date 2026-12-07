@@ -1,0 +1,11 @@
+{
+  "ident": 2991,
+  "slug": "native-order-alias-role-repair",
+  "verdict": "H4 role-pair 216/216 vs named no-read 0/216; paid read restores by H8. Two named outputs additionally require genuine new connector.",
+  "bundle_sha256": "bd03f25912164aca3b15c835beb4705117d9b3965506eccebd190c34e2e0d26c",
+  "bytes": 14385,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
