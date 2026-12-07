@@ -1,0 +1,11 @@
+{
+  "ident": 2674,
+  "slug": "real-contingent-correction",
+  "verdict": "Ordinary identical matches; cue and controlled remaining movement both matter.",
+  "bundle_sha256": "84bf54c37b5ef55473d204eace7f2e60961c8cad4bf4f94667768b29d27b20f7",
+  "bytes": 11585,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
