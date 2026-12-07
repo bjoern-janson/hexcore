@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 65,792 early functions in each matched survivor regime independently replayed from literal allowable decision-tree truth tables.
