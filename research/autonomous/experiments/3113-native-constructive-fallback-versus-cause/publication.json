@@ -1,0 +1,11 @@
+{
+  "ident": 3113,
+  "slug": "native-constructive-fallback-versus-cause",
+  "verdict": "Recovery scope fixture exact: diagnosis adds no guarantees; independently formed real route gives ability, and same-failure prefix removes contingency machinery.",
+  "bundle_sha256": "968ed9671d0e9b7f1bc527e6df2e47639fb239b64e74c6a463ff41f687b3806a",
+  "bytes": 95494,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
