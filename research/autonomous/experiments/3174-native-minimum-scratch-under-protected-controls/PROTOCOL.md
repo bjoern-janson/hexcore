@@ -1,0 +1,2 @@
+# Study 3174 — Minimal prepared scratch changes when old data must stay physically readable
+Study 3173 found one known-empty line sufficient for the conservative foil by temporarily moving a control bit. Keep the same actual data target and ordinary native hardware, then require x2, x3, or both control lines remain physically live on all valid inputs. Test whether faster/leaner construction still holds, prove any restricted minimum, and compare actual paid storage and control rather than reading a duplicate as the original.

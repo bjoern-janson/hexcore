@@ -1,0 +1,11 @@
+{
+  "ident": 3174,
+  "slug": "native-minimum-scratch-under-protected-controls",
+  "verdict": "One prepared line is impossible under both continuously protected controls by affine layer-sign proof; two equal even unknown sites suffice with real route.",
+  "bundle_sha256": "b7a2501b9b9f295a07ec2855f65941880fcc1a4126ab6b46d0007d8aeaaad02b",
+  "bytes": 11546,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

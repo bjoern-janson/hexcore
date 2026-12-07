@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3173](experiments/3173-native-prepared-auxiliary-conservative-construction/)
+- Latest study: [3174](experiments/3174-native-minimum-scratch-under-protected-controls/)
 - Latest consolidation: [317](consolidations/317.md)
-- Latest evidence SHA-256: `25430508e536c12ab27d4d3c87892c288697a39c309123ed80e3fe8a67ef526f`
+- Latest evidence SHA-256: `b7a2501b9b9f295a07ec2855f65941880fcc1a4126ab6b46d0007d8aeaaad02b`
 
-Actual initialized line can realize conservative foil when data control can temporarily move; one-hot scratch-only route preserves untouched controls at price.
+One clean bit is insufficient under both live raw controls, two physically equal sites suffice without knowing their value. Real preparation/actuation authority stays priced.
 
-**Next study 3174:** Require verified continuous old raw x2/x3 access separately and together. Try a truly two-empty-line constructive bypass and derive matched lower bound for one prepared line under both old observations.
+**Next study 3175:** Try deriving the same prepared equality from genuinely completed old receipts rather than initializing either bit. Test equal-by-causal-snapshot, false stale identity, active old receipt ownership and equal ordinary conservative executions.
