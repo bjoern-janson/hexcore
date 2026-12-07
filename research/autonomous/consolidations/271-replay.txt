@@ -1,0 +1,11 @@
+2701 daf2ea1f79edcc0fdf52f280f7ff5799f76f670f Verified all 80 aggregated strata by exact middle-coordinate relabeling; 93,312 complete histories, 373,248 saved prefixes.
+2702 3dcddcabdc78a7c092891627a19be56c7f730b04 Independently checked 384 reverse-law kernels and all 480 aggregate conservation/certification records.
+2703 27bfd43fefd9806643920792a9401613803f1895 Verified 4464 complete scopes via old/new permutation history witnesses.
+2704 9f1a96519cd66684f45a24a9292580ace6c07238 Checks reproduce every aggregate and directly verify the three-witness ambiguity, physical inverse and paid actual-coordinate read in 34560 scopes.
+2705 2060e3a99e29b1839375b7fc9f4d9e4a5c83d6f7 Verified 192 grouped scopes by independent token-position motion and known-permutation relabeling.
+2706 59ccb7e39e7d49ba1917bbb7659dac6bc30d04a2 Verified 1536 grouped scopes by independent token-slot simulation; a guaranteed swap stage provides parity, so one actual position already identifies a ternary permutation.
+2707 124592b1306e7777dbaeeed61123a84cc5ec198f Verified 1134 grouped scopes and 378 actual topology-change groups using independent minimum swap distance plus parity padding.
+2708 27a639e066b4acf65ff504193afb28b543034bce Verified 96 grouped scopes by independent explicit local-order/actual exchange enumeration; any compatible custody permits all 36 within-bank slot assignments.
+2709 e8349ca3bdfd1316e6ae006a1ebc0ee6bad81ff3 Independently verified 24 grouped decision scopes by enumerating actual memberships, legal correct route assignments and committed per-bank capacities.
+2710 616a2cd553e6fb0cc84238e0b68101b39951381a Independently checked 1536 grouped continuing-service cases with exact current names, actual occupied port and independent accepted reserve.
+Verified 10 pinned files; all ten independent archive replays passed.

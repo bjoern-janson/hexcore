@@ -1,0 +1,2 @@
+retro checked 8 registered pairs; totals: 324 1620 540 10800
+forward checked 8 registered pairs; totals: 6480 10800 10800 10800

@@ -1,0 +1,47 @@
+{
+  "commit": "7e799e28601514fa542e32a87af5998512e079b4",
+  "tree": "5c2f1910bad542be515ddcf2a9fb99b72351685d",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2701-writable-phase-transducer/evidence.zip",
+      "git_blob_sha1": "daf2ea1f79edcc0fdf52f280f7ff5799f76f670f"
+    },
+    {
+      "path": "research/autonomous/experiments/2702-physical-rebind-envelope/evidence.zip",
+      "git_blob_sha1": "3dcddcabdc78a7c092891627a19be56c7f730b04"
+    },
+    {
+      "path": "research/autonomous/experiments/2703-consumed-change-permit/evidence.zip",
+      "git_blob_sha1": "27bfd43fefd9806643920792a9401613803f1895"
+    },
+    {
+      "path": "research/autonomous/experiments/2704-stroke-versus-change-scope/evidence.zip",
+      "git_blob_sha1": "9f1a96519cd66684f45a24a9292580ace6c07238"
+    },
+    {
+      "path": "research/autonomous/experiments/2705-physical-co-motion-compensation/evidence.zip",
+      "git_blob_sha1": "2060e3a99e29b1839375b7fc9f4d9e4a5c83d6f7"
+    },
+    {
+      "path": "research/autonomous/experiments/2706-marker-parity-and-live-role/evidence.zip",
+      "git_blob_sha1": "59ccb7e39e7d49ba1917bbb7659dac6bc30d04a2"
+    },
+    {
+      "path": "research/autonomous/experiments/2707-parity-scale-and-access/evidence.zip",
+      "git_blob_sha1": "124592b1306e7777dbaeeed61123a84cc5ec198f"
+    },
+    {
+      "path": "research/autonomous/experiments/2708-productive-exchange-custody/evidence.zip",
+      "git_blob_sha1": "27a639e066b4acf65ff504193afb28b543034bce"
+    },
+    {
+      "path": "research/autonomous/experiments/2709-contact-selected-custody/evidence.zip",
+      "git_blob_sha1": "e8349ca3bdfd1316e6ae006a1ebc0ee6bad81ff3"
+    },
+    {
+      "path": "research/autonomous/experiments/2710-managed-port-release/evidence.zip",
+      "git_blob_sha1": "616a2cd553e6fb0cc84238e0b68101b39951381a"
+    }
+  ]
+}
