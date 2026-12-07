@@ -1,0 +1,11 @@
+{
+  "ident": 2971,
+  "slug": "one-scoped-bite-and-aggregate-recover-two-work-receipts",
+  "verdict": "Actual ordered affine motion and therefore scoped undo differ from net equal old signs",
+  "bundle_sha256": "52a0566675c4b9952fd102a38940dabe0a48b300fdc9558c0ff87b9b66c97778",
+  "bytes": 37001,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
