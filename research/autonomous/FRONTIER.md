@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3065](experiments/3065-native-paid-old-progress-before-new-operator/)
+- Latest study: [3066](experiments/3066-native-minimal-incompatible-late-family/)
 - Latest consolidation: [306](consolidations/306.md)
-- Latest evidence SHA-256: `ff7f806f845050a2a013d0fde259393109ad2ba1f93c8ddeef32926fe85fbc71`
+- Latest evidence SHA-256: `87b727f78f0abef191917e769131a5b71ec9ce2ffa5e105f6b3d1af36a2581c0`
 
-Actually completing another old job can keep both later options available, at real old action and spare capacity cost. Stop tuning path variants.
+Subsets of future tasks can all pass in a physically sharp combinatorial barrier. Genuine paid choice or new rebind authority changes it, not full later role names alone.
 
-**Next study 3066:** Prove a quantitative capacity-vs-observation boundary: when every pair of future duties fits and honest old progress still cannot guarantee their conjunction from one established earlier commitment, identify the true conflicting material/resource cut.
+**Next study 3067:** Identify exact minimal real local scope observations before physical old lock when the future target actually exists, and separate this from impossible observation of an unrealized request.
