@@ -1,0 +1,4 @@
+# Study 3314 — Carry the remaining correction while you rewrite it
+A genuine reference starts at one endpoint of the retired edge. When it crosses an actual allowed contact, the same physical move flips that edge's retained bit. The reference moves to the next site and the remaining correction changes by the opposite effect. The complete current output stays correct at every tested stable step, and the marker disappears when it reaches the other endpoint. Merely moving the reference or changing the record alone does not have that guarantee.
+
+Actual hardware coupling, genuine movement access and old timing still matter. In 1,024 explicitly stratified profiles, 196 finished within five clocks; a concurrent old pulse left 25 successes at root stock one versus 57 at two. No unpriced simultaneous switch or sub-clock analog claim. Literal independent live-output replay included. See FIXTURES.md and sh replay.sh.

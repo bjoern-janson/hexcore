@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3313](experiments/3313-native-retiring-edge-history-needs-a-real-return-path/)
+- Latest study: [3314](experiments/3314-native-moving-reference-keeps-live-read-correct-during-retirement/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `ce92907d6acbe12c9c0a206e06c2a9c25ebd68adf379913a288d8f29af9039da`
+- Latest evidence SHA-256: `604245ec6e39c09eb2822ecc7fa4c55ed5f75d601be7f6ad3dccda2efa48559d`
 
-Erasing real edge history1 without altering current state costs shortest genuine return-path writes, or is impossible on a bridge under fixed origin. A newly authorized unused edge starts at zero without converting old archive.
+An actual coupled contact moves the remaining reference while flipping one physical archive bit. Uncoupled operations would expose a false intermediate; physical contention and unavailable coupled contacts limit it.
 
-**Next study 3314:** Maintain current decoded output during actual sequential write transfer. Test whether a genuine moving reference and local coupled update can replace a supplied simultaneous rewrite.
+**Next study 3315:** Allow retaining aggregate correction endpoints of multiple retired edges instead of original pairing. Test physical annihilation, genuine local coupling, protected incumbent and when independent provenance remains required.

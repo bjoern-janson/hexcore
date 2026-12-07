@@ -1,0 +1,11 @@
+{
+  "ident": 3314,
+  "slug": "native-moving-reference-keeps-live-read-correct-during-retirement",
+  "verdict": "A real moving reference can retire a bit without breaking current readout",
+  "bundle_sha256": "604245ec6e39c09eb2822ecc7fa4c55ed5f75d601be7f6ad3dccda2efa48559d",
+  "bytes": 29103,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
