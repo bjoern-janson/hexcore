@@ -1,0 +1,11 @@
+2791 6409ff779372b5b1926a3f25ada8268ea89dce7e Independent per-tick C-element and phase replay verifies all 9,072 scenarios, including stale high, late authority and both service deadlines.
+2792 d4a65d4ac1a7596830df92579c7f17e5bc2daf23 Independent overwrite and entitlement check verifies all 8,640 contexts, every useful output and real next-job deadline.
+2793 b5121b7b6bae278042520797961d498cada8914e Independent occupied-tick checks verify all 8,748 scenarios and exact matched optimal size.
+2794 4c5f4bae0589de02eb53af237802e541f993b9db Independent occupied-tick exhaustive verifier checks all 30,375 worlds, old reservations and minimal strict-order failure.
+2795 e63fe96d0947784cf524659f3f0a4be2634c915b Independent prefix-twin proof and literal cancellation/cleanup replay verify all 36 registered families.
+2796 9d13e8d86806d7d34836e9591fb417bd430b636d Independent enumerated execution traces and prefix-consistent filtering verify all committed outputs and exact minimax regret.
+2797 80a4c20e65ed80a8f25ce9bc4282390819081c2e Independent extremal-opening and information-time proof agrees with all 1,280 belief-game cases.
+2798 736812d28d2bff6920af5a8673481d5cfccf5997 Independent extremal time and actuator-authority proof verifies all 1,024 integrated old-work cases.
+2799 3e4ed128679a026dfde3bb4c9175df9f808442aa Independent chronological deadline and residual-mask inequalities verify all 1,008 worlds and all observation branches.
+2800 aec46bfd810781c42888aa64a050d3f1dec03d78 Independent per-tick authority replay verifies all 1,008 matched scopes, real return delay and no duplicated use.
+Verified 10 pinned files; all ten independent archive replays passed.

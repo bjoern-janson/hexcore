@@ -1,0 +1,47 @@
+{
+  "commit": "7b183849982d8b75c39f2ae99528a7ec87826a40",
+  "tree": "6c30274c836de3ace6afe788511fc8a289513849",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2791-actual-completion-as-live-join/evidence.zip",
+      "git_blob_sha1": "6409ff779372b5b1926a3f25ada8268ea89dce7e"
+    },
+    {
+      "path": "research/autonomous/experiments/2792-acknowledgement-retires-authority-not-data/evidence.zip",
+      "git_blob_sha1": "d4a65d4ac1a7596830df92579c7f17e5bc2daf23"
+    },
+    {
+      "path": "research/autonomous/experiments/2793-last-feasible-latch-hold/evidence.zip",
+      "git_blob_sha1": "b5121b7b6bae278042520797961d498cada8914e"
+    },
+    {
+      "path": "research/autonomous/experiments/2794-equal-holds-are-special/evidence.zip",
+      "git_blob_sha1": "4c5f4bae0589de02eb53af237802e541f993b9db"
+    },
+    {
+      "path": "research/autonomous/experiments/2795-real-rollback-replaces-forecast/evidence.zip",
+      "git_blob_sha1": "e63fe96d0947784cf524659f3f0a4be2634c915b"
+    },
+    {
+      "path": "research/autonomous/experiments/2796-promised-output-resumable-progress/evidence.zip",
+      "git_blob_sha1": "9d13e8d86806d7d34836e9591fb417bd430b636d"
+    },
+    {
+      "path": "research/autonomous/experiments/2797-nonblocking-is-not-sure-correction/evidence.zip",
+      "git_blob_sha1": "80a4c20e65ed80a8f25ce9bc4282390819081c2e"
+    },
+    {
+      "path": "research/autonomous/experiments/2798-old-work-reveals-and-spends/evidence.zip",
+      "git_blob_sha1": "736812d28d2bff6920af5a8673481d5cfccf5997"
+    },
+    {
+      "path": "research/autonomous/experiments/2799-old-actuator-spend-narrows-future/evidence.zip",
+      "git_blob_sha1": "3e4ed128679a026dfde3bb4c9175df9f808442aa"
+    },
+    {
+      "path": "research/autonomous/experiments/2800-real-actuator-return-not-forecast/evidence.zip",
+      "git_blob_sha1": "aec46bfd810781c42888aa64a050d3f1dec03d78"
+    }
+  ]
+}

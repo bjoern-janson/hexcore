@@ -1,0 +1,6 @@
+individual above baseline 26 losses 0
+returned above baseline 132 losses 0
+slower above baseline 82 losses 0
+contested above baseline 132 losses 38
+contested2 above baseline 82 losses 130
+All 1,008 matched scopes verified, separating unsupported proxy from added physical service.

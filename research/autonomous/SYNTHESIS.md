@@ -489,3 +489,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### Satisfying two phases independently does not guarantee one persistent code
 [Consolidation 279](consolidations/279.md) proves that a compelled ternary pose can create a complete nine-world union conflict between selecting a first command and retaining auditable original information afterward, despite each phase independently needing one trit. An actual funded co-motion write can recover some branches otherwise beyond the time budget. Preserve knowledge separately from executable authority, and never count the target supplied by an experiment as achieved work.
+
+### The same work can produce useful evidence and spend the authority that evidence needs
+[Consolidation 280](consolidations/280.md) integrates independently grounded asynchronous and control baselines. Causal actual work can eliminate a probe, but residual actuator reach and custody still need proof. Supported rollback can replace foresight in the optional-prefix family only if cleanup fits actual lead; real resource return can restore 132 causal options on an isolated route, but can degrade incumbent-compatible service on a shared path.
