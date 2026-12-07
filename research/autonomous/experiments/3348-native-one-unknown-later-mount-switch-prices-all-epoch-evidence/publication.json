@@ -1,0 +1,11 @@
+{
+  "ident": 3348,
+  "slug": "native-one-unknown-later-mount-switch-prices-all-epoch-evidence",
+  "verdict": "One possible later switch can require all earlier scoped values",
+  "bundle_sha256": "c81c55f873ad7ff2e31f48d21c5d9204e953ac7adc00f79872e8cf30984e3e4a",
+  "bytes": 7369,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

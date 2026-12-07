@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3347](experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/)
+- Latest study: [3348](experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `f5f6dd55802d29b205f44f728a4d750c4de9fdb4d0f5f4802a1def852d7dc1e2`
+- Latest evidence SHA-256: `c81c55f873ad7ff2e31f48d21c5d9204e953ac7adc00f79872e8cf30984e3e4a`
 
-Two scheduled physical co-observations certify 1912/2032 stable histories, not those left without useful sign. With independent remount, even perfectly known both signs leave 784/4064 unresolved if the two older sums were merged; separate epoch sums restore all with true signs.
+Five actual signed epochs need only 21 possible total labels under a fixed mount, but 3125 if one later switch can occur at any boundary across the broad gear portfolio. The exact modulo kernel gives narrower genuine exceptions, including 64 labels at width four.
 
-**Next study 3348:** Price an archive that must preserve actual signed contributions before an unknown physical mounting boundary or target width is chosen. Compare all-shared mounting, one known or unknown switch, and genuinely isolated epochs, with exact finite quotients and a proof of when rank forces retained distinctions.
+**Next study 3349:** Use materially unavailable switch boundaries rather than a forecast. Test when real locked boundaries allow lossless merging of adjacent epoch histories, which protected distinctions remain when reopening is possible, and how physical reading of actual new authority differs from retrieving erased evidence.

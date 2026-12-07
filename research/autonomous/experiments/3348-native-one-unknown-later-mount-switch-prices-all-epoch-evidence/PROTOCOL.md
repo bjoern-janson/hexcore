@@ -1,0 +1,2 @@
+# Study 3348 — One possible later reference switch can require all earlier scoped values
+Continue the actual signed-sum medium built out of independent real epochs. Separate genuine freedom in later physical remounts from a merely long sequence. Ask what standalone archive preserves all later executable total adjustments before the switch location and receiver are known. Compare exact ordinary modular kernels, explicit per-epoch retention, pooled and prefix sums. No ancestral raw-state or actual future-sign access granted to encoder.
