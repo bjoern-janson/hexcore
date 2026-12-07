@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C331-MATCHED.md: OK
+archive-3308.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 3432 literal new-edge traces and 32+32 matched controls verified by fresh coordinate recoding at each actual event.

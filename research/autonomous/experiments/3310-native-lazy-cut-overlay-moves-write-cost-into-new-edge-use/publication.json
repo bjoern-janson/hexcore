@@ -1,0 +1,11 @@
+{
+  "ident": 3310,
+  "slug": "native-lazy-cut-overlay-moves-write-cost-into-new-edge-use",
+  "verdict": "A cheap static overlay can become expensive when the newly formed edge is used",
+  "bundle_sha256": "7592ee6e3f8b606f6e4368bba3ab9578db9d3abb2aca30d444ffb100310b6e1c",
+  "bytes": 306843,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
