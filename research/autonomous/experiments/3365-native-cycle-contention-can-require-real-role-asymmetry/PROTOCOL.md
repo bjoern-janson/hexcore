@@ -1,0 +1,2 @@
+# Study 3365 — Is an externally named role actually needed from real starts?
+Continue the true relative-geometry and pending-seat stationary controller. Resolve whether the unsafe arbitrary-prefix classes under deterministic full role symmetry can be avoided by a legal controller from actual initial states. Distinguish genuine need for a tie-breaking signal from simply choosing badly earlier. Ordinary exact shared-table synthesis and direct literal replay are controls.

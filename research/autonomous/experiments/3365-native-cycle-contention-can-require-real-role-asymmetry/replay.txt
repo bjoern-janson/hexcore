@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3363.json: OK
+archive-3364.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Literal independent paths verify anonymous irreversible tie restrictions, root safety-kernel and all supplied table witnesses.

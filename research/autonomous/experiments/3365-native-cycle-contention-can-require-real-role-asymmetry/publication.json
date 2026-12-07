@@ -1,0 +1,11 @@
+{
+  "ident": 3365,
+  "slug": "native-cycle-contention-can-require-real-role-asymmetry",
+  "verdict": "Some actual coupled duties cannot be completed without a symmetry-breaking resource",
+  "bundle_sha256": "997605a4c81e895f2992fcb2e8d7144600cd0f798b14af756fc3a34c1e89265b",
+  "bytes": 25958,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

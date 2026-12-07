@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3364](experiments/3364-native-pending-seat-relative-rule-removes-global-state/)
+- Latest study: [3365](experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/)
 - Latest consolidation: [336](consolidations/336.md)
-- Latest evidence SHA-256: `fdf069609f000804b162e923eb8d78ed1887bf6143a94e079bbedf43e82e47f4`
+- Latest evidence SHA-256: `997605a4c81e895f2992fcb2e8d7144600cd0f798b14af756fc3a34c1e89265b`
 
-All 3936 feasible histories remain served with only real pending-rail seats and relative geometry preserving role labels. The realized cycle table shrinks from 1296 entries to 84. Removing role priority as well leaves four unsafe arbitrary-prefix classes, not an impossibility from roots.
+An anonymous stationary policy works on all 32 feasible line histories. On the cycle, at least 704 individual histories fail deterministic anonymous execution even with full current seat observation and privileged scheduling; pending-only loses 1152. Time labels do not fix true role-swapping symmetry.
 
-**Next study 3365:** Resolve whether the anonymous role-equivariant policy can safely avoid its ambiguous arbitrary-prefix classes from the actual roots, using finite exact state-table synthesis and literal replay. Distinguish sufficient root controller, genuinely necessary tie-break, and optional symmetry broken by time.
+**Next study 3366:** Test whether real asymmetry needs to be reported only at actual swapping stabilizers. Compare restricted role cue, genuine old-stroke geometry at those points, and universal labels. Price exact tie-break reads and verify false anonymous versus always-named control.
