@@ -3340,3 +3340,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2922 | [Two actual transits cancel old phase](experiments/2922-two-real-passes-cancel-old-phase/) | Unknown original phase removable with true second physical pass in scope; separation and interference retain costs. |
 | 2923 | [The same old ride can change the operation](experiments/2923-return-cargo-also-perturbs-phase/) | Shared physical return may save time and consume parity authority, both exact. |
 | 2924 | [Actual old return cancels only in window](experiments/2924-real-old-return-cancels-only-in-window/) | Same old return produces 72 exact gains/72 losses depending genuine interval; no free paired cancellation. |
+| 2925 | [Individually valid phase windows can conflict](experiments/2925-individually-valid-phase-windows-conflict/) | Real individually valid phase windows lack common earliest timing; late truthful input cannot drive earlier whole plan. |

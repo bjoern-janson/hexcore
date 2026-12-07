@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2924](experiments/2924-real-old-return-cancels-only-in-window/)
+- Latest study: [2925](experiments/2925-individually-valid-phase-windows-conflict/)
 - Latest consolidation: [292](consolidations/292.md)
-- Latest evidence SHA-256: `93dfcd188f96ce4520504a8cd9c423fc81b5d90f8825449237ccf405d4ab8975`
+- Latest evidence SHA-256: `482b75391a1928a90d257e5a45eb29a2eb587662f87bdfcdf5c92aea3fbd6494`
 
-Actual old round-trip can cancel its phase perturbation but only within true exposure; 72 gains and 72 loses at equal aggregate.
+48 original-clock old-world groups individually feasible but no common phase interval; late truthful receipt cannot start both steps.
 
-**Next study 2925:** Try proving enough from passive trajectory saturation or net invariant that actual uncertain live old phases remain correct without a separate comparator; charge true losses under bypass or delayed occupation.
+**Next study 2926:** Precommit actual first crossing independent of unknown old future and use physically lawful later receipt for a contingent second crossing, including shared hold stock and deadline.

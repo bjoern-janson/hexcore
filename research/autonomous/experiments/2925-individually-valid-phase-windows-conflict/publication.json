@@ -1,0 +1,11 @@
+{
+  "ident": 2925,
+  "slug": "individually-valid-phase-windows-conflict",
+  "verdict": "Exact per-world feasibility lacks common legal interval; late fully passive truth arrives too late to begin.",
+  "bundle_sha256": "482b75391a1928a90d257e5a45eb29a2eb587662f87bdfcdf5c92aea3fbd6494",
+  "bytes": 290027,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
