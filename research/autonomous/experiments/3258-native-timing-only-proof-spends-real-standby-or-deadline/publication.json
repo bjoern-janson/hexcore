@@ -1,0 +1,11 @@
+{
+  "ident": 3258,
+  "slug": "native-timing-only-proof-spends-real-standby-or-deadline",
+  "verdict": "Zero-error phase by timing uses real wait, delay, or sparse possible clocks",
+  "bundle_sha256": "f46a495951c20da59baaf362024cdc1a29038deb2e38c923c1479a7605f250fe",
+  "bytes": 9428,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

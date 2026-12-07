@@ -1,0 +1,5 @@
+# Study 3258 — Timing-only phase costs real standby or deadline slack
+
+With launch uncertainty 0..W and independent physical extra wait 0..J, holding the source until a real clock w<=W reduces delay separation required for exact phase to W-w+J+1 ticks. Earliest guaranteed last arrival is b+2W+2J+1-w for base route b. The source really occupies a standby berth and a delayed phase really arrives later. A side label can avoid that timing trade only with a real observation channel.
+
+Equal clock extrema do not imply equal usable timing codes. For sparse launch {0,4} and extra wait {0,3}, no source hold, a genuine two-tick gap guarantees both phases by tick 10. Filling those same intervals makes that impossible. Descriptively, 720 tested sparse budget choices attained exact timing where the matching full intervals failed; admitting additional clocks can erase this. Ordinary disjoint arrival supports explain all results. Exact formula and independent enumerator agreed on 220 source-budget cohorts and 29,700 deadline/geometry choices. See FIXTURES.md and sh replay.sh.
