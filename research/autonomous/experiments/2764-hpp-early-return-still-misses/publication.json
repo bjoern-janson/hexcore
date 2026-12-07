@@ -1,0 +1,11 @@
+{
+  "ident": 2764,
+  "slug": "hpp-early-return-still-misses",
+  "verdict": "Aspect ratio flips the phase error; exact occupancy at duty time remains binding.",
+  "bundle_sha256": "32986bc92bde854be7dfdc824920d5a46465ef604387a2df33d5406d99b04816",
+  "bytes": 11830,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
