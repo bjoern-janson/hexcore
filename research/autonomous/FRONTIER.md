@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3237](experiments/3237-native-expiry-coarsening-coupled-to-real-power-slots/)
+- Latest study: [3238](experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `5e4f48d57dd687347a9d8eb2b2e817bda3b6516b362e81fbd8df1b30b445533e`
+- Latest evidence SHA-256: `1cd63d2b0a719d4012782edda647624d877423b6550d7b657aa98a30d4ea3829`
 
-Extra old blockers do not break M≤3 coupled; broad slack or spare at trigger can break degree of acuity.
+M≤2 FIFO; otherwise M−δ classes with δ=0/1 when independent old blockers permitted.
 
-**Next study 3238:** Prove tight minimum ordered expiry bins with real source availability and explicit lower witnesses.
+**Next study 3239:** Generalize proven threshold to arbitrary actual minimum trigger spacing and old bus lock.

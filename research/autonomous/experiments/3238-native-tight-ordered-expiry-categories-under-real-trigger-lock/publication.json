@@ -1,0 +1,11 @@
+{
+  "ident": 3238,
+  "slug": "native-tight-ordered-expiry-categories-under-real-trigger-lock",
+  "verdict": "Exact minimal expiry buckets for real ordered all-deadline unit service",
+  "bundle_sha256": "1cd63d2b0a719d4012782edda647624d877423b6550d7b657aa98a30d4ea3829",
+  "bytes": 7684,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

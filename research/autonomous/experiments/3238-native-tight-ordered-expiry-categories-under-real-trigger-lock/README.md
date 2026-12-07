@@ -1,0 +1,5 @@
+# Study 3238 — Exactly how coarse can real expiry be?
+
+For unit jobs arriving at distinct integer times, deadline slack at most M, and a real post-trigger no-service lock of δ=0 or 1 ticks, one FIFO class suffices if M≤2. For M≥3 the exact minimum within ordered expiry classes with FIFO ties is M−δ distinct categories: exact remaining times 0 through M−2−δ and one shared later category. The sufficiency argument checks strict deadline inversions only. It applies to arbitrary feasible streams with the physical lock.
+
+Tightness uses two actual earlier/later jobs with first real spare at t, their true deadline pair t+r and t+r+1, and second spare only at the later deadline. Merging their genuine adjacent labels makes FIFO serve the older later-deadline job and lose the younger one. All adjacent thresholds were independently replayed through M=12. Lower witnesses require actual older jobs can block otherwise free service (a physical assumption). This is not a bound against richer history-aware controllers, or a claim that reporting true time costs nothing.

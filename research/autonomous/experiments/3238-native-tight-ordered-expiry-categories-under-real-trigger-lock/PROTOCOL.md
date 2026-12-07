@@ -1,0 +1,3 @@
+# Study 3238 — What is the minimum truthful expiry resolution in the powered queue?
+
+Generalize the bounded trigger/energy reasoning, not the physical substrate. Determine the minimum contiguous ordered expiry classes sufficient for exact earlier-deadline behavior on arbitrary-length legal unit-task traces with one distinct earlier arrival per clock and bounded integer slack. Deadline order is a real contract. Never assume a hypothetical spare service where old takes it. Compare tight construction with standard EDF and actual environment variants, and state precisely the policy model: priority by true remaining-expiry bucket, FIFO when observation ties. This is not a lower bound against all algorithms using hidden age/state, different timing, or different objectives.
