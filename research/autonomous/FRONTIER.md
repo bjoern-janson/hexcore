@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3142](experiments/3142-native-subgroup-contact-under-unrelated-occupancy/)
+- Latest study: [3143](experiments/3143-native-repeated-mark-age-versus-true-cohort-key/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `0eed3112fee925610bf30be5f7038b4fd2468f04f7349d91d15099e065bc53d4`
+- Latest evidence SHA-256: `f719fc9406f99abba8b57831196753bd0487f43a2edfeae12bb96e63bdd3222d`
 
-True group-specific contact resolves nuisance attribution without global occupancy estimates, but actual waiting authority may still be missing. Retained mark tested only in initially clean episode.
+A real boundary can destroy still-useful data; keyed slots help only if credentials are truly issued and preserved. Missing boundary or late old receipt remains physical.
 
-**Next study 3143:** Reuse the same native residue across successive distinct old cohorts. Compare genuine boundary clears, natural expiry, old body return, and actual keyed scope versus equal ordinary TTL/tag. Include empty old episodes and real late returns.
+**Next study 3144:** Try replacing cohort clock, keys and periodic clear with a true locally released material slot. Test variable lifetimes, actual acknowledgments, finite stock, and ordinary equal authority reservation.

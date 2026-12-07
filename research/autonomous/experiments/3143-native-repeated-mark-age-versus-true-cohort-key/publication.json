@@ -1,0 +1,11 @@
+{
+  "ident": 3143,
+  "slug": "native-repeated-mark-age-versus-true-cohort-key",
+  "verdict": "Actual keyed cohort slots preserve more repeated independent old marks only with on-time true issuance; generic clears can destroy owed old marks.",
+  "bundle_sha256": "f719fc9406f99abba8b57831196753bd0487f43a2edfeae12bb96e63bdd3222d",
+  "bytes": 18361,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
