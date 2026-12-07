@@ -1,0 +1,11 @@
+{
+  "ident": 2800,
+  "slug": "real-actuator-return-not-forecast",
+  "verdict": "Paying actual return can improve contingent work without any additional prior prediction.",
+  "bundle_sha256": "80d123faa005428b813ef383a4e5b81e4cd535ea49136fac63d7e2ec620f2bda",
+  "bytes": 18840,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
