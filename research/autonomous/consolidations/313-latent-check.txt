@@ -1,0 +1,2 @@
+64 unique matched signatures; 128 verdicts per mode (four columns); forced observed body in 64
+Archived fixed/scarcity 0/64 vs 64/64; forward no-redo/paid provisional 0/64 vs 64/64

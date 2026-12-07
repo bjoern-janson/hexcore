@@ -1,0 +1,11 @@
+3121 7947e4a0940b9d52ab28d128f1b2ab592c7dd171 338688 exact operation-relative read/custody and physically timed result states independently checked against literal truth fibers
+3122 c070891882610ea55f6f28776f9996b29e12d44c 147456 true commit/arrival/overwrite worlds independently reconstructed, with explicit receiver observation equivalence classes
+3123 42a478b5261d22ca2c3fd6bf93982ac15a45d46c 86016 true old-write, physically single-use receipt, lost/extra/rearmed and certified closure outcomes independently verified
+3124 e1e24d6b5fee8ebf176e92bf987c09e999f85188 82944 exact paired live output and native material-return/reorder observations independently checked
+3125 8b0e54bb52f872940ff5c16ac53d0a9c92998318 580608 exact material swap/commit, native FIFO and old intermediate output outcomes independently checked
+3126 b457fed25a06bdd0dd777d76b33297ef16db6bdf 3840 native supply/demand stock and complete timed replacement traces plus one-fewer defeat checks independently validated
+3127 fe3aa4a2875f0fa6822ca17c15dc74ecbc0dcbf2 112 exact least typed inventories and each ordinary native conversion schedule independently checked with actual mature returns and typed receivers
+3128 a39132aa9d00c7589fd17fa7994fd4b7b437234c 3456 exact genuine-body/held adapter/source-key deadline cohorts independently checked
+3129 991d17582e129f62029fb91777f3244d707e3034 31104 exact real placement cases independently checked; 3456 universal native-first optimum/deficit identities
+3130 6476daa3570500eaa4a4fe6507d5c8aa22c9aeb8 102 eligible unique signatures independently reconstructed; 64 matched exact trajectories and ordinary ties
+Verified 50 pinned files; all ten independent archive replays passed.

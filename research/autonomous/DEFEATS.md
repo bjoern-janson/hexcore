@@ -931,3 +931,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire correct diagnosis as universally useful or universally wasted: persistent recovery admits the same failure prefix, transient incompatible work gives true early information measurable value (3113–3115).
 - Retire released transport capacity as proof of new ingress/custody. Prior occupied result, missing downstream work and native relocation timing can defeat despite extra real spurs (3116–3118).
 - Retire an unchanged number of timely options as evidence of preserved adaptability. Actual physical access relocation exchanges which six-command subset can be completed despite unchanged logical information (3119–3120).
+
+## 313: explicit defeats under real event and ownership semantics
+- Generic receipt as exact write delta (3121), dedup as a cure for actual loss (3122), or one-use hardware as unique after rearm/copy (3123).
+- Unordered untagged custody as reliable intermediate evidence (3124), ordinal FIFO as a cure for unrelated real body loss (3125).
+- Replenishment merely because old work departed (3126); finite converter as free fungibility (3127); individual versatility as concurrent capacity (3128).
+- Fixed native-first in shaped geometry (3129); physical live rollback without actual auxiliary overlap, or positive completion under deadline 3 (3130). Ordinary comparators defeat a distinct matching mechanism.

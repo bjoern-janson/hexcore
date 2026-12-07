@@ -1,0 +1,207 @@
+{
+  "base": "cd49cb897d6f5ce20e6028f8f4b92e22e153ee22",
+  "tree": "870f0ea1be5f8fda32db0fc155b459823bd9794e",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3121-native-write-returns-corrective-delta/PROTOCOL.md",
+      "git_blob_sha1": "034f1c8f51bd8c3fd47128cb42551a79d22cb429"
+    },
+    {
+      "path": "research/autonomous/experiments/3121-native-write-returns-corrective-delta/README.md",
+      "git_blob_sha1": "851ba7f44d6d85b8318e477472618e7696d6719a"
+    },
+    {
+      "path": "research/autonomous/experiments/3121-native-write-returns-corrective-delta/checks.json",
+      "git_blob_sha1": "65a48246d00752c458699749cf9b2de20014573f"
+    },
+    {
+      "path": "research/autonomous/experiments/3121-native-write-returns-corrective-delta/evidence.zip",
+      "git_blob_sha1": "7947e4a0940b9d52ab28d128f1b2ab592c7dd171"
+    },
+    {
+      "path": "research/autonomous/experiments/3121-native-write-returns-corrective-delta/publication.json",
+      "git_blob_sha1": "8c749020bd7abf58e770a1c380c504ec3e0d1ede"
+    },
+    {
+      "path": "research/autonomous/experiments/3122-native-causal-deltas-reorder-versus-duplicate/PROTOCOL.md",
+      "git_blob_sha1": "0c09c7ce2db719989e94963228e026234c184d3b"
+    },
+    {
+      "path": "research/autonomous/experiments/3122-native-causal-deltas-reorder-versus-duplicate/README.md",
+      "git_blob_sha1": "a5245c3f62497b334b9aa36e801f0e4cf96a027e"
+    },
+    {
+      "path": "research/autonomous/experiments/3122-native-causal-deltas-reorder-versus-duplicate/checks.json",
+      "git_blob_sha1": "d4e7d4bdc2e84ccb67b1110c054c2d844cd93a15"
+    },
+    {
+      "path": "research/autonomous/experiments/3122-native-causal-deltas-reorder-versus-duplicate/evidence.zip",
+      "git_blob_sha1": "c070891882610ea55f6f28776f9996b29e12d44c"
+    },
+    {
+      "path": "research/autonomous/experiments/3122-native-causal-deltas-reorder-versus-duplicate/publication.json",
+      "git_blob_sha1": "7f79cee62aff87da675ac5d42ce1f2ba76b1ec88"
+    },
+    {
+      "path": "research/autonomous/experiments/3123-native-single-use-delta-receipt/PROTOCOL.md",
+      "git_blob_sha1": "b9fef276f6268007863be346d0e13a14340e6003"
+    },
+    {
+      "path": "research/autonomous/experiments/3123-native-single-use-delta-receipt/README.md",
+      "git_blob_sha1": "f2b9ecf40f667b9284ab190655945d129cbe2456"
+    },
+    {
+      "path": "research/autonomous/experiments/3123-native-single-use-delta-receipt/checks.json",
+      "git_blob_sha1": "18d6ffdb37882760c1dac3134ea5d5e4af546f06"
+    },
+    {
+      "path": "research/autonomous/experiments/3123-native-single-use-delta-receipt/evidence.zip",
+      "git_blob_sha1": "42a478b5261d22ca2c3fd6bf93982ac15a45d46c"
+    },
+    {
+      "path": "research/autonomous/experiments/3123-native-single-use-delta-receipt/publication.json",
+      "git_blob_sha1": "f7d01a3a85e155e4b1529624b21f3ba20db43244"
+    },
+    {
+      "path": "research/autonomous/experiments/3124-native-reuse-conserved-marker-over-epochs/PROTOCOL.md",
+      "git_blob_sha1": "df870c4ca47c0c81d97758350d75d3f9634059e6"
+    },
+    {
+      "path": "research/autonomous/experiments/3124-native-reuse-conserved-marker-over-epochs/README.md",
+      "git_blob_sha1": "e54c7d92fafacfc599620dee46509e42d7617fdd"
+    },
+    {
+      "path": "research/autonomous/experiments/3124-native-reuse-conserved-marker-over-epochs/checks.json",
+      "git_blob_sha1": "644e88334560a8525761f9caf54f62f50ca70c75"
+    },
+    {
+      "path": "research/autonomous/experiments/3124-native-reuse-conserved-marker-over-epochs/evidence.zip",
+      "git_blob_sha1": "e1e24d6b5fee8ebf176e92bf987c09e999f85188"
+    },
+    {
+      "path": "research/autonomous/experiments/3124-native-reuse-conserved-marker-over-epochs/publication.json",
+      "git_blob_sha1": "0c8a8c0159da88674634115c8f770996f8bcfa02"
+    },
+    {
+      "path": "research/autonomous/experiments/3125-native-ejected-old-body-as-receipt/PROTOCOL.md",
+      "git_blob_sha1": "584d6e5dfc793f080a1a270571f8970915e90426"
+    },
+    {
+      "path": "research/autonomous/experiments/3125-native-ejected-old-body-as-receipt/README.md",
+      "git_blob_sha1": "9dc07ad3c41f2f7902dba370c98229f738637afb"
+    },
+    {
+      "path": "research/autonomous/experiments/3125-native-ejected-old-body-as-receipt/checks.json",
+      "git_blob_sha1": "d2f049ec2452d36203ddf3cb63eb9a10e1f0d165"
+    },
+    {
+      "path": "research/autonomous/experiments/3125-native-ejected-old-body-as-receipt/evidence.zip",
+      "git_blob_sha1": "8b0e54bb52f872940ff5c16ac53d0a9c92998318"
+    },
+    {
+      "path": "research/autonomous/experiments/3125-native-ejected-old-body-as-receipt/publication.json",
+      "git_blob_sha1": "89721e455ec2bd58e0a322f1b4424ef13e9f21c8"
+    },
+    {
+      "path": "research/autonomous/experiments/3126-native-finite-body-replenishment-and-custody/PROTOCOL.md",
+      "git_blob_sha1": "44793a4a0cc7580089041af5690c5da2b658f076"
+    },
+    {
+      "path": "research/autonomous/experiments/3126-native-finite-body-replenishment-and-custody/README.md",
+      "git_blob_sha1": "bb0b1a5ff276eb7813a43c89aeb08a7f89830e1d"
+    },
+    {
+      "path": "research/autonomous/experiments/3126-native-finite-body-replenishment-and-custody/checks.json",
+      "git_blob_sha1": "13615d48a47eabf1da0ea1604b21a142ca76e0f0"
+    },
+    {
+      "path": "research/autonomous/experiments/3126-native-finite-body-replenishment-and-custody/evidence.zip",
+      "git_blob_sha1": "b457fed25a06bdd0dd777d76b33297ef16db6bdf"
+    },
+    {
+      "path": "research/autonomous/experiments/3126-native-finite-body-replenishment-and-custody/publication.json",
+      "git_blob_sha1": "fc28fb9f1ffd5b5580663e03e86db2fbe43ed772"
+    },
+    {
+      "path": "research/autonomous/experiments/3127-native-paid-rekey-versus-pooled-stock/PROTOCOL.md",
+      "git_blob_sha1": "4cdb0bc65e5528c7d22911a46aa0fe68bffad774"
+    },
+    {
+      "path": "research/autonomous/experiments/3127-native-paid-rekey-versus-pooled-stock/README.md",
+      "git_blob_sha1": "490a0d7758d12ff5673774994bcd06762fd7c568"
+    },
+    {
+      "path": "research/autonomous/experiments/3127-native-paid-rekey-versus-pooled-stock/checks.json",
+      "git_blob_sha1": "38a2eb47f35e89d858bf69189098cdbd96b31914"
+    },
+    {
+      "path": "research/autonomous/experiments/3127-native-paid-rekey-versus-pooled-stock/evidence.zip",
+      "git_blob_sha1": "fe3aa4a2875f0fa6822ca17c15dc74ecbc0dcbf2"
+    },
+    {
+      "path": "research/autonomous/experiments/3127-native-paid-rekey-versus-pooled-stock/publication.json",
+      "git_blob_sha1": "066613e981a747b3f4125ed92ae9dbb0280b4fcf"
+    },
+    {
+      "path": "research/autonomous/experiments/3128-native-held-adapter-versus-pooled-capacity/PROTOCOL.md",
+      "git_blob_sha1": "451ce8041c7e209af955f4eb6dc76966e3bf0172"
+    },
+    {
+      "path": "research/autonomous/experiments/3128-native-held-adapter-versus-pooled-capacity/README.md",
+      "git_blob_sha1": "4bea3a78ad2d9955483275fd76a4106934ebf449"
+    },
+    {
+      "path": "research/autonomous/experiments/3128-native-held-adapter-versus-pooled-capacity/checks.json",
+      "git_blob_sha1": "87a79865a389cff3d2806e31e43ddafc3d15fdc0"
+    },
+    {
+      "path": "research/autonomous/experiments/3128-native-held-adapter-versus-pooled-capacity/evidence.zip",
+      "git_blob_sha1": "a39132aa9d00c7589fd17fa7994fd4b7b437234c"
+    },
+    {
+      "path": "research/autonomous/experiments/3128-native-held-adapter-versus-pooled-capacity/publication.json",
+      "git_blob_sha1": "48fdc5d7bd94787bf94ce8d686d282114b03708b"
+    },
+    {
+      "path": "research/autonomous/experiments/3129-native-native-first-matching-geometry/PROTOCOL.md",
+      "git_blob_sha1": "7790d215e3f17fef9c1e66d44ac38814f84060d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3129-native-native-first-matching-geometry/README.md",
+      "git_blob_sha1": "3dc51aa7d8be9351417e2c5a1c4acfeb378adc5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3129-native-native-first-matching-geometry/checks.json",
+      "git_blob_sha1": "58d53db1ac1b3694ad4e1e79172b5330b9914926"
+    },
+    {
+      "path": "research/autonomous/experiments/3129-native-native-first-matching-geometry/evidence.zip",
+      "git_blob_sha1": "991d17582e129f62029fb91777f3244d707e3034"
+    },
+    {
+      "path": "research/autonomous/experiments/3129-native-native-first-matching-geometry/publication.json",
+      "git_blob_sha1": "d18575f03391c3996888964c380eccd1687a1227"
+    },
+    {
+      "path": "research/autonomous/experiments/3130-native-provisional-rebind-versus-live-matching/PROTOCOL.md",
+      "git_blob_sha1": "038faee8602a9229329a5f31f7205865c93deaeb"
+    },
+    {
+      "path": "research/autonomous/experiments/3130-native-provisional-rebind-versus-live-matching/README.md",
+      "git_blob_sha1": "a56f4bd6d4b7763930d88308096617cbec7017fb"
+    },
+    {
+      "path": "research/autonomous/experiments/3130-native-provisional-rebind-versus-live-matching/checks.json",
+      "git_blob_sha1": "a342d8eb6bea2566e40023620c842e846236f74e"
+    },
+    {
+      "path": "research/autonomous/experiments/3130-native-provisional-rebind-versus-live-matching/evidence.zip",
+      "git_blob_sha1": "6476daa3570500eaa4a4fe6507d5c8aa22c9aeb8"
+    },
+    {
+      "path": "research/autonomous/experiments/3130-native-provisional-rebind-versus-live-matching/publication.json",
+      "git_blob_sha1": "98d0fd547d62486393d04117c15d5e1b7dbbabf1"
+    }
+  ],
+  "count": 50
+}
