@@ -1,0 +1,11 @@
+{
+  "ident": 3342,
+  "slug": "native-true-pose-normalizes-coupled-archive-writes",
+  "verdict": "A real old pose can eliminate a pitch mismatch in a local writer",
+  "bundle_sha256": "6f6dab637444e7dd5399360b269338262d7d92629f97cc8d0518f8407a0f1f26",
+  "bytes": 9482,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

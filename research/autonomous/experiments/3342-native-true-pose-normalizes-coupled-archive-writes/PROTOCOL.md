@@ -1,0 +1,2 @@
+# Study 3342 — A real old pose can eliminate a pitch mismatch without installing a table of future duties
+Continue the local two-visit archive writer with both legacy sources live. Test whether a minimal affine write coupling becomes sufficient when authentic old parity normalizes each source's pitch. Price the normalization in actual update and observation authority, not as free arithmetic. Compare exact ordinary modular writing, alternate physical references, and the static arbitrary table.

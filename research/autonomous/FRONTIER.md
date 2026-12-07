@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3341](experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/)
+- Latest study: [3342](experiments/3342-native-true-pose-normalizes-coupled-archive-writes/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `f37383dce296bf274cb9603ab9139e858bda67554db5e20fb89b44533895cf96`
+- Latest evidence SHA-256: `6f6dab637444e7dd5399360b269338262d7d92629f97cc8d0518f8407a0f1f26`
 
-In all 153 audited contexts, either contact order can materialize the exact final palette without a larger live intermediate alphabet using installed local rules. Raw affine interaction fails at that minimum in 92, and no coefficient pair serves all through six states.
+True anchored pose normalization makes affine writing attain the exact alphabet in every one of 153 scopes. One uniform normalized setting first works at six states, versus seven raw. A single event of pose lag defeats 91 scopes throughout tested capacities.
 
-**Next study 3342:** Test whether real old anchored pose can physically normalize the source pitch before the two contacts, rather than supplying a new lookup table. Compare raw and normalized affine coupling, declared local carry law, measured event/capture writes, access to authentic parity, and need for a live extra state when old anchor is lost.
+**Next study 3343:** Allow an unknown but common physical origin across start captures and final field, versus genuine independent rebase at one source; test whether the same actual pose can drive normalized capture without knowing absolute origin. Keep legitimate alignment and permitted write controls explicit.
