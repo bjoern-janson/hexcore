@@ -1,0 +1,11 @@
+{
+  "ident": 3154,
+  "slug": "native-local-priority-before-remote-notice",
+  "verdict": "Real local priority acts before a remote notice and can replace delay with actuation authority, but over-interrupts some feasible paths. Ordinary match ties.",
+  "bundle_sha256": "f8de4242f3e78da89460a3ccf9f25f50bfb4add56fc42007eddbc22744fadf0d",
+  "bytes": 11642,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
