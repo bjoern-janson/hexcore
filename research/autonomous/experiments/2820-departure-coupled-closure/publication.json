@@ -1,0 +1,11 @@
+{
+  "ident": 2820,
+  "slug": "departure-coupled-closure",
+  "verdict": "Charged compulsory physical closure hits 56/64 versus 47 sequence and equals ordinary optional compound action; two slots cover all 64.",
+  "bundle_sha256": "597fda4d253ba52544c4cc64b7f7414302384cf06d86df05cc22479f562cad95",
+  "bytes": 12703,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
