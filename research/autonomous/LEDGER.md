@@ -3118,3 +3118,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2700 | Co-moving live interface | Actual moving receiver and shared signal permit scoped continuous phase transfer, but aligned true source and real tap remain essential. |
 | 2701 | Writable phase transducer | Real old contacts teach restricted phase composition, but compact conventional learning beats literal memory and a live seat can defeat actuation. |
 | 2702 | Physical rebind envelope | Stale bijection is unsafe after a merge; real fresh observation can localize one permitted change and legitimate old evidence survives elsewhere. |
+| 2703 | Consumed change permit | Truthful upstream contradiction and one real shared change authority preserve downstream use; a resettable or per-layer permit does not. |

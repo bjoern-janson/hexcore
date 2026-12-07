@@ -1,0 +1,11 @@
+{
+  "ident": 2703,
+  "slug": "consumed-change-permit",
+  "verdict": "Physical shared bound scopes certified action; reports/local/reset do not",
+  "bundle_sha256": "1adc38f56bb5ebc71154b67c723814210070eb6ce2fee5c3faf90c748d5b9817",
+  "bytes": 18621,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

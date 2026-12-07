@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2702](experiments/2702-physical-rebind-envelope/)
+- Latest study: [2703](experiments/2703-consumed-change-permit/)
 - Latest consolidation: [270](consolidations/270.md)
-- Latest evidence SHA-256: `64c1ffb5540a336200cc0919f770ac376226c72118bac54860a1188caaf39ab1`
+- Latest evidence SHA-256: `1adc38f56bb5ebc71154b67c723814210070eb6ce2fee5c3faf90c748d5b9817`
 
-Fresh contradictory contact can spend the entire physically bounded change allowance and validate untouched old evidence without identifying the maps.
+One truly shared nonrefillable permit can validate old downstream functions without a fresh read; current counts and independent local permits cannot.
 
-**Next study 2703:** Challenge one-rebind localization under two independent changes, and test whether a physically consumed shared permit or a second local true contact gives real proof without adding central monitoring.
+**Next study 2704:** Test when one physically legal stroke changes the interpretation of both attached components. Separate coordinated basis transport, compensated and unaccounted coupled writes, and valid historical readouts.
