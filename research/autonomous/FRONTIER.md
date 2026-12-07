@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2994](experiments/2994-native-cycle-cut-local-register/)
+- Latest study: [2995](experiments/2995-native-live-register-cut-side/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `c81692ef2052e1b985a578aeabdb5015381298ccc6c4cf110f7665579c08e563`
+- Latest evidence SHA-256: `d70ac1f10c31f99c7945e2cef940e89d6a48d2614aa5d085ea9972d2ba293dac`
 
-One physical gate covering the real cycle-closing rails suffices for arbitrary closed-history order in this layout, but a new wholly unobserved circuit restores exact ambiguity.
+One actual cut-side distinction transports exact live local order across a changed tree. Without it all360 are ambiguous to directed gate word alone; real duration is not held equal and could encode that side.
 
-**Next study 2995:** Can that same register remain valid across a live tree change without full re-identification? Compare stable virtual coordinates, priced extra monitoring, and the minimum real side cue needed to change physical reference.
+**Next study 2996:** Can an existing true slide-progress parity replace a late side report without keeping a second full permutation? Test compact transported conjugation, exact late custody, and genuine non-slide/dropped actuation contamination.

@@ -1,0 +1,11 @@
+{
+  "ident": 2995,
+  "slug": "native-live-register-cut-side",
+  "verdict": "360 register contexts ambiguous without side; exact one bit at actual change retains same gate, stable chart requires new monitored rail; real duration could distinguish.",
+  "bundle_sha256": "d70ac1f10c31f99c7945e2cef940e89d6a48d2614aa5d085ea9972d2ba293dac",
+  "bytes": 8765,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

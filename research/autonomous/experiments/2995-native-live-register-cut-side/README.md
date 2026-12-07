@@ -1,0 +1,7 @@
+# Study 2995 — A live local reference change needs one real side distinction
+
+Across 2,160 old states and 5,760 first suffix moves, replacing one real tree edge with another preserves exactly the original three monitored gate rails if the register receives one physically correct side bit at the change. It does not need the six-way exact vacancy position. The turned chart leaves both positions on the root side unchanged and applies the same two-slot transposition at each of the other four positions. Keeping the old chart instead is exact only if the added real rail is separately observed. A fixed virtual old tree is an algebraic reference, not a route presumed still physically open.
+
+Without the timely side and without measuring the newly active physical rail, every one of the 360 original-vacancy/register combinations admits two actual silent suffixes to the same final vacancy but with different true payload states. A finite literal witness and per-step telescoping are included. These ambiguity witnesses did **not** retain equal actual old and suffix durations: the tree exchange flips bipartite color on one side. True slide timing is a candidate alternative source, not a free generic clock and not tested as a constrained live solution here.
+
+This is conventional exact coordinate transport with a real observation trade; it does not confer physical corrective actuator authority. Run `sh replay.sh` (Python 3 only).
