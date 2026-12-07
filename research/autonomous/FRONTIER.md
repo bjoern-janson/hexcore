@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2959](experiments/2959-stored-dose-defers-input-not-output-peak/)
+- Latest study: [2960](experiments/2960-retained-pressure-can-misdirect-new-work/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `627addbf27d5ef9ebbb170631d791a0dfdb40024c8b05069d69eb107a9d61f02`
+- Latest evidence SHA-256: `fc24de03d505aa11b8a453153e3ebf63063595d27d462a155b5ebfdc0f3d452b`
 
-Retained half peaks can collapse into illegal simultaneous output; actual staged release, not buffering alone, preserves old support.
+Useful previous charge can reduce later causal scope or move the wrong body. Physical one-way isolation and actual staged controls account for rated outcomes without inventing a retention benefit.
 
-**Next study 2960:** Freeze C296 matched latent versus forward assay before testing whether actual retained pressure remains useful under altered/reversed later duties, with physically priced isolation and discharge.
+**Next consolidation 296:** Fresh clean replay and ten-study consolidation with matched 60-packet retro vs forward resource accounting, update study navigation, and pivot away from more amplifier variations to continuously held productive state.

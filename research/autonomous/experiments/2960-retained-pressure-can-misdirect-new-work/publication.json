@@ -1,0 +1,11 @@
+{
+  "ident": 2960,
+  "slug": "retained-pressure-can-misdirect-new-work",
+  "verdict": "Live scoped memory and staged action versus wrong-use and real output peaks",
+  "bundle_sha256": "fc24de03d505aa11b8a453153e3ebf63063595d27d462a155b5ebfdc0f3d452b",
+  "bytes": 13279,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
