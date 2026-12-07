@@ -1,0 +1,207 @@
+{
+  "base": "f84f4554f97b1df3f2ef5bb5a535165a1b0a6295",
+  "tree": "dbf12dd4dd1b74773bcbe9691b42a1452f00650f",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3241-native-pending-event-role-after-real-retuning/PROTOCOL.md",
+      "git_blob_sha1": "728db769896454d160fad4e2648f57e556cf21de"
+    },
+    {
+      "path": "research/autonomous/experiments/3241-native-pending-event-role-after-real-retuning/README.md",
+      "git_blob_sha1": "fdeff40dc21490d0cc1f09a8ca0b9b958c528b43"
+    },
+    {
+      "path": "research/autonomous/experiments/3241-native-pending-event-role-after-real-retuning/checks.json",
+      "git_blob_sha1": "70c9d343d2d769220eb561f76ba7e17c12a09eb4"
+    },
+    {
+      "path": "research/autonomous/experiments/3241-native-pending-event-role-after-real-retuning/evidence.zip",
+      "git_blob_sha1": "1bbc8442d3d4ebaf77013b4c4beb3bfc3b346eaf"
+    },
+    {
+      "path": "research/autonomous/experiments/3241-native-pending-event-role-after-real-retuning/publication.json",
+      "git_blob_sha1": "4e5de6939565116ed18d3cf83aac3006cf94bf3b"
+    },
+    {
+      "path": "research/autonomous/experiments/3242-native-displaced-live-parts-are-conditional-undo-state/PROTOCOL.md",
+      "git_blob_sha1": "b0b13604542e3e83359d673012d50d1e83c805e5"
+    },
+    {
+      "path": "research/autonomous/experiments/3242-native-displaced-live-parts-are-conditional-undo-state/README.md",
+      "git_blob_sha1": "12c059554997c9636406006d26fd75a804cee276"
+    },
+    {
+      "path": "research/autonomous/experiments/3242-native-displaced-live-parts-are-conditional-undo-state/checks.json",
+      "git_blob_sha1": "6a21b7ce7e602e509826985f6d8d7884359f48d1"
+    },
+    {
+      "path": "research/autonomous/experiments/3242-native-displaced-live-parts-are-conditional-undo-state/evidence.zip",
+      "git_blob_sha1": "23b8ff36c77a3250abe373c0ecd5e4e630268205"
+    },
+    {
+      "path": "research/autonomous/experiments/3242-native-displaced-live-parts-are-conditional-undo-state/publication.json",
+      "git_blob_sha1": "719fc579cc8312912a054517b25a871ede522011"
+    },
+    {
+      "path": "research/autonomous/experiments/3243-native-history-bits-migrate-into-observed-old-commands/PROTOCOL.md",
+      "git_blob_sha1": "35dfc65b8cbdb51b893414d992b54a3f5561c90a"
+    },
+    {
+      "path": "research/autonomous/experiments/3243-native-history-bits-migrate-into-observed-old-commands/README.md",
+      "git_blob_sha1": "e32b7bbb309b1aa3e9ed069623e75d331f7ea499"
+    },
+    {
+      "path": "research/autonomous/experiments/3243-native-history-bits-migrate-into-observed-old-commands/checks.json",
+      "git_blob_sha1": "7d78a89be00c158c2314671dc2ac2965a8b6f11b"
+    },
+    {
+      "path": "research/autonomous/experiments/3243-native-history-bits-migrate-into-observed-old-commands/evidence.zip",
+      "git_blob_sha1": "a220b2494f19c18720c96c139d01b3f712690ebc"
+    },
+    {
+      "path": "research/autonomous/experiments/3243-native-history-bits-migrate-into-observed-old-commands/publication.json",
+      "git_blob_sha1": "650eaf64a7d80eb1c3323864b2a49841b5ffdc2e"
+    },
+    {
+      "path": "research/autonomous/experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/PROTOCOL.md",
+      "git_blob_sha1": "a3b707c4639551189d5700a3ce98d1fe603a10d2"
+    },
+    {
+      "path": "research/autonomous/experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/README.md",
+      "git_blob_sha1": "1fa81a260fb8fcd67c3651bfc7fcc4708740cce9"
+    },
+    {
+      "path": "research/autonomous/experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/checks.json",
+      "git_blob_sha1": "34d41ea81a8bc116e19a81836e21695ee4667abf"
+    },
+    {
+      "path": "research/autonomous/experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/evidence.zip",
+      "git_blob_sha1": "5ea0f8c3868e1cb70e93f3dfe279d959fb5f6eba"
+    },
+    {
+      "path": "research/autonomous/experiments/3244-native-redundant-old-parity-preserves-local-proof-routes/publication.json",
+      "git_blob_sha1": "c0f046ccc0614bbf948ef8fe7a82f75c22dfb451"
+    },
+    {
+      "path": "research/autonomous/experiments/3245-native-local-proof-placement-at-equal-stock/PROTOCOL.md",
+      "git_blob_sha1": "88da0a522300636a0c7edf68672b2f5e37dba903"
+    },
+    {
+      "path": "research/autonomous/experiments/3245-native-local-proof-placement-at-equal-stock/README.md",
+      "git_blob_sha1": "6f0587642c0c3d7e0df7ae2f5ba49731d41a2c14"
+    },
+    {
+      "path": "research/autonomous/experiments/3245-native-local-proof-placement-at-equal-stock/checks.json",
+      "git_blob_sha1": "cb0ebec001fc9c127e8bf1dccad053a99c9c3ef8"
+    },
+    {
+      "path": "research/autonomous/experiments/3245-native-local-proof-placement-at-equal-stock/evidence.zip",
+      "git_blob_sha1": "17fc1a9a447f00a22a129f7875b227ba2fd43718"
+    },
+    {
+      "path": "research/autonomous/experiments/3245-native-local-proof-placement-at-equal-stock/publication.json",
+      "git_blob_sha1": "4dc76b7686aa757304095e3691ad1cbd994e8576"
+    },
+    {
+      "path": "research/autonomous/experiments/3246-native-retained-relative-role-does-not-create-a-live-port/PROTOCOL.md",
+      "git_blob_sha1": "771ba5dd3ea1f15292fd31ab68b67d95ae95d130"
+    },
+    {
+      "path": "research/autonomous/experiments/3246-native-retained-relative-role-does-not-create-a-live-port/README.md",
+      "git_blob_sha1": "f8a288e2b2034bdcaf4c51e580c0d55285e67de2"
+    },
+    {
+      "path": "research/autonomous/experiments/3246-native-retained-relative-role-does-not-create-a-live-port/checks.json",
+      "git_blob_sha1": "3e63342bd2b18c01d69b5866e5778dd54d51c560"
+    },
+    {
+      "path": "research/autonomous/experiments/3246-native-retained-relative-role-does-not-create-a-live-port/evidence.zip",
+      "git_blob_sha1": "ea13772c2c6c8b0dc73e950ef9385903f8b1b2af"
+    },
+    {
+      "path": "research/autonomous/experiments/3246-native-retained-relative-role-does-not-create-a-live-port/publication.json",
+      "git_blob_sha1": "4e89351a0987c9bebd1ebbcf81b12ec2b6cb0fdb"
+    },
+    {
+      "path": "research/autonomous/experiments/3247-native-common-link-and-isolation-ambiguity/PROTOCOL.md",
+      "git_blob_sha1": "a634fc456d7de8f87d181a57b6e4bb994d77426f"
+    },
+    {
+      "path": "research/autonomous/experiments/3247-native-common-link-and-isolation-ambiguity/README.md",
+      "git_blob_sha1": "7063dd94566dc4548a292d9a196c8f6bd41ea08d"
+    },
+    {
+      "path": "research/autonomous/experiments/3247-native-common-link-and-isolation-ambiguity/checks.json",
+      "git_blob_sha1": "a1b620463d274f347bce2e2d883613ef550a09ad"
+    },
+    {
+      "path": "research/autonomous/experiments/3247-native-common-link-and-isolation-ambiguity/evidence.zip",
+      "git_blob_sha1": "6adf3b55fee66fad17a95829943956f482563677"
+    },
+    {
+      "path": "research/autonomous/experiments/3247-native-common-link-and-isolation-ambiguity/publication.json",
+      "git_blob_sha1": "0dfb4f963e5431b66924cddb72a1c39a55cfd4c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/PROTOCOL.md",
+      "git_blob_sha1": "dd9d3de8676751af2248cedab4708160f7b94024"
+    },
+    {
+      "path": "research/autonomous/experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/README.md",
+      "git_blob_sha1": "59b13d4abb247ce3766f4d9a01835653f0c2f7b7"
+    },
+    {
+      "path": "research/autonomous/experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/checks.json",
+      "git_blob_sha1": "89b7104a5b9b4b3f8bea4ae0b96d5841988d9de4"
+    },
+    {
+      "path": "research/autonomous/experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/evidence.zip",
+      "git_blob_sha1": "eb24f025ffd13a8d9d30b26f38e59edf128911db"
+    },
+    {
+      "path": "research/autonomous/experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/publication.json",
+      "git_blob_sha1": "40a306ac1451b46b3c1988956248bc726157ca78"
+    },
+    {
+      "path": "research/autonomous/experiments/3249-native-more-buffering-can-hide-a-past-cut/PROTOCOL.md",
+      "git_blob_sha1": "3f993c8720e4e0d3ab3278b28d19d3a73e841503"
+    },
+    {
+      "path": "research/autonomous/experiments/3249-native-more-buffering-can-hide-a-past-cut/README.md",
+      "git_blob_sha1": "f7cdd53f68d6a44f73f6502480b6db36ac3145ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3249-native-more-buffering-can-hide-a-past-cut/checks.json",
+      "git_blob_sha1": "6b3d746455d1b78c1030e2db22d213a6f1622cb8"
+    },
+    {
+      "path": "research/autonomous/experiments/3249-native-more-buffering-can-hide-a-past-cut/evidence.zip",
+      "git_blob_sha1": "1e35e734c4c1cc20bbf60318253a9e548875e0f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3249-native-more-buffering-can-hide-a-past-cut/publication.json",
+      "git_blob_sha1": "e98db85ca18b61898bb21f6b4dd6be3d78ceb303"
+    },
+    {
+      "path": "research/autonomous/experiments/3250-native-exact-occupancy-code-for-cut-parity/PROTOCOL.md",
+      "git_blob_sha1": "260ce6dae8b9b579917a0011c1afe865f75b5da6"
+    },
+    {
+      "path": "research/autonomous/experiments/3250-native-exact-occupancy-code-for-cut-parity/README.md",
+      "git_blob_sha1": "0e0e7af15a91bcbaec4a791e05fc3d58c1f9a73d"
+    },
+    {
+      "path": "research/autonomous/experiments/3250-native-exact-occupancy-code-for-cut-parity/checks.json",
+      "git_blob_sha1": "efb312887a37ac6d4f32c10c49f9b5746278559e"
+    },
+    {
+      "path": "research/autonomous/experiments/3250-native-exact-occupancy-code-for-cut-parity/evidence.zip",
+      "git_blob_sha1": "31c01f513b45ff9c7bcdf4e04495abffb676c7a9"
+    },
+    {
+      "path": "research/autonomous/experiments/3250-native-exact-occupancy-code-for-cut-parity/publication.json",
+      "git_blob_sha1": "57fde0dc9e83181e067bff7b59f1bc8bc217cd7c"
+    }
+  ],
+  "count": 50
+}

@@ -1,0 +1,1 @@
+Exact neighbor-code boundary, all 1,213 assignments, 32 old traces and 32 later-width witnesses independently verified with literal conservation.

@@ -1000,3 +1000,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Earned series contacts do not create power: true conjunction coincides with consumed old supply. One real pending event can defer an owed output, not preserve arbitrary original bits or safely pair unrelated later receipts (3232–3234).
 - Real multiple obligations cannot coalesce into one result. Expiry-only may be exact only under true older timing and deadline gap; fixed urgency/history alone does not generally substitute (3235–3239).
 - No robust action can bridge opposed required choices at physically identical coarse history and future power (3240). Higher threshold is actual information authority, not a free estimator.
+
+## 325: Growing capacity does not preserve the old observation contract
+- Pending event alone cannot carry an arbitrary original address; genuine reversible cue may replace old address history but destructive moves and route cuts defeat it (3241–3243).
+- A global spanning representation is not a timely local proof after a genuine cut; equal installed evidence removes differences from its source; future unseen request class can reverse optimal preparation (3244–3245).
+- Shared actuator cannot fulfill all independent old movements. Physical split or merged real completion signal is not enough to determine exact effect when isolation, cancellation or coincidence is legal (3246–3248).
+- Extra buffer does not make earlier cutoff recoverable behind unchanged coarse sensor. One authentic occupancy parity is enough only with real processed and dropped accounting (3249–3250).

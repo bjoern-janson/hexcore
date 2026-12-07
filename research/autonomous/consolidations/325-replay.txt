@@ -1,0 +1,11 @@
+3241 1bbc8442d3d4ebaf77013b4c4beb3bfc3b346eaf All 896 literal launch histories and 5,376 controller outcomes independently checked by algebraic preimages; no wrong or unowed emissions.
+3242 23b8ff36c77a3250abe373c0ecd5e4e630268205 All 6,144 histories and 43,008 arm outcomes checked by reverse overwrite reconstruction and literal pulse assignment.
+3243 a220b2494f19c18720c96c139d01b3f712690ebc All 1023 exact partition summaries independently verified using symbolic variable flow, distinct side views, and sharp conditional storage bounds.
+3244 5ea0f8c3868e1cb70e93f3dfe279d959fb5f6eba All 128 installation summaries and 163,840 query fixtures verified via literal sign-world equivalence, physical subintervals, and graph connectivity.
+3245 17fc1a9a447f00a22a129f7875b227ba2fd43718 All 32 old authority configurations and 768 late profiles checked against literal sign worlds and actual write, link and XOR availability.
+3246 ea13772c2c6c8b0dc73e950ef9385903f8b1b2af All 4,608 worlds and 27,648 controller outcomes independently checked by direct affine conditions and literal physical port supply.
+3247 6adf3b55fee66fad17a95829943956f482563677 All 8,192 literal histories verified against parity convolutions, truthful incomplete linkage receipts and old/home stroke limits.
+3248 eb24f025ffd13a8d9d30b26f38e59edf128911db All 6,912 histories independently checked by direct stable effects and inverse observations; simultaneous and aborted events retained.
+3249 1e35e734c4c1cc20bbf60318253a9e548875e0f1 All 2,304 histories and FIFO traces verified through explicit assigned service slots and separate observer preimages.
+3250 31c01f513b45ff9c7bcdf4e04495abffb676c7a9 Exact neighbor-code boundary, all 1,213 assignments, 32 old traces and 32 later-width witnesses independently verified with literal conservation.
+Verified 50 pinned files; all ten independent archive replays passed.
