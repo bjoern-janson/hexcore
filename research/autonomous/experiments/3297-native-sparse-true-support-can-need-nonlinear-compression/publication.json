@@ -1,0 +1,11 @@
+{
+  "ident": 3297,
+  "slug": "native-sparse-true-support-can-need-nonlinear-compression",
+  "verdict": "A truthful sparse environment can reduce memory, but it does not supply missing sensors",
+  "bundle_sha256": "0e93ec715bf2483a872f7adc7947f30ac7a2c4b35ca6099a7d9b8f2cd904ce69",
+  "bytes": 56624,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
