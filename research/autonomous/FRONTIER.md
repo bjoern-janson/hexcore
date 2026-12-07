@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2995](experiments/2995-native-live-register-cut-side/)
+- Latest study: [2996](experiments/2996-native-late-slide-parity-conjugation/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `d70ac1f10c31f99c7945e2cef940e89d6a48d2614aa5d085ea9972d2ba293dac`
+- Latest evidence SHA-256: `ab390b0db3c2331001143a8c4d6b6149d593993161fcc89a425c2771cc3c4f20`
 
-One actual cut-side distinction transports exact live local order across a changed tree. Without it all360 are ambiguous to directed gate word alone; real duration is not held equal and could encode that side.
+One late true completed-slide parity and a transported pair recover exact order without live side or second full permutation. A real unrelated or idle elapsed tick corrupts that substitute.
 
-**Next study 2996:** Can an existing true slide-progress parity replace a late side report without keeping a second full permutation? Test compact transported conjugation, exact late custody, and genuine non-slide/dropped actuation contamination.
+**Next study 2997:** Can unavoidable old rail use prepare the necessary side for several still-unknown future tree cuts with fewer actual bits and fewer observed rails than generic global counting? Price event scope and authentic release-time availability.

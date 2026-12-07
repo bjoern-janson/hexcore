@@ -1,0 +1,11 @@
+{
+  "ident": 2996,
+  "slug": "native-late-slide-parity-conjugation",
+  "verdict": "Single completed-slide parity plus ten-state unordered pair replaces timely side and second full product; one wall idle defeats all closed records.",
+  "bundle_sha256": "ab390b0db3c2331001143a8c4d6b6149d593993161fcc89a425c2771cc3c4f20",
+  "bytes": 8406,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
