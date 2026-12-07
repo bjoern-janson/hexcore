@@ -848,3 +848,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire earlier named donor substitution and late side-information as maintaining an already committed action; newly protected true output can separately defeat later repeat (3007).
 - Retire spending reversible preparation before an intrinsically inadequate boundary if the required output stays live and actual boundary repertoire is fixed; same output rank is not same physical output image (3008).
 - Retire claim that serial guarding eliminates true concurrent effects, required access, or current data dependence. Retrospective 1805 needs two additional real taps with actual raw output across all 256; prospective 3010 sampled donor state fails on genuine helper edit despite guard observing current helper (301).
+
+## 302: refusal and renewed actual scope
+- Retire general transfer from an earlier useful repair when fixed hardware beats it on truly distinct later faults; repeated earlier failure remains cheaper with actual latent hardware (3011).
+- Retire automatically broad acceptance as a monotone availability increase. It can remove a true passing option; one physical selective deferral restores many named or interchangeable loads but authority placement and time matter (3012–3014).
+- Retire interpreting actual occupancy, truthful crossing record or even fresh custody of that record as sufficient scope. Unrelated real work can counterfeit it (3015–3016).
+- Retire unconditional recovery by undo: a mechanically restored old state can miss the already spent genuine courier deadline; preserve timing and old obligations separately (3017–3018).
+- Retire a latching earlier clearance as permanent after genuine later real admission. Immediate revocation maintains two-traffic scope; one actual delay or sealed admission respectively causes a false prefix or loss of the next owed service (3019–3020).
+- Retrospective 2376: a physically real one-shot refusal of one new hardened exit can recover old common work, but the archived single-site transitions do not establish preservation of simultaneous newly gained and old lost capabilities.

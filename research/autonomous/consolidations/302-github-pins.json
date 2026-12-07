@@ -1,0 +1,208 @@
+{
+  "branch": "autonomous-research",
+  "commit": "1672013f013bf92e1fdb53e4a26234bd87d2ea3f",
+  "tree": "b20992174f87e81180ab9f191a06a9c0b27b0196",
+  "count": 50,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3011-native-physical-repair-fault-transfer/PROTOCOL.md",
+      "git_blob_sha1": "4627c58bdfb783e609d3db659c5a6216867a8bc0"
+    },
+    {
+      "path": "research/autonomous/experiments/3011-native-physical-repair-fault-transfer/README.md",
+      "git_blob_sha1": "060616e560b5f7c91e0aa7ca039166f69626c843"
+    },
+    {
+      "path": "research/autonomous/experiments/3011-native-physical-repair-fault-transfer/checks.json",
+      "git_blob_sha1": "0a06240cf7c3077e2967831db5f50f9dc49334e5"
+    },
+    {
+      "path": "research/autonomous/experiments/3011-native-physical-repair-fault-transfer/evidence.zip",
+      "git_blob_sha1": "4bd7b6f29dd52df52fcf3800f1397d0d840b0323"
+    },
+    {
+      "path": "research/autonomous/experiments/3011-native-physical-repair-fault-transfer/publication.json",
+      "git_blob_sha1": "952e8748d0d9380f78ec103e34cb7767317af9ff"
+    },
+    {
+      "path": "research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/PROTOCOL.md",
+      "git_blob_sha1": "5573ce283436bb019f901f84485e952fe56bb8f8"
+    },
+    {
+      "path": "research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/README.md",
+      "git_blob_sha1": "55d3333db35a7d4d0f62febf22047bac02454549"
+    },
+    {
+      "path": "research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/checks.json",
+      "git_blob_sha1": "32d5b2a479875488e2aa3dee177c3f5d54ff1577"
+    },
+    {
+      "path": "research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/evidence.zip",
+      "git_blob_sha1": "af9258f4751744e9bc5e0a7c18352f45ef0679ec"
+    },
+    {
+      "path": "research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/publication.json",
+      "git_blob_sha1": "7bfc011784158950718c01c2e32e97a941922358"
+    },
+    {
+      "path": "research/autonomous/experiments/3013-native-one-real-acceptance-deferral/PROTOCOL.md",
+      "git_blob_sha1": "71d9141d0d4011a4c1ddfaf0ab9fe9e81791e6f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3013-native-one-real-acceptance-deferral/README.md",
+      "git_blob_sha1": "40427e9744fa291a6dfaeea15c5552a71eec8949"
+    },
+    {
+      "path": "research/autonomous/experiments/3013-native-one-real-acceptance-deferral/checks.json",
+      "git_blob_sha1": "dbd4bffcd11706fd4fcf39340ed8847bb650d9f8"
+    },
+    {
+      "path": "research/autonomous/experiments/3013-native-one-real-acceptance-deferral/evidence.zip",
+      "git_blob_sha1": "71a49a8f4c848d4c3a502cbd3ec24139a2f9850f"
+    },
+    {
+      "path": "research/autonomous/experiments/3013-native-one-real-acceptance-deferral/publication.json",
+      "git_blob_sha1": "2d377c3e4d1408af793ad6f416b9182d3b2bf0bd"
+    },
+    {
+      "path": "research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/PROTOCOL.md",
+      "git_blob_sha1": "4cf956e9529442c6c40f8f9c30b702f079a572fa"
+    },
+    {
+      "path": "research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/README.md",
+      "git_blob_sha1": "ed3c9c5ee44bf9ca8ace50391fc0434e123d1274"
+    },
+    {
+      "path": "research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/checks.json",
+      "git_blob_sha1": "fe5b94bc3e13860bc0c90da833fb7ac17a598a26"
+    },
+    {
+      "path": "research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/evidence.zip",
+      "git_blob_sha1": "1f4b3209b7236bbfa216b02f232e34ee85341c14"
+    },
+    {
+      "path": "research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/publication.json",
+      "git_blob_sha1": "ec832e959e2623b50af5512756d76a456e3dfa7e"
+    },
+    {
+      "path": "research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/PROTOCOL.md",
+      "git_blob_sha1": "6dbc4a4c27781141f27a4d42f2b45ffe1afe2c7d"
+    },
+    {
+      "path": "research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/README.md",
+      "git_blob_sha1": "58774a3009f6d52efee46fb96e8d3324ae2fa126"
+    },
+    {
+      "path": "research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/checks.json",
+      "git_blob_sha1": "c7b050732593020145930dd5796febaee676fe87"
+    },
+    {
+      "path": "research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/evidence.zip",
+      "git_blob_sha1": "9cbc885a54653d4254ffb0f370d7f574815e5306"
+    },
+    {
+      "path": "research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/publication.json",
+      "git_blob_sha1": "7b3efe9156885753caff2e5abbdabad7013ab707"
+    },
+    {
+      "path": "research/autonomous/experiments/3016-native-physical-provenance-scope-failure/PROTOCOL.md",
+      "git_blob_sha1": "5cdb2145d020071e4bcc8a175ba28891a4e51354"
+    },
+    {
+      "path": "research/autonomous/experiments/3016-native-physical-provenance-scope-failure/README.md",
+      "git_blob_sha1": "4fd34b3415285d788aacabacf2a5ea42fd1dee9c"
+    },
+    {
+      "path": "research/autonomous/experiments/3016-native-physical-provenance-scope-failure/checks.json",
+      "git_blob_sha1": "f8115dcd12b45a6de3c8875f526598039632ed0d"
+    },
+    {
+      "path": "research/autonomous/experiments/3016-native-physical-provenance-scope-failure/evidence.zip",
+      "git_blob_sha1": "4118091c300870820c249e0e9ddd72aacfb66b0c"
+    },
+    {
+      "path": "research/autonomous/experiments/3016-native-physical-provenance-scope-failure/publication.json",
+      "git_blob_sha1": "cbb0086221fb666be340eac3d8058d131def9895"
+    },
+    {
+      "path": "research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/PROTOCOL.md",
+      "git_blob_sha1": "394824ca054bc6e655811ed660c891da8999cce8"
+    },
+    {
+      "path": "research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/README.md",
+      "git_blob_sha1": "c0da24282e6655273e7bc3ae40ba7245c299ad23"
+    },
+    {
+      "path": "research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/checks.json",
+      "git_blob_sha1": "80750853e66f4deb9612f6ba69be27b42eee7066"
+    },
+    {
+      "path": "research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/evidence.zip",
+      "git_blob_sha1": "d47b567610922fcd71037b0a964f7648d78b245a"
+    },
+    {
+      "path": "research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/publication.json",
+      "git_blob_sha1": "5e41f08ed7b97d1ae67c66cfa4b8fc1edb893dbb"
+    },
+    {
+      "path": "research/autonomous/experiments/3018-native-physical-undo-deadline-residual/PROTOCOL.md",
+      "git_blob_sha1": "ff59ab15af73a31a82f41dc27549c2765e8bb869"
+    },
+    {
+      "path": "research/autonomous/experiments/3018-native-physical-undo-deadline-residual/README.md",
+      "git_blob_sha1": "92236550b3ea3b805bca765cf9e7de82bcb2d2e9"
+    },
+    {
+      "path": "research/autonomous/experiments/3018-native-physical-undo-deadline-residual/checks.json",
+      "git_blob_sha1": "62ded953cf107a0d126ea23da5db5470a500ffc5"
+    },
+    {
+      "path": "research/autonomous/experiments/3018-native-physical-undo-deadline-residual/evidence.zip",
+      "git_blob_sha1": "aeccd48c855ab9c7b60bf5f37f37c056f149ee74"
+    },
+    {
+      "path": "research/autonomous/experiments/3018-native-physical-undo-deadline-residual/publication.json",
+      "git_blob_sha1": "5071a4c78103cf3e3c61563032d0d77b87058871"
+    },
+    {
+      "path": "research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/PROTOCOL.md",
+      "git_blob_sha1": "72facbf86b07a1b3148fc3b1dc240f6559a59cd7"
+    },
+    {
+      "path": "research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/README.md",
+      "git_blob_sha1": "042011d21c4fa3eb4cb5b988aa6b69b0b4367fe7"
+    },
+    {
+      "path": "research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/checks.json",
+      "git_blob_sha1": "0540aaea17c89b7733c6eee9646de684a962511b"
+    },
+    {
+      "path": "research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/evidence.zip",
+      "git_blob_sha1": "7c3226e5ce6650a51cd51247e63ebe684a7a9823"
+    },
+    {
+      "path": "research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/publication.json",
+      "git_blob_sha1": "2290f622eafcc6dc4bbb2ce6ffad1c8d84d23115"
+    },
+    {
+      "path": "research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/PROTOCOL.md",
+      "git_blob_sha1": "fd6d688a0438a0ded7ecb110a1c5661176db9fda"
+    },
+    {
+      "path": "research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/README.md",
+      "git_blob_sha1": "27d22aa400204a49aef282a06b89497625413085"
+    },
+    {
+      "path": "research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/checks.json",
+      "git_blob_sha1": "abc8a874ba704e90ac960318fc84d61134cc4264"
+    },
+    {
+      "path": "research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/evidence.zip",
+      "git_blob_sha1": "3971ce0c8887ea90c284ac35c7fdc3369e5c1ace"
+    },
+    {
+      "path": "research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/publication.json",
+      "git_blob_sha1": "ccd6566775570ad6a1c2642fe853fb6aff3d28f6"
+    }
+  ]
+}

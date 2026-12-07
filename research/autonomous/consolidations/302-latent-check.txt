@@ -1,0 +1,21 @@
+2 0 0 0 0
+2 1 48 48 96
+2 2 48 48 96
+2 3 48 48 96
+2 4 48 48 96
+4 0 0 0 0
+4 1 96 96 144
+4 2 96 96 144
+4 3 96 96 144
+4 4 96 96 144
+8 0 0 0 0
+8 1 96 96 144
+8 2 96 96 144
+8 3 96 96 144
+8 4 96 96 144
+scenario transitions 96 with both lost and gained 0
+post-primary archive transition partition (neither, gain only, loss only, both) [5760, 96, 144, 0]
+Literal independent real arming-and-pulse verification: 96 archive phase losses and temporary refusal affordability.
+Independent archive-wide secondary transition partition: [5760, 96, 144, 0]
+Forward native primary+verification elapsed 4373 ms
+Retrospective native primary+verification elapsed 133 ms

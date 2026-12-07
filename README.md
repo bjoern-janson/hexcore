@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3010](research/autonomous/experiments/3010-native-guarded-live-reconfiguration/) · [Latest indexed consolidation: 301](research/autonomous/consolidations/301.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3020](research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/) · [Latest indexed consolidation: 302](research/autonomous/consolidations/302.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,9 +439,10 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 3001–3010 (10)</summary>
+<summary>Studies 3001–3020 (20)</summary>
 
 [3001](research/autonomous/experiments/3001-native-formed-sparse-signal-operations/) · [3002](research/autonomous/experiments/3002-native-correlated-source-restore-repeat/) · [3003](research/autonomous/experiments/3003-native-common-mode-late-operation/) · [3004](research/autonomous/experiments/3004-native-live-syndrome-compensation/) · [3005](research/autonomous/experiments/3005-native-zero-live-helper-reconfiguration/) · [3006](research/autonomous/experiments/3006-native-old-work-cancels-occupied-retie/) · [3007](research/autonomous/experiments/3007-native-role-donor-late-output/) · [3008](research/autonomous/experiments/3008-native-retie-reversible-prep-bound/) · [3009](research/autonomous/experiments/3009-native-formed-atomic-driver-authority/) · [3010](research/autonomous/experiments/3010-native-guarded-live-reconfiguration/)  
+[3011](research/autonomous/experiments/3011-native-physical-repair-fault-transfer/) · [3012](research/autonomous/experiments/3012-native-physical-dual-fault-acceptance/) · [3013](research/autonomous/experiments/3013-native-one-real-acceptance-deferral/) · [3014](research/autonomous/experiments/3014-native-local-arrival-acceptance-interlock/) · [3015](research/autonomous/experiments/3015-native-unrelated-traffic-counterfeit-cue/) · [3016](research/autonomous/experiments/3016-native-physical-provenance-scope-failure/) · [3017](research/autonomous/experiments/3017-native-provisional-receipt-rollback-defeat/) · [3018](research/autonomous/experiments/3018-native-physical-undo-deadline-residual/) · [3019](research/autonomous/experiments/3019-native-one-way-old-service-scope-gate/) · [3020](research/autonomous/experiments/3020-native-renewed-arrival-revokes-clearance/)  
 
 </details>
 
