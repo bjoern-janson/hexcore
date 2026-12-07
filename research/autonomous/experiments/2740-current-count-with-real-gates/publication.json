@@ -1,0 +1,11 @@
+{
+  "ident": 2740,
+  "slug": "current-count-with-real-gates",
+  "verdict": "Accepted count stays current only under physical conservation or paid genuine timely signed work, exactly reproduced by conventional inventory accounting.",
+  "bundle_sha256": "3180cb827d1a1b645104f5c334cedfb038d8eff37edf968512e9868f10f01dc6",
+  "bytes": 14932,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
