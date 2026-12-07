@@ -1,0 +1,11 @@
+{
+  "ident": 3185,
+  "slug": "native-paid-provisional-pair-release-and-evidence",
+  "verdict": "True one-tick provisional release can save a tick on the larger pair counterexample if real old evidence survives. Refusal-based irreversible policies can still eventually succeed.",
+  "bundle_sha256": "7ed901b119ccf398eab8eb28ec821ed927d64bbf9006a4b368406a55ca604cb0",
+  "bytes": 11179,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
