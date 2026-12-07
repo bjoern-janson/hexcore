@@ -1,0 +1,11 @@
+{
+  "ident": 3060,
+  "slug": "native-shared-reference-load-composition",
+  "verdict": "Shared reference permits14/64 vs real independent copies20; common reset and true aggregate comparator drive are both necessary.",
+  "bundle_sha256": "d416747ff1c0b522053b8c35df91faf4d6418ec3a39b473aa9bacf6bd6ee520c",
+  "bytes": 142964,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

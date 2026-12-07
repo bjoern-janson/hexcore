@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3059](experiments/3059-native-relative-reference-from-old-handshake/)
+- Latest study: [3060](experiments/3060-native-shared-reference-load-composition/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `63320d664f34a0a81d0b595a1ce08ddbaf2050b1d662952513bcf9d8eed877d3`
+- Latest evidence SHA-256: `d416747ff1c0b522053b8c35df91faf4d6418ec3a39b473aa9bacf6bd6ee520c`
 
-Same physically shared attenuation can cancel artifact loss, but an earlier independent reference is not a universal witness; energy and timing are paid.
+Reference sharing needs shared scope and enough actual simultaneous energy, not information alone.
 
-**Next study 3060:** Run frozen paired-reference use and retro matched compensation tests. Test simultaneous genuine shared budget vs independent real capacity before C306.
+**Next consolidation 306:** Consolidate studies 3051–3060 with frozen 64-case matched latent compensation under known/unknown source and prospective real reference-run sharing; preserve exact pins.
