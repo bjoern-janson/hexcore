@@ -1,0 +1,11 @@
+{
+  "ident": 3181,
+  "slug": "native-physical-equality-as-atomic-admission",
+  "verdict": "Native checked lock can join match and admission without a global identity controller; real nondestructive refusal, timing and old custody needed. Ordinary ties.",
+  "bundle_sha256": "43ac6728be419b884612d2e2664b496d1bf8c2c4fec3b0b1e5988909454ff50f",
+  "bytes": 8393,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
