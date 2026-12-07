@@ -1,0 +1,11 @@
+{
+  "ident": 3067,
+  "slug": "native-minimum-physical-scope-before-lock",
+  "verdict": "One local true inquiry covers combinatorial complement family only when later job already actually exists; exact max(0,n-r-k+1) general truthful.",
+  "bundle_sha256": "8b1fc5340cee732242ce9fceafec28f59c47fbdba69d16852027a06884476908",
+  "bytes": 9772,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
