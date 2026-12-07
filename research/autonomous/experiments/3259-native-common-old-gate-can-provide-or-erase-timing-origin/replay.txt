@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 4,800 installed configurations and 105,600 deadline-mode outcomes verified by literal physical gate steps and exact observation sets.

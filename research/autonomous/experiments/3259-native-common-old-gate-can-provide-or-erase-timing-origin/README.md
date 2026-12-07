@@ -1,0 +1,5 @@
+# Study 3259 — Old work can erase a timing code or give it a clock
+
+A genuine older operation occupied a gate. When all candidates reached it before the same actual release, a phase delay placed upstream disappeared: both phase arrivals got retimed to the same output range. Put the same delay after clearing the gate, and it can distinguish phase exactly where it exceeds the remaining real uncertainty. This uses a genuine waiting berth and the late route, not a free reference or state erase.
+
+Across 105,600 deadline-mode outcomes, post-gate timing had 4,359 exact end-to-end outcomes versus 2,160 pre-gate. Physical reach alone favored pre-gate in this entire freeze (15,156 vs 13,110), including cases where earlier waiting would have required stock. Of matched configurations, 2,283 succeeded exactly only with post timing and 84 only with pre timing. An ordinary event-driven gate at equal authority reproduces each. Literal independent physical-clock replay agreed on all 4,800 setup configurations. See FIXTURES.md and sh replay.sh.

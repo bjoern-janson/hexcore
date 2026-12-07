@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3258](experiments/3258-native-timing-only-proof-spends-real-standby-or-deadline/)
+- Latest study: [3259](experiments/3259-native-common-old-gate-can-provide-or-erase-timing-origin/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `f46a495951c20da59baaf362024cdc1a29038deb2e38c923c1479a7605f250fe`
+- Latest evidence SHA-256: `8f12fe6181995dd982d0e66583e11681d9c5c60cac153e3ff03e44e77648123d`
 
-Sharp delay/deadline tradeoff for true interval support; genuinely sparse clocks can require less extra delay, but same extrema alone do not certify a usable timing code.
+Real common old blocking helps only where buffered release precedes differential marking; downstream post timing won more exact guarded outputs but physical reach can favor the other order.
 
-**Next study 3259:** Test whether real old activity creates useful sparse or synchronized timing as a byproduct; in particular, compare coding phase through actual delay before versus after an obligatory shared gate and true independent gate variation.
+**Next study 3260:** Keep the true shared gate and let its older service continue on the downstream timing corridor after release. Test whether a physically possible timing code remains compatible with its new incumbent duties or merely moved cost into that route.

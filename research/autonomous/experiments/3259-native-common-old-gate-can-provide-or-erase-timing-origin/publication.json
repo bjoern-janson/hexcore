@@ -1,0 +1,11 @@
+{
+  "ident": 3259,
+  "slug": "native-common-old-gate-can-provide-or-erase-timing-origin",
+  "verdict": "The same old gate erases an early phase delay but can anchor a later one",
+  "bundle_sha256": "8f12fe6181995dd982d0e66583e11681d9c5c60cac153e3ff03e44e77648123d",
+  "bytes": 38616,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
