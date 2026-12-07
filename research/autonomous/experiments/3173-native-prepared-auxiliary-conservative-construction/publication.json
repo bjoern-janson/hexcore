@@ -1,0 +1,11 @@
+{
+  "ident": 3173,
+  "slug": "native-prepared-auxiliary-conservative-construction",
+  "verdict": "One true empty line suffices with temporarily borrowed data control; three-site one-hot scratch-only construction retains both physical controls. Unknown dirty remains obstructed.",
+  "bundle_sha256": "25430508e536c12ab27d4d3c87892c288697a39c309123ed80e3fe8a67ef526f",
+  "bytes": 9854,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

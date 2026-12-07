@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3172](experiments/3172-native-conservative-dirty-aux-layer-obstruction/)
+- Latest study: [3173](experiments/3173-native-prepared-auxiliary-conservative-construction/)
 - Latest consolidation: [317](consolidations/317.md)
-- Latest evidence SHA-256: `15f76bedfa52566570901834bb96eea8883bfad246eb49ab44de42506b2418f0`
+- Latest evidence SHA-256: `25430508e536c12ab27d4d3c87892c288697a39c309123ed80e3fe8a67ef526f`
 
-Having more arbitrary restored bits is not substitute for the right conservative authority. Known physical initialization changes the valid domain and may permit a constructive path.
+Actual initialized line can realize conservative foil when data control can temporarily move; one-hot scratch-only route preserves untouched controls at price.
 
-**Next study 3173:** Construct and verify actual known prepared scratch route for the same foil, and bound smaller native initialized scratch under matched standard reversible synthesis.
+**Next study 3174:** Require verified continuous old raw x2/x3 access separately and together. Try a truly two-empty-line constructive bypass and derive matched lower bound for one prepared line under both old observations.
