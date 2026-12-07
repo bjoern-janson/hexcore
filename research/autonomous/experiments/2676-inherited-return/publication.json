@@ -1,0 +1,11 @@
+{
+  "ident": 2676,
+  "slug": "inherited-return",
+  "verdict": "Real release and initial physical constraint distinguish mechanism absence from avoidability.",
+  "bundle_sha256": "a143742842d37386c31e355d88ca62be05ab0839e593d7108301786470e5e1f9",
+  "bytes": 13515,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
