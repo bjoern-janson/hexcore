@@ -1,0 +1,11 @@
+{
+  "ident": 2725,
+  "slug": "live-load-detent-overlap",
+  "verdict": "Ordinary detent ties and static pose wins the native rule; two overlapping contacts do not create a second spare support.",
+  "bundle_sha256": "0af1a10504b90724c52f916a3f62216dbd1819e7a1b64571e879a4cda4d27d78",
+  "bytes": 9461,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
