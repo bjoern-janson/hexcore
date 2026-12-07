@@ -1,0 +1,11 @@
+{
+  "ident": 3082,
+  "slug": "native-one-way-yielding-shared-drive",
+  "verdict": "Ordinary one-way stop removes explicit release and restores selective-first at three ticks; mirrored real surfaces restore both fast directions, not fast selective-first.",
+  "bundle_sha256": "74a63e011aea89bdf0eadd16923a749f2d11e82f30201a9258861f3a8bd1b443",
+  "bytes": 26371,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
