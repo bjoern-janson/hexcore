@@ -1,0 +1,11 @@
+{
+  "ident": 3124,
+  "slug": "native-reuse-conserved-marker-over-epochs",
+  "verdict": "True single-body handback avoids batch ambiguity with round-trip latency; spare material plus true epoch and reorder authority improves throughput.",
+  "bundle_sha256": "0b088853103fe8713e23be39ec212a8811149c99d8195e6e8a47cb7214311cad",
+  "bytes": 57521,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

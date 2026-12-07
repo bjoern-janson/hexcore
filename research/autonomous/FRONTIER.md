@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3123](experiments/3123-native-single-use-delta-receipt/)
+- Latest study: [3124](experiments/3124-native-reuse-conserved-marker-over-epochs/)
 - Latest consolidation: [312](consolidations/312.md)
-- Latest evidence SHA-256: `b41bf6012394cf7e5b1ccbf2a1bf3e5caaa74c4fd63a3a3302f9609d797679ef`
+- Latest evidence SHA-256: `0b088853103fe8713e23be39ec212a8811149c99d8195e6e8a47cb7214311cad`
 
-Physical exact-once acceptance removes explicit identity under true material conservation. Real rearm, copy, loss and source staging break scope.
+Material ownership return can stand in for batch identity, but finite round-trip and genuine loss bound continuity.
 
-**Next study 3124:** Try reusing actual markers across consecutive native batches. Test ownership return before rearm vs explicit epoch and physically paid additional in-flight stock.
+**Next study 3125:** Try giving each actual exchange its own naturally ejected previous body as the native one-use receipt. Remove independent marker round trip only when material and causal order really persist.
