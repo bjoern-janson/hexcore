@@ -1,0 +1,11 @@
+{
+  "ident": 2878,
+  "slug": "prior-force-bias-and-reversal",
+  "verdict": "Prior-load centering improves stable and loses reversal to fixed zero; safe survival before late charged rebalance is binding.",
+  "bundle_sha256": "32913273b65d2c1f05753edc826e04316c81585af608db9bdb24eb5428bb4967",
+  "bytes": 16826,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2877](experiments/2877-common-compliant-fit-not-prediction/)
+- Latest study: [2878](experiments/2878-prior-force-bias-and-reversal/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `39f0e983af8f51242e82e0de964f099a4aae0c0c03fca19f49f36ba3e7918dd1`
+- Latest evidence SHA-256: `32913273b65d2c1f05753edc826e04316c81585af608db9bdb24eb5428bb4967`
 
-Intermediate stiffness k2 serves 548 common pairs vs rigid 496, with 382 gains and 330 losses; exact ordinary compliant fit explains it.
+Actual prior-load centering raises stable 618→888 but lowers reversal 618→344; paid late rebalance only reaches 490 because safe survival is prior requirement.
 
-**Next study 2878:** Can real old force passively set a usable offset across a history without optimizing for unknown future requests? Compare prestaging, recency and ordinary physical load balancing.
+**Next study 2879:** Try static physical limits that keep ordinary centering within a shared old-force safe range, then test how that improves old survival or changes future correction cost.

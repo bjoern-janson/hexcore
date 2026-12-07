@@ -3293,3 +3293,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2875 | [Actual partial work travels with carrier](experiments/2875-carried-productive-intermediate/) | Compatible form lifts matched one-contention 72→86; ordinary checkpoint with separate slot ties; physical remap keeps only 5 of 14 gains. |
 | 2876 | [Genuine final work as a fit test](experiments/2876-final-work-as-harmless-fit-test/) | Harmless refusal avoids bad attempts, but may spend last useful tick. Conventional good fit gate exact. |
 | 2877 | [Ordinary compliant common fit](experiments/2877-common-compliant-fit-not-prediction/) | k2 has 382 spring-only and 330 rigid-only pairs, no universal advantage, bare physical intersection explains. |
+| 2878 | [Old load centering under reversal](experiments/2878-prior-force-bias-and-reversal/) | Ordinary prior load helps stable and hurts reversing; live old survival is not repaired retroactively. |
