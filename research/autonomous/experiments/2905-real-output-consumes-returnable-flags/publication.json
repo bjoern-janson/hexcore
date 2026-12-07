@@ -1,0 +1,11 @@
+{
+  "ident": 2905,
+  "slug": "real-output-consumes-returnable-flags",
+  "verdict": "396 vs302 repeat complete empty-ready on same both-return stock; missing physical return disables compound reset.",
+  "bundle_sha256": "7f877d8ca33ea998e234e122a6eab5fa23c66acdbb52a6b0c44b0b07f5ce8183",
+  "bytes": 29064,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
