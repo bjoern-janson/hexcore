@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2757](experiments/2757-baba-broader-static-scope-menu/)
+- Latest study: [2758](experiments/2758-baba-reconfigure-not-static-stock/)
 - Latest consolidation: [275](consolidations/275.md)
-- Latest evidence SHA-256: `a857a132ee14e48f1f46fb6e855872657ff9858ce2a9d4339b2db59820dcda0d`
+- Latest evidence SHA-256: `6734851992bd81df1bf4b61c8736c5667e4b784bd35959d9ef1a7cb163ef4e4b`
 
-Broader future role releases require at least six fixed color terms rather than four in this geometry/grammar. Exact physical travel can still defeat the complete symbolic repertoire.
+One actual paid word displacement upgrades four fixed color words for any one broader operation, but loses a remaining old scope and usually misses the chosen shortest strategy's physical reset budget.
 
-**Next study 2758:** Trade separately paid literal reconfiguration time for preinstalled stock: can the same four color words produce the extra scope after request, and can it restore prior repertoire without losing live old roles?
+**Next study 2759:** Measure whether generic extra words can preserve the full old menu plus one frequent paired request without new typed inventory, or only when the unknown future requirement matches the stocked duplicate role.

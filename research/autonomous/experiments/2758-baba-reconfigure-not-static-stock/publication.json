@@ -1,0 +1,11 @@
+{
+  "ident": 2758,
+  "slug": "baba-reconfigure-not-static-stock",
+  "verdict": "Four real colored words can realize a broader allowed task by moving an existing word; static repertoire and rearm are separate obligations.",
+  "bundle_sha256": "6734851992bd81df1bf4b61c8736c5667e4b784bd35959d9ef1a7cb163ef4e4b",
+  "bytes": 39277,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
