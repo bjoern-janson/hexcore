@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3238](experiments/3238-native-tight-ordered-expiry-categories-under-real-trigger-lock/)
+- Latest study: [3239](experiments/3239-native-real-concurrency-increases-required-deadline-resolution/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `1cd63d2b0a719d4012782edda647624d877423b6550d7b657aa98a30d4ea3829`
+- Latest evidence SHA-256: `cd027c035a5e79238c75a0d01f6932a52464581694cf2ac1d72860f09585bc51`
 
-M≤2 FIFO; otherwise M−δ classes with δ=0/1 when independent old blockers permitted.
+Exact ordered bucket generalization K=M−g−1−δ, checked 224 resource configurations and 896 tight witnesses.
 
-**Next study 3239:** Generalize proven threshold to arbitrary actual minimum trigger spacing and old bus lock.
+**Next study 3240:** Stress a stronger history-aware causal observer with differently hidden deadlines but identical true contacts and safe current cues; prepare matched C324.

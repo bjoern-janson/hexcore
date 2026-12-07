@@ -1,0 +1,11 @@
+{
+  "ident": 3239,
+  "slug": "native-real-concurrency-increases-required-deadline-resolution",
+  "verdict": "Real arrival separation and actuator lock bound how coarse deadline information can be",
+  "bundle_sha256": "cd027c035a5e79238c75a0d01f6932a52464581694cf2ac1d72860f09585bc51",
+  "bytes": 10629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

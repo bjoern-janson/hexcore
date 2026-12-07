@@ -1,0 +1,3 @@
+# Study 3239 — Faster physical service can demand more deadline information
+
+The expiry threshold proof used distinct integer arrivals and one possible forced busy tick. Test the architectural generalization where real incumbent cycle enforces an actual minimum gap between triggers, and actual output power/docking unavailable for delta ticks after every trigger. Both raising concurrency and reducing actual service lock are improvements of access. Does the latter also make a previously sufficient coarse ordering inadequate? Derive an exact ordered-bin limit and minimal witnesses, do not claim a universal bit bound against richer history policies or fake overlap.
