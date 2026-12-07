@@ -1,0 +1,11 @@
+{
+  "ident": 3257,
+  "slug": "native-route-provenance-uses-time-and-can-lose-throughput",
+  "verdict": "A route can carry phase in arrival time, but the extra delay can cost more output",
+  "bundle_sha256": "43cd173e6cce5656b79003c3b7eaef3e360686ea2a2d1dc84953c54171158d05",
+  "bytes": 82049,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

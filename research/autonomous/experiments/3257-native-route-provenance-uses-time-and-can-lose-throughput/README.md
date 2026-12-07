@@ -1,0 +1,5 @@
+# Study 3257 — Route timing can carry a bit and still cost throughput
+
+For a common outlet, the genuine time of arrival sometimes distinguished which old dock released the marker. Greater travel difference improved the fraction of reachable cases whose old phase could be decoded, but lengthened the slow route. Deadline-weighted old-phase outputs under the timed observer went 1,056, 1,040, and 992 as nominal differential travel rose from zero to one and two ticks; actual reachable address outputs fell 1,536, 1,280, and 1,024. Current-phase timed outputs also fell 528, 520, and 496. A known genuine old update was still required to use an earlier phase as a current one.
+
+Distinct reachable inlet metadata or physically kept side state helps only where the actual carrier arrives by the real deadline. This is straightforward route/time coding with explicitly charged delay, independent old contention and stocked output drive, not a sensor-free lookup. All 24,576 configurations replayed through exact inverse physical windows. See FIXTURES.md and sh replay.sh.
