@@ -1,0 +1,11 @@
+{
+  "ident": 3307,
+  "slug": "native-exact-fixed-memory-frontier-between-local-writes-and-cut-reads",
+  "verdict": "The same memory size can trade true writes for true future reads",
+  "bundle_sha256": "3912c4384ad27675fc96dd841d526fb520032fbda470b07ed2eb470736bdffab",
+  "bytes": 7297,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
