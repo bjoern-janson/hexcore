@@ -1,0 +1,11 @@
+{
+  "ident": 2688,
+  "slug": "real-reference-transport",
+  "verdict": "Only physically meaningful carried or invariant queries survive narrow record.",
+  "bundle_sha256": "8ef2f781b726ef0ccf6545cb377bc5ed54c5ed3b2bb799388440ce84294df2d9",
+  "bytes": 6679,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

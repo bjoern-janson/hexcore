@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2687](experiments/2687-real-future-retrieval/)
+- Latest study: [2688](experiments/2688-real-reference-transport/)
 - Latest consolidation: [268](consolidations/268.md)
-- Latest evidence SHA-256: `88437b42a3c73926fb6adb0b2408a9839dec9e92d222ae2b60a6fbf8b7e70b46`
+- Latest evidence SHA-256: `8ef2f781b726ef0ccf6545cb377bc5ed54c5ed3b2bb799388440ce84294df2d9`
 
-One authentic bit is enough for the same repeated unchanged scope; real broader evidence preserves independently different later decisions, provided the actual role remains.
+A narrow authentic prior result can carry to a different literal direction under a genuinely coordinated real rekey, or survive physical invariance, but not independent replacement.
 
-**Next study 2688:** Challenge the use of old archived scope after actual role replacements. Can a legitimate handoff prove a lawfully narrow lineage or current equality without preserving every detailed state or paying for an independent new query? Distinguish genuine immutable material from truthful but insufficient labels and unknown new scope.
+**Next study 2689:** Measure whether intentionally transporting old certified safe directions through real work can identify the currently safe subspace without fully identifying physical frame. Compare task-relevant partial rank, meaningful channel completion costs and authentic unknown lineage.

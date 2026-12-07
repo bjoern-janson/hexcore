@@ -3103,3 +3103,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2685 | Real old obligation span | 15 current action states need 343 for exact two-retirement continuation without side info. True retired tags don't recover conservative span scope. |
 | 2686 | Real live retrieval | On-demand actual 1-bit conditional owner responses match full masks for one decision if every relevant owner reachable. Scope and positive authority separate. |
 | 2687 | Real future retrieval | Narrow bit enough unchanged repeat; real broad response preserves independent unseen roles only if actual owner stays. |
+| 2688 | Real reference transport | A narrow old answer transfers to a genuinely carried basis direction or true invariant, not arbitrary renamed role. |
