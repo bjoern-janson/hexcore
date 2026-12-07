@@ -1,0 +1,11 @@
+{
+  "ident": 3202,
+  "slug": "native-wide-actuator-actual-old-occupancy",
+  "verdict": "Physical time occupancy defeats logically installed but unavailable control",
+  "bundle_sha256": "6c372cfcaf7e51e08e939460f3ff8a012de36eac2d0473d9491d40250e1b4c4d",
+  "bytes": 547666,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

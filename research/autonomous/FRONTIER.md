@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3201](experiments/3201-native-wide-halfspace-removes-one-robust-pair-at-width-four/)
+- Latest study: [3202](experiments/3202-native-wide-actuator-actual-old-occupancy/)
 - Latest consolidation: [320](consolidations/320.md)
-- Latest evidence SHA-256: `9cc8df54e31030e39cece8f727f29df63e2daf764229329cf0c58b4e5cf5fb1d`
+- Latest evidence SHA-256: `6c372cfcaf7e51e08e939460f3ff8a012de36eac2d0473d9491d40250e1b4c4d`
 
-Width-four transfer disproves generality of the width-three broad-hardware null. True independently verified 22 versus 21-plus-existing-wide threshold under unknown old vetoes.
+Wide placement alone does not grant time: ongoing old occupation and narrow apertures defeat real robust correction. Prework can hide real release delay in some workloads.
 
-**Next study 3202:** Test whether the one-operation hardware saving survives incumbent continuous possession of the indispensable wide gate, actual release latency, and independent ongoing load under matched conventional timing.
+**Next study 3203:** Try genuine simultaneous wide participation in a mandatory old stroke. Distinguish unconditional moved coset, real selectable coupling, and held-out repeat schedules.
