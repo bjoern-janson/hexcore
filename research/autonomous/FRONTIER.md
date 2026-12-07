@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2718](experiments/2718-contingent-escrow-actual-stock/)
+- Latest study: [2719](experiments/2719-common-early-preposition/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `1cd7b3e88bac30b8b38dad11d22e17114d1b6159dc15ddeabbc2af495c71454d`
+- Latest evidence SHA-256: `a2d46bf8a31773e71ed1b0125a46ea01c4eb98911ec25fb2195d84406abc05b3`
 
-Actual two-tick substitution preserves the first old contribution while restoring an unknowable future batch choice under real support. Old exact knowledge alone cannot.
+Useful early motion can prepay a genuine one-tick substitution, but late custody of the staged item defeats it and ordinary prepositioning matches.
 
-**Next study 2719:** Replace supplied extra substitution support with independent real co-work if possible; match ordinary overlapping jobs, genuine buffered product and invalidated old support.
+**Next study 2720:** Freeze C272 retrospective and prospective comparison. Test a genuine continued overlapping old obligation that can legally co-certify standby versus forcing a real independent support.
