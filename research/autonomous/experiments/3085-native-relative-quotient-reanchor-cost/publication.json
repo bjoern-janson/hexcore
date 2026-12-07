@@ -1,0 +1,11 @@
+{
+  "ident": 3085,
+  "slug": "native-relative-quotient-reanchor-cost",
+  "verdict": "Relative-only contract eliminates common movement; exact lazy history defers rather than removes physical work under an unexpected absolute contract.",
+  "bundle_sha256": "7435b512b3fd11b2cb02c00396f05c59fa7201e662032f4dbdd4128aacebee20",
+  "bytes": 40560,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
