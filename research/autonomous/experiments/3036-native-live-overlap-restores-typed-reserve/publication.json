@@ -1,0 +1,11 @@
+{
+  "ident": 3036,
+  "slug": "native-live-overlap-restores-typed-reserve",
+  "verdict": "A typed later call and loss of its spare defeat every locked first source even with exact truth. Real live overlap recovers full-mouth families at H4; extra dual source H2.",
+  "bundle_sha256": "4036d7f488edecc5973843daee331c070568198bab57b1c1fdcc765731e697be",
+  "bytes": 31972,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
