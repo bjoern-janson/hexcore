@@ -1,0 +1,11 @@
+{
+  "ident": 3089,
+  "slug": "native-moving-local-courier-observation",
+  "verdict": "True detector on existing carried hull rescues two; wider reach ten; stronger paid post-receipt drive plus pre-movement rescues all23 without sensor.",
+  "bundle_sha256": "fef709946e9e6739ab4417c3b4e2aa18b96756a429750fbf5dbf8502a07ee523",
+  "bytes": 9230,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

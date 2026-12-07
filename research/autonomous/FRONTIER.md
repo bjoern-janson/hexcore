@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3088](experiments/3088-native-courier-crossing-sensor-propagation/)
+- Latest study: [3089](experiments/3089-native-moving-local-courier-observation/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `2bd8437c22cae004edf9d7d2b5a60e260759fc653481c4ee121064388ee30d81`
+- Latest evidence SHA-256: `fef709946e9e6739ab4417c3b4e2aa18b96756a429750fbf5dbf8502a07ee523`
 
-Actual contact can carry useful evidence but unit propagation defeats all residual contracts. No sensor deployment without real authority.
+Moving local observation helps two native or ten wider cases; all 23 become feasible with genuinely stronger late drive plus legal pre-movement.
 
-**Next study 3089:** Compare a genuinely local moving callback against stronger paths and paid post-receipt actuation to see whether removing the timing obstruction needs new information, new motion, or both.
+**Next study 3090:** Try moving actual old placement by one native hop before any report (not supplying faster late drive), and compare the matched latent one-stride reconstruction at C309.
