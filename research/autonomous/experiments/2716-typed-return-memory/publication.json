@@ -1,0 +1,11 @@
+{
+  "ident": 2716,
+  "slug": "typed-return-memory",
+  "verdict": "Old product can keep exact order without blocking cavity; pooling and ownership limit it",
+  "bundle_sha256": "5fdc8148b7fc8a3c4661206b4a0ed6711f09ff61640f25b4f5a9c57a495c4418",
+  "bytes": 11829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
