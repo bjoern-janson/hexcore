@@ -1,0 +1,11 @@
+{
+  "ident": 3200,
+  "slug": "native-one-bit-scope-report-versus-pairwise-overclaim",
+  "verdict": "One real bit often suffices; exact common authority defeats pairwise evidence proxy",
+  "bundle_sha256": "b3aa52f7f1591ff52e4452d1e378ba1d8aafb9e76f02fe020ce7b2b5903a5ce5",
+  "bytes": 398267,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

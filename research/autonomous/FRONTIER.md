@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3199](experiments/3199-native-causal-common-prework-before-live-scope-receipt/)
+- Latest study: [3200](experiments/3200-native-one-bit-scope-report-versus-pairwise-overclaim/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `affa3b962a282dfa42cf6cbd2a96eda8677cf671dff5b8a95c0193a5c8894ab5`
+- Latest evidence SHA-256: `b3aa52f7f1591ff52e4452d1e378ba1d8aafb9e76f02fe020ce7b2b5903a5ce5`
 
-Real common-safe gate work and no-write reorientation can compose before timely actual scope disclosure. Costs are physical, not a relevance prediction.
+A real one-bit membership question often replaces full scope identity; some healthy correction classes require more information and pairwise coverage can wrongly certify full groups.
 
-**Next study 3200:** Measure whether direct one-bit membership reporting can replace full observer identity, and whether pairwise compatible result groups are genuinely safe. Freeze matched latent comparison.
+**Next consolidation 320:** Replay 3191–3200, consolidate cost migration and held-out polarity transfer, and contrast matched pairwise latent proxy versus real receipt partition closure.
