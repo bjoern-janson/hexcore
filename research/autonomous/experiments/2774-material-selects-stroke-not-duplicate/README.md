@@ -1,0 +1,7 @@
+# Study 2774: The working object can select the stroke, not erase duplicates
+
+An actual object may already be seated, delayed in transit, absent, or confused with incumbent nuisance material. The old source receipt says a transfer started, not which material is within reach. We compare paid one-stroke work chosen by observation to the same conditional stroke selected by physical typed engagement. An optional inlet gate can catch future original arrivals, with real quarantine charged.
+
+Without the gate, typed engagement avoids touching the nuisance but only finishes without a duplicate in 21 of 54 cases. With the gate, an ordinary exact current typed observation and the literal interlocked stroke each achieve 30 of 54, matching the hidden-world planner. Shape-only engagement touches protected nuisance in 24 cases. Source receipt alone guarantees no class; early typed observation also misses changing cases. All nine additional usable completions still produce a real duplicate that is quarantined. Under the stricter single-production contract, both modes remain at 21. An independent conservation check agrees across all 108 contexts.
+
+This is ordinary conditional control: the job's actual material can replace a separate observer only when physical type, time, place and custody already provide its information and authority. Quarantine cannot be credited as eliminating original production, and no new gate or sensor mechanism was demonstrated.

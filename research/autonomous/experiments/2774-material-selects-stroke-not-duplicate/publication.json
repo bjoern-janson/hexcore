@@ -1,0 +1,11 @@
+{
+  "ident": 2774,
+  "slug": "material-selects-stroke-not-duplicate",
+  "verdict": "Ordinary exact contact ties. Catching a duplicate is not avoiding production.",
+  "bundle_sha256": "0c1c1273bca509e51b58c93f488fab33f68581092d4ccb5806a95aa351fa84e3",
+  "bytes": 7396,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
