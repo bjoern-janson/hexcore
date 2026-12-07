@@ -1,0 +1,7 @@
+# Study 2781: Retire executable copies, not history
+
+Three earlier epochs may hold real activatable objects. Admission consumes one receiver slot; its tag must exclude actual earlier objects in that receiver's ingress. We compared fixed wrap, free-tag search, real collection through available routes and an ordinary zero-tag reusable capsule. Tags are modeled symbols, not a live network. General prior art includes [hazard-pointer reclamation](https://research.ibm.com/publications/hazard-pointers-safe-memory-reclamation-for-lock-free-objects) and the [sequence-space draining condition](https://www.rfc-editor.org/rfc/rfc9293.html) in reliable transport.
+
+Across 23,328 contexts and 69,984 compatible worlds, a zero-tag capsule succeeds in 1,080 of 1,944 exclusive scenarios after paying for physically available collection. Retaining disarmed records does not change one answer. A hidden copy outside the collection boundary that can still act defeats zero-tag admission in all 1,944 corresponding contexts. With a one-bit tag the conservative safe planner admits 486 there; a clairvoyant same-resource planner can solve every hidden possibility in 1,314 contexts but needs real extra information. Two bits can choose a nonconflicting code throughout this particular three-old-epoch family, not arbitrary future histories.
+
+Actual reclamation can avoid growing tags while preserving useful records. Its cost is real custody, wait and interference with incumbent work. An acknowledgement of nominal collection is not proof of disarming a hidden executable copy.

@@ -1,0 +1,11 @@
+{
+  "ident": 2781,
+  "slug": "retire-executable-copies-not-history",
+  "verdict": "Waiting for actual collection can replace tags while keeping records available.",
+  "bundle_sha256": "d67f9b0bdc552de0586a6194cac4ee7c4e58edd4b883155bc2ffe1cec88b89cc",
+  "bytes": 158629,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
