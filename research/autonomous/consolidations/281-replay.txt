@@ -1,0 +1,11 @@
+2801 33bb918fac18b7b87e85a216697cf91d8111d7f0 Independent coordinate traversal, literal old routes and complete late attachment replay verify all 2,380 contexts.
+2802 16fa8e6dd41b26796d2d34746540fe98bc163a54 Independent literal interval of attachable cells verifies all 234,660 ordered requests, terminal vacancy and all matched minimum-cost alternatives.
+2803 ea7904ca6d32bd45e7512256120409fd61a57c15 Independent breadth-by-placement enumeration and explicit commuting witnesses verify all retained original ordered scopes.
+2804 955be6c9ea1579d80493f4d8e01bfb71e481a536 Independent chronological set-based replay verifies all 19,770 incumbent contexts, genuine protected duty and actual compatible support.
+2805 43021f55ea8720f39a711ca06d3b3610f04e3d7e Independent reachable-pad and per-target witness replay verifies every fixed/fungible old scope and actual old routing cost.
+2806 30741480e22854998458b8a00efe85f6959b67c0 Independent flood-fill and chronological service replay verify all 37,116 contexts, including absent valid incumbent routes.
+2807 2804b608d4586397c932429c3eb8f90c274505b8 Independent flood-fill/state enumeration verifies all 37,116 scopes across ungated, local contact, paid setup and free remote bound.
+2808 3e931371e79fe79a83bc81b2b0bed1390ec88663 Independent six-way exact chronology and shortest occupied path replay verify 37,116 scopes.
+2809 5cb15bf6793db6e53192150ea867bedf8a38e6a3 Independent literal propagation paths, no extra trigger copies, and strict arrival/feed coincidence verify all 37,116 scopes.
+2810 8bfbbaedf4070abfa0b4bc409ced851b18d975fc Independent chronological traversal and literal incumbent co-carriage checks verify all 37,116 archived scopes and four registered old scenarios.
+Verified 10 pinned files; all ten independent archive replays passed.

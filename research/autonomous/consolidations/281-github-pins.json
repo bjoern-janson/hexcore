@@ -1,0 +1,47 @@
+{
+  "commit": "337dfc45334d65c52a4bb721c55295ff9620e2bd",
+  "tree": "2270e00b5c2a07b02f430e85632702ffe61949c9",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2801-old-assembly-creates-and-consumes-interface/evidence.zip",
+      "git_blob_sha1": "33bb918fac18b7b87e85a216697cf91d8111d7f0"
+    },
+    {
+      "path": "research/autonomous/experiments/2802-early-scaffold-spends-later-vacancy/evidence.zip",
+      "git_blob_sha1": "16fa8e6dd41b26796d2d34746540fe98bc163a54"
+    },
+    {
+      "path": "research/autonomous/experiments/2803-portable-late-slack-replaces-lookahead/evidence.zip",
+      "git_blob_sha1": "ea7904ca6d32bd45e7512256120409fd61a57c15"
+    },
+    {
+      "path": "research/autonomous/experiments/2804-incumbent-slot-can-build-scaffold/evidence.zip",
+      "git_blob_sha1": "955be6c9ea1579d80493f4d8e01bfb71e481a536"
+    },
+    {
+      "path": "research/autonomous/experiments/2805-deferring-genuine-incumbent-pad/evidence.zip",
+      "git_blob_sha1": "43021f55ea8720f39a711ca06d3b3610f04e3d7e"
+    },
+    {
+      "path": "research/autonomous/experiments/2806-actual-old-receiver-defeats-false-equivalence/evidence.zip",
+      "git_blob_sha1": "30741480e22854998458b8a00efe85f6959b67c0"
+    },
+    {
+      "path": "research/autonomous/experiments/2807-structural-ready-not-released/evidence.zip",
+      "git_blob_sha1": "2804b608d4586397c932429c3eb8f90c274505b8"
+    },
+    {
+      "path": "research/autonomous/experiments/2808-real-trigger-needs-propagation/evidence.zip",
+      "git_blob_sha1": "3e931371e79fe79a83bc81b2b0bed1390ec88663"
+    },
+    {
+      "path": "research/autonomous/experiments/2809-pulse-meets-later-feed/evidence.zip",
+      "git_blob_sha1": "5cb15bf6793db6e53192150ea867bedf8a38e6a3"
+    },
+    {
+      "path": "research/autonomous/experiments/2810-active-old-packet-cannot-reach-new-port/evidence.zip",
+      "git_blob_sha1": "8bfbbaedf4070abfa0b4bc409ced851b18d975fc"
+    }
+  ]
+}

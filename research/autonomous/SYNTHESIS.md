@@ -492,3 +492,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### The same work can produce useful evidence and spend the authority that evidence needs
 [Consolidation 280](consolidations/280.md) integrates independently grounded asynchronous and control baselines. Causal actual work can eliminate a probe, but residual actuator reach and custody still need proof. Supported rollback can replace foresight in the optional-prefix family only if cleanup fits actual lead; real resource return can restore 132 causal options on an isolated route, but can degrade incumbent-compatible service on a shared path.
+
+### Productive growth and live co-work can change what is possible, but their effects compose selectively
+[Consolidation 281](consolidations/281.md) establishes genuine new attachment made possible by old growth, with more previously feasible sites consumed than opened in this family. Conventional late scheduling can remove 133 lookahead-only outcomes, but only with real transferable time. Dynamic routing and later actual source feed compose for 410 improvements although neither does alone. Already required old cargo has no useful co-carriage here: it does not physically meet the new trigger on a route with sufficient remaining time.
