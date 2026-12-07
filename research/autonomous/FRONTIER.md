@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3255](experiments/3255-native-one-marker-two-roles-can-conflict-at-dock/)
+- Latest study: [3256](experiments/3256-native-dual-docks-encode-phase-until-a-real-port-cut/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `1140c5a217a426f2d58f511af1edc78cba010a34d7248fde6b1f2da169e821a2`
+- Latest evidence SHA-256: `6ad4e1e1c9acaac733fe486cb39a371aba745b9e8ce7be0a24fe13b3f6047ca9`
 
-An unkeyed marker matches the wide conventional register aggregate; one-face docking defeats composition and sometimes incumbent attachment. Fixed location alone cannot encode independent phase.
+Old interchangeable route choice can store a bit without a separate write; a late cross-port requirement can erase it. Scratch state restores 100 joint cases; ordinary location encoding ties.
 
-**Next study 3256:** Allow two physically interchangeable old dock sites for a single logical endpoint. Test whether actual old route choice can encode phase without an orientable marker or extra movement, after charging alternative conditioned topology and output route.
+**Next study 3257:** Explore whether an actual crossover inlet itself conveys the previous side to a newly forced common outlet, and whether real concurrent workloads or a merge of native routes destroys this equivalent physical bit.

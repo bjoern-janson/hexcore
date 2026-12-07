@@ -1,0 +1,11 @@
+{
+  "ident": 3256,
+  "slug": "native-dual-docks-encode-phase-until-a-real-port-cut",
+  "verdict": "A second real dock can store phase until output forces both states to converge",
+  "bundle_sha256": "6ad4e1e1c9acaac733fe486cb39a371aba745b9e8ce7be0a24fe13b3f6047ca9",
+  "bytes": 81973,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
