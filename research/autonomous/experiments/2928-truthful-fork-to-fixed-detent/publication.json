@@ -1,0 +1,11 @@
+{
+  "ident": 2928,
+  "slug": "truthful-fork-to-fixed-detent",
+  "verdict": "Direct old scope is true but fixed action unsafe whenever latent real timing conflicts.",
+  "bundle_sha256": "6933f760feeb185fd1c5f5e7591db6cf71d75bed60103eaf77ee5ae4117b6241",
+  "bytes": 18918,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

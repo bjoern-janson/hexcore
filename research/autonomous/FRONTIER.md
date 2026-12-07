@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2927](experiments/2927-early-scoped-bit-beats-later-receipt/)
+- Latest study: [2928](experiments/2928-truthful-fork-to-fixed-detent/)
 - Latest consolidation: [292](consolidations/292.md)
-- Latest evidence SHA-256: `a2758e241d5c6ddaafe953cf0b24e336441497a85357e0330fe60c09638f1405`
+- Latest evidence SHA-256: `6933f760feeb185fd1c5f5e7591db6cf71d75bed60103eaf77ee5ae4117b6241`
 
-Local old route bit before action beats one-hop same bit and full late scope; genuinely earlier crossing authority binding.
+Direct old physical route truth can trigger a preset latch but does not choose safe timing for known-but-incomplete future scope.
 
-**Next study 2928:** Replace transported bit with direct physical fork-to-timing detent under identical scope and test whether fixed wiring or physical coupling losses explain what remains.
+**Next study 2929:** Check whether one retained old bit can support two physically different later target operations under actual read time; use strongest static before-reveal encoding and exact genuine downstream authority.
