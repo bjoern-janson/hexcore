@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3299](experiments/3299-native-future-mode-information-does-not-follow-largest-support/)
+- Latest study: [3300](experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/)
 - Latest consolidation: [329](consolidations/329.md)
-- Latest evidence SHA-256: `096b89de3a35fb7b8592374318c89a7f3600b8dda3ad9db57dc409ec2a02440f`
+- Latest evidence SHA-256: `f60934384c8e5d5120c00f937210120fb622549b9ae38e414f2a13b766871187`
 
-An exact late mode permits shared codes, but an odd cycle of possible cooccurrences needs three outside codes even when each actual mode permits only two. Mode information has real authority.
+All 32 matched diagnostic graphs lose the 2-bit archive with coarse mode alone; a genuine choice among two raw pins restores them, even without later mode. Pairwise separability is weaker than a common valid cell.
 
-**Next study 3300:** Allow actual coarse later mode plus one physically authorized selective read. Test when task-conditioned late physical access can restore a narrow fixed archive despite lost mode metadata.
+**Next consolidation 330:** Consolidate and replay Studies 3291–3300, isolate results that transfer and costs moved into early reach, logic, actual old timing, metadata, or real late sensing.

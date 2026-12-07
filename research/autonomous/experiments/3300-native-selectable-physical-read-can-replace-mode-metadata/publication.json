@@ -1,0 +1,11 @@
+{
+  "ident": 3300,
+  "slug": "native-selectable-physical-read-can-replace-mode-metadata",
+  "verdict": "A real selectable read can replace exact future-mode metadata without reconstructing everything at once",
+  "bundle_sha256": "f60934384c8e5d5120c00f937210120fb622549b9ae38e414f2a13b766871187",
+  "bytes": 20501,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
