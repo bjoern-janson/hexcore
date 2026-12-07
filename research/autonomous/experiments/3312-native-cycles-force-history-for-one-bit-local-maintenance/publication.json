@@ -1,0 +1,11 @@
+{
+  "ident": 3312,
+  "slug": "native-cycles-force-history-for-one-bit-local-maintenance",
+  "verdict": "A cyclic operation set needs actual extra history for one-bit updates",
+  "bundle_sha256": "3100e6fb3ecbc839e3d3e90a87195519fd2737f0ce44b2e8f0f3134d64fe8372",
+  "bytes": 9150,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

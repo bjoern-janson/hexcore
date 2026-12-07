@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3311](experiments/3311-native-same-cut-from-different-epochs-can-need-two-anchors/)
+- Latest study: [3312](experiments/3312-native-cycles-force-history-for-one-bit-local-maintenance/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `db7e41ba72927ecc75b80ffaa628ac7770624e96ce0803871daa94082d52e688`
+- Latest evidence SHA-256: `3100e6fb3ecbc839e3d3e90a87195519fd2737f0ce44b2e8f0f3134d64fe8372`
 
-An unchanged partition does not prove a reusable anchor after real intervening work. Hidden genuine crossing creates two independent reference values in 398 matched geometry cases.
+Fixed injective current-state encoding permits one write per true pair operation iff the graph is a forest. A real edge-history lift works with exactly one bit per genuine move; cycle-rank excess pays for those histories.
 
-**Next study 3312:** Identify the exact structural boundary for maintaining an injective current archive with one write per genuine pair operation. Compare fixed state codes and real history-dependent physical edge bits.
+**Next study 3313:** Allow actual add/remove of old actuators after a true cycle has been used. Test how genuine stored history on a retired edge can be safely moved into the remaining graph without changing live answers.

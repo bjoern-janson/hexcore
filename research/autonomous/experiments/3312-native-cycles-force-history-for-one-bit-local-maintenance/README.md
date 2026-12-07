@@ -1,0 +1,5 @@
+# Study 3312 — One-write locality on cycles takes real history
+
+If the archive is a fixed encoding of the current state, every true pair flip can change just one stored bit exactly when the update graph is a forest. This holds even with infinitely many extra potential labels: squares force each genuine actuator to use a fixed, distinct bit. Traversing a physical cycle restores the raw state but cannot restore those distinct one-time bit writes.
+
+Allow a real history register and locality returns. Keep one parity bit per physically distinct edge action; decoding their pair effects recovers the current state. Exactly that many bits are necessary for one-write operation, because each state must have a different one-write successor for every real actuator. Cycles now leave multiple archive histories for the same current state. That extra retained state is the physical cost, not a gratuitous full log. Independent square constraints and literal movement replay checked 1,098 exact graphs. See FIXTURES.md and sh replay.sh.
