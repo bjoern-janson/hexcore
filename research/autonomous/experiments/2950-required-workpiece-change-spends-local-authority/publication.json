@@ -1,0 +1,11 @@
+{
+  "ident": 2950,
+  "slug": "required-workpiece-change-spends-local-authority",
+  "verdict": "Honest no-token shape gate under retained material, with real restoration defeat",
+  "bundle_sha256": "7ac0dbb13610ae655ccdcf02c383c3f312e448f53fadcacb88b3511af3820051",
+  "bytes": 63471,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2949](experiments/2949-rearming-does-not-authenticate-fresh-pulse/)
+- Latest study: [2950](experiments/2950-required-workpiece-change-spends-local-authority/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `0416071f0a2604c5e01d818e3fadcdd70ab1d45aa95caf0b0627c951ff4d46ab`
+- Latest evidence SHA-256: `7ac0dbb13610ae655ccdcf02c383c3f312e448f53fadcacb88b3511af3820051`
 
-Reopening a real holder doesn't authenticate origin; genuinely bound stock replaces sequence only with physically exclusive control, while stale pulses can grab generic open supply.
+Useful shape change can consume its own repeat authority in a verified closed family, not when actual lost provenance can be restored physically.
 
-**Next study 2950:** Use the frozen matched C295 packet protocol: can mandatory physical transformation of the incoming body itself exhaust authority, without a separate credential, and what happens when the same body is genuinely restored?
+**Next consolidation 295:** Fresh clean replay all ten studies, record matched latent and forward work, consolidate elimination vs relocation, regenerate study navigation and then pivot from supplied sockets toward a true material-mediated learned relation.
