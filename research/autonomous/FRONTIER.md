@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2884](experiments/2884-one-physical-passing-berth/)
+- Latest study: [2885](experiments/2885-three-commitments-need-passing-depth/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `9f04e697431e0873e9ebb2db9ca771019eb3ff48f0a34c47886553cc17447c4e`
+- Latest evidence SHA-256: `e6e8c1bf2b232c8ba2d2f660a5b25577ccd038df3c0de26d3f92001bdce12666`
 
-One fixed geometry-only genuine overhang matches all 5,832 full-strip dual schedules; zero fails. Exact conventional capacity accounts for it.
+One fixed real passing berth loses exact scope in 18 of 768 true third-commitment worlds, including real earlier-deadline witness.
 
-**Next study 2885:** Add an independent third simultaneous new carrier to test whether minimal two-job passing reserve is still adequate without adding any other mechanism.
+**Next study 2886:** Can separately verified one tick of actual old contractual grace substitute for the missing space? Preserve old receipts, count changed timing and no free extra actuator.

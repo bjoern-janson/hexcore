@@ -1,0 +1,11 @@
+{
+  "ident": 2885,
+  "slug": "three-commitments-need-passing-depth",
+  "verdict": "One fixed overhang not equivalent for three complete real new obligations; exact witness 11 vs12 vs13.",
+  "bundle_sha256": "e6e8c1bf2b232c8ba2d2f660a5b25577ccd038df3c0de26d3f92001bdce12666",
+  "bytes": 10362,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
