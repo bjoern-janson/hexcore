@@ -1,0 +1,14 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3277.json: OK
+plant-reference.py: OK
+independent-reference.py: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 96 exact cases independently verified; every displayed lease trace preserves both old routes and genuine original-capacity demount.

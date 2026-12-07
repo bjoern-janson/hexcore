@@ -1,0 +1,11 @@
+{
+  "ident": 3278,
+  "slug": "native-temporary-wide-lease-can-help-then-be-withdrawn",
+  "verdict": "Some temporary wider leases genuinely help even when ordinary capacity must be restored",
+  "bundle_sha256": "efeebf119d2b2a5d31f9166c6c76cd1de0e8f2c35b9b5bdeaacd86d4b6cb3adc",
+  "bytes": 9639,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
