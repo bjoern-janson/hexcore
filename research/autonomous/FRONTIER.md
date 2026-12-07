@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3285](experiments/3285-native-held-invariant-output-allows-live-rewire/)
+- Latest study: [3286](experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/)
 - Latest consolidation: [328](consolidations/328.md)
-- Latest evidence SHA-256: `e044cdf953cbb7fb5df6217e1df594b874d9fc6eeebf742f10e8deea89cc3261`
+- Latest evidence SHA-256: `da776fa513f22c90d2916a06e08f4414fcf332742822661c7e85135f08b41814`
 
-An actual captured invariant XOR lets original output drive serve uninterrupted while taps are rewired in all 432 common-mode profiles; separate capture extra stock falls to424, and independent changes need genuine updates.
+True shared change allows genuine one-read plus cached parity during rewiring without selecting the future expression. Separate capture overlap can cost stock, and independent changes need authentic updates.
 
-**Next study 3286:** Keep the actual invariant relation and one genuine current input tap as sufficient support for any later two-variable operation. Test whether changing which tap carries current information can eliminate bottlenecks without predicting the future operation.
+**Next study 3287:** Compress the exact rule across Boolean state dimension and arbitrary future parity/read families; test real simultaneous observation panels and when narrow late queries can be guaranteed without restoring the entire state.

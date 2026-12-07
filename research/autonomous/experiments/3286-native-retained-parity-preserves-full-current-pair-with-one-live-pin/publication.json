@@ -1,0 +1,11 @@
+{
+  "ident": 3286,
+  "slug": "native-retained-parity-preserves-full-current-pair-with-one-live-pin",
+  "verdict": "One current read plus a retained invariant preserves the whole Boolean input pair",
+  "bundle_sha256": "da776fa513f22c90d2916a06e08f4414fcf332742822661c7e85135f08b41814",
+  "bytes": 15508,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
