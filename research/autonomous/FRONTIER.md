@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2943](experiments/2943-first-fit-changes-affordable-distinction/)
+- Latest study: [2944](experiments/2944-first-use-physical-detent-encodes-affordable-bit/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `e4429aa2280f8628554dc85784bc9d32899ff85d0a8a0d7a93f9525ae30d7f8d`
+- Latest evidence SHA-256: `0a5006938cb52c649c7fd94c5b028f55ce69fdae7121e318e859b4f129a51e06`
 
-One useful bit depends on the first actually completed shape; feedback and physical time make it sufficient, while slot custody can defeat all information.
+A physically conditional mark replaces a distinct write event but uses geometry and retained two-state capability. Matched fixed notch needs alternate first work; clearing or late release defeats.
 
-**Next study 2944:** Can the exact useful one-bit partition arise in the same mechanism from the actual first molding stroke, without a separate estimator or writing action, and does actual release erase that retained distinction?
+**Next study 2945:** Attack the benign-fit-check assumption: can useful diagnosis survive a true rejected interaction that flips, damages, traps or prematurely returns the same cassette, without spending the action the diagnosis enabled?

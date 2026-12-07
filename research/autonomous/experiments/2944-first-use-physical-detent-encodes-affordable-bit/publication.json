@@ -1,0 +1,11 @@
+{
+  "ident": 2944,
+  "slug": "first-use-physical-detent-encodes-affordable-bit",
+  "verdict": "Geometry saves dedicated write; simple fixed notch with paid alternate motion matches",
+  "bundle_sha256": "0a5006938cb52c649c7fd94c5b028f55ce69fdae7121e318e859b4f129a51e06",
+  "bytes": 11205,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
