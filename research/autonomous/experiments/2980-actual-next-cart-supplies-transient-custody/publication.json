@@ -1,0 +1,11 @@
+{
+  "ident": 2980,
+  "slug": "actual-next-cart-supplies-transient-custody",
+  "verdict": "Old cart co-carry restores rated scope; added weight or lost fit defeat",
+  "bundle_sha256": "1bb6b1aa1513ea692c95ac787bf863fa6ae83b43d73eaae74448e3682bd13cb3",
+  "bytes": 13737,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2979](experiments/2979-escrow-occupies-next-old-cradle/)
+- Latest study: [2980](experiments/2980-actual-next-cart-supplies-transient-custody/)
 - Latest consolidation: [297](consolidations/297.md)
-- Latest evidence SHA-256: `5d0e0ee454d998807f4834451b3aff097f3ceecdb9fc388b6051c9f6471a5e4b`
+- Latest evidence SHA-256: `1bb6b1aa1513ea692c95ac787bf863fa6ae83b43d73eaae74448e3682bd13cb3`
 
-A real shared cradle can defeat delayed reaction scope; independent stocked cradle, sufficient time, or real synchronization may restore some.
+Compatible genuine old cart can supply transient custody and restore tight contested scope, but pay actual volume, transport, closure and true peak.
 
-**Next study 2980:** Freeze C298 matched latent and forward. Can a genuinely already needed moving B carrier itself provide temporary supported space without extra permanent storage, and when do actual load or return contracts make that impossible?
+**Next consolidation 298:** Fresh clean replay all ten pinned studies; consolidate matched comparison, update study navigation, and pivot toward generic work-formed physical connections and independent requested capabilities.
