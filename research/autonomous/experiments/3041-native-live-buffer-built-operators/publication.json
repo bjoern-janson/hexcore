@@ -1,0 +1,11 @@
+{
+  "ident": 3041,
+  "slug": "native-live-buffer-built-operators",
+  "verdict": "Continuously evaluated old support enables real new rows; formed576 first and200 composed, fixed4608 first and same200 composed.",
+  "bundle_sha256": "dfe9151eabe5d56515539c61cf45bcd4e82bfe7e52f9c0c627f1b07cee708a0e",
+  "bytes": 86591,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

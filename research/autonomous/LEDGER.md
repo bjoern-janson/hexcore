@@ -3456,3 +3456,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3038 | Real vacancy status saves search but costs a physical status channel | Cut H8 fresh2816, paid memory2368, ideal2944; ordinary priority exact. | [Study](experiments/3038-native-local-vacancy-status-price/) |
 | 3039 | Actual vacancy cannot pre-reserve joint service for unknown late claims | Delayed full-menu 0 priority,20 causal,28 overlap,36 atomic,48 future oracle. | [Study](experiments/3039-native-two-real-arrivals-vacancy-defeat/) |
 | 3040 | Real expiring service capacity can substitute for advance knowledge | Causal8/64, three-tick buffer14, exact future15, permanent extra32. | [Study](experiments/3040-native-expiring-service-buffer-forecast/) |
+| 3041 | Live functional support can build durable independent operator rows | Formed576 first/200 joint, fixed4608 first/200 joint; no renewal no joint. | [Study](experiments/3041-native-live-buffer-built-operators/) |

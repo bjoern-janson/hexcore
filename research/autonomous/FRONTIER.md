@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3040](experiments/3040-native-expiring-service-buffer-forecast/)
+- Latest study: [3041](experiments/3041-native-live-buffer-built-operators/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `f0375cc0867ec2e676bd6d5e341ebe32c613780d949f77d75b1df6ca1af329a9`
+- Latest evidence SHA-256: `dfe9151eabe5d56515539c61cf45bcd4e82bfe7e52f9c0c627f1b07cee708a0e`
 
-Time and actual live temporary capacity can replace part of the need to predict without defeating ordinary control; general adaptive growth remains unsupported.
+Actually evaluated old support can free a writer to build persistent logic under continued live outputs, but formed branch-typed charge loses to a fixed concentration.
 
-**Next study 3041:** Leave the saturated small routing neighborhood. Test a new continuing-medium setup in which repeated useful work changes what can be done without exposing a supplied future task label. Compare learned versus physical reconfiguration of one true reusable operator, and prohibit extraction of unverified external claims.
+**Next study 3042:** Eliminate unnecessary per-branch standby only through a real fungible hold path. Test conserved pooling against the same paid work, fixed and ordinary supply, independent old current obligation, and partial rather than full material compatibility.
