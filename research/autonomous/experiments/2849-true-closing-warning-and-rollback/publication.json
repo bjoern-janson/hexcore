@@ -1,0 +1,11 @@
+{
+  "ident": 2849,
+  "slug": "true-closing-warning-and-rollback",
+  "verdict": "Authentic advance notice can permit rollback; a physically blocked motor still defeats, and time-clipping of an earlier signal aliases shorter safe windows.",
+  "bundle_sha256": "d834226821718d4faf9c549cd6c8f488e813168fa5c924f7553e22b55d5c95d1",
+  "bytes": 11646,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
