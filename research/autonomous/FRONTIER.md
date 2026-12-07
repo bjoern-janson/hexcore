@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3230](experiments/3230-native-armed-parity-latches-versus-exact-readout/)
+- Latest study: [3231](experiments/3231-native-shared-versus-independent-unknown-readout-delay/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `ec94bb6df8683621c3ded859c813acc5a58e195b6cc1fd8ff161ed71d48849fa`
+- Latest evidence SHA-256: `2ccca31fa0b1d5edc76d3431d3935eee5c6ff9a3c56961748eea41b5cfa5fb6b`
 
-Safe constructive action sometimes does not need exact redundant readout, but the result is conditional on genuine old movement context, physical observation and fixed modeled propagation.
+Unknown common delays do not force full reconstruction. Actual independent delay/loss makes four safe offers ambiguous; marked control not universally sufficient.
 
-**Next study 3231:** Pool unknown variable old-event propagation delays and genuine update loss instead of selecting a latency-specific decoder. Test whether a real phase-free armed guard still needs complete readout or one true timing/receipt clue, then return to cumulative interface formation.
+**Next study 3232:** Pivot back to actual operation formation: can two separate required incumbent contacts each leave one physically addressable control, with a genuine mixed operation arising from real series coupling and no future label?

@@ -1,0 +1,11 @@
+{
+  "ident": 3231,
+  "slug": "native-shared-versus-independent-unknown-readout-delay",
+  "verdict": "Failure correlations determine decision exactness under uncertain real propagation",
+  "bundle_sha256": "2ccca31fa0b1d5edc76d3431d3935eee5c6ff9a3c56961748eea41b5cfa5fb6b",
+  "bytes": 17199,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

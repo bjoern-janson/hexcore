@@ -1,0 +1,3 @@
+# Study 3231 — When does an action-exact delayed read fail without a known delay?
+
+Study 3230's old-move-driven measured latches remained decision-exact at two fixed longer propagation lags, while many whole current parity words were not exactly reconstructed. Pool actual uncertain delays and one genuinely lost update. Ask whether the same incomplete readout still supports correct release without a known hardware-lag family. Test truthful aggregate arrival cue or actual per-sensor delivered update receipts, not an oracle of late phase, and the charged fourth-read alternative with true clocks. Count exact whole-state recovery separately from safe decision; where no usable code remains, close this message-timing line and pivot to cumulative physical formation.
