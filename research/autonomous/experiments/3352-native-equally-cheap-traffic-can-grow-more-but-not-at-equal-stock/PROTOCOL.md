@@ -1,0 +1,2 @@
+# Study 3352 — Can equally cheap necessary work regenerate more future actions without predicting which one?
+Continue the old-shoe seating medium. Exhaust true equal-cost incumbent path alternatives after a genuine rail lesion and distinguish jointly preserved repertoire from a union that relies on different earlier choices. Test whether a local orientation preference gets the benefit without a separate task scorer; use exact ordinary controls and price even existing route authority.

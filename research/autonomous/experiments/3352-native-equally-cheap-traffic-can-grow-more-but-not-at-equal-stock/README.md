@@ -1,0 +1,3 @@
+# Study 3352 — Useful route alternatives can grow more, but occupy more
+
+Across 864 live structural lesion scopes, 98 can preserve more unfamiliar loaded duties by taking different, equally short, real old routes. None of those gains survives holding occupied supports to the lexicographic footprint. The optimistic union of separate legal old histories overstates what any one history preserves in 68 cases. A local preference for a genuinely unused direction improves aggregate performance but does not match the ordinary exact repertoire. Actual old service costs, latch sites, free later ticks and retained old/new state are kept separate. The conventional same-authority policy explains all gains.

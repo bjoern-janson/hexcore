@@ -1,0 +1,11 @@
+{
+  "ident": 3352,
+  "slug": "native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock",
+  "verdict": "Equally cheap old traffic can form more routes, but pays additional occupied supports",
+  "bundle_sha256": "255cf3d561084164b4eb51547914d8f35a9da828cd065260dc913810ceb110a8",
+  "bytes": 15178,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
