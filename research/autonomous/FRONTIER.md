@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2851](experiments/2851-independent-rush-hour-first-arrival/)
+- Latest study: [2852](experiments/2852-joint-sliding-old-commitments/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `9866aeb564725addd729ff3577cb9b80ddb16ba2379692d49da8e6fa556b0308`
+- Latest evidence SHA-256: `70e6de82148367a75b81016c771e998ade1a12a6b62e721e20ed1681873a791c`
 
-Independent public puzzle geometry has unique fastest first red endpoints. Extra old moves open alternative states but generic mobility scarcely improves held future capability; genuine red release changes feasibility materially.
+Actual A and F remain put after two tasks. Both held allow 133 later outcomes versus 197 after real release. Hindsight buys four more than actual fastest state; generic extra training matches only the total.
 
-**Next study 2852:** Continue from actual solved A positions through a real first follow-on parking job, then test novel physical targets while holding both actual old endpoints instead of counting their separately feasible options.
+**Next study 2853:** Measure exactly what temporary old movement followed by restoration admits, compared with true continuous hold and actual release. Count exposure as well as physically returned endpoints.
