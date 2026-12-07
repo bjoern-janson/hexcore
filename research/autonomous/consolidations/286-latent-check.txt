@@ -1,0 +1,4 @@
+physical jobs 19 mask routes enumerated 603 states/edges tested 182164 1038182
+earliest/robust single/best pair/oracle coverage [136, 136, 136, 136] actual retained slides [209, 209, 209]
+possible held cars across all jobs 181
+Independently replayed every retained mask route with literal geometry and rational intervals; the earliest witness matches each exact direct-hold feasibility oracle.

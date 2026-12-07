@@ -1,0 +1,11 @@
+2851 ee33d6369b380b0226eec32d6cf3ee95b0d4ced9 Independent literal two-dimensional cell search confirms every board, exact first arrival, and retained/released follow-on unit cost.
+2852 3ebfda11729d867a8f7bce53c1f013d8ef3b3bc2 Independent cell occupancy and separate physical held-car searches verify every true first job and all later deadline portfolios.
+2853 9818968695f32068341b7bdfc41c6099f93f58e2 Independent lexicographic physical Dijkstra verifies every endpoint time/exposure and true returned pose.
+2854 7e77a85bd292fce6ad690ec0c307eedcc30b89af Independent exact cell-by-cell search verifies continuous one-cell or regional contact and every genuine replacement trajectory.
+2855 2952feae894212ed2ab0b851314231bad8d900c6 Independent exact continuous interval clipping verifies every legal endpoint candidate and separately constructed positive convoy.
+2856 591a1e2ae8d363b924e8fcbca37270653e44e213 Independent exact interval union and literal occupancy search match all target costs for fixed contact subsets.
+2857 4906020b6e7584bd3eed44b6947d398e6cd87218 Independent literal board search and rational interval unions verify all selected physical histories and strict target distances.
+2858 b71e4753270f596ff74f758d311397f2322869ec Independent literal occupancy, rational interval unions, and frontier layers reproduce every exact distance, witness and state count.
+2859 fd7fe57f86a4dfe295641f3a4cbdba1fe6466e93 Independent interval model matches all old-car holds, feasible target costs, and wall-only candidate masks.
+2860 670870956e420d8645fcf24a533102be3b21b443 Independently replayed every retained mask route with literal geometry and rational intervals; the earliest witness matches each exact direct-hold feasibility oracle.
+Verified 10 pinned files; all ten independent archive replays passed.
