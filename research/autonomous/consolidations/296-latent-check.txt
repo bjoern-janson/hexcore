@@ -1,0 +1,6 @@
+Independently checked 1344 forward branch actions with real retained pressure and verified the four latent simultaneous discharge inequalities on all sixty actual packet mappings.
+2 1 rated success [22, 20, 20, 20, 16, 36, 16] overload [0, 24, 24, 24, 0, 0, 0] wrong old flips [0, 0, 0, 0, 0, 0, 0]
+2 2 rated success [22, 20, 20, 20, 22, 48, 36] overload [0, 24, 24, 24, 0, 0, 0] wrong old flips [0, 0, 0, 0, 0, 0, 0]
+6 1 rated success [48, 48, 48, 34, 16, 48, 16] overload [0, 0, 0, 0, 0, 0, 0] wrong old flips [0, 0, 0, 4, 0, 0, 0]
+6 2 rated success [48, 48, 48, 34, 48, 48, 48] overload [0, 0, 0, 0, 0, 0, 0] wrong old flips [0, 0, 0, 4, 0, 0, 0]
+Known latch worlds 60 shared physical scenario table with 4 latent and 1344 forward decisions

@@ -1,0 +1,11 @@
+2951 ec2c180b02e1e83911e930ca3a412fb45f1b8fcf Independently checked 17280 actual third-link cases with conserved material and literal placement/turn/swap.
+2952 e26b1a921f6989706e8a36e27194be1f0422413a Independently checked 103680 rated contact action outcomes; all actual past and final protected payloads retained.
+2953 fa91e30f8dbb99661a5380372b89bb95f8bd8760 Independently checked 1512 literal timed reaction classes with 960 true history/frame mappings; same-time effects were batched.
+2954 b1e2de4ff3e8b81258e8819b48146d6c82ac4430 Independently checked 1368 actual old-service schedules and 540 distinct delivery/return geometries, no later label used for old schedule ranking.
+2955 2b19deca7e702ffea4b300288871ebad4e7ec25a Independently checked 5040 actual queue action classes and 2160 inherited readiness/quiet/custody mappings.
+2956 b3fd8c5a9f94591e7458ffc7b52f002213b0a3e0 Independently checked 3360 physical receipt/effort branches and 2160 real inherited ready orders, with no created drive or stock.
+2957 03b3e8cd82e8f85fbf3a430f4627131c855b854c Independently checked 2016 actual shared pressure divisions and movement outcomes with true peak and conservation.
+2958 ee8c0d7032e9cf2c571f02fe4cd2eea20f187abf Independently checked 2016 conserved dose / literal turns and the threshold overlap impossibility.
+2959 ca77f6ab00be755ce87cbe4297a48cb622aec304 Independently checked 144 subthreshold pressure histories with explicit live input, discharge and conserved material.
+2960 a7d8a650570587f1ba8d1e58ef3c04069750eda7 Independently checked 1344 forward branch actions with real retained pressure and verified the four latent simultaneous discharge inequalities on all sixty actual packet mappings.
+Verified 10 pinned files; all ten independent archive replays passed.
