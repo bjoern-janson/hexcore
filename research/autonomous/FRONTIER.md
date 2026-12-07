@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2854](experiments/2854-regional-contact-physical-handoff/)
+- Latest study: [2855](experiments/2855-true-simultaneous-point-handoff/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `ae1dbd88e3add5ca414d7f3d0f8f9d7ea482b3a0ce9458a6e7cabee5c2ded123`
+- Latest evidence SHA-256: `e0332510057e1a063e4dc473e2daa5d1b3bfecafe95451a212b3e80466473d87`
 
-One discrete cell cannot change occupying body under one-car physical moves and no vacancy. A real region admits overlapping handoff and gains one at twelve against named regional contact.
+All 683 apparently legal exact-cell simultaneous handoffs collide physically; a separate calibrated convoy can preserve closed not strict contact. Actual lane extreme physically defeats same-line follower.
 
-**Next study 2855:** Test true simultaneous two-car translation in the same exterior contact model; use exact transient collision/contact checks rather than endpoint-only jumps, and a separately attributed convoy calibration.
+**Next study 2856:** Measure which real subsets of the old contact region can support genuine serial microstep handoff without a continuous gap, and price whether reducing contact multiplicity reintroduces failure.

@@ -1,0 +1,11 @@
+{
+  "ident": 2855,
+  "slug": "true-simultaneous-point-handoff",
+  "verdict": "683 apparent endpoint handoffs fail actual continuous exact geometry; calibrated convoy confirms closed contact but strict gap.",
+  "bundle_sha256": "e0332510057e1a063e4dc473e2daa5d1b3bfecafe95451a212b3e80466473d87",
+  "bytes": 14217,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
