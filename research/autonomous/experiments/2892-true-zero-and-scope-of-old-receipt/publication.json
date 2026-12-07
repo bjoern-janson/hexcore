@@ -1,0 +1,11 @@
+{
+  "ident": 2892,
+  "slug": "true-zero-and-scope-of-old-receipt",
+  "verdict": "A lawful old fork induces 54 false admissions; strictly shared actual old scopes can certify without separate timing markers.",
+  "bundle_sha256": "80bc468723a5e4caad1904a1744c54837ea662261b3668dab08ca9d925e343e8",
+  "bytes": 8041,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
