@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3124](experiments/3124-native-reuse-conserved-marker-over-epochs/)
+- Latest study: [3125](experiments/3125-native-ejected-old-body-as-receipt/)
 - Latest consolidation: [312](consolidations/312.md)
-- Latest evidence SHA-256: `0b088853103fe8713e23be39ec212a8811149c99d8195e6e8a47cb7214311cad`
+- Latest evidence SHA-256: `c7c1cd74a0e0d0f3064c191d4b340558df7233ab069524b7bf28093e76f703ad`
 
-Material ownership return can stand in for batch identity, but finite round-trip and genuine loss bound continuity.
+Native real ejection can remove independent marker roundtrip only by spending genuine replacement bodies and conditional FIFO/physical delivery.
 
-**Next study 3125:** Try giving each actual exchange its own naturally ejected previous body as the native one-use receipt. Remove independent marker round trip only when material and causal order really persist.
+**Next study 3126:** Test whether real old result completion releases ejected stock for future writes without extra dedicated recirculation work. Audit finite stock conservation, delay and held ownership.

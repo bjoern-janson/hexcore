@@ -1,0 +1,11 @@
+{
+  "ident": 3125,
+  "slug": "native-ejected-old-body-as-receipt",
+  "verdict": "Actual ejected body and true order replace a separate marker trip; ambiguity under loss or unordered travel defeats live intermediate result.",
+  "bundle_sha256": "c7c1cd74a0e0d0f3064c191d4b340558df7233ab069524b7bf28093e76f703ad",
+  "bytes": 329821,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
