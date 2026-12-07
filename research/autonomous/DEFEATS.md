@@ -831,3 +831,12 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire imported continuity from fitted endpoints, and independent rating as sufficient at a shared junction (2986–2988). Retuned conventional equal-stock two-stroke layout beats inherited geometry.
 - Retire the claim that one taper or a common axis alone supplies strict release; actual displacement, strength, and new task contract matter (2989–2990).
 - Retire explicit inspection transaction labels as a requirement for bounded immediate inverse histories if signed updates and decoder context exist. Retire extending full signed counts to arbitrary ordered histories: true ten-slide same-flux counterexample (299 retrospective, 2970 provenance).
+
+## 300: true event order, aperture and live change composition
+- Retire treating order aliases as always consequential: target-role permutations can share a real operation; strict named recovery often cannot (2991).
+- Retire requirement for a separate mobile read trip when the true useful move genuinely supplies a timely contact report, but do not assume noise, sensors or topology disappear (2992).
+- Retire binary reversible local key as general order retention, and short-trained ternary key as future order selector on the real widened family (2993).
+- Retire all-edge observation as necessary for static exact closed pose on a real cotree; any new invisible circuit defeats that independence (2994).
+- Retire exact live vacancy census where a true cut-side bit suffices, and timely cut-side report where a genuinely measured late parity plus transported pair suffices (2995–2996). Retire ordinary elapsed ticks as a substitute.
+- Retire independent stored flags as required for unknown possible cuts, and direct inference of actual feasible action from a retained physical latch (2997). Retire staging, old completed dispatch and one true terminal parity as unconditional fixes for return, current-side evidence, or multi-change composition (2998–3000).
+- Retrospective 2353: retire third reader as required for all H4 read-only bits on tested contexts, but not as generally dispensable for equally timed actual returned tokens.

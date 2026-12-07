@@ -1,0 +1,11 @@
+2991 34747eae9decb0842f20cf449e8c739808f5c79a Literal independent check: 936 actual repair verdict sets on 24 true full-flux alias groups, including exact paid read and bridge timelines.
+2992 2fc69681e8a0eb61fa7a7ec1ebd7a7999d0c5dc6 Independent explicit information-game attractor: 11232 post-motion policy verdicts; paid remote fallback and oracle match pinned results.
+2993 15effd5f767c807532554cfba5fbfaa3c28d9ca3 Literal independent gate-local replay and exhaustive rankings: 2790 devices; true reversible binary order blind in all alias groups.
+2994 eab0dda45ab67d44c8177f5ece3cccc660484a1a Literal independent check: exact state lower bounds for all six v, generator cavity walks, gauge readouts, and invisible actual triangle.
+2995 12a70dfedd24132b4b0a891892ff73539c286634 Literal independent check: 2160 live change states, 5760 actual suffix steps, and two physically distinct possible terminal orders under silent continuations.
+2996 29b7af207df3a0eca9737c37f8de978d2b129277 Literal independent full-product continuation and compressed output verification: 230400 distinct actual transition checks.
+2997 61037724f55f49363199d94775ef864726f5e5aa Independently checked 7680 true finite transit/cut updates and every receipt deadline distance; k+1 region states and k threatened sensors.
+2998 bd5c2fe91087d3edf04e6548ba8932c63278bec6 Literal independent check: 180 live old-holder/change cases across separate pre/post transport graphs and physical restoration.
+2999 76c03f07b04a4e78d737da577d56b4c99b578281 Literal independent check: 8450 real dispatch and follow-up paths; observations use only genuine directed gate crossings.
+3000 f9e438610cf68c37518f5e248588d14131d7fd3d Independent literal verification: 960 real phased histories, equal-observed-word and equal-duration parity counterexamples, and full middle orbit.
+Verified 50 pinned files; all ten independent archive replays passed.

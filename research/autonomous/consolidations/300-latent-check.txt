@@ -1,0 +1,12 @@
+False 0 chosen 0 primary/transfer [28, 60] offline primary/transfer [28, 60]
+False 1 chosen 4 primary/transfer [94, 180] offline primary/transfer [112, 300]
+False 2 chosen 3 primary/transfer [134, 388] offline primary/transfer [134, 388]
+False 3 chosen 7 primary/transfer [134, 388] offline primary/transfer [134, 388]
+True 0 chosen 0 primary/transfer [28, 60] offline primary/transfer [28, 60]
+True 1 chosen 4 primary/transfer [92, 178] offline primary/transfer [108, 298]
+True 2 chosen 5 primary/transfer [123, 367] offline primary/transfer [130, 388]
+True 3 chosen 7 primary/transfer [130, 388] offline primary/transfer [130, 388]
+eligible physical handoffs 522
+Independent check: 522 real available handoffs, truth-preserving aperture policies, paid return and real source constraints.
+Forward native primary+verification elapsed 126 ms
+Retrospective native primary+verification elapsed 642 ms
