@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3325](experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/)
+- Latest study: [3326](experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `47ee7f8f7a0ff01670d3c11aafe20fc51b53c6e52e267c384e4f2a83020b9b44`
+- Latest evidence SHA-256: `01cc023145fd010f5799c05d110cadd4882733eb311d110cc7086a4530143f3a`
 
-For a cyclic old callable with one actual exterior swap, blind jointly conditional effects are exactly the even permutations. The old cycle is impossible to reapply jointly at even width; at odd width exact physical cost is m times old-call cost plus m+1. A real timely new-latch read plus one old call removes that interface obstruction.
+The authentic motion receipt at unknown material location restores the even-width blind obstruction with priced contingent work; if actual material sits at a tested endpoint it matches direct sensing, while a stale receipt never improves worst-case cost in the 72 exact profiles.
 
-**Next study 3326:** Apply the precise bottleneck to a still-live retained register: test whether an authentic existing obligation can expose a timely new contact receipt without a separate probe. Preserve physical capture, freshness and old service, compare matched ordinary cached and live sensing, and demand feasible occurrence-by-occurrence policies.
+**Next study 3327:** Prove the exact cost and transfer condition of a fresh but ambiguous receipt for all widths. Prespecify returning stars and normal forms; test whether the same reach along a nonempty receipt-zero subfamily truly suffices without learning the latch. Audit reset, physical staging, and no-cutoff blind alternatives.

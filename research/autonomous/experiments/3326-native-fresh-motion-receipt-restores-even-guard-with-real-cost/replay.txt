@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Independent bitset policy verifier confirmed minimal budgets or defeat at 24 and literally replayed witnesses for all 72 register, custody and sensing profiles.

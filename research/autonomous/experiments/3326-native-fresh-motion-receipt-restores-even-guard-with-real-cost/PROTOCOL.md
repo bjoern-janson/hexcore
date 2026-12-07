@@ -1,0 +1,3 @@
+# Study 3326 — Does a true old motion receipt make a later guard affordable?
+
+Reuse the same narrow reversible register and its built exterior contact from Study 3325. At every encounter an actual obligatory pair of opposite contact strokes must test and restore the old register. Can a receipt for real material movement replace privileged knowledge of the independent new latch? Keep all old read obligations and price each new probe, motion, and observation. Compare exact contingent policies with blind words and conventional real sensing rather than crediting receipt interpretation as a novel control algorithm.

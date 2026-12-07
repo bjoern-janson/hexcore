@@ -1,0 +1,11 @@
+{
+  "ident": 3326,
+  "slug": "native-fresh-motion-receipt-restores-even-guard-with-real-cost",
+  "verdict": "A fresh receipt can restore an impossible operation without identifying the guard",
+  "bundle_sha256": "01cc023145fd010f5799c05d110cadd4882733eb311d110cc7086a4530143f3a",
+  "bytes": 7165,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
