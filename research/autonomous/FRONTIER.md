@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3286](experiments/3286-native-retained-parity-preserves-full-current-pair-with-one-live-pin/)
+- Latest study: [3287](experiments/3287-native-adaptive-read-can-answer-all-linear-queries-without-state/)
 - Latest consolidation: [328](consolidations/328.md)
-- Latest evidence SHA-256: `da776fa513f22c90d2916a06e08f4414fcf332742822661c7e85135f08b41814`
+- Latest evidence SHA-256: `41bb56eb8168de03f8b86a383c197ecb728bf0a387c783fdcff64355c0403f03`
 
-True shared change allows genuine one-read plus cached parity during rewiring without selecting the future expression. Separate capture overlap can cost stock, and independent changes need authentic updates.
+Exact query-conditioned read beats reconstruct-first in 83 physical contexts, but a small nonlinear family defeats most. Same-width retained invariant and real panel authority are distinct.
 
-**Next study 3287:** Compress the exact rule across Boolean state dimension and arbitrary future parity/read families; test real simultaneous observation panels and when narrow late queries can be guaranteed without restoring the entire state.
+**Next study 3288:** Identify the smallest ordinary nonlinear task family that makes full reconstruction necessary, with exact finite gate scope and actual available panel constraints.
