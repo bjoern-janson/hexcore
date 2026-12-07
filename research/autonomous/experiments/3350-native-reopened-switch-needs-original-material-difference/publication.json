@@ -1,0 +1,11 @@
+{
+  "ident": 3350,
+  "slug": "native-reopened-switch-needs-original-material-difference",
+  "verdict": "A reopened boundary needs original material difference, not current shared total",
+  "bundle_sha256": "b76669505b32bccac6c5645508777df7af13e0e13058670aea84bab58097c1be",
+  "bytes": 20787,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

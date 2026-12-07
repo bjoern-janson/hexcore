@@ -1,0 +1,2 @@
+# Study 3350 — Restoring a real boundary needs the old difference, not just current total
+Integrate the merged archive into a real split-stock counterpart. When a formerly locked mounting boundary actually opens, can an ordinary physical side read recover the historical difference without reinstating the entire digital archive? Test pinned retained material, authentic invisible transfers, real movement receipts and read availability under live service. Strong exact conservation/accounting and complete separate storage are the baselines.
