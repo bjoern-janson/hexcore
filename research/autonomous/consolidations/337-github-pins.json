@@ -1,0 +1,207 @@
+{
+  "base": "785983fe782f81271c309cf9a8cd02fd5cccef03",
+  "tree": "d7da44a728e4bab59bc4f0ba698902b3f0117395",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3361-native-one-actual-renewal-preview-suffices-for-whole-policy-in-scope/PROTOCOL.md",
+      "git_blob_sha1": "0fdec5789100227a07052d46018d74e1a63f214b"
+    },
+    {
+      "path": "research/autonomous/experiments/3361-native-one-actual-renewal-preview-suffices-for-whole-policy-in-scope/README.md",
+      "git_blob_sha1": "735ce7c91802629ed4b0044140fdbe78598f62a2"
+    },
+    {
+      "path": "research/autonomous/experiments/3361-native-one-actual-renewal-preview-suffices-for-whole-policy-in-scope/checks.json",
+      "git_blob_sha1": "97ddfa885bf54b7ab66f57ac749307e0576112cc"
+    },
+    {
+      "path": "research/autonomous/experiments/3361-native-one-actual-renewal-preview-suffices-for-whole-policy-in-scope/evidence.zip",
+      "git_blob_sha1": "2bc4605498075e5645fe7d366122aadf03e95693"
+    },
+    {
+      "path": "research/autonomous/experiments/3361-native-one-actual-renewal-preview-suffices-for-whole-policy-in-scope/publication.json",
+      "git_blob_sha1": "67c5f05681b8736f638eb7535af28cee20503a8f"
+    },
+    {
+      "path": "research/autonomous/experiments/3362-native-task-local-renewal-cue-can-replace-full-preview/PROTOCOL.md",
+      "git_blob_sha1": "4882afd2a83ff632b993d0317f857f2417e9ff70"
+    },
+    {
+      "path": "research/autonomous/experiments/3362-native-task-local-renewal-cue-can-replace-full-preview/README.md",
+      "git_blob_sha1": "66a5dac009572a67c33f82ac5c579623b22ef0a6"
+    },
+    {
+      "path": "research/autonomous/experiments/3362-native-task-local-renewal-cue-can-replace-full-preview/checks.json",
+      "git_blob_sha1": "c721d1e170f5be5ecb6bbb1fbfdb71c237e7d4fc"
+    },
+    {
+      "path": "research/autonomous/experiments/3362-native-task-local-renewal-cue-can-replace-full-preview/evidence.zip",
+      "git_blob_sha1": "eda36400944011f60c818e05af8647564ce25fde"
+    },
+    {
+      "path": "research/autonomous/experiments/3362-native-task-local-renewal-cue-can-replace-full-preview/publication.json",
+      "git_blob_sha1": "0e80b76f94094523434c2f4449733590c998afaa"
+    },
+    {
+      "path": "research/autonomous/experiments/3363-native-current-state-and-small-cue-can-suffice-without-history-or-clock/PROTOCOL.md",
+      "git_blob_sha1": "5638c06a006c279eec23d0f0f822f24ea8a981a5"
+    },
+    {
+      "path": "research/autonomous/experiments/3363-native-current-state-and-small-cue-can-suffice-without-history-or-clock/README.md",
+      "git_blob_sha1": "a9e0418a094aa548d44a5ec05c2964d76b4da064"
+    },
+    {
+      "path": "research/autonomous/experiments/3363-native-current-state-and-small-cue-can-suffice-without-history-or-clock/checks.json",
+      "git_blob_sha1": "25636be12c75f83acdfe158a738cdb0b65a2a9f5"
+    },
+    {
+      "path": "research/autonomous/experiments/3363-native-current-state-and-small-cue-can-suffice-without-history-or-clock/evidence.zip",
+      "git_blob_sha1": "f7969e02a286ab9760a91f5c7721fcb9aa870ff2"
+    },
+    {
+      "path": "research/autonomous/experiments/3363-native-current-state-and-small-cue-can-suffice-without-history-or-clock/publication.json",
+      "git_blob_sha1": "66ffbe28f1944a1113d8e963e4380ad2b74d8330"
+    },
+    {
+      "path": "research/autonomous/experiments/3364-native-pending-seat-relative-rule-removes-global-state/PROTOCOL.md",
+      "git_blob_sha1": "f4f972198482877cb58cc83c0dca810a5cb57b9e"
+    },
+    {
+      "path": "research/autonomous/experiments/3364-native-pending-seat-relative-rule-removes-global-state/README.md",
+      "git_blob_sha1": "c8724a8d6948625b6bfbbd06a472dff454c06976"
+    },
+    {
+      "path": "research/autonomous/experiments/3364-native-pending-seat-relative-rule-removes-global-state/checks.json",
+      "git_blob_sha1": "7f4ed100891167727414af2fd9138f8bd4589ed6"
+    },
+    {
+      "path": "research/autonomous/experiments/3364-native-pending-seat-relative-rule-removes-global-state/evidence.zip",
+      "git_blob_sha1": "5ed83764f867f4e49164292b79e44a2911a1ac9b"
+    },
+    {
+      "path": "research/autonomous/experiments/3364-native-pending-seat-relative-rule-removes-global-state/publication.json",
+      "git_blob_sha1": "93ba562c77e00f587cdd65cdaff3b642353ab8cc"
+    },
+    {
+      "path": "research/autonomous/experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/PROTOCOL.md",
+      "git_blob_sha1": "abe2abe39049d248e8e334ec708c930b5eb6543e"
+    },
+    {
+      "path": "research/autonomous/experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/README.md",
+      "git_blob_sha1": "7f1e076ac591f1d292ae0a1fb513fab83d0a0b83"
+    },
+    {
+      "path": "research/autonomous/experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/checks.json",
+      "git_blob_sha1": "15a306771c1636e955b65b8d3aa7b522b38a8ace"
+    },
+    {
+      "path": "research/autonomous/experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/evidence.zip",
+      "git_blob_sha1": "90a18c5d2c605cca268fc225a8a78233ea56bc4e"
+    },
+    {
+      "path": "research/autonomous/experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/publication.json",
+      "git_blob_sha1": "9a9d8285eb35bc74ecc74c867c0f3d8dfabf04e7"
+    },
+    {
+      "path": "research/autonomous/experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/PROTOCOL.md",
+      "git_blob_sha1": "f4a03c861fd4471204e8250df1402abec6b638e9"
+    },
+    {
+      "path": "research/autonomous/experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/README.md",
+      "git_blob_sha1": "d2df52313c7d78c3061e284b39ac90d644a79da1"
+    },
+    {
+      "path": "research/autonomous/experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/checks.json",
+      "git_blob_sha1": "4c4c2ac26a5c62d5e016bece0f13db96c468f33d"
+    },
+    {
+      "path": "research/autonomous/experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/evidence.zip",
+      "git_blob_sha1": "9d7535c73e7b5c384afa78a48b2be8250251f50e"
+    },
+    {
+      "path": "research/autonomous/experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/publication.json",
+      "git_blob_sha1": "acc8daee4fdc57c00ffca0d570f8c16f1d00da5e"
+    },
+    {
+      "path": "research/autonomous/experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/PROTOCOL.md",
+      "git_blob_sha1": "5d2d71e581bb8cae40a257ef7cca1ac065d53c58"
+    },
+    {
+      "path": "research/autonomous/experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/README.md",
+      "git_blob_sha1": "7457df73ebb4014b5343209f619d4f2fa31ebadf"
+    },
+    {
+      "path": "research/autonomous/experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/checks.json",
+      "git_blob_sha1": "1195f9e1b8e25e9336ffabf3ccb78e595ee42110"
+    },
+    {
+      "path": "research/autonomous/experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/evidence.zip",
+      "git_blob_sha1": "68347082f147d10909eec4c1bc52df11ffc9ea00"
+    },
+    {
+      "path": "research/autonomous/experiments/3367-native-small-renewal-cue-does-not-transfer-to-longer-unfamiliar-work/publication.json",
+      "git_blob_sha1": "4ad43b8af4bf4190f6976dbfcb59ece078c02859"
+    },
+    {
+      "path": "research/autonomous/experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/PROTOCOL.md",
+      "git_blob_sha1": "da774e2707545f83613beb372f1e81b5f77e2baf"
+    },
+    {
+      "path": "research/autonomous/experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/README.md",
+      "git_blob_sha1": "c733efa327839a8d8761211c32364f9720de7600"
+    },
+    {
+      "path": "research/autonomous/experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/checks.json",
+      "git_blob_sha1": "4f55be1895cd49a6a4015bd30397b087fceb7a91"
+    },
+    {
+      "path": "research/autonomous/experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/evidence.zip",
+      "git_blob_sha1": "f6318b7a0f1c37ee3655f92a2bdd3c5adf8d88ac"
+    },
+    {
+      "path": "research/autonomous/experiments/3368-native-pending-move-competition-is-not-a-sufficient-read-trigger/publication.json",
+      "git_blob_sha1": "95817372b78def3ffadcea8c5cdb9f68558dbf2d"
+    },
+    {
+      "path": "research/autonomous/experiments/3369-native-only-enabled-move-can-compete-with-waiting/PROTOCOL.md",
+      "git_blob_sha1": "11ee36e7b777093a4255736f21a495b2918711bc"
+    },
+    {
+      "path": "research/autonomous/experiments/3369-native-only-enabled-move-can-compete-with-waiting/README.md",
+      "git_blob_sha1": "2eee801275118958e1c0f29bc6e71ebc81a6c2cd"
+    },
+    {
+      "path": "research/autonomous/experiments/3369-native-only-enabled-move-can-compete-with-waiting/checks.json",
+      "git_blob_sha1": "1c6ff5f0f21f313dd8e4424346e98f2fdfb9555e"
+    },
+    {
+      "path": "research/autonomous/experiments/3369-native-only-enabled-move-can-compete-with-waiting/evidence.zip",
+      "git_blob_sha1": "041b022ec2d8f2927de7f4bf12a82eaafd611a25"
+    },
+    {
+      "path": "research/autonomous/experiments/3369-native-only-enabled-move-can-compete-with-waiting/publication.json",
+      "git_blob_sha1": "8ac1d88a42d247b3e27a9766d09416a9ea1d5ade"
+    },
+    {
+      "path": "research/autonomous/experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/PROTOCOL.md",
+      "git_blob_sha1": "bb321a98d7ba76f0682278c9068f8f70e3e328ec"
+    },
+    {
+      "path": "research/autonomous/experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/README.md",
+      "git_blob_sha1": "43da98cfb2376f668fcee6c6bce3b049fb1bcd5e"
+    },
+    {
+      "path": "research/autonomous/experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/checks.json",
+      "git_blob_sha1": "8352d94f437a6ad41f8a55dc32673fdd9a83cdaf"
+    },
+    {
+      "path": "research/autonomous/experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/evidence.zip",
+      "git_blob_sha1": "49448a1df13494e9bafafa2791f72531d30fea66"
+    },
+    {
+      "path": "research/autonomous/experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/publication.json",
+      "git_blob_sha1": "5c034f3225bd4deeca496374c65411ef2fd34680"
+    }
+  ],
+  "count": 50
+}

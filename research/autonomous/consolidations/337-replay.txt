@@ -1,0 +1,11 @@
+3361 2bc4605498075e5645fe7d366122aadf03e95693 Independent bitmask action/observation recursion verifies every affordable whole-policy frontier and replays ambiguous roots.
+3362 eda36400944011f60c818e05af8647564ce25fde Independent bitmask policy replay verifies physical coarse cues, their exact robust coverage and each archived alias.
+3363 f7969e02a286ab9760a91f5c7721fcb9aa870ff2 Independent literal committed-path policy replay checks all admitted histories and both arbitrary-prefix intersections.
+3364 5ed83764f867f4e49164292b79e44a2911a1ac9b Literal independent paths check relative seat read classes, alias intersections, role invariance and every supplied table.
+3365 90a18c5d2c605cca268fc225a8a78233ea56bc4e Literal independent paths verify anonymous irreversible tie restrictions, root safety-kernel and all supplied table witnesses.
+3366 9d7535c73e7b5c384afa78a48b2be8250251f50e Literal whole paths, true geometry and physically earned first/last marks independently verified all role cue arms.
+3367 68347082f147d10909eec4c1bc52df11ffc9ea00 Independent committed-path and exact observation tests verify all holdout motifs, task lengths and policies.
+3368 f6318b7a0f1c37ee3655f92a2bdd3c5adf8d88ac Independent literal lookahead, target and physically competing readiness replay verifies all holdout cases.
+3369 041b022ec2d8f2927de7f4bf12a82eaafd611a25 Independent committed-path search verifies all actual viable prefixes, root/broader classes and each no-common-first-action witness.
+3370 49448a1df13494e9bafafa2791f72531d30fea66 Independent literal records confirm physical cue sufficiency, four matched cases, and all static binary partitions.
+Verified 50 pinned files; all ten independent archive replays passed.

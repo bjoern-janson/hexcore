@@ -1053,3 +1053,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **3341–3350 · Consolidation 335.** Silent pose lag, moving only a live reference, interrupted shadow tracking, mixed epoch totals and independently drifting side stock defeat the scoped claims. Ordinary signed capture, modular scope and physical calibration account for tested gains. [Evidence](consolidations/335.md).
 
 - **3351–3360 · Consolidation 336.** Equal old stroke counts do not imply equal material footprint; separate rated paths do not grant joint berth/time; current-conflict heuristics do not solve the tested simultaneous return jobs. [Evidence](consolidations/336.md).
+
+- **3361–3370 · Consolidation 337.** Narrow current cue is sufficient only in its declared task family; anonymous role symmetry sometimes needs real asymmetry; a two-enabled-move trigger misses actual wait-versus-move competition. [Evidence](consolidations/337.md).
