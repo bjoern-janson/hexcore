@@ -1,0 +1,11 @@
+{
+  "ident": 3306,
+  "slug": "native-tree-edge-changes-maintain-one-local-future-cut-bit",
+  "verdict": "Each real tree-edge change can maintain exactly one future cut record",
+  "bundle_sha256": "82b34f3e4a027f1c3763047e0fa76b891474142913a4e7d7b2a6797c2194a7f8",
+  "bytes": 35958,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

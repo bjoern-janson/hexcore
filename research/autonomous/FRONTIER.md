@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3305](experiments/3305-native-new-region-information-rank-understates-raw-tap-cost/)
+- Latest study: [3306](experiments/3306-native-tree-edge-changes-maintain-one-local-future-cut-bit/)
 - Latest consolidation: [330](consolidations/330.md)
-- Latest evidence SHA-256: `3da62e80c3eb16e5b9cc0944e38ddd7e11bc8c3bb1e1cda496e0b98100c3acfd`
+- Latest evidence SHA-256: `82b34f3e4a027f1c3763047e0fa76b891474142913a4e7d7b2a6797c2194a7f8`
 
-After old region changes, a lawful raw observation set must leave unread sites of each old region inside one new region. This is stricter than information rank; exact physical access can defeat it.
+A genuine local tree event updates only its own cut's retained parity, without forecasting which future cut will be asked. True chords force updates along whole path, exposing geometry assumption and write/read tradeoff.
 
-**Next study 3306:** Maintain all genuinely possible old edge-cut parities locally as a tree evolves. Test how one actual pair flip affects old region archives and when geometry removes global update machinery or merely moves work to queries.
+**Next study 3307:** Optimize exact finite archive basis for both real old write cost and unknown future cut reads. Compare raw coordinates, cut archive and ordinary alternative linear codes while charging each basis access.
