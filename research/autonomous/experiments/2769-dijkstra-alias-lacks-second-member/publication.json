@@ -1,0 +1,11 @@
+{
+  "ident": 2769,
+  "slug": "dijkstra-alias-lacks-second-member",
+  "verdict": "Copy-on-write defers independent storage until it is genuinely needed.",
+  "bundle_sha256": "ef6fcfed54a59bdf267b9292e41ddc5f7708cc69a5284709e2892a8065c8b9ba",
+  "bytes": 62540,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

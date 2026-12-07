@@ -1,0 +1,7 @@
+# Study 2769: One handoff value is not two writable members
+
+Admission through one prewired Dijkstra ring receiver may deliver the same initial value to two adjacent newcomers. We distinguished two independent destinations, a truly aliased cell, and ordinary copy-on-write that splits before or only after the first real update. All 632 scenarios require actual individual productive transitions and charge old deadlines, writes, allocated storage and the exclusive switch.
+
+All policies preserve exact-one safety and the old owner at admission. Yet a permanent alias never lets the second newcomer work, even though old service continues. Splitting before the first real write matches both newcomer and all incumbent trajectories in all 632 contexts; it defers the second cell and its write but does not remove either. Copying after the first write preserves all first old-job timing classifications but misses the newcomer's first opportunity: its second job is delayed by exactly one one-newcomer rotation (4, 5 or 6 ticks), with zero of 632 meeting the tighter deadline versus 316 for two cells. If there is no split cell, the second newcomer remains inoperative. The independent physical-address simulation verifies every trace.
+
+A safe global invariant does not imply the availability of each new role. Ordinary copy-on-write explains the bounded resource timing benefit; there is no saved peak independent capacity when both real roles are required.
