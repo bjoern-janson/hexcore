@@ -1,0 +1,3 @@
+# Study 3356 — A return duty really needs renewal
+
+Unlike the short one-way assay, a genuine out-and-return duty alongside another loaded job tests depleted latches. With six free strokes and incumbent using its actual alternating slots, worn-only succeeds in 48 families, real same-direction renewal in 2,198, and paid extra initial support in 4,168. The physically wrong reverse-renewal model calls 570 additional families feasible that real renewal does not support. Earlier deadlines and first actual visit are checked, and both loaded jobs maintain real one-body berths. No claim that normal old traffic repairs a severed rail or replaces paid reserve. Ordinary explicit event-driven resource search exactly verifies all 864 scopes.

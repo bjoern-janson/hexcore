@@ -1,0 +1,11 @@
+{
+  "ident": 3356,
+  "slug": "native-return-duty-makes-real-renewal-necessary",
+  "verdict": "A real return makes worn action authority matter",
+  "bundle_sha256": "8aabbed3f224d07a22ea41c8871e56be4f31627363647bd9b5d911108a435eac",
+  "bytes": 18800,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

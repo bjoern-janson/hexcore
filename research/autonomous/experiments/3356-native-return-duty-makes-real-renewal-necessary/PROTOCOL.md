@@ -1,0 +1,2 @@
+# Study 3356 — An actual return duty exposes when operating support must be renewed
+Continue the seating medium with live old traffic. The prior short one-way jobs never distinguished wear from perfect latches. Require a real reversible delivery and return while a separate loaded job is active. Test whether actual old traversal renews spent authority soon enough, versus static extra reserve and knowingly wrong phase/direction.

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3355](experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/)
+- Latest study: [3356](experiments/3356-native-return-duty-makes-real-renewal-necessary/)
 - Latest consolidation: [335](consolidations/335.md)
-- Latest evidence SHA-256: `3f700d0934c56a130dab4feb581598b1fea6ee70c8a5b69d6b79fd8555be8148`
+- Latest evidence SHA-256: `8aabbed3f224d07a22ea41c8871e56be4f31627363647bd9b5d911108a435eac`
 
-All 864 scopes have identical optimum under permanent, consumable, renewed, reverse-counterfeit and initial-extra seats at the tested horizons. No prior comparison establishes useful renewal from this workload.
+At six free strokes, genuine old visits restore 2198 feasible concurrent families vs 48 without renewal. Paid double initial support reaches 4168. An incorrect reverse-renewal assumption predicts 570 cases the true old direction does not support.
 
-**Next study 3356:** Use an authentic loaded out-and-return duty alongside another live job so permission reuse actually matters. Compare correctly timed genuine old refresh against counterfeit opposite refresh and paid initial reserve.
+**Next study 3357:** Test whether real incumbent chooses an equally short worn-directed edge based only on actual old resource state, restoring capability without future relevance or old delay. Compare direct lex, local worn-first and exact ordinary scope-aware shortest-hop oracle.
