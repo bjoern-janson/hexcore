@@ -1,0 +1,11 @@
+{
+  "ident": 3330,
+  "slug": "native-independent-old-drive-earns-a-missing-guard-distinction",
+  "verdict": "A real independent old drive earns evidence that later versioning cannot repair",
+  "bundle_sha256": "7282cab2b6a0b7d716dd931fcbe0697630a8134cc776e9a507b4308ae1b1d81d",
+  "bytes": 16234,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

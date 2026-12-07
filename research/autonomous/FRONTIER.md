@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3329](experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/)
+- Latest study: [3330](experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `c8979291503a9194139bd0d71ae03203a8d5f163007832f5bb339900e510e3ab`
+- Latest evidence SHA-256: `7282cab2b6a0b7d716dd931fcbe0697630a8134cc776e9a507b4308ae1b1d81d`
 
-Actual separate toggle parities match full chronological history in all tested tight-service outcomes, leaving 690 of 2232 underlying histories in ambiguous groups. A true endpoint category lowers this to 450 but not zero. Retaining old Y directly with true Y parity or reading current Y resolves all.
+An actual old sweep independent of the later X-gated call captures Y and, with Y-event parity, rescues all 32 archived paired ambiguities. Removing either independent drive or matching visits defeats all matched pairs; conventional same-resource latching explains.
 
-**Next study 3330:** Freeze C333 paired comparison before scoring Study3330. Retrospective: find genuinely matched old summaries and edge-access arms where behavior was preserved but corrective capacity differed. Forward: same developed register, unknown intervening guard flips, test whether actual old selective phase staging or an independently afforded causal event can avoid the cost rather than restating freshness. Use hard defeat and same-authority conventional controls.
+**Next consolidation 333:** Consolidate Studies 3321–3330 with the frozen matched rediscovery comparison. Price exposure, timing, interface and physical support separately; carry into another substrate only if a concrete independent falsification is available.

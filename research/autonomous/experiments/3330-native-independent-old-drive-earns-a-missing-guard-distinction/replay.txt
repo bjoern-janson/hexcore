@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C333-MATCHED.md: OK
+archive-3329.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Independent literal same-register old motion and exact tight guard action checked for 32 matched pairs and all 96 broader profiles.
