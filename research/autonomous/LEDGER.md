@@ -3333,3 +3333,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2915 | [Equal totals hide different real roles](experiments/2915-equal-totals-different-real-roles/) | Identical aggregate future counts conceal distinct old vs outer physical options and time, no new predictor. |
 | 2916 | [A neutral berth preserves delayed choice](experiments/2916-neutral-berth-preserves-delayed-choice/) | One shared tool and true neutral fitting adds two-tick paired options, not one-tick readiness; conventional control exact. |
 | 2917 | [Neutral future options can lose live old duty](experiments/2917-neutral-options-lose-live-old-duty/) | Real shared old link shrinks both present admissibility and future options; conditional paid geometry only. |
+| 2918 | [One body with distinct loaded contacts](experiments/2918-shared-body-distinct-contact-loads/) | Shared physical body reduces stock but force/moment limits invalidate individually successful load pairs. |

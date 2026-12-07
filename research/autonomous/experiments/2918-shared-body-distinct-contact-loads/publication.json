@@ -1,0 +1,11 @@
+{
+  "ident": 2918,
+  "slug": "shared-body-distinct-contact-loads",
+  "verdict": "Simultaneous support envelope remains physical; both separately fit and 48 or42 per fixture fail joint ordinary geometry.",
+  "bundle_sha256": "9b10085dd0f1248f303c4cd2fbc6d5636a3824aeb9b287af018fca60811162b6",
+  "bytes": 8449,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
