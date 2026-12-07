@@ -1,0 +1,11 @@
+{
+  "ident": 3142,
+  "slug": "native-subgroup-contact-under-unrelated-occupancy",
+  "verdict": "Actual A subgroup contact distinguishes true pair from nuisance refusal; waiting stock and placement still constrain old service, ordinary arbiter exact tie.",
+  "bundle_sha256": "0eed3112fee925610bf30be5f7038b4fd2468f04f7349d91d15099e065bc53d4",
+  "bytes": 47025,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

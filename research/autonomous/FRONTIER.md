@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3141](experiments/3141-native-incumbent-refusal-nonaffine-toggle/)
+- Latest study: [3142](experiments/3142-native-subgroup-contact-under-unrelated-occupancy/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `69f2e70a0f409c118c01adbc092140603dbf5f0d34c420c94de15cfa1643fb33`
+- Latest evidence SHA-256: `0eed3112fee925610bf30be5f7038b4fd2468f04f7349d91d15099e065bc53d4`
 
-Non-affine conditional authority arises as actual occupation/refusal, not from unconditioned affine operations; attributable coincidence, non-destructive return and real stock are essential.
+True group-specific contact resolves nuisance attribution without global occupancy estimates, but actual waiting authority may still be missing. Retained mark tested only in initially clean episode.
 
-**Next study 3142:** Try eliminating independent incumbent-occupancy read by making a real old admission transfer exactly one authority tag or routing proof. Test truthful subgroup attribution, false shared refusal from an unrelated old body, and ordinary matched local arbiter.
+**Next study 3143:** Reuse the same native residue across successive distinct old cohorts. Compare genuine boundary clears, natural expiry, old body return, and actual keyed scope versus equal ordinary TTL/tag. Include empty old episodes and real late returns.
