@@ -1,0 +1,3 @@
+# Study 3229 — Can physically invariant observations remove the phase marker?
+
+A known move site and real phase marker permit exact correction of two true parity-sensing rounds. Try removing the phase marker by choosing different actual measurement routes or invariants. Test all exact three-comparison codes fitting two old rounds, allow an explicitly paid fourth comparison as an additional capacity option, and include the actual at-most-one unknown-phase movement. Distinguish no prediction needed from exact in-time read and true historical site availability; invariance under the physically admissible move is not a general stability guarantee. Strong exact ordinary schedule/partition and no tilted donor timing.
