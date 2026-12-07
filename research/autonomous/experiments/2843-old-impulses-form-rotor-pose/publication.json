@@ -1,0 +1,11 @@
+{
+  "ident": 2843,
+  "slug": "old-impulses-form-rotor-pose",
+  "verdict": "Actual local refusal beats literal motion; conventional controls with unequal local sensory rights retain less live parity despite broader original performance.",
+  "bundle_sha256": "fc45ccbf7924cf7449d069320afda4f2ad25ff1a362aece2343e0f96f938295e",
+  "bytes": 59162,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
