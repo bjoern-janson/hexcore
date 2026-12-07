@@ -1,0 +1,207 @@
+{
+  "base": "9a375ba8d1e8ef952cfb010a3247e0f884d775e4",
+  "tree": "6355201fff23ef24646c5c3fb79bd75bc7a472fb",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3161-native-exhaustive-operator-closure-with-live-observers/PROTOCOL.md",
+      "git_blob_sha1": "91ef24a16d4ed56f9d37821cc129a14c341b9b9b"
+    },
+    {
+      "path": "research/autonomous/experiments/3161-native-exhaustive-operator-closure-with-live-observers/README.md",
+      "git_blob_sha1": "4f6fc3d258a9599de7bb8b376bff04c8ccdacf49"
+    },
+    {
+      "path": "research/autonomous/experiments/3161-native-exhaustive-operator-closure-with-live-observers/checks.json",
+      "git_blob_sha1": "4bfc1786d7df2ddb5c4644c5d779f4d137492006"
+    },
+    {
+      "path": "research/autonomous/experiments/3161-native-exhaustive-operator-closure-with-live-observers/evidence.zip",
+      "git_blob_sha1": "0866c64cd4183cdfdaa2fdc79732ec0c62963649"
+    },
+    {
+      "path": "research/autonomous/experiments/3161-native-exhaustive-operator-closure-with-live-observers/publication.json",
+      "git_blob_sha1": "0f9e0c5d1ca79224ed1f415db96eaa1b191f17b2"
+    },
+    {
+      "path": "research/autonomous/experiments/3162-native-minimum-paired-motion-for-live-parity/PROTOCOL.md",
+      "git_blob_sha1": "cbf46fe4946a364790f87f2aa5d1b1c6fc6c5c06"
+    },
+    {
+      "path": "research/autonomous/experiments/3162-native-minimum-paired-motion-for-live-parity/README.md",
+      "git_blob_sha1": "8cc9ce95444adf2fd4cd7befce6a1c8109cd367b"
+    },
+    {
+      "path": "research/autonomous/experiments/3162-native-minimum-paired-motion-for-live-parity/checks.json",
+      "git_blob_sha1": "808876029e94abed29d1317f89515d38fd64b646"
+    },
+    {
+      "path": "research/autonomous/experiments/3162-native-minimum-paired-motion-for-live-parity/evidence.zip",
+      "git_blob_sha1": "9ebb4483201c10864398964c7e50a717113aca99"
+    },
+    {
+      "path": "research/autonomous/experiments/3162-native-minimum-paired-motion-for-live-parity/publication.json",
+      "git_blob_sha1": "c1348c96b32f1bf7c6ba46735161a4fcc10b411e"
+    },
+    {
+      "path": "research/autonomous/experiments/3163-native-signed-contact-restores-live-and-family/PROTOCOL.md",
+      "git_blob_sha1": "57e77a540f3a8b8ae30283d826f1de3d29ad73be"
+    },
+    {
+      "path": "research/autonomous/experiments/3163-native-signed-contact-restores-live-and-family/README.md",
+      "git_blob_sha1": "03a31b5f93e4e41f862f7304da7e56a9e43f8e92"
+    },
+    {
+      "path": "research/autonomous/experiments/3163-native-signed-contact-restores-live-and-family/checks.json",
+      "git_blob_sha1": "641c517bc6188718d871e05403eaf01e03336199"
+    },
+    {
+      "path": "research/autonomous/experiments/3163-native-signed-contact-restores-live-and-family/evidence.zip",
+      "git_blob_sha1": "d0ea97a178c9df10ca416320948c68dc1b078d9c"
+    },
+    {
+      "path": "research/autonomous/experiments/3163-native-signed-contact-restores-live-and-family/publication.json",
+      "git_blob_sha1": "e194381bb242b4e6295cdf51387ef3ceda1ddd78"
+    },
+    {
+      "path": "research/autonomous/experiments/3164-native-unknown-old-observer-contingent-functions/PROTOCOL.md",
+      "git_blob_sha1": "30d7b723530846829f1059e25219f616c9da6133"
+    },
+    {
+      "path": "research/autonomous/experiments/3164-native-unknown-old-observer-contingent-functions/README.md",
+      "git_blob_sha1": "9eba92fae6a40c9a09f919a37dc4dfdc85f80c71"
+    },
+    {
+      "path": "research/autonomous/experiments/3164-native-unknown-old-observer-contingent-functions/checks.json",
+      "git_blob_sha1": "bd571bf6f91e9941b425890e17e8ea20179a480e"
+    },
+    {
+      "path": "research/autonomous/experiments/3164-native-unknown-old-observer-contingent-functions/evidence.zip",
+      "git_blob_sha1": "c60fdc0ea0ac97d35047c867ec67e5df7beb92a5"
+    },
+    {
+      "path": "research/autonomous/experiments/3164-native-unknown-old-observer-contingent-functions/publication.json",
+      "git_blob_sha1": "3b610898c18a969d0e1cddf4cef49dd37681038b"
+    },
+    {
+      "path": "research/autonomous/experiments/3165-native-cancelable-preaction-under-hidden-scope/PROTOCOL.md",
+      "git_blob_sha1": "17a0d76e4d35a175b814c6a3965005a17cfbb62d"
+    },
+    {
+      "path": "research/autonomous/experiments/3165-native-cancelable-preaction-under-hidden-scope/README.md",
+      "git_blob_sha1": "5900271e41aa06a00f112daa1e4d3ffda6458ba3"
+    },
+    {
+      "path": "research/autonomous/experiments/3165-native-cancelable-preaction-under-hidden-scope/checks.json",
+      "git_blob_sha1": "ca1a6d71deb3cd36ace0b7f427a582d71be47cbd"
+    },
+    {
+      "path": "research/autonomous/experiments/3165-native-cancelable-preaction-under-hidden-scope/evidence.zip",
+      "git_blob_sha1": "dc159789f79480db8be6b9909dd225836ff86a38"
+    },
+    {
+      "path": "research/autonomous/experiments/3165-native-cancelable-preaction-under-hidden-scope/publication.json",
+      "git_blob_sha1": "cdf02f05427d0791908ed9c979fcad8d8d39fb99"
+    },
+    {
+      "path": "research/autonomous/experiments/3166-native-neutral-prime-versus-typed-under-scope/PROTOCOL.md",
+      "git_blob_sha1": "d67f6bca48b12eb2950f3cf42573c75f1a331b7c"
+    },
+    {
+      "path": "research/autonomous/experiments/3166-native-neutral-prime-versus-typed-under-scope/README.md",
+      "git_blob_sha1": "432529574be921b76de08ad1e58fc082c6c14522"
+    },
+    {
+      "path": "research/autonomous/experiments/3166-native-neutral-prime-versus-typed-under-scope/checks.json",
+      "git_blob_sha1": "f1d0e80fc3403b12bf384f593f16e504ae9e1b4b"
+    },
+    {
+      "path": "research/autonomous/experiments/3166-native-neutral-prime-versus-typed-under-scope/evidence.zip",
+      "git_blob_sha1": "ab307b1468846ca509f02ee8f706e1c791490860"
+    },
+    {
+      "path": "research/autonomous/experiments/3166-native-neutral-prime-versus-typed-under-scope/publication.json",
+      "git_blob_sha1": "167952cb0db6470039b6b29b11f79890870d657e"
+    },
+    {
+      "path": "research/autonomous/experiments/3167-native-local-scope-launch-before-remote-label/PROTOCOL.md",
+      "git_blob_sha1": "6ca68213bdc4ed9c238da07145f7a752f6340aec"
+    },
+    {
+      "path": "research/autonomous/experiments/3167-native-local-scope-launch-before-remote-label/README.md",
+      "git_blob_sha1": "ca23e4296abd6e9e4774c779bb51737e8fc7ccc7"
+    },
+    {
+      "path": "research/autonomous/experiments/3167-native-local-scope-launch-before-remote-label/checks.json",
+      "git_blob_sha1": "52ab11e38b1f8680dff199b6451a0ad6064f354f"
+    },
+    {
+      "path": "research/autonomous/experiments/3167-native-local-scope-launch-before-remote-label/evidence.zip",
+      "git_blob_sha1": "5cdb0172e45db1efe5ca7c246e29837fcf283c7b"
+    },
+    {
+      "path": "research/autonomous/experiments/3167-native-local-scope-launch-before-remote-label/publication.json",
+      "git_blob_sha1": "f38725ab55d586347f59e5cac27559dbef23f881"
+    },
+    {
+      "path": "research/autonomous/experiments/3168-native-joint-safe-swap-removes-old-scope-classification/PROTOCOL.md",
+      "git_blob_sha1": "9570127408ba4b19386b3f788f7cb78add978379"
+    },
+    {
+      "path": "research/autonomous/experiments/3168-native-joint-safe-swap-removes-old-scope-classification/README.md",
+      "git_blob_sha1": "34757f6d88aa420268a31db610fe09d5c2221907"
+    },
+    {
+      "path": "research/autonomous/experiments/3168-native-joint-safe-swap-removes-old-scope-classification/checks.json",
+      "git_blob_sha1": "8eed5b240508f362107dc5ccdff901dfc1ec2db3"
+    },
+    {
+      "path": "research/autonomous/experiments/3168-native-joint-safe-swap-removes-old-scope-classification/evidence.zip",
+      "git_blob_sha1": "96bf5107176bc8d7718116bfadbdcb9b782cdef5"
+    },
+    {
+      "path": "research/autonomous/experiments/3168-native-joint-safe-swap-removes-old-scope-classification/publication.json",
+      "git_blob_sha1": "7d10525faa7d7af3004513f8538024920271d973"
+    },
+    {
+      "path": "research/autonomous/experiments/3169-native-z-sample-versus-present-conditional-exchange/PROTOCOL.md",
+      "git_blob_sha1": "1934f12a4c371d5faacd696c44217f40c1212839"
+    },
+    {
+      "path": "research/autonomous/experiments/3169-native-z-sample-versus-present-conditional-exchange/README.md",
+      "git_blob_sha1": "249497170cdf406c685c3ee9102abf1c6211d822"
+    },
+    {
+      "path": "research/autonomous/experiments/3169-native-z-sample-versus-present-conditional-exchange/checks.json",
+      "git_blob_sha1": "79d407e63c16d5f0c760a6bef23e862d04452825"
+    },
+    {
+      "path": "research/autonomous/experiments/3169-native-z-sample-versus-present-conditional-exchange/evidence.zip",
+      "git_blob_sha1": "e2cb60f0bfca0572d89373e9475e14737c19ed05"
+    },
+    {
+      "path": "research/autonomous/experiments/3169-native-z-sample-versus-present-conditional-exchange/publication.json",
+      "git_blob_sha1": "b8c691aac36db5c953352f77fab544560a3d447b"
+    },
+    {
+      "path": "research/autonomous/experiments/3170-native-old-write-result-directs-late-conditional-commit/PROTOCOL.md",
+      "git_blob_sha1": "9b0e709a2c14404a9c3ba6d47032d0d17e9cae0d"
+    },
+    {
+      "path": "research/autonomous/experiments/3170-native-old-write-result-directs-late-conditional-commit/README.md",
+      "git_blob_sha1": "c452ea2de043b5f5eb15554684c77b87fb10f958"
+    },
+    {
+      "path": "research/autonomous/experiments/3170-native-old-write-result-directs-late-conditional-commit/checks.json",
+      "git_blob_sha1": "57590b59ab78a634175017f64988ea791c55bd54"
+    },
+    {
+      "path": "research/autonomous/experiments/3170-native-old-write-result-directs-late-conditional-commit/evidence.zip",
+      "git_blob_sha1": "4b3da27a441c48fd0aa9a8a822ab455f022e6b85"
+    },
+    {
+      "path": "research/autonomous/experiments/3170-native-old-write-result-directs-late-conditional-commit/publication.json",
+      "git_blob_sha1": "11e8d29a6e1ba0b296b20963c8afe5b47384800f"
+    }
+  ],
+  "count": 50
+}

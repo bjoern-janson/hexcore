@@ -955,3 +955,8 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Granting remote early information because an independent local act exists, treating priority as harmless, or assuming a real brace reads deadline/relevance rather than physical pulse presence (3154–3155).
 - Refusal orientation as growth in actual concurrent authority (3156); using old held actuator or printed material promise as an independent new spare (3157–3158).
 - Assuming more useful preassembled devices weakly improve all future corrective sets, ignoring real recovery and continuous old authority (3159); fused selective removal justified without real shape access, inventory and held-role constraints (3160). Ordinary same-resource models defeat unique mechanism claims.
+
+## 317: an available end map is not an allowed live program
+- Nominally universal supply implies continuous old scope (3161); serialized update can mimic truly atomic pair under old parity (3162); positive-only conjugation can stand in for legitimate signed access while old AND sees every commit (3163).
+- Final compatibility ensures an affordable common prefix under unknown scope (3164); theoretical cancellation, mating or a favorable notion of free warm-up is genuine hardware authority (3165–3166); physical local cue proves remote timely completed result (3167).
+- Conditional shape safe under the parity/AND pair remains safe under extra raw x scope or serial writes (3168); a true old read is authoritative for an arbitrarily later changing use (3169); version-only safety refusal is constructive recovery (3170). Equal ordinary models all tie.

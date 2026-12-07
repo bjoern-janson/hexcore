@@ -1,0 +1,11 @@
+3161 0866c64cd4183cdfdaa2fdc79732ec0c62963649 400 independent exact group/weighted frontiers, with byte-identical right-composed reachable digests
+3162 9ebb4483201c10864398964c7e50a717113aca99 64 subsets and their weighted native operator families independently checked; serialized first-update parity counterexamples checked for each active input
+3163 d0ea97a178c9df10ca416320948c68dc1b078d9c 64 signed subsets with and without actual swap independently checked; all 6 positive conjugations matched finals and broke live old observer
+3164 c60fdc0ea0ac97d35047c867ec67e5df7beb92a5 224 complete family targets independently checked with exact clock-level common prefix and notice branching
+3165 dc159789f79480db8be6b9909dd225836ff86a38 384 exact target/notice cases rederived by independent preparation start and cancellation schedules
+3166 ab307b1468846ca509f02ee8f706e1c791490860 4608 literal scope/arrival/tool calendars independently checked; exact ordinary neutral authority ties
+3167 5cdb0172e45db1efe5ca7c246e29837fcf283c7b 3840 literal local scope/remote receipt timing cases independently verified by actual prefix and fitted clip replay
+3168 96bf5107176bc8d7718116bfadbdcb9b782cdef5 784 complete jointly final-compatible targets and true serial midpoint defeats verified
+3169 e2cb60f0bfca0572d89373e9475e14737c19ed05 10368 literal sample/expiry worlds, plus 480 static target costs independently checked
+3170 4b3da27a441c48fd0aa9a8a822ab455f022e6b85 2304 literal current-commit old/new worlds independently verified; genuine late selector matched ordinary, compare-only never counts as output
+Verified 50 pinned files; all ten independent archive replays passed.

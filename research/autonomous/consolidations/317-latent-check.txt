@@ -1,0 +1,2 @@
+32 matched physical signatures and 64 primary verdicts per mode independently checked
+retrospective direct/current and launch; prospective still-fixed and actual available result [32, 0, 0, 23]
