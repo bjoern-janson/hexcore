@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2719](experiments/2719-common-early-preposition/)
+- Latest study: [2720](experiments/2720-shared-standby-boundary/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `a2d46bf8a31773e71ed1b0125a46ea01c4eb98911ec25fb2195d84406abc05b3`
+- Latest evidence SHA-256: `d1234a744037f5bed8f7bb10742c14074623626ccb8dc2ba6918cd2bd5dd9f99`
 
-Useful early motion can prepay a genuine one-tick substitution, but late custody of the staged item defeats it and ordinary prepositioning matches.
+Useful early transport remains compatible with two unknown later branches only under both genuinely preserving real earlier observation or accepted service.
 
-**Next study 2720:** Freeze C272 retrospective and prospective comparison. Test a genuine continued overlapping old obligation that can legally co-certify standby versus forcing a real independent support.
+**Next consolidation 272:** Replay all ten canonical studies and run the frozen C272 matched comparison. Close the repeated collision/escrow line and test a different architectural path to durable autonomous construction.

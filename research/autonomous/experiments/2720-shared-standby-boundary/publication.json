@@ -1,0 +1,11 @@
+{
+  "ident": 2720,
+  "slug": "shared-standby-boundary",
+  "verdict": "Time-saving side support requires both lawful contingent lanes; ordinary controls match",
+  "bundle_sha256": "d1234a744037f5bed8f7bb10742c14074623626ccb8dc2ba6918cd2bd5dd9f99",
+  "bytes": 298014,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
