@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2912](experiments/2912-retime-old-spatial-route-after-phase-shift/)
+- Latest study: [2913](experiments/2913-movable-coupler-loans-old-link/)
 - Latest consolidation: [291](consolidations/291.md)
-- Latest evidence SHA-256: `3ba6363fad13169905f8e8eee16d508c6223d4eed2c27a1ae9d333da426570c0`
+- Latest evidence SHA-256: `c926a0e457973ccbd9b570d16b9c425dc08e3ccfcec44fd400574075b7c0f31e`
 
-Retiming old spatial moves rescues 35/41 feasible after old phase shift; 33 exact, two late, six need spatial changes. Original literal negative unchanged.
+Repositioned stock preserves old middle identity and makes outer exchange, but temporarily removes actual original link authority and costs two more steps to restore.
 
-**Next study 2913:** Return to actual two-component developmental composition and compare genuinely formed alternate primitive when prior live protected middle changes; do not extend route-only parameter sweeps.
+**Next study 2914:** Can previously required old work physically carry or restore the same tool without a separate datum or extra material; record real old authority rather than timer expectation.

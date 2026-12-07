@@ -1,0 +1,11 @@
+{
+  "ident": 2913,
+  "slug": "movable-coupler-loans-old-link",
+  "verdict": "One tool reaches a new operation at the cost of original availability; exact old contract decides whether sustainable.",
+  "bundle_sha256": "c926a0e457973ccbd9b570d16b9c425dc08e3ccfcec44fd400574075b7c0f31e",
+  "bytes": 7490,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
