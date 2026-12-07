@@ -1,0 +1,11 @@
+{
+  "ident": 2987,
+  "slug": "native-co-laid-continuous-bearing",
+  "verdict": "54 actual strips over 39 histories; 678 pairs/108 full vs stock-matched fixed388/86, ordinary equivalent, fit-only predicts under this tightly coupled fixture but reset removes bearing.",
+  "bundle_sha256": "94e328190beca6767b3960866869aedd491eeb3d796d7942ffaa44b105d80640",
+  "bytes": 30460,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

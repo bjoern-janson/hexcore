@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2986](experiments/2986-native-loaded-sliding-support/)
+- Latest study: [2987](experiments/2987-native-co-laid-continuous-bearing/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `eeb5a6b7a788edf9172c6e14f6b51e2a3eb5f8b3148f4ef92281938eeee44045`
+- Latest evidence SHA-256: `94e328190beca6767b3960866869aedd491eeb3d796d7942ffaa44b105d80640`
 
-A real sliding bearing overlaps old physical support with useful new work, but receiving geometry, peak loads and the exact output contract govern when. No departure from conventional support mechanics.
+Useful old travel physically co-lays continuous bearing at matched material count and beats fixed masks on this family. Ordinary co-laying matches. Fit labels predict all covered intervals only under this particular history, and cannot carry load.
 
-**Next study 2987:** Test whether unavoidable ordinary work can really create a reusable continuous span at no separate control action, separating formation, wear, extension and the physical ranked-stock budget from supplied topology.
+**Next study 2988:** Challenge composition by testing whether separately deposited, individually rated intervals maintain the same old load while an unforeseen near-port delivery traverses their true junctions.

@@ -1,0 +1,7 @@
+# Study 2987 — Old work really can lay the later supporting interval
+
+Replaying 39 old work histories laid 54 distinct countable ribbons across the histories. Those ordinary co-laid intervals cover 678 immediate hinge-or-payout pairs and 108 entire menus at the same actual fit and force condition. The strongest fixed strip masks with the same per-history counts cover 388 pairs and 86 menus, or 346 and 56 with leave-one-history-out choices. A strip directional in the particular direction of prior use drops coverage to 618 and 66. Physically removing the strips after the same preparation leaves no supported payouts. Old work did not know later requests; it did consume actual rail recess and strip stock. Ordinary co-laying is the exact matched mechanism.
+
+The compatibility-only arm nevertheless predicted every successful true ribbon in this exact history family, despite paying zero strips on its accounting line. Neither tested scope exhibited an alias. An independently installed, late target-aware upper could cover no more even with material because bearing already reached all fitting exits. **This did not show that endpoint records generally determine continuity.** The short old traces systematically formed fit and useful continuity together, and the retained strip, not the predictive label, carries the load. The reset is the physically separating intervention.
+
+A separate replay recovered each ordered travel, ranked all eligible fixed masks, and checked all 1,052 gated arrivals. Run `sh replay.sh` (Python 3 only).
