@@ -1,0 +1,11 @@
+{
+  "ident": 2813,
+  "slug": "amoebot-staged-overlap-continuity",
+  "verdict": "Exact motion matches the endpoint control under monotone occupied connectivity.",
+  "bundle_sha256": "84a7a61f4b3052a1ae9b5d33edc9b248cc6316a2e68cd20d8767235e03451001",
+  "bytes": 8265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
