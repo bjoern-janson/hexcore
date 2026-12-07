@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2940](experiments/2940-loaded-old-departure-unlocks-next-job/)
+- Latest study: [2941](experiments/2941-old-work-shapes-new-neighbor-fixed-stronger/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `6ef20f744a45519f84bdb0b6e588a4c5b71c56b37baaa047f678a897c0f7ce39`
+- Latest evidence SHA-256: `b8b2e3d9f3d1a44f6cf8ace7c6e52a6fbabe48f2868136f45149e642811cad2e`
 
-C294 isolates actual deferral, multiple physical seat use, and cause-specific unloading. All observed bounded benefits have ordinary equal-authority mechanical explanations.
+Actual old powered strokes can shape a previously unlinked socket, but fully matched fixed and ordinary explicit allocation dominate raw directional shaping under independent later tasks.
 
-**Next study 2941:** Pivot from pre-shaped two-seat fixtures. Can independently useful old work actually form a reusable new receiver surface in the same medium, under equal complete controls, while preserving old duties and enabling a genuinely unfamiliar attachment?
+**Next study 2942:** Do not tune directional learning. Test an architectural alternative: unavoidable relief during independently owed old work displaces conserved stock. Can the actual removed material serve a later independent operation without matched conventional retention, preallocation, or unavailable standby mass explaining the gain?

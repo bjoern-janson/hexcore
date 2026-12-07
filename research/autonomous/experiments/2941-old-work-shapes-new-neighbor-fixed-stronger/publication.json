@@ -1,0 +1,11 @@
+{
+  "ident": 2941,
+  "slug": "old-work-shapes-new-neighbor-fixed-stronger",
+  "verdict": "Raw conservation and genuine new operation verified; directional training defeated",
+  "bundle_sha256": "b8b2e3d9f3d1a44f6cf8ace7c6e52a6fbabe48f2868136f45149e642811cad2e",
+  "bytes": 24944,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
