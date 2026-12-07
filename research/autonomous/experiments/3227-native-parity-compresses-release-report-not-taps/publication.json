@@ -1,0 +1,11 @@
+{
+  "ident": 3227,
+  "slug": "native-parity-compresses-release-report-not-taps",
+  "verdict": "Independently derived minimal parity readout saves bits but not required six taps",
+  "bundle_sha256": "52dacf4d0571b52a2b9de4abd1634454ef9bdb909ca30d72491243419141a720",
+  "bytes": 19441,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
