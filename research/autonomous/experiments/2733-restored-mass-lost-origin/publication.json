@@ -1,0 +1,11 @@
+{
+  "ident": 2733,
+  "slug": "restored-mass-lost-origin",
+  "verdict": "Unmarked return preserves symmetric results but not roles; ordinary keyed physical return restores within paid timing and route limits.",
+  "bundle_sha256": "3bedef6ee8adf816cb395fe87683c02e8e7cbd58f08baec8ae18205e209c4921",
+  "bytes": 13141,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
