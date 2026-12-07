@@ -1,0 +1,11 @@
+{
+  "ident": 3052,
+  "slug": "native-minimum-event-marker-envelope",
+  "verdict": "Dense lag max D needs D+1 states; lag2-only two labels require four-state generator vs three-state three-label cycle.",
+  "bundle_sha256": "7802233717f2e5c8ed64713da3e5b85e6a387f5ac856411aa3cc65fd9991e8ff",
+  "bytes": 66770,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

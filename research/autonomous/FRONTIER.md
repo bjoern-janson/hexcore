@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3051](experiments/3051-native-returned-old-bit-temporal-operator/)
+- Latest study: [3052](experiments/3052-native-minimum-event-marker-envelope/)
 - Latest consolidation: [305](consolidations/305.md)
-- Latest evidence SHA-256: `f3c2b825aad84f0185dc52f9c4b701b0b6772922c0a2af910f17e1fbf19c0f73`
+- Latest evidence SHA-256: `7802233717f2e5c8ed64713da3e5b85e6a387f5ac856411aa3cc65fd9991e8ff`
 
-Genuinely returned old payload forms a reusable temporal state only when timely and scoped; modulo-two can falsely certify stale if a real backlog is possible.
+Minimum on-wire freshness marker differs from generator complexity; verified physical bounds determine applicability.
 
-**Next study 3052:** Prove the smallest actual event marker necessary given the old physical return lag envelope, compare absolute ordinal and simpler modulus/finite code, and test which savings depend on a real pressure/credit bound rather than global time or external guess.
+**Next study 3053:** Identify a genuine physical alternative to transporting the phase label: can already required recipient or pipeline service naturally prevent an old parcel from being an eligible voter after the right event, without rejecting real old input?
