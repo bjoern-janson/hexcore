@@ -3046,3 +3046,55 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2680 | Real service buffer | Genuine finite work frees physical axis only under legitimate work-kind contract and enough duration, not pose. Same standard buffering, 1,536 checks. |
 | 2681 | Real route function | Physical preconditioner can reuse known alternate direction for independent held-out role, not guarantee future whole map or input reconstruction. 288 checked. |
 | 2682 | Shared real feed | Reconditioning may violate actual ongoing projection. Duplicate physical feed, true window plus real restoration, or preserving required projection changes feasible scope. |
+
+## Historical reconciliation: studies 2514–2558
+
+Append-only restoration of index entries. Existing publication evidence and study numbering are unchanged. See [reconciliation provenance](infrastructure/ledger-reconciliation-2514-2558.json).
+
+| Study | Evidence | Bounded verdict | Count |
+|---|---|---|---:|
+| 2514 | [Canonical evidence](experiments/2514-native-clean-live-pebble/) | negative for special mechanism; same service and occupancy can leave irreversible clean-read deadlock | 2514 |
+| 2515 | [Canonical evidence](experiments/2515-native-output-as-workspace/) | negative for adaptive selection; positive for real complementary read and direct operand path | 2515 |
+| 2516 | [Canonical evidence](experiments/2516-native-independent-cleanup-bound/) | product adversary theorem; a physical joint support permits conditional target but unchanged optimal fixed read set | 2516 |
+| 2517 | [Canonical evidence](experiments/2517-native-productive-constraint/) | ordinary priority explains productive physical constraint; independent arrivals defeat robustness | 2517 |
+| 2518 | [Canonical evidence](experiments/2518-native-exclusive-return/) | conventional occupied-first admission matched; protected vacancy needs actual route freedom, headroom and deadline | 2518 |
+| 2519 | [Canonical evidence](experiments/2519-native-deferred-destination/) | ordinary delayed binding survives unchanged delivery duty; false receipt and extra storage separated | 2519 |
+| 2520 | [Canonical evidence](experiments/2520-native-moving-report/) | no inherent moving-receipt advantage; gates and overlap price the difference | 2520 |
+| 2521 | [Canonical evidence](experiments/2521-native-continuing-vacancy/) | integrated physical contact wins paired timing through two continuations; ordinary same-port control explains it | 2521 |
+| 2522 | [Canonical evidence](experiments/2522-native-formed-clean-contact/) | ordinary productive rotation forms a compatible contact in bounded cases; displacements defeat passive guarantee | 2522 |
+| 2523 | [Canonical evidence](experiments/2523-native-ordered-contact-composition/) | actual formed ordered path behaves as ordinary cascade; certificate can remove a layer under true rank bound | 2523 |
+| 2524 | [Canonical evidence](experiments/2524-native-image-by-capacity/) | real exhausted permits certify bounded image only under immutable ownership; unchanged occupancy not evidence of persistence | 2524 |
+| 2525 | [Canonical evidence](experiments/2525-native-quotient-residual/) | ordinary quotient legitimately frees a permit; future splitting needs provenance and real actuator capacity | 2525 |
+| 2526 | [Canonical evidence](experiments/2526-native-returned-partition/) | ordinary erasure decoding recombines external productive marks; provenance, time and permits price the gain | 2526 |
+| 2527 | [Canonical evidence](experiments/2527-native-side-information-order/) | Blackwell comparison survives truly independent data and genuine joint emulation; physical joint noise can reverse marginal value | 2527 |
+| 2528 | [Canonical evidence](experiments/2528-native-resource-preserving-simulation/) | same information mapping needs a resource-preserving read; pooled scalar work falsely grants authority | 2528 |
+| 2529 | [Canonical evidence](experiments/2529-native-contingent-menu/) | pairwise feasible continuations need not admit a common costly online policy; true vector scope must retain residual outcomes | 2529 |
+| 2530 | [Canonical evidence](experiments/2530-native-path-report-portfolio/) | one bit sent per path is not a shared installed one-bit semantics; difference paid in actual maps | 2530 |
+| 2531 | [Canonical evidence](experiments/2531-native-formed-load-imprint/) | actual old contact formed a useful record but common conventional last sample dominates peak in this scope | 2531 |
+| 2532 | [Canonical evidence](experiments/2532-native-structural-negative-dependency/) | real predecessor wake matches ordinary negative trace; reverse-topology and entry sentinel price it | 2532 |
+| 2533 | [Canonical evidence](experiments/2533-native-causal-notification-handoff/) | ordinary overlap/retry/true old visit save distinct timed scopes; latest correctness does not pay intermediate duty | 2533 |
+| 2534 | [Canonical evidence](experiments/2534-native-dormant-operation-debt/) | ordinary exact transformation compression removes ordered history only for final tasks; live material per-update work and late decoding count | 2534 |
+| 2535 | [Canonical evidence](experiments/2535-native-acknowledgment-conflicts/) | actual stale-context coloring prices label state vs physical drain; fast path can make previously inert timing gate ambiguous | 2535 |
+| 2536 | [Canonical evidence](experiments/2536-native-acknowledgment-live-variance/) | real faster route improves receipt availability and can increase timed acknowledgment ambiguity | 2536 |
+| 2537 | [Canonical evidence](experiments/2537-native-residual-factor/) | ordinary range factorization avoids reconstructing or reversing prefix; off-image, stale epoch and real actuator remain different constraints | 2537 |
+| 2538 | [Canonical evidence](experiments/2538-native-authenticated-factor-witness/) | real paired work receipts identify current reachable correction with less material than full snapshot, not whole law and fault access | 2538 |
+| 2539 | [Canonical evidence](experiments/2539-native-joint-residual-actuation/) | ordinary product routing finds real joint residual reach; shared commands and individually reachable targets can lose continuity | 2539 |
+| 2540 | [Canonical evidence](experiments/2540-native-live-output-equivalence/) | a true coarse service admits more physical corrections without continuous selection; later genuine exact duty defeats assumption | 2540 |
+| 2541 | [Canonical evidence](experiments/2541-native-safe-equivalence-formation/) | old work learns only with a real safe contact; changing conditions defeat earlier observations; act-time refusal can preserve duty | 2541 |
+| 2542 | [Canonical evidence](experiments/2542-native-physical-refusal-envelope/) | an earlier receipt is not a physically affordable stopping action; ordinary mechanical containment explains the wins | 2542 |
+| 2543 | [Canonical evidence](experiments/2543-native-actuation-observation-expressiveness/) | one useful destructive receipt expands ordinary control from 40 to 176 maps but cannot undo lost identities; real passive read can complete family | 2543 |
+| 2544 | [Canonical evidence](experiments/2544-native-staged-irreversibility/) | two real stages preserve input identities with one report per stage; same retained information, greater old timing burden | 2544 |
+| 2545 | [Canonical evidence](experiments/2545-native-output-fibre-preservation/) | true physical output equivalence can avoid a receipt only if an actual drive preserves enough distinct states | 2545 |
+| 2546 | [Canonical evidence](experiments/2546-native-joint-clipped-retention/) | genuine common source can shrink shared mark; late access/deadline and initial collection qualify the gain | 2546 |
+| 2547 | [Canonical evidence](experiments/2547-native-early-source-acquisition/) | actual common-source constraint can replace early communication; same shared code impossible after separate original clips without it | 2547 |
+| 2548 | [Canonical evidence](experiments/2548-native-coupling-certification/) | true joint evidence can recognize broken coupling that raw independent marginals and clipped receipts cannot | 2548 |
+| 2549 | [Canonical evidence](experiments/2549-native-guarded-source-inference/) | real current Boolean gate safely serves an early branch, not necessarily every required live outcome | 2549 |
+| 2550 | [Canonical evidence](experiments/2550-native-late-context-portfolio/) | authentic later mode can create useful decoding context that early x bits never disclosed; transport and actuation still distinct | 2550 |
+| 2551 | [Canonical evidence](experiments/2551-native-passage-formed-authority/) | actual passage can build its own return permission under a tree cut invariant; independent carriers and cycles defeat it | 2551 |
+| 2552 | [Canonical evidence](experiments/2552-native-route-freedom-authority/) | local passage reversal preserves destination reachability on fixed graphs; strict adjacency needs bilateral non-bridges and time remains real | 2552 |
+| 2553 | [Canonical evidence](experiments/2553-native-cut-residual-authority/) | exact physical motion conserves cut authority modulo current side; rooted (2,1) prices one future deletion | 2553 |
+| 2554 | [Canonical evidence](experiments/2554-native-mixed-return-authority/) | real extra local movement admits histories that defeat old deletion guarantee upon loss of the promoted edge | 2554 |
+| 2555 | [Canonical evidence](experiments/2555-native-passage-reconfiguration-cost/) | compatible new gate state attainable by actual body motion; directed Steiner connectors price excursions | 2555 |
+| 2556 | [Canonical evidence](experiments/2556-native-useful-connector-work/) | necessary practical visits can share real connector work only under actual time and output scope | 2556 |
+| 2557 | [Canonical evidence](experiments/2557-native-two-body-passage-formation/) | one real shared berth per site raises two-body labelled motion to degree frontier; known occupancy is a real constraint | 2557 |
+| 2558 | [Canonical evidence](experiments/2558-native-minimal-passing-berth/) | one berth for each known instance need not imply one reusable fixed physical placement; occurrence of common reach itself can be formed | 2558 |

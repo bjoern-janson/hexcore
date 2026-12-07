@@ -1,0 +1,548 @@
+{
+  "parent": "b40863e7fbf5049debdd767b954df9682a65679f",
+  "pilot_pin": "895a933bd2fbdc122704bad0ad57bc72ac1bb420",
+  "previous_ledger_blob": "abc5814a574214616860897cb49011c3ad86a459",
+  "reconciled_ledger_blob": "38d19d0cb21d6a17878f835fa36215f0745648f7",
+  "items": [
+    {
+      "study": 2514,
+      "path": "research/autonomous/experiments/2514-native-clean-live-pebble",
+      "git_blobs": {
+        "README.md": "4a0851992bc2c518ec80c17a0fccd2091c283e21",
+        "PROTOCOL.md": "4d45f8faee47aefc085c7df86eda95d5bf49496e",
+        "publication.json": "3ecc2369327088ccd7cd1a1dae67908d29e67722",
+        "evidence.zip": "118be7dd6e90d1e5a61010cd3abaf64ea57ecaa1"
+      },
+      "bundle_sha256": "f31ac57a3e12a0cb2e2298e291ea2ecff31e6333f625370607553bf1b369c520",
+      "verdict": "negative for special mechanism; same service and occupancy can leave irreversible clean-read deadlock"
+    },
+    {
+      "study": 2515,
+      "path": "research/autonomous/experiments/2515-native-output-as-workspace",
+      "git_blobs": {
+        "README.md": "8accdf58531e3470bea3512aacf4de96859821e2",
+        "PROTOCOL.md": "208aa506b61d3b3b79f8b5a1dcd1390aced876e6",
+        "publication.json": "1f89733bd0196abf1c41404bcae17550278812db",
+        "evidence.zip": "508b84ed0db692b55b095def64183180c6c3c2ee"
+      },
+      "bundle_sha256": "ac2d88952b241abb20995560ce053d7133641263f6675573596be9caafccc4ff",
+      "verdict": "negative for adaptive selection; positive for real complementary read and direct operand path"
+    },
+    {
+      "study": 2516,
+      "path": "research/autonomous/experiments/2516-native-independent-cleanup-bound",
+      "git_blobs": {
+        "README.md": "f3e0cb6e8932374325f2a09f194a2715407df418",
+        "PROTOCOL.md": "963c8c2070edaeffa219318cf0717f0e630f6a36",
+        "publication.json": "880bc96d33a5adcae7f8cf77ddbd5775983763d3",
+        "evidence.zip": "42d40dc72fb9ead918d728808221986726d294ea"
+      },
+      "bundle_sha256": "7371554ebcfe1f8afd01bb76f43558008d2973d5ac30792602cd67bf998d1887",
+      "verdict": "product adversary theorem; a physical joint support permits conditional target but unchanged optimal fixed read set"
+    },
+    {
+      "study": 2517,
+      "path": "research/autonomous/experiments/2517-native-productive-constraint",
+      "git_blobs": {
+        "README.md": "d7fa510ff5e0b4039a9d2e7c0d56825e4c331d3d",
+        "PROTOCOL.md": "3682ebcef3fd73f7859bb631a0ad771a9344b8d4",
+        "publication.json": "81477894f16f9b7fc92c2843e4d610e8181f990f",
+        "evidence.zip": "c07a9facb6032bd77eb407abe6c41eecaa86eca6"
+      },
+      "bundle_sha256": "27f3662951db58ecf4926fb42c46dbacfb1520d6936a1f7e86997f3aa73e78d3",
+      "verdict": "ordinary priority explains productive physical constraint; independent arrivals defeat robustness"
+    },
+    {
+      "study": 2518,
+      "path": "research/autonomous/experiments/2518-native-exclusive-return",
+      "git_blobs": {
+        "README.md": "780488b33527f9241aeaf876ad41da2da6fd370c",
+        "PROTOCOL.md": "9036a187fd485c07894afaf936af707958489c6f",
+        "publication.json": "bae7d7503e6c171a8146fb955029239a1023bc7e",
+        "evidence.zip": "d5581590a5a1bcac0aaeb4e506d3f3509f3d80bd"
+      },
+      "bundle_sha256": "156a8f718509cb5d45842b0e0a48f4604edd6fb7967f2dcefc7de03f81ea05a8",
+      "verdict": "conventional occupied-first admission matched; protected vacancy needs actual route freedom, headroom and deadline"
+    },
+    {
+      "study": 2519,
+      "path": "research/autonomous/experiments/2519-native-deferred-destination",
+      "git_blobs": {
+        "README.md": "5016ef024a69162575991cc80636f2dc81ea3e1d",
+        "PROTOCOL.md": "2e3f329067b8a1571f342557c6b94b996ecf092b",
+        "publication.json": "5f095cf3b768e7d6ff062147694aeb85d1864055",
+        "evidence.zip": "8ef7da7e12c89d3c640ca4c2aafddbb7f303fca8"
+      },
+      "bundle_sha256": "3e955f3fe06c3c1211e82889e6349f56e3e997c629210efe1d86cc3b09725b28",
+      "verdict": "ordinary delayed binding survives unchanged delivery duty; false receipt and extra storage separated"
+    },
+    {
+      "study": 2520,
+      "path": "research/autonomous/experiments/2520-native-moving-report",
+      "git_blobs": {
+        "README.md": "44ffcdd01c99b39bc22758b6d1a27383aa031269",
+        "PROTOCOL.md": "5ca6625dacca33559f1e99d473f925d54878ef3c",
+        "publication.json": "dfb2a80d3011d3a003fb2eea51fccbe65bec8d88",
+        "evidence.zip": "a54cda8167ecb82cc105eb2b76593e8a4e4fe874"
+      },
+      "bundle_sha256": "2bbb3642ab047c6d3bd4a736e874397117b08e160ae5e254853765a0e995d910",
+      "verdict": "no inherent moving-receipt advantage; gates and overlap price the difference"
+    },
+    {
+      "study": 2521,
+      "path": "research/autonomous/experiments/2521-native-continuing-vacancy",
+      "git_blobs": {
+        "README.md": "a44c05a49e3e22b65e24ef42bc6799f18877ed10",
+        "PROTOCOL.md": "7235706f5c9b894918e04448887a44c58388a326",
+        "publication.json": "b0fc91c5ec70f754dcc04b8c7edeb5a4b47777aa",
+        "evidence.zip": "6a3a1d8d7f51abf747b29650677d98097930f3ec"
+      },
+      "bundle_sha256": "8d11f4168c44bf663483324777dd4b8d596b6d16882d3cecd21d60ef4d3b1433",
+      "verdict": "integrated physical contact wins paired timing through two continuations; ordinary same-port control explains it"
+    },
+    {
+      "study": 2522,
+      "path": "research/autonomous/experiments/2522-native-formed-clean-contact",
+      "git_blobs": {
+        "README.md": "e8869edef4ba8a406cd3046df7c680653adb57b5",
+        "PROTOCOL.md": "428fdc8440b298404e76000805df2c36640053c2",
+        "publication.json": "9b673774ec72510173396aeb5046349bfb73b158",
+        "evidence.zip": "5138a6ffd2344e73a31a2895e3e3376e059a0711"
+      },
+      "bundle_sha256": "c1959c1626ede60901600532ef7cda481bb266f2db002b178cecb4d0cf87017d",
+      "verdict": "ordinary productive rotation forms a compatible contact in bounded cases; displacements defeat passive guarantee"
+    },
+    {
+      "study": 2523,
+      "path": "research/autonomous/experiments/2523-native-ordered-contact-composition",
+      "git_blobs": {
+        "README.md": "91f8ef395c293aa29010ac013c087cb4c98b98c9",
+        "PROTOCOL.md": "984846b42c00bb02ef43ed011106a75368499d29",
+        "publication.json": "9ed5fe03893878172185cf39f902d3435d921845",
+        "evidence.zip": "75cb03d185234bc5a06a220c864eb1614f548442"
+      },
+      "bundle_sha256": "c210afe61f8df9061f7cd4542e5e6f5316b157ef9a9652efe87652620bb008c2",
+      "verdict": "actual formed ordered path behaves as ordinary cascade; certificate can remove a layer under true rank bound"
+    },
+    {
+      "study": 2524,
+      "path": "research/autonomous/experiments/2524-native-image-by-capacity",
+      "git_blobs": {
+        "README.md": "a134ccc0e69c138f63c8748db8696db0dcbf375e",
+        "PROTOCOL.md": "2b8d06061a77805ac1d95863456592a7a7b453cc",
+        "publication.json": "3a49ac7846ecb009e76627c8bfa3af71559b6ca5",
+        "evidence.zip": "e56a01ff03809ce6e2fcfacab8a894ec192de0db"
+      },
+      "bundle_sha256": "d4e59beced517a52fc361a03067b286e84c5b0c96b77ddf80f1089dd77ba7fc6",
+      "verdict": "real exhausted permits certify bounded image only under immutable ownership; unchanged occupancy not evidence of persistence"
+    },
+    {
+      "study": 2525,
+      "path": "research/autonomous/experiments/2525-native-quotient-residual",
+      "git_blobs": {
+        "README.md": "e3cb863fc8e58b4a3dcf640cd68a741d308b3d55",
+        "PROTOCOL.md": "e1dd09aebbb58a5773b091e15bfad2b3381f7a66",
+        "publication.json": "e65bf1ec67e0362b453c0fff9b648ccd12108297",
+        "evidence.zip": "bfa1cd77f15b96df21e654cd8a57e4a95fc4adc0"
+      },
+      "bundle_sha256": "9343ee3a4323e1342b43cd559b2f2b26ff42813e589c045067c6bca463de8980",
+      "verdict": "ordinary quotient legitimately frees a permit; future splitting needs provenance and real actuator capacity"
+    },
+    {
+      "study": 2526,
+      "path": "research/autonomous/experiments/2526-native-returned-partition",
+      "git_blobs": {
+        "README.md": "51f7505c52647cb1d34cfb5c656544d93a46acd0",
+        "PROTOCOL.md": "485113ce9af17f00ce08f39857c4545b830cc427",
+        "publication.json": "fe9b28398806689352c404656075df77ca0f7f32",
+        "evidence.zip": "da5c7bd236ea13659336288f59e6b6f2e602a213"
+      },
+      "bundle_sha256": "b5cd803454f67b0b157986fe6d13513dde063b98e5e25f2939a9bd55cdc299d4",
+      "verdict": "ordinary erasure decoding recombines external productive marks; provenance, time and permits price the gain"
+    },
+    {
+      "study": 2527,
+      "path": "research/autonomous/experiments/2527-native-side-information-order",
+      "git_blobs": {
+        "README.md": "a54329fa73a396bb5b1f410e9700fcef14b03859",
+        "PROTOCOL.md": "0f317e62839ce3d620ef0e712e9141e21896a1be",
+        "publication.json": "66ea8ce3077874804ef59fde85a20c2092d0132d",
+        "evidence.zip": "35fde3c1cbaa77d6bc2e71f17fcc791a8e0a07a1"
+      },
+      "bundle_sha256": "e3290aca686e7ca3bbe619b96b0f8a1e0f25cb0d68ff9ea415f3a3edc2ac18aa",
+      "verdict": "Blackwell comparison survives truly independent data and genuine joint emulation; physical joint noise can reverse marginal value"
+    },
+    {
+      "study": 2528,
+      "path": "research/autonomous/experiments/2528-native-resource-preserving-simulation",
+      "git_blobs": {
+        "README.md": "8952c60428e9c18356954f6e20e23b4dcb7c5bab",
+        "PROTOCOL.md": "3d2d2508aca6d94bcf139bae0320171c3433e53d",
+        "publication.json": "c83b5aee0d4b0ec59ddee73dbb5b197da7d3abb7",
+        "evidence.zip": "f63561e579a86ba51453b7174c80fb53d6735e14"
+      },
+      "bundle_sha256": "f8ab6120f54afef40c33f89c049b1de2e2a2be0ce3e2a1f83a7b9f507557a372",
+      "verdict": "same information mapping needs a resource-preserving read; pooled scalar work falsely grants authority"
+    },
+    {
+      "study": 2529,
+      "path": "research/autonomous/experiments/2529-native-contingent-menu",
+      "git_blobs": {
+        "README.md": "e55372579267304750ec54c74044c092e9daab29",
+        "PROTOCOL.md": "41246b8295026f746be23da0c913467ed15eea0e",
+        "publication.json": "7f489ae7bfc70ae1104578b743549e6653bbf48c",
+        "evidence.zip": "8737e9f779f9ad5257c653bb5ac90b74d85d8831"
+      },
+      "bundle_sha256": "731f6865f8e6250f867a77c94b5ca04d2f62213355ede88569f2ae29bdb60b7e",
+      "verdict": "pairwise feasible continuations need not admit a common costly online policy; true vector scope must retain residual outcomes"
+    },
+    {
+      "study": 2530,
+      "path": "research/autonomous/experiments/2530-native-path-report-portfolio",
+      "git_blobs": {
+        "README.md": "007cb3f7a018473b4cd85c5ea74afcbbb5da531b",
+        "PROTOCOL.md": "40fec6f6301b0ed097d7eff3e2239bbc1d140d25",
+        "publication.json": "03d098b9f5da36c6ad421ab0ce175d0a3a237461",
+        "evidence.zip": "de6eee8909819f5b267f111be0636fe091dd5223"
+      },
+      "bundle_sha256": "9a219b4eba51e885c187df8463cf9ea9c5e6feacc714e068da21c2fd7c180fef",
+      "verdict": "one bit sent per path is not a shared installed one-bit semantics; difference paid in actual maps"
+    },
+    {
+      "study": 2531,
+      "path": "research/autonomous/experiments/2531-native-formed-load-imprint",
+      "git_blobs": {
+        "README.md": "dde09b2a854075e979a7c11c7ac9e41febb2caa0",
+        "PROTOCOL.md": "30d5679840d66f732fe27da78a5afe4099a38915",
+        "publication.json": "99cfc62a4a821f32439afec3833c01a9a3e141c2",
+        "evidence.zip": "dab824bb572d1784d77ede442c98c41f78e23c42"
+      },
+      "bundle_sha256": "76a86571875d6a29f455b83a7fb4fb7bea73719ae44100c4057d344ac62eff1b",
+      "verdict": "actual old contact formed a useful record but common conventional last sample dominates peak in this scope"
+    },
+    {
+      "study": 2532,
+      "path": "research/autonomous/experiments/2532-native-structural-negative-dependency",
+      "git_blobs": {
+        "README.md": "eb5bf5a6c41bc751055d5bfe378382849d898b16",
+        "PROTOCOL.md": "876bc2dc9871b47f417242cba16cd3b2e2c40416",
+        "publication.json": "3ba255be25b734e409fa83016b5b52bcb18e2900",
+        "evidence.zip": "3d2ccb2decfab6328e577b116ece0fff83973ee5"
+      },
+      "bundle_sha256": "1a322faeb312a776639959b4820cd8f18cb14e53e64c6b86185398b011cd2d63",
+      "verdict": "real predecessor wake matches ordinary negative trace; reverse-topology and entry sentinel price it"
+    },
+    {
+      "study": 2533,
+      "path": "research/autonomous/experiments/2533-native-causal-notification-handoff",
+      "git_blobs": {
+        "README.md": "ee6162f6356e4e8d8a5053d3a1a56f91962c30d9",
+        "PROTOCOL.md": "fdc75af6e49ec8eb21f870bd24587ef37c87cf91",
+        "publication.json": "e6657f2b98280c36428349e6cd962b80d19e2eac",
+        "evidence.zip": "46fbfda3f8539df77120627a78131cb0106965ec"
+      },
+      "bundle_sha256": "f5057896a39736f48263e4a417db3fc84d7f4777bb20e77ea55b7c64986627a8",
+      "verdict": "ordinary overlap/retry/true old visit save distinct timed scopes; latest correctness does not pay intermediate duty"
+    },
+    {
+      "study": 2534,
+      "path": "research/autonomous/experiments/2534-native-dormant-operation-debt",
+      "git_blobs": {
+        "README.md": "0a1ea16f6160e4fe8b5989c785f5bfde5821a3cd",
+        "PROTOCOL.md": "9b636316c3c622b6aa2bfc06687e107d827e9304",
+        "publication.json": "1054b10972bc414b0898617574aa0e2dc6618974",
+        "evidence.zip": "f0182f08e4c2790c9e1f057c805cf32a7500cfbb"
+      },
+      "bundle_sha256": "af50f3a55a975d4d3b9402a04068e448b05253dabddddb996cc7346a9447b95f",
+      "verdict": "ordinary exact transformation compression removes ordered history only for final tasks; live material per-update work and late decoding count"
+    },
+    {
+      "study": 2535,
+      "path": "research/autonomous/experiments/2535-native-acknowledgment-conflicts",
+      "git_blobs": {
+        "README.md": "8f4a961f3833e6b05560e78b435ad51514b90e52",
+        "PROTOCOL.md": "a18c185fe179dbb7e33997835afc3453d65b52fd",
+        "publication.json": "1942b997d276904a60965ef9184ccaa97e301874",
+        "evidence.zip": "08f46e901e79462e88b74a31fddc3a6c2564fc7d"
+      },
+      "bundle_sha256": "805cb3bfa85b6fa855ba01d4563dc2e9290b3526d6b497ab726a3ad3e0da7d96",
+      "verdict": "actual stale-context coloring prices label state vs physical drain; fast path can make previously inert timing gate ambiguous"
+    },
+    {
+      "study": 2536,
+      "path": "research/autonomous/experiments/2536-native-acknowledgment-live-variance",
+      "git_blobs": {
+        "README.md": "0b465ed60ce227b911efaf2a91c0d89793135da2",
+        "PROTOCOL.md": "a964d3477580068a3e1ebe42b9e5edea926e18be",
+        "publication.json": "b619ec9262d0169f8f0c6a499f919d78745e6c03",
+        "evidence.zip": "fe906456440890e3c2e8f24da5e9297b41f7c602"
+      },
+      "bundle_sha256": "6c5a0b31b79f1f9d79ba4c99851d92cb4e1bdec7e638a9f40e8d4c2e9812c00f",
+      "verdict": "real faster route improves receipt availability and can increase timed acknowledgment ambiguity"
+    },
+    {
+      "study": 2537,
+      "path": "research/autonomous/experiments/2537-native-residual-factor",
+      "git_blobs": {
+        "README.md": "951d4893df8a80d4fb19a6f2bcac9c8db1bf47eb",
+        "PROTOCOL.md": "b18f244776a35e31821cd6782505878155349718",
+        "publication.json": "cc47eb30db2b92cf8a1e32a57d28045071e06895",
+        "evidence.zip": "20491e693a6019d7454f464798423b1d68e36ed6"
+      },
+      "bundle_sha256": "456d4a9c38d052a3edd02a585d345747df7714daad547efde5cd3ad81e5f5116",
+      "verdict": "ordinary range factorization avoids reconstructing or reversing prefix; off-image, stale epoch and real actuator remain different constraints"
+    },
+    {
+      "study": 2538,
+      "path": "research/autonomous/experiments/2538-native-authenticated-factor-witness",
+      "git_blobs": {
+        "README.md": "88f4386eee9a8e30a04aa3dd3404362ea2d6519d",
+        "PROTOCOL.md": "246e7ef84e795085eb18ac1a08fdb3beff6fb86e",
+        "publication.json": "4d3f25519c3d440fdb598b9e567166b1d49d7935",
+        "evidence.zip": "ab4e092965f2560ac0ec854ecc0b7427a4e7015f"
+      },
+      "bundle_sha256": "bcecab58cae9b7af5a4f5f9be17f250e051d1d0cc45e3364bad7051359993994",
+      "verdict": "real paired work receipts identify current reachable correction with less material than full snapshot, not whole law and fault access"
+    },
+    {
+      "study": 2539,
+      "path": "research/autonomous/experiments/2539-native-joint-residual-actuation",
+      "git_blobs": {
+        "README.md": "50f1e1576dd6c54521c82b6a73c754c610876030",
+        "PROTOCOL.md": "cccc52f2ae60398db6f09c82dff82fbdfe446147",
+        "publication.json": "63954f67f31e07e7db5f4f2f4b4834eda450b25a",
+        "evidence.zip": "5af1fc4bcb89235377e618493b442c9a7836ae2d"
+      },
+      "bundle_sha256": "c9dd02d0851259f72d90f92f5df786be40e29e58a8b95703ea12fa98164dd5f8",
+      "verdict": "ordinary product routing finds real joint residual reach; shared commands and individually reachable targets can lose continuity"
+    },
+    {
+      "study": 2540,
+      "path": "research/autonomous/experiments/2540-native-live-output-equivalence",
+      "git_blobs": {
+        "README.md": "9d3af79562891ae12b18196c50e0150ee6c91456",
+        "PROTOCOL.md": "1b371afd51954681542b9e74f204d80859ff9d25",
+        "publication.json": "ba3d091e901d64f9194f0fa588786cbc0b816aba",
+        "evidence.zip": "9051c590477ddd08c2d552f207eae61685eb60c9"
+      },
+      "bundle_sha256": "49650ba862a26ed83f249af737c93714ed9be98d2571522ed1d62fa48ea9ae79",
+      "verdict": "a true coarse service admits more physical corrections without continuous selection; later genuine exact duty defeats assumption"
+    },
+    {
+      "study": 2541,
+      "path": "research/autonomous/experiments/2541-native-safe-equivalence-formation",
+      "git_blobs": {
+        "README.md": "ea8872f683b2e568fadd64deb74a0f8fe8d25f0f",
+        "PROTOCOL.md": "5c00702092560bb3ac09548e22388e4d66f6ace8",
+        "publication.json": "b774327053bd630235cb93c030a45554a0b6ca19",
+        "evidence.zip": "f8f942d259e2b2f06e417d50e3195d7534b7580e"
+      },
+      "bundle_sha256": "c7ce8d6e1d4500da8dc17aa3bf0a272dfd06ce5f1c3b58231c269bad043b4690",
+      "verdict": "old work learns only with a real safe contact; changing conditions defeat earlier observations; act-time refusal can preserve duty"
+    },
+    {
+      "study": 2542,
+      "path": "research/autonomous/experiments/2542-native-physical-refusal-envelope",
+      "git_blobs": {
+        "README.md": "6f843f7bce0b5b463485f7b4d96476df6acd502e",
+        "PROTOCOL.md": "f777bfec136d5db288c42b3b61cc1adcfeed3dbb",
+        "publication.json": "5f2a976a0fd0bd89b61d5192eba38ce4f113040f",
+        "evidence.zip": "4a4230d17712313aa3ef57d7bc989ae099c73876"
+      },
+      "bundle_sha256": "b5f9b428c1391ba990d7e226b86f7848d1ddb1763c286fa40c0486d0c55f1233",
+      "verdict": "an earlier receipt is not a physically affordable stopping action; ordinary mechanical containment explains the wins"
+    },
+    {
+      "study": 2543,
+      "path": "research/autonomous/experiments/2543-native-actuation-observation-expressiveness",
+      "git_blobs": {
+        "README.md": "89d8b0592813cccea8c9708fd8a0595bb9a60b2e",
+        "PROTOCOL.md": "b7ca9e09498f97cb3377c4d5b58b8c1fbedcd356",
+        "publication.json": "07a2609ae2ee4090f0a2dbdb89f03168fa3743cf",
+        "evidence.zip": "18859571bbb3bf9431ea59b8ec877d78a46cdea9"
+      },
+      "bundle_sha256": "a834fea1613f10abb1918f2c8dc6996eb43fea6afad09562e8986f3f6df0bd2b",
+      "verdict": "one useful destructive receipt expands ordinary control from 40 to 176 maps but cannot undo lost identities; real passive read can complete family"
+    },
+    {
+      "study": 2544,
+      "path": "research/autonomous/experiments/2544-native-staged-irreversibility",
+      "git_blobs": {
+        "README.md": "0ac80483d9fc7355c54ae48d7b213ae2b2bdfc19",
+        "PROTOCOL.md": "c335302daab9641d52cf1dff6f8af4287cc4d535",
+        "publication.json": "cbf7b8004ebdbe4f67ec947887cc07946a26a2ee",
+        "evidence.zip": "736104fce8c089be3b2785879c7b1afddc0cebbb"
+      },
+      "bundle_sha256": "9397334115e107e80fbb8778e70188cab38809bfb5d9cbed5e5550e7eab226b4",
+      "verdict": "two real stages preserve input identities with one report per stage; same retained information, greater old timing burden"
+    },
+    {
+      "study": 2545,
+      "path": "research/autonomous/experiments/2545-native-output-fibre-preservation",
+      "git_blobs": {
+        "README.md": "ae0f95d96be0a3845926e9794b2e96bd95421b4f",
+        "PROTOCOL.md": "e59e7f4a739d3d4f156beaf2dc250dc08da99fdf",
+        "publication.json": "df6773eef94843c89148d6f47b4d01ef6f3c8e81",
+        "evidence.zip": "b4ae45afd99c7ea5e72a028675e3e1dad4c16096"
+      },
+      "bundle_sha256": "171988dec0a8321af8d759ec97a03b52da1af5e0604659bb55073e5d0fc2f232",
+      "verdict": "true physical output equivalence can avoid a receipt only if an actual drive preserves enough distinct states"
+    },
+    {
+      "study": 2546,
+      "path": "research/autonomous/experiments/2546-native-joint-clipped-retention",
+      "git_blobs": {
+        "README.md": "bc055580caed74f95ce9fb720795e7c45545fad5",
+        "PROTOCOL.md": "96e0864e6d34003cd02d2ed524137ca900834d32",
+        "publication.json": "12de1deb7efe19e9c74f3ebb0e8de66dc585836c",
+        "evidence.zip": "7739ee145e02bb667a4ad1c09937995abb617891"
+      },
+      "bundle_sha256": "01682d85961e46dd642fcf574b05e06b033056493ef00e8aded6fe9508556de5",
+      "verdict": "genuine common source can shrink shared mark; late access/deadline and initial collection qualify the gain"
+    },
+    {
+      "study": 2547,
+      "path": "research/autonomous/experiments/2547-native-early-source-acquisition",
+      "git_blobs": {
+        "README.md": "6c292d36efc62d9c92535062a294eff48c7a153e",
+        "PROTOCOL.md": "12bcd7485f692f350d0c4f876c9bafe61acd42b9",
+        "publication.json": "8ab0c6c1af0e3a5e640229bd53babff30fc71aa8",
+        "evidence.zip": "5322101c065e510d99d9e4d4ead25d5553302df7"
+      },
+      "bundle_sha256": "792cfed6a90aaec1848d44775a379fd0b8331cc6d3afeba546e5f47dd7847a73",
+      "verdict": "actual common-source constraint can replace early communication; same shared code impossible after separate original clips without it"
+    },
+    {
+      "study": 2548,
+      "path": "research/autonomous/experiments/2548-native-coupling-certification",
+      "git_blobs": {
+        "README.md": "33cfb7aa028cc4e6c98caf63fdd9925948f8a2d9",
+        "PROTOCOL.md": "434639ca58a8337c0c6687723aa14555f1937de9",
+        "publication.json": "3d0db14be47d4e7fe11547e5ee6a94f0b184e46e",
+        "evidence.zip": "bd686e5b18b90a4fc713d3ecc6245c8509858031"
+      },
+      "bundle_sha256": "6f33a102484d1cadc322cc50f39bf1b4ec9707e7d7c47f8dd7aae40c21cc0724",
+      "verdict": "true joint evidence can recognize broken coupling that raw independent marginals and clipped receipts cannot"
+    },
+    {
+      "study": 2549,
+      "path": "research/autonomous/experiments/2549-native-guarded-source-inference",
+      "git_blobs": {
+        "README.md": "fa5b42d73debae7d289f855b0d9baa23f512e445",
+        "PROTOCOL.md": "539b36ad5bef99a3181d2efd1a17db9e4603ca17",
+        "publication.json": "26872fb7265c2142980e38ffba8de6a2f57d58e0",
+        "evidence.zip": "859bdd66ea715d5ac447feb6006a1399a583eaf7"
+      },
+      "bundle_sha256": "2eae7beeb7f94661e287a6dc0958ce81444f6ce8bcf281ff384d62739aea5032",
+      "verdict": "real current Boolean gate safely serves an early branch, not necessarily every required live outcome"
+    },
+    {
+      "study": 2550,
+      "path": "research/autonomous/experiments/2550-native-late-context-portfolio",
+      "git_blobs": {
+        "README.md": "292c3dc9040cf954343f98834e357ee8c3a86f96",
+        "PROTOCOL.md": "7957cfdfc85b2441b5e3ed52dfb698171606b115",
+        "publication.json": "b537490b9ef6e7c959f8c1886f95a48c4b200868",
+        "evidence.zip": "6ce75ce1a47fe3488c66cf04a42103ba5d0e1d3e"
+      },
+      "bundle_sha256": "59913e0088a529a96da99802ede97fdcba436f84dc22b8e17255ed9914996b4c",
+      "verdict": "authentic later mode can create useful decoding context that early x bits never disclosed; transport and actuation still distinct"
+    },
+    {
+      "study": 2551,
+      "path": "research/autonomous/experiments/2551-native-passage-formed-authority",
+      "git_blobs": {
+        "README.md": "9243ac9282d144cfdc879fb43dc1126a5980173f",
+        "PROTOCOL.md": "7d7dc8652a712f82643232e72bb20434f0f68613",
+        "publication.json": "d27df21f1249c4772f51cb8da142066fa6050ec0",
+        "evidence.zip": "d7132b40aad25ddc312e688c7fea05da62ebf94a"
+      },
+      "bundle_sha256": "7eaf40edc1d966803a7fa87fb48c9616ee3cbcc3285e1e1362d9da44ac0fc9a7",
+      "verdict": "actual passage can build its own return permission under a tree cut invariant; independent carriers and cycles defeat it"
+    },
+    {
+      "study": 2552,
+      "path": "research/autonomous/experiments/2552-native-route-freedom-authority",
+      "git_blobs": {
+        "README.md": "68f3bf37af14fbf2d4a8fc3cdf326f52a79ef4bf",
+        "PROTOCOL.md": "021c514eed0040eea17b4a57a58ec0f3447195f2",
+        "publication.json": "21ad6bf31b986d2417dead74e58d56d6c967e257",
+        "evidence.zip": "e0fa8bd323501ba912b12428b321fd33b954d8a4"
+      },
+      "bundle_sha256": "7b11665fd1b01ef498ad7452cd34f9c6e976fda226fa428187e017b87eb56893",
+      "verdict": "local passage reversal preserves destination reachability on fixed graphs; strict adjacency needs bilateral non-bridges and time remains real"
+    },
+    {
+      "study": 2553,
+      "path": "research/autonomous/experiments/2553-native-cut-residual-authority",
+      "git_blobs": {
+        "README.md": "99018ad8a81829e2d29b404584a1e924104818eb",
+        "PROTOCOL.md": "cf346b7e09d5c7e887fb6b29df6d88060d5dc590",
+        "publication.json": "1b221c171c8f567b41ffa4bc3bc96ef7a5c3f7e4",
+        "evidence.zip": "73b728fbfdf24049d27c7e0e6980e9a18bd68b0c"
+      },
+      "bundle_sha256": "0306bb4a7fd84cccb2000f717d8bcac48534c80040919c6b0cf2e62429945529",
+      "verdict": "exact physical motion conserves cut authority modulo current side; rooted (2,1) prices one future deletion"
+    },
+    {
+      "study": 2554,
+      "path": "research/autonomous/experiments/2554-native-mixed-return-authority",
+      "git_blobs": {
+        "README.md": "03bd7c3eb8ab2e6cf9a2dac862e2a6ae5b12769c",
+        "PROTOCOL.md": "a01fd76e0b312d06aebd9a22ca2b79e9c710fffd",
+        "publication.json": "d8cea294126838cc22a41bae451efcf052211ba2",
+        "evidence.zip": "870e5e32b8b04c815b577a85bdcf7bce75d35070"
+      },
+      "bundle_sha256": "a91afb9d0d443dcd75c8f4960d7af6a7f4a9d719b44f3a57c6558e0d0fd7952b",
+      "verdict": "real extra local movement admits histories that defeat old deletion guarantee upon loss of the promoted edge"
+    },
+    {
+      "study": 2555,
+      "path": "research/autonomous/experiments/2555-native-passage-reconfiguration-cost",
+      "git_blobs": {
+        "README.md": "0f18b8caeb909da533f2d11b57bb1f4b86218227",
+        "PROTOCOL.md": "61c12e99ef472529a3c363ff35e1f2b922182b1f",
+        "publication.json": "d7d28ef8ee937455a33c932d1e5385c656c1ad2b",
+        "evidence.zip": "02fa69166f01d1559574c7858218f1fcddaf1651"
+      },
+      "bundle_sha256": "4c360dbbfda2525ac0823656a811d4fcc2b0d7ac0ea81f1bfdb98061ae549a66",
+      "verdict": "compatible new gate state attainable by actual body motion; directed Steiner connectors price excursions"
+    },
+    {
+      "study": 2556,
+      "path": "research/autonomous/experiments/2556-native-useful-connector-work",
+      "git_blobs": {
+        "README.md": "ac6c8fc4a5364fb867143b9329dd3deba3d557cb",
+        "PROTOCOL.md": "6d4a71e00136278f6deb38d4edd01bf4d3be7a4f",
+        "publication.json": "3ca72d36a66e0ad2bf5ea670b3ebc93f4971dff8",
+        "evidence.zip": "911e8d0f49f97e27570bb325daf966d77be7fcca"
+      },
+      "bundle_sha256": "4f243a5f18d7fb7fe5195867ee4f4369898d476e3fefda9218885055533b9fa2",
+      "verdict": "necessary practical visits can share real connector work only under actual time and output scope"
+    },
+    {
+      "study": 2557,
+      "path": "research/autonomous/experiments/2557-native-two-body-passage-formation",
+      "git_blobs": {
+        "README.md": "9673f715a725b113eae21a77b66915a2aeb12b6a",
+        "PROTOCOL.md": "5c31f17d3efe67263b888d375e5b4fb097f02548",
+        "publication.json": "91bde01b10d5d852e9883c182e4f41d576c883f0",
+        "evidence.zip": "f8207d345adfa238004120809bc945b8563e72bb"
+      },
+      "bundle_sha256": "0286171be0964d57e2775e302dfd01177d460da77ee176074a8a542f21485aef",
+      "verdict": "one real shared berth per site raises two-body labelled motion to degree frontier; known occupancy is a real constraint"
+    },
+    {
+      "study": 2558,
+      "path": "research/autonomous/experiments/2558-native-minimal-passing-berth",
+      "git_blobs": {
+        "README.md": "740add07c3fb5ed23595ebbb4d062721fec55aed",
+        "PROTOCOL.md": "2cb04033e0f4509f74a5380e9485eec5bd3baca6",
+        "publication.json": "cc69841768a3cf4fe60246ff6e57fd2482a97fe6",
+        "evidence.zip": "6f39106e664501f9febaab595e76c69c09c6bd8e"
+      },
+      "bundle_sha256": "1e4c98c7b7cf4913c792d359db627befedbea2fea082f6efaca5637509c90514",
+      "verdict": "one berth for each known instance need not imply one reusable fixed physical placement; occurrence of common reach itself can be formed"
+    }
+  ]
+}
