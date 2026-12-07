@@ -1,0 +1,11 @@
+{
+  "ident": 2683,
+  "slug": "real-live-projection",
+  "verdict": "An actual current one-bit test verifies shared invariant without identifying full recipient.",
+  "bundle_sha256": "f50b4fff33b5038eed7f72f1f44010293665e8c9418c684106c05715dcae0c29",
+  "bytes": 6870,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

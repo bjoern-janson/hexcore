@@ -3098,3 +3098,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2556 | [Canonical evidence](experiments/2556-native-useful-connector-work/) | necessary practical visits can share real connector work only under actual time and output scope | 2556 |
 | 2557 | [Canonical evidence](experiments/2557-native-two-body-passage-formation/) | one real shared berth per site raises two-body labelled motion to degree frontier; known occupancy is a real constraint | 2557 |
 | 2558 | [Canonical evidence](experiments/2558-native-minimal-passing-berth/) | one berth for each known instance need not imply one reusable fixed physical placement; occurrence of common reach itself can be formed | 2558 |
+| 2683 | Actual current old projection | One genuine bit certifies allowed alteration under current recipient uncertainty without identifying it; ordinary same authority ties. |
