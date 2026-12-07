@@ -1,0 +1,2 @@
+# Study 3162 — Does genuine atomically coupled motion restore the live parity function family?
+Resume the same three-line medium and Study 3161's final earned catalogue. Old continuous physical observable remains x XOR y. Test whether a real two-output conditional actuation adds lost generators under that live observer, then exhaust all candidate subsets to identify the minimum within a frozen physically meaningful menu. Compare serial toggles, true loaded simultaneous authority, a cut, and a physically independent old observable latch.

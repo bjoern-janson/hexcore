@@ -1,0 +1,11 @@
+{
+  "ident": 3162,
+  "slug": "native-minimum-paired-motion-for-live-parity",
+  "verdict": "One genuinely atomic controlled pair restores all 576 live-parity functions (from 32) within the frozen menu, matched by ordinary exact synthesis.",
+  "bundle_sha256": "5057eecafa1f8a6d9620c3c6a0d8efa494f6629d723fce898adda0c7734ea8df",
+  "bytes": 12459,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
