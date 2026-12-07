@@ -1,0 +1,11 @@
+{
+  "ident": 2681,
+  "slug": "real-route-functions",
+  "verdict": "Ordinary transform ties, forward-equivalent output may not recover actual original.",
+  "bundle_sha256": "fa3f2d55f8f6fc97b6590ca8963d377c118c2ce7443225dbf3692140b938c51b",
+  "bytes": 8550,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
