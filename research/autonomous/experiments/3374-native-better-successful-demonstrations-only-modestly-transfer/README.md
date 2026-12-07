@@ -1,0 +1,3 @@
+# Study 3374 — More real successful training yields modest transfer
+
+In the same no-reset medium, a physically informed producer completes 61 true training episodes, conventional earliest completes 56, and real random work completes 12. On the common physically inherited checkpoints the learned rules still score 39 in the stable scope, same as earliest. Under old-work reversal they score 34, 39 and 40 for random-, earliest- and teacher-shaped traces respectively; earliest gives 39. Additional actual demonstration quality helps only modestly in this exact domain. Different own-state feasibility is audited separately. Ordinary vote learning and literal chronological replay explain all tested results; the material state is never restored for free.

@@ -1,0 +1,11 @@
+{
+  "ident": 3374,
+  "slug": "native-better-successful-demonstrations-only-modestly-transfer",
+  "verdict": "Better real demonstrations help far less than their training success suggests",
+  "bundle_sha256": "6ec89ed563a1a432e4a2d35eeddd855bc97bfa238340c489f35c26d35795936a",
+  "bytes": 112658,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
