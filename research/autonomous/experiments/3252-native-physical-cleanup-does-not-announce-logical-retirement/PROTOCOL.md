@@ -1,0 +1,3 @@
+# Study 3252 — Can compulsory cleanup carry the logical cancellation witness without extra work?
+
+Build on resident span versus live parity from 3251. Real tombstone cleanup empties physical space, but cancellation alters the old legal obligation when it happens, not necessarily when its carrier can leave. Test whether a useful required cleanup or outgoing live transfer can physically supply enough parity evidence without causing early logical cut failure or later old-service loss. Equal controls: counted tombstones, lazy ordinary sweep, immediately free with local move authority, and exact old logical service.

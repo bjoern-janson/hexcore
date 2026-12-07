@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3251](experiments/3251-native-queue-geometry-shows-physical-not-logical-parity/)
+- Latest study: [3252](experiments/3252-native-physical-cleanup-does-not-announce-logical-retirement/)
 - Latest consolidation: [325](consolidations/325.md)
-- Latest evidence SHA-256: `44170bdd8c4b8db1911ff3ff3e0896c61c6942cccbfe68547fdcdaa6f9dbbaa2`
+- Latest evidence SHA-256: `b18703d84bd10da2ac5884795944dab35ca777d4643a22ee14e1c574feba284a`
 
-Even rings need only endpoint low bits for span; odd rings require actual wrap correction. Tombstones decouple span and live roles; real compaction pays movement and can invalidate anchored roles.
+Cleanup and service histories expose some logical parity, not generally. A true remaining-retired flag improved information and exact authentic cancellation parity resolved all old-feasible cuts, without restoring lost physical service.
 
-**Next study 3252:** Explore ordinary append/service with genuine concurrent old access and controlled vacancy return: can authentic cancellation be paid by a real required cleanup stroke without extra context, and when must an existing role be moved or dropped?
+**Next study 3253:** Allow a true extra old contact to remove a tombstone ahead of head service. Test whether actual stable movement, a separate local hole, or extra position topology can release capacity while retaining order and old addresses at the same horizon.

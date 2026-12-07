@@ -1,0 +1,5 @@
+# Study 3252 — Cleaning up a retirement is not the same event as retiring it
+
+Cancellation changed the logical outstanding work while its carrier still held real queue space. A mandatory cleanup could later free the space, but was too late to report what happened at some earlier cuts. With a true output drive and all incumbent duties met, full coarse cleanup and service receipts recovered 3,194 clean cases. Adding actual delivered identities did not improve this cohort. A true remaining-tombstone flag raised recovery to 7,842; positive flags sometimes still hid parity. A retained actual cancellation parity recovered all 14,882 incumbent-feasible cuts, but could not repair missed old service or restore admission capacity.
+
+Naively treating visible resident span as live parity made 6,196 wrong outputs in those old-feasible histories. This is a bounded FIFO plant with separate cleanup stroke, admission write and query drive, not support for optional hidden scanning. Across all 24,576 cut histories, the independent slot-slice and view check agreed. See FIXTURES.md and sh replay.sh.

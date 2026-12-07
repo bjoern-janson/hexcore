@@ -1,0 +1,11 @@
+{
+  "ident": 3252,
+  "slug": "native-physical-cleanup-does-not-announce-logical-retirement",
+  "verdict": "A real cleanup receipt cannot announce an undrained cancellation",
+  "bundle_sha256": "b18703d84bd10da2ac5884795944dab35ca777d4643a22ee14e1c574feba284a",
+  "bytes": 94535,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
