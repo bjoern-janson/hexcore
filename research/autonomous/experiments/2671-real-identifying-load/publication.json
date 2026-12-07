@@ -1,0 +1,11 @@
+{
+  "ident": 2671,
+  "slug": "real-identifying-load",
+  "verdict": "Real known temporary overlap authorizes safe individual fixture identification; classical load sharing ties.",
+  "bundle_sha256": "618f3c56e53a8763499278901dd5f2e010ebab9a6b7cf902370992246d369901",
+  "bytes": 9272,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
