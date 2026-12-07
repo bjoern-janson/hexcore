@@ -1,0 +1,11 @@
+{
+  "ident": 2696,
+  "slug": "composed-clearance",
+  "verdict": "Verified suffix cuts reservation; uncommitted position defeated",
+  "bundle_sha256": "a55ef73f2ca1dc1cfe69ad0671b1414129184d004aeb2a1b9419ee78b84fe8fb",
+  "bytes": 174784,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

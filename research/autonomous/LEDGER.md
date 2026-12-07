@@ -3111,3 +3111,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2693 | Moving inline support | Independently needed old motion can create genuine vacancies, but swept reservations close other routes; ordinary time-expanded planning ties. |
 | 2694 | Online vacancy authority | Current local and global sweeps match; true duration grants can help separately reachable worlds, not physically impossible or every contingent scope. |
 | 2695 | Paid slack grant | One real grant helps only with old slack; ordinary joint timing can use a directly safe tick plus a partial reserved conflict. |
+| 2696 | Composed clearance | A committed natural first sweep plus real suffix hold beats a whole grant; a position report cannot establish commitment. |
