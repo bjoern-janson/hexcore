@@ -3290,3 +3290,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2872 | [Productive load gives attributable evidence](experiments/2872-productive-load-attribution-and-staleness/) | Real stress plus attributable branch read can certify; old output alone or changed support defeats. |
 | 2873 | [Real interlock under live old load](experiments/2873-real-interlock-under-live-old-load/) | Real interlock safe, 174 completions, 1,143 blocked attempts; ordinary hard gate exact. |
 | 2874 | [Pending physical carrier instead of repeated polling](experiments/2874-pending-carrier-instead-of-retry/) | Same 174 uncontended jobs with 1,143 fewer pushes; actual berth demand and return work defeat blanket saving. |
+| 2875 | [Actual partial work travels with carrier](experiments/2875-carried-productive-intermediate/) | Compatible form lifts matched one-contention 72→86; ordinary checkpoint with separate slot ties; physical remap keeps only 5 of 14 gains. |

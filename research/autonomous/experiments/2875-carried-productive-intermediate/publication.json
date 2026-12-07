@@ -1,0 +1,11 @@
+{
+  "ident": 2875,
+  "slug": "carried-productive-intermediate",
+  "verdict": "Compatible formed carrier retains progression while displaced; separate ordinary physical checkpoint equivalent; tag without actual intermediate defeated.",
+  "bundle_sha256": "61db5a7cbf3b5e975892a866f66ce8b189d650123c1ad7b2b0c43583e97885a5",
+  "bytes": 40123,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
