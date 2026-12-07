@@ -1,0 +1,11 @@
+{
+  "ident": 2790,
+  "slug": "motion-pays-real-receipt-write",
+  "verdict": "Correct execution and archived data both survive only with the funded physical aperture.",
+  "bundle_sha256": "f87fe8e46135c5c817ce49a99576a62dce62a8140d7cecf21319d0f285b1c57b",
+  "bytes": 23185,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

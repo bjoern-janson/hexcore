@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2789](experiments/2789-joint-coding-can-need-two-trits/)
+- Latest study: [2790](experiments/2790-motion-pays-real-receipt-write/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `d84110fba43db913c912e2b51959ce61289429a0ba23fb5c06a8bcfb21a3fd79`
+- Latest evidence SHA-256: `f87fe8e46135c5c817ce49a99576a62dce62a8140d7cecf21319d0f285b1c57b`
 
-Compelled pose equal to the absent command creates a full nine-color union despite each phase independently needing only three. Ordinary conditional writes or an extra trit may repair the composition.
+A genuine funded movement aperture adds 21 safe joint outcomes with the same two early trits. Supplying the target externally overstates first and joint capability in 168 and 147 scopes respectively.
 
-**Next study 2790:** Finish frozen same-scope C279 prospective motion-coupled rewrite: test actual time benefit and residual scope, not provided outputs. Then consolidate 2781–2790 with complete clean replay.
+**Next consolidation 279:** Replay pinned 2781–2790 and complete frozen C279 matched conditional-target versus genuine movement-write comparison. Note actual retirements, constitutive lower bounds, timing/resource migrations and distinct role of supply versus reconstruction.
