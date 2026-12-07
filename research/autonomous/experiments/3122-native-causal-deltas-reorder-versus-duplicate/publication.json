@@ -1,0 +1,11 @@
+{
+  "ident": 3122,
+  "slug": "native-causal-deltas-reorder-versus-duplicate",
+  "verdict": "Exact-once true atomic deltas may reorder; stale source, loss and duplicate controls defeat naive rule and simple dedup.",
+  "bundle_sha256": "36b86740e45ab7d8ff292f6131ae8459fe772c6e8e9837f25a6cdde5ba1516d2",
+  "bytes": 268278,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
