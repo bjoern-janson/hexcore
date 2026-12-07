@@ -1,0 +1,207 @@
+{
+  "base": "922a5b8b86318bc8a34758ad1f7d60970ed52662",
+  "tree": "d59224c64dd85f3d2fe39c0339e5f63c1cd43be8",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/PROTOCOL.md",
+      "git_blob_sha1": "2a950cd8502bba649d93ef8a1d5f00a823f4327a"
+    },
+    {
+      "path": "research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/README.md",
+      "git_blob_sha1": "5cc6d5248d14dbd06bd78cb5d92921aa01709d00"
+    },
+    {
+      "path": "research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/checks.json",
+      "git_blob_sha1": "869e0ff4775db3bb7bd6718146f53eb85587c0e2"
+    },
+    {
+      "path": "research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/evidence.zip",
+      "git_blob_sha1": "939f4a063423969fa7bef84a613b8256d08a0080"
+    },
+    {
+      "path": "research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/publication.json",
+      "git_blob_sha1": "da8097a497329145392286674cc676293e10a6c5"
+    },
+    {
+      "path": "research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/PROTOCOL.md",
+      "git_blob_sha1": "eb33bbad1c74dc15e41c9128e6294f4e741b4bd4"
+    },
+    {
+      "path": "research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/README.md",
+      "git_blob_sha1": "11e2e7157eb192557d4ca3f482ae0a2edb1d8454"
+    },
+    {
+      "path": "research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/checks.json",
+      "git_blob_sha1": "185e70ca2ab28e3c64242d7fc865ca59771df9a1"
+    },
+    {
+      "path": "research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/evidence.zip",
+      "git_blob_sha1": "4f1527df44cb133d4fc5e6af8729607e69c58f33"
+    },
+    {
+      "path": "research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/publication.json",
+      "git_blob_sha1": "82096b39a1cbc1c50134922307ccddb17d156736"
+    },
+    {
+      "path": "research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/PROTOCOL.md",
+      "git_blob_sha1": "03e923673d2bb6ee167be37981b26089541d9108"
+    },
+    {
+      "path": "research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/README.md",
+      "git_blob_sha1": "cb3e3cb8915496e2912ab3643f56a10b735892f2"
+    },
+    {
+      "path": "research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/checks.json",
+      "git_blob_sha1": "f5726afb12b476b55a8c0f9d495101827aff57aa"
+    },
+    {
+      "path": "research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/evidence.zip",
+      "git_blob_sha1": "29d5cbc4462b2b575ba36fa7e32cc3082587b933"
+    },
+    {
+      "path": "research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/publication.json",
+      "git_blob_sha1": "cf87da8b4f6c78a22b85d0c85d8ebd65a0baeafc"
+    },
+    {
+      "path": "research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/PROTOCOL.md",
+      "git_blob_sha1": "c757ceae6817e2c714155d6f8a3a86844cd684df"
+    },
+    {
+      "path": "research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/README.md",
+      "git_blob_sha1": "b5d369cd8f313c0f71c2bcd6f347da36e4467e74"
+    },
+    {
+      "path": "research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/checks.json",
+      "git_blob_sha1": "19d8b68918dfd88a137bcd426ac48ccea57d3d44"
+    },
+    {
+      "path": "research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/evidence.zip",
+      "git_blob_sha1": "cf3d86ad8a335fd72f0ee19cf32fafa98eb3d636"
+    },
+    {
+      "path": "research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/publication.json",
+      "git_blob_sha1": "22e85a1793b3444d5ce1e6b40843d0906d0bd5cd"
+    },
+    {
+      "path": "research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/PROTOCOL.md",
+      "git_blob_sha1": "579f407afcb9009b309c3d0ce3c97ed410c8fc2a"
+    },
+    {
+      "path": "research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/README.md",
+      "git_blob_sha1": "266e2aa3d2b69448f94e285dd02e6d5493fa3c4e"
+    },
+    {
+      "path": "research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/checks.json",
+      "git_blob_sha1": "f95ec60035460530d52843923b2c249798fe3ce4"
+    },
+    {
+      "path": "research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/evidence.zip",
+      "git_blob_sha1": "90cbf62839a9b58a92f274469c12fa3463f526ba"
+    },
+    {
+      "path": "research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/publication.json",
+      "git_blob_sha1": "55056f6a7f673742b8632a49e39689bb9f4d289c"
+    },
+    {
+      "path": "research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/PROTOCOL.md",
+      "git_blob_sha1": "1caaebe0ccd4323b4c81afa66c1bd8974397e456"
+    },
+    {
+      "path": "research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/README.md",
+      "git_blob_sha1": "5b9eadebc9a6ae8e2581025c31ab05c74635bdf3"
+    },
+    {
+      "path": "research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/checks.json",
+      "git_blob_sha1": "3a4991b33a51c186773f24756e54d9f8c25ca997"
+    },
+    {
+      "path": "research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/evidence.zip",
+      "git_blob_sha1": "4ff8840b5dd7b6e447591e25182a843c8d8641f7"
+    },
+    {
+      "path": "research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/publication.json",
+      "git_blob_sha1": "f28bd2dd0694203839cd5ea18b599c45df5abcdf"
+    },
+    {
+      "path": "research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/PROTOCOL.md",
+      "git_blob_sha1": "9ade89eb71c94886c50cf19c1a4cf04b85f1fd8a"
+    },
+    {
+      "path": "research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/README.md",
+      "git_blob_sha1": "e5e4c2c21b6bef895090152c85a6e6f143374716"
+    },
+    {
+      "path": "research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/checks.json",
+      "git_blob_sha1": "67797c0a0d33ea9f8e48900bf7aed84dfc6ca4c8"
+    },
+    {
+      "path": "research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/evidence.zip",
+      "git_blob_sha1": "625e51a87ea2e01cd50d052d5d09bd2b3e1f1715"
+    },
+    {
+      "path": "research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/publication.json",
+      "git_blob_sha1": "8bf06edc9dc316c992a821b9b5b7b0aab6fdee7e"
+    },
+    {
+      "path": "research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/PROTOCOL.md",
+      "git_blob_sha1": "efb6cf17aa2f2206361fd0223e6ea7c3269ce1a1"
+    },
+    {
+      "path": "research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/README.md",
+      "git_blob_sha1": "babf9d1be8cd31baafececd1dd4aa3db3dcec4be"
+    },
+    {
+      "path": "research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/checks.json",
+      "git_blob_sha1": "57ee3ba8d33b2e92afd7ef0485e7d3fc8a41245b"
+    },
+    {
+      "path": "research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/evidence.zip",
+      "git_blob_sha1": "8324adc266d5048b3b06579e00001b43558ae483"
+    },
+    {
+      "path": "research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/publication.json",
+      "git_blob_sha1": "66cef32269ce3b8fed605e797163d4eefee35e28"
+    },
+    {
+      "path": "research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/PROTOCOL.md",
+      "git_blob_sha1": "1137b2fd51a988371cd10e4fa8ea597ae8353002"
+    },
+    {
+      "path": "research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/README.md",
+      "git_blob_sha1": "2847b8caae52ff0007dba4b63bd2396e7100aae3"
+    },
+    {
+      "path": "research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/checks.json",
+      "git_blob_sha1": "bea6f19e3781af35552d65bf591b4f954e4d5a23"
+    },
+    {
+      "path": "research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/evidence.zip",
+      "git_blob_sha1": "31a87b42f7422acd8f17a3d9b957367d44cc771c"
+    },
+    {
+      "path": "research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/publication.json",
+      "git_blob_sha1": "e01bbdea7fc2b798dd0037ebd74c19067a8e193d"
+    },
+    {
+      "path": "research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/PROTOCOL.md",
+      "git_blob_sha1": "4d1fb308234f8ccb6d438dd4d6d152f2aa3c25ba"
+    },
+    {
+      "path": "research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/README.md",
+      "git_blob_sha1": "c9ae65682464391c2b54b33d4b767b2ba25a4b8d"
+    },
+    {
+      "path": "research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/checks.json",
+      "git_blob_sha1": "25c45840f9767a166c92fde00e0a84a87767541b"
+    },
+    {
+      "path": "research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/evidence.zip",
+      "git_blob_sha1": "5f5c27837bad127327b8f05f3ae4319fe6088629"
+    },
+    {
+      "path": "research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/publication.json",
+      "git_blob_sha1": "3d5e7b0fcaa968b246ca463c7850228f56a830f5"
+    }
+  ],
+  "count": 50
+}

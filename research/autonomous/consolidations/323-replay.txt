@@ -1,0 +1,11 @@
+3221 939f4a063423969fa7bef84a613b8256d08a0080 56 selected physical arrivals independently recertified, all minimum sensor masks verified by exhaustive literal projection
+3222 4f1527df44cb133d4fc5e6af8729607e69c58f33 Independent all physical event classes, exact partition counts and full abstract event-code lower bounds verified
+3223 29d5cbc4462b2b575ba36fa7e32cc3082587b933 All nine exact physical site code optima verified by literal marked and silent-zero observation sets
+3224 cf3d86ad8a335fd72f0ee19cf32fafa98eb3d636 All literal tagged old receive families, exact smaller widths and width-four construction verified independently
+3225 90cbf62839a9b58a92f274469c12fa3463f526ba Literal independent transport schedule/custody replay verified all 12 actual tag and age profiles
+3226 4ff8840b5dd7b6e447591e25182a843c8d8641f7 4860 literal real custody and delayed old transfer traces verified using full alternative prefix multisets
+3227 625e51a87ea2e01cd50d052d5d09bd2b3e1f1715 Independent literal parity projections and exact normalized rank exclusion verified on each actual movement family
+3228 8324adc266d5048b3b06579e00001b43558ae483 Physical one/two-round lower bounds and literal mixed-phase observation classes independently audited
+3229 31a87b42f7422acd8f17a3d9b957367d44cc771c Literal physical invariant classes and complete actual phase verdicts for selected optimal schedules independently replayed
+3230 5f5c27837bad127327b8f05f3ae4319fe6088629 All 72 actual read/arm/delta/transport timing profiles and frozen matched slice independently re-observed
+Verified 50 pinned files; all ten independent archive replays passed.

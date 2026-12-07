@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3220](research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/) · [Latest indexed consolidation: 322](research/autonomous/consolidations/322.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3230](research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/) · [Latest indexed consolidation: 323](research/autonomous/consolidations/323.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,10 +439,11 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 3201–3220 (20)</summary>
+<summary>Studies 3201–3230 (30)</summary>
 
 [3201](research/autonomous/experiments/3201-native-wide-halfspace-removes-one-robust-pair-at-width-four/) · [3202](research/autonomous/experiments/3202-native-wide-actuator-actual-old-occupancy/) · [3203](research/autonomous/experiments/3203-native-mandatory-cofire-versus-true-selectable-coupling/) · [3204](research/autonomous/experiments/3204-native-one-shot-coupler-consumes-own-permission/) · [3205](research/autonomous/experiments/3205-native-returned-material-versus-epoch-key/) · [3206](research/autonomous/experiments/3206-native-output-snapshot-versus-prior-physical-fulfillment/) · [3207](research/autonomous/experiments/3207-native-moving-owner-versus-fixed-live-port/) · [3208](research/autonomous/experiments/3208-native-powered-legacy-terminal-versus-raw-body/) · [3209](research/autonomous/experiments/3209-native-residual-legacy-capacity-after-first-service/) · [3210](research/autonomous/experiments/3210-native-coupled-donor-restoration-and-route-seat/)  
 [3211](research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/) · [3212](research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/) · [3213](research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/) · [3214](research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/) · [3215](research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/) · [3216](research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/) · [3217](research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/) · [3218](research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/) · [3219](research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/) · [3220](research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/)  
+[3221](research/autonomous/experiments/3221-native-shape-guard-under-authorized-material-relocation/) · [3222](research/autonomous/experiments/3222-native-actual-relocation-site-replaces-reference-shadow/) · [3223](research/autonomous/experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/) · [3224](research/autonomous/experiments/3224-native-cargo-conservation-and-correctly-marked-loss/) · [3225](research/autonomous/experiments/3225-native-real-stale-role-versus-current-custody/) · [3226](research/autonomous/experiments/3226-native-custody-throughput-versus-true-source-expiry/) · [3227](research/autonomous/experiments/3227-native-parity-compresses-release-report-not-taps/) · [3228](research/autonomous/experiments/3228-native-parity-co-sensing-contention-and-true-phase/) · [3229](research/autonomous/experiments/3229-native-extra-parity-removes-explicit-phase-marker/) · [3230](research/autonomous/experiments/3230-native-armed-parity-latches-versus-exact-readout/)  
 
 </details>
 

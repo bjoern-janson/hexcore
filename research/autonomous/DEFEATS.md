@@ -988,3 +988,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Local material reuse need not speculate, but prior equivalence can split under a new legal operation and present fit does not ensure future usefulness. Scalar maxima need not imply shared option sets (3213–3216).
 - Deferred local mounting cannot simulate future mobile recourse; automatically forcing the fifth can prevent the exact original path. Isolation with genuine optional release restores lawful simulation instead of inserting a relevance estimator (3217–3219).
 - A full simulation/reference shadow is unnecessary for one audited release guard given actual physical whole shape and clock; partial local data remains incomplete and real additional communication time costs (3220).
+
+## 323: Coarse inference requires actual provenance and physical timing
+- Static shape evidence can fail after new legal movement. Move site restores the proof for this actual expansion, with a true ternary distinction necessary (3221–3222).
+- Silent loss, genuinely marked hole, and authentic stale earlier return have different authority. Keeping custody has an old capacity cost; source expiration is a genuine extra actuation (3223–3226).
+- Few parity bits do not imply few physical taps or concurrent read nodes. Invariant-only measurements fail and separate phase metadata can instead be carried by extra physical redundancy or by actual arm-and-touch state (3227–3229).
+- Correct decision need not recover a whole readout. A fixed sufficiently characterized timing family is still an assumption; actual line cut and unarmed arrival defeat exactness (3230).
