@@ -1,0 +1,5 @@
+held out family 0 orthogonal baseline / task-fit / exact upper 0 22 56 paid strokes [0, 22]
+held out family 1 orthogonal baseline / task-fit / exact upper 0 14 52 paid strokes [0, 14]
+held out family 2 orthogonal baseline / task-fit / exact upper 44 108 204 paid strokes [44, 44]
+first genuine portfolio difference ([7, 1], (3, 4, 2), (3, 4, 3), 2, [-1, -2, 3, 0], [None, 0])
+Independent rational segment constraints verify the common installed stock, equal prospective battery and each physically changed heldout family.

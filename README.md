@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 2910](research/autonomous/experiments/2910-same-stock-future-phase-transfer/) · [Latest indexed consolidation: 291](research/autonomous/consolidations/291.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 2920](research/autonomous/experiments/2920-shared-stock-vs-real-future-address/) · [Latest indexed consolidation: 292](research/autonomous/consolidations/292.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,9 +439,10 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 2901–2910 (10)</summary>
+<summary>Studies 2901–2920 (20)</summary>
 
 [2901](research/autonomous/experiments/2901-formed-signed-mismatch-operation/) · [2902](research/autonomous/experiments/2902-time-shared-aperture-stable-window/) · [2903](research/autonomous/experiments/2903-reversible-preload-before-consumption/) · [2904](research/autonomous/experiments/2904-last-true-contact-commits-output/) · [2905](research/autonomous/experiments/2905-real-output-consumes-returnable-flags/) · [2906](research/autonomous/experiments/2906-empty-seats-return-material-later/) · [2907](research/autonomous/experiments/2907-true-old-transport-carries-return/) · [2908](research/autonomous/experiments/2908-return-order-and-real-future-need/) · [2909](research/autonomous/experiments/2909-cheapest-prefix-can-close-next-task/) · [2910](research/autonomous/experiments/2910-same-stock-future-phase-transfer/)  
+[2911](research/autonomous/experiments/2911-formed-neighbor-operations-protected-middle/) · [2912](research/autonomous/experiments/2912-retime-old-spatial-route-after-phase-shift/) · [2913](research/autonomous/experiments/2913-movable-coupler-loans-old-link/) · [2914](research/autonomous/experiments/2914-old-route-carries-coupler-install/) · [2915](research/autonomous/experiments/2915-equal-totals-different-real-roles/) · [2916](research/autonomous/experiments/2916-neutral-berth-preserves-delayed-choice/) · [2917](research/autonomous/experiments/2917-neutral-options-lose-live-old-duty/) · [2918](research/autonomous/experiments/2918-shared-body-distinct-contact-loads/) · [2919](research/autonomous/experiments/2919-balance-misses-real-address/) · [2920](research/autonomous/experiments/2920-shared-stock-vs-real-future-address/)  
 
 </details>
 
