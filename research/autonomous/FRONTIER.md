@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2981](experiments/2981-work-formed-docking-can-expand-matching-scope/)
+- Latest study: [2982](experiments/2982-supported-carriage-makes-some-matching-moves-real/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `3823eda25431b2140a53ce84a1d95fd6fdcc916307c147e9e000eef834cee1fc`
+- Latest evidence SHA-256: `75a405a9459adf9546251ba4e0718816f1c39f1cf2ec3fcacb8bcf336706aacc`
 
-Useful actual contacts add real matching scope, but standard shortest augmenting path matches and strong fixed preparation wins this fully powered initial fixture.
+Backed movement can eventually realize some static matching moves. Actually available returned carriage position and physically rated support consume time, often leaving ideal scope unreachable.
 
-**Next study 2982:** Replace ideal continuously supported one-step handoff with actual build-before-release and rated temporary backing material. Check which independently feasible late assignments really preserve old live cargo throughout.
+**Next study 2983:** Add a genuine older latch/continued dwell that occupies the supporting carriage after the new visible pose. Can other real ongoing work supply later temporary support and which new scope is lost?
