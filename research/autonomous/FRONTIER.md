@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2982](experiments/2982-supported-carriage-makes-some-matching-moves-real/)
+- Latest study: [2983](experiments/2983-visible-dock-does-not-release-backing/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `75a405a9459adf9546251ba4e0718816f1c39f1cf2ec3fcacb8bcf336706aacc`
+- Latest evidence SHA-256: `9dc7177f76ae7647782c23fa93fe81f3a07c659da6e63285c18a5a4f98187b7d`
 
-Backed movement can eventually realize some static matching moves. Actually available returned carriage position and physically rated support consume time, often leaving ideal scope unreachable.
+Same visible old/new seated outputs can require very different physical backing holds. The available future mover is not certified by correct status.
 
-**Next study 2983:** Add a genuine older latch/continued dwell that occupies the supporting carriage after the new visible pose. Can other real ongoing work supply later temporary support and which new scope is lost?
+**Next study 2984:** Can a real shared older supporting beam take that load and free the backing early while leaving neighbor obligations continuously valid? Track where the remaining occupancy moves.

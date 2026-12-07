@@ -1,0 +1,11 @@
+{
+  "ident": 2983,
+  "slug": "visible-dock-does-not-release-backing",
+  "verdict": "Actual occupied dwell can preserve current outcome while losing standby",
+  "bundle_sha256": "9dc7177f76ae7647782c23fa93fe81f3a07c659da6e63285c18a5a4f98187b7d",
+  "bytes": 27517,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
