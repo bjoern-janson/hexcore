@@ -1,0 +1,11 @@
+{
+  "ident": 2746,
+  "slug": "boxoban-doubly-locked-order",
+  "verdict": "True second old obligation expands actual histories but does not make ordinary map selection useful at identical earliest endpoints.",
+  "bundle_sha256": "b6ab3d7a76c9785fb5d2a9cb66c3d6a6e4f82118ed995da84a79388b2eb8fd43",
+  "bytes": 25911,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

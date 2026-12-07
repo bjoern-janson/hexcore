@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2745](experiments/2745-boxoban-equal-history-null/)
+- Latest study: [2746](experiments/2746-boxoban-doubly-locked-order/)
 - Latest consolidation: [274](consolidations/274.md)
-- Latest evidence SHA-256: `448f87ce227eacf8842a0e10509ae4eb422c2c083c69546ea17a3af0e35bc5a5`
+- Latest evidence SHA-256: `b6ab3d7a76c9785fb5d2a9cb66c3d6a6e4f82118ed995da84a79388b2eb8fd43`
 
-Retained prior observations help, but on frozen independent boards alternative paths of the same length to the same physical end offer no evaluated advantage.
+Binding two real old duties creates more alternative histories but no useful difference in retained observations at an identical shortest physical endpoint; fixed-action optimization accounts for the tested cases.
 
-**Next study 2746:** Use an independently binding two-goal old workload to test genuine ordering freedom, keeping both first goals continuously protected after acceptance and preventing horizon or costs from being relabeled.
+**Next study 2747:** Leave fixed push-rule puzzles. Select an independently specified editable-rule substrate with a reproducible license and test physical composition of new transitions while old live outputs are maintained.
