@@ -1,0 +1,11 @@
+{
+  "ident": 3220,
+  "slug": "native-observable-safe-reserve-release-without-reference-shadow",
+  "verdict": "Physical whole shape and real clock can replace counterfactual shadow for one release guard",
+  "bundle_sha256": "732690e5b3bbd8473b8ec0635831e20e205da417aaec3e6e6a2d63d5c0324c34",
+  "bytes": 15536,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

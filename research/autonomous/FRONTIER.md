@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3219](experiments/3219-native-pointwise-safe-optional-reserve-policy/)
+- Latest study: [3220](experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/)
 - Latest consolidation: [321](consolidations/321.md)
-- Latest evidence SHA-256: `e730c6a0792991f9caa1ee85006d195ae552f409c4aafbb84e434747cc3b842c`
+- Latest evidence SHA-256: `732690e5b3bbd8473b8ec0635831e20e205da417aaec3e6e6a2d63d5c0324c34`
 
-Exact one shared paid release controller improves capacity while preserving every prior actual option; some real release states require refusal.
+Current whole fitted shape and clock replace separate reference-shadow information for paid release under this exact reachable contract; local evidence omits some permissions.
 
-**Next study 3220:** Try replacing full older-policy shadow with genuinely observable local release evidence and one real extra contact; compare safety/value on matched cohort.
+**Next consolidation 322:** Replay 3211–3220; consolidate true useful assemblies, when latent stock value changes, optional reserve and its observed release authority. Compare 32 fixed matched observation signatures.
