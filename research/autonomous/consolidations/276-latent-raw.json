@@ -1,0 +1,2810 @@
+[
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 49,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 41,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 0,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 16,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 16,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 18,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 18,
+    "joint": [
+      true,
+      true,
+      true
+    ],
+    "joint_cost": 51,
+    "oracle_individual": 3,
+    "pair": [
+      0,
+      1
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      true,
+      true,
+      true
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 43,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 22,
+    "oracle_individual": 0,
+    "pair": [
+      0,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": true,
+    "rollback_actor": [
+      4,
+      11
+    ]
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      1,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      0,
+      2,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      0,
+      2
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      1,
+      2,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      0,
+      1
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 8,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  },
+  {
+    "abstract": [
+      false,
+      false,
+      false
+    ],
+    "block": 1,
+    "cap": 16,
+    "colors": [
+      2,
+      1,
+      0
+    ],
+    "fastest": [
+      false,
+      false,
+      false
+    ],
+    "fastest_cost": 20,
+    "joint": [
+      false,
+      false,
+      false
+    ],
+    "joint_cost": 20,
+    "oracle_individual": 0,
+    "pair": [
+      1,
+      2
+    ],
+    "physical": [
+      false,
+      false,
+      false
+    ],
+    "rearmed": false,
+    "rollback_actor": null
+  }
+]

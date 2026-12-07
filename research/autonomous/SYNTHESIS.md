@@ -477,3 +477,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### One real edit can preserve old operations during a combined change
 [Consolidation 275](consolidations/275.md) moved from independent fixed-action layouts to an independently defined mutable rule engine with a physical syntax. Matched ordinary controls explain gains. A shared physical word can replace synchronized separate edits, and real previous work can partially assemble its input clauses; both effects are constrained by earlier geometry and interpreter scope. The next regime must test releasing any genuinely new role on the same living medium, not tuned alignment in a one-purpose fixture.
+
+### Restored structure and affordable next action can diverge
+[Consolidation 276](consolidations/276.md) separates actual restoration, support state, and reachable stance. The exact old layout can be back without one affordable next action. When matched, ordinary joint planning spends 49–51 earlier moves and retains three unknown next roles in 12 of 72 strata; fastest first retains none. A general reserve cannot replace a missing typed occurrence. Neither result requires an exotic adaptive mechanism.

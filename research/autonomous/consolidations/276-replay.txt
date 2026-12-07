@@ -1,0 +1,11 @@
+2751 77a3ab4d173ab1f387a59fca356c9961907d31fe Independent oriented-prefix and macro-push Dijkstra reproduce all 72 bounded openings and the three-token impossibility.
+2752 485560efbf44ad34d19fb176da4e6b5b5d7a713d Independent chain occupancy algebra and parser reference reproduce all 60 actual upstream transitions.
+2753 e9883e28f296f34d00c7015a185e867f8c22ee69 Independent event-set timeline matches all 2,400 scope profiles and distinguishes actual delivery, current safety, and sustained opening.
+2754 3204a4920009bc2942c2cf3370e9cbdad9919f35 Independent safe decision replay and optimal finite recursion agree on all 42 workload/deadline scopes.
+2755 6f66e02ca4aa06e37804834fd5cb2df3a601c048 All 14 physical deadlines and every retained policy branch verified by independent event timing and contingent value recursion.
+2756 07518d4d0495e140de9e427e7661210718444a0b All 420 physically scoped policies, authorized observations and rounded terminal times independently replayed and optimized.
+2757 4f970a594f43ae1596f599f0b73bf9c95cd2d586 All 216 route deadlines, broadened scopes and real held-wall obligations verified independently against the pinned engine.
+2758 e9bfa59501145548abab9ec1b176879988b9a3f5 All 36 literal broadening trajectories replayed; independent macro planning verifies the six shape-symmetry scopes and full restoration limits.
+2759 c757bfe69cf098c7222f626ca99b647802fe6917 All 36 duplicate-allocation/color/blocker profiles independently verified with true upstream scope activation and exact macro-push timing.
+2760 c1e5fee883db277a2fea0b8e8db16a97a5be3248 Independent macro shortest-end enumeration verifies six complete trajectory families and all 36 physical colorings of chosen policies.
+Verified 10 pinned files; all ten independent archive replays passed.

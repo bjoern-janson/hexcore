@@ -1,0 +1,47 @@
+{
+  "commit": "991d05610360f53a2c6632f8574424b1a9fb21fb",
+  "tree": "8123c3d938348b1f61a1228f28e7e0c7a733f7f5",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2751-baba-four-token-scope-menu/evidence.zip",
+      "git_blob_sha1": "77a3ab4d173ab1f387a59fca356c9961907d31fe"
+    },
+    {
+      "path": "research/autonomous/experiments/2752-baba-chain-net-edits/evidence.zip",
+      "git_blob_sha1": "485560efbf44ad34d19fb176da4e6b5b5d7a713d"
+    },
+    {
+      "path": "research/autonomous/experiments/2753-async-scoped-update/evidence.zip",
+      "git_blob_sha1": "e9883e28f296f34d00c7015a185e867f8c22ee69"
+    },
+    {
+      "path": "research/autonomous/experiments/2754-safe-refusal-before-unknown-scope/evidence.zip",
+      "git_blob_sha1": "3204a4920009bc2942c2cf3370e9cbdad9919f35"
+    },
+    {
+      "path": "research/autonomous/experiments/2755-refusal-cause-and-real-retry/evidence.zip",
+      "git_blob_sha1": "6f66e02ca4aa06e37804834fd5cb2df3a601c048"
+    },
+    {
+      "path": "research/autonomous/experiments/2756-old-load-exposes-cause/evidence.zip",
+      "git_blob_sha1": "07518d4d0495e140de9e427e7661210718444a0b"
+    },
+    {
+      "path": "research/autonomous/experiments/2757-baba-broader-static-scope-menu/evidence.zip",
+      "git_blob_sha1": "4f970a594f43ae1596f599f0b73bf9c95cd2d586"
+    },
+    {
+      "path": "research/autonomous/experiments/2758-baba-reconfigure-not-static-stock/evidence.zip",
+      "git_blob_sha1": "e9bfa59501145548abab9ec1b176879988b9a3f5"
+    },
+    {
+      "path": "research/autonomous/experiments/2759-baba-typed-standby-scope/evidence.zip",
+      "git_blob_sha1": "c757bfe69cf098c7222f626ca99b647802fe6917"
+    },
+    {
+      "path": "research/autonomous/experiments/2760-baba-rearm-and-next-role/evidence.zip",
+      "git_blob_sha1": "c1e5fee883db277a2fea0b8e8db16a97a5be3248"
+    }
+  ]
+}
