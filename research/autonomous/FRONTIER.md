@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2800](experiments/2800-real-actuator-return-not-forecast/)
+- Latest study: [2801](experiments/2801-old-assembly-creates-and-consumes-interface/)
 - Latest consolidation: [280](consolidations/280.md)
-- Latest evidence SHA-256: `80d123faa005428b813ef383a4e5b81e4cd535ea49136fac63d7e2ec620f2bda`
+- Latest evidence SHA-256: `7f8f172fdc4fbf1d21d7e57ad13313a2072336b72a2b4de1e61a291a950eb767`
 
-Actual return and buffered progress can replace some lookahead; shared path, cleanup and old service keep their real costs. Standard known frameworks explain the causal differences.
+Useful ordinary assembly creates 493 fresh one-tile interfaces while consuming 1,036 formerly eligible sites. Ordinary exact planning improves options without increasing actual old placements.
 
-**Next study 2801:** Pivot to independently defined self-forming local connection material rather than tuning the scheduler. Test whether used interfaces become reusable operations because of actual accumulated work, while a matched ordinary graph/assembly/reconfiguration baseline and old concurrent service remain executable.
+**Next study 2802:** Challenge composition using the same real old path and two independently revealed fresh goals. Distinguish shared supporting structure, legitimate re-use, collisions for the same cell, actual late budget and a revocable physically reusable contact.

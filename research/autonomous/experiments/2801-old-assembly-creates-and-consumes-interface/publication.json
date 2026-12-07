@@ -1,0 +1,11 @@
+{
+  "ident": 2801,
+  "slug": "old-assembly-creates-and-consumes-interface",
+  "verdict": "Actual cooperative growth changes both geometric options and available vacancies.",
+  "bundle_sha256": "7f8f172fdc4fbf1d21d7e57ad13313a2072336b72a2b4de1e61a291a950eb767",
+  "bytes": 34470,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
