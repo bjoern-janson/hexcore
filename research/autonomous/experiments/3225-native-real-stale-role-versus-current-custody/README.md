@@ -1,0 +1,7 @@
+# Study 3225 — Authenticate the current return, not merely a real return
+
+A truthful old signal can become ambiguous at the current decision. Across 1,477 viable underlying events, there are 1,379 safe current releases. The exact policy can recognize all of those when current evidence is on time and distinguishable. A real missing or late current return cannot be manufactured by labels: 1,355 are robustly decidable in that branch based on other evidence alone.
+
+With at most one older generation in flight, genuine two-tag rotation recognizes all 1,379 safely across all allowed delivery orders if the current return is actually on time. Admitting a true two-generation-old return collapses its robust result to 1,355; the old role can now reuse the same tag. Three true labels, or a separately isolated physical current-custody path, restore 1,379. A no-tag receiver cannot infer provenance from delivered order. Naively picking the latest same-tag report leads to 54 unsafe arrivals for the two-tag/two-age frame. This is a finite application of ordinary tag/custody logic, not a new protocol theorem.
+
+The distinction that matters for actual readiness is whether a real carrier or channel is free to isolate that role until return. The next assay prices the cost in live old service rather than crediting custody for free. Independent literal scheduling verifies all 12 actual tag and age profiles.

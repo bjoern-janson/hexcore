@@ -1,0 +1,11 @@
+{
+  "ident": 3225,
+  "slug": "native-real-stale-role-versus-current-custody",
+  "verdict": "True old report can be the wrong generation for real current release",
+  "bundle_sha256": "9be40a66f9c08b458504e949761df5278bb9e791430a392cdd79894e6986964a",
+  "bytes": 15546,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

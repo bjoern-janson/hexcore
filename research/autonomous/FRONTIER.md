@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3224](experiments/3224-native-cargo-conservation-and-correctly-marked-loss/)
+- Latest study: [3225](experiments/3225-native-real-stale-role-versus-current-custody/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `9e63abe56ca8873d2e4859788e9fa2a2c9b75b594094369a21c09c91b823facd`
+- Latest evidence SHA-256: `9be40a66f9c08b458504e949761df5278bb9e791430a392cdd79894e6986964a`
 
-Actual per-lane completion can make an optional missing context tag known locally. Cargo count alone needs an extra paid robust distinction; actual physical body loss still fails.
+Actual on-time current evidence needs separation from delayed authentic old evidence; physical custody offsets tag requirements but must be priced in older service.
 
-**Next study 3225:** Test truthful but stale returning metadata against physical exclusivity, real overlap windows and finite generation tags; compare current ready authority with an authentic old return.
+**Next study 3226:** Measure real live old throughput with limited physically held custody slots and ordinary label reuse with true actual source-side extinction, not assumed timeouts.
