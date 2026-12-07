@@ -1,0 +1,11 @@
+{
+  "ident": 2837,
+  "slug": "retimed-old-work-signed-authority",
+  "verdict": "Two genuine ticks of old deadline flexibility raise exact scoped co-carriage from 22 to 28, while separately powered actuation reaches 48.",
+  "bundle_sha256": "f5b4faf6893ccbf049977c0e05858d57d2658f3d6989802c642fd8b9759ef138",
+  "bytes": 11195,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
