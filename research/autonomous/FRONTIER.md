@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3183](experiments/3183-native-odd-subdivision-defeats-static-safe-whitelist/)
+- Latest study: [3184](experiments/3184-native-topology-or-prior-evidence-recovers-safe-choice/)
 - Latest consolidation: [318](consolidations/318.md)
-- Latest evidence SHA-256: `3373a3b54a5bdd1ba42e95552547798aae22ba8b97386a19fca644659569fc7b`
+- Latest evidence SHA-256: `84df9d3c80b7fbb8bdc6a0c28c847245d6140b272fd38a97d4df62774699bbcc`
 
-Robust per-world simultaneous uses need not admit any static universally safe first-port whitelist. Actual earlier information or material authority must be priced.
+One actually added connector or carefully scoped earlier evidence can both recover robust safe first choice but cost different physical rights.
 
-**Next study 3184:** Measure what actual one-edge topological additions or a small number of truthful early comparisons can repair the exact eight-node counterexample, versus same-scope and time limits.
+**Next study 3185:** Try genuine provisional hold and paid release of an already matched first pair instead of extra sense or topology. Compare truly live existing output, actual rollback and timely joint reservations under same original graph.

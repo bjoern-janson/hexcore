@@ -1,0 +1,11 @@
+{
+  "ident": 3184,
+  "slug": "native-topology-or-prior-evidence-recovers-safe-choice",
+  "verdict": "One real added physical edge or separate prior equality evidence repairs static whitelist failure, with different physical costs and scopes.",
+  "bundle_sha256": "84df9d3c80b7fbb8bdc6a0c28c847245d6140b272fd38a97d4df62774699bbcc",
+  "bytes": 11701,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

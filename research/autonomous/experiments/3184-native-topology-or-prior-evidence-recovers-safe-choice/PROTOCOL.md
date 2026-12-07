@@ -1,0 +1,2 @@
+# Study 3184 — Can topology repair the safe-first failure without per-run inference?
+Use the exact eight-site odd-subdivision graph from Study 3183. Compare adding one genuine physical edge before any value is known (and keeping both gates still held disjoint) against retaining the topology and taking one or several true binary comparisons before irreversible first admission. Ask which actual choice can recover the same robust two old uses without a global future estimate, and what cost is moved into hardware or observation.
