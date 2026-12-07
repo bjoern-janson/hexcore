@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3221](experiments/3221-native-shape-guard-under-authorized-material-relocation/)
+- Latest study: [3222](experiments/3222-native-actual-relocation-site-replaces-reference-shadow/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `ce3d89f3f0580310fbe16f9b0b333013b78f093d9c0ccf5d76e7d52f593fd0a8`
+- Latest evidence SHA-256: `01d044f0f7f7d0fbcc3d65d1c8a55d7394deefaffaa9baf1d468cb685883ee1b`
 
-Actual expanded old relocation destroys static shape-only sufficiency. Typed old motion can matter even when the actual current wiring is equal.
+Current physical shape plus literal relocation site suffices in expanded finite model. Authentic touch alone is not enough and no event-only binary code is exact.
 
-**Next study 3222:** Try physically honest evidence from the older relocation itself (no event / local role / exact departing and arriving bracket) to repair release without a full reference shadow. Test price and residual collisions.
+**Next study 3223:** Try physically conveying actual event context on obligatory old return with known/unknown optional channel loss. Separate true no-move, lost receipt, and genuine time-channel/route cost.

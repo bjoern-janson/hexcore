@@ -1,0 +1,11 @@
+{
+  "ident": 3222,
+  "slug": "native-actual-relocation-site-replaces-reference-shadow",
+  "verdict": "Actual relocation place provides sufficient history without counterfactual shadow on expanded cases",
+  "bundle_sha256": "01d044f0f7f7d0fbcc3d65d1c8a55d7394deefaffaa9baf1d468cb685883ee1b",
+  "bytes": 16147,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

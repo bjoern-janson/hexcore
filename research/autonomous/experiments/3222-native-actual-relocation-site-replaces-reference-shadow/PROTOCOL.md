@@ -1,0 +1,3 @@
+# Study 3222 — Can the actual move report enough history to save a formerly sufficient guard?
+
+An authorized relocation can defeat the formerly exact current-shape release rule. Try removing a full reference-shadow memory again using context that a genuine current old movement itself can expose at its actual local actuator. Separate merely 'a move happened', truthful node/orientation/signed contact details, exact prior and current shape, and diagnostic hidden state from reference incumbency. Determine whether the ambiguity was a loss of actual geometric transition information or a deeper dependence on prior commitments. Verify smallest honest signal partitions and capacity/read clocks. No new classifier physically granted beyond the explicitly priced observation.
