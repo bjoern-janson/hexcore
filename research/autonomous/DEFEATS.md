@@ -925,3 +925,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire passive guard state as intrinsically fresh and a truthful issued invalidation as timely received. Real refresh travel, status cuts and old traffic determine the option (3105–3107).
 - Retire a single global halt as necessary when truly early physical scoped isolation is admitted, without treating that capability as free (3108).
 - Retire static one-sign-per-input as sufficient for passive parity and individual reach sets as one layout. Timed sequential state can reproduce the truth result, paying time and actual working geometry (3109–3110).
+
+## 312: do not confuse truthful support, timely access, and surviving future operations
+- Retire timeout as essential when a true scoped native return or honest old route supplies equivalent evidence. Keep independent contention, path loss, alias and old service limits (3111–3112).
+- Retire correct diagnosis as universally useful or universally wasted: persistent recovery admits the same failure prefix, transient incompatible work gives true early information measurable value (3113–3115).
+- Retire released transport capacity as proof of new ingress/custody. Prior occupied result, missing downstream work and native relocation timing can defeat despite extra real spurs (3116–3118).
+- Retire an unchanged number of timely options as evidence of preserved adaptability. Actual physical access relocation exchanges which six-command subset can be completed despite unchanged logical information (3119–3120).

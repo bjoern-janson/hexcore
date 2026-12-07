@@ -1,0 +1,11 @@
+3111 3ca661f1342c58ba0a7fedcf9c626cd0b9141a21 64512 literal two-phase receipt, loss, false-refusal, paid return and shared-capacity behaviors independently verified
+3112 baa7367956d42bc039efdf6ca5d2b18f17de2ea8 108864 exact native branch-contact, observation fiber, old endpoint and held-state outcomes independently reconstructed
+3113 ed365b188f31fc2e506b4672e1bad6c11a2f216a 816 exact hidden physical recovery worlds and finite ordinary policies verified via a literal failure-prefix sequence enumeration
+3114 05c31d7ecdf63139b3f00afbfec4846647714e88 2688 exact real native window/capacity/information guarantees and optimal paid-work/timing tuples independently checked
+3115 ba23c3342fe300e7b152bf81912d5137adf61e80 216 physical earlier/later reroute guarantees and exact paid timing/cost tuples independently verified
+3116 712d70719880b7ebeaed73f0dfe357c04c1ba914 12960 two-stage world-family guarantees independently checked against literal first completions, released metal and second route timing
+3117 8c2aae762674c9815387cd668663185d348b40a2 34560 handoff/no-handoff and strict causal old/next live output guarantees independently checked with literal native window sets
+3118 e246acb463e5acdbca36d1122d634b520b62a3d1 552960 exact custody/readability and native repeated-ingress guarantees independently checked with literal stage paths
+3119 a130089dd7dfc6d02fa7dfc3601a054fa648cf7e 148800 future corrections independently verified from literal input-equivalence classes and distinct ordered native read timings
+3120 1bc4d4859ae0022bf47aaaf4ad4ff739b3a6a8f1 25920 exact actual operand-address, finite transport, socket authority and corrected parity outcomes independently verified
+Verified 50 pinned files; all ten independent archive replays passed.

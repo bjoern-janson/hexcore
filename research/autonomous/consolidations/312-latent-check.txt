@@ -1,0 +1,2 @@
+archived local parity and late A by operation: [[1, 1, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0]]
+12 frozen archived physical-local and irreversible-time verdicts independently checked

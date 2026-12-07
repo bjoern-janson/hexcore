@@ -1,0 +1,207 @@
+{
+  "base": "82a15c976ad99953353be02fadc7ba2baf44e218",
+  "tree": "14a278a4cfa42e3cf1169c242d0218f72b04edd7",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/PROTOCOL.md",
+      "git_blob_sha1": "e86ecf1cf8f76564f57d665fb982a1ada8f1bf36"
+    },
+    {
+      "path": "research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/README.md",
+      "git_blob_sha1": "2336f7a3e76131e17c3ebf981077fe281cbd538e"
+    },
+    {
+      "path": "research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/checks.json",
+      "git_blob_sha1": "9fd565c15013a79839440f127c12921e640bee0b"
+    },
+    {
+      "path": "research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/evidence.zip",
+      "git_blob_sha1": "3ca661f1342c58ba0a7fedcf9c626cd0b9141a21"
+    },
+    {
+      "path": "research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/publication.json",
+      "git_blob_sha1": "a047215aaadd17abe29ead81f4f3fa9bfd3cf9bc"
+    },
+    {
+      "path": "research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/PROTOCOL.md",
+      "git_blob_sha1": "0f853d4de4bf21328ecc4955aceddffb628c2f49"
+    },
+    {
+      "path": "research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/README.md",
+      "git_blob_sha1": "7c745f194a01537c7878ee834d1cde5ed2d2d2ef"
+    },
+    {
+      "path": "research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/checks.json",
+      "git_blob_sha1": "7439db526f6a6eba523191dee2912e4f7ebd6ae3"
+    },
+    {
+      "path": "research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/evidence.zip",
+      "git_blob_sha1": "baa7367956d42bc039efdf6ca5d2b18f17de2ea8"
+    },
+    {
+      "path": "research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/publication.json",
+      "git_blob_sha1": "016565fc3dc3ecb617cba901779dd806fe8c2928"
+    },
+    {
+      "path": "research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/PROTOCOL.md",
+      "git_blob_sha1": "58d39cbdb228f04bee927e1562bf6cd39c8d04b1"
+    },
+    {
+      "path": "research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/README.md",
+      "git_blob_sha1": "d80630006d12b1c93705e02a6425343aed584d9c"
+    },
+    {
+      "path": "research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/checks.json",
+      "git_blob_sha1": "e88833c45072ba4479d4bd7f008d9dad70fd7046"
+    },
+    {
+      "path": "research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/evidence.zip",
+      "git_blob_sha1": "ed365b188f31fc2e506b4672e1bad6c11a2f216a"
+    },
+    {
+      "path": "research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/publication.json",
+      "git_blob_sha1": "583b01202c7c96513df0f1b748d052955e491263"
+    },
+    {
+      "path": "research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/PROTOCOL.md",
+      "git_blob_sha1": "3d500188e677d2193056952a71fc53ce5fe1931e"
+    },
+    {
+      "path": "research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/README.md",
+      "git_blob_sha1": "e932ade21109257fd5b5871a1dfeb9c198609182"
+    },
+    {
+      "path": "research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/checks.json",
+      "git_blob_sha1": "73789928635dfddc4bda53fa2cf0593304e89989"
+    },
+    {
+      "path": "research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/evidence.zip",
+      "git_blob_sha1": "05c31d7ecdf63139b3f00afbfec4846647714e88"
+    },
+    {
+      "path": "research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/publication.json",
+      "git_blob_sha1": "ddb7c02ce2c4613b405ee2d9460600c22989a2f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3115-native-old-support-extends-physical-window/PROTOCOL.md",
+      "git_blob_sha1": "2b42937a3dd92b4da491da0e669e424c75570427"
+    },
+    {
+      "path": "research/autonomous/experiments/3115-native-old-support-extends-physical-window/README.md",
+      "git_blob_sha1": "9d8e9655a7249dbadcc84907bd871fb8578c3619"
+    },
+    {
+      "path": "research/autonomous/experiments/3115-native-old-support-extends-physical-window/checks.json",
+      "git_blob_sha1": "ef2be1d7b811ed2fe064b8aaa80f7685085692d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3115-native-old-support-extends-physical-window/evidence.zip",
+      "git_blob_sha1": "ba23c3342fe300e7b152bf81912d5137adf61e80"
+    },
+    {
+      "path": "research/autonomous/experiments/3115-native-old-support-extends-physical-window/publication.json",
+      "git_blob_sha1": "3b9adba5ac25f6bfe791e98d8ee6c91fe5a53ed6"
+    },
+    {
+      "path": "research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/PROTOCOL.md",
+      "git_blob_sha1": "a14a7921fce23cf35fa0ce0f3bddf4f63a7b18c8"
+    },
+    {
+      "path": "research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/README.md",
+      "git_blob_sha1": "395020b5ac07eac43ce58646ae45d2faa88d47e9"
+    },
+    {
+      "path": "research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/checks.json",
+      "git_blob_sha1": "ee2aac4d28e27a840c8e26316c9f82919a300c6d"
+    },
+    {
+      "path": "research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/evidence.zip",
+      "git_blob_sha1": "712d70719880b7ebeaed73f0dfe357c04c1ba914"
+    },
+    {
+      "path": "research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/publication.json",
+      "git_blob_sha1": "949bc63654c52b3bd0ab9c8811351a5777176ad5"
+    },
+    {
+      "path": "research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/PROTOCOL.md",
+      "git_blob_sha1": "2c928e4d5f97c72ea1c4e299f1ebdaa25c4db2a5"
+    },
+    {
+      "path": "research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/README.md",
+      "git_blob_sha1": "52d269ed578052e061da1a7433279e0f4d823720"
+    },
+    {
+      "path": "research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/checks.json",
+      "git_blob_sha1": "7feadc1dbc35819c170405849a1a6d722feebaec"
+    },
+    {
+      "path": "research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/evidence.zip",
+      "git_blob_sha1": "8c2aae762674c9815387cd668663185d348b40a2"
+    },
+    {
+      "path": "research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/publication.json",
+      "git_blob_sha1": "b33a647ffc4e3afa1f59925c8aa5078581dc7451"
+    },
+    {
+      "path": "research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/PROTOCOL.md",
+      "git_blob_sha1": "6e9dc5148c95a411a7cee2d0d3a49ab65a21e5b5"
+    },
+    {
+      "path": "research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/README.md",
+      "git_blob_sha1": "611d12c64c7504c175487d570d0fbb5ad264ba97"
+    },
+    {
+      "path": "research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/checks.json",
+      "git_blob_sha1": "da8ff55395e32cf6a08d51dae4425be8a4fa7e8e"
+    },
+    {
+      "path": "research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/evidence.zip",
+      "git_blob_sha1": "e246acb463e5acdbca36d1122d634b520b62a3d1"
+    },
+    {
+      "path": "research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/publication.json",
+      "git_blob_sha1": "8a2cb8704b5b7ee8d9b2ed4de872c726f08bfa4d"
+    },
+    {
+      "path": "research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/PROTOCOL.md",
+      "git_blob_sha1": "cb01b9537c15dabbf24ca8d1679d9158b105361d"
+    },
+    {
+      "path": "research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/README.md",
+      "git_blob_sha1": "98693662d8c2f976c4499b6e795832c2cec7f1d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/checks.json",
+      "git_blob_sha1": "efa22d7b68550aa7fd078c621e83215b15da68ee"
+    },
+    {
+      "path": "research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/evidence.zip",
+      "git_blob_sha1": "a130089dd7dfc6d02fa7dfc3601a054fa648cf7e"
+    },
+    {
+      "path": "research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/publication.json",
+      "git_blob_sha1": "e8ee91fb9f19ba7bfa70d9f122b8c9fa23517d46"
+    },
+    {
+      "path": "research/autonomous/experiments/3120-native-after-custody-edit-locality/PROTOCOL.md",
+      "git_blob_sha1": "0a6395c8ce7f73cb4464e66eb48ff4beaad7f847"
+    },
+    {
+      "path": "research/autonomous/experiments/3120-native-after-custody-edit-locality/README.md",
+      "git_blob_sha1": "22630953e822fd6eaa35a15d982aa9b4b6eefe90"
+    },
+    {
+      "path": "research/autonomous/experiments/3120-native-after-custody-edit-locality/checks.json",
+      "git_blob_sha1": "c4e307e34921d1a58a2cc87b50f91f0bdbb1227a"
+    },
+    {
+      "path": "research/autonomous/experiments/3120-native-after-custody-edit-locality/evidence.zip",
+      "git_blob_sha1": "1bc4d4859ae0022bf47aaaf4ad4ff739b3a6a8f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3120-native-after-custody-edit-locality/publication.json",
+      "git_blob_sha1": "1cdd5bd1e5e5850c4f08c7949f3c6fadc25dccda"
+    }
+  ],
+  "count": 50
+}

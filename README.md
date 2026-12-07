@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3110](research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/) · [Latest indexed consolidation: 311](research/autonomous/consolidations/311.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3120](research/autonomous/experiments/3120-native-after-custody-edit-locality/) · [Latest indexed consolidation: 312](research/autonomous/consolidations/312.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,9 +439,10 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 3101–3110 (10)</summary>
+<summary>Studies 3101–3120 (20)</summary>
 
 [3101](research/autonomous/experiments/3101-native-contact-formed-two-control-operators/) · [3102](research/autonomous/experiments/3102-native-contact-captured-guard-polarity/) · [3103](research/autonomous/experiments/3103-native-contact-captured-input-pin-and-pose/) · [3104](research/autonomous/experiments/3104-native-guard-as-real-old-occupancy/) · [3105](research/autonomous/experiments/3105-native-passive-face-holds-and-freshness/) · [3106](research/autonomous/experiments/3106-native-causal-revocation-of-stale-tokens/) · [3107](research/autonomous/experiments/3107-native-finite-old-and-control-lane-contention/) · [3108](research/autonomous/experiments/3108-native-partial-fence-before-causal-use/) · [3109](research/autonomous/experiments/3109-native-one-guard-per-input-passive-bound/) · [3110](research/autonomous/experiments/3110-native-parity-via-old-held-one-bit-state/)  
+[3111](research/autonomous/experiments/3111-native-true-reflection-versus-absence-expiry/) · [3112](research/autonomous/experiments/3112-native-old-delivery-carries-physical-cause/) · [3113](research/autonomous/experiments/3113-native-constructive-fallback-versus-cause/) · [3114](research/autonomous/experiments/3114-native-ephemeral-window-and-timely-cue/) · [3115](research/autonomous/experiments/3115-native-old-support-extends-physical-window/) · [3116](research/autonomous/experiments/3116-native-released-portable-spur-concurrent-sequel/) · [3117](research/autonomous/experiments/3117-native-handoff-frees-held-result-ingress/) · [3118](research/autonomous/experiments/3118-native-owed-onward-use-and-result-custody/) · [3119](research/autonomous/experiments/3119-native-parity-sufficient-for-relative-correction/) · [3120](research/autonomous/experiments/3120-native-after-custody-edit-locality/)  
 
 </details>
 
