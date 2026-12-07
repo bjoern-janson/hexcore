@@ -1,0 +1,11 @@
+{
+  "ident": 2702,
+  "slug": "physical-rebind-envelope",
+  "verdict": "Old stationary code unsafe under real merge; fresh evidence and bounded scope certify partial execution",
+  "bundle_sha256": "64c1ffb5540a336200cc0919f770ac376226c72118bac54860a1188caaf39ab1",
+  "bytes": 12203,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
