@@ -1,0 +1,11 @@
+2921 42cb8392d4b6dda4170f5ddc0fde525b1f123cd3 Independent parity event-cut law and literal old-to-new physical output verification match all formed, preinstalled and reset schedules.
+2922 67e44b6cb69a404d32d9fd9691fb041e79b0e561 Independent realized permutation composition and return-deadline replay verify each physical two-pass output and single-pass/reset control.
+2923 70ff2a856b20c820f800ce066f1b1caf89dd526a Independent explicit physical phase sequence and two traversals verify all same-time old carry, actual interference and deadline outcomes.
+2924 6d5ef7e4a557926401420899102e903528deb9b6 Independent explicit old and new event enumeration verifies each paired cancellation, exact overlap and elapsed deadline.
+2925 4e9e931589d0993058547e48d5be3bee6de9cd32 Independent explicit legal interval sets verify fixed-versus-individual success and late truth without a remaining first crossing.
+2926 e7f5a4e2a1873083b6d223447a45b03035bc2212 Independent recursive stop/continue policies verify all truthful receipt partitions, held bays, safe outputs and matched timing constraints.
+2927 c94d0188129ca00e3135c1028ec07e676f47ef5e Independent bitmask future-event partitions and physical two-crossing policy enumeration verify all early/late truthful bit outcomes.
+2928 24a51304ec23dda904a88fbac27311461bb22c85 Independent original-versus-injected phase truth verification matches the exact fixed linkage and all scoped eligible cases.
+2929 baa8449a53bb1bcd2094bedd89b590a4eec02a47 Independent parity-side truth masks and exact old-availability policy verify all fixed codes, both actual physical output roles and promised deadlines.
+2930 0b6e4bf6c2787a31038989a636191c2d94f01179 Independent phase event masks and exact common physical choice verify every equal-budget fixed code and real heldout branch outcome.
+Verified 10 pinned files; all ten independent archive replays passed.

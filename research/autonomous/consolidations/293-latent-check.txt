@@ -1,0 +1,8 @@
+original selected route and trained (0, 1, 0, 1) (0, 1, 0, 0) training total 1048 1072
+0 0 uses original route / trained / full [952, 1024, 1072] all 4 [212, 240, 256] different 92
+0 1 uses original route / trained / full [952, 1024, 1072] all 4 [212, 240, 256] different 92
+1 0 uses original route / trained / full [496, 512, 612] all 4 [88, 76, 104] different 140
+1 1 uses original route / trained / full [552, 560, 660] all 4 [104, 92, 120] different 132
+2 0 uses original route / trained / full [432, 492, 536] all 4 [56, 56, 56] different 144
+2 1 uses original route / trained / full [488, 540, 584] all 4 [72, 72, 72] different 136
+Independent phase event masks and exact common physical choice verify every equal-budget fixed code and real heldout branch outcome.
