@@ -1,0 +1,11 @@
+{
+  "ident": 3101,
+  "slug": "native-contact-formed-two-control-operators",
+  "verdict": "Old work composes 130 both-input-dependent functions from supplied gates; same ordinary latch ties and degree-matched arrangement reaches134.",
+  "bundle_sha256": "e2b31eb44e1513dbdac65856f69e9fa8417a0a360b35ed5ed2a21e64fa6560fc",
+  "bytes": 58913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

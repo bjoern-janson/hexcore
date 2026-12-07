@@ -1,0 +1,5 @@
+# Study 3101 — Old contact forms a real operator, but not its native guard semantics
+
+At the end of 64 continuing histories, there are 130 previously absent both-input-dependent endpoint truth tables, 90 if one actually occupied result path must remain reserved. Two are XNOR-shaped. The same output path is evaluated under all four jointly chosen input states; these are not merely more always-live routes. The result is absent from the receipt-only, reset and fixed-input/unconditioned-guard ablations.
+
+A genuine ordinary contact switch produces the same truth tables exactly. The degree-matched ordinary portfolio produces 134, and a stronger same-link-budget ceiling selected with later truth information produces 284. The native A/B opening and polarity marks were supplied as real physical gates. Old work formed a topology that **composes** those guarded operations; it did not learn the guard laws. The independent old private bypass is part of the controller's actual infrastructure and not evidence that learning spares old service in any topology.
