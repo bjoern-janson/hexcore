@@ -1,0 +1,11 @@
+{
+  "ident": 2939,
+  "slug": "two-real-seats-not-just-free-first-engagement",
+  "verdict": "Independent physical witnesses separate first fitting from repeated working release",
+  "bundle_sha256": "6877c7d2acb70ead56b11cb21f6fc5b394e3a81a24f07d4c086a80f2c212dd6e",
+  "bytes": 9529,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
