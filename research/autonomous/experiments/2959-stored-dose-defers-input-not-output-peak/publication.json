@@ -1,0 +1,11 @@
+{
+  "ident": 2959,
+  "slug": "stored-dose-defers-input-not-output-peak",
+  "verdict": "Unlike false input-only check, three stiff/mixed concurrent discharges exceed old support",
+  "bundle_sha256": "627addbf27d5ef9ebbb170631d791a0dfdb40024c8b05069d69eb107a9d61f02",
+  "bytes": 8141,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

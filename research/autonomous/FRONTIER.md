@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2958](experiments/2958-graded-dose-distinguishes-one-versus-two-moves/)
+- Latest study: [2959](experiments/2959-stored-dose-defers-input-not-output-peak/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `fa3fa8e1daaac4f3f90097f62033d7898de1117d08272662d655113c4c2fb41b`
+- Latest evidence SHA-256: `627addbf27d5ef9ebbb170631d791a0dfdb40024c8b05069d69eb107a9d61f02`
 
-Actual magnitude distinguishes one versus two moves, and a real mixed threshold pair removes an additional selector in its verified range; active ordinary metering matches.
+Retained half peaks can collapse into illegal simultaneous output; actual staged release, not buffering alone, preserves old support.
 
-**Next study 2959:** Can time-distributed actual subthreshold work be retained in the same live supporting bodies to replace a prohibited high peak, and which rearm/release effects erase or misdirect that preparation?
+**Next study 2960:** Freeze C296 matched latent versus forward assay before testing whether actual retained pressure remains useful under altered/reversed later duties, with physically priced isolation and discharge.
