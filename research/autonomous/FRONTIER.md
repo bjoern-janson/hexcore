@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3291](experiments/3291-native-one-early-parity-protects-unannounced-affine-family/)
+- Latest study: [3292](experiments/3292-native-exact-early-archive-bound-with-one-late-pin/)
 - Latest consolidation: [329](consolidations/329.md)
-- Latest evidence SHA-256: `ebad1a95e0a8b2dedbf9faba9287653bf9830e4c2db5fb81fd4e06cd49c2584f`
+- Latest evidence SHA-256: `1a8e3548b5c172c402dde0758786795991a3c8833fe460617d8a840168d3d367`
 
-Only three-bit parity and its complement protect every late linear question with one current pin in the stable model. True odd drift defeats the guarantee without its real receipt; arbitrary Boolean family remains unsupported.
+Minimum n minus the logarithmic number of independently covered directions under any f pin erasures; arbitrary nonlinear early encoding cannot improve the stated one-read bound.
 
-**Next study 3292:** Generalize the exact archive-versus-physical-tap bound, compare to ordinary binary simplex structure, and distinguish surviving-direction redundancy from actual physical pin loss.
+**Next study 3293:** Price real earlier inspection and encoding of the sufficient archive rather than granting arbitrary sensors: prove when missing an uninspected coordinate defeats a compressed retention design even with actual known future panel choices.

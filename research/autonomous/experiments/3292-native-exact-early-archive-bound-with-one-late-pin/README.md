@@ -1,0 +1,5 @@
+# Study 3292 — Exactly how many bits to keep when only one later pin can be read
+
+For n unrestricted input bits and any future parity, store n−d bits before seeing the query, where d is the largest integer with (f+1)(2^d−1) ≤ n. Then one physical late pin known to survive any f erased pins suffices. No arbitrary nonlinear early encoder can do better in this model: the largest archive fiber has every nonconstant parity direction present on its affine span, each direction needs at least f+1 candidate coordinates. A simplex-style generator supplies exactly those physical coordinate labels. See the [ordinary simplex construction](https://pmc.ncbi.nlm.nih.gov/articles/PMC12731369/) for code structure, not this physical-read adaptation theorem.
+
+For seven inputs, four stored bits suffice with all pins healthy, five if any one pin can be lost. For three inputs, it is one versus two. These are counts of retained bits, not encoder effort or earned independent fault domains. Verified all 45 bounds and literal small arbitrary early maps. See FIXTURES.md and sh replay.sh.

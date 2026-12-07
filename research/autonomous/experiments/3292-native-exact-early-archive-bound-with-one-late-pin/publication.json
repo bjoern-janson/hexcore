@@ -1,0 +1,11 @@
+{
+  "ident": 3292,
+  "slug": "native-exact-early-archive-bound-with-one-late-pin",
+  "verdict": "The exact amount to keep before an unknown later parity query",
+  "bundle_sha256": "1a8e3548b5c172c402dde0758786795991a3c8833fe460617d8a840168d3d367",
+  "bytes": 6973,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
