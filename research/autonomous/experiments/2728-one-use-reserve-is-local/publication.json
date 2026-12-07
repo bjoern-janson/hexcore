@@ -1,0 +1,11 @@
+{
+  "ident": 2728,
+  "slug": "one-use-reserve-is-local",
+  "verdict": "Real transport and occupancy prevent matching instantaneous place-anywhere reserve; ordinary logistics and fixed placement explain performance.",
+  "bundle_sha256": "cb79e20432dcb240fce82da798136d6f1e83e017c09a96d18c60f5a9f90fafe7",
+  "bytes": 47109,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

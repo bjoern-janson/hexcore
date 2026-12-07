@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2727](experiments/2727-early-clue-competes-with-action/)
+- Latest study: [2728](experiments/2728-one-use-reserve-is-local/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `ab0e424a1f5025173b2f30fef4b8de68edec35bd53d216c9a911a14f06f5ed19`
+- Latest evidence SHA-256: `cb79e20432dcb240fce82da798136d6f1e83e017c09a96d18c60f5a9f90fafe7`
 
-A timely physical bit recovers half the finite pairing gap only with separate access; one actual use of extra movement authority matches the continuously available second kit under instantaneous placement assumptions.
+One reserve kit used once is not universal; real mobility, cut lanes, and prior occupancy restrict useful support, and a conventional controller beats local retention.
 
-**Next study 2728:** Challenge the instantaneous reserve assumption: test whether a physically retained old-work support can substitute for the one used overlap kit across independent demand sites with real travel and interference.
+**Next study 2729:** Replace idle reserve with an actual jointly load-bearing handoff from independent old products; test whether the same physical aperture can serve coincident old switches without double-counting force, space, or timing.
