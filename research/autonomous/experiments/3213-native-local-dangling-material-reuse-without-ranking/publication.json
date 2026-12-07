@@ -1,0 +1,11 @@
+{
+  "ident": 3213,
+  "slug": "native-local-dangling-material-reuse-without-ranking",
+  "verdict": "Genuine dangling reuse can remove ranking but pays physical detachment and clock",
+  "bundle_sha256": "e38741a4b5309886cacd88ccb632faab3f8d7ee37f3ad16c6faa98721b21d0c0",
+  "bytes": 93534,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
