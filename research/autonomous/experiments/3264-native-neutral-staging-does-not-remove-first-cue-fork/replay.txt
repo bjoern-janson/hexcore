@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3262.json: OK
+archive-3263.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 13,824 prelude worlds replayed with real authorized transition and exact archived policy; neutral readiness had no strict gain at matched later movement.

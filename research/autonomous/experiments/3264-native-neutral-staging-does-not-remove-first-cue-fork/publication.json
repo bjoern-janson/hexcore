@@ -1,0 +1,11 @@
+{
+  "ident": 3264,
+  "slug": "native-neutral-staging-does-not-remove-first-cue-fork",
+  "verdict": "A real neutral posture did not remove the need for an early first cue",
+  "bundle_sha256": "023ad7dc4c3dccad5213a164cc5f87c469f674eca4540fa26c8924267baa5c95",
+  "bytes": 57633,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

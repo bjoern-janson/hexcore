@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3263](experiments/3263-native-first-clue-versus-real-reverse-authority/)
+- Latest study: [3264](experiments/3264-native-neutral-staging-does-not-remove-first-cue-fork/)
 - Latest consolidation: [326](consolidations/326.md)
-- Latest evidence SHA-256: `e77f5463148d2eed8360dba992b7c780ebe5be8b0cc33234009083d2c098e768`
+- Latest evidence SHA-256: `023ad7dc4c3dccad5213a164cc5f87c469f674eca4540fa26c8924267baa5c95`
 
-An authentic first-destination reveal before the first move rescued all 256 archived causal forks with no added authority; second-only advances rescued none. Reverse movement separately creates new reach.
+3,072 actual prelude moves to neutral stock did not change any guarantee under the same later movement rules; 256 first-clue-only plants remain unsolved without new authority.
 
-**Next study 3264:** Allow real neutral reversible positioning rather than an early clue, match actual round-trip cost and ongoing hold, and see which cases can be removed by geometry alone without giving away target choice.
+**Next study 3265:** Change architecture: permit one rooted supply to reach two already built live endpoints without moving the stock, and charge real endpoint geometry, switching, old concurrent load, and true overlap. Test whether it replaces the early cue rather than pretending neutral travel quicker.
