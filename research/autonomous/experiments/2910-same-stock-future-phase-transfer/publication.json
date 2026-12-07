@@ -1,0 +1,11 @@
+{
+  "ident": 2910,
+  "slug": "same-stock-future-phase-transfer",
+  "verdict": "Forward task-fit beats raw partial-ready stock in four fixed heldout physical families even with slightly lower earlier cargo.",
+  "bundle_sha256": "47ddbe6f01f64885e093dc6ec180eb033204b509cd585b19bab310b65089000c",
+  "bytes": 108749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
