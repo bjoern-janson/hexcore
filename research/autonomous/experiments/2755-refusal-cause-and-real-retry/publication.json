@@ -1,0 +1,11 @@
+{
+  "ident": 2755,
+  "slug": "refusal-cause-and-real-retry",
+  "verdict": "Truthful busy-vs-wrong status improves feasible retry under transient real loading; plain safe refusal cannot always match it.",
+  "bundle_sha256": "7393d8ee0fd7c04a6936b8c28c0e0398c8d66d383eb8a67674c424b8493f1f60",
+  "bytes": 17279,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

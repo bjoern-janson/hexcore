@@ -1,0 +1,6 @@
+# The reason for refusal matters when the action can become affordable later
+Each attempted wrong opening is physically prevented, regardless of available feedback. A correct port may be temporarily occupied by a real earlier duty. Distinguishing “correct but busy” from “wrong” can then move the best policy toward waiting or returning, unlike the fixed-cause setting.
+
+On the line at six ticks, plain refusal serves 30 of 39 possible workloads; a trustworthy busy-vs-wrong cue serves 33. At seven ticks it serves all 36 physically recoverable workloads, versus 33 for plain refusal. On the star at eight ticks the scores are 36 versus 32. Learning the exact future expiry in a separately paid slot did not increase completed workload counts over the honest cause cue, but sometimes saves actions (175 total case-ticks versus 179 on the line at seven). A potentially swapped cause is not dependable; it serves 70/78 at seven line ticks, below the honest 36/39. Permanently held work is still not executable just because the observer has the right reason.
+
+This is conventional bounded contingency. Physical interlocking provides safe exploration, true current feedback narrows the next decision, and actual future release and route determine whether retry fits. Independent event timing and literal policy replay verify all 14 registered graph/deadline cases.
