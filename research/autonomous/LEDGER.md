@@ -3448,3 +3448,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3030 | Two authentic marks do not meet short ordered undo | Rewired all marker arms0 vs exact locator12 joint under actual holds. | [Study](experiments/3030-native-two-mark-order-and-hold/) |
 | 3031 | True keyed contact still cannot repair short sequential rewire | All local arms 0/48 rewired joint; exact locator same actuator 12/48. | [Study](experiments/3031-native-keyed-ordered-contact-defeat/) |
 | 3032 | Work-paid stationary authority still does not beat serial command and confirmation | 576 histories, equal across all arms including hindsight park. | [Study](experiments/3032-native-work-carried-park-defeat/) |
+| 3033 | Ordinary covering-walk bound on serial first repair | Exact covering walk plus n, n=4 square H7; actual crossed contact H5. | [Study](experiments/3033-native-serial-rewire-cover-bound/) |

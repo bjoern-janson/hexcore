@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3032](experiments/3032-native-work-carried-park-defeat/)
+- Latest study: [3033](experiments/3033-native-serial-rewire-cover-bound/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `16f5f1f88fb62aef64f52374cf35e3e3acf9ab09db3034f2ab41be911828e434`
+- Latest evidence SHA-256: `f353559fd67dffed42f6124f12ed10f9a6263584d9a255736226562440c3b554`
 
-Actuation parked by earlier necessary work does not remove short search in the tested command-and-confirm contract; stop iterating this interface.
+Serial repair under independent true reassociation obeys exact search-coverage bound. Remove this family from interface tuning; useful ordinary crossings could pay for evidence only while it is physically valid.
 
-**Next study 3033:** Prove and independently check the serial local reach limit from symmetry of genuine reassociation. Use the resulting lower bound to isolate the minimum missing authority before selecting a distinct developmental substrate.
+**Next study 3034:** In one continuing service medium, test whether actual necessary old motion can form and maintain correction-useful crossing evidence without becoming a hidden survey or a time-index shortcut. Check old and new work jointly with best ordinary event retention, full evidence, equal fixed coverage, and invalidating unaffiliated reassociation.

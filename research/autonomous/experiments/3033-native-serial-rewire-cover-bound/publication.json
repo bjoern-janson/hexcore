@@ -1,0 +1,11 @@
+{
+  "ident": 3033,
+  "slug": "native-serial-rewire-cover-bound",
+  "verdict": "Exact first repair threshold is the covering-walk length plus n charged contacts under genuine reassociation. Four-square H7; actual crossing observation H5.",
+  "bundle_sha256": "f353559fd67dffed42f6124f12ed10f9a6263584d9a255736226562440c3b554",
+  "bytes": 20872,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
