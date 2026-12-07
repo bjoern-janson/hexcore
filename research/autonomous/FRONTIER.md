@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2862](experiments/2862-old-contact-first-stop/)
+- Latest study: [2863](experiments/2863-formed-grounded-bilateral-standby/)
 - Latest consolidation: [286](consolidations/286.md)
-- Latest evidence SHA-256: `e685006ca8947beaf15ad833955c66f80fc75940353542d50e626710e0e34af6`
+- Latest evidence SHA-256: `2527e273c6f4da85b78c863bcace7f5e9b274d44f34b45a2dbbc42966f0535e5`
 
-A first static stop saved two and lost eighteen relative to latest; real paid reset rescued eleven. No opposite-direction pair survived with the same single exclusive seat even under hindsight.
+One body acquired bilateral standby only through a second real terminal engagement; 114 matched schedules improved, and ordinary grounded clip matched all.
 
-**Next study 2863:** Replace side-coded seats with actually grounded signed support: determine whether a single structural member can offer bilateral standby, and measure costs of reaction paths and simultaneous old loading.
+**Next study 2864:** Attack the imposed two-sided engagement with staged local spring overlap or lawful recoil. Charge stock, real stored work and asynchronous old hold.
