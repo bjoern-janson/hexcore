@@ -1049,3 +1049,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **3321–3330 · Consolidation 333.** Ordinary reservations, permutation programs and event latches explain all matched gains. A current-correct narrow callable does not preserve future actuation; exact event history fails where the old receipt had no distinguishing event. [Proofs and controls](consolidations/333.md).
 
 - **3331–3340 · Consolidation 334.** Per-contact counts, endpoint-only compression, one unscoped historical anchor and probable late observation do not provide the tested joint guarantees. Ordinary affine capture and confusability coding explain survivors. [Evidence](consolidations/334.md).
+
+- **3341–3350 · Consolidation 335.** Silent pose lag, moving only a live reference, interrupted shadow tracking, mixed epoch totals and independently drifting side stock defeat the scoped claims. Ordinary signed capture, modular scope and physical calibration account for tested gains. [Evidence](consolidations/335.md).

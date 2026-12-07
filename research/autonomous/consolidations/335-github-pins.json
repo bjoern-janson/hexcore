@@ -1,0 +1,207 @@
+{
+  "base": "9d60108d64692d50039cb822e6b19261aa36c7c5",
+  "tree": "b2a7142a53702a60281b173ea3c6c4cddbe7d78c",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/PROTOCOL.md",
+      "git_blob_sha1": "458fb074ee269eb9120fcad6cc1c28370239eade"
+    },
+    {
+      "path": "research/autonomous/experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/README.md",
+      "git_blob_sha1": "d90819c4958b1634da8c77094910ad61c285e2d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/checks.json",
+      "git_blob_sha1": "1d98f36213b544c929c9139b8d09d7025a3a58f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/evidence.zip",
+      "git_blob_sha1": "408dd0eb1a8d703098493380bbfede2563f3beee"
+    },
+    {
+      "path": "research/autonomous/experiments/3341-native-local-two-visit-writer-fits-final-palette-with-real-tables/publication.json",
+      "git_blob_sha1": "c16c96d7bb3b40fa39c2a46f25c1ed79d3f47fde"
+    },
+    {
+      "path": "research/autonomous/experiments/3342-native-true-pose-normalizes-coupled-archive-writes/PROTOCOL.md",
+      "git_blob_sha1": "4568c8c9c34548cfbfd15919bc20d9c89809dca8"
+    },
+    {
+      "path": "research/autonomous/experiments/3342-native-true-pose-normalizes-coupled-archive-writes/README.md",
+      "git_blob_sha1": "6f8dad5db362092da2dff073ea68dbe858cd0d85"
+    },
+    {
+      "path": "research/autonomous/experiments/3342-native-true-pose-normalizes-coupled-archive-writes/checks.json",
+      "git_blob_sha1": "4195a86bf87c99c73ff78d27fb509718aab44f60"
+    },
+    {
+      "path": "research/autonomous/experiments/3342-native-true-pose-normalizes-coupled-archive-writes/evidence.zip",
+      "git_blob_sha1": "bd7325d8a9f477217c0a190e79d33c46d50ce08c"
+    },
+    {
+      "path": "research/autonomous/experiments/3342-native-true-pose-normalizes-coupled-archive-writes/publication.json",
+      "git_blob_sha1": "3a6de004a106b759364df6e4391871d400c8b510"
+    },
+    {
+      "path": "research/autonomous/experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/PROTOCOL.md",
+      "git_blob_sha1": "22f1c7fde2d5e86c72cb28c21d9b135e5b6d8c35"
+    },
+    {
+      "path": "research/autonomous/experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/README.md",
+      "git_blob_sha1": "ae479cccd73e391808e16b98f48fcf657f807791"
+    },
+    {
+      "path": "research/autonomous/experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/checks.json",
+      "git_blob_sha1": "0de7a4f57a26126bb39e7095913d5b31c13eaa2c"
+    },
+    {
+      "path": "research/autonomous/experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/evidence.zip",
+      "git_blob_sha1": "8343869f5e376d443c40eb947dae39abc338994f"
+    },
+    {
+      "path": "research/autonomous/experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/publication.json",
+      "git_blob_sha1": "12e11563581ce85aa59120fe240390d15a52dc99"
+    },
+    {
+      "path": "research/autonomous/experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/PROTOCOL.md",
+      "git_blob_sha1": "1c20776983a89307bbf8d448617ecdde4229cc75"
+    },
+    {
+      "path": "research/autonomous/experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/README.md",
+      "git_blob_sha1": "a525db76a21cbd5e332c6b56d4b000a273170769"
+    },
+    {
+      "path": "research/autonomous/experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/checks.json",
+      "git_blob_sha1": "d6ac7955a33088652ea355a5bf171d3f53e137d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/evidence.zip",
+      "git_blob_sha1": "7c538f243cf0898a7728e16f0ddd19f3c7b29cf2"
+    },
+    {
+      "path": "research/autonomous/experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/publication.json",
+      "git_blob_sha1": "65b035aa8b03c562d2b76aeb8a7833f5fe5f57cc"
+    },
+    {
+      "path": "research/autonomous/experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/PROTOCOL.md",
+      "git_blob_sha1": "dc0078aa6b763f54af18722a385dad1e8a39fd89"
+    },
+    {
+      "path": "research/autonomous/experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/README.md",
+      "git_blob_sha1": "1970a29aa137b6b8a70ed654fbaea687c2197e61"
+    },
+    {
+      "path": "research/autonomous/experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/checks.json",
+      "git_blob_sha1": "d9afdb75a516ce25dc1471bd4c5a30033adea33a"
+    },
+    {
+      "path": "research/autonomous/experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/evidence.zip",
+      "git_blob_sha1": "68d9b0ea453501ed505a43c3b45fb8a341065760"
+    },
+    {
+      "path": "research/autonomous/experiments/3345-native-pinned-duty-can-use-an-actually-current-shadow/publication.json",
+      "git_blob_sha1": "2b9f08547599bec1d12fd55f7c1418be4fd87bc0"
+    },
+    {
+      "path": "research/autonomous/experiments/3346-native-common-phase-composes-disjoint-contact-contributions/PROTOCOL.md",
+      "git_blob_sha1": "0a7da91d13bac2127a154022c5c0ba777d38a543"
+    },
+    {
+      "path": "research/autonomous/experiments/3346-native-common-phase-composes-disjoint-contact-contributions/README.md",
+      "git_blob_sha1": "1806976d39e89cca7b933827d625c0701367eace"
+    },
+    {
+      "path": "research/autonomous/experiments/3346-native-common-phase-composes-disjoint-contact-contributions/checks.json",
+      "git_blob_sha1": "2e8da7bd1c2b306061aa0bbb361413bbefcedc4f"
+    },
+    {
+      "path": "research/autonomous/experiments/3346-native-common-phase-composes-disjoint-contact-contributions/evidence.zip",
+      "git_blob_sha1": "47bf26ffbf3e6e59695dfddc32d383ef91727865"
+    },
+    {
+      "path": "research/autonomous/experiments/3346-native-common-phase-composes-disjoint-contact-contributions/publication.json",
+      "git_blob_sha1": "016a3ee21ecfad33a2100889bf53ca0d54ed1d76"
+    },
+    {
+      "path": "research/autonomous/experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/PROTOCOL.md",
+      "git_blob_sha1": "702c0c415832578ae3c8b65cb776b618257c0807"
+    },
+    {
+      "path": "research/autonomous/experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/README.md",
+      "git_blob_sha1": "17433f966dd4c7bceefa666cd475c18baba609c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/checks.json",
+      "git_blob_sha1": "0bbfe3bd21e87dfbef4763b1dc6efca16559ac24"
+    },
+    {
+      "path": "research/autonomous/experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/evidence.zip",
+      "git_blob_sha1": "15912320ebe7c459f918dae4a896e8c94787bf82"
+    },
+    {
+      "path": "research/autonomous/experiments/3347-native-one-contact-calibration-does-not-follow-an-independent-remount/publication.json",
+      "git_blob_sha1": "87893e247b54a527581ca01c3363d54f9a8f5ddd"
+    },
+    {
+      "path": "research/autonomous/experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/PROTOCOL.md",
+      "git_blob_sha1": "c531d8a62a5f9ecea587528b018098dea0ba73ef"
+    },
+    {
+      "path": "research/autonomous/experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/README.md",
+      "git_blob_sha1": "295e8d596a0d5d27704fc8fc6f9dee6def867560"
+    },
+    {
+      "path": "research/autonomous/experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/checks.json",
+      "git_blob_sha1": "2747e248afd718944bca2ea87b4b22d35a4e04ac"
+    },
+    {
+      "path": "research/autonomous/experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/evidence.zip",
+      "git_blob_sha1": "23b704473eb65be94960cc4ea36bef9d89e041e4"
+    },
+    {
+      "path": "research/autonomous/experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/publication.json",
+      "git_blob_sha1": "e2ce297e59b6cdeaf4e4c18973f52c0808caee60"
+    },
+    {
+      "path": "research/autonomous/experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/PROTOCOL.md",
+      "git_blob_sha1": "4322bc941fda0fcb8c8474fe9bcde31773bdff58"
+    },
+    {
+      "path": "research/autonomous/experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/README.md",
+      "git_blob_sha1": "21297aad91266f3e4b1bbc47341add17515f00fc"
+    },
+    {
+      "path": "research/autonomous/experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/checks.json",
+      "git_blob_sha1": "70f460c86bb4ec88fdc6db4db5ab678ae3868d70"
+    },
+    {
+      "path": "research/autonomous/experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/evidence.zip",
+      "git_blob_sha1": "054b130d44ebb54531336a6cc5fa7b3f2ec57bec"
+    },
+    {
+      "path": "research/autonomous/experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/publication.json",
+      "git_blob_sha1": "a9815968db5fb2737b697b2464a6bbaabb89166d"
+    },
+    {
+      "path": "research/autonomous/experiments/3350-native-reopened-switch-needs-original-material-difference/PROTOCOL.md",
+      "git_blob_sha1": "11dccf6da72734a389713d664c544fbbf826856c"
+    },
+    {
+      "path": "research/autonomous/experiments/3350-native-reopened-switch-needs-original-material-difference/README.md",
+      "git_blob_sha1": "f91255169573383d6762785f9359a22e868b4da2"
+    },
+    {
+      "path": "research/autonomous/experiments/3350-native-reopened-switch-needs-original-material-difference/checks.json",
+      "git_blob_sha1": "99cb05f7d5feafe1af93423d6527e819eaf065cc"
+    },
+    {
+      "path": "research/autonomous/experiments/3350-native-reopened-switch-needs-original-material-difference/evidence.zip",
+      "git_blob_sha1": "846da3fb370e6e6e6bbc545eefc729c7a0d3e9db"
+    },
+    {
+      "path": "research/autonomous/experiments/3350-native-reopened-switch-needs-original-material-difference/publication.json",
+      "git_blob_sha1": "3a8b28dd160bc62eda472a87442fa3aadbfe619b"
+    }
+  ],
+  "count": 50
+}

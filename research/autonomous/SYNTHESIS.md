@@ -657,3 +657,7 @@ A physically surviving access graph can change early information requirements ev
 ### A small terminal answer is not a small ready archive
 
 [Consolidation 334](consolidations/334.md) separates terminal labels, implementable running states, provenance of physical historical anchors and fixed prospective code capacity. Correlated future reads can need more jointly than any one read; genuine guaranteed future observation trades against past retention whereas arbitrary loss cannot. Classical affine and zero-error coding controls explain all demonstrated results.
+
+### A genuinely locked boundary can make compaction lawful
+
+[Consolidation 335](consolidations/335.md) shows that the same earlier summed result can support a fixed locked portfolio and destroy possible later switches. Later signed observation or unchanged prior material sometimes restores the missing distinction; a conserved current total cannot make invisible historical transfer recoverable. Conventional modular accounting reproduces each verified result.
