@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3113](experiments/3113-native-constructive-fallback-versus-cause/)
+- Latest study: [3114](experiments/3114-native-ephemeral-window-and-timely-cue/)
 - Latest consolidation: [311](consolidations/311.md)
-- Latest evidence SHA-256: `968ed9671d0e9b7f1bc527e6df2e47639fb239b64e74c6a463ff41f687b3806a`
+- Latest evidence SHA-256: `bc370ead3ba8feb11747374b572687a7e4b5b7cbefc74ec724b79b9d58bbabe0`
 
-Ordinary failure-prefix suffices in monotone recovery; physically independent alternate authority, not explicit cause, makes a difference.
+A timely scope cue pays precisely when only one action can meet a reliably short native window. A late true fact has no constructive force.
 
-**Next study 3114:** Replace persistent recovery with truly transient windows due to an actual old live customer, then test when a genuinely distinct timely local cue or separate authority becomes essential.
+**Next study 3115:** Try extending the native opening by preserving or rerouting actual older work, rather than adding a read or a parallel active head. Charge alternative support and timing.

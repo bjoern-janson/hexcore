@@ -1,0 +1,5 @@
+# Study 3114 — A true cue matters when useful physical openings close
+
+With a single native head and one-tick openings, 12/48 contracts admit an ordinary common timed policy without a scoped cue. An actual matching cue by the boundary raises that to 30/48, exactly the full-information ceiling in this family. The same message a tick late, or a true “some aperture opens” aggregate, remains at 12. Two actually independent simultaneous heads also attain 30, but spend two native issue opportunities and require true alternate preparation. Wider openings make foreknowledge less valuable (20 versus 32), not always unnecessary. If the uncertainty set includes a physically absent window, no amount of truth makes all branches executable.
+
+This changes the monotone recovery premise from 3113: trying the wrong route can now spend a native opportunity that will not come back. Correct diagnosis has value precisely when it arrives before that noncommuting obligation. Ordinary navigation with the same scope or paid parallel authority ties. No fictional opportunity or interrupted old load is counted.

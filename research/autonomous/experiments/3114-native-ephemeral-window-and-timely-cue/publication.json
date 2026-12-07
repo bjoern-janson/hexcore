@@ -1,0 +1,11 @@
+{
+  "ident": 3114,
+  "slug": "native-ephemeral-window-and-timely-cue",
+  "verdict": "True scoped cue raises narrow-window guaranteed contracts from12 to30 only before native end; parallel physical issue can also help, absent authority cannot.",
+  "bundle_sha256": "bc370ead3ba8feb11747374b572687a7e4b5b7cbefc74ec724b79b9d58bbabe0",
+  "bytes": 11806,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
