@@ -1,0 +1,15 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C338-MATCHED.md: OK
+archive-3379.json: OK
+archive-3378.json: OK
+archive-3374.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Independent literal old delivery and time boundaries verify all six scopes including matching prior H=3.

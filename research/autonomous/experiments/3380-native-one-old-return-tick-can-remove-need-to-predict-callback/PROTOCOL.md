@@ -1,0 +1,2 @@
+# Study 3380 — When can actual old completion substitute for choosing a future support?
+Keep the same six genuine callback discriminators and both actually due old round trips. Test the exact response boundary before versus after the useful true old return becomes available. A move after deadline is not a success; knowing request early is not the same physical time as finishing required incumbent work.

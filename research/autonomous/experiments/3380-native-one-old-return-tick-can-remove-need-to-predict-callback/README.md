@@ -1,0 +1,3 @@
+# Study 3380 — Time for a real old return replaces early selection
+
+The same six matched physical histories all fail by slot one, even with informed control. By slot two a truthful early callback role allows an actual contingent old choice in six, but no fixed common old order does. Reveal only after one paid old stroke and neither viable per-role plan supplies a common earlier decision. By slot three, the actual old return suffices to make a preset order work across both roles in all six. Both genuine incumbent round trips still finish; no added rails, spare support or unauthorized movement. Exact independent replay verifies the remaining paid authority and overlap with earlier longer timing. Conventional deadline control explains the scope.

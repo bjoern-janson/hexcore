@@ -1,0 +1,11 @@
+{
+  "ident": 3380,
+  "slug": "native-one-old-return-tick-can-remove-need-to-predict-callback",
+  "verdict": "One real old return tick can remove the need to choose for the callback",
+  "bundle_sha256": "4375405f9578b26effaca8f583d627981b76a11f035244c02c4c3d1c77532dab",
+  "bytes": 81539,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
