@@ -1,0 +1,11 @@
+{
+  "ident": 2848,
+  "slug": "quiet-not-a-time-lease",
+  "verdict": "Actual unknown quiet length permits some safe late opportunities, known full lease gives more, immediate speculative excursion breaks real old deadlines.",
+  "bundle_sha256": "05ee5379eca3fa54dd6bf5b2e34005ebdb103132b7ecf9184201fca978eacbc5",
+  "bytes": 11174,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

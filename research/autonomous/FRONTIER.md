@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2847](experiments/2847-released-old-window-probe-and-return/)
+- Latest study: [2848](experiments/2848-quiet-not-a-time-lease/)
 - Latest consolidation: [284](consolidations/284.md)
-- Latest evidence SHA-256: `408af657b50837304cc285831f17846480373f6a82ad830fe358cb1f4bb796a4`
+- Latest evidence SHA-256: `05ee5379eca3fa54dd6bf5b2e34005ebdb103132b7ecf9184201fca978eacbc5`
 
-A real two-tick gap with paid compound read opens all 94 probes, three for separate read. Retaining information supports only 30 later physical results. No record after exact restore, zero later.
+Quiet observations certify only residual safe windows. Full advance lease gives more; greedy immediate diagnoses break old physically inside plausible short cases.
 
-**Next study 2848:** Replace guaranteed duration with authentic observed release that may end earlier. Price when waiting can certify enough remaining physical time without forecasting, and when real old standby prevents the probe.
+**Next study 2849:** Measure whether an authentic notice of impending physical closure supplies a guaranteed rollback tick without knowing the full release duration; ablate actual motor availability.
