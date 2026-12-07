@@ -1,0 +1,11 @@
+{
+  "ident": 2860,
+  "slug": "earliest-route-surprise-hold",
+  "verdict": "One earliest route per job matches the complete independently feasible hold portfolio; the two-route and robust-search engineering arms add nothing.",
+  "bundle_sha256": "edae116b36eab789e30312308ac47561a010c3476917518a57790d872504599c",
+  "bytes": 17574,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

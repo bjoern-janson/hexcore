@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2859](experiments/2859-real-old-hold-substitute-contention/)
+- Latest study: [2860](experiments/2860-earliest-route-surprise-hold/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `a80f81bf2f0c4ec887e565bdcde8d58617040a9bee27fba7469dd79064286493`
+- Latest evidence SHA-256: `edae116b36eab789e30312308ac47561a010c3476917518a57790d872504599c`
 
-Fifteen matched comparisons lose safe replacement within 20 slides after a real third hold, despite unchanged unrestricted minimum cost.
+One ordinary earliest route matches per-hold oracle for all 136 feasible holds out of 181, with unchanged optimum slide cost, within the nineteen physically productive jobs.
 
-**Next study 2860:** Compare one fixed archive route, two genuine route witnesses and full contingent planning across surprise held suppliers; freeze paired bias-free retrospective/forward comparison before scoring.
+**Next consolidation 286:** Consolidate 2851–2860 with exact canonical replay and the matched retrospective/forward comparison, retaining the mechanical costs and null selection result.
