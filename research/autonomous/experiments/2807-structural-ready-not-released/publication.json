@@ -1,0 +1,11 @@
+{
+  "ident": 2807,
+  "slug": "structural-ready-not-released",
+  "verdict": "Physical shutter separates early structural support from actual old flow.",
+  "bundle_sha256": "3feead143a1b1dcfd475c208c407a2841c824ea3bea1c503514e6dfed6540578",
+  "bytes": 304954,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
