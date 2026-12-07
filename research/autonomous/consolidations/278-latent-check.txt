@@ -1,0 +1,6 @@
+fifo 160 0 120 120 120
+express 304 20 218 226 226
+drop 304 106 106 120 120
+blocked 304 0 120 120 120
+stale 320 12 228 228 240
+All 1,392 paired scopes accounted for, including every negative control and stale-value alternative.

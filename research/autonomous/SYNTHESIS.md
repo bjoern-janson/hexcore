@@ -483,3 +483,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### A valid invariant can conceal missing service
 [Consolidation 277](consolidations/277.md) confirms the distinction in two independently specified media. In conservative particle flow, preserving a trajectory can permit a real later turn but not timely continued service. In a self-stabilizing ring, keeping exactly one owner can still hide a skipped new member or the wrong rightful owner. Ordinary relative coding faithfully reduces nominal storage from six to four bits under a lawful relation, but safe update grouping and off-invariant recovery must be priced separately.
+
+### A mechanism can be removed under one action set and become necessary under another
+[Consolidation 278](consolidations/278.md) eliminates grouped writes under the original 2K transitions with ordinary Gray coding, but a new direct shortcut revives atomicity. A causal old report can eliminate a separate marker or return carrier, but only where delivered output actually closes the lease envelope. Weakening ordering and custody requires a real unused-right bit or allowed transport bound; stale identity can still defeat the bit. Production and later availability remain independent.

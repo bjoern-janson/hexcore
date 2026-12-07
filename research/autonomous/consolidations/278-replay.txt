@@ -1,0 +1,11 @@
+2771 b39b22eef612a2684ed55d521ec97df3baa069dc Independent bit decoding and ring counter replay verify 2,528 one-bit intended transitions on the Gray cycle, every exposed partial write and each corruption.
+2772 b41fd2c0627c3b6c33a3b8229c82bb066f44c766 Independent exhaustive induced vertex-subset check proves Q4 max eight; explicit Q5 cycles validate minimal width for lengths 10, 12 and 14.
+2773 0e5c887cd0b007147049d9cc1161595d28e92f40 Independent pairwise indistinguishability check confirms all 19,440 hidden worlds and final one-slot action sets.
+2774 dccc944a9e7e8c03f1921b3d4025e5aa764111ca Independent arrival-order and conservation calculation verifies all 108 contexts and each observer class.
+2775 82863285b3a628f05b9ce6a57f93745cbac788e3 Independent commitment inequalities, shared-lane intervals and quarantine conservation verify all 216 contexts and all matched control choices.
+2776 5be8984818083165f3401dbc12129a713699673e Independent interval feasibility and literal policy replay verify every emitted choice and maximal contingent score in 576 worlds per notice regime.
+2777 47aaf3296568baada57e687f10ff99895c5e6932 Independent exclusive expiry and delivery interval calculation verify 108 configurations, all legal schedules and original stock conservation.
+2778 17e2a3dc7eb98733c6b296842f24b58e22cd2ae4 Independent extremal arrival proof and every actual fallback/effect verify across 5,040 contexts and 42,680 worlds.
+2779 e9d3f9e1d2e0801dd9f167f53a2ce5c7c3add0ce Independent integer queue recurrence and duplicate/false-old-report checks verify all 1,392 worlds.
+2780 22074815bb15c44e8dd09354813da0229556a703 Independent pairwise observation proof retains all 1,392 original worlds and complete eligible stale-value alternatives.
+Verified 10 pinned files; all ten independent archive replays passed.
