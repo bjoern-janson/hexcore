@@ -1,0 +1,207 @@
+{
+  "base": "3641c4623161f32eed8efc7ae687e148a2945bbc",
+  "tree": "0fb5bb899a9cef686403c25b909299b2819a372e",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3071-native-minimum-code-for-contingent-correction/PROTOCOL.md",
+      "git_blob_sha1": "ccb513aa77172ed4e4cdc75f5cc7c5088ecc111e"
+    },
+    {
+      "path": "research/autonomous/experiments/3071-native-minimum-code-for-contingent-correction/README.md",
+      "git_blob_sha1": "e7b6fe1a0895ea729395ce3bdb659db5267096fc"
+    },
+    {
+      "path": "research/autonomous/experiments/3071-native-minimum-code-for-contingent-correction/checks.json",
+      "git_blob_sha1": "39561e59f256c603ccd1ba8d768e0d6709b0d891"
+    },
+    {
+      "path": "research/autonomous/experiments/3071-native-minimum-code-for-contingent-correction/evidence.zip",
+      "git_blob_sha1": "53dca0e10636c43fd5d3f0bca431bac6d54b1405"
+    },
+    {
+      "path": "research/autonomous/experiments/3071-native-minimum-code-for-contingent-correction/publication.json",
+      "git_blob_sha1": "b7272770f7b6da09c9943ecbc239e224ecd66844"
+    },
+    {
+      "path": "research/autonomous/experiments/3072-native-physically-writable-option-code/PROTOCOL.md",
+      "git_blob_sha1": "cf0c798133ee1d777e615595b567aacdb11cbe95"
+    },
+    {
+      "path": "research/autonomous/experiments/3072-native-physically-writable-option-code/README.md",
+      "git_blob_sha1": "6ba8b41f70a8bd569c1b1b013b48d7a48c399fc7"
+    },
+    {
+      "path": "research/autonomous/experiments/3072-native-physically-writable-option-code/checks.json",
+      "git_blob_sha1": "f56729ce48d8f5fb0bbf5fde517aae13e0af8fc3"
+    },
+    {
+      "path": "research/autonomous/experiments/3072-native-physically-writable-option-code/evidence.zip",
+      "git_blob_sha1": "3946ee6f5247d0ade8cdd4b9005ef65e7baefbee"
+    },
+    {
+      "path": "research/autonomous/experiments/3072-native-physically-writable-option-code/publication.json",
+      "git_blob_sha1": "2e6249de5c759f91a54481d6b4933984c608c278"
+    },
+    {
+      "path": "research/autonomous/experiments/3073-native-online-writer-phase-control/PROTOCOL.md",
+      "git_blob_sha1": "7f05529b1f351096a4805c499788ee1fc41b9589"
+    },
+    {
+      "path": "research/autonomous/experiments/3073-native-online-writer-phase-control/README.md",
+      "git_blob_sha1": "80613592928f9a709b58cf0e57548f94f10432fd"
+    },
+    {
+      "path": "research/autonomous/experiments/3073-native-online-writer-phase-control/checks.json",
+      "git_blob_sha1": "abc1eaec8c1241ffec2bc74cf588f7cd09637a0c"
+    },
+    {
+      "path": "research/autonomous/experiments/3073-native-online-writer-phase-control/evidence.zip",
+      "git_blob_sha1": "1df367115ebbff56ea8c8775cf0f8e3d4f256dcf"
+    },
+    {
+      "path": "research/autonomous/experiments/3073-native-online-writer-phase-control/publication.json",
+      "git_blob_sha1": "13d5effec622a41ddb9641251908e039adcfd9d2"
+    },
+    {
+      "path": "research/autonomous/experiments/3074-native-information-spends-constructive-work/PROTOCOL.md",
+      "git_blob_sha1": "9341fd00284c1ce19446b466fe23a693a3ad4e7a"
+    },
+    {
+      "path": "research/autonomous/experiments/3074-native-information-spends-constructive-work/README.md",
+      "git_blob_sha1": "1d717487b87ea0a1aac390a7cea18b98e53bb891"
+    },
+    {
+      "path": "research/autonomous/experiments/3074-native-information-spends-constructive-work/checks.json",
+      "git_blob_sha1": "7e4848950387b288166cd6e073942865348fa1b0"
+    },
+    {
+      "path": "research/autonomous/experiments/3074-native-information-spends-constructive-work/evidence.zip",
+      "git_blob_sha1": "635bdf2a7da2614d4a6a66cff5be97dc66437a26"
+    },
+    {
+      "path": "research/autonomous/experiments/3074-native-information-spends-constructive-work/publication.json",
+      "git_blob_sha1": "adc105e9aff7b4ef5445b7e28129f8594d7865cc"
+    },
+    {
+      "path": "research/autonomous/experiments/3075-native-true-meter-wrong-scope/PROTOCOL.md",
+      "git_blob_sha1": "1277722ad33568f2bc642e51a82e8d86e8d01e6b"
+    },
+    {
+      "path": "research/autonomous/experiments/3075-native-true-meter-wrong-scope/README.md",
+      "git_blob_sha1": "41842997a31e42d43ea1f6b28ea3e67c5cd23010"
+    },
+    {
+      "path": "research/autonomous/experiments/3075-native-true-meter-wrong-scope/checks.json",
+      "git_blob_sha1": "73b48ac164d5dab91964bc314b07eed42b5f2d60"
+    },
+    {
+      "path": "research/autonomous/experiments/3075-native-true-meter-wrong-scope/evidence.zip",
+      "git_blob_sha1": "85a3f6737f212b8661b5f6314e85d305679ce323"
+    },
+    {
+      "path": "research/autonomous/experiments/3075-native-true-meter-wrong-scope/publication.json",
+      "git_blob_sha1": "343ecaf19ee9c2d15436ba69be1926e4b9fd1395"
+    },
+    {
+      "path": "research/autonomous/experiments/3076-native-embodied-scope-prearmed-ports/PROTOCOL.md",
+      "git_blob_sha1": "f660d2fd9eee485984814a807f0586eb9ccffc36"
+    },
+    {
+      "path": "research/autonomous/experiments/3076-native-embodied-scope-prearmed-ports/README.md",
+      "git_blob_sha1": "35c7ec0d2e6950b29e1696139a185184cc5039d0"
+    },
+    {
+      "path": "research/autonomous/experiments/3076-native-embodied-scope-prearmed-ports/checks.json",
+      "git_blob_sha1": "8c7b0f54bb5c63b5cd8bbc2e999089a1c29cfd24"
+    },
+    {
+      "path": "research/autonomous/experiments/3076-native-embodied-scope-prearmed-ports/evidence.zip",
+      "git_blob_sha1": "c895a8893794aaeda89f6b0b6aa2531b9f7389e0"
+    },
+    {
+      "path": "research/autonomous/experiments/3076-native-embodied-scope-prearmed-ports/publication.json",
+      "git_blob_sha1": "abdd2c19db335416cec803fd8fdb520890a4d113"
+    },
+    {
+      "path": "research/autonomous/experiments/3077-native-consumed-ready-scope-held-action/PROTOCOL.md",
+      "git_blob_sha1": "748ae396837aee983f234a2edc576bfb7dfa9bcd"
+    },
+    {
+      "path": "research/autonomous/experiments/3077-native-consumed-ready-scope-held-action/README.md",
+      "git_blob_sha1": "1a9bb3930384f90b6ff996f926707bdbcd161116"
+    },
+    {
+      "path": "research/autonomous/experiments/3077-native-consumed-ready-scope-held-action/checks.json",
+      "git_blob_sha1": "5d2e6d81fd836caa60b421f0634df86ed1e56acd"
+    },
+    {
+      "path": "research/autonomous/experiments/3077-native-consumed-ready-scope-held-action/evidence.zip",
+      "git_blob_sha1": "624ddcbd31c89279459ef38bbc010617096c7aa3"
+    },
+    {
+      "path": "research/autonomous/experiments/3077-native-consumed-ready-scope-held-action/publication.json",
+      "git_blob_sha1": "f6220757c321fca2f1ce118f332a4dbe37152672"
+    },
+    {
+      "path": "research/autonomous/experiments/3078-native-occupied-action-as-code/PROTOCOL.md",
+      "git_blob_sha1": "3777a665b509ad981c5441dfd04728ae457614d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3078-native-occupied-action-as-code/README.md",
+      "git_blob_sha1": "ba85651e163270df3b3b6a10ef1f6634e2066ca7"
+    },
+    {
+      "path": "research/autonomous/experiments/3078-native-occupied-action-as-code/checks.json",
+      "git_blob_sha1": "cc5ff2b6033b8f324c3f5462f40bfe9f51c0e0dc"
+    },
+    {
+      "path": "research/autonomous/experiments/3078-native-occupied-action-as-code/evidence.zip",
+      "git_blob_sha1": "c7c5b81e2bfcf5539926382bbd98c4d5ad78a06b"
+    },
+    {
+      "path": "research/autonomous/experiments/3078-native-occupied-action-as-code/publication.json",
+      "git_blob_sha1": "163cc748433f3ac2c8de4e9fdb3265ac80a8cd02"
+    },
+    {
+      "path": "research/autonomous/experiments/3079-native-live-relocation-scope-covariance/PROTOCOL.md",
+      "git_blob_sha1": "449364721249275c3e662c03e4dc044501b923cd"
+    },
+    {
+      "path": "research/autonomous/experiments/3079-native-live-relocation-scope-covariance/README.md",
+      "git_blob_sha1": "078c88f688b45bd985327594a8d78f3b85a48c60"
+    },
+    {
+      "path": "research/autonomous/experiments/3079-native-live-relocation-scope-covariance/checks.json",
+      "git_blob_sha1": "276cfbd94c5eaafe0a01e25f20f3143a80cb15d0"
+    },
+    {
+      "path": "research/autonomous/experiments/3079-native-live-relocation-scope-covariance/evidence.zip",
+      "git_blob_sha1": "bcf09de37e58613758cee9072d5467d384d96981"
+    },
+    {
+      "path": "research/autonomous/experiments/3079-native-live-relocation-scope-covariance/publication.json",
+      "git_blob_sha1": "3d516d139658df5fef7c0f85971ab243514395d1"
+    },
+    {
+      "path": "research/autonomous/experiments/3080-native-two-held-old-placement-scope/PROTOCOL.md",
+      "git_blob_sha1": "bba81a96cd6b20c33ca4d873508841fc6b5aca37"
+    },
+    {
+      "path": "research/autonomous/experiments/3080-native-two-held-old-placement-scope/README.md",
+      "git_blob_sha1": "4bf3bcc10c16cb6d32968e946179d237ec7a7218"
+    },
+    {
+      "path": "research/autonomous/experiments/3080-native-two-held-old-placement-scope/checks.json",
+      "git_blob_sha1": "daaa7d43c68979ee48ac87b181316f646a1e7871"
+    },
+    {
+      "path": "research/autonomous/experiments/3080-native-two-held-old-placement-scope/evidence.zip",
+      "git_blob_sha1": "07f2d8e3290e9fe3b546dbec8da3f3128cba89bc"
+    },
+    {
+      "path": "research/autonomous/experiments/3080-native-two-held-old-placement-scope/publication.json",
+      "git_blob_sha1": "a555ad22ce56f4f938408f0c66fdb0e86da344ad"
+    }
+  ],
+  "count": 50
+}

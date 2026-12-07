@@ -1,0 +1,11 @@
+3071 53dca0e10636c43fd5d3f0bca431bac6d54b1405 Independent explicit world sets and physical-action policy verify 220752 winning-belief decisions and exact minimum covers.
+3072 3946ee6f5247d0ade8cdd4b9005ef65e7baefbee Independent code-partition-first enumeration verifies 51,840 minimum physically writable labels across 25,920 paired policy cases.
+3073 1df367115ebbff56ea8c8775cf0f8e3d4f256dcf Independent code coarsenings and true bitstream transition replay: 25056 model-scope fields.
+3074 635bdf2a7da2614d4a6a66cff5be97dc66437a26 Independent per-leaf physical cost and finite cover checks 20736 records; budget gauge reduces adaptive code in 38 matched settings.
+3075 85a3f6737f212b8661b5f6314e85d305679ce323 Independent explicit meter-compatibility and actual reserve cover verify 6912 outcome records.
+3076 c895a8893794aaeda89f6b0b6aa2531b9f7389e0 Independent explicit physical action pairs and late-shape observation classes verify 2,560 verdicts.
+3077 624ddcbd31c89279459ef38bbc010617096c7aa3 Independent exact first-role binding and explicit post-use observation classes verify 122,640 safety predicates and minimum code sizes.
+3078 c7c5b81e2bfcf5539926382bbd98c4d5ad78a06b 576 exact minima and all claimed primary cell partitions independently verified by late response plans, mask unions and breadth-first cover
+3079 bcf09de37e58613758cee9072d5467d384d96981 160 exact replay-independent minima checked with literal old transfer histories, both held response orders, and maximal-cell cover
+3080 07f2d8e3290e9fe3b546dbec8da3f3128cba89bc 4608 exact late-scope results checked by independent legal-old-history grouping and two-port matching; each returned policy witness validated
+Verified 50 pinned files; all ten independent archive replays passed.

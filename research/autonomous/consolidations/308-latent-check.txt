@@ -1,0 +1,2 @@
+retrospective visible, hidden 36 30
+72 verdicts checked by an independent command-intersection derivation
