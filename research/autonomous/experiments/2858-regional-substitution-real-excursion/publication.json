@@ -1,0 +1,11 @@
+{
+  "ident": 2858,
+  "slug": "regional-substitution-real-excursion",
+  "verdict": "Full continuous region serves 19/291 paired jobs by 20 slides; unrestricted 67; fixed inner zero. Geometry explains the difference.",
+  "bundle_sha256": "14e4bb706283b3251a1d192957b31106c3b277875ef62da6662ba3269c40317f",
+  "bytes": 11200,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
