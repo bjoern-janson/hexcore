@@ -1,0 +1,11 @@
+{
+  "ident": 3163,
+  "slug": "native-signed-contact-restores-live-and-family",
+  "verdict": "One true signed single-target gate plus existing swap realizes all 1440 live AND-preserving functions; physical swap cut requires two in bounded menu. Ordinary exact ties.",
+  "bundle_sha256": "4eb1e5d6c1571732e81bb45048a8892e361f39219c1c1cb2bfee3bc1009c0c6f",
+  "bytes": 15413,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
