@@ -1,0 +1,11 @@
+{
+  "ident": 2693,
+  "slug": "moving-inline-support",
+  "verdict": "Scoped temporal vacancy; moving harms matched routes; conventional time-expansion ties",
+  "bundle_sha256": "1dd4a8568923138bf3c7d2bca3b057ab0fc44df7426cc85cb882fe002178141b",
+  "bytes": 140284,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

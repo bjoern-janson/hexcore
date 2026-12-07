@@ -3108,3 +3108,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2690 | Real kernel rescope | Transported current safe basis suffices for unchanged obligations, but later actual new role makes otherwise unused frame evidence relevant. Ordinary matches. |
 | 2691 | Earned joint occupancy | Independent local work grows ordinary distal routes when mounts stay free; real old seat occupancy eliminates tight composition. |
 | 2692 | Inspection handoff | Real early mount frees an old edge only for routes not obstructed by its new seat; inline can lose old options without adding new ones. |
+| 2693 | Moving inline support | Independently needed old motion can create genuine vacancies, but swept reservations close other routes; ordinary time-expanded planning ties. |
