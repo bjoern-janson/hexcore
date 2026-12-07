@@ -1,0 +1,11 @@
+{
+  "ident": 3008,
+  "slug": "native-retie-reversible-prep-bound",
+  "verdict": "Same images2016, incomplete actual role288; theorem cancels safe reversible pre/post work if physical repertoire unchanged.",
+  "bundle_sha256": "e9dc0642a20570bfb10326ea0184a3fc849b6fb1303afc30a37cde4715b3855d",
+  "bytes": 28828,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
