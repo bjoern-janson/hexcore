@@ -1,0 +1,2 @@
+# Study 3179 — What real sensing schedule identifies two prepared pairs in time?
+Use Study 3178's physically disjoint equal-pair guarantee. Measure minimum worst-case number of native comparison ticks to actually choose two compatible pairs, compare adaptive versus fixed comparison sequences, and check when genuine parallel sensor capacity or honest pair/scope restrictions alter the frontier. The old carriers remain unobserved values until actual comparisons; a result is useful only if both physical outputs can really engage without sharing a carrier.

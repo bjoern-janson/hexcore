@@ -1,0 +1,11 @@
+{
+  "ident": 3179,
+  "slug": "native-two-pair-sensing-time-and-disjoint-surfaces",
+  "verdict": "Complete five-site old receipt matching needs three adaptive or four fixed serial comparisons, two paid disjoint surfaces give two ticks.",
+  "bundle_sha256": "7e390f9f9a41c8ff83691a9065985a59b04ca98cde22c79de6be41ba5072f426",
+  "bytes": 7775,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
