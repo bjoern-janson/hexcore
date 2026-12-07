@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2844](experiments/2844-equal-authority-retains-or-merges/)
+- Latest study: [2845](experiments/2845-reflected-rail-observable-latent-phase/)
 - Latest consolidation: [284](consolidations/284.md)
-- Latest evidence SHA-256: `8d24a1a920bfdd283477464eaa4dfd0e1870ea2f2941d001c4a22bec3ad6e68e`
+- Latest evidence SHA-256: `d7045afef22e02ceef304a023bc5f4abf54bb497433a01712005534e867837f3`
 
-Matched ordinary refusal alone does not save hidden phase under the cheapest immediate objective. Paid distinction preservation raises held reach and reduces some old success. The conventional endpoint envelope is farther ahead.
+A real rebound rail retains latent distinctions invisible in terminal pose, but its extra phase and physical read must be priced. Basic invertibility does not prevent merges under differing real interactions.
 
-**Next study 2845:** Replace destructive hard-stop contact with an ordinary physically reversible rebound path. Price the orientation state and readout; test whether eliminating terminal merges is sufficient for live transfer.
+**Next study 2846:** Try an actual safe common movement to reveal a needed orientation without a separate sensor. Require continued old service plus new physical output and real restoration; distinguish knowledge from reachable action.

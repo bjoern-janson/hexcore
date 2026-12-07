@@ -1,0 +1,11 @@
+{
+  "ident": 2845,
+  "slug": "reflected-rail-observable-latent-phase",
+  "verdict": "Rebound finishes with no visible terminal separation in complete histories but positive retained phase, and material interventions/read authority remain necessary.",
+  "bundle_sha256": "d7045afef22e02ceef304a023bc5f4abf54bb497433a01712005534e867837f3",
+  "bytes": 98411,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
