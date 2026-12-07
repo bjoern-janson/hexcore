@@ -1,0 +1,5 @@
+# Study 3106 — A true invalidation is not timely just because it happened
+
+With no current refresh, stale faces give 720 false accepts and 720 false rejects. A real installed scoped trace reduces false accepts to 402 at immediate release and 40 at three ticks of lead; the immediate stronger factory trace still has 402, and needs three ticks to eliminate them in that family. Instant scoped clear has zero false accepts but 788 false rejects, compared with 1,056 false rejects for rejecting all lanes. These are exact over the frozen changed-input endpoints. A local negative marker is no substitute for the missing true current response.
+
+Causal local refresh helps recovery, but a trace cut still raises the installed-scope false accepts from 51 to 166 even with three lead ticks and matched actual refresh. Ordinary same-trace invalidation matches exactly. Transmissions and installed trace segments are charged independently, with simultaneously usable per-source signaling assumed for this fixture; it does not establish that one physical shared lane has enough bandwidth. The next comparison supplies explicit finite native queue capacity.

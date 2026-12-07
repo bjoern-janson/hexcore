@@ -1,0 +1,11 @@
+{
+  "ident": 3106,
+  "slug": "native-causal-revocation-of-stale-tokens",
+  "verdict": "Ordinary timely scope-specific actual revocation trades stale false accepts for misses; installed trace delay, cut and topology remain.",
+  "bundle_sha256": "295933bc05a335d8356594a772dc42a0547cd254b38d01989621ac3c1fb16802",
+  "bytes": 149374,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
