@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3343](experiments/3343-native-common-unknown-origin-is-safe-independent-rebase-is-not/)
+- Latest study: [3344](experiments/3344-native-docking-repairs-old-reference-only-through-real-coupling/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `f67322bc04692df4121224284452e79f3672fb47c0b0e806fcd8eaef97491526`
+- Latest evidence SHA-256: `f151462c29456dd517dbc4754e16c0ddc48441e7d2a942100f300dcccea9dda7`
 
-All 29688 common-origin histories are recoverable with no absolute origin read. Independent reference eliminates guarantees in 84 cut families; a truthful unsigned mismatch still leaves 20 ambiguous, while signed correspondence or authentic one-way rebase guarantees all.
+Phase-correct coupled docking restored all 22520 timely genuine mismatches without separate signed read. Live-only shift restored none; uncorrected linkage restores 9552. Pinned old pose defeats movement but not ordinary signed observation and authorized pointer write.
 
-**Next study 3344:** Test whether real ordinary contact at a future common phase can reacquire the needed signed relative alignment without reading either absolute origin, and whether the same actual visit that writes the archive can make it available in time. Compare literal dual-coordinate measurement, authentic scoped relative contact and a paid separate replay; do not assume future rendezvous.
+**Next study 3345:** Test whether real incumbent-held auxiliary custody can supply the needed alignment without moving the pinned old member. Compare a true current spare witness being actually tracked, an old parked earlier position, incorrectly assumed common orientation, and matched conventional signed read/write, charging real physical copy and time.

@@ -1,0 +1,2 @@
+# Study 3344 — Physical re-alignment repairs a captured reference only if the archive is really coupled
+Reuse the live two-frame medium and earlier B capture. At an actual shared phase rendezvous allow the companion reference to realign with the A frame. Test whether a mechanical transfer of that actual displacement can replace a separate signed observation and write, while preserving old duties, and when moving the live reference only is insufficient.

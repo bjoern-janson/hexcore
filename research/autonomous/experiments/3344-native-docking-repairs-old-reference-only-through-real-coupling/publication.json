@@ -1,0 +1,11 @@
+{
+  "ident": 3344,
+  "slug": "native-docking-repairs-old-reference-only-through-real-coupling",
+  "verdict": "Moving a live origin does not repair earlier retained data unless the pointer really moves",
+  "bundle_sha256": "f151462c29456dd517dbc4754e16c0ddc48441e7d2a942100f300dcccea9dda7",
+  "bytes": 10427,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
