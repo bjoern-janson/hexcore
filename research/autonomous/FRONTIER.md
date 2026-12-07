@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2748](experiments/2748-baba-scoped-rule-interference/)
+- Latest study: [2749](experiments/2749-baba-shared-word-atomic-switch/)
 - Latest consolidation: [274](consolidations/274.md)
-- Latest evidence SHA-256: `85732fdb35296ca5b4f16b1198f0ae43e0af3ac64c8811dd3395d1475be12c8b`
+- Latest evidence SHA-256: `e92dd6536bc09fc10b8f6ff1af91ca6ec6ba32b6b6e1a1db920b3e5e0de99763`
 
-A visibly unchanged broad phrase can lose actual coverage under upstream colored scoping; two distinct protected roles defeat serial editing, ordinary union and separately paid authority delineate the case.
+One actually moved syntax token coactivates two genuinely protecting rules in an aligned synthetic junction; no success survives broken physical access or unsupported logical semantics.
 
-**Next study 2749:** Test whether one real motion of a shared syntax tile can cause genuine two-rule activation while preserving both earlier protections from start to finish, against separate physical pieces and lost geometry.
+**Next study 2750:** Require actual independently useful earlier deliveries to supply the eligible color terms; test the shared syntax assembly when late target is unknown and preserve the frozen C275 latent comparison.
