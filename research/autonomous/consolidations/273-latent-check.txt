@@ -1,0 +1,2 @@
+Two pinned 64-scope comparisons independently checked. Old counts: retro 49→53, forward 49→49.
+Zero joint opportunities in all arms is an exact assay floor: every admissible first settled configuration isolates site 3.
