@@ -1,0 +1,11 @@
+{
+  "ident": 3017,
+  "slug": "native-provisional-receipt-rollback-defeat",
+  "verdict": "No success for 288 true misaccepted prefixes even where one physical grace release available, with original old H8. Timing vs geometry next.",
+  "bundle_sha256": "79ca79ef4e46008967cfa01fd3773b852cbe437d69129ce85df05aae32058102",
+  "bytes": 16993,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

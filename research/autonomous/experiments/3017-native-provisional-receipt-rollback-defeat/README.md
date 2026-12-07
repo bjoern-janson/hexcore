@@ -1,0 +1,5 @@
+# Study 3017 — Reopening a mistaken receipt did not restore timely joint service
+
+Across 288 shortest actual false-acceptance states, none finished even with real provisional grace, one allowed release, and exact subsequent scoped routing while the genuine earlier courier still had its original H8 deadline. This is a strong **negative** for this continuation, not a proof physical reopening never helps. The correct old output may already have insufficient time, the sampled prefix could already have been doomed, and actual release cannot recover those resources. Allowing a prior receipt to depend on the result closes even the mechanical release option. No actual already-final delivery is moved by the model.
+
+A separate literal verifier reconstructed the physical first false events and the full post-prefix state graph under every permitted release authority/grace. The next check should detach spent timing from actual irreversible geometry rather than add more grant widths here. Run `sh replay.sh` (Python 3 only).
