@@ -1,0 +1,11 @@
+{
+  "ident": 3071,
+  "slug": "native-minimum-code-for-contingent-correction",
+  "verdict": "Empty pair-conflict graph can still require three code states for single repair; two held paid diagnostic two states; physical cut can defeat exact.",
+  "bundle_sha256": "11dc3e898931b488d736f04f58f874eab06225aba2488145b7a418b0ef9f8282",
+  "bytes": 13030,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
