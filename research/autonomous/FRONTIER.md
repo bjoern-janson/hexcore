@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3370](experiments/3370-native-one-actual-worn-seat-cue-resolves-single-move-conflict/)
+- Latest study: [3371](experiments/3371-native-successful-trace-does-not-certify-portable-action/)
 - Latest consolidation: [337](consolidations/337.md)
-- Latest evidence SHA-256: `5d644103ce639c7c6ce29597f65f254a4843124040715521ce75274e19c272c7`
+- Latest evidence SHA-256: `0da1eabae848364150194f711eb23913970e58d0e1f8d3b9c49e59f038bea054`
 
-A small cue and no history can implement a complete finite control policy in the original family, but the same reach fails on genuinely new roles. Even with one currently live move, upcoming true maintenance can decide whether waiting is essential.
+In held-out cycle cases the vote over successful observed random trials raises completion from 1272 to 1432 of 1488, yet 52 of 160 genuine positive local action/key pairs fail at another independently viable history sharing the same observation.
 
-**Next study 3371:** Audit learning from actual past successful and failed service trajectories without oracle-safe local labels, separating genuine observed success from reproducibility and physically runnable later policies. Then test persistent transfer without free resets or preassigned future relevance.
+**Next study 3372:** Use the frozen continuously mutable battery without any free physical reset between actual episodes. Compare identical real experienced outcomes and persistence, truly held-out old orientation changes, and same-physical-state ordinary informed benchmark rather than silently changing available resources.

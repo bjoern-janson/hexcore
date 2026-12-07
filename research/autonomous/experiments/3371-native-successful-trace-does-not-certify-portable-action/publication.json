@@ -1,0 +1,11 @@
+{
+  "ident": 3371,
+  "slug": "native-successful-trace-does-not-certify-portable-action",
+  "verdict": "A successful old trace can teach a useful action without making it safe elsewhere",
+  "bundle_sha256": "0da1eabae848364150194f711eb23913970e58d0e1f8d3b9c49e59f038bea054",
+  "bytes": 112019,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

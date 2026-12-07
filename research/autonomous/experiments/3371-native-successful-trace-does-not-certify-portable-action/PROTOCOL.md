@@ -1,0 +1,2 @@
+# Study 3371 — Does a successful old trajectory teach a reusable right to act?
+Close the supplied-policy line with a bounded experience audit before adding developmental machinery. Test whether a local recorder can learn portable action authority from physically executed successful old episodes, rather than receiving oracle labels of which actions are safe. Distinguish observed success in one world, usefulness in another and a genuine causal guarantee.
