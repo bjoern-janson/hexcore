@@ -1,0 +1,11 @@
+{
+  "ident": 3331,
+  "slug": "native-old-restoring-traces-retain-a-future-gear-effect",
+  "verdict": "A restoring old trajectory can hide five distinct future callable effects",
+  "bundle_sha256": "4147a5886d7cf2b8ff2a2fe21bc1a1b74ef282cf547cbdaec55b01f197a7d799",
+  "bytes": 12870,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
