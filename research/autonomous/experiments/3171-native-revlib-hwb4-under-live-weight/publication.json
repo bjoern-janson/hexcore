@@ -1,0 +1,11 @@
+{
+  "ident": 3171,
+  "slug": "native-revlib-hwb4-under-live-weight",
+  "verdict": "Independently authored hwb4 admits exact 24-tick live weight wire-local result. Separate physically weight-compatible odd foil exposes true gate-library obstruction.",
+  "bundle_sha256": "ae66c80fca129fff004fda0da2e736bda9b33e74dabaeae4811ef1f95e193165",
+  "bytes": 10393,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
