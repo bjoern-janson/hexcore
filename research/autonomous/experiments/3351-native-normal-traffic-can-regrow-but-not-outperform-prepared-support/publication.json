@@ -1,0 +1,11 @@
+{
+  "ident": 3351,
+  "slug": "native-normal-traffic-can-regrow-but-not-outperform-prepared-support",
+  "verdict": "Required old traffic regrows loaded motion, but ordinary fixed preparation remains stronger",
+  "bundle_sha256": "cee3f5ea69494edaf3c040635f225019e65ddf90ba03ee60fa9b60247803002e",
+  "bytes": 11709,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

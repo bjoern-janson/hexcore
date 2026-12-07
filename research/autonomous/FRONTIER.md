@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3350](experiments/3350-native-reopened-switch-needs-original-material-difference/)
+- Latest study: [3351](experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/)
 - Latest consolidation: [335](consolidations/335.md)
-- Latest evidence SHA-256: `b76669505b32bccac6c5645508777df7af13e0e13058670aea84bab58097c1be`
+- Latest evidence SHA-256: `cee3f5ea69494edaf3c040635f225019e65ddf90ba03ee60fa9b60247803002e`
 
-Compaction is safe under genuinely closed action boundaries. When a boundary can reopen, restoring the old difference requires independently available historical custody or a true movement ledger, not merely a current conserved total.
+In 864 genuine lesion cases, old service remains feasible in 576. Subsequent required old trips expand loaded reach in 240, with no larger occupied footprint in 144; the stronger preselected ordinary fixed baseline still wins summed tests at all three horizons.
 
-**Next study 3351:** Transfer into an independently constituted persistent operating medium. Ask whether actual required old work creates a reusable new executable right for a novel concurrent duty without a hidden relevance label; compare matched ordinary control and physical operation formation, and freeze a defeat rule before simulation.
+**Next study 3352:** Resolve whether genuine equally cheap old traffic route alternatives can open a broader held-out repertoire without extra old strokes or future task knowledge. Compare arbitrary shortest choice, purely local proportional old-path tie policy, exact attainable ordinary envelope and fixed preinstall under actual footprint.
