@@ -3446,3 +3446,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3028 | Command reference is not named identity | Actual stable undo succeeds with prior contact, independent reassociation defeats. | [Study](experiments/3028-native-relational-physical-undo/) |
 | 3029 | Actual receiver mark can follow the body | Stable prior address fails genuine rewire; physically retained tag restores bounded undo. | [Study](experiments/3029-native-carried-physical-reference/) |
 | 3030 | Two authentic marks do not meet short ordered undo | Rewired all marker arms0 vs exact locator12 joint under actual holds. | [Study](experiments/3030-native-two-mark-order-and-hold/) |
+| 3031 | True keyed contact still cannot repair short sequential rewire | All local arms 0/48 rewired joint; exact locator same actuator 12/48. | [Study](experiments/3031-native-keyed-ordered-contact-defeat/) |

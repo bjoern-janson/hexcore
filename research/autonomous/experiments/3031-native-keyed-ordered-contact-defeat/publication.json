@@ -1,0 +1,11 @@
+{
+  "ident": 3031,
+  "slug": "native-keyed-ordered-contact-defeat",
+  "verdict": "96 verified families. True keyed local actuation matches separate read plus pulse exactly; 0 rewired joint while exact locator admits 12.",
+  "bundle_sha256": "8a0e926b88a10243a2e2cf0eb8279defbd40b24c1a358cd29fc399f198f9a471",
+  "bytes": 10256,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
