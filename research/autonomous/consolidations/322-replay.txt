@@ -1,0 +1,11 @@
+3211 8d3fc4b87fa7a473bf6145c4296dd61db1acd794 8192 whole histories and 1728 actual simultaneous role/supply cases checked independently using disjoint literal paths
+3212 ac84881b54c1fcf8d30a2b64fac16f09cbd0aea5 32768 literal cargo/homing trajectories verified; actual out-and-back clock and mate geometry retained
+3213 f894d71f462e4bfbaeb80955a863a8faab1a86f9 983040 literal stock histories verified, with clip custody, exact stock, warm closed branches and paid clock
+3214 4f5d08159bb36c1b3cfc23bf3189aa724a8af5ef 209772 literal starting-state pairs independently audited by reverse product reach, including measured real distinguishing traces
+3215 df0aadf582b1296ea969aa9d8b02deda4fde5a42 Eight exact causal value functions, full endpoint score accounting and 5832 literal bounded histories independently audited
+3216 8502b33cd4dda2af9d2e7edea962c638e698693f All eight exact retrospective unions, causal option/scalar/passing-history optima and any forced short conflict independently verified
+3217 0dc29c4f62cc3129c68ce125b7b9a9797ce45b45 26 literal physical hinge states independently verified over the full post-role table; actual branch exclusivity confirmed
+3218 fae8c2ed017e06b9a037ed4d1bef80bde22c0286 Independent actual-set stocks verify exact causal objectives of all six policies and every concrete archive witness
+3219 9ccc77d2becba26a29fa92c3dd1b65d9a90a65c6 Exact paired physical/canonical shadow recurrences, all joint objectives, and concrete forced losses independently verified
+3220 075c856645b3d9c34cefad51e1c052d610a0e03f 768 exact true physical release offers independently checked, all observation partitions and frozen matched slice verified
+Verified 50 pinned files; all ten independent archive replays passed.

@@ -982,3 +982,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Compulsory co-fire is not freely selectable work. One-shot removes manual cutoff timing but not real rearm or release. Conserved fungible pieces remove identity only if physical fit is sufficient (3203–3205).
 - Correct-looking output cannot establish past service. Real identification alone cannot grant a missing conjugate, address a raw port with a moved body, or power a source destroyed by the new target (3206–3208).
 - Equal output/charge and separately possible futures do not guarantee a shared preparation, and a useful fused clock change does not necessarily remove that obstruction (3209–3210).
+
+## 322: Extra stock is not a guarantee of backward-compatible action
+- Useful old deliveries can seat half-links but not automatically provide complementary routes or active continuous load; detours and genuine late clocks defeat (3211–3212).
+- Local material reuse need not speculate, but prior equivalence can split under a new legal operation and present fit does not ensure future usefulness. Scalar maxima need not imply shared option sets (3213–3216).
+- Deferred local mounting cannot simulate future mobile recourse; automatically forcing the fifth can prevent the exact original path. Isolation with genuine optional release restores lawful simulation instead of inserting a relevance estimator (3217–3219).
+- A full simulation/reference shadow is unnecessary for one audited release guard given actual physical whole shape and clock; partial local data remains incomplete and real additional communication time costs (3220).

@@ -1,0 +1,207 @@
+{
+  "base": "9974da640b78091c95cf6fc8cc55983a71618432",
+  "tree": "be8cc0a847ea360b1f83170ba98ea51ff02111a0",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/PROTOCOL.md",
+      "git_blob_sha1": "e6d3ac7f59d5bdb1e4929bab3940e1cfedbb1356"
+    },
+    {
+      "path": "research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/README.md",
+      "git_blob_sha1": "407128c961d97216355ba0a02e82821c5e6ebc5e"
+    },
+    {
+      "path": "research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/checks.json",
+      "git_blob_sha1": "5b88eab4af31e5ec9b7336bdec9a300c846f4dee"
+    },
+    {
+      "path": "research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/evidence.zip",
+      "git_blob_sha1": "8d3fc4b87fa7a473bf6145c4296dd61db1acd794"
+    },
+    {
+      "path": "research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/publication.json",
+      "git_blob_sha1": "276187ec19311ce689ece14e38afe0fc983e6bd6"
+    },
+    {
+      "path": "research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/PROTOCOL.md",
+      "git_blob_sha1": "778cd0cab4ba8b74aebc5e54bb805c864ed36628"
+    },
+    {
+      "path": "research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/README.md",
+      "git_blob_sha1": "ca6f4af4116df35061ab6c69ccdf284337d48232"
+    },
+    {
+      "path": "research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/checks.json",
+      "git_blob_sha1": "7b3fc7db31539d35db64ddd05d08fc8f49a8bf83"
+    },
+    {
+      "path": "research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/evidence.zip",
+      "git_blob_sha1": "ac84881b54c1fcf8d30a2b64fac16f09cbd0aea5"
+    },
+    {
+      "path": "research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/publication.json",
+      "git_blob_sha1": "de7e83b6d6b70fb61620056f0e94b35a3bf5c7e8"
+    },
+    {
+      "path": "research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/PROTOCOL.md",
+      "git_blob_sha1": "5810f3ab3e19179e27fc756bf6af2877e633cb71"
+    },
+    {
+      "path": "research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/README.md",
+      "git_blob_sha1": "7657f0f65394add4bbaaa655dd9adb15844bb90e"
+    },
+    {
+      "path": "research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/checks.json",
+      "git_blob_sha1": "089af02769367eef21f4c2d185d349483a8a53c9"
+    },
+    {
+      "path": "research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/evidence.zip",
+      "git_blob_sha1": "f894d71f462e4bfbaeb80955a863a8faab1a86f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/publication.json",
+      "git_blob_sha1": "db7d52c70d31d00ef4bd74809815aa94aa381a71"
+    },
+    {
+      "path": "research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/PROTOCOL.md",
+      "git_blob_sha1": "cc623a677819769ce26827bcacc892e9211c5e4f"
+    },
+    {
+      "path": "research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/README.md",
+      "git_blob_sha1": "40d5423d02b330bd0d2ae19b943557a964b1a167"
+    },
+    {
+      "path": "research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/checks.json",
+      "git_blob_sha1": "05148ad03331bc3fc0641071ab8f94703e15a417"
+    },
+    {
+      "path": "research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/evidence.zip",
+      "git_blob_sha1": "4f5d08159bb36c1b3cfc23bf3189aa724a8af5ef"
+    },
+    {
+      "path": "research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/publication.json",
+      "git_blob_sha1": "e91f70e15b5730158d409fb294fe213949832ab1"
+    },
+    {
+      "path": "research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/PROTOCOL.md",
+      "git_blob_sha1": "ac887e80789b1b0ca369c4972d41291d604474aa"
+    },
+    {
+      "path": "research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/README.md",
+      "git_blob_sha1": "1cf562bea278a43d4a0edf86c67e096796e67759"
+    },
+    {
+      "path": "research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/checks.json",
+      "git_blob_sha1": "0f3d022c1529e3778c1e423e79fbd7bb6fc29c6c"
+    },
+    {
+      "path": "research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/evidence.zip",
+      "git_blob_sha1": "df0aadf582b1296ea969aa9d8b02deda4fde5a42"
+    },
+    {
+      "path": "research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/publication.json",
+      "git_blob_sha1": "161589c9ce3e99348e1fbcb34ac3ba0ead5eab25"
+    },
+    {
+      "path": "research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/PROTOCOL.md",
+      "git_blob_sha1": "0773073dc79cdd598b96ff6c4dd69a4b9decb18e"
+    },
+    {
+      "path": "research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/README.md",
+      "git_blob_sha1": "6d65a23e6a064e6d88195730548b50c8c2b70471"
+    },
+    {
+      "path": "research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/checks.json",
+      "git_blob_sha1": "4cc2887e9933b385b6e9a18b9a55f66531f20a0c"
+    },
+    {
+      "path": "research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/evidence.zip",
+      "git_blob_sha1": "8502b33cd4dda2af9d2e7edea962c638e698693f"
+    },
+    {
+      "path": "research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/publication.json",
+      "git_blob_sha1": "327ae915c50a65e825869eac83a838f0f7d0adba"
+    },
+    {
+      "path": "research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/PROTOCOL.md",
+      "git_blob_sha1": "382e0a323062980f5c44c8d4cf49f4bdd8a59254"
+    },
+    {
+      "path": "research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/README.md",
+      "git_blob_sha1": "64ea50341cc7e89d69ec24cbb367eae297c61c3a"
+    },
+    {
+      "path": "research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/checks.json",
+      "git_blob_sha1": "188fbaeec5143c9c647ce03ef71f39c0e691f131"
+    },
+    {
+      "path": "research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/evidence.zip",
+      "git_blob_sha1": "0dc29c4f62cc3129c68ce125b7b9a9797ce45b45"
+    },
+    {
+      "path": "research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/publication.json",
+      "git_blob_sha1": "74da6d8a973f051c625443753feb8983d03ce8ae"
+    },
+    {
+      "path": "research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/PROTOCOL.md",
+      "git_blob_sha1": "a92c7a0a1cfc43d0b473c70d3eb372312aacbfa6"
+    },
+    {
+      "path": "research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/README.md",
+      "git_blob_sha1": "a9690fbe8b701f36d5adf48b9527bea8a8fc4797"
+    },
+    {
+      "path": "research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/checks.json",
+      "git_blob_sha1": "817d10689ce52899669afefacb0b5dc0094a239c"
+    },
+    {
+      "path": "research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/evidence.zip",
+      "git_blob_sha1": "fae8c2ed017e06b9a037ed4d1bef80bde22c0286"
+    },
+    {
+      "path": "research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/publication.json",
+      "git_blob_sha1": "416e36b05898db4b163edc1ce854308086c1aafe"
+    },
+    {
+      "path": "research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/PROTOCOL.md",
+      "git_blob_sha1": "c1c7c6096b3c2f93d5a8f522729f4f7a9fa6fc8d"
+    },
+    {
+      "path": "research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/README.md",
+      "git_blob_sha1": "1fdb5debb51c0bd1f2f668bcada20c5a92946832"
+    },
+    {
+      "path": "research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/checks.json",
+      "git_blob_sha1": "6711f117feb884498760978cbdb5d866b8b28f38"
+    },
+    {
+      "path": "research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/evidence.zip",
+      "git_blob_sha1": "9ccc77d2becba26a29fa92c3dd1b65d9a90a65c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/publication.json",
+      "git_blob_sha1": "f4bf332589bb82a4fd7eeae459d9f922edf16a12"
+    },
+    {
+      "path": "research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/PROTOCOL.md",
+      "git_blob_sha1": "fe7581567d4ff1f6a715d8a6dbacd42ccde3e749"
+    },
+    {
+      "path": "research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/README.md",
+      "git_blob_sha1": "e32c28e2f9c218d770092d8251f62b29d5c99807"
+    },
+    {
+      "path": "research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/checks.json",
+      "git_blob_sha1": "67309e917a67aec1fc0a21ac3b60f2900248909d"
+    },
+    {
+      "path": "research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/evidence.zip",
+      "git_blob_sha1": "075c856645b3d9c34cefad51e1c052d610a0e03f"
+    },
+    {
+      "path": "research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/publication.json",
+      "git_blob_sha1": "b39eea3d87bc330a2a99ed270cc9569863238241"
+    }
+  ],
+  "count": 50
+}

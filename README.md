@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3210](research/autonomous/experiments/3210-native-coupled-donor-restoration-and-route-seat/) · [Latest indexed consolidation: 321](research/autonomous/consolidations/321.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3220](research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/) · [Latest indexed consolidation: 322](research/autonomous/consolidations/322.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,9 +439,10 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 3201–3210 (10)</summary>
+<summary>Studies 3201–3220 (20)</summary>
 
 [3201](research/autonomous/experiments/3201-native-wide-halfspace-removes-one-robust-pair-at-width-four/) · [3202](research/autonomous/experiments/3202-native-wide-actuator-actual-old-occupancy/) · [3203](research/autonomous/experiments/3203-native-mandatory-cofire-versus-true-selectable-coupling/) · [3204](research/autonomous/experiments/3204-native-one-shot-coupler-consumes-own-permission/) · [3205](research/autonomous/experiments/3205-native-returned-material-versus-epoch-key/) · [3206](research/autonomous/experiments/3206-native-output-snapshot-versus-prior-physical-fulfillment/) · [3207](research/autonomous/experiments/3207-native-moving-owner-versus-fixed-live-port/) · [3208](research/autonomous/experiments/3208-native-powered-legacy-terminal-versus-raw-body/) · [3209](research/autonomous/experiments/3209-native-residual-legacy-capacity-after-first-service/) · [3210](research/autonomous/experiments/3210-native-coupled-donor-restoration-and-route-seat/)  
+[3211](research/autonomous/experiments/3211-native-incumbent-transport-forms-bounded-inner-routes/) · [3212](research/autonomous/experiments/3212-native-useful-roundtrip-seats-complementary-links/) · [3213](research/autonomous/experiments/3213-native-local-dangling-material-reuse-without-ranking/) · [3214](research/autonomous/experiments/3214-native-dormant-material-equivalence-under-new-operations/) · [3215](research/autonomous/experiments/3215-native-present-fit-versus-future-complementary-contact/) · [3216](research/autonomous/experiments/3216-native-causal-score-versus-union-of-physical-options/) · [3217](research/autonomous/experiments/3217-native-neutral-local-pivot-cannot-keep-remote-choice/) · [3218](research/autonomous/experiments/3218-native-dormant-reserve-restores-capacity-monotonicity/) · [3219](research/autonomous/experiments/3219-native-pointwise-safe-optional-reserve-policy/) · [3220](research/autonomous/experiments/3220-native-observable-safe-reserve-release-without-reference-shadow/)  
 
 </details>
 
