@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2814](experiments/2814-two-old-paths-still-allow-overlap/)
+- Latest study: [2815](experiments/2815-adjacent-sockets-vacant-standby-cut/)
 - Latest consolidation: [281](consolidations/281.md)
-- Latest evidence SHA-256: `ef7739d18c2ceb6be61c58c99f59e9ff88eba6dff593d8c8dd48bb58b1ad5d2f`
+- Latest evidence SHA-256: `7d072bbd4ea9fac905088dcdff38471d93fe4f1190a314bfca6c21e252fd4030`
 
-Protected old vacant and occupied paths did not defeat real staged movement in the three registered corridor families; all audited endpoint-safe slides had safe midpoints.
+Explicit triangular-grid walls yielded adjacent vacancy sockets whose joint occupation breaks standby. Conventional staged route or actual packet timing can remove some losses, but prior packet test compared flexible staged with fixed atomic on two witnesses.
 
-**Next study 2815:** Freeze a narrow induced triangular-geometry holdout to test whether two adjacent, concretely passable sockets can lie on different old paths such that real expansion blocks both while settled endpoints preserve service. Compare standard literal motion, true atomic motion and demand-timed waiting.
+**Next study 2816:** Use exactly matched start options and request access for both mechanisms, with old packet reservations, hard adaptive move deadline and concurrent old traffic. Separate anticipatory schedule from admissible contingent timing; discount geometric standby gains that never alter real service.

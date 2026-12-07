@@ -1,0 +1,11 @@
+{
+  "ident": 2815,
+  "slug": "adjacent-sockets-vacant-standby-cut",
+  "verdict": "Genuine expansion can break standing path; timed packet delivery may still succeed, no extra mechanism beyond ordinary graph cuts and timing.",
+  "bundle_sha256": "7d072bbd4ea9fac905088dcdff38471d93fe4f1190a314bfca6c21e252fd4030",
+  "bytes": 12345,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
