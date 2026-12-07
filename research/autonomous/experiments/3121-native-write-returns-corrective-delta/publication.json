@@ -1,0 +1,11 @@
+{
+  "ident": 3121,
+  "slug": "native-write-returns-corrective-delta",
+  "verdict": "True old return or physical flip lets ordinary parity update without earlier raw backup; generic acknowledgment cannot, and old socket and return timing remain.",
+  "bundle_sha256": "d04d0b0c22d49bc1792c820c8eb5001bb92930508eb29d43e97ba2c7269d0602",
+  "bytes": 225124,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
