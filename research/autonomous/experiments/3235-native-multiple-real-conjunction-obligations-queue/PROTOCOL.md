@@ -1,0 +1,3 @@
+# Study 3235 — A real pending latch may preserve truth but not concurrent obligations
+
+Scale from one owed conjunction to a sequence of genuinely distinct outputs in the same medium. Every actual overlap of the two old powered factors creates one new pulse obligation with its own real due clock. The old work still consumes the original units. Test when an operation can be represented by one pending state, when multiple physical receipt bodies or genuine queue state are necessary, and when oldest-first without a deadline table is genuinely enough. Separate actual workload/power infeasibility from losing authority through coalescing or refusing. Strong ordinary exact scheduling and ordinary EDF with same information are the relevant baselines, not a bespoke memory claim.

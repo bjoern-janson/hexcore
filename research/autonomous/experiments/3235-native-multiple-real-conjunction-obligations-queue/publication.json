@@ -1,0 +1,11 @@
+{
+  "ident": 3235,
+  "slug": "native-multiple-real-conjunction-obligations-queue",
+  "verdict": "True outstanding tasks require material and deadline order unless actual contract permits collapse",
+  "bundle_sha256": "2a52a3c86c91945c574d66023a7f50d798732f718ea7ae9810fff53adf3a4886",
+  "bytes": 18869,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

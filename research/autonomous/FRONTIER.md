@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3234](experiments/3234-native-same-epoch-old-receipts-arm-new-work/)
+- Latest study: [3235](experiments/3235-native-multiple-real-conjunction-obligations-queue/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `cc2a5fc52a882d839eafcad4e4bdcfdc7af6222503c514f52335cf2b513864bc`
+- Latest evidence SHA-256: `2a52a3c86c91945c574d66023a7f50d798732f718ea7ae9810fff53adf3a4886`
 
-Actual same-epoch old receipts can set delayed new duty without peak power, with real retention/scope; mixing true separate arrivals false-positive.
+One stored event does not queue genuine simultaneous distinct obligations. Actual deadline semantics, competing power and conserved receipt stock independently change feasible old service.
 
-**Next study 3235:** Try multiple genuine delayed conjunction obligations under the same root. Test actual one-shot capacity vs real queued bodies, due-time order and feasibility.
+**Next study 3236:** Try genuine local expiry dynamics or coarse time cue instead of full deadline sorting. Compare old-stroke-only aging against actual wall phase.
