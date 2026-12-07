@@ -1,0 +1,11 @@
+{
+  "ident": 3276,
+  "slug": "native-rerouting-can-help-multi-step-custody-without-new-arcs",
+  "verdict": "Old-route optimization can matter again when real cargo custody must compose",
+  "bundle_sha256": "0cea5519ffe5e467ea691413f2e95c02973e4a8cfe0c9dda64fc647f11e8f07f",
+  "bytes": 56867,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

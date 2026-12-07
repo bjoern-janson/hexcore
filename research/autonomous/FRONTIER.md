@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3275](experiments/3275-native-one-step-arcs-do-not-carry-custody-between-actors/)
+- Latest study: [3276](experiments/3276-native-rerouting-can-help-multi-step-custody-without-new-arcs/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `527ac083cebb71fafce6b900feb39c15092808c1f9cd8af40d9745e0ff6ba0dc`
+- Latest evidence SHA-256: `0cea5519ffe5e467ea691413f2e95c02973e4a8cfe0c9dda64fc647f11e8f07f`
 
-Arc unions predicted eventual repairs in 248 contexts no lawful handoff could serve; a real shared-stop receipt removed a separate tick in 496 cases with actual compatibility.
+An actual once-only reassignment preserving spare position and owner sped 259 cases at one real setup tick, including 179 newly feasible; no claim that live atomic switch is free or emergent.
 
-**Next study 3276:** Allow a lawful once-only old route reassignment without resetting current physical spare ownership. Test when actual route optimization becomes useful for multi-step custody even though old direction never needed reselecting for single steps.
+**Next study 3277:** Replace supplied atomic old-route reassignment with real local route-role changes under continuous incumbent delivery and maintained custody. Check which of these gains can actually be built safely.
