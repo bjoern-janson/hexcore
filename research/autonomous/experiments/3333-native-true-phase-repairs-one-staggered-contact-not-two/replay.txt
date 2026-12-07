@@ -1,0 +1,12 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+archive-3332.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+Literal old pose, independent mod-five rack and new actions verified 4601 real staggered read histories.

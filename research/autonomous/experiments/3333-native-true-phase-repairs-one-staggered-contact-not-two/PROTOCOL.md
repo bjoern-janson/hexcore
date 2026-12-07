@@ -1,0 +1,2 @@
+# Study 3333 — A truthful old pose can miss a genuine contact; a real actuation phase need not
+Continue the same physical carriage while a new requester reads its archive nonatomically. Test when existing phase/pose channels allow coherent reconstruction without stopping the old job, and whether a contact whose old projection never changes still has to participate. Compare literal event identities, ordinary coherent snapshot/version handling, and real physical actuation phase. No free tick counter or replay authority.

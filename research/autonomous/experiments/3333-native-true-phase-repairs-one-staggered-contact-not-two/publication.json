@@ -1,0 +1,11 @@
+{
+  "ident": 3333,
+  "slug": "native-true-phase-repairs-one-staggered-contact-not-two",
+  "verdict": "A genuine phase and pose repair one staggered contact but not two",
+  "bundle_sha256": "e155ec951af8ab5f36067dae069764df39d71749299502401322b1ff6241178e",
+  "bytes": 28156,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
