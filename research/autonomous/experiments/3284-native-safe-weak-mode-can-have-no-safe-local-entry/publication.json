@@ -1,0 +1,11 @@
+{
+  "ident": 3284,
+  "slug": "native-safe-weak-mode-can-have-no-safe-local-entry",
+  "verdict": "A valid low-load circuit mode may have no safe local entry",
+  "bundle_sha256": "cc5748dd4017abda6a6d1053340742f6e3ba853887aab348c01accf385b59c9b",
+  "bytes": 11811,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
