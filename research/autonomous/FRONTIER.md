@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2722](experiments/2722-live-signal-local-power/)
+- Latest study: [2723](experiments/2723-spent-carrier-placement/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `63d9321447c2a0eb6ba0bf7ddac9817289d171787c265c6764367213f12d0626`
+- Latest evidence SHA-256: `7edf8473c9131271e3db5a713b127a30add51c118362a31c86b24a3ff088a488`
 
-A high-impedance live-signal path removes a duplicate sender load only with a real timely aperture and independent receiver reserve; ordinary powered relay ties exactly.
+Retaining charged deliveries creates some spatial affordances, but conventional placement matches or beats them; shared stock cannot support a hidden follow-on after two simultaneous jobs.
 
-**Next study 2723:** Test cumulative formation of useful cross-stage power placement by ordinary old deliveries, against equal material and conventional adaptive baselines; no further detector variants.
+**Next study 2724:** Change acquisition architecture: test whether a genuine load-bearing end product of old work can become reusable connection geometry while keeping old work live, with no supplied new task or spare charged data carrier.

@@ -1,0 +1,11 @@
+{
+  "ident": 2723,
+  "slug": "spent-carrier-placement",
+  "verdict": "Real old deliveries change placement but conventional adaptive choice wins and no state preserves the fully hidden follow-on.",
+  "bundle_sha256": "7edf8473c9131271e3db5a713b127a30add51c118362a31c86b24a3ff088a488",
+  "bytes": 31359,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
