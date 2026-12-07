@@ -1,0 +1,7 @@
+# Study 2997 — Three bits cover five future cut choices, but not without sensing
+
+Five possible still-unannounced future tree cuts induce six physical spatial regions, so three bits suffice instead of five separate retained cut flags. For any chosen subset of k threatened edges, exactly k+1 true regions determine every allowed future side query. This is exact under known initial vacancy and no other late evidence: silently walking along the old tree can put the vacancy in every region with the same original gate history, so a common prepared record must distinguish all regions. The compact quotient changes storage, not which old edges need observing: every threatened tree edge adds a real crossing opportunity that cannot be silently ignored.
+
+Distributed mechanical one-bit edge latches can instead be picked up by whichever rail is cut. This keeps local stock and a separate central rank of gate-side flags (three bits for all five cuts). At H2, a fixed receipt endpoint reports on time for two of five named cuts, versus all five if allowed the better real endpoint with intact wiring; losing one actual receipt link reduces that optimized result to four. Isolating the gate leaves only one usable receipt, even with no plant rail failure. No distributed receipt qualifies at H0. That separates paid retained information from when the next operation can exploit it. All 31 subsets and 7,680 actual finite updates were independently checked by ordinary region arithmetic and physical receipt paths.
+
+Run `sh replay.sh` (Python 3 only).

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2996](experiments/2996-native-late-slide-parity-conjugation/)
+- Latest study: [2997](experiments/2997-native-unknown-cut-region-quotient/)
 - Latest consolidation: [299](consolidations/299.md)
-- Latest evidence SHA-256: `ab390b0db3c2331001143a8c4d6b6149d593993161fcc89a425c2771cc3c4f20`
+- Latest evidence SHA-256: `25f5c97a352a1d1d5a83253405ea0a745b7e1ae4476d699ea5b2eb484e515731`
 
-One late true completed-slide parity and a transported pair recover exact order without live side or second full permutation. A real unrelated or idle elapsed tick corrupts that substitute.
+Unknown future cuts require a true region partition, not independent stored bits; the compact code still needs every threatened crossing and timely physical receipt if records are distributed.
 
-**Next study 2997:** Can unavoidable old rail use prepare the necessary side for several still-unknown future tree cuts with fewer actual bits and fewer observed rails than generic global counting? Price event scope and authentic release-time availability.
+**Next study 2998:** Can real useful positioning remove the side-observation requirement before the cut? Test ordinary parking under held old roles and distinguish known state on arrival from the ability to restore the earlier physical pose.
