@@ -1,0 +1,11 @@
+2821 856c21503467a53052872a3242dbad3a205fe074 Independent backward physical dynamic programming verified all masks and endpoint budgets, including training isolation.
+2822 75bf700049693db24127d14073901897c6044201 Exact circular bitset evolution and inverse half-steps match all sparse physical traces and directional acceptance observations.
+2823 0c3ac9a6cc5a807a38ca174b0248d230247469f9 Bitset and inverse-step replay verify every angle of relative and fixed timing, reference count, and actual incumbent output.
+2824 de5ee3fba65ff44b6fdf383d9d1e5e9a69ac3f5f Independent command-first microstep graph and backward deadline minimization match all trajectories and held-out costs.
+2825 b5e17dbda0da29e2c1fa8a2a91aca1f28cd6c330 Independent command-first phase and reverse work minimization verify all matched histories, rollback choices and mechanical contact rules.
+2826 2926a8b84dd199c0108e00ad2ba875607e00889b Backward exact endpoint paths verify same training policy and all prices of a different yard-end pose.
+2827 5b05438ac52fd6595c45928e55b15302309d269c Independent 38-digit nodal power accounting verifies all checkpoints, costs, and stored conductances.
+2828 1e021d688643d9c68d6922d88d24da93c3f04d35 Independent high-precision KCL, stable-only rate selection and attributed versus mixed reconstruction match the complete holdings.
+2829 beb6a26e0ef8e0cb20404c808e21bf4a051f8581 Independent exact geometric RC recurrence matches every old load, all measured currents, all estimates and the real deadlines.
+2830 3a7c56e0bf53ddfd56bfce7d6b02d38ae0677b97 Independent exact geometric trajectories and closed error derivation verify all conservation, altered-law and retrospective scopes.
+Verified 10 pinned files; all ten independent archive replays passed.

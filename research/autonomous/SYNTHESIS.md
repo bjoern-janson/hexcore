@@ -498,3 +498,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### Geometry can retain options or share timing without eliminating their physical cost
 [Consolidation 282](consolidations/282.md) distinguishes genuine co-carriage from new reach and net saved work. Actual staging can preserve monotone occupied connectivity while cutting a vacant old path; timed real service can still succeed without a standing route promise. Earned vacancy transfers but fixed provision beats it in the tested developmental history. A real departing packet can repay a separate close tick with its charged compound actuation. It does not create another cradle, waive an old obligation or improve over ordinary compound control in the same scope.
+
+### Hold actual antecedents fixed before treating a capability as intrinsic
+[Consolidation 283](consolidations/283.md) separates online authority from trained pose, counted cost from apparent feasibility and exact physical evidence from a bounded task pass. An ordinary local phase read can cancel the desired timing signal; one valid physical conservation relation can remove a second measurement but makes correction depend on that law remaining true. Repeat performance can rise at the expense of reversal without more joint readiness.

@@ -1,0 +1,2 @@
+Independent exact geometric trajectories and closed error derivation verify all conservation, altered-law and retrospective scopes.
+Broken physical complement gives exact full-span ratio error 1/512 in each altered paired contact; the weak cutoff still passes.
