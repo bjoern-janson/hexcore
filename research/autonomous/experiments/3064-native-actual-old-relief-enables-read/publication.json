@@ -1,0 +1,11 @@
+{
+  "ident": 3064,
+  "slug": "native-actual-old-relief-enables-read",
+  "verdict": "Silent lawful handoff removes real old capacity block in2/16 indefinite cases per AND/XOR vs passive/exact0; scope and timing limit.",
+  "bundle_sha256": "657d755d5e8f96de1fb4c93f7407b327457ba5a3047c4c7e278aef2611dabf0a",
+  "bytes": 11730,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
