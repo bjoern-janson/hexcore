@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3327](experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/)
+- Latest study: [3328](experiments/3328-native-old-phase-coverage-prices-one-motion-flag/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `01389e753aff307c8957f51428eb36f5197519c1242b2fdb14dfa11ea75b34ac`
+- Latest evidence SHA-256: `16c96c95679c977ab4f354ae636d8c6e9cc10f70881268ee328a9ec4cb31bf58`
 
-For unrestricted material and a fresh actual receipt, worst extra cost is exactly m*(w+1)+1; the guard remains unknown on the no-motion branch. A direct guard read or true staging at a contact endpoint needs only w+1. Stale silence preserves the blind obstruction.
+Across 112 exact visit profiles, only the eight full-coverage schedules attain the direct-sensor postrequest cost w+1 in both directions. Equal visit counts can leave different residual costs. Ordinary event latching matches; the old work and flag remain real costs.
 
-**Next study 3328:** Keep the actual medium and price reuse of multiple genuine old contact phases. Can one physical accumulated motion flag support timely correction for all material origins without direct sensing, and what real coverage, retention and old-service constraints are necessary? Freeze same-authority read/cache comparators and an independent stale phase.
+**Next study 3329:** Allow real required updates between the old coverage sweep and later invocation. Test whether a physically earned local change marker can certify same epoch under missed events, without restoring a global version counter. Freeze exact causal event and ordinary epoch alternatives; charge actual rereads, resets and latch writes.

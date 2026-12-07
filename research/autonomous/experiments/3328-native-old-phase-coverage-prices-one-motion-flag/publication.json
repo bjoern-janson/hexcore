@@ -1,0 +1,11 @@
+{
+  "ident": 3328,
+  "slug": "native-old-phase-coverage-prices-one-motion-flag",
+  "verdict": "One motion flag matches direct sensing only after full real exposure",
+  "bundle_sha256": "16c96c95679c977ab4f354ae636d8c6e9cc10f70881268ee328a9ec4cb31bf58",
+  "bytes": 6825,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
