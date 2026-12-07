@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2774](experiments/2774-material-selects-stroke-not-duplicate/)
+- Latest study: [2775](experiments/2775-cancellation-before-production/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `0c1c1273bca509e51b58c93f488fab33f68581092d4ccb5806a95aa351fa84e3`
+- Latest evidence SHA-256: `dd6fe288913bb72f4b0ee4786da64f241dfb110240cbb8a82929a28612c71ed8`
 
-Typed material can choose a local stroke without a separate observer; quarantine allows nine more usable completions but still produces physical duplicates. Ordinary exact local conditional control ties.
+A timely source cancel reaches 100/216 strict versus 24 for quarantine alone. One anticipatory token helps but shifts work into lane arbitration and earlier source authority.
 
-**Next study 2775:** Expose concurrent scarce quarantine capacity and ongoing incumbent jobs. Test whether a real admission cancellation before commitment can replace quarantine, separately from denying already produced objects. Match conservative scheduling and preserve any spare real stock.
+**Next study 2776:** Try eliminating explicit cancellation with ordinary demand-triggered source authorization, matched lane, release authority and service deadlines. Test whether inherent exclusivity replaces a replacement guess or merely shifts reservation earlier.

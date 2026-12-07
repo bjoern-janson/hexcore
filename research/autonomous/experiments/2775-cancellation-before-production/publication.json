@@ -1,0 +1,11 @@
+{
+  "ident": 2775,
+  "slug": "cancellation-before-production",
+  "verdict": "No discarded record is equivalent to saved stock; shared lane and custody matter.",
+  "bundle_sha256": "dd6fe288913bb72f4b0ee4786da64f241dfb110240cbb8a82929a28612c71ed8",
+  "bytes": 13795,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
