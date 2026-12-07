@@ -1,0 +1,11 @@
+{
+  "ident": 2700,
+  "slug": "co-moving-live-interface",
+  "verdict": "Bounded same-signal continuous support; no general composition",
+  "bundle_sha256": "de89ef80d4ab8f510502925bed3d8479f3b82678df2fa065721b4415d84a9366",
+  "bytes": 207556,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2699](experiments/2699-co-carried-phase-coupler/)
+- Latest study: [2700](experiments/2700-co-moving-live-interface/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `8a4332cfb2630b0b2601e39c367d7007f159225abae9cd2dbae63528102c67c9`
+- Latest evidence SHA-256: `de89ef80d4ab8f510502925bed3d8479f3b82678df2fa065721b4415d84a9366`
 
-One actual coupler can move with old work, but cannot leave itself behind; against retention, gainer/loss turnover nearly cancels and anchored live duty prevents lawful movement.
+A real moving receiver preserves old hinge service only under true routing, alignment and shared-channel conditions. Fixed and ordinary controls dominate generic claims.
 
-**Next study 2700:** Freeze C270 matched pass first. Test genuinely retained old service where its real counterpart either follows the moving carrier or remains anchored, without hidden overlap or premature acceptance.
+**Next consolidation 270:** Run C270 pinned replays and frozen matched retrospective/forward comparison. Then retire square fixture variations and test developmental growth within directly mutable local structure and matched ordinary learning.
