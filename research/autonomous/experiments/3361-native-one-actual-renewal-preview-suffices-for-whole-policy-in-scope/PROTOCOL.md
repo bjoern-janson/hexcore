@@ -1,0 +1,2 @@
+# Study 3361 — Does one true maintenance preview suffice for a whole contingent policy?
+Continue the consumed-seat rail model. A truthful announced next old stroke removed measured first-fork aliases but simple visible-conflict policy still failed. Determine whether the data suffice for any complete policy or whether new aliases appear later. Compare strongest ordinary exact belief-state planning; do not infer a future-action law from a first-decision check.
