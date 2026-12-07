@@ -1,0 +1,11 @@
+{
+  "ident": 2949,
+  "slug": "rearming-does-not-authenticate-fresh-pulse",
+  "verdict": "Verified paired old retry versus new work after real release",
+  "bundle_sha256": "0416071f0a2604c5e01d818e3fadcdd70ab1d45aa95caf0b0627c951ff4d46ab",
+  "bytes": 61251,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
