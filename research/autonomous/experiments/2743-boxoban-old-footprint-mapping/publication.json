@@ -1,0 +1,11 @@
+{
+  "ident": 2743,
+  "slug": "boxoban-old-footprint-mapping",
+  "verdict": "Real first-work observations save later exploration, fully reproduced by ordinary mapping; small caches lose options.",
+  "bundle_sha256": "86fa534c4d84b82a81ea7ebaae239f3084e361df9c82ebceb78ee63a8a8df56a",
+  "bytes": 41573,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
