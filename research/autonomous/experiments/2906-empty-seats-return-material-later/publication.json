@@ -1,0 +1,11 @@
+{
+  "ident": 2906,
+  "slug": "empty-seats-return-material-later",
+  "verdict": "Real asynchronous material return permits partial future work; empty/elapsed proxy causes 4,032 inadmissible attempts.",
+  "bundle_sha256": "576005642fd2c29dbb3b08126264d1db01fe734e11eddf5667ac8bd4724a3754",
+  "bytes": 53251,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

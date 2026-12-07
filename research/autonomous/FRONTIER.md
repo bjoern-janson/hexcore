@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2905](experiments/2905-real-output-consumes-returnable-flags/)
+- Latest study: [2906](experiments/2906-empty-seats-return-material-later/)
 - Latest consolidation: [290](consolidations/290.md)
-- Latest evidence SHA-256: `7f877d8ca33ea998e234e122a6eab5fa23c66acdbb52a6b0c44b0b07f5ce8183`
+- Latest evidence SHA-256: `576005642fd2c29dbb3b08126264d1db01fe734e11eddf5667ac8bd4724a3754`
 
-Actually consuming both flags during old result supports 396 repeat jobs versus 302 separate clear when both return parts exist; missing return pieces defeat compound scope.
+Empty looks ready during 4,032 invalid attempts; real asynchronous returns allow partial early work, whereas waiting on both forfeits 134 complete cases.
 
-**Next study 2906:** Challenge two-site return readiness with genuinely unequal return speeds or changed real task type after reuse; test where a common result stroke cannot certify physically rebuilt usable capacity.
+**Next study 2907:** Charge actual contested return passages and distinguish own completion from old task occupying or supplying the return authority.
