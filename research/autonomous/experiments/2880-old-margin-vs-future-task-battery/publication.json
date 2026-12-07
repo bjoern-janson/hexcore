@@ -1,0 +1,11 @@
+{
+  "ident": 2880,
+  "slug": "old-margin-vs-future-task-battery",
+  "verdict": "Margin wins two distinct held-out families, task battery one, no dominant proxy for future remaining work.",
+  "bundle_sha256": "c6b2a089102e8b475c2ebe71a160a138d7640b80314032dc36289e4d7a6c2a16",
+  "bytes": 23829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

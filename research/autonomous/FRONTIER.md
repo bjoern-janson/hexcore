@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2879](experiments/2879-physical-rail-bounds-prior-bias/)
+- Latest study: [2880](experiments/2880-old-margin-vs-future-task-battery/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `a68810476d07a24cf2729bcb96dce2b7cd5b8a3f1c7b4cc7b9f3fc3b17048020`
+- Latest evidence SHA-256: `c6b2a089102e8b475c2ebe71a160a138d7640b80314032dc36289e4d7a6c2a16`
 
-A real symmetric rail keeps the whole admitted old-force family live but sacrifices stable options; expected one-sided source fails under physical replacement.
+Retrospective old margin and forward task battery reverse rank across changed future force/geometry families on identical resources.
 
-**Next study 2880:** Matched latent-vs-forward offsets under independent force/geometry shift: determine whether old-safety margin selects place with more residual future options than an equally budgeted task battery.
+**Next consolidation 288:** Consolidate exact studies 2871–2880 with matched family transfer, carried physical work vs tag, actual mechanical continuation, and negative controls. Pivot from more variants to true developmental composition.
