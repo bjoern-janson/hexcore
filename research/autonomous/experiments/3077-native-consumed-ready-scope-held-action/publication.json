@@ -1,0 +1,11 @@
+{
+  "ident": 3077,
+  "slug": "native-consumed-ready-scope-held-action",
+  "verdict": "A true common discharge can require 3\u21928 separate labels despite unchanged cold actuation; observable actual existing held port restores original count.",
+  "bundle_sha256": "c341a508ebc9a7e552807ebef8837bd371cac3062466b3aca9bfa07c2c23727c",
+  "bytes": 16934,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
