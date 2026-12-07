@@ -1,0 +1,13 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+C328-MATCHED.md: OK
+archive-3277.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+All 32 archived and 32 newly constructed physical masks independently verified by explicit paths and exact single-lease clock expansion.

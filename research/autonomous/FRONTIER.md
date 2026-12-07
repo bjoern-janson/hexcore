@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3279](experiments/3279-native-tested-reverse-leases-preserve-newly-live-third-role/)
+- Latest study: [3280](experiments/3280-native-new-live-role-breaks-old-reversibility/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `8ba871ccfdd1289de15c0afcca9e3a89f6a3b29b46c1f0007f8a026563302fdc`
+- Latest evidence SHA-256: `e75a51bf3ffc7b490dedb379b2f4945ff160616436bd33f90bce0f04459673ca`
 
-Of 90 reachable fit choices, only 51 operate the new role under actual lease assignments; all 51 kept it during literal reverse. This selected null does not imply general compositional reversibility.
+Both end states support all roles, yet eight of 32 physical settings forbid local transition with the new role kept live. A genuine temporary width or real alternative root branch restores it; prior archive null was bounded.
 
-**Next study 3280:** Construct the strongest genuine adversarial rooted bottleneck: both end states support all roles, but acquiring the replacement old wing can consume the new role at intermediate ticks. Check exact optional bypass controls.
+**Next consolidation 328:** Consolidate and replay Studies 3271–3280, compare matched transfer findings and distinguish exact instantaneous orientation, multistep custody, mutable geometry, and new obligations that alter revertibility.

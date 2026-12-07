@@ -1,0 +1,11 @@
+{
+  "ident": 3280,
+  "slug": "native-new-live-role-breaks-old-reversibility",
+  "verdict": "A new live output can make a previously reversible change impossible",
+  "bundle_sha256": "e75a51bf3ffc7b490dedb379b2f4945ff160616436bd33f90bce0f04459673ca",
+  "bytes": 8749,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

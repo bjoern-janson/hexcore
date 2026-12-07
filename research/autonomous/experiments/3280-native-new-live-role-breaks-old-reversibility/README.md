@@ -1,0 +1,5 @@
+# Study 3280 — Learning a new duty can remove the ability to undo an old change
+
+Both physical endpoints deliver all three functions. In eight of 32 hardware masks there is nevertheless no one-lease-at-a-time path between them once the new output stays live. Releasing the earlier wing too soon interrupts old output; reserving the replacement wing first consumes the new output's remaining real route. Every shape was reversible with just the old obligations. An independently installed root alternative or actual temporary width restored the live change, with borrowed hardware genuinely withdrawn at the end.
+
+This is the bounded witness missing from Study 3279's selected null. The contrast is path feasibility, not worse endpoint accuracy. Ordinary exact local-edit reach certifies both the obstruction and real bypass. All 32 literal forward masks and separate 32 archival cases independently verified at the same stated decision count (not equal total research cost). See FIXTURES.md and sh replay.sh.
