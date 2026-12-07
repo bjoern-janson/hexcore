@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3188](experiments/3188-native-relocated-scratch-evidence-with-paid-live-check/)
+- Latest study: [3189](experiments/3189-native-recompile-clean-scratch-release-interval/)
 - Latest consolidation: [318](consolidations/318.md)
-- Latest evidence SHA-256: `0486c9ded067110a9729f43cf48072573db13dd564826f9720718810cb7c178c`
+- Latest evidence SHA-256: `49c8a2f92d7007d6003b4918d64ab7186e84f7731445a7e6455c51b4dd4b6126`
 
-Actual displaced stock can replace a historical copy in an exact readiness check, with real observation and pause cost. Ordinary checked borrowing ties.
+Recompiling same physical moves and installing all signed single controls leaves the required contact-exclusion interval at 15 ticks through 30 total.
 
-**Next study 3189:** Try eliminating the readiness check by resynthesizing all paths in the same fixed word topology. Derive which actual intermediate words leave the rails fully restored and measure the shortest uninterrupted borrowing interval.
+**Next study 3190:** Certify arbitrary-length composition at clean boundaries, and add every missing physical corridor with the same control arity to distinguish routing from logic.
