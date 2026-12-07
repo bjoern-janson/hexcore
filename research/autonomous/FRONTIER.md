@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3333](experiments/3333-native-true-phase-repairs-one-staggered-contact-not-two/)
+- Latest study: [3334](experiments/3334-native-streaming-capture-can-cost-more-than-terminal-information/)
 - Latest consolidation: [333](consolidations/333.md)
-- Latest evidence SHA-256: `e155ec951af8ab5f36067dae069764df39d71749299502401322b1ff6241178e`
+- Latest evidence SHA-256: `973656f8295d375d15fcb8495ddf4d649a191aa0d8d415b2d2c64133849db8c5`
 
-Actual physical phase plus anchored old pose reconstruct all 3069 histories with at most one intervening contact, even where A never moves old material. With two possible, AB versus BA yields an exact alias and 766 uncertified histories. Ordinary event order or coherent snapshot resolves all.
+At gap three, final affine action needs just two abstract record labels but no two-state fixed streaming recorder suffices. At gap six four general states work, yet reversible recording needs five. All 255 gap words and the finite transition spaces were independently verified.
 
-**Next study 3334:** Establish the smallest capture needed when telemetry already has true phase and actual old pose but an uncertain observation gap. Test one actual last-contact witness vs full event payload and conventional coherent read; prove where higher support and order are unavoidable.
+**Next study 3335:** Use the certified minimal streaming recorders as actual competing mutable media. Test whether a physically authentic early release before the next old action can reuse a terminal code while avoiding a permanent time counter, or whether the old controller supplies width or reversible reset. Challenge mixed duty, lost events and independent local release.

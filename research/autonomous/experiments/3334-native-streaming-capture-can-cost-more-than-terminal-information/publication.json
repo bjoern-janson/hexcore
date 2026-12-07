@@ -1,0 +1,11 @@
+{
+  "ident": 3334,
+  "slug": "native-streaming-capture-can-cost-more-than-terminal-information",
+  "verdict": "A running contact recorder can need more states than its eventual answer",
+  "bundle_sha256": "973656f8295d375d15fcb8495ddf4d649a191aa0d8d415b2d2c64133849db8c5",
+  "bytes": 7909,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

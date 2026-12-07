@@ -1,0 +1,2 @@
+# Study 3334 — Minimum real order capture during a staggered read
+Continue the same physical carriage and truthful phase/pose channels. Generalize the blind gap to a short independent admissible contact word, not limited by the incumbent catalogue. Determine how much real streaming state is essential between observations even if final phase and pose are already available. Compare ordinary affine merging, conventional snapshots and physical reversible capture separately.
