@@ -1,0 +1,11 @@
+{
+  "ident": 3311,
+  "slug": "native-same-cut-from-different-epochs-can-need-two-anchors",
+  "verdict": "The same physical cut can need two distinct archived values",
+  "bundle_sha256": "db7e41ba72927ecc75b80ffaa628ac7770624e96ce0803871daa94082d52e688",
+  "bytes": 327729,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3310](experiments/3310-native-lazy-cut-overlay-moves-write-cost-into-new-edge-use/)
+- Latest study: [3311](experiments/3311-native-same-cut-from-different-epochs-can-need-two-anchors/)
 - Latest consolidation: [331](consolidations/331.md)
-- Latest evidence SHA-256: `7592ee6e3f8b606f6e4368bba3ab9578db9d3abb2aca30d444ffb100310b6e1c`
+- Latest evidence SHA-256: `db7e41ba72927ecc75b80ffaa628ac7770624e96ce0803871daa94082d52e688`
 
-True late read geometry and future operation family determine archive value. A static basis transfer can reuse real retired evidence yet still need physical writes or a held initialization anchor under new live updates.
+An unchanged partition does not prove a reusable anchor after real intervening work. Hidden genuine crossing creates two independent reference values in 398 matched geometry cases.
 
-**Next study 3311:** Test whether real successive topology exchanges and intervening old updates can reuse one genuine held anchor, or need separately scoped epoch data. Compare finite independent receipt width and actual active archive move costs.
+**Next study 3312:** Identify the exact structural boundary for maintaining an injective current archive with one write per genuine pair operation. Compare fixed state codes and real history-dependent physical edge bits.
