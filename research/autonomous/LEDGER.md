@@ -3458,3 +3458,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3040 | Real expiring service capacity can substitute for advance knowledge | Causal8/64, three-tick buffer14, exact future15, permanent extra32. | [Study](experiments/3040-native-expiring-service-buffer-forecast/) |
 | 3041 | Live functional support can build durable independent operator rows | Formed576 first/200 joint, fixed4608 first/200 joint; no renewal no joint. | [Study](experiments/3041-native-live-buffer-built-operators/) |
 | 3042 | A fungible real reservoir can lose one outlet in shared geometry | Pooled1600 vs typed200 joint, single outlet exact, ordinary matches. | [Study](experiments/3042-native-pooled-live-write-reserve/) |
+| 3043 | Paid cold moving lead can replace a second fixed outlet if continuity fits | Dual75 at H7; one-tick lead H8; two-tick H9; fixed singleton0. | [Study](experiments/3043-native-cold-outlet-reconnection/) |

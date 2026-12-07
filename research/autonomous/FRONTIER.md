@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3042](experiments/3042-native-pooled-live-write-reserve/)
+- Latest study: [3043](experiments/3043-native-cold-outlet-reconnection/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `727b40b824d2e5bb77cbe23be60aef445787dd6efc491c34fb5bf9b454e412d4`
+- Latest evidence SHA-256: `4ca2de19aec1f4afcf6566e34a98b3130ad5bea359b446cfcc361882847403ad`
 
-Fungible reserve can dispense with source labels and one outlet only because either writer can serve both roles in shared geometry. It cannot cover independently pledged old supply.
+Fixed outlet duplication can be traded for timed real cold motion only if true write reach and appropriate physical stock survive.
 
-**Next study 3043:** Vary real pulse stock and impose a genuine writer or outlet outage after the first row is live. Test whether the second outlet becomes essential when typed material or geometric authority can change, and whether honest physical cold switching replaces dual continuously attached outlets.
+**Next study 3044:** Test whether publicly useful earlier work can pay one genuine cold handoff without foreseeing future wiring, and compare its real persistent routing side effects with fixed start, paid cold handoff, and true independently chosen later authority.

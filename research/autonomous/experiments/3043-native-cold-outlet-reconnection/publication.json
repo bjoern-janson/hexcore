@@ -1,0 +1,11 @@
+{
+  "ident": 3043,
+  "slug": "native-cold-outlet-reconnection",
+  "verdict": "75 robust shared-then-cut cases dual H7, real movable one tick H8 or two ticks H9; fixed singleton cannot.",
+  "bundle_sha256": "4ca2de19aec1f4afcf6566e34a98b3130ad5bea359b446cfcc361882847403ad",
+  "bytes": 24334,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
