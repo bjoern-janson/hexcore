@@ -1,0 +1,11 @@
+{
+  "ident": 3206,
+  "slug": "native-output-snapshot-versus-prior-physical-fulfillment",
+  "verdict": "Completion history and constructive correction independently bind under active actual writer",
+  "bundle_sha256": "c4e974818a4f6f5a24d028c545d9af7e2629ef5f779e92479d2120f7c45bdb8e",
+  "bytes": 86214,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
