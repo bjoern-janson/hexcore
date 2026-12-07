@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2973](experiments/2973-visible-ring-phase-is-not-signed-work/)
+- Latest study: [2974](experiments/2974-neutral-duty-overwrites-unscoped-endpoint-signs/)
 - Latest consolidation: [297](consolidations/297.md)
-- Latest evidence SHA-256: `71cbbab40fd2121bb87ff2bb067c48de71d9215674a1b17c8524518fdc1660e0`
+- Latest evidence SHA-256: `3c303e41f021a49c30020905dbd46d4e9714ffe919550fbd5aa35840fd483c1a`
 
-Ring phase fully suffices for ring restoration but aliases real signed lead output. Scoped actual endpoint signs or winding restore scope where raw parity is redundant.
+A physically neutral old duty can invalidate an otherwise sufficient cheap endpoint receipt without changing real sum. Genuine scope or wrap counting recovers.
 
-**Next study 2974:** Add real older work that changes visible recorded endpoints without changing the ultimately delivered physical pose and signed total. Test scope retention and phase-dependent inverse cancellation.
+**Next study 2975:** With causal signed target known, can actually owed older ring work provide compatible continuous counter-motion for a lead correction without new separate authority?

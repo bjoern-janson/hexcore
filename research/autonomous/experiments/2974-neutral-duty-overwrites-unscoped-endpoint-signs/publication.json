@@ -1,0 +1,11 @@
+{
+  "ident": 2974,
+  "slug": "neutral-duty-overwrites-unscoped-endpoint-signs",
+  "verdict": "Scoped signed receipt survives unchanged current total; raw marks don't",
+  "bundle_sha256": "3c303e41f021a49c30020905dbd46d4e9714ffe919550fbd5aa35840fd483c1a",
+  "bytes": 183100,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
