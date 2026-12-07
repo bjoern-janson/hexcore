@@ -1,0 +1,11 @@
+{
+  "ident": 3308,
+  "slug": "native-retiring-tree-contact-holds-key-to-new-cut-archive",
+  "verdict": "A retiring contact can hold the only bit needed to update several new cut records",
+  "bundle_sha256": "72f385b5887d57e9331a3de18f2f6fa6f77055f42748c6e428fe5044e79209d7",
+  "bytes": 305913,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
