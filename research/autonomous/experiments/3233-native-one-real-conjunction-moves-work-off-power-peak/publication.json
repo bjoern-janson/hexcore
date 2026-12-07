@@ -1,0 +1,11 @@
+{
+  "ident": 3233,
+  "slug": "native-one-real-conjunction-moves-work-off-power-peak",
+  "verdict": "True armed conjunction shifts energy demand only for precise delayed contract",
+  "bundle_sha256": "d6a63fbd9e6eb49510259549cff024383f9149897068cb52130469f73911beda",
+  "bytes": 14763,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3232](experiments/3232-native-separate-old-seats-compose-real-series-mixed-control/)
+- Latest study: [3233](experiments/3233-native-one-real-conjunction-moves-work-off-power-peak/)
 - Latest consolidation: [323](consolidations/323.md)
-- Latest evidence SHA-256: `ca37b4a9aaf8c8cd07753928688a5d352eea836d0b1e47af1e0ccd73e5cbc887`
+- Latest evidence SHA-256: `d6a63fbd9e6eb49510259549cff024383f9149897068cb52130469f73911beda`
 
-Independently useful actual signed seating can form an ordinary real mixed operation; present signs, sampling clocks and live old energy remain real restrictions.
+One physically funded true conjunction latch plus actual later headroom suffices for known delayed AND. It does not preserve the constituent original factors under expanded request scope.
 
-**Next study 3233:** Try moving actual owed energy out of its conjunctive peak via a single true stored simultaneous event where new lifecycle permits deadline rather than immediate continuous output.
+**Next study 3234:** Try arming from genuinely required older physical acknowledgments, not a separately powered set. Test exact same-event conjunction versus unsynchronized but authentic later returns.
