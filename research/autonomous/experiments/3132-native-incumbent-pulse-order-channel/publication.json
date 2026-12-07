@@ -1,0 +1,11 @@
+{
+  "ident": 3132,
+  "slug": "native-incumbent-pulse-order-channel",
+  "verdict": "Incumbent pulse order can carry an independent bit within a genuine trajectory margin; ordinary constrained coding ties and later disclosure defeats it.",
+  "bundle_sha256": "1145e0984910a9e534152891bf007dd42c7dc8f892bd9cbced53122cfe672645",
+  "bytes": 8438,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
