@@ -1,0 +1,11 @@
+{
+  "ident": 3073,
+  "slug": "native-online-writer-phase-control",
+  "verdict": "Final three-code labels attainable by three-state phase-indexed writer, not any stationary at most three in frozen schedules; four-state witness.",
+  "bundle_sha256": "877d189de2192117819ed69dd8e401f3a6932980049deaaa33dbed79a7b53551",
+  "bytes": 34236,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
