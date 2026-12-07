@@ -1,0 +1,11 @@
+{
+  "ident": 2721,
+  "slug": "composed-local-collision",
+  "verdict": "Independent earlier work acquires a real composite, ordinary devices and true extra pulse explain it",
+  "bundle_sha256": "17730b76d37f2b65280432a7a1f7936e2e770ac2eb430985e0ce58cb03ec3f12",
+  "bytes": 29103,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

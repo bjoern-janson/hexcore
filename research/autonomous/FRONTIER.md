@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2720](experiments/2720-shared-standby-boundary/)
+- Latest study: [2721](experiments/2721-composed-local-collision/)
 - Latest consolidation: [272](consolidations/272.md)
-- Latest evidence SHA-256: `d1234a744037f5bed8f7bb10742c14074623626ccb8dc2ba6918cd2bd5dd9f99`
+- Latest evidence SHA-256: `17730b76d37f2b65280432a7a1f7936e2e770ac2eb430985e0ce58cb03ec3f12`
 
-C272 closes bounded collision, occupancy and escrow fixture variants after equal conventional matches; old product can carry retained distinctions but real options depend on both physical branches.
+Separately formed devices and a real coupling can execute a new three-input parity operation; a loaded old outlet prevents duplicate use of one pulse.
 
-**Next study 2721:** Freeze and run genuinely persistent multi-module developmental structure formation with physically local construction, held-out structural tasks, cost-matched ordinary graph and reset/stock controls.
+**Next study 2722:** Contrast actual co-produced reading of old delivered pulse with a second full output quantum. Test whether a physically nonloading signal can trigger genuine local work at the recipient without borrowing the old load.

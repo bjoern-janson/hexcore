@@ -3136,3 +3136,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2718 | Contingent escrow with actual stock | A real compatible substitution can recover an unknown later requested item without breaking active old service; extra authority still required. |
 | 2719 | Common early preposition | A genuine earlier stroke can prepay later movement, but if another old task occupies the moved alternate it can reduce future options. |
 | 2720 | Shared standby boundary | Old stock can be both observed and staged only through real continuous coverage of both late branches; anchored read/load distinctions remain. |
+| 2721 | Composed local collision | Three-input parity can emerge after two independent earned modules and a real coupling; old loaded outlet consumes the single available pulse. |
