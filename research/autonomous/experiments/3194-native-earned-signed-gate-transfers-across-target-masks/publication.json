@@ -1,0 +1,11 @@
+{
+  "ident": 3194,
+  "slug": "native-earned-signed-gate-transfers-across-target-masks",
+  "verdict": "Formed odd gate transfers across unseen targets only under allowed live primitive bank",
+  "bundle_sha256": "b18c8c5cd1ec066e57db1e43e55ea82ad6fea6041d80f5e4862c17028323a2c7",
+  "bytes": 27113,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
