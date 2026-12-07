@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2853](experiments/2853-restored-endpoint-vs-continuous-old-service/)
+- Latest study: [2854](experiments/2854-regional-contact-physical-handoff/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `00c4681d2bef328104785b0905e1cb237921133fbe9267bf2b14a40c527a212a`
+- Latest evidence SHA-256: `ae1dbd88e3add5ca414d7f3d0f8f9d7ea482b3a0ce9458a6e7cabee5c2ded123`
 
-Endpoint restoration adds six twelve-slide opportunities beyond true old hold, all with genuine away time. Full releases add much more and are a different contract.
+One discrete cell cannot change occupying body under one-car physical moves and no vacancy. A real region admits overlapping handoff and gains one at twelve against named regional contact.
 
-**Next study 2854:** Measure whether a genuinely preserved old contact region, with no gaps, lets a different physical support cover the old role. Separate unchanged named anchor from a real replacement, and prove one exact cell cannot change bodies under these unit moves.
+**Next study 2855:** Test true simultaneous two-car translation in the same exterior contact model; use exact transient collision/contact checks rather than endpoint-only jumps, and a separately attributed convoy calibration.

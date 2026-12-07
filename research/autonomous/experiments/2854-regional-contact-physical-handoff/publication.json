@@ -1,0 +1,11 @@
+{
+  "ident": 2854,
+  "slug": "regional-contact-physical-handoff",
+  "verdict": "Fixed single cell unchanged owner; genuine region handoff can add one outcome beyond named role contact under exact bounded geometry.",
+  "bundle_sha256": "ae1dbd88e3add5ca414d7f3d0f8f9d7ea482b3a0ce9458a6e7cabee5c2ded123",
+  "bytes": 13047,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
