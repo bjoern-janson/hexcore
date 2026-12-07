@@ -1,0 +1,11 @@
+{
+  "ident": 2981,
+  "slug": "work-formed-docking-can-expand-matching-scope",
+  "verdict": "Inductive ordinary augmenting path matches; fixed stock superior over full menu",
+  "bundle_sha256": "3823eda25431b2140a53ce84a1d95fd6fdcc916307c147e9e000eef834cee1fc",
+  "bytes": 13576,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

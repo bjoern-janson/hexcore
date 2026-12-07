@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2980](experiments/2980-actual-next-cart-supplies-transient-custody/)
+- Latest study: [2981](experiments/2981-work-formed-docking-can-expand-matching-scope/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `1bb6b1aa1513ea692c95ac787bf863fa6ae83b43d73eaae74448e3682bd13cb3`
+- Latest evidence SHA-256: `3823eda25431b2140a53ce84a1d95fd6fdcc916307c147e9e000eef834cee1fc`
 
-C298 distinguishes physically scoped signs from real output authority and compatible transient custody from an abstract spare holder.
+Useful actual contacts add real matching scope, but standard shortest augmenting path matches and strong fixed preparation wins this fully powered initial fixture.
 
-**Next study 2981:** Pivot away from supplied ring and cradle variants. Design one continuing generic finite physical resource network where independent necessary older deliveries may form real permitted connections later used in an independently demanded multi-task arrangement. Compare strong ordinary dynamic/ fixed baselines.
+**Next study 2982:** Replace ideal continuously supported one-step handoff with actual build-before-release and rated temporary backing material. Check which independently feasible late assignments really preserve old live cargo throughout.
