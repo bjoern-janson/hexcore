@@ -1,0 +1,11 @@
+3321 f907bb4a5ff0df63baa1cf850c33d68e57b26a2a All 512 geometry, custody, stock and deadline profiles verified by physical-seat history enumeration. Matched reservation ties; no single tight placement serves both future branches.
+3322 e98e3abd6af0f30538b2817cae2431684e96aa57 Independent prefix-state BFS and literal witness replay verified 17648 demand profiles and all four compared answers per clock mode.
+3323 94a67f475e283fe4dc04f02f193d90cd83cd3e36 Independent weighted closure and literal repeated-call composition verified all 60 geometry, permission and old-label profiles.
+3324 127a8e07aa2c1e417f5e511cb08fc8ca3d6a59b5 Independent permuted-coordinate closure and exterior alternating normal-form checks verified all 75 access profiles.
+3325 c403f0526c09ea5a4d3be893e57f8dd5f4396e31 Full independent three-world closure confirmed all 42 exact profiles, plus witness and parity checks in all 527 size/port profiles and four contingent worlds each.
+3326 b9bc363867483daac8e16eae1ebf2cb675d0f6c7 Independent bitset policy verifier confirmed minimal budgets or defeat at 24 and literally replayed witnesses for all 72 register, custody and sensing profiles.
+3327 3cda27d34b5af09e54d15dca425a03fa8cb711fd Independent compressed closure checks 42 exact profiles; 94 wide witnesses replay both hidden guards and all register values.
+3328 5d200c9c1b61a8c04f83329ffb12cd9d86040640 Literal phased custody, restoration, and independent full four-world exact costs verify all 112 staged visit profiles.
+3329 cb72cf684866cd914d05efec871fe19195c089d0 Literal independent material/event replay and exact safe-action group intersections verified all 2232 underlying finite histories.
+3330 b1bacb6a967344d7e503239b5faea52bd82c8ae1 Independent literal same-register old motion and exact tight guard action checked for 32 matched pairs and all 96 broader profiles.
+Verified 50 pinned files; all ten independent archive replays passed.

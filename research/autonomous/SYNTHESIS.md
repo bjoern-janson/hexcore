@@ -649,3 +649,7 @@ A physically surviving access graph can change early information requirements ev
 ### Cycles, genuine history and operation retirement
 
 [Consolidation 332](consolidations/332.md) gives an exact state-only obstruction to one-bit writes on cyclic pair-flip families. Actual history restores locality with storage, and a physically coupled reference can preserve a stable read through retirement. Old traffic can form useful direction under real coverage, but route, custody and bridge timing remain separately necessary.
+
+### A correct callable can conceal future corrective authority
+
+[Consolidation 333](consolidations/333.md) gives exact operation and cost obstructions for a fixed blind callable, and a real partial receipt can restore correction without full diagnosis. Capturing the originally omitted distinction takes genuine exposure: exact later history cannot substitute. Classical permutation models and event-driven retention match the verified examples.

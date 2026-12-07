@@ -1,0 +1,207 @@
+{
+  "base": "538b96e4f1a628469220c594afb510ccf352b9e7",
+  "tree": "80cc2a41c6b5b847cc00cd1841c320855737fdae",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/PROTOCOL.md",
+      "git_blob_sha1": "58e3705aaff0d41dd673c0597eb7047c77422e64"
+    },
+    {
+      "path": "research/autonomous/experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/README.md",
+      "git_blob_sha1": "7633960be36af735aa3361a3faaec752878bbb57"
+    },
+    {
+      "path": "research/autonomous/experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/checks.json",
+      "git_blob_sha1": "6c35ce0cd57645e11df74d315c9369057759d2ef"
+    },
+    {
+      "path": "research/autonomous/experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/evidence.zip",
+      "git_blob_sha1": "f907bb4a5ff0df63baa1cf850c33d68e57b26a2a"
+    },
+    {
+      "path": "research/autonomous/experiments/3321-native-incumbent-seating-does-not-preserve-both-future-bridge-options/publication.json",
+      "git_blob_sha1": "2c32f4513ec93a0fdbed3e0a4be7cba36d8380c6"
+    },
+    {
+      "path": "research/autonomous/experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/PROTOCOL.md",
+      "git_blob_sha1": "40d9a809ca1b9299871e5828d4f8f5ef1c8279f0"
+    },
+    {
+      "path": "research/autonomous/experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/README.md",
+      "git_blob_sha1": "2cafb9a28ab6d1e2a61e16f6c5851bdc1f91ed46"
+    },
+    {
+      "path": "research/autonomous/experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/checks.json",
+      "git_blob_sha1": "594b88175fa7e6ccab76b71cb96813bc2aadff0e"
+    },
+    {
+      "path": "research/autonomous/experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/evidence.zip",
+      "git_blob_sha1": "e98e3abd6af0f30538b2817cae2431684e96aa57"
+    },
+    {
+      "path": "research/autonomous/experiments/3322-native-earned-swaps-compose-only-in-a-shared-hidden-block/publication.json",
+      "git_blob_sha1": "6ad1b78032b9e2406994119f0554f60547939375"
+    },
+    {
+      "path": "research/autonomous/experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/PROTOCOL.md",
+      "git_blob_sha1": "f4984690732b58fe2bb286effca6598a4c1b35ca"
+    },
+    {
+      "path": "research/autonomous/experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/README.md",
+      "git_blob_sha1": "aebf3d2d6849831ae07decfa17a9b9564066b038"
+    },
+    {
+      "path": "research/autonomous/experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/checks.json",
+      "git_blob_sha1": "ea1773eb7ff0f114af055cb2be63e9aefb910096"
+    },
+    {
+      "path": "research/autonomous/experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/evidence.zip",
+      "git_blob_sha1": "94a67f475e283fe4dc04f02f193d90cd83cd3e36"
+    },
+    {
+      "path": "research/autonomous/experiments/3323-native-inherited-call-suppresses-useful-primitive-composition/publication.json",
+      "git_blob_sha1": "84acb682578bfc9bfc1b436eb7ed82ff03d27464"
+    },
+    {
+      "path": "research/autonomous/experiments/3324-native-exact-pricing-of-a-correct-narrow-callable/PROTOCOL.md",
+      "git_blob_sha1": "b0efae11940172a794889bca300efb22ac4e65ce"
+    },
+    {
+      "path": "research/autonomous/experiments/3324-native-exact-pricing-of-a-correct-narrow-callable/README.md",
+      "git_blob_sha1": "b3914e00863842b80428c43b503ae72875ae38b9"
+    },
+    {
+      "path": "research/autonomous/experiments/3324-native-exact-pricing-of-a-correct-narrow-callable/checks.json",
+      "git_blob_sha1": "c78b76547ca04fe68a6f5c753031f24f87b0a35f"
+    },
+    {
+      "path": "research/autonomous/experiments/3324-native-exact-pricing-of-a-correct-narrow-callable/evidence.zip",
+      "git_blob_sha1": "127a8e07aa2c1e417f5e511cb08fc8ca3d6a59b5"
+    },
+    {
+      "path": "research/autonomous/experiments/3324-native-exact-pricing-of-a-correct-narrow-callable/publication.json",
+      "git_blob_sha1": "2de29caf0393ba410b6f74c01a658f61b19ce5e8"
+    },
+    {
+      "path": "research/autonomous/experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/PROTOCOL.md",
+      "git_blob_sha1": "3bb7ae569a49576f0a081998494483ae1ce6b807"
+    },
+    {
+      "path": "research/autonomous/experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/README.md",
+      "git_blob_sha1": "11d48b86a835a43fca78bedaeea0dc27e3d53d27"
+    },
+    {
+      "path": "research/autonomous/experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/checks.json",
+      "git_blob_sha1": "3778bd38fdcf6cc4b03a77d098aab59e87f5896c"
+    },
+    {
+      "path": "research/autonomous/experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/evidence.zip",
+      "git_blob_sha1": "c403f0526c09ea5a4d3be893e57f8dd5f4396e31"
+    },
+    {
+      "path": "research/autonomous/experiments/3325-native-blind-macro-composition-has-a-parity-obstruction/publication.json",
+      "git_blob_sha1": "24350c40f947e73591e5ddcfe17d61e86c6acf23"
+    },
+    {
+      "path": "research/autonomous/experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/PROTOCOL.md",
+      "git_blob_sha1": "40f97d5ddce54392942d2c1df7042c2ea58a791a"
+    },
+    {
+      "path": "research/autonomous/experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/README.md",
+      "git_blob_sha1": "bde27df2ef6435bbfb5a807cb2a2366e6bf43dd2"
+    },
+    {
+      "path": "research/autonomous/experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/checks.json",
+      "git_blob_sha1": "f504363767a0865c758f9e2d2bbe36c9650623b3"
+    },
+    {
+      "path": "research/autonomous/experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/evidence.zip",
+      "git_blob_sha1": "b9bc363867483daac8e16eae1ebf2cb675d0f6c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/publication.json",
+      "git_blob_sha1": "80622a7eddda6d4720090584acbaed87928a50fc"
+    },
+    {
+      "path": "research/autonomous/experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/PROTOCOL.md",
+      "git_blob_sha1": "5d015ae78794b01aea6fadee95e717cb6b9981cb"
+    },
+    {
+      "path": "research/autonomous/experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/README.md",
+      "git_blob_sha1": "b7d3ba405e3f26ec1664d058af8b6c1accc1e72d"
+    },
+    {
+      "path": "research/autonomous/experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/checks.json",
+      "git_blob_sha1": "d332d95657e8be045a749eea9297b902fcee2db4"
+    },
+    {
+      "path": "research/autonomous/experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/evidence.zip",
+      "git_blob_sha1": "3cda27d34b5af09e54d15dca425a03fa8cb711fd"
+    },
+    {
+      "path": "research/autonomous/experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/publication.json",
+      "git_blob_sha1": "4f0a78aa66800b4280988c01679a08faf6008dad"
+    },
+    {
+      "path": "research/autonomous/experiments/3328-native-old-phase-coverage-prices-one-motion-flag/PROTOCOL.md",
+      "git_blob_sha1": "bb821b26f9bcc3b85c90c1c38ef6978c17edbd10"
+    },
+    {
+      "path": "research/autonomous/experiments/3328-native-old-phase-coverage-prices-one-motion-flag/README.md",
+      "git_blob_sha1": "772259e1d56890d9b90083d1579a13e7ba6a21a9"
+    },
+    {
+      "path": "research/autonomous/experiments/3328-native-old-phase-coverage-prices-one-motion-flag/checks.json",
+      "git_blob_sha1": "794325f73b94218ff0cd789ef239cbae9f0e1ede"
+    },
+    {
+      "path": "research/autonomous/experiments/3328-native-old-phase-coverage-prices-one-motion-flag/evidence.zip",
+      "git_blob_sha1": "5d200c9c1b61a8c04f83329ffb12cd9d86040640"
+    },
+    {
+      "path": "research/autonomous/experiments/3328-native-old-phase-coverage-prices-one-motion-flag/publication.json",
+      "git_blob_sha1": "90ca82b4b91d097c2dc366e6561d3619ed5651ee"
+    },
+    {
+      "path": "research/autonomous/experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/PROTOCOL.md",
+      "git_blob_sha1": "a4f1ec372a7379fa745f75fc9891312786876828"
+    },
+    {
+      "path": "research/autonomous/experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/README.md",
+      "git_blob_sha1": "0dbbbc4bedfd90f88de9922a7dfc034e980ac746"
+    },
+    {
+      "path": "research/autonomous/experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/checks.json",
+      "git_blob_sha1": "b81b392faa6c81d03238c45b38239c307d52efa4"
+    },
+    {
+      "path": "research/autonomous/experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/evidence.zip",
+      "git_blob_sha1": "cb72cf684866cd914d05efec871fe19195c089d0"
+    },
+    {
+      "path": "research/autonomous/experiments/3329-native-exact-event-history-does-not-fill-a-missing-old-distinction/publication.json",
+      "git_blob_sha1": "293ce0f1f5caa5ef1502565f03fa65dbafe3715d"
+    },
+    {
+      "path": "research/autonomous/experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/PROTOCOL.md",
+      "git_blob_sha1": "e862901506a9ac0f59b93a9c4798410d19f6787b"
+    },
+    {
+      "path": "research/autonomous/experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/README.md",
+      "git_blob_sha1": "c50c719ff7e35bf93c2ee4417723215629ef6ead"
+    },
+    {
+      "path": "research/autonomous/experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/checks.json",
+      "git_blob_sha1": "138ea7c8ddc25d8c91a9b94e5d4db724bf4780ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/evidence.zip",
+      "git_blob_sha1": "b1bacb6a967344d7e503239b5faea52bd82c8ae1"
+    },
+    {
+      "path": "research/autonomous/experiments/3330-native-independent-old-drive-earns-a-missing-guard-distinction/publication.json",
+      "git_blob_sha1": "e96330e7a287232f49e916c35c60c0ba0e49bead"
+    }
+  ],
+  "count": 50
+}
