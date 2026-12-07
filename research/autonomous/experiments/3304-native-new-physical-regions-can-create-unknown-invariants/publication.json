@@ -1,0 +1,11 @@
+{
+  "ident": 3304,
+  "slug": "native-new-physical-regions-can-create-unknown-invariants",
+  "verdict": "A newly conserved value need not be known from the old invariant record",
+  "bundle_sha256": "384ba2e46f75d39d88c95987aab17d0ef498db360f6887b587ba7ce25dd47475",
+  "bytes": 19734,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
