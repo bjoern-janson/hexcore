@@ -11,7 +11,7 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 **[Find any study by number](#study-index)** · [Current frontier](research/autonomous/FRONTIER.md) · [Surviving findings](research/autonomous/SYNTHESIS.md) · [Mechanisms ruled out](research/autonomous/DEFEATS.md)
 
-Index snapshot through [Study 3310](research/autonomous/experiments/3310-native-lazy-cut-overlay-moves-write-cost-into-new-edge-use/) · [Latest indexed consolidation: 331](research/autonomous/consolidations/331.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
+Index snapshot through [Study 3320](research/autonomous/experiments/3320-native-bridge-timing-changes-constructed-correction-reach/) · [Latest indexed consolidation: 332](research/autonomous/consolidations/332.md). For anything newer, start at the current frontier. The grouped links open the original study folders.
 
 <!-- HEXCORE-NAV-END -->
 
@@ -439,9 +439,10 @@ The [latest autonomous synthesis](research/autonomous/consolidations/184.md) dis
 Open a range to go straight to an original study. Each study includes its protocol and evidence bundle.
 
 <details>
-<summary>Studies 3301–3310 (10)</summary>
+<summary>Studies 3301–3320 (20)</summary>
 
 [3301](research/autonomous/experiments/3301-native-authentic-surviving-pin-label-can-preserve-narrow-record/) · [3302](research/autonomous/experiments/3302-native-exact-retention-from-physical-survivor-patterns/) · [3303](research/autonomous/experiments/3303-native-adaptive-second-read-broadens-some-archive-codes-not-all-guarantees/) · [3304](research/autonomous/experiments/3304-native-new-physical-regions-can-create-unknown-invariants/) · [3305](research/autonomous/experiments/3305-native-new-region-information-rank-understates-raw-tap-cost/) · [3306](research/autonomous/experiments/3306-native-tree-edge-changes-maintain-one-local-future-cut-bit/) · [3307](research/autonomous/experiments/3307-native-exact-fixed-memory-frontier-between-local-writes-and-cut-reads/) · [3308](research/autonomous/experiments/3308-native-retiring-tree-contact-holds-key-to-new-cut-archive/) · [3309](research/autonomous/experiments/3309-native-count-is-not-a-version-for-unordered-real-updates/) · [3310](research/autonomous/experiments/3310-native-lazy-cut-overlay-moves-write-cost-into-new-edge-use/)  
+[3311](research/autonomous/experiments/3311-native-same-cut-from-different-epochs-can-need-two-anchors/) · [3312](research/autonomous/experiments/3312-native-cycles-force-history-for-one-bit-local-maintenance/) · [3313](research/autonomous/experiments/3313-native-retiring-edge-history-needs-a-real-return-path/) · [3314](research/autonomous/experiments/3314-native-moving-reference-keeps-live-read-correct-during-retirement/) · [3315](research/autonomous/experiments/3315-native-local-cancellation-can-remove-need-to-know-original-pairs/) · [3316](research/autonomous/experiments/3316-native-fair-old-contacts-do-not-guarantee-passive-cancellation/) · [3317](research/autonomous/experiments/3317-native-rooted-physical-gate-removes-online-refusal/) · [3318](research/autonomous/experiments/3318-native-first-authentic-visit-can-build-correction-orientation/) · [3319](research/autonomous/experiments/3319-native-interior-bridge-does-not-release-a-root-bound-marker/) · [3320](research/autonomous/experiments/3320-native-bridge-timing-changes-constructed-correction-reach/)  
 
 </details>
 

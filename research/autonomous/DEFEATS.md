@@ -1043,3 +1043,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Newly conserved region parity can be unknown. Actual raw taps and access may cost more than information rank; old moves need not reveal it (3304–3305).
 - One local write for all future cuts assumes actual tree-supported old operations. Chords can force multiple genuinely distinct updates; moving old representation can trade reads against writes, not remove both (3306–3307).
 - Retiring a contact can erase a still-needed record; count alone cannot describe arbitrary out-of-order versions. Deferred logical decoding may still require many subsequent physical updates when native operations change (3308–3310).
+
+- **3311–3320 · Consolidation 332.** State-only unit writes fail on cyclic pair-update families; blind fairness, topology-only bridge inference and unconditional early timing fail their exact controls. [Evidence](consolidations/332.md).

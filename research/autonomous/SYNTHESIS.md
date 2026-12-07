@@ -645,3 +645,7 @@ A real early invariant can avoid predicting the later task, under a specific tas
 
 ## 331: Reusable-state cost depends jointly on physical survival and future update language
 A physically surviving access graph can change early information requirements even when its aggregate pin count is unchanged. Conservation laws keep records only across precisely authorized change families; emerging physical isolation can create unknown invariants. A stored cut basis matches local reads and updates on genuine tree edges, not arbitrary future chords. New geometry can preserve and reuse a genuinely held retiring value instead of rereading the raw state, provided old version and actual access survive. A static overlay that avoids immediate writes can owe more native writes under a newly allowed update; separate held epoch state or eager conversion can reclaim locality but each costs something physical. These scoped effects match ordinary coding, routing and state-basis logic.
+
+### Cycles, genuine history and operation retirement
+
+[Consolidation 332](consolidations/332.md) gives an exact state-only obstruction to one-bit writes on cyclic pair-flip families. Actual history restores locality with storage, and a physically coupled reference can preserve a stable read through retirement. Old traffic can form useful direction under real coverage, but route, custody and bridge timing remain separately necessary.

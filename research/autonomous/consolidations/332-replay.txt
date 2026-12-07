@@ -1,0 +1,11 @@
+3311 60239bdf7521e25180ea2ef0c96e9e3be3e93968 All 5904 literal second-exchange and actual intervening-operation worlds independently checked by inverse current-state fibres.
+3312 880ebbff95f517b774af1dfab710252142b0a3bd All 1,098 pair-actuation graphs independently checked by actual reachable states and forced opposite-edge square constraints.
+3313 2a1e7217cb949b0f26eb055670b5eb1b35106ec0 All 5325 physical retirement cases independently replayed by minimum genuine residual edge subsets and literal current decoding.
+3314 b6625d9576372d49ffe1512d91c7bee6cd4a5ab8 All 1,024 timed physical migrations and live corrections verified by literal current-state stepping.
+3315 fd30ba8e49f161134506087e8af83932e902b397 All 11766 physical retirements independently verified by literal minimal residual flips and exact endpoint cancellation.
+3316 9619ace6533a4c0dc9c003a6ee7cda7f01d60767 All true fair-contact histories and exact nonanticipative write budgets independently replayed.
+3317 9af894a98d39dc00993170e9163fa542f339a411 All 243 rooted physical contexts verified by independent literal old contact permutations and actual minimal subset costs.
+3318 c3b12bbaa20b237b555f8592e11cde2aafa2d4ac All 454 formed local-route cohorts independently checked by literal chronological delivery and genuine rooted marker motion.
+3319 c229935a05559873be1fe5d1a2733e6d3fbc0dfb All 480 literal rooted bridge and lock conditions independently replayed by actual oriented path search.
+3320 65f31c6230118647266fe94819084d4967925af1 All 510 time/custody contexts and 32+32 matched controls checked by literal physical boundary stepping.
+Verified 50 pinned files; all ten independent archive replays passed.
