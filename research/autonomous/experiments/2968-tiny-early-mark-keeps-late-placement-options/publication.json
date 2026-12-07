@@ -1,0 +1,11 @@
+{
+  "ident": 2968,
+  "slug": "tiny-early-mark-keeps-late-placement-options",
+  "verdict": "Actual phase choice makes information bandwidth inseparable from timeliness",
+  "bundle_sha256": "bc8b4317bd82aea99f28b5dd5e6d8f9da7df364ac091c6aa46ac77014a634828",
+  "bytes": 9901,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

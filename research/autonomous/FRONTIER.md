@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2967](experiments/2967-targeted-read-does-not-replace-early-placement/)
+- Latest study: [2968](experiments/2968-tiny-early-mark-keeps-late-placement-options/)
 - Latest consolidation: [296](consolidations/296.md)
-- Latest evidence SHA-256: `45f824a75757df5a9a143c47eb07179ceb83fd5baa658b0df699df98b846a6de`
+- Latest evidence SHA-256: `bc8b4317bd82aea99f28b5dd5e6d8f9da7df364ac091c6aa46ac77014a634828`
 
-One actual queried object's source exactly replaces full pose for one later audit after placement. Greater physically actionable earlier placement information is a separate resource.
+A timely three-position old mark fully identifies the relevant residual class under the site constraint; the same late record misses placement benefit.
 
-**Next study 2968:** Can a real small earlier carried mark encode the relevant pose class without a new full observation, and can it arrive in time to influence the movable placement before the independently unknown audit?
+**Next study 2969:** Can ordinary older movement itself supply this physical mark from local motion traces, and what information or genuine first act is essential?
