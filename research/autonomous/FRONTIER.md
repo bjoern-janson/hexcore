@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2887](experiments/2887-rank-compression-borrows-junction/)
+- Latest study: [2888](experiments/2888-old-junction-spends-borrowed-slot/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `54e04936fe01f64f26773ecdc4f2d279a844ea864b4280f96a1069cf43df23e8`
+- Latest evidence SHA-256: `76f82055ad01d0c0b3f802004ad4543a6461e28f48f6ff2e1b4ff15455d0af5c`
 
-Constructive blank cul-de-sac compression to k−1 physical slots works by borrowing the otherwise unclaimed junction, and k avoids that borrowing.
+Actual old junction through-service defeats k−1 in 51/112; no lost case with independent old lane and k matches k+1.
 
-**Next study 2888:** Challenge the precise discarded junction premise with actual old through-traffic and exact optimized new paths rather than only testing rank-map failure.
+**Next study 2889:** Use an actual coupled shutter to expose the already-installed final site only during old junction occupation. Check mathematical equivalence and one-tick physical lag.

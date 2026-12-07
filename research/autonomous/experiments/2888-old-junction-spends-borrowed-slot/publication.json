@@ -1,0 +1,11 @@
+{
+  "ident": 2888,
+  "slug": "old-junction-spends-borrowed-slot",
+  "verdict": "51/112 exact losses when old claims junction; extra k matched exposed capacity.",
+  "bundle_sha256": "76f82055ad01d0c0b3f802004ad4543a6461e28f48f6ff2e1b4ff15455d0af5c",
+  "bytes": 6939,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
