@@ -1,0 +1,47 @@
+{
+  "commit": "f2d4b94c65380b0cedbddf1310ed2163d77109bf",
+  "tree": "d15c0a4c0bf1f6366a10fb5c64552424a81c2ab3",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2741-independent-boxoban-live-goal/evidence.zip",
+      "git_blob_sha1": "af7662e8717366b3f1f76aeba0844a13207c304d"
+    },
+    {
+      "path": "research/autonomous/experiments/2742-boxoban-reversibility-proxy/evidence.zip",
+      "git_blob_sha1": "e676e40caa54a57331152aaa3f42eff018a82113"
+    },
+    {
+      "path": "research/autonomous/experiments/2743-boxoban-old-footprint-mapping/evidence.zip",
+      "git_blob_sha1": "979124a9891956974584222621948b7aefd652f5"
+    },
+    {
+      "path": "research/autonomous/experiments/2744-boxoban-coded-footprint/evidence.zip",
+      "git_blob_sha1": "0170bc15f135a6826cc72e82fd6ac027709548ba"
+    },
+    {
+      "path": "research/autonomous/experiments/2745-boxoban-equal-history-null/evidence.zip",
+      "git_blob_sha1": "c885217c3618d829f079beb29c2f137ef3d906a5"
+    },
+    {
+      "path": "research/autonomous/experiments/2746-boxoban-doubly-locked-order/evidence.zip",
+      "git_blob_sha1": "b26315ba9f86545b6d2e4658a2c0c8ed4d20491d"
+    },
+    {
+      "path": "research/autonomous/experiments/2747-baba-editable-rule-reach/evidence.zip",
+      "git_blob_sha1": "1be981413d332b5d903644cc8cb7a2d023c74fc0"
+    },
+    {
+      "path": "research/autonomous/experiments/2748-baba-scoped-rule-interference/evidence.zip",
+      "git_blob_sha1": "5e383615d3ac0a0b5cd7e46d0c922b4ee5a40711"
+    },
+    {
+      "path": "research/autonomous/experiments/2749-baba-shared-word-atomic-switch/evidence.zip",
+      "git_blob_sha1": "2422f38f1ffbefe5bfa7e2025137c9dd0e40f1b5"
+    },
+    {
+      "path": "research/autonomous/experiments/2750-baba-work-formed-rule-junction/evidence.zip",
+      "git_blob_sha1": "78adfa0f0d827275de6373cdf0544ccfd2134d34"
+    }
+  ]
+}

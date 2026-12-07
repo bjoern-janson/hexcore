@@ -1,0 +1,11 @@
+2741 af7662e8717366b3f1f76aeba0844a13207c304d Independent macro-push Dijkstra with exact walking costs verifies all eight external boards and 128 scopes.
+2742 e676e40caa54a57331152aaa3f42eff018a82113 Independent macro-push Dijkstra, legal walking-to-reverse stances and true actor restoration verify every candidate on all eight held-out boards.
+2743 979124a9891956974584222621948b7aefd652f5 Independent macro first-job route and state-layered local replay verified 1,152 frozen cases.
+2744 0170bc15f135a6826cc72e82fd6ac027709548ba Independent bit-string decode with physical old trace and state-layered late replay verified every archived position and route.
+2745 c885217c3618d829f079beb29c2f137ef3d906a5 Independent reverse path enumeration recovers all equal-shortest histories to the same physical endpoint.
+2746 b26315ba9f86545b6d2e4658a2c0c8ed4d20491d Independent locked macro-push search and reverse move enumeration verify both real old orders on all 48 pair scopes.
+2747 1be981413d332b5d903644cc8cb7a2d023c74fc0 Upstream blob identity, independent old-goal BFS and frozen complete wall separators checked across all eight seed pairs.
+2748 5e383615d3ac0a0b5cd7e46d0c922b4ee5a40711 Independent reference formulas match all 432 upstream rule/role truth maps and all 1,620 shortest safe semantic-edit scopes.
+2749 2422f38f1ffbefe5bfa7e2025137c9dd0e40f1b5 Independent grammar scan, literal source-engine motion, representative exact replay searches, and all adjacent crossing probes agree.
+2750 78adfa0f0d827275de6373cdf0544ccfd2134d34 Independent shortest physical approach and literal source-engine replay verify every old delivery and protected receipt route.
+Verified 10 pinned files; all ten independent archive replays passed.
