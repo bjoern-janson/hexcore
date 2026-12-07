@@ -1,0 +1,4 @@
+96 [[0, 2, 2], [0, 2, 2]]
+Independent literal held-packet authority: 96 actual archived prefix losses under both deadlines.
+Forward native primary+verification elapsed 7360 ms
+Retrospective native primary+verification elapsed 127 ms

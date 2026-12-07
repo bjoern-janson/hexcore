@@ -1,0 +1,208 @@
+{
+  "branch": "autonomous-research",
+  "commit": "cc1a98f5415b66674d7fd5ef35f4a7430c90c7ad",
+  "tree": "9b9fe0c3bbde0755494362eeea7af476204dce98",
+  "count": 50,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3021-native-return-pulse-rotor-defeat/PROTOCOL.md",
+      "git_blob_sha1": "061dfdac8eeffaaaf91dee644ed880b06d5b8b45"
+    },
+    {
+      "path": "research/autonomous/experiments/3021-native-return-pulse-rotor-defeat/README.md",
+      "git_blob_sha1": "a0e27e3de49ff71e66cf7493c41933395bddf8b7"
+    },
+    {
+      "path": "research/autonomous/experiments/3021-native-return-pulse-rotor-defeat/checks.json",
+      "git_blob_sha1": "67801593b470c3d6d370e56367ac9bd71702e685"
+    },
+    {
+      "path": "research/autonomous/experiments/3021-native-return-pulse-rotor-defeat/evidence.zip",
+      "git_blob_sha1": "8c6602bf0f9e4cf7d5e89bf004c2f7a93be7dfe8"
+    },
+    {
+      "path": "research/autonomous/experiments/3021-native-return-pulse-rotor-defeat/publication.json",
+      "git_blob_sha1": "671f8eabda741a3a3ce8ce940d71739940eb595f"
+    },
+    {
+      "path": "research/autonomous/experiments/3022-native-reuse-returned-physical-work/PROTOCOL.md",
+      "git_blob_sha1": "5323340669b5f0819b62775ea5ee203539eb1322"
+    },
+    {
+      "path": "research/autonomous/experiments/3022-native-reuse-returned-physical-work/README.md",
+      "git_blob_sha1": "046d3e66346041afefe06644550e7f88473aef0b"
+    },
+    {
+      "path": "research/autonomous/experiments/3022-native-reuse-returned-physical-work/checks.json",
+      "git_blob_sha1": "b953e12c04ba1d81a2788553586ff8c8027b3bee"
+    },
+    {
+      "path": "research/autonomous/experiments/3022-native-reuse-returned-physical-work/evidence.zip",
+      "git_blob_sha1": "71f19bce5a083780daa01654ca107f3e3730eaa9"
+    },
+    {
+      "path": "research/autonomous/experiments/3022-native-reuse-returned-physical-work/publication.json",
+      "git_blob_sha1": "63a54da2b956b920caf0790812aa979ca6d5baa1"
+    },
+    {
+      "path": "research/autonomous/experiments/3023-native-paid-typed-converter/PROTOCOL.md",
+      "git_blob_sha1": "733b5f5812a099538e7a1202cffbef682d09f1bf"
+    },
+    {
+      "path": "research/autonomous/experiments/3023-native-paid-typed-converter/README.md",
+      "git_blob_sha1": "8093e69bd23455034479d7d269ccf2fb1b3aeec9"
+    },
+    {
+      "path": "research/autonomous/experiments/3023-native-paid-typed-converter/checks.json",
+      "git_blob_sha1": "5fb366bf4bf3e6db901a2b2668543af50f45a549"
+    },
+    {
+      "path": "research/autonomous/experiments/3023-native-paid-typed-converter/evidence.zip",
+      "git_blob_sha1": "2d148508f2936446e1418004ea250ffb9c728a5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3023-native-paid-typed-converter/publication.json",
+      "git_blob_sha1": "3b294608ba5d1178ae9d21be1d0813a4b7fb88c4"
+    },
+    {
+      "path": "research/autonomous/experiments/3024-native-spatial-typed-authority/PROTOCOL.md",
+      "git_blob_sha1": "8029240762fb7e6aed90f0e29fd4f79d659f70d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3024-native-spatial-typed-authority/README.md",
+      "git_blob_sha1": "3c37bcdf5f8833d9f13ade414d51d5371e185c47"
+    },
+    {
+      "path": "research/autonomous/experiments/3024-native-spatial-typed-authority/checks.json",
+      "git_blob_sha1": "61a4933137d97fe5d4d0297f861c061448297bbb"
+    },
+    {
+      "path": "research/autonomous/experiments/3024-native-spatial-typed-authority/evidence.zip",
+      "git_blob_sha1": "16cce7266fa5a89cab466567e47f8599fd5a73a7"
+    },
+    {
+      "path": "research/autonomous/experiments/3024-native-spatial-typed-authority/publication.json",
+      "git_blob_sha1": "9e6ac60c08cbd23c25a81d6af833105c7eaead1c"
+    },
+    {
+      "path": "research/autonomous/experiments/3025-native-old-trip-operator-carriage/PROTOCOL.md",
+      "git_blob_sha1": "9149598067c32c773a5d943354d0d4d70b21d1f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3025-native-old-trip-operator-carriage/README.md",
+      "git_blob_sha1": "74d417a6f995a345972dc8775fc83709f4d8596c"
+    },
+    {
+      "path": "research/autonomous/experiments/3025-native-old-trip-operator-carriage/checks.json",
+      "git_blob_sha1": "a0c9652c6767dad569f73ef83aa1bb7b93347f5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3025-native-old-trip-operator-carriage/evidence.zip",
+      "git_blob_sha1": "c3650cc0942b0be5d120ebd8e91eb42df0664cc1"
+    },
+    {
+      "path": "research/autonomous/experiments/3025-native-old-trip-operator-carriage/publication.json",
+      "git_blob_sha1": "c73fef41ee1fc04c2de97b6f1083106ba92912b8"
+    },
+    {
+      "path": "research/autonomous/experiments/3026-native-old-formed-exchange-composition/PROTOCOL.md",
+      "git_blob_sha1": "ce32a8029a5f30cfb0648b7493ff8469a6e32947"
+    },
+    {
+      "path": "research/autonomous/experiments/3026-native-old-formed-exchange-composition/README.md",
+      "git_blob_sha1": "5d0d046bb47c8fd41eb6e245adda54a6630b7001"
+    },
+    {
+      "path": "research/autonomous/experiments/3026-native-old-formed-exchange-composition/checks.json",
+      "git_blob_sha1": "a3eb12331404402f94460a405a00c546bcda9f9a"
+    },
+    {
+      "path": "research/autonomous/experiments/3026-native-old-formed-exchange-composition/evidence.zip",
+      "git_blob_sha1": "a5fab983b660eff04ff9f8733bb4dcb75bcb4ea3"
+    },
+    {
+      "path": "research/autonomous/experiments/3026-native-old-formed-exchange-composition/publication.json",
+      "git_blob_sha1": "50278d91af5f0d26c34ff6564a6a939fcb48fc9b"
+    },
+    {
+      "path": "research/autonomous/experiments/3027-native-paid-early-bank-evidence/PROTOCOL.md",
+      "git_blob_sha1": "cf54955d939c5a2eb8fcb811cba2d40256f1f34c"
+    },
+    {
+      "path": "research/autonomous/experiments/3027-native-paid-early-bank-evidence/README.md",
+      "git_blob_sha1": "7f6fad613297a2db17c9d6c5ad172d5ce132d889"
+    },
+    {
+      "path": "research/autonomous/experiments/3027-native-paid-early-bank-evidence/checks.json",
+      "git_blob_sha1": "47e57de690b33e49a815bbb1366c9c3da4b1cc75"
+    },
+    {
+      "path": "research/autonomous/experiments/3027-native-paid-early-bank-evidence/evidence.zip",
+      "git_blob_sha1": "5f6b7c5ab755a6a0a0ea87845c9f0a175d7c90d0"
+    },
+    {
+      "path": "research/autonomous/experiments/3027-native-paid-early-bank-evidence/publication.json",
+      "git_blob_sha1": "0c1f33161f01a613f797314bce349d0dee0c4725"
+    },
+    {
+      "path": "research/autonomous/experiments/3028-native-relational-physical-undo/PROTOCOL.md",
+      "git_blob_sha1": "78c7c491214427f0d2b2b3b57732678cebaca6fe"
+    },
+    {
+      "path": "research/autonomous/experiments/3028-native-relational-physical-undo/README.md",
+      "git_blob_sha1": "d1eb73c07d5a5e5088f500b73df326826bdaf158"
+    },
+    {
+      "path": "research/autonomous/experiments/3028-native-relational-physical-undo/checks.json",
+      "git_blob_sha1": "5bbb9cab5949cb9e755c84a2f0eb0a87af3d1107"
+    },
+    {
+      "path": "research/autonomous/experiments/3028-native-relational-physical-undo/evidence.zip",
+      "git_blob_sha1": "07dbe1a0dfa4996400e299016ccb7d9c131fab88"
+    },
+    {
+      "path": "research/autonomous/experiments/3028-native-relational-physical-undo/publication.json",
+      "git_blob_sha1": "a878bdc3045e3573d3784a330ed97974db41a385"
+    },
+    {
+      "path": "research/autonomous/experiments/3029-native-carried-physical-reference/PROTOCOL.md",
+      "git_blob_sha1": "a69f4748c1e71098c0b3e2c90f6d426a46f9c090"
+    },
+    {
+      "path": "research/autonomous/experiments/3029-native-carried-physical-reference/README.md",
+      "git_blob_sha1": "e6e4e5c34db784ccdfa582e50c563364b417cc14"
+    },
+    {
+      "path": "research/autonomous/experiments/3029-native-carried-physical-reference/checks.json",
+      "git_blob_sha1": "9304dc3a8aef058d011c63eb302c805fd80ed951"
+    },
+    {
+      "path": "research/autonomous/experiments/3029-native-carried-physical-reference/evidence.zip",
+      "git_blob_sha1": "6b94d742fac43a3d776e8bedca567dae66a7aea4"
+    },
+    {
+      "path": "research/autonomous/experiments/3029-native-carried-physical-reference/publication.json",
+      "git_blob_sha1": "881b0fe6748be343cdf4086c2ff7a46117f3ee94"
+    },
+    {
+      "path": "research/autonomous/experiments/3030-native-two-mark-order-and-hold/PROTOCOL.md",
+      "git_blob_sha1": "6412dfdd133d1c78594f5258173d0ab609cfda93"
+    },
+    {
+      "path": "research/autonomous/experiments/3030-native-two-mark-order-and-hold/README.md",
+      "git_blob_sha1": "379032a871266d0c49185638908ab9b68df8d3cb"
+    },
+    {
+      "path": "research/autonomous/experiments/3030-native-two-mark-order-and-hold/checks.json",
+      "git_blob_sha1": "442c15b8ec98759202d5108764feb35d7b7ceda0"
+    },
+    {
+      "path": "research/autonomous/experiments/3030-native-two-mark-order-and-hold/evidence.zip",
+      "git_blob_sha1": "59f1396abea89c344e9f021fe0c3c60ff578c458"
+    },
+    {
+      "path": "research/autonomous/experiments/3030-native-two-mark-order-and-hold/publication.json",
+      "git_blob_sha1": "0f67ca5547c78b70b5a1c73c9c1ee8f2ba7e4e1d"
+    }
+  ]
+}
