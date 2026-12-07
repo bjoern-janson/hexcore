@@ -1,0 +1,11 @@
+2861 5da1d685dbd9180a6e9d3c6339135f6f877be2b5 Independent exhaustive choice of excursion times and preparation slot reproduces all 9,216 arm feasibility and accounting outcomes.
+2862 1563f84a5d3d959bd2db95d2d42184870703364a Independent exhaustive physical excursion timing and chronological force check confirm all 7,168 arm outcomes and 1,024 latest-history baseline costs.
+2863 d7c5e2998ba2e0b5a56098f0dba5f8d7c4976e0f Independent enumerated reaction allocations and stub checks match every old/new timeline and setup cost.
+2864 36571827eca7c122e9914e3f78df7f1bfad1efd6 Independent whole-history impulse and moment formulas verify every within-tick extrema, terminal state and force-limited success; full restoration equals static cancellation in this fixture family.
+2865 c29879878ec9cb0df3877e33ea77782e7b848b1a Independent whole-history convolution and force moments verify all 3,072 obligation sets, legal starts, continuous clearance and charged single-pulse controls.
+2866 78960c7a5dbe549061e76a8626cc4f26564fc4ab Independent whole-history force integration verifies every distinct inherited state and all exact and tolerant correction-time masks.
+2867 93ddce5f60df8f19397caf31ab4d4cc64f80c6fb Independent explicit plan-set intersections and pairwise observed-cell checks verify all safe and optimistic admissions.
+2868 0fea919379e41773133fc6f536b7305b04c76fcb Independent whole-history convolution and pairwise congruence/plan intersections verify all scored admissions; low-bit parity holds, one higher bit does not suffice.
+2869 bbfb5aa7ed713712a946fb0ede335bbedc40036f Independent whole-history convolution and pairwise observation partitions verify every mandatory probe tick, plan and safe-admission cell.
+2870 60dcaa31eec7f73439c3815ef46b14ab0a847f26 Independent whole-history convolution and binning verify all force schedules, three sample phases, both resolutions, and the frozen split.
+Verified 10 pinned files; all ten independent archive replays passed.
