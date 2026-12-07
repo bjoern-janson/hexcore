@@ -1,0 +1,11 @@
+{
+  "ident": 2914,
+  "slug": "old-route-carries-coupler-install",
+  "verdict": "Compatible genuine old stroke adds real timed tool outcomes without idle setup; incompatible no change.",
+  "bundle_sha256": "fae70f1ca464d16e93f2fe7f987fd8a77e2f95d8f7702a54941b065d540170b3",
+  "bytes": 10726,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
