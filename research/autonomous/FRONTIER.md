@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2809](experiments/2809-pulse-meets-later-feed/)
+- Latest study: [2810](experiments/2810-active-old-packet-cannot-reach-new-port/)
 - Latest consolidation: [280](consolidations/280.md)
-- Latest evidence SHA-256: `21a73c647ad3010bf3555d018eaf4dbc8a4e8c04ad728c0e361b28c1c5e54ff6`
+- Latest evidence SHA-256: `c38bca32a7d918a765c36d0e4072ccb09d5b41d2eefda423f82d5487ee4a4c9a`
 
-Dynamic edges alone and retaining feed only at arrival alone add zero; their physical composition adds 410. Exact static detours, not changing geometry, explain 917 beyond shortest-only.
+Co-carriage over a mandatory old edge adds no scope in any registered direction/tick. The earliest possible rendezvous leaves insufficient physical reach to a previously unreached receiver.
 
-**Next study 2810:** Freeze C281 matched retrospective and compare a real old incumbent carrier that can carry a current trigger at the same in-use directed edge. Require both genuine outputs and charge actual one-bit transfer without supplying hidden timing or route.
+**Next consolidation 281:** Replay pinned 2801–2810 and consolidate named cost migrations and matched retrospective shortest-route proxy versus actual old packet co-carriage. Preserve the genuine dynamic-feed/route composition and actual movable slack result.

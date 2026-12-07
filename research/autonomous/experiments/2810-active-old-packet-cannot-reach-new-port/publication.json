@@ -1,0 +1,11 @@
+{
+  "ident": 2810,
+  "slug": "active-old-packet-cannot-reach-new-port",
+  "verdict": "Zero actual co-carriage opportunities under held topology and deadline.",
+  "bundle_sha256": "c38bca32a7d918a765c36d0e4072ccb09d5b41d2eefda423f82d5487ee4a4c9a",
+  "bytes": 297748,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
