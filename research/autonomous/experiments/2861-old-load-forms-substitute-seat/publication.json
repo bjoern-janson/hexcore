@@ -1,0 +1,11 @@
+{
+  "ident": 2861,
+  "slug": "old-load-forms-substitute-seat",
+  "verdict": "Persistent physical seating buys 68 real jobs vs zero transient; standard mechanical ratchet matches exactly.",
+  "bundle_sha256": "0398d72279d426a96075acbedbd64fda06b7b4360f7cdb6c0d4d383a93cfcffd",
+  "bytes": 13657,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
