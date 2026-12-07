@@ -1,0 +1,2 @@
+# Study 3182 — Can local checked admission strand a second genuine operation?
+Keep the same opaque binary returned carriers and physically self-validating atomic equal-pair locks. Even when two disjoint correct pairs exist in every world, taking one actual match may spend the opportunity for another. Test whether a purely structural first-edge permission filter can guarantee safe irreversible early admission without inspecting future values. Separate static safety of an admitted first edge from guaranteed availability of some permitted first edge.

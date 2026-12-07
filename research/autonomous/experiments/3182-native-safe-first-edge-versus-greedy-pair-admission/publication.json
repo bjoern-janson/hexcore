@@ -1,0 +1,11 @@
+{
+  "ident": 3182,
+  "slug": "native-safe-first-edge-versus-greedy-pair-admission",
+  "verdict": "Truthy first match can strand later genuine guaranteed use; exact residual topology labels structural whitelist and only bounded observed sufficiency.",
+  "bundle_sha256": "82d41494cab84fda66a8166eb71ddc2b5682118175511fb26544196aaaa6e9ed",
+  "bytes": 163406,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
