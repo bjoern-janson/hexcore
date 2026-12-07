@@ -1,0 +1,11 @@
+{
+  "ident": 2714,
+  "slug": "collision-reuse-material",
+  "verdict": "A real accepted old load can restore two slots; receipt and partial drain insufficient",
+  "bundle_sha256": "7248a104fc035180c9f762a01065a604f2f05944b6e0448c6d280990a000345d",
+  "bytes": 36371,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

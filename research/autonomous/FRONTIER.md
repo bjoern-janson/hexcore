@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2713](experiments/2713-productive-causal-closure/)
+- Latest study: [2714](experiments/2714-collision-reuse-material/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `a04248db8bd2b51a3fc42d1b6c7a1e6e4bd58028ba69355bad8ee3c8c0eed53a`
+- Latest evidence SHA-256: `7248a104fc035180c9f762a01065a604f2f05944b6e0448c6d280990a000345d`
 
-Actual epoch-scoped, arrival-ordered closure can remove unnecessary hold but cannot prove capacity is already renewed or that launches in flight have drained.
+Useful actual acceptance of both captured items can free a real two-token cavity, while a correct output and a partial drain cannot.
 
-**Next study 2714:** Test reuse across two independent collision jobs. Contrast actual old work consuming trapped material with a receipt, paid purge, ordinary matched recycling, and extra cavity.
+**Next study 2715:** Compare long ongoing non-reset histories under independent consumption schedules and check exact prefix readiness against ordinary finite workload and genuine alternatives.

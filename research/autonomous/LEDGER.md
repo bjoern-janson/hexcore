@@ -3129,3 +3129,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2711 | Productive wear and logic | Local old pulses can form usable shared connections; actual load budgets and supplied threshold readout determine which new truth table can run. |
 | 2712 | Earned collision XOR | Real old overlapping returns can form a passive XOR cavity; paid overlap, time and sink capacity bound the acquired operator and ordinary collision ties. |
 | 2713 | Productive causal closure | Current ordered closure can replace a fixed wait, but true negative closure, transit, epoch and returned stock remain material. |
+| 2714 | Collision reuse material | A correct canceled output hides occupied sink; real old acceptance of both items can restore future pair service without separate purge. |
