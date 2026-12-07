@@ -1013,3 +1013,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Marker face and actual dock state can conflict; two equivalent seats store phase only until a genuine later port forces them to converge (3255–3256).
 - Old phase versus current phase, arrival classification versus full reach, and real logical cutoff versus latent delay are distinct. Extra travel can reduce successful outputs overall (3257–3258).
 - Truly common release erases upstream timing. A downstream phase delay can occupy required shared old service, and an independent physical berth can move rather than erase that cost (3259–3260).
+
+## 327: Owned paths, actual failure domains, and future recourse differ
+- One genuine old-mounted clamp did not guarantee independent single-site future demands. Offline per-history completion is weaker than a common causal policy; neither earlier second clue alone nor neutral preposition repaired the actual first fork under fixed authority (3261–3264).
+- A rooted stock requires actual dual outlet geometry and power. Claimed old-developed geometry fails without genuine compatible releases and physical custody (3265–3266).
+- One real contact can reach an entire pre-existing detached component but does not supply two simultaneous unit routes or survive its own loss. Width and redundant-looking edges on a shared bracket do not imply independent failover (3267–3269).
+- Repairable after physical transit and authentic reveal is not uninterrupted standby. Missing old-service path or late genuine compatible installation defeats the bounded repair (3270).
