@@ -1,0 +1,11 @@
+{
+  "ident": 2988,
+  "slug": "native-co-laid-junction-composition",
+  "verdict": "2976 individual-rating passes vs 1116 true peak passes, separate detent/H3 restores; retuned equal-stock fixed1764 exceeds formed.",
+  "bundle_sha256": "92f9db347a805230cbe25b628a4d77a3989e82aaab9ca2e562f5f3aec2f429a1",
+  "bytes": 18396,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
