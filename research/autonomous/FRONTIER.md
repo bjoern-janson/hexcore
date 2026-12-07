@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2771](experiments/2771-dijkstra-gray-eliminates-grouped-write/)
+- Latest study: [2772](experiments/2772-dijkstra-induced-gray-rejects-shortcuts/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `bf319a8846f194e9e6dd2e8648d0a0f734922e4f363c73f96b2ade36c71b5deb`
+- Latest evidence SHA-256: `9875efe696267cd4cd44a3063c89b25bb81ce6ef6a269e2b079bcc8fe257a3e2`
 
-Closed Gray encoding removes the grouped write from all 2528 lawful changes without another bit. A truly new direct +2 operation cannot be encoded alongside both one-bit old edges, independent of width.
+A fifth bit gives an induced Gray cycle and eliminates 3584 shortcut false accepts with one-bit legal writes; adjacent states are still causally ambiguous. Full parity detection needs grouped two-bit writes.
 
-**Next study 2772:** Measure whether an ordinary induced Gray cycle can eliminate uncommanded valid shortcuts at a bounded additional storage cost, while separating unavoidable one-bit neighbors from codewords a passive decoder can reject. Use exact minimal-width search and matched conventional controls.
+**Next study 2773:** Use an independently required old service output as a possible causal witness for one Gray update. Compare lost, delayed, stale or common-mode receipts and exact two-world impossibilities against separate observer and passive readouts. Price actual effect provenance and delivery.

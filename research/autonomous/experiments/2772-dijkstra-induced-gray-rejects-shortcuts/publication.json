@@ -1,0 +1,11 @@
+{
+  "ident": 2772,
+  "slug": "dijkstra-induced-gray-rejects-shortcuts",
+  "verdict": "Ordinary induced code is minimum-width for the claimed family; causal witnessing stays separate.",
+  "bundle_sha256": "9875efe696267cd4cd44a3063c89b25bb81ce6ef6a269e2b079bcc8fe257a3e2",
+  "bytes": 52740,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
