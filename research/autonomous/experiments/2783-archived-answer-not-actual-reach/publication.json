@@ -1,0 +1,11 @@
+{
+  "ident": 2783,
+  "slug": "archived-answer-not-actual-reach",
+  "verdict": "Conventional linear code matches optimal storage; extra physical effort dominates live work coverage.",
+  "bundle_sha256": "7cd7968c2a4149fb6248f34161ce69d052e8d80ff388195041b0b9795971e3ba",
+  "bytes": 62114,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2782](experiments/2782-inert-receipts-still-have-future-value/)
+- Latest study: [2783](experiments/2783-archived-answer-not-actual-reach/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `a7965d73547848c775743920b0dd0368b971572ea663c768a86de724e21e55b4`
+- Latest evidence SHA-256: `7cd7968c2a4149fb6248f34161ce69d052e8d80ff388195041b0b9795971e3ba`
 
-Retiring actual old rights and keeping dormant receipts preserves future knowledge. With hidden executable copy, inert records alone do not prove physical retirement.
+Linear relative coding matches all nonlinear two-bit optima. It guarantees 120 audit scope successes, but travel, authority and deadlines reduce actions to 40.
 
-**Next study 2783:** Challenge selective archive preservation in a later operation requiring an unforeseen combined function of several prior records and a separate newly offered right. Test whether local contact/placement rather than classification can remove a retrieval stage without harming old live service.
+**Next study 2784:** Use an old useful delivery's actual position as both a receipt and an actuator. Test whether initial work or later audit survives using the position for motion, with matched coding, force, and an independent physical pose comparator.
