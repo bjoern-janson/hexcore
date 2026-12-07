@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2778](experiments/2778-safe-silence-after-real-bound/)
+- Latest study: [2779](experiments/2779-fifo-old-report-is-barrier/)
 - Latest consolidation: [277](consolidations/277.md)
-- Latest evidence SHA-256: `937da22bf3e718d4cc957ffaf0bd522aed9daec02d986f8f1e072f67aab2c0ec`
+- Latest evidence SHA-256: `682961c6ea1e521ab97c89fae34f5b4b2f922b25dc662f14319033e2f6293936`
 
-Safe silence requires real lease expiry and every admissible committed product already having arrived. Nominal bounds cause unsafe production under tails or loss.
+Reused actual old FIFO report removes standalone delay (120 faithful useful outcomes against 87) but can falsely authorize fallback with overtaking, drop or stale delivery.
 
-**Next study 2779:** Replace a hard transport bound with an already useful downstream FIFO progress marker. Compare ordinary barriers, a reused old report, delayed markers, overtaking and loss while keeping that old service alive.
+**Next study 2780:** Freeze C278 matched scopes before executing the prospective assay: compare old report order against a single physically justified unused state bit on the same incumbent report across changing order and stale identity. Carry no counterfeit report credit.

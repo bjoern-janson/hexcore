@@ -1,0 +1,11 @@
+{
+  "ident": 2779,
+  "slug": "fifo-old-report-is-barrier",
+  "verdict": "Real ordering can replace a separate observer and countdown only with genuine custody.",
+  "bundle_sha256": "682961c6ea1e521ab97c89fae34f5b4b2f922b25dc662f14319033e2f6293936",
+  "bytes": 11745,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
