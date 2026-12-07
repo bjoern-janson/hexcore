@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2843](experiments/2843-old-impulses-form-rotor-pose/)
+- Latest study: [2844](experiments/2844-equal-authority-retains-or-merges/)
 - Latest consolidation: [284](consolidations/284.md)
-- Latest evidence SHA-256: `fc45ccbf7924cf7449d069320afda4f2ad25ff1a362aece2343e0f96f938295e`
+- Latest evidence SHA-256: `8d24a1a920bfdd283477464eaa4dfd0e1870ea2f2941d001c4a22bec3ad6e68e`
 
-True old torque plus local physical refusal forms some useful rotor histories while keeping actual old output. Ordinary current-only control has more old successes but zero held-later parity, under different refusal authority and trained pose.
+Matched ordinary refusal alone does not save hidden phase under the cheapest immediate objective. Paid distinction preservation raises held reach and reduces some old success. The conventional endpoint envelope is farther ahead.
 
-**Next study 2844:** Give ordinary current control the same local refusal and test equal-cost preservation or paid extra moves, with real old workload and hidden future unchanged.
+**Next study 2845:** Replace destructive hard-stop contact with an ordinary physically reversible rebound path. Price the orientation state and readout; test whether eliminating terminal merges is sufficient for live transfer.

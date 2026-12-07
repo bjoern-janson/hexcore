@@ -1,0 +1,11 @@
+{
+  "ident": 2844,
+  "slug": "equal-authority-retains-or-merges",
+  "verdict": "Same local refusal offered to ordinary cheapest objective saves no held reach; costing protection can buy 98 while losing some old histories.",
+  "bundle_sha256": "8d24a1a920bfdd283477464eaa4dfd0e1870ea2f2941d001c4a22bec3ad6e68e",
+  "bytes": 106897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
