@@ -1,0 +1,11 @@
+{
+  "ident": 2759,
+  "slug": "baba-typed-standby-scope",
+  "verdict": "Two generic words create one extra physical scope only for the already duplicated color, not every unforeseen role.",
+  "bundle_sha256": "05c4efe658b73b81e070985981c064366cb4a3e3c54e37dfe426a39e0aa063cf",
+  "bytes": 39015,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
