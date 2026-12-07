@@ -1,0 +1,11 @@
+{
+  "ident": 3146,
+  "slug": "native-source-seal-versus-inflight-drain",
+  "verdict": "Authentic source closure does not certify local drain. Real ordered fence or exact issued/return count does with no premature release.",
+  "bundle_sha256": "15a8746d7d91b576b722f208cd1f4bd1d4bd3d9873b79c6532aa9bf65b48fb91",
+  "bytes": 25937,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

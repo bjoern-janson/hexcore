@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3145](experiments/3145-native-open-audience-and-true-material-closure/)
+- Latest study: [3146](experiments/3146-native-source-seal-versus-inflight-drain/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `735842c5c7c13a219c2e8afa1912d8e54463fbe7e262ff91edfaa5db8f50c0a1`
+- Latest evidence SHA-256: `15a8746d7d91b576b722f208cd1f4bd1d4bd3d9873b79c6532aa9bf65b48fb91`
 
-True zero outstanding permits cannot release a still-open audience. Physical owner seal matches ordinary open/closed reference accounting; real stock pays for overlap.
+True ordered tail or authentic issued/return count rescues local drain; late in-flight permits and missing cancellation/return remain scoped physical costs.
 
-**Next study 3146:** Extend to actual in-flight old permits not yet seen at the receiving slot. Test real producer closure versus drained channel using tail marker, cutoff, old return and ordinary termination accounting.
+**Next study 3147:** Compose independent actual draining branches with one legitimately shared closure operation. Compare independent two-scope marks, material traveler, exact conjunctive arbiter, and elapsed authority.
