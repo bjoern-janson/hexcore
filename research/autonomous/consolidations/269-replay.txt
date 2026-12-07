@@ -1,0 +1,11 @@
+2681 60586f22c04a291dd01cd8d1240f5efdb5c35995 Verified 288 exact scopes by independent truth tables and physically consistent receiver inverses.
+2682 b53c46485d02d8691167653877046b93b4a481e5 Verified 432 scopes via physical projection equalities and independent decoder consistency.
+2683 a7f5fc49338a25486bbfcf9151fccb6b44b318d8 Verified 96 scopes by independent live-projection truth tables and conservative action eligibility.
+2684 c8a7d2012503bfb91700edd800fb9655fe9cd939 Verified 80 scopes by independent live truth tables and non-distinguishing legal shared probes.
+2685 d102fa3a9ff9946ab5260334748740151f6f3a9c Verified 36 scopes by independent tuple truth tables, actual release masks and certified clique/coloring bounds.
+2686 8b5f750dae3ba0a0c63ea0abc6de015553984070 Verified 144 scopes by exhaustive response ordering and current-world consent checks.
+2687 552e8c0244c331a4fba4f1ed5fa62d3e2a7289ae Verified 60 scopes by independent nonzero projection fiber bounds.
+2688 fb24e253f563872f2e2bc2b0317a6ccfd4e90d7a Verified 72 scopes by explicit transport truth tables and actual reference partitions.
+2689 240da865c46ada21e392ad32b692b9f898b2f6ae Verified 64 scopes by independent subspace and coset counting.
+2690 402e9ca4b97f04f09345d62312b89f08379801dd Verified 32 scopes by independent codimension-one coset and frame symmetry bounds.
+Verified 10 pinned files; all ten independent archive replays passed.

@@ -1,0 +1,3 @@
+Verified 16 archival and 16 forward verdicts via independent subspace/coset counting.
+Archived targeted/fixed decided: [10752, 6144]
+Forward kernel/full decided: [33600, 65856]

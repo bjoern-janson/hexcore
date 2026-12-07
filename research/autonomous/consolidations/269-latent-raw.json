@@ -1,0 +1,118 @@
+{
+  "retrospective": [
+    {
+      "budget": 1,
+      "referent": "same",
+      "domain": "one",
+      "targeted": 168,
+      "fixed": 168
+    },
+    {
+      "budget": 1,
+      "referent": "same",
+      "domain": "all",
+      "targeted": 1176,
+      "fixed": 1176
+    },
+    {
+      "budget": 1,
+      "referent": "replace",
+      "domain": "one",
+      "targeted": 0,
+      "fixed": 0
+    },
+    {
+      "budget": 1,
+      "referent": "replace",
+      "domain": "all",
+      "targeted": 0,
+      "fixed": 0
+    },
+    {
+      "budget": 2,
+      "referent": "same",
+      "domain": "one",
+      "targeted": 1176,
+      "fixed": 600
+    },
+    {
+      "budget": 2,
+      "referent": "same",
+      "domain": "all",
+      "targeted": 8232,
+      "fixed": 4200
+    },
+    {
+      "budget": 2,
+      "referent": "replace",
+      "domain": "one",
+      "targeted": 0,
+      "fixed": 0
+    },
+    {
+      "budget": 2,
+      "referent": "replace",
+      "domain": "all",
+      "targeted": 0,
+      "fixed": 0
+    }
+  ],
+  "prospective": [
+    {
+      "frame": "same",
+      "role": "same",
+      "domain": "one",
+      "kernel": 1176,
+      "full": 1176
+    },
+    {
+      "frame": "same",
+      "role": "same",
+      "domain": "all",
+      "kernel": 8232,
+      "full": 8232
+    },
+    {
+      "frame": "same",
+      "role": "rebound",
+      "domain": "one",
+      "kernel": 3024,
+      "full": 7056
+    },
+    {
+      "frame": "same",
+      "role": "rebound",
+      "domain": "all",
+      "kernel": 21168,
+      "full": 49392
+    },
+    {
+      "frame": "independent",
+      "role": "same",
+      "domain": "one",
+      "kernel": 0,
+      "full": 0
+    },
+    {
+      "frame": "independent",
+      "role": "same",
+      "domain": "all",
+      "kernel": 0,
+      "full": 0
+    },
+    {
+      "frame": "independent",
+      "role": "rebound",
+      "domain": "one",
+      "kernel": 0,
+      "full": 0
+    },
+    {
+      "frame": "independent",
+      "role": "rebound",
+      "domain": "all",
+      "kernel": 0,
+      "full": 0
+    }
+  ]
+}
