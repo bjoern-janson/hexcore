@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3064](experiments/3064-native-actual-old-relief-enables-read/)
+- Latest study: [3065](experiments/3065-native-paid-old-progress-before-new-operator/)
 - Latest consolidation: [306](consolidations/306.md)
-- Latest evidence SHA-256: `657d755d5e8f96de1fb4c93f7407b327457ba5a3047c4c7e278aef2611dabf0a`
+- Latest evidence SHA-256: `ff7f806f845050a2a013d0fde259393109ad2ba1f93c8ddeef32926fe85fbc71`
 
-Actually completing old work can make a new physically blocked read available where exact diagnosis alone fails; information does not free stock.
+Actually completing another old job can keep both later options available, at real old action and spare capacity cost. Stop tuning path variants.
 
-**Next study 3065:** Test whether a real preserving release can serve an unfamiliar late operation before it is known, while also improving the ongoing old job; distinguish new authority from a costly experimenter-provided extra scheduler.
+**Next study 3066:** Prove a quantitative capacity-vs-observation boundary: when every pair of future duties fits and honest old progress still cannot guarantee their conjunction from one established earlier commitment, identify the true conflicting material/resource cut.
