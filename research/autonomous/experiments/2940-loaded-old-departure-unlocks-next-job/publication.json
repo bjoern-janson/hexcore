@@ -1,0 +1,11 @@
+{
+  "ident": 2940,
+  "slug": "loaded-old-departure-unlocks-next-job",
+  "verdict": "Old departure removes latch without extra act in correct orientation, reverse fails",
+  "bundle_sha256": "6ef20f744a45519f84bdb0b6e588a4c5b71c56b37baaa047f678a897c0f7ce39",
+  "bytes": 13397,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
