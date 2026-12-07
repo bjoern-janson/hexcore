@@ -878,3 +878,11 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire unconditional sharing of a current logic intermediate when selectors, drive, physical scope, or epoch can diverge (3045–3046).
 - Retire claim that removing an explicit role wire removes the information dependency. True qualification encodes it in link state or signed topology; serialized replacement needs a real frame and cohort. Extra fallback drive can nullify the original need for ternary in matched archival cases (3047–3048, latent 305).
 - Retire source-side resolution as free access to native fallback, or a one-result code as preserving alternative future clauses. The loss of actually attached role defeats some retained result pairs even before there is a downstream actuator issue (3049–3050).
+
+## 306: formation, state scopes and real supplies
+- Retire unqualified parity freshness in actual delayed return (3051); a finite token cannot validate an indefinitely eligible stale parcel without some causal barrier (3052).
+- Retire the inference that small wire labels imply a small state machine. Retire direct numeric epoch as necessary where a real and timely attached write grant is withdrawn (3052–3053).
+- Retire simultaneous old read continuity from either wiping data on revocation or priority alone. Same-value sharing can dispense with occupied storage but cannot dispense with a timely independent spare on divergence (3054–3055).
+- Retire unknown value identity readout as necessary for physical copy; do not retire real source eye, fanout, compatible destination and old preserving rebind (3056).
+- Retire no-extra-branch-current as proof of same old waveform or power neutrality. Physical supply gain and actual after-service isolation change distinct premises (3057–3058, latent 306).
+- Retire an ordinary retained reference as a certainty under independent decay or stale timing. Individual feasible read pairs do not imply joint shared energy or admission (3059–3060).

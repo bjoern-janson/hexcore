@@ -1,0 +1,3 @@
+[0, 18, 27, 2, 4, 0, 0]
+Largest source gain actually admitted: 3/2
+Independent old-target-driven Kirchhoff solution agrees on 448 results and selection pins.

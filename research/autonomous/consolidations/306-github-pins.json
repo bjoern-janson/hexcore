@@ -1,0 +1,207 @@
+{
+  "base": "d50cc03d5e7ce931ca076e78f1aafe762bcd474f",
+  "tree": "522b961d1f1e152ed3e4bbe7e0fedc453a09c1fb",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3051-native-returned-old-bit-temporal-operator/PROTOCOL.md",
+      "git_blob_sha1": "bc4a222a16ca250001ba0d988a33f7f01b22f64c"
+    },
+    {
+      "path": "research/autonomous/experiments/3051-native-returned-old-bit-temporal-operator/README.md",
+      "git_blob_sha1": "e2a15c73c6f707562ddcdcabf79e5555e6f90ef4"
+    },
+    {
+      "path": "research/autonomous/experiments/3051-native-returned-old-bit-temporal-operator/checks.json",
+      "git_blob_sha1": "6142defbe6eb95a3b7e70f0973db4225d440e5dd"
+    },
+    {
+      "path": "research/autonomous/experiments/3051-native-returned-old-bit-temporal-operator/evidence.zip",
+      "git_blob_sha1": "4bb24583ebb5b4c3d797a6bd64473a0668b4cc20"
+    },
+    {
+      "path": "research/autonomous/experiments/3051-native-returned-old-bit-temporal-operator/publication.json",
+      "git_blob_sha1": "a892b266adcb3c7f1e42faff310676e16db3de3e"
+    },
+    {
+      "path": "research/autonomous/experiments/3052-native-minimum-event-marker-envelope/PROTOCOL.md",
+      "git_blob_sha1": "e9b7af4b5122e0cece197f303f2cc3ecebd9c2df"
+    },
+    {
+      "path": "research/autonomous/experiments/3052-native-minimum-event-marker-envelope/README.md",
+      "git_blob_sha1": "82fc53f261b80c370276574d7972b79f25eba0a6"
+    },
+    {
+      "path": "research/autonomous/experiments/3052-native-minimum-event-marker-envelope/checks.json",
+      "git_blob_sha1": "bd98c7bfbc5528bf552c2e362b1ed3796c5b5220"
+    },
+    {
+      "path": "research/autonomous/experiments/3052-native-minimum-event-marker-envelope/evidence.zip",
+      "git_blob_sha1": "cef68ac3da40a6204c6e5d3a6322cdf2361a9a98"
+    },
+    {
+      "path": "research/autonomous/experiments/3052-native-minimum-event-marker-envelope/publication.json",
+      "git_blob_sha1": "213b934209ee368f6025b0bbd60ed746cba01a6c"
+    },
+    {
+      "path": "research/autonomous/experiments/3053-native-physical-revocation-of-old-return/PROTOCOL.md",
+      "git_blob_sha1": "88d4256b7d8d70443c9bc5274e6b0fefc8f0d6c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3053-native-physical-revocation-of-old-return/README.md",
+      "git_blob_sha1": "038c7001fef99962a5367c36810875f3d91bc429"
+    },
+    {
+      "path": "research/autonomous/experiments/3053-native-physical-revocation-of-old-return/checks.json",
+      "git_blob_sha1": "f0a9bb54313b0f2ae71a02dbaaa08600b6546e0d"
+    },
+    {
+      "path": "research/autonomous/experiments/3053-native-physical-revocation-of-old-return/evidence.zip",
+      "git_blob_sha1": "3b8ce242d6aabbc55a6c15499a959b8345dc5361"
+    },
+    {
+      "path": "research/autonomous/experiments/3053-native-physical-revocation-of-old-return/publication.json",
+      "git_blob_sha1": "b8121bb2adcc6a7aa96a35a1ca21be69f11797db"
+    },
+    {
+      "path": "research/autonomous/experiments/3054-native-separate-write-scope-held-read/PROTOCOL.md",
+      "git_blob_sha1": "dd51cb86c92174698acbc8cbf63b84e9d72fdef8"
+    },
+    {
+      "path": "research/autonomous/experiments/3054-native-separate-write-scope-held-read/README.md",
+      "git_blob_sha1": "dce1db9bfa333b893b77fbc51f41a38d12fcba54"
+    },
+    {
+      "path": "research/autonomous/experiments/3054-native-separate-write-scope-held-read/checks.json",
+      "git_blob_sha1": "d98cfd5fb3bb7a21475ea33e588e545b6a854d94"
+    },
+    {
+      "path": "research/autonomous/experiments/3054-native-separate-write-scope-held-read/evidence.zip",
+      "git_blob_sha1": "737e61b82fe55aefae6c755b827babea7c8050ca"
+    },
+    {
+      "path": "research/autonomous/experiments/3054-native-separate-write-scope-held-read/publication.json",
+      "git_blob_sha1": "05d5899fce8420fdfdb22a7296b1a9ed0b6b667d"
+    },
+    {
+      "path": "research/autonomous/experiments/3055-native-physical-copy-on-divergence/PROTOCOL.md",
+      "git_blob_sha1": "ba6544f0c1e8288c275dbbcb474b4055a6125e0f"
+    },
+    {
+      "path": "research/autonomous/experiments/3055-native-physical-copy-on-divergence/README.md",
+      "git_blob_sha1": "ab34e79871c0fe81d34d1fa2842f3135b99c99d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3055-native-physical-copy-on-divergence/checks.json",
+      "git_blob_sha1": "6c00fbeaacd23996351a4477e0a6d3d01fd626e8"
+    },
+    {
+      "path": "research/autonomous/experiments/3055-native-physical-copy-on-divergence/evidence.zip",
+      "git_blob_sha1": "96272756d844dcc2fcbee166ee566a2ea16e6bfb"
+    },
+    {
+      "path": "research/autonomous/experiments/3055-native-physical-copy-on-divergence/publication.json",
+      "git_blob_sha1": "4a78963873262d96953db2ca627334c9bea64734"
+    },
+    {
+      "path": "research/autonomous/experiments/3056-native-move-unknown-live-bit/PROTOCOL.md",
+      "git_blob_sha1": "4064d119e1f76f1e900b73cb75f1275b2c2afc66"
+    },
+    {
+      "path": "research/autonomous/experiments/3056-native-move-unknown-live-bit/README.md",
+      "git_blob_sha1": "db006e273a9de878171f0010531a063a451f018f"
+    },
+    {
+      "path": "research/autonomous/experiments/3056-native-move-unknown-live-bit/checks.json",
+      "git_blob_sha1": "83e6e7e933b0288096a061f4af82e4baa006f2f3"
+    },
+    {
+      "path": "research/autonomous/experiments/3056-native-move-unknown-live-bit/evidence.zip",
+      "git_blob_sha1": "136e3d565370132414900e6f98aea171d3925b43"
+    },
+    {
+      "path": "research/autonomous/experiments/3056-native-move-unknown-live-bit/publication.json",
+      "git_blob_sha1": "c794aa61f746bf2612159c523ae3c42b67044fdf"
+    },
+    {
+      "path": "research/autonomous/experiments/3057-native-old-pulse-powers-state-write/PROTOCOL.md",
+      "git_blob_sha1": "3c6c99160bace69c32a5ef6cb4da76c2c6917095"
+    },
+    {
+      "path": "research/autonomous/experiments/3057-native-old-pulse-powers-state-write/README.md",
+      "git_blob_sha1": "6e12c2a533120eb1ddfc759ed2c677f26537211b"
+    },
+    {
+      "path": "research/autonomous/experiments/3057-native-old-pulse-powers-state-write/checks.json",
+      "git_blob_sha1": "e3d4985b5f6e63d6960383316b53cdc5bc8caa19"
+    },
+    {
+      "path": "research/autonomous/experiments/3057-native-old-pulse-powers-state-write/evidence.zip",
+      "git_blob_sha1": "052e91688778cba5855699f5df3d126ee0c302fb"
+    },
+    {
+      "path": "research/autonomous/experiments/3057-native-old-pulse-powers-state-write/publication.json",
+      "git_blob_sha1": "5ebca15c3ee745296172fe61e81d886a3f8d5463"
+    },
+    {
+      "path": "research/autonomous/experiments/3058-native-actual-reset-energy-write/PROTOCOL.md",
+      "git_blob_sha1": "410347c30866ddd0074375d2afc9cfec286854f1"
+    },
+    {
+      "path": "research/autonomous/experiments/3058-native-actual-reset-energy-write/README.md",
+      "git_blob_sha1": "f013d0b0bae36520461e2c5dec25b0e43219683a"
+    },
+    {
+      "path": "research/autonomous/experiments/3058-native-actual-reset-energy-write/checks.json",
+      "git_blob_sha1": "e7e4c3cf104057aaf1ca6e3b5f6dcf6a5560a077"
+    },
+    {
+      "path": "research/autonomous/experiments/3058-native-actual-reset-energy-write/evidence.zip",
+      "git_blob_sha1": "68ce9d2d8be03c50dcdd6f921bf54cc844c18c32"
+    },
+    {
+      "path": "research/autonomous/experiments/3058-native-actual-reset-energy-write/publication.json",
+      "git_blob_sha1": "f3f8a0f12219bc8cac7333745bdcd6d13fcfda2d"
+    },
+    {
+      "path": "research/autonomous/experiments/3059-native-relative-reference-from-old-handshake/PROTOCOL.md",
+      "git_blob_sha1": "2ede7d1820d8a171e2e3e0390ce0f27b65f89bfe"
+    },
+    {
+      "path": "research/autonomous/experiments/3059-native-relative-reference-from-old-handshake/README.md",
+      "git_blob_sha1": "beae938b78b3fe52520103a413c38d37c8f0e927"
+    },
+    {
+      "path": "research/autonomous/experiments/3059-native-relative-reference-from-old-handshake/checks.json",
+      "git_blob_sha1": "1efd05c16c9b2af958d3d96bc825759571c39e10"
+    },
+    {
+      "path": "research/autonomous/experiments/3059-native-relative-reference-from-old-handshake/evidence.zip",
+      "git_blob_sha1": "a484289f73d3388e831861147b45ad2cddc8ba24"
+    },
+    {
+      "path": "research/autonomous/experiments/3059-native-relative-reference-from-old-handshake/publication.json",
+      "git_blob_sha1": "8fb53ae4eae933b56efbc6666702b70bc7d47331"
+    },
+    {
+      "path": "research/autonomous/experiments/3060-native-shared-reference-load-composition/PROTOCOL.md",
+      "git_blob_sha1": "c20e9d623e99c1b1184c09038ab717d35f56d967"
+    },
+    {
+      "path": "research/autonomous/experiments/3060-native-shared-reference-load-composition/README.md",
+      "git_blob_sha1": "f945779736bf915f9216e91a92d4f9d985a2d758"
+    },
+    {
+      "path": "research/autonomous/experiments/3060-native-shared-reference-load-composition/checks.json",
+      "git_blob_sha1": "1b31457e5d3306f117a1fac1088b89c9f7d4fed5"
+    },
+    {
+      "path": "research/autonomous/experiments/3060-native-shared-reference-load-composition/evidence.zip",
+      "git_blob_sha1": "dfa42673bd9d358083edbb1dee5043ef0fcd3816"
+    },
+    {
+      "path": "research/autonomous/experiments/3060-native-shared-reference-load-composition/publication.json",
+      "git_blob_sha1": "e48b85e906bc49d9ad17d5191d1f2f25b7c9e208"
+    }
+  ],
+  "count": 50
+}
