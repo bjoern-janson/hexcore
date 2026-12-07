@@ -1,0 +1,207 @@
+{
+  "base": "3c2765ca805e1f457943f6df9d1b7e65f822948a",
+  "tree": "1af8a5fb40cd5126d88423bc74feccd7b86c955e",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/PROTOCOL.md",
+      "git_blob_sha1": "95f4e99b8382eecf7699c7061dbc6abc5842ff5f"
+    },
+    {
+      "path": "research/autonomous/experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/README.md",
+      "git_blob_sha1": "5f374ec93e71836512cbe2f5ccf6033ed5e9eb6b"
+    },
+    {
+      "path": "research/autonomous/experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/checks.json",
+      "git_blob_sha1": "3453efd0122a12df29e971e0bbaddd04b5f65507"
+    },
+    {
+      "path": "research/autonomous/experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/evidence.zip",
+      "git_blob_sha1": "0c5ddf2e6f75d423ad7f456a8b08b1410ce7f2ed"
+    },
+    {
+      "path": "research/autonomous/experiments/3351-native-normal-traffic-can-regrow-but-not-outperform-prepared-support/publication.json",
+      "git_blob_sha1": "365a062f914a9ceaea70bdaa7ba499e2e103f01e"
+    },
+    {
+      "path": "research/autonomous/experiments/3352-native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock/PROTOCOL.md",
+      "git_blob_sha1": "b5ad79d43bb0b8942b296826cf3959eafc4cf3c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3352-native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock/README.md",
+      "git_blob_sha1": "ff71cc963a5613bc38cf6da9a2a28694fc4f7a00"
+    },
+    {
+      "path": "research/autonomous/experiments/3352-native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock/checks.json",
+      "git_blob_sha1": "db25a1535a667c60c008e4a6a0e3ae17dd1eae15"
+    },
+    {
+      "path": "research/autonomous/experiments/3352-native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock/evidence.zip",
+      "git_blob_sha1": "55e4809d58ff6b0fddc13aa14c607809c302202f"
+    },
+    {
+      "path": "research/autonomous/experiments/3352-native-equally-cheap-traffic-can-grow-more-but-not-at-equal-stock/publication.json",
+      "git_blob_sha1": "09eb857858058c71be9e254c44ea26238b782037"
+    },
+    {
+      "path": "research/autonomous/experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/PROTOCOL.md",
+      "git_blob_sha1": "6bcc57637577b10c40c50a1f19c84f904c3c8582"
+    },
+    {
+      "path": "research/autonomous/experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/README.md",
+      "git_blob_sha1": "c36c7e6e6ed0729a8527e9bcfd63b53d7fc9153f"
+    },
+    {
+      "path": "research/autonomous/experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/checks.json",
+      "git_blob_sha1": "ae5520b28517f914b60e5af83152c9823b1d96bf"
+    },
+    {
+      "path": "research/autonomous/experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/evidence.zip",
+      "git_blob_sha1": "8d33c53681d29596154742375336612b05a75b99"
+    },
+    {
+      "path": "research/autonomous/experiments/3353-native-regrown-routes-do-not-automatically-compose-under-load/publication.json",
+      "git_blob_sha1": "30cc7decb35d1151206a3f3e70597f14e2ec2abe"
+    },
+    {
+      "path": "research/autonomous/experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/PROTOCOL.md",
+      "git_blob_sha1": "98f328663066562848abdf0ff6df76be1188ac7f"
+    },
+    {
+      "path": "research/autonomous/experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/README.md",
+      "git_blob_sha1": "9fb05965b6b1af79f15ad0862c958adb0500210d"
+    },
+    {
+      "path": "research/autonomous/experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/checks.json",
+      "git_blob_sha1": "e383dba277a2dcb4b63a93f53e23203258c8aad9"
+    },
+    {
+      "path": "research/autonomous/experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/evidence.zip",
+      "git_blob_sha1": "5cada2f2f96a9598db2c8fb394bca7f7a24141e8"
+    },
+    {
+      "path": "research/autonomous/experiments/3354-native-neutral-staging-preserves-real-late-contingent-actions/publication.json",
+      "git_blob_sha1": "40945427681bca5ce127b741cb22240058f87b8c"
+    },
+    {
+      "path": "research/autonomous/experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/PROTOCOL.md",
+      "git_blob_sha1": "1f8ad58bc173b5bfd7dd1891e67422e1e0fb7a16"
+    },
+    {
+      "path": "research/autonomous/experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/README.md",
+      "git_blob_sha1": "5cd2f2a0f241350f9c494dcc249b55255f0e17fa"
+    },
+    {
+      "path": "research/autonomous/experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/checks.json",
+      "git_blob_sha1": "83a58ffcf8c82e92fedca9fa59f8d9f425593e94"
+    },
+    {
+      "path": "research/autonomous/experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/evidence.zip",
+      "git_blob_sha1": "548a2c15338cfeec5c91032755b15ddc96415420"
+    },
+    {
+      "path": "research/autonomous/experiments/3355-native-short-one-way-loads-do-not-test-real-renewal/publication.json",
+      "git_blob_sha1": "a5605a47ed8e024ed6524099634c6fac3f4eb94c"
+    },
+    {
+      "path": "research/autonomous/experiments/3356-native-return-duty-makes-real-renewal-necessary/PROTOCOL.md",
+      "git_blob_sha1": "6308b6dd9e1dd56ed62ad21fe57f2fd6a39b2555"
+    },
+    {
+      "path": "research/autonomous/experiments/3356-native-return-duty-makes-real-renewal-necessary/README.md",
+      "git_blob_sha1": "119a257cff875eb17bece3c2781fd8f7d9683615"
+    },
+    {
+      "path": "research/autonomous/experiments/3356-native-return-duty-makes-real-renewal-necessary/checks.json",
+      "git_blob_sha1": "fc68d78d205bc5780dcee952326f3d65467c8137"
+    },
+    {
+      "path": "research/autonomous/experiments/3356-native-return-duty-makes-real-renewal-necessary/evidence.zip",
+      "git_blob_sha1": "48035f5822dc817a204c647c74ab375b286762d3"
+    },
+    {
+      "path": "research/autonomous/experiments/3356-native-return-duty-makes-real-renewal-necessary/publication.json",
+      "git_blob_sha1": "c0c4a252e2f1242c0fba8be5e15d46c3256c7d45"
+    },
+    {
+      "path": "research/autonomous/experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/PROTOCOL.md",
+      "git_blob_sha1": "30682618577c569a45327d13bb13751331bc9800"
+    },
+    {
+      "path": "research/autonomous/experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/README.md",
+      "git_blob_sha1": "67935c12a1bf11ec8e2140b50f3b2886e4509e74"
+    },
+    {
+      "path": "research/autonomous/experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/checks.json",
+      "git_blob_sha1": "d531e3523dd3d2b3d6ce5d47b8c0e502334d0535"
+    },
+    {
+      "path": "research/autonomous/experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/evidence.zip",
+      "git_blob_sha1": "9d6f74989f8c4802b1f44767aa5dafa32ec09796"
+    },
+    {
+      "path": "research/autonomous/experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/publication.json",
+      "git_blob_sha1": "61b8d169c490a006520a2072475d53e57fc71c1d"
+    },
+    {
+      "path": "research/autonomous/experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/PROTOCOL.md",
+      "git_blob_sha1": "68a11d82269c39ce4f889bd7619ebc9f8399d2bc"
+    },
+    {
+      "path": "research/autonomous/experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/README.md",
+      "git_blob_sha1": "fe9f5c03e5dd8b0e67e594af699b993999798667"
+    },
+    {
+      "path": "research/autonomous/experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/checks.json",
+      "git_blob_sha1": "a7c17a13df819d236ec0bdb0c297cd26a35149d8"
+    },
+    {
+      "path": "research/autonomous/experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/evidence.zip",
+      "git_blob_sha1": "fc09504c0501e6d0bb33146abb8d2ca1de1b9b67"
+    },
+    {
+      "path": "research/autonomous/experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/publication.json",
+      "git_blob_sha1": "4db77088f757386239d6153c98a2291f27b0fa03"
+    },
+    {
+      "path": "research/autonomous/experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/PROTOCOL.md",
+      "git_blob_sha1": "fd40396a3e06d6627d59d60b22af518287442e21"
+    },
+    {
+      "path": "research/autonomous/experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/README.md",
+      "git_blob_sha1": "abf7dfd9ad0504da2e653470af111d077d045cbd"
+    },
+    {
+      "path": "research/autonomous/experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/checks.json",
+      "git_blob_sha1": "fd9577a39c52877c167808b6c83a6831eca8b08a"
+    },
+    {
+      "path": "research/autonomous/experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/evidence.zip",
+      "git_blob_sha1": "cbd69496b91cdce5df6fe05ccda21bdeb042b733"
+    },
+    {
+      "path": "research/autonomous/experiments/3359-native-earliest-actual-acceptance-is-exact-only-without-competition/publication.json",
+      "git_blob_sha1": "40f118857590291a129dd2b5ea6f2e0bd5d399b4"
+    },
+    {
+      "path": "research/autonomous/experiments/3360-native-current-conflict-can-hide-required-next-maintenance-act/PROTOCOL.md",
+      "git_blob_sha1": "c02710fac0b8d9f3433beb805ea6038b20223629"
+    },
+    {
+      "path": "research/autonomous/experiments/3360-native-current-conflict-can-hide-required-next-maintenance-act/README.md",
+      "git_blob_sha1": "5a21329ef645ad79e5b7ca6e98c288a709543b78"
+    },
+    {
+      "path": "research/autonomous/experiments/3360-native-current-conflict-can-hide-required-next-maintenance-act/checks.json",
+      "git_blob_sha1": "9dbb1261566a3de21a4d1d7d0dee2ed517301777"
+    },
+    {
+      "path": "research/autonomous/experiments/3360-native-current-conflict-can-hide-required-next-maintenance-act/evidence.zip",
+      "git_blob_sha1": "04798569f010682fcfd6dc7ad42970a39ee85724"
+    },
+    {
+      "path": "research/autonomous/experiments/3360-native-current-conflict-can-hide-required-next-maintenance-act/publication.json",
+      "git_blob_sha1": "2fefdf5c92668d6faca2018e0d483cf485eeea83"
+    }
+  ],
+  "count": 50
+}

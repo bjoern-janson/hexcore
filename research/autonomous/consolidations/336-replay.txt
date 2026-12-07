@@ -1,0 +1,11 @@
+3351 0c5ddf2e6f75d423ad7f456a8b08b1410ce7f2ed Independent simple-path replay and exact pre-install oracle verified all 864 real lesion and live-service cases.
+3352 55e4809d58ff6b0fddc13aa14c607809c302202f Literal shorter-hop continuations and joint-per-history live portfolios independently checked all 864 lesion scopes.
+3353 8d33c53681d29596154742375336612b05a75b99 Independent committed-path search with true berths and reserved incumbent strokes verified all 864 scopes.
+3354 5cada2f2f96a9598db2c8fb394bca7f7a24141e8 Independent recursive prefix and branch policy checks verified both real policies across all 864 lesion scopes.
+3355 548a2c15338cfeec5c91032755b15ddc96415420 Independent recursive physical wear and renewal events verify all 864 real scopes with committed destinations and actual old ticks.
+3356 48035f5822dc817a204c647c74ab375b286762d3 Independent recursive physical wear and actual outbound/return deadlines verify all 864 real scopes.
+3357 9d6f74989f8c4802b1f44767aa5dafa32ec09796 Independent recursive literal accepted hops, real wear and paired-return goals verify all 864 real scopes.
+3358 fc09504c0501e6d0bb33146abb8d2ca1de1b9b67 Independent recursive literal old order and paired returning duty verify all 864 real scopes.
+3359 cbd69496b91cdce5df6fe05ccda21bdeb042b733 Literal independent event recursion verifies all one- and two-itinerary physical schedules and earliest-control witness cases.
+3360 04798569f010682fcfd6dc7ad42970a39ee85724 Independent recursive physical acceptance checks, matched selection and truly indistinguishable no-common-first-move witnesses verified.
+Verified 50 pinned files; all ten independent archive replays passed.

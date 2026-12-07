@@ -661,3 +661,7 @@ A physically surviving access graph can change early information requirements ev
 ### A genuinely locked boundary can make compaction lawful
 
 [Consolidation 335](consolidations/335.md) shows that the same earlier summed result can support a fixed locked portfolio and destroy possible later switches. Later signed observation or unchanged prior material sometimes restores the missing distinction; a conserved current total cannot make invisible historical transfer recoverable. Conventional modular accounting reproduces each verified result.
+
+### Earliest physical acceptance has a genuine narrow optimality domain
+
+[Consolidation 336](consolidations/336.md) proves earliest allowed work optimal on one fixed itinerary against independent genuine renewal, while competing berths and supports break the proof. A near-term authentic maintenance cue can disambiguate a fork without making a simple conflict rule competent. Ordinary controls explain all tested developmental gains.

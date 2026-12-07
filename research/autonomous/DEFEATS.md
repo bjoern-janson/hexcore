@@ -1051,3 +1051,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **3331–3340 · Consolidation 334.** Per-contact counts, endpoint-only compression, one unscoped historical anchor and probable late observation do not provide the tested joint guarantees. Ordinary affine capture and confusability coding explain survivors. [Evidence](consolidations/334.md).
 
 - **3341–3350 · Consolidation 335.** Silent pose lag, moving only a live reference, interrupted shadow tracking, mixed epoch totals and independently drifting side stock defeat the scoped claims. Ordinary signed capture, modular scope and physical calibration account for tested gains. [Evidence](consolidations/335.md).
+
+- **3351–3360 · Consolidation 336.** Equal old stroke counts do not imply equal material footprint; separate rated paths do not grant joint berth/time; current-conflict heuristics do not solve the tested simultaneous return jobs. [Evidence](consolidations/336.md).
