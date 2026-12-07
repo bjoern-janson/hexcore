@@ -1,0 +1,11 @@
+{
+  "ident": 2735,
+  "slug": "ordinary-work-rearms-mark",
+  "verdict": "Only actual ordered removal clears old evidence without an extra erase; identical ordinary release gives the same benefit.",
+  "bundle_sha256": "00224c4ab0e421880f344f64f53cc795179c456ad3e0525a6e00c658877e36f9",
+  "bytes": 17720,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
