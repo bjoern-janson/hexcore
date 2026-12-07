@@ -1,0 +1,11 @@
+{
+  "ident": 2877,
+  "slug": "common-compliant-fit-not-prediction",
+  "verdict": "Moderate compliance redistributes robust pairs, net +52 over declared rigid, exact conventional interval explanation.",
+  "bundle_sha256": "39f0e983af8f51242e82e0de964f099a4aae0c0c03fca19f49f36ba3e7918dd1",
+  "bytes": 9809,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

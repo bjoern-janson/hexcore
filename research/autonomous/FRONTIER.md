@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2876](experiments/2876-final-work-as-harmless-fit-test/)
+- Latest study: [2877](experiments/2877-common-compliant-fit-not-prediction/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `7d4baea1e6703dfccef848e1a772eda53d5506d217a97ffee029cbb72c77e439`
+- Latest evidence SHA-256: `39f0e983af8f51242e82e0de964f099a4aae0c0c03fca19f49f36ba3e7918dd1`
 
-A real fit refusal removes unsafe stale guesses but costs deadlines on true remap; ordinary keyed guide ties. Compatible old fit sometimes removes dedicated check.
+Intermediate stiffness k2 serves 548 common pairs vs rigid 496, with 382 gains and 330 losses; exact ordinary compliant fit explains it.
 
-**Next study 2877:** Attack the need to identify an internal fit at all: model a shared compliant continuation with actual stiffness, load range and old-service constraints, compare ordinary common fit.
+**Next study 2878:** Can real old force passively set a usable offset across a history without optimizing for unknown future requests? Compare prestaging, recency and ordinary physical load balancing.
