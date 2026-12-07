@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3127](experiments/3127-native-paid-rekey-versus-pooled-stock/)
+- Latest study: [3128](experiments/3128-native-held-adapter-versus-pooled-capacity/)
 - Latest consolidation: [312](consolidations/312.md)
-- Latest evidence SHA-256: `03a7bcaf8334020dc680e88ca1d10a316560f028fb471a6198da0a0228a1226c`
+- Latest evidence SHA-256: `0f7e1de51bce6c1b52db9ff3e4ba237ccf96ba013242a255ea8c3b5f06965ffc`
 
-Ordinary real re-keying recovers much of typed reserve cost. Abstract pooling or zero-latency limited scope is not equivalent to reachable timely conversion.
+One physically attached adapter is not equivalent to fungible stock for concurrent long-held use. Ordinary scheduling ties.
 
-**Next study 3128:** Try substituting a genuinely shared adapter at point of use for permanent re-keying, and test actual independent simultaneous demand and converter setup/recovery.
+**Next study 3129:** Try eliminating a general matching controller using homogeneous local native-first selection; test exact structural proof versus genuine geometry eligibility and constrained shared supports.

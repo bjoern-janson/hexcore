@@ -1,0 +1,11 @@
+{
+  "ident": 3128,
+  "slug": "native-held-adapter-versus-pooled-capacity",
+  "verdict": "One held adapter matches pooled singles but not two simultaneous held duties. Real second adaptor or physical prior conversion changes access.",
+  "bundle_sha256": "0f7e1de51bce6c1b52db9ff3e4ba237ccf96ba013242a255ea8c3b5f06965ffc",
+  "bytes": 93793,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
