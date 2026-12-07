@@ -1,0 +1,11 @@
+2761 6d483d1e04b583c24e41030d1314d8f2cd25d459 Dense bit planes independently verify all 1,920 early source pairs and 2,496 late query cases, checking full-route choices and local inverse dynamics.
+2762 aa1003682f7683e66bf4b110c4e304d011aab871 Dense bit-plane verifier independently replays all 56 first paths, 40 reference return times and every second query and launch.
+2763 deec5cd5e2a32327aff2e3008265401ed81f85b6 Dense inverse replay and independent complementary-vector feasibility verify all 40 four-packet paths in 24 scopes.
+2764 a4d3798332acb5553087374d773b90c18ad2c91a Dense bit-mask replay verifies 440 fixed transfers and all exact authorized alternatives in 264 contexts.
+2765 428ec7713a61b6258148906585ab039752b33347 Dense bit-mask replay verifies 264 contexts and 120 legal paid two-turn paths, including exact receipt and live-service distinctions.
+2766 cb984f49bf11fce05a3e3484784634310041f195 Independent legal-state construction and reverse-graph solver confirm 1,851 joins, 11,931 candidate initializations and all worst-case recoveries.
+2767 6818ff8fc5e2ff9bc7dacbd09f7be7425c2ce350 Independent labeled-graph replay and closed-form phases agree on every structural state in 7,026 scenarios and every reported safe service cycle.
+2768 d8926ab4d415701aa8d88ebe0eb5cdb940a33a18 Closed-form legitimate phases and independent local-state replay verify all 1,535 timing contexts.
+2769 4608f94c941c214e0001277a43ace2c4123b942f Explicit physical address replay verifies 632 cases. One shared cell is always safe for live exclusion but never gives the second newcomer executable authority.
+2770 fba2f20ba9612ef967a908e0f60686d31b4920ec Independent ordinal-state replay confirms 632 exact compressed trajectories and representation-equivalence of every legal archived update.
+Verified 10 pinned files; all ten independent archive replays passed.

@@ -1,0 +1,3 @@
+deadline 0 false retrospective positives 632 actual added relative wins 316
+deadline 1 false retrospective positives 632 actual added relative wins 632
+All 632 contexts fixed, all paired outcomes independently verified. Relative encoding costs a real bit and grouped write versus alias.

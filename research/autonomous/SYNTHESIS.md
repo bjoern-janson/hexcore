@@ -480,3 +480,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### Restored structure and affordable next action can diverge
 [Consolidation 276](consolidations/276.md) separates actual restoration, support state, and reachable stance. The exact old layout can be back without one affordable next action. When matched, ordinary joint planning spends 49–51 earlier moves and retains three unknown next roles in 12 of 72 strata; fastest first retains none. A general reserve cannot replace a missing typed occurrence. Neither result requires an exotic adaptive mechanism.
+
+### A valid invariant can conceal missing service
+[Consolidation 277](consolidations/277.md) confirms the distinction in two independently specified media. In conservative particle flow, preserving a trajectory can permit a real later turn but not timely continued service. In a self-stabilizing ring, keeping exactly one owner can still hide a skipped new member or the wrong rightful owner. Ordinary relative coding faithfully reduces nominal storage from six to four bits under a lawful relation, but safe update grouping and off-invariant recovery must be priced separately.
