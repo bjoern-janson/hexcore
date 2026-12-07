@@ -1,0 +1,11 @@
+{
+  "ident": 3289,
+  "slug": "native-contingent-reads-beat-static-reconstruction-bound",
+  "verdict": "A real conditional read can beat the static nonlinear reconstruction bound",
+  "bundle_sha256": "32838919c6f300c648abc69135e06b890b78d0354389f1d3cb749d7b41d8bc4d",
+  "bytes": 26606,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
