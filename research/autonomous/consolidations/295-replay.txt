@@ -1,0 +1,11 @@
+2941 1fdba8f7ece4604051947b89532046bc4e6d56e8 Independently checked 138240 new attachment branches, old payload permutations, cost trajectories and material conservation.
+2942 47bd09a38987002ce6530da3819cdf249efaebdf Independently checked 67200 physical branch results; all sixty identical cleared old states had three attained past profiles.
+2943 6023e498328acad2e61ed73618561cc588317a87 Independently checked 738 optimal decision masks and all actual first and second payload permutations. Safety: no action fits outside its measured branch.
+2944 2e223b14e0c55a881ea0bff81ffda1f9980d8312 Independently checked 704 actuated physical mark and optimal policy groups; all real paid history branches retained from the pinned input.
+2945 a51b592ab7088c0b69b1364ad97e9bcdffa6720c Independently checked 2016 optimal real-state feedback trees with explicit retained, moved, trapped or lost cassette stock.
+2946 2123a66eecc60ae49f33b1bc321aa50ba7354e31 Independently checked 720 optimal causal continuations and every no-read physical retry.
+2947 5bd3ace68e2ca4989b22353496449b062cdf5744 Independently checked 3648 optimal outcomes with genuinely hidden receiver law and contour, and all fixed causal preparations.
+2948 3dc99c92876e5e8d30ee307a35d4a148d077e1ca Independently checked 4320 optimal causal prefix and joint continuations, plus 1440 literal payload composition/duplicate cases.
+2949 549ea7e8271ec217cf361b42fdb1c41e7a6f3e09 Independently checked 71400 actual port pulses, including 360 identical local observations with opposite required actions.
+2950 017d6df8f8ceae3cf07df05469c65542fa9707b1 Independently checked 60 paired latent cases and 2880 forward physical outcome decisions with real old output and restored workpiece equivalence.
+Verified 10 pinned files; all ten independent archive replays passed.

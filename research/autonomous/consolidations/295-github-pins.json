@@ -1,0 +1,46 @@
+{
+  "source_commit": "dfd2da79940e818997e9de41e018d088ddd54b9c",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2941-old-work-shapes-new-neighbor-fixed-stronger/evidence.zip",
+      "git_blob_sha1": "1fdba8f7ece4604051947b89532046bc4e6d56e8"
+    },
+    {
+      "path": "research/autonomous/experiments/2942-old-clearance-offcut-retains-constructive-shape/evidence.zip",
+      "git_blob_sha1": "47bd09a38987002ce6530da3819cdf249efaebdf"
+    },
+    {
+      "path": "research/autonomous/experiments/2943-first-fit-changes-affordable-distinction/evidence.zip",
+      "git_blob_sha1": "6023e498328acad2e61ed73618561cc588317a87"
+    },
+    {
+      "path": "research/autonomous/experiments/2944-first-use-physical-detent-encodes-affordable-bit/evidence.zip",
+      "git_blob_sha1": "2e223b14e0c55a881ea0bff81ffda1f9980d8312"
+    },
+    {
+      "path": "research/autonomous/experiments/2945-rejected-fit-is-physical-operation/evidence.zip",
+      "git_blob_sha1": "a51b592ab7088c0b69b1364ad97e9bcdffa6720c"
+    },
+    {
+      "path": "research/autonomous/experiments/2946-blind-physical-progress-without-contour-read/evidence.zip",
+      "git_blob_sha1": "2123a66eecc60ae49f33b1bc321aa50ba7354e31"
+    },
+    {
+      "path": "research/autonomous/experiments/2947-common-preparation-under-hidden-receiver-law/evidence.zip",
+      "git_blob_sha1": "5bd3ace68e2ca4989b22353496449b062cdf5744"
+    },
+    {
+      "path": "research/autonomous/experiments/2948-loaded-fit-commits-and-protects-two-port-work/evidence.zip",
+      "git_blob_sha1": "3dc99c92876e5e8d30ee307a35d4a148d077e1ca"
+    },
+    {
+      "path": "research/autonomous/experiments/2949-rearming-does-not-authenticate-fresh-pulse/evidence.zip",
+      "git_blob_sha1": "549ea7e8271ec217cf361b42fdb1c41e7a6f3e09"
+    },
+    {
+      "path": "research/autonomous/experiments/2950-required-workpiece-change-spends-local-authority/evidence.zip",
+      "git_blob_sha1": "017d6df8f8ceae3cf07df05469c65542fa9707b1"
+    }
+  ]
+}
