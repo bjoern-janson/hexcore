@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2871](experiments/2871-formed-support-motion-and-hidden-slip/)
+- Latest study: [2872](experiments/2872-productive-load-attribution-and-staleness/)
 - Latest consolidation: [287](consolidations/287.md)
-- Latest evidence SHA-256: `4d27d910804c981ea25498b28189d80d7e5098fbfaf0e253bfadd47387d8c381`
+- Latest evidence SHA-256: `d320e489a6a663bdf16a9824dabd61b339ad1fce80874959c2748be6894fdd70`
 
-Integrated powered old movement proves contact when hardware known healthy; hidden independent slip defeats all motion-only certification, physical proof reaches 25/100 actual expanded duties.
+A genuine old load plus attributed backup observation can replace the standalone proof only when it exercises the needed branch and state remains current.
 
-**Next study 2872:** Make retention matter to an actual already-required old load instead of adding a diagnostic. Check which real old demand witnesses a usable engagement and how many cases still require a separately paid test.
+**Next study 2873:** Try replacing the observation with a real continuous mechanical enable at the point of new load; test stale pulse versus live coupling and charged lawful abort.

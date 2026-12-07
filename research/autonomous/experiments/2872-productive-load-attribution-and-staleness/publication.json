@@ -1,0 +1,11 @@
+{
+  "ident": 2872,
+  "slug": "productive-load-attribution-and-staleness",
+  "verdict": "Old genuine stress and branch attribution certify stable capture; possible silent shock defeats all old evidence.",
+  "bundle_sha256": "d320e489a6a663bdf16a9824dabd61b339ad1fce80874959c2748be6894fdd70",
+  "bytes": 111349,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
