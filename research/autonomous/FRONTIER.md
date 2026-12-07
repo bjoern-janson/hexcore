@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3171](experiments/3171-native-revlib-hwb4-under-live-weight/)
+- Latest study: [3172](experiments/3172-native-conservative-dirty-aux-layer-obstruction/)
 - Latest consolidation: [317](consolidations/317.md)
-- Latest evidence SHA-256: `ae66c80fca129fff004fda0da2e736bda9b33e74dabaeae4811ef1f95e193165`
+- Latest evidence SHA-256: `15f76bedfa52566570901834bb96eea8883bfad246eb49ab44de42506b2418f0`
 
-Larger independently authored task disambiguates compatible output, legal weighted synthesis and native gate-library obstruction. Physical scope matches ordinary exact.
+Having more arbitrary restored bits is not substitute for the right conservative authority. Known physical initialization changes the valid domain and may permit a constructive path.
 
-**Next study 3172:** Test whether an arbitrary borrowed and restored physical bit eliminates odd weight-layer obstruction. Develop verified parity-vector bounds for conservative SWAP/Fredkin and separate clean or constrained ancilla extension possibility from actual reach.
+**Next study 3173:** Construct and verify actual known prepared scratch route for the same foil, and bound smaller native initialized scratch under matched standard reversible synthesis.

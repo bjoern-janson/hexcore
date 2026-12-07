@@ -1,0 +1,11 @@
+{
+  "ident": 3172,
+  "slug": "native-conservative-dirty-aux-layer-obstruction",
+  "verdict": "Exact weight-layer parity obstruction remains for arbitrarily many unknown borrowed lines restored; genuine initialized partial domain changes algebraic permission only.",
+  "bundle_sha256": "15f76bedfa52566570901834bb96eea8883bfad246eb49ab44de42506b2418f0",
+  "bytes": 9504,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
