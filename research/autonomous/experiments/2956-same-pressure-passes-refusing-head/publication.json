@@ -1,0 +1,11 @@
+{
+  "ident": 2956,
+  "slug": "same-pressure-passes-refusing-head",
+  "verdict": "Lossless rated route saves one separate bypass, ordinary check valve matches",
+  "bundle_sha256": "27c3e6eaafdbf314cd836fe3a06417a104369d1c8858ba29049997d5a5cb4d39",
+  "bytes": 13983,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2955](experiments/2955-dormant-ordered-berth-preserves-ready-work/)
+- Latest study: [2956](experiments/2956-same-pressure-passes-refusing-head/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `563d1de29b4e174c68e639095792b7f4f63c11bee3c889d91648b349d89e6959`
+- Latest evidence SHA-256: `27c3e6eaafdbf314cd836fe3a06417a104369d1c8858ba29049997d5a5cb4d39`
 
-Ordered physical stand-by can preserve phase without idle compute under real two-berth topology; ordinary event-driven FIFO matches, and head refusal can cost a useful tick.
+A physically open lossless head-support bypass can carry same work and maintain old load. Actual damping/flight and live sealed support defeat the savings.
 
-**Next study 2956:** Can a real supported but refusing head route the same delivered pressure to an available rear body without moving old support or spending a second stroke, and what force/territory makes that possible?
+**Next study 2957:** Replace ideal one-or-other feed with exact continuous physical resource division, and test whether genuinely independently formed material geometry provides a sufficiently selective passive contact without starving both.
