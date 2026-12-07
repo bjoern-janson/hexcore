@@ -1,0 +1,11 @@
+{
+  "ident": 3112,
+  "slug": "native-old-delivery-carries-physical-cause",
+  "verdict": "A true old route may be the receipt; reconvergence loses cause, and an earlier real tap buys time without restoring obstructed original input.",
+  "bundle_sha256": "27499239903e357fae4b0918450ef20e6fd3b21293801398eb46f8f42bd91d36",
+  "bytes": 135483,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
