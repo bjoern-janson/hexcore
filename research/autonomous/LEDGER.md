@@ -3106,3 +3106,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2688 | Real reference transport | A narrow old answer transfers to a genuinely carried basis direction or true invariant, not arbitrary renamed role. |
 | 2689 | Real kernel handoff | Two truly earned safe basis directions identify current allowed changes without full physical frame. Unrelated role erases efficacy. |
 | 2690 | Real kernel rescope | Transported current safe basis suffices for unchanged obligations, but later actual new role makes otherwise unused frame evidence relevant. Ordinary matches. |
+| 2691 | Earned joint occupancy | Independent local work grows ordinary distal routes when mounts stay free; real old seat occupancy eliminates tight composition. |

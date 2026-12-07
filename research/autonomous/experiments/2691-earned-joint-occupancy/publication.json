@@ -1,0 +1,11 @@
+{
+  "ident": 2691,
+  "slug": "earned-joint-occupancy",
+  "verdict": "Bounded carry-over; ordinary graph ties all scopes; all-live carry-over defeated",
+  "bundle_sha256": "98a752459b4556bdebd5492209b6114b424567038af9a4b80f1bd0255c1fa593",
+  "bytes": 18610,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
