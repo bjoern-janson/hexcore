@@ -1,0 +1,11 @@
+{
+  "ident": 2946,
+  "slug": "blind-physical-progress-without-contour-read",
+  "verdict": "A true progress potential replaces readout, opposed force may bring it back",
+  "bundle_sha256": "0534f0148a993113ee00f1fd8f1f02a9e10a90714cd9b57f7e8df6d5eb3d6223",
+  "bytes": 10392,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

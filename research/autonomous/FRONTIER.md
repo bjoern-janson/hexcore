@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2945](experiments/2945-rejected-fit-is-physical-operation/)
+- Latest study: [2946](experiments/2946-blind-physical-progress-without-contour-read/)
 - Latest consolidation: [294](consolidations/294.md)
-- Latest evidence SHA-256: `4377d8b665787660498a29c3091ad2170248b27b51b6e3795df04373b764681c`
+- Latest evidence SHA-256: `0534f0148a993113ee00f1fd8f1f02a9e10a90714cd9b57f7e8df6d5eb3d6223`
 
-One truthful rejection can turn device correctly, trap it or destroy material. A physically signed follower can replace retained bit at H4, under exact authority.
+Healthy physical contact can replace transmitting the direction or returned shape; common centering handles overshoot only if actual plant supports it, blocked direction changes the reachable portfolio.
 
-**Next study 2946:** Remove the read of resulting contour from the signed follower, compare against ordinary bounded retries and inspection plus held-action controls, and test true counterforce, dent or deadband.
+**Next study 2947:** Hold contact plant law genuinely hidden and test the strongest common physical preparation and affordable policy. Compare proof by conventional reachability and a real diagnostic using the same two units, old work and time.
