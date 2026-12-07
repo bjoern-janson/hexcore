@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3148](experiments/3148-native-dual-material-return-and-keyed-operation/)
+- Latest study: [3149](experiments/3149-native-reorient-loaded-earned-operation/)
 - Latest consolidation: [314](consolidations/314.md)
-- Latest evidence SHA-256: `0ef4f12a2f996f2cea6e260de8350918c945096595117c138b1631073da6e12b`
+- Latest evidence SHA-256: `26f8e5a71ab92807eb32becc4a0302982693383ebc1d7d725a796027cd097091`
 
-Actual material returns can physically enforce joint requirement, but two intakes, legal orientation and old material custody still matter. Standard mechanical match ties.
+Actual continuous contact and final old compatibility are independent. Additional true hold or material can preserve old phase under new demand, not just a different switch schedule.
 
-**Next study 3149:** With real returned shapes physically present, test reorientation to a later opposite port while a genuine established root service must remain live. Separate invariant readability from hardware continuity and final incompatibility.
+**Next study 3150:** Try a genuine useful return stroke as the powered reorientation instead of a separate trigger, using matched frozen scope and two primary verdicts per retrospective/forward physical signature.
