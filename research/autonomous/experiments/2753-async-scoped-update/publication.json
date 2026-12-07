@@ -1,0 +1,11 @@
+{
+  "ident": 2753,
+  "slug": "async-scoped-update",
+  "verdict": "Genuine overlap or paid physical holding protects live roles; ordinary commit matches, while mere notification and coincident ticks do not suffice.",
+  "bundle_sha256": "1f6c4c13e331325886a0e8892ad36a39ff3c551c83871112bff8bb42a2bf3e06",
+  "bytes": 44892,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
