@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3152](experiments/3152-native-contingent-cascade-and-old-inlet/)
+- Latest study: [3153](experiments/3153-native-multiarrival-contingency-gap/)
 - Latest consolidation: [315](consolidations/315.md)
-- Latest evidence SHA-256: `9e0d0f1b1e1af746216a8b07a05b202b75751c77a0d1eb9a0d240099f13d98aa`
+- Latest evidence SHA-256: `4c2ec63ce02c6543dba4da1d8301e2f0b274390a9537f86caea86d96147e4100`
 
-Paid buffer/dual authority improves some joint uses; presence/absence at one known earliest time leaves fixed policy fully competitive.
+Timely feedback separates fixed and contingent capabilities; individually feasible worlds still can lack any shared causal prefix, even with exact valid future commands.
 
-**Next study 3153:** Use the same controller and real episode with at least two physically different possible old arrival times, unknown until real observations. Compare exact contingent policies, genuinely stronger fixed serve-if-present macro and fully informed planning.
+**Next study 3154:** Try allowing the old remote call to start a genuine physical interlock action before receipt reaches the current controller, using actual old local authority and no hidden future values. Compare alternate observation, actuation relocation, and real buffer under same timing.

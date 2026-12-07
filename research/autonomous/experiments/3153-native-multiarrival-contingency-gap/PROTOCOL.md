@@ -1,0 +1,2 @@
+# Study 3153 — Does genuine unknown arrival time require contingent routing?
+Extend Study 3152's same mutable two-module through operation, with actual hardware fixed across worlds. A required old R call can now arrive at several distinct possible physical times or fail to arrive. Find whether a causal feedback policy helps relative to the strongest declared fixed-action schedule with a real serve-if-present macro, whether even that feedback fails when separately feasible worlds require incompatible early acts, and what real extra buffer or mouth changes.
