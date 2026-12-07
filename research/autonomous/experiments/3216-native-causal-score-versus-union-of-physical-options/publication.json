@@ -1,0 +1,11 @@
+{
+  "ident": 3216,
+  "slug": "native-causal-score-versus-union-of-physical-options",
+  "verdict": "Same future score is distinct from full common reachable option set under sequential work",
+  "bundle_sha256": "8cdbf04f308d80049e7a4106fec010da32c41b90e5dc7361fa45119dfb4ae4b0",
+  "bytes": 9762,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

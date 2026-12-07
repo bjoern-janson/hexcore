@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3215](experiments/3215-native-present-fit-versus-future-complementary-contact/)
+- Latest study: [3216](experiments/3216-native-causal-score-versus-union-of-physical-options/)
 - Latest consolidation: [321](consolidations/321.md)
-- Latest evidence SHA-256: `66bbacb85ca9f1a7d4aa8fa7fef4d9775f2a3a5d993cca0d3d63c4cbd9d29e64`
+- Latest evidence SHA-256: `8cdbf04f308d80049e7a4106fec010da32c41b90e5dc7361fa45119dfb4ae4b0`
 
-Current physical fit can be useful but not equivalent to future value; exact causal value often ties scalar hindsight but same count hides differing retained contracts.
+Exact value-equivalent causal decisions need not preserve all supported scopes. A literal forced early choice and two different benchmarks separate unknown contact from true joint stock impossibility.
 
-**Next study 3216:** Distinguish matching offline counts from preserving actual union of independently feasible future service contracts under common physical preparation.
+**Next study 3217:** Try genuine neutral mount of the one same physical clip at local node so actual later request may select one bracket without copying it. Charge hardware and handover through live old duty.
