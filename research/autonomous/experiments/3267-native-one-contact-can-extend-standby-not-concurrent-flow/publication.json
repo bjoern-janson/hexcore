@@ -1,0 +1,11 @@
+{
+  "ident": 3267,
+  "slug": "native-one-contact-can-extend-standby-not-concurrent-flow",
+  "verdict": "One closure can lend two standby routes but only one simultaneous unit",
+  "bundle_sha256": "1a5079002cb9ac0ed88641d093ddcfdedfb430b58a859270b6c2621b314e684c",
+  "bytes": 9416,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
