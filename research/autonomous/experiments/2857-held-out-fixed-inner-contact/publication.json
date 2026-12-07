@@ -1,0 +1,11 @@
+{
+  "ident": 2857,
+  "slug": "held-out-fixed-inner-contact",
+  "verdict": "One fixed inner contact preserved all 15 held-out exact portfolios; outer missed three. Ordinary geometry explains the reduction; earlier exception remains.",
+  "bundle_sha256": "340150e716b4d1ef2837fefb31a57330fc1cf50f5e662421d7704cfb2a08d489",
+  "bytes": 12021,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
