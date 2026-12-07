@@ -513,3 +513,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### Real substitute capacity, reusable motion and safe admission spend different resources
 [Consolidation 287](consolidations/287.md) separates an old contact forming a real anchor, transient freedom of inertia, readiness after paying a load, the evidence to select a correction, and the evidence to safely attempt it. A common continuation requires accessible lawful future loads, not only zero net impulse. Earlier finer sampling can remove a second kind of receipt under a verified force family, without eliminating the underlying distinction or its measurement cost.
+
+### Move a completed operation, not just knowledge of it
+[Consolidation 288](consolidations/288.md) physically joins standby with admission and transported first-stage work. A true live constraint can remove separate authorization but leave ongoing attempt cost; a real resident load removes repeated attempts at the expense of space and displacement; a performed shape can move with that load and retain progress without a separate receiver slot. These losses of different resources are not equivalent, and a physically changed next interface defeats stale shape. Common compliant fit can reduce identification while redistributing the task portfolio. Ordinary mechanics suffices for the current positives.

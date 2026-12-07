@@ -1,0 +1,5 @@
+candidate rows 192 physically viable 176 different selections 76 total charged equal training comparisons 92160
+heldout family 0 oracle / margin / trained / zero / late up to three [3894, 1763, 1460, 1694, 6235, 5708, 5686]
+heldout family 1 oracle / margin / trained / zero / late up to three [6407, 2754, 2962, 2595, 10202, 8650, 9824]
+heldout family 2 oracle / margin / trained / zero / late up to three [3729, 1773, 1683, 1590, 6215, 5284, 5758]
+Independent signed interval bounds and exact candidate ranking verify equal paired training and all heldout task families.

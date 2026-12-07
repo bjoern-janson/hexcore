@@ -1,0 +1,11 @@
+2871 85b10c77192ce0af99e1489fbdace17f7852a7c1 Independent whole-history force convolution, monotone crossing bounds, and explicit load/admission checks verify both healthy and slipping clip worlds.
+2872 8b2784024a49df8f74015818145178638721a321 Independent enumerated old-force allocations and observation cells verify stable and shocked safety, including real backup work.
+2873 3601d09407dd0e3b3fc7ec8d3531ee5e5cd83a21 Independent chronological event counters and direct enumeration of actual scheduled strokes verify all measured arms and full-information capability.
+2874 c7a2e5bf4c896aee7ca6786c919a0aa63a8889a0 Independent chronological event ledger verifies every old berth displacement, lost pulse, waiting occupancy, physical return and completed work.
+2875 c5397bc19eeae3f3d691b5a8acbee5b28af3c365 Independent physical mark lifetime and event accounting verify all motions, actual progress resets, retained-slot ticks and ordinary checkpoint controls.
+2876 8143095a4af3c37da494b6fbeddd141a61505465 Independent fit-state event accounting and feasible history layers verify all old priorities, costs, physical refusals and oracle times.
+2877 ebf1f7b65e534095831ae42aa1500f1a1152cc84 Independent translated interval intersections verify all old-alone and joint positions, elastic energies and common versus paid-adjustment pairs.
+2878 8338484e725db7c55a92de1f51f37225787e1a61 Independent transition-safe interval sets, pair counting, and paid preparation accounting verify all preceding loads and offset policies.
+2879 71ae5f6c8e5c5d3f2702d0a3ab08f65bc332af6b Independent integer interval intersections and physical pair-count identity validate each rail, external premise and paid fixture choice.
+2880 19886541351446fba3255631cafa3e964135df72 Independent signed interval bounds and exact candidate ranking verify equal paired training and all heldout task families.
+Verified 10 pinned files; all ten independent archive replays passed.
