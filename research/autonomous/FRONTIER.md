@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2801](experiments/2801-old-assembly-creates-and-consumes-interface/)
+- Latest study: [2802](experiments/2802-early-scaffold-spends-later-vacancy/)
 - Latest consolidation: [280](consolidations/280.md)
-- Latest evidence SHA-256: `7f8f172fdc4fbf1d21d7e57ad13313a2072336b72a2b4de1e61a291a950eb767`
+- Latest evidence SHA-256: `015f8c718eeb3e2997efa8aaf7d825207f8abe170f52dadcaa3ec0512acd487e`
 
-Useful ordinary assembly creates 493 fresh one-tile interfaces while consuming 1,036 formerly eligible sites. Ordinary exact planning improves options without increasing actual old placements.
+A fastest first route covers 4533 real late sites. Best blind early extra preparation adds no pooled scope; target-specific early preparation adds 133 at real material cost.
 
-**Next study 2802:** Challenge composition using the same real old path and two independently revealed fresh goals. Distinguish shared supporting structure, legitimate re-use, collisions for the same cell, actual late budget and a revocable physically reusable contact.
+**Next study 2803:** Can postponing optional first scaffolds instead remove the lookahead requirement when unused late authority can carry over? Verify monotone commute proof, same total paid tile budget, and genuine fixed late-window defeat.

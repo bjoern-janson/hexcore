@@ -1,0 +1,11 @@
+{
+  "ident": 2802,
+  "slug": "early-scaffold-spends-later-vacancy",
+  "verdict": "Irreversibility makes possible ordered workflows diverge from available geometric tiles.",
+  "bundle_sha256": "015f8c718eeb3e2997efa8aaf7d825207f8abe170f52dadcaa3ec0512acd487e",
+  "bytes": 69175,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
