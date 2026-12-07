@@ -1,0 +1,11 @@
+{
+  "ident": 3164,
+  "slug": "native-unknown-old-observer-contingent-functions",
+  "verdict": "True later scope identification expands certain lawful mixed-observer functions from 32 to 96 eventually; no difference at frozen near deadline.",
+  "bundle_sha256": "b3a6965fcda75ea51090a7ebf1ff2b5732e0acb212068255c1514da619de3c81",
+  "bytes": 9887,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

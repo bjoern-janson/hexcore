@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3163](experiments/3163-native-signed-contact-restores-live-and-family/)
+- Latest study: [3164](experiments/3164-native-unknown-old-observer-contingent-functions/)
 - Latest consolidation: [316](consolidations/316.md)
-- Latest evidence SHA-256: `4eb1e5d6c1571732e81bb45048a8892e361f39219c1c1cb2bfee3bc1009c0c6f`
+- Latest evidence SHA-256: `b3a6965fcda75ea51090a7ebf1ff2b5732e0acb212068255c1514da619de3c81`
 
-Different real old observer creates different lawful atomic primitive needs; true signed access enlarges x AND y while serial conjugation fails. Ordinary exact matches.
+True observer identity can open alternative suffixes under an unchanged physical catalogue while common prefix stays lawful; original short accounting window showed no count gain.
 
-**Next study 3164:** Hold the same supplied physical catalogue and test unknown start-of-run old observer scope, real late notice, static joint-safe, exact causal and fully informed plans across their complete compatible final target family.
+**Next study 3165:** Try a genuinely cancelable no-write physical gate staging operation before scope arrives, and prospectively test a wider timing window with exact same scope and physical old duties.
