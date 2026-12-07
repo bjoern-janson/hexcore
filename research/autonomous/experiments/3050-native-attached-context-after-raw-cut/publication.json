@@ -1,0 +1,11 @@
+{
+  "ident": 3050,
+  "slug": "native-attached-context-after-raw-cut",
+  "verdict": "64 prospective cases: one blind bit with A43, true retained role56, unknown reassociation43, more raw leaves same one-bit ceiling.",
+  "bundle_sha256": "76dd8da0284f6b1594e9bb3d96475868fa342b901ad5bc4d525291d4db07cbf5",
+  "bytes": 9265,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
