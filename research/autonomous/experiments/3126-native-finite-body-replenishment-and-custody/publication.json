@@ -1,0 +1,11 @@
+{
+  "ident": 3126,
+  "slug": "native-finite-body-replenishment-and-custody",
+  "verdict": "Actual old route can eliminate separate return trip, not finite types/eligible initial reserve/late availability.",
+  "bundle_sha256": "3374a6b5affe4894772d59958c62df5e63d466b01716bc9b79dae1cf49294c39",
+  "bytes": 395829,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
