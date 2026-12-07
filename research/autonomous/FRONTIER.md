@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2697](experiments/2697-phase-contact-geometry/)
+- Latest study: [2698](experiments/2698-earned-side-coupler/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `60fb07744992dadea664cd017af6258fd9525986e01aa4aa35c0ca8f5c6a5207`
+- Latest evidence SHA-256: `9e8fcca144980c528569f729408952ca6c335e179d484e12f430dc705445f911`
 
-Useful phase is physically unavailable at every safe direct launch. A timely real neighbor link helps, but only with matching ordinary interlock behavior.
+Useful phase coupling can be inherited from actual old local work, but same-stock fixed placements cover more and ordinary attachment explains the gain.
 
-**Next study 2698:** Test creating a mechanically useful offset phase linkage by independently necessary old contact, versus preinstalled, paid late and ordinary linkage. Price future occupancy and range.
+**Next study 2699:** Continue from exactly those stock and capture states. Ask whether sustaining old service at a genuinely changed local seat can relocate one real phase part without a separate transfer, paid additional authority or loss of the old linkage.

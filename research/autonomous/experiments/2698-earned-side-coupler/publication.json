@@ -1,0 +1,11 @@
+{
+  "ident": 2698,
+  "slug": "earned-side-coupler",
+  "verdict": "Ordinary local stock leaves useful paths; equal-stock fixed layouts do better",
+  "bundle_sha256": "9e8fcca144980c528569f729408952ca6c335e179d484e12f430dc705445f911",
+  "bytes": 190254,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

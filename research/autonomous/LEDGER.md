@@ -3113,3 +3113,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2695 | Paid slack grant | One real grant helps only with old slack; ordinary joint timing can use a directly safe tick plus a partial reserved conflict. |
 | 2696 | Composed clearance | A committed natural first sweep plus real suffix hold beats a whole grant; a position report cannot establish commitment. |
 | 2697 | Phase contact geometry | The swept old part can carry true phase and preclude every direct safe reader; a real timely neighboring link restores access. |
+| 2698 | Earned side coupler | Real available stock can be left by old work for later phase access, but symmetric preinstalled layouts cover more. |
