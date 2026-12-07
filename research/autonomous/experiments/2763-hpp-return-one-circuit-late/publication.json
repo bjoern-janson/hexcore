@@ -1,0 +1,11 @@
+{
+  "ident": 2763,
+  "slug": "hpp-return-one-circuit-late",
+  "verdict": "Exact dynamics distinguish permanent reach from the registered deadline.",
+  "bundle_sha256": "96760fe8c65d7c3f49337d9eeb38d838544f1cb5833c94eb5f61fb06ac492a51",
+  "bytes": 17126,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

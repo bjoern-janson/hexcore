@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2762](experiments/2762-hpp-second-turn-and-old-return/)
+- Latest study: [2763](experiments/2763-hpp-return-one-circuit-late/)
 - Latest consolidation: [276](consolidations/276.md)
-- Latest evidence SHA-256: `6ed144ab0bee980734cc964b01c2fe906840c2259d28c11e74edb719b0b93bc6`
+- Latest evidence SHA-256: `96760fe8c65d7c3f49337d9eeb38d838544f1cb5833c94eb5f61fb06ac492a51`
 
-Same-medium HPP work composes in 24 unprotected cases, but all 40 old reference return contexts forbid a second paid turn with the current four-tick cost and window.
+All 40 four-packet paths have an actual recurring return exactly one torus width late, and row/column momentum admits the endpoints. This is lost timely service, not irreversible loss.
 
-**Next study 2763:** Use the exact feasible second-turn paths to distinguish timing from a stronger conservation/topology obstruction: test whether parity, global momentum or an unreachable position explains the zero, before adding any reserve or transport mechanism.
+**Next study 2764:** Challenge the apparent one-circuit phase law by changing torus aspect ratio and original orientation while preserving the original ports and family. Recheck exact conventional orbits before claiming geometry, parity or travel as the explanation.

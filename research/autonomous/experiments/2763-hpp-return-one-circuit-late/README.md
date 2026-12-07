@@ -1,0 +1,5 @@
+# Study 2763: Missing old return was exactly one circuit of travel
+
+We rebuilt all 40 legal four-packet paths underlying the 24 unprotected second-turn successes of Study 2762. All occurred on the odd tori (width 7 or 9); the checkerboard-parity screen therefore has no applicable surviving path. Every endpoint passed the ordinary conserved row/column momentum feasibility screen. That screen is necessary, not sufficient for the old deadline.
+
+The independent dense inverse replay closes all 40 orbits in exactly three widths (21 or 27 ticks). The first old two-detector return is exactly one width later than the registered old deadline on every path: +7 or +9 real ticks. Thus these counterexamples lose timely service, not the physical ability ever to restore it. There are no unresolved timeouts or leaks of hidden state into selection. No claim is made for even widths, additional traffic, different torus shape, other deadlines or continuous service. Standard finite motion explains the result.
