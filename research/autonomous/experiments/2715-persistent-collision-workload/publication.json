@@ -1,0 +1,11 @@
+{
+  "ident": 2715,
+  "slug": "persistent-collision-workload",
+  "verdict": "Exact ordinary reflected workload dictates uninterrupted operation; mean and split volumes fail",
+  "bundle_sha256": "a5f621cb1ae9e0fac7c398157faf2964906b5a938029cca93551ea30930c98a9",
+  "bytes": 14872,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

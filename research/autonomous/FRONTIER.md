@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2714](experiments/2714-collision-reuse-material/)
+- Latest study: [2715](experiments/2715-persistent-collision-workload/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `7248a104fc035180c9f762a01065a604f2f05944b6e0448c6d280990a000345d`
+- Latest evidence SHA-256: `a5f621cb1ae9e0fac7c398157faf2964906b5a938029cca93551ea30930c98a9`
 
-Useful actual acceptance of both captured items can free a real two-token cavity, while a correct output and a partial drain cannot.
+Exact reflected occupancy, not balanced aggregate work, determines durable operation under the registered untyped model.
 
-**Next study 2715:** Compare long ongoing non-reset histories under independent consumption schedules and check exact prefix readiness against ordinary finite workload and genuine alternatives.
+**Next study 2716:** Evaluate a paperless reuse path: old work clears a real cavity and may preserve its typed orientation as naturally retained old product, with genuinely future uncertain reads and corrective authority.

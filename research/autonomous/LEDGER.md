@@ -3130,3 +3130,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2712 | Earned collision XOR | Real old overlapping returns can form a passive XOR cavity; paid overlap, time and sink capacity bound the acquired operator and ordinary collision ties. |
 | 2713 | Productive causal closure | Current ordered closure can replace a fixed wait, but true negative closure, transit, epoch and returned stock remain material. |
 | 2714 | Collision reuse material | A correct canceled output hides occupied sink; real old acceptance of both items can restore future pair service without separate purge. |
+| 2715 | Persistent collision workload | Repeated collision readiness follows peak real reflected occupancy, not aggregate balanced work or nominal total split capacity. |
