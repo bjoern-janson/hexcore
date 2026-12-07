@@ -1,0 +1,11 @@
+{
+  "ident": 3020,
+  "slug": "native-renewed-arrival-revokes-clearance",
+  "verdict": "96 actual forecasts, 8 valid by H16 for scoped or true revocation. Stale16 unsafe prefixes, 1 tick delay8, seal0 actual jobs.",
+  "bundle_sha256": "9c19436e527d9fdcffb8d2ba0a707e03cab24fe298a21d7ea99457d9bbf50337",
+  "bytes": 15500,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

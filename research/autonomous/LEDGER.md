@@ -3435,3 +3435,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3017 | Real provisional reopening fails inherited old deadline | None of 288 actual bad prefixes recover under old H8; no general claim without isolating cause. | [Study](experiments/3017-native-provisional-receipt-rollback-defeat/) |
 | 3018 | Exact physical undo cannot repay genuine elapsed old opportunity | 48 originally viable, none after undo old8; eventual relaxed144. | [Study](experiments/3018-native-physical-undo-deadline-residual/) |
 | 3019 | Actual one-way old boundary removes local identity cue | Authentic old event preserves12/12 without wrong prefixes; stale48, blocked0. | [Study](experiments/3019-native-one-way-old-service-scope-gate/) |
+| 3020 | New independent booking defeats stale clearance; true revocation composes | Scoped/revoke8 true; stale16 and lag8 unsafe; permanent seal completes0. | [Study](experiments/3020-native-renewed-arrival-revokes-clearance/) |
