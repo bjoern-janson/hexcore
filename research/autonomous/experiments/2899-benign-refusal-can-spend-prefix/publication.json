@@ -1,0 +1,11 @@
+{
+  "ident": 2899,
+  "slug": "benign-refusal-can-spend-prefix",
+  "verdict": "Actual same-place benign refusal 99 vs paid side return 81 and 78 with real obstruction; conventional contingent ability.",
+  "bundle_sha256": "9a8787ba75d2802704fee5877ea554ed3f14a3e82762f07de9b2f65c35b33d58",
+  "bytes": 6205,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
