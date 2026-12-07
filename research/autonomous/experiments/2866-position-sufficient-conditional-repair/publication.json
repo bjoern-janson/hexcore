@@ -1,0 +1,11 @@
+{
+  "ident": 2866,
+  "slug": "position-sufficient-conditional-repair",
+  "verdict": "Exact position matched both state readings in each separately viable pair; necessity of feasibility certification remains.",
+  "bundle_sha256": "2de9a54c8a4f4edf5163048371f8d000af161680bc023a34cbfbd1a54a066d44",
+  "bytes": 7975,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
