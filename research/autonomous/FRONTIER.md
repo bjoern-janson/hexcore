@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3090](experiments/3090-native-paid-earlier-placement-before-reanchor/)
+- Latest study: [3091](experiments/3091-native-contact-formed-live-six-patch-network/)
 - Latest consolidation: [309](consolidations/309.md)
-- Latest evidence SHA-256: `8b64d67d8eaba401d505f3ac05e45bc1488686294ae0f519806a6e6bb6b94c33`
+- Latest evidence SHA-256: `fd84582eae1187cc9b0d75711c1141d5fde3f7ce8f51b08b22dd8686731d8194`
 
-Ordinary ring mechanics and causal control explain the surviving results; preparation and actuation are not interchangeable. Stop tuning this family.
+New usable paths form in continuing live patches, but same ordinary contact mechanism ties and degree-matched geometry can do better.
 
-**Next study 3091:** Create a live contact-formed medium in which real productive contact both reports a relation and physically enables its use. Test unfamiliar compositions in persistent histories against reset, fixed, random and matched ordinary primitives.
+**Next study 3092:** Try removing simultaneous rendezvous via a genuine half-engaged endpoint left by still-productive first work; price occupancy, stale binding, timeout and asynchronous ordinary connector.

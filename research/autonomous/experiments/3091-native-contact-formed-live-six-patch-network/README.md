@@ -1,0 +1,5 @@
+# Study 3091 — Productive contact opens real new paths, but ordinary placement does better
+
+Across 64 continuing histories, actual productive contact left 166 bridges and enabled 260 directed unfamiliar deliveries and 198 pairs of distinct concurrent deliveries at the final checkpoint. Both were absent initially. Reset and receipt-only occupancy produce neither kind of transfer. The ordinary contact latch matches exactly; a conventional lexical layout matching each final degree vector reaches 284 individual routes and 228 joint pairs. A stronger six-bridge fixed ceiling reaches more, with more initial material installed. These are counts of history/contract combinations, not frequencies in a physical population.
+
+The oldest actual reservations reduce the 198 pair successes to 32. No formed final pair survives every single active-edge cut in this fixture. Actual load-bearing topology, not a contact label, is necessary for the new work; cumulative formation is real within the model but the matched conventional comparison defeats a special architectural claim. Tape age, arbitrary waiting and independent new boundaries were not silently treated as latches.

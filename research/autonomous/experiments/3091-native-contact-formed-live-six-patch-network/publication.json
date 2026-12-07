@@ -1,0 +1,11 @@
+{
+  "ident": 3091,
+  "slug": "native-contact-formed-live-six-patch-network",
+  "verdict": "Live productive contact forms new routes, but ordinary contact switch ties and exact degree-matched normal portfolio improves; no joint route survives all single cuts.",
+  "bundle_sha256": "fd84582eae1187cc9b0d75711c1141d5fde3f7ce8f51b08b22dd8686731d8194",
+  "bytes": 53760,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
