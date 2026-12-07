@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3357](experiments/3357-native-local-worn-first-routing-does-not-improve-return-duty/)
+- Latest study: [3358](experiments/3358-native-feasible-dispatch-slack-does-not-make-wear-greedy-general/)
 - Latest consolidation: [335](consolidations/335.md)
-- Latest evidence SHA-256: `9e3c5ad9750dbf367f911e8da93f127e66bfb1774416c04bfa6765286436bb5e`
+- Latest evidence SHA-256: `dca1f7e3454a7471cd679d29e4e602dbd6fef25a1f966a13785aad9ff6898e17`
 
-Worn-first and lex both reach 2198 at six free strokes; a qualified full ordinary shortest-hop oracle reaches 2285. No tested gain from favoring a locally exhausted direction without future-role knowledge.
+At six free strokes wear-local dispatch reaches 2212 vs fixed endpoint order 2198, preselected ordinary best fixed across topology contexts 2530, and a per-role exact order oracle3096. Local improves the preselected aggregate in just four scopes overall.
 
-**Next study 3358:** Give genuinely pending old tasks a separate real dispatch-order choice only if both actual deadlines permit it. Test fixed order, wear-local dispatch and exact ordinary alternatives on the same live paired return problem.
+**Next study 3359:** Identify where an actual local rule is enough rather than tuning wear scores. For a single fixed itinerary, test/prove whether accepting the earliest real renewed stroke is optimal. Contrast truly concurrent itineraries whose allocation conflicts with that invariant.

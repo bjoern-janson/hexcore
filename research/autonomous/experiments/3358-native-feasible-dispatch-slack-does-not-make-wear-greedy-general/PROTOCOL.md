@@ -1,0 +1,2 @@
+# Study 3358 — Can an actual old dispatch order replace dedicated renewal?
+Keep the living worn-latch medium and exactly the same two due old jobs. Earlier local maintenance preferences within one shortest route did not improve the tested repertoire. Test the separate right to reorder equally due actual old work in response to a visible spent latch, without extra old tasks or future-goal knowledge.

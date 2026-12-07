@@ -1,0 +1,11 @@
+{
+  "ident": 3358,
+  "slug": "native-feasible-dispatch-slack-does-not-make-wear-greedy-general",
+  "verdict": "A real dispatch choice helps, but local wear is not a robust selector",
+  "bundle_sha256": "dca1f7e3454a7471cd679d29e4e602dbd6fef25a1f966a13785aad9ff6898e17",
+  "bytes": 20039,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
