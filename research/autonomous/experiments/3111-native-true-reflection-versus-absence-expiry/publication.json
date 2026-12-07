@@ -1,0 +1,11 @@
+{
+  "ident": 3111,
+  "slug": "native-true-reflection-versus-absence-expiry",
+  "verdict": "A true scoped short refusal replaces expiry under real return capacity, but contention, wrong cause and independent cuts defeat.",
+  "bundle_sha256": "c2aa1a67a8c96287d8a8b1c8b26bc4cebf6d7b302d7685b710824278f53ff704",
+  "bytes": 60229,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

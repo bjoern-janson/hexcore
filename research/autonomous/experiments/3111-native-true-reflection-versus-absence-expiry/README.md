@@ -1,0 +1,5 @@
+# Study 3111 — A real short refusal can replace waiting for silence
+
+At the three-tick B window, with the physical guard at the native origin and a one-hop actual return, scoped reflection recovers all four parity worlds versus two with expiry. A required old packet taking the shared first return slot again leaves only two. A physically separate return, or piggyback on that actual old transfer with a truly spare and correctly oriented payload, restores four without delaying old work. An absent old trip cannot provide a ride. This is ordinary request/reply, not inference that the gate looked relevant.
+
+A separate obstruction at B yields no verified results through correctly scoped reflection; a naive generic-refusal interpretation returns two correct and two wrong results. A true return cut can make timeout superior when the positive path is still genuinely assured, so neither mechanism dominates across the admitted fault types. Return path, delivery time, typing and native old traffic are separate physical obligations. Both original XNOR directions are one graph and not independent replication.
