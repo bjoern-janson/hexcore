@@ -1,0 +1,11 @@
+{
+  "ident": 3266,
+  "slug": "native-earned-root-contacts-need-real-release-and-custody",
+  "verdict": "Required old connections can leave real new reach, under narrow physical custody",
+  "bundle_sha256": "2121989d264f1be0aedaa6ea10e89fe622564dd2974576896dbf9c02a9fa4159",
+  "bytes": 11330,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
