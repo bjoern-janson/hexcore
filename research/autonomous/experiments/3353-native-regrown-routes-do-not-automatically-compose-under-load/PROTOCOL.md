@@ -1,0 +1,2 @@
+# Study 3353 — A regenerated single-job repertoire need not compose under real simultaneous load
+Continue the same seating medium and exact old traffic alternatives. Require two independently addressed loaded jobs during live incumbent reserved ticks. Test whether actual route formation gives a joint executable handoff, rather than a union of separately safe paths that contend or block each other. Compare ordinary joint scheduling and exact no-overlap baselines.

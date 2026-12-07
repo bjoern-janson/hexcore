@@ -1,0 +1,3 @@
+# Study 3353 — Regrown routes can still block each other
+
+Across 864 real scopes, locally lexicographic old trips produce 36,864 separate paired certificates across tested horizons. Accounting for one real shared stroke budget leaves 15,928; exact holding and capacity leave only 9,000. One actually paid fixed extra berth recovers some capability, bringing the comparable result to 11,008. The best common old history remains below an optimistic union in 44 scopes. Preregistered search found no equal-single-count but differing joint-total witness in this limited family. Independent exact committed-path replay preserves old service and shared physical occupancy. This is fully explained by conventional exact shared scheduling.
