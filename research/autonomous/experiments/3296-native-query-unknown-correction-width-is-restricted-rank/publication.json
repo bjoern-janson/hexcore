@@ -1,0 +1,11 @@
+{
+  "ident": 3296,
+  "slug": "native-query-unknown-correction-width-is-restricted-rank",
+  "verdict": "A fixed old-work receipt must preserve every still-unasked correction",
+  "bundle_sha256": "49b7708251e8c6834fa0f3e5a14d2319593cffd479c3cf1ab3637fd7bde32724",
+  "bytes": 65717,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
