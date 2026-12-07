@@ -1,0 +1,11 @@
+{
+  "ident": 2726,
+  "slug": "binding-duty-handoff-windows",
+  "verdict": "Ordinary deadline-first maximizes old work; exact causal route-aware scheduling preserves additional continuous pairings.",
+  "bundle_sha256": "c82d730640d1b0073f0ac91d17fa5de8d11bdcd364624ff7625809eb0425d864",
+  "bytes": 15315,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
