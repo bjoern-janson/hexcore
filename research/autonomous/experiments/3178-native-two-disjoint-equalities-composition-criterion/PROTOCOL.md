@@ -1,0 +1,2 @@
+# Study 3178 — Does prepared-pair authority compose when two simultaneous uses are owed?
+Generalize Study 3177 from one identified equal pair to two required at the same time. The conservative operation itself needs genuine material pairs that are temporarily moved; a bit already serving one cannot serve the other. Determine the exact topology obstruction to guaranteeing two disjoint known equal pairs, compare separate odd cycles and fully matched ordinary coloring/assignment, and preserve counterexamples to guessing that two individually feasible commands compose.

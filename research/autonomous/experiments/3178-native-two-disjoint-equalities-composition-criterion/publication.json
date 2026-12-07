@@ -1,0 +1,11 @@
+{
+  "ident": 3178,
+  "slug": "native-two-disjoint-equalities-composition-criterion",
+  "verdict": "Robust two equal pairs require both vertex and triangle deletion obstructions absent. Only K5 works at 5 vertices and no graph at 4.",
+  "bundle_sha256": "17ebcb2842ce9eda31090fb8351bd5ba952019a11e61009ecd7957f3fd11fbbe",
+  "bytes": 12002,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
