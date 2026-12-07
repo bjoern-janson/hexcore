@@ -1,0 +1,11 @@
+{
+  "ident": 2867,
+  "slug": "safe-admission-hidden-feasibility",
+  "verdict": "One calibrated bit restores 64 exact wide admissions; position safely admits only 20 after removing feasibility side information.",
+  "bundle_sha256": "b7443a3eae8c106daec2fac85eae7054a0aa85dd451aee28ce7d425275d15351",
+  "bytes": 9704,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
