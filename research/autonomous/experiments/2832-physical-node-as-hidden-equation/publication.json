@@ -1,0 +1,11 @@
+{
+  "ident": 2832,
+  "slug": "physical-node-as-hidden-equation",
+  "verdict": "Stable plant supplies exact hidden history but idle and resolution defeat practical recovery; stale stable assumption leads incorrect roles.",
+  "bundle_sha256": "33cd22c2aedbd12b8ea310260d05483ceeb6d0aadd4032f74cbb254858b5c718",
+  "bytes": 363879,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

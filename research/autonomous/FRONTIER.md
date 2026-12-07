@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2831](experiments/2831-aggregate-rank-from-real-loads/)
+- Latest study: [2832](experiments/2832-physical-node-as-hidden-equation/)
 - Latest consolidation: [283](consolidations/283.md)
-- Latest evidence SHA-256: `46b174fbc38d7496f298f0354d4a078949798acfc571869b583a2532779d31d2`
+- Latest evidence SHA-256: `33cd22c2aedbd12b8ea310260d05483ceeb6d0aadd4032f74cbb254858b5c718`
 
-Independently weighted genuine co-service produces rank without a direct source sensor. Stale rows can look consistent yet point to the wrong role. No explicit row baseline did not exploit continuing node memory.
+Retained physical node voltage acts as a second evidence row under known stable dynamics, but long idle amplifies measurement uncertainty and invalid boundary assumptions yield confidently wrong roles.
 
-**Next study 2832:** Use the physical node voltage as an implicit earlier equation, compare exact and finite-resolution observability at real idle durations and false stable assumptions, and price known history or actual saved initial charge.
+**Next study 2833:** Compare actual passive isolation with ordinary standby control in the same live medium. Track evidence precision, ready voltage, physical switch and clock costs before calling a dormant option free.
