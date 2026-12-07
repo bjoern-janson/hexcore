@@ -1,0 +1,11 @@
+{
+  "ident": 3180,
+  "slug": "native-one-real-comparison-bridge-and-late-choice",
+  "verdict": "One genuine added comparison bridge makes existing physical solutions timely where topology permits; actual timing and ordinary equal authority are priced.",
+  "bundle_sha256": "fb77929aadfac5ae8d663ef8792898c64f10509f4e981f4adbdaffa892d38100",
+  "bytes": 8692,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
