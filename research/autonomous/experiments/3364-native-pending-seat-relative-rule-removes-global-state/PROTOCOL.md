@@ -1,0 +1,2 @@
+# Study 3364 — Can the verified stationary rule use relative geometry and fewer live reads?
+Keep the same local three-valued maintenance cue and no history or clock. Test whether real symmetry and currently pending latch reads are sufficient to remove absolute labels, unused state observations and oversized immutable controller tables. Physical equivalence and deterministic identity-breaking are separate, and ordinary quotient control is the same-authority baseline.

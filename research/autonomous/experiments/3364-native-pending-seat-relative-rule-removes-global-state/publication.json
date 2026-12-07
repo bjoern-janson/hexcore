@@ -1,0 +1,11 @@
+{
+  "ident": 3364,
+  "slug": "native-pending-seat-relative-rule-removes-global-state",
+  "verdict": "Relative geometry and pending contacts replace the full global state for the tested stationary rule",
+  "bundle_sha256": "fdf069609f000804b162e923eb8d78ed1887bf6143a94e079bbedf43e82e47f4",
+  "bytes": 24350,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
