@@ -1,0 +1,207 @@
+{
+  "base": "cec465698062aea5f1d188285b0b51083b1ff21c",
+  "tree": "71bdf2a89f79cc03f17fd43c083c17255a512686",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3291-native-one-early-parity-protects-unannounced-affine-family/PROTOCOL.md",
+      "git_blob_sha1": "8dcf02a6a2ab08f3054448d59c760b6cc2c8dbcd"
+    },
+    {
+      "path": "research/autonomous/experiments/3291-native-one-early-parity-protects-unannounced-affine-family/README.md",
+      "git_blob_sha1": "edfe622af0b929addda7a4ca44d0ce6bf41c364b"
+    },
+    {
+      "path": "research/autonomous/experiments/3291-native-one-early-parity-protects-unannounced-affine-family/checks.json",
+      "git_blob_sha1": "bbd569734d875f3c8e09461edbe22672b4629d87"
+    },
+    {
+      "path": "research/autonomous/experiments/3291-native-one-early-parity-protects-unannounced-affine-family/evidence.zip",
+      "git_blob_sha1": "0de226f355265075c9e74ade59c2a9ba5131ab87"
+    },
+    {
+      "path": "research/autonomous/experiments/3291-native-one-early-parity-protects-unannounced-affine-family/publication.json",
+      "git_blob_sha1": "70152e75f2ec7cc85adcf970339b553298907072"
+    },
+    {
+      "path": "research/autonomous/experiments/3292-native-exact-early-archive-bound-with-one-late-pin/PROTOCOL.md",
+      "git_blob_sha1": "458c36cc56a55f656e600d94dcff8aa817a44a3f"
+    },
+    {
+      "path": "research/autonomous/experiments/3292-native-exact-early-archive-bound-with-one-late-pin/README.md",
+      "git_blob_sha1": "e7452aa7243b39a50cbe0a7800cbb879ea307f47"
+    },
+    {
+      "path": "research/autonomous/experiments/3292-native-exact-early-archive-bound-with-one-late-pin/checks.json",
+      "git_blob_sha1": "582aaa9421283fafbcfcebcd89afdb245e7d5cf0"
+    },
+    {
+      "path": "research/autonomous/experiments/3292-native-exact-early-archive-bound-with-one-late-pin/evidence.zip",
+      "git_blob_sha1": "8f4f52ae10b37ecbfe7e9b3613d10c9db37b05fd"
+    },
+    {
+      "path": "research/autonomous/experiments/3292-native-exact-early-archive-bound-with-one-late-pin/publication.json",
+      "git_blob_sha1": "6c03349a4ec2ceec0ea794ae77cf931f23242e60"
+    },
+    {
+      "path": "research/autonomous/experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/PROTOCOL.md",
+      "git_blob_sha1": "2a2518c82899800eb64cf6027be9d41f7383ee87"
+    },
+    {
+      "path": "research/autonomous/experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/README.md",
+      "git_blob_sha1": "95a3b81473eb6d7f0672e65a14006f9890991a90"
+    },
+    {
+      "path": "research/autonomous/experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/checks.json",
+      "git_blob_sha1": "1d34acb8e41436fe739d3bc8e59037d2d34087c8"
+    },
+    {
+      "path": "research/autonomous/experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/evidence.zip",
+      "git_blob_sha1": "ce9169a4c402a221be135ac883928fc67e4c7476"
+    },
+    {
+      "path": "research/autonomous/experiments/3293-native-saving-memory-can-require-inspecting-more-early-input/publication.json",
+      "git_blob_sha1": "13f83001be7c45c0dbe8c16063869d23e9266ed7"
+    },
+    {
+      "path": "research/autonomous/experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/PROTOCOL.md",
+      "git_blob_sha1": "5fce61c9900f29a478807b90e21db9c9b48c2a06"
+    },
+    {
+      "path": "research/autonomous/experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/README.md",
+      "git_blob_sha1": "53aaa803cace15200fdc3e96a30336a8f5cb49dd"
+    },
+    {
+      "path": "research/autonomous/experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/checks.json",
+      "git_blob_sha1": "2590f77b7136f7c6af2530da0c75ce4924a04510"
+    },
+    {
+      "path": "research/autonomous/experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/evidence.zip",
+      "git_blob_sha1": "72e3d2a812ddfb16105025b2d78d60aa4101fe8d"
+    },
+    {
+      "path": "research/autonomous/experiments/3294-native-final-invariant-can-be-unacquirable-across-frames/publication.json",
+      "git_blob_sha1": "a44ea8f962d3369cf4d71891cfeb8a6dcc6357ba"
+    },
+    {
+      "path": "research/autonomous/experiments/3295-native-authentic-advance-old-class-can-coordinate-invariant-acquisition/PROTOCOL.md",
+      "git_blob_sha1": "a0238a5692638dcaa4e201e1f4ec470ab895e822"
+    },
+    {
+      "path": "research/autonomous/experiments/3295-native-authentic-advance-old-class-can-coordinate-invariant-acquisition/README.md",
+      "git_blob_sha1": "24cea38d0e6844d7461ebce946d2508241648cb4"
+    },
+    {
+      "path": "research/autonomous/experiments/3295-native-authentic-advance-old-class-can-coordinate-invariant-acquisition/checks.json",
+      "git_blob_sha1": "899e84d5f4924480776fd1b8f4ab8405155185c5"
+    },
+    {
+      "path": "research/autonomous/experiments/3295-native-authentic-advance-old-class-can-coordinate-invariant-acquisition/evidence.zip",
+      "git_blob_sha1": "bcf2589df54bd41f4f86c0850468d506722764cb"
+    },
+    {
+      "path": "research/autonomous/experiments/3295-native-authentic-advance-old-class-can-coordinate-invariant-acquisition/publication.json",
+      "git_blob_sha1": "6e863670fe7b7af90ccaadb19dbb36694c908f6b"
+    },
+    {
+      "path": "research/autonomous/experiments/3296-native-query-unknown-correction-width-is-restricted-rank/PROTOCOL.md",
+      "git_blob_sha1": "87c26f65d6da348822c00accbdabfb5cb73b30a6"
+    },
+    {
+      "path": "research/autonomous/experiments/3296-native-query-unknown-correction-width-is-restricted-rank/README.md",
+      "git_blob_sha1": "939af71d84378506c1e8a1b6c8d67cd73086e36e"
+    },
+    {
+      "path": "research/autonomous/experiments/3296-native-query-unknown-correction-width-is-restricted-rank/checks.json",
+      "git_blob_sha1": "917be73dfa259cb468c7c3cecdc9bf559425f1ee"
+    },
+    {
+      "path": "research/autonomous/experiments/3296-native-query-unknown-correction-width-is-restricted-rank/evidence.zip",
+      "git_blob_sha1": "c06d9d568bc3ff4088c6dfbe3d143395027ee1ec"
+    },
+    {
+      "path": "research/autonomous/experiments/3296-native-query-unknown-correction-width-is-restricted-rank/publication.json",
+      "git_blob_sha1": "aa96583f2caa0a92b57831273f38448e624d38af"
+    },
+    {
+      "path": "research/autonomous/experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/PROTOCOL.md",
+      "git_blob_sha1": "49a3d90eff8380855bd673798e6e10f28777eeba"
+    },
+    {
+      "path": "research/autonomous/experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/README.md",
+      "git_blob_sha1": "6cc31995541b6dd384cd6d0e979bd885771a93e3"
+    },
+    {
+      "path": "research/autonomous/experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/checks.json",
+      "git_blob_sha1": "c5e298e91559ef0fc3a4d5bd512261d0d78a6cc9"
+    },
+    {
+      "path": "research/autonomous/experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/evidence.zip",
+      "git_blob_sha1": "8ea6dafe554aca2c871e43a68fcd08e311c0b126"
+    },
+    {
+      "path": "research/autonomous/experiments/3297-native-sparse-true-support-can-need-nonlinear-compression/publication.json",
+      "git_blob_sha1": "aaacc2017924c22841a3a2e015a62df8a48b5967"
+    },
+    {
+      "path": "research/autonomous/experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/PROTOCOL.md",
+      "git_blob_sha1": "b05129fba7b6efbda32d73ff102f29b730136ef4"
+    },
+    {
+      "path": "research/autonomous/experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/README.md",
+      "git_blob_sha1": "8ee4e016575a342e96b4db406c25f79c10bd0ce8"
+    },
+    {
+      "path": "research/autonomous/experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/checks.json",
+      "git_blob_sha1": "5625a130d875d7fdf76d3246dda18cb5750070b3"
+    },
+    {
+      "path": "research/autonomous/experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/evidence.zip",
+      "git_blob_sha1": "fac95f5e37b4eb6ef056a0850ad7f09d0fc42f53"
+    },
+    {
+      "path": "research/autonomous/experiments/3298-native-one-less-archive-bit-can-cost-encoder-gates/publication.json",
+      "git_blob_sha1": "ac67e1ae2b110cb18b91eaa4b63dc65b4c5c4740"
+    },
+    {
+      "path": "research/autonomous/experiments/3299-native-future-mode-information-does-not-follow-largest-support/PROTOCOL.md",
+      "git_blob_sha1": "113579e9763c4c6a1ef1aac5b2b314cb71dc54c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3299-native-future-mode-information-does-not-follow-largest-support/README.md",
+      "git_blob_sha1": "209a7c5bc5605b0adb752a2917ccdc9924e69d4a"
+    },
+    {
+      "path": "research/autonomous/experiments/3299-native-future-mode-information-does-not-follow-largest-support/checks.json",
+      "git_blob_sha1": "22699eca3ee18e6ff4cfdc03a488abaea3a7f361"
+    },
+    {
+      "path": "research/autonomous/experiments/3299-native-future-mode-information-does-not-follow-largest-support/evidence.zip",
+      "git_blob_sha1": "32effca2f2d805219942990bf869ecbda4c4711f"
+    },
+    {
+      "path": "research/autonomous/experiments/3299-native-future-mode-information-does-not-follow-largest-support/publication.json",
+      "git_blob_sha1": "aa1a7432f2e6818b27efce8f403db31d7302087f"
+    },
+    {
+      "path": "research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/PROTOCOL.md",
+      "git_blob_sha1": "d78e22d44e3f7d0004e9ee21d9c56abd701a5021"
+    },
+    {
+      "path": "research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/README.md",
+      "git_blob_sha1": "d73f575d3455f53438a38b663ef67d145716de8e"
+    },
+    {
+      "path": "research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/checks.json",
+      "git_blob_sha1": "89e6eecd14153092610e3d266138e6b850e5d25c"
+    },
+    {
+      "path": "research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/evidence.zip",
+      "git_blob_sha1": "6716810d80909607755c1b958051a49203167b98"
+    },
+    {
+      "path": "research/autonomous/experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/publication.json",
+      "git_blob_sha1": "918ad7bd8bc4be78fc8df8ce6cb1790ab00532ad"
+    }
+  ],
+  "count": 50
+}

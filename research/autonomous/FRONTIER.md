@@ -3,9 +3,9 @@
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
 - Latest study: [3300](experiments/3300-native-selectable-physical-read-can-replace-mode-metadata/)
-- Latest consolidation: [329](consolidations/329.md)
+- Latest consolidation: [330](consolidations/330.md)
 - Latest evidence SHA-256: `f60934384c8e5d5120c00f937210120fb622549b9ae38e414f2a13b766871187`
 
-All 32 matched diagnostic graphs lose the 2-bit archive with coarse mode alone; a genuine choice among two raw pins restores them, even without later mode. Pairwise separability is weaker than a common valid cell.
+A query-independent archive is possible for a bounded family but depends on genuine earlier synthesis, timing, mode receipts and physical late observation. Pairwise distinguishability is weaker than a lawful conditional read.
 
-**Next consolidation 330:** Consolidate and replay Studies 3291–3300, isolate results that transfer and costs moved into early reach, logic, actual old timing, metadata, or real late sensing.
+**Next study 3301:** Test whether real correlated pin loss defeats a fixed archive with otherwise valid task-conditioned sensing; compare actual independent failure domains, authentic survivor labels and minimal fallback stock.

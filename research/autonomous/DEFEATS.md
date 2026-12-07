@@ -1031,3 +1031,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Lighter taps use real settling time. Both modes can be safe while intermediate mixed epochs are not; independent changes defeat stale invariance except with authenticated correction (3283–3285).
 - One real retained invariant plus a true current read can preserve a bounded task family, but capture/overlap/actuator stock and a new physical expression do not come for free (3286).
 - Every affine query with its own legal panel is weaker than full state; simple nonlinear tasks defeat a fixed panel, though exact stable-frame contingent reads can be cheaper. Real drift across those reads defeats the credit without additional actual evidence (3287–3290).
+
+## 330: Real earlier coverage and late independent access pay for future optionality
+- A query-independent tiny code can preserve all linear queries in one narrow family, not arbitrary future requests. Independently erased directions may require distinct physical copies. Missing a genuinely unseen coordinate cannot be repaired by storing more (3291–3293).
+- Conserved final parity need not be acquirable from real serial reads. Advance work-class and authentic phase correction have different operational authority (3294–3295).
+- Rank bound depends on actual change support and old sender visibility. Low width may require nonlinear logic or greater real early source reach. Sparse observations without authentic domain constraint are not a guarantee (3296–3298).
+- Side-information width cannot be set by largest individual context alone; task-conditioned physical reads require whole-cell consistency and genuinely available pins, not merely pairwise distinguishability (3299–3300).

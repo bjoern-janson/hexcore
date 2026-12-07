@@ -1,0 +1,11 @@
+3291 0de226f355265075c9e74ade59c2a9ba5131ab87 All 8,192 fixed-early encoder/drift/cue contexts independently verified by inverse current-state fibres and genuine late pins.
+3292 8f4f52ae10b37ecbfe7e9b3613d10c9db37b05fd All 45 coding/fault bounds, literal encoded words up to seven pins, and every arbitrary one-bit map through three pins independently checked.
+3293 ce9169a4c402a221be135ac883928fc67e4c7476 All 2586 exact early map/late observation profiles independently checked by full-state contingent branching, and twelve authored XOR budgets.
+3294 72e3d2a812ddfb16105025b2d78d60aa4101fe8d All 4386 physical read profiles independently replayed by literal truth worlds with identical sensed bits.
+3295 bcf2589df54bd41f4f86c0850468d506722764cb All 2,160 old-support contexts independently checked by literal fixed batch scripts and exact advance-class branch intersection.
+3296 c06d9d568bc3ff4088c6dfbe3d143395027ee1ec All 17,152 authentic sender-sensor, true drift and fixed late-family profiles independently verified by restricted GF(2) spans.
+3297 8ea6dafe554aca2c871e43a68fcd08e311c0b126 All 16,384 truthful sparse supports checked by literal cosets of every linear encoder kernel and exact source masks.
+3298 fac95f5e37b4eb6ef056a0850ad7f09d0fc42f53 All 64 paired sparse-code contexts verified by independent literal two-gate signal synthesis.
+3299 32effca2f2d805219942990bf869ecbda4c4711f All 3,072 genuine mode-family budgets independently checked by literal mode collisions and enumerated set partitions.
+3300 6716810d80909607755c1b958051a49203167b98 All 32 archived graphs and 192 new accessibility contracts checked by explicit partitions and every actual conditional truth query.
+Verified 50 pinned files; all ten independent archive replays passed.
