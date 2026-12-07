@@ -1,0 +1,11 @@
+{
+  "ident": 3024,
+  "slug": "native-spatial-typed-authority",
+  "verdict": "Moving typed authority still pays real transport; fixed wins and cut defeats one plate.",
+  "bundle_sha256": "646ca5f68cf39cdff1beb2fae8906b06b8f0b4695765ab7d7a078d833e7ba327",
+  "bytes": 84985,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

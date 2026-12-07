@@ -1,0 +1,5 @@
+# Study 3024 — Local mobility does not create simultaneous spatial authority
+
+With fast transport, a paid mobile plate can commit to all four later branches from one actual prefix state in 31 of 72 histories. Fixed A and fixed B each achieve 41 with same device stock but preinstalled placement. The ordinary identical mobile controller matches all traces. With slower travel the mobile arm reaches 30 while fixed B reaches 32. Two separately preinstalled plates can reach 38 with the slow link or 14 even across a true cut. A truly cut link reduces the one-plate joint guarantee to zero, despite separate branches still sometimes being possible.
+
+A local reversible actuator on its own does not relocate typed charge or satisfy simultaneous independently located loads; giving two ports separate hardware changes the resource. All histories include actual preceding maintenance and the final sequenced branch. The independent stock/flight checker reproduces 1,296 complete reach cases. Run `sh replay.sh` (Python 3 only).

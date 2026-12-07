@@ -3439,3 +3439,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 3021 | Actual returned pulse moves route but ordinary rotor fully matches | Exact ordinary tie; changed demand never jointly delivered; retire rotating-return-specific claim. | [Study](experiments/3021-native-return-pulse-rotor-defeat/) |
 | 3022 | Stale returned work useful as physical fuel, not as command | Real fungible pooling removes tag only, ordinary regenerative store exactly matches. | [Study](experiments/3022-native-reuse-returned-physical-work/) |
 | 3023 | Pay to preserve a later physical type choice | Formed33 vs fixed38, ordinary tie; preceding costs remain. | [Study](experiments/3023-native-paid-typed-converter/) |
+| 3024 | Separate place and type authority | Paid mobile31 vs fixed41 with fast path; one-plate cut0, ordinary exact. | [Study](experiments/3024-native-spatial-typed-authority/) |
