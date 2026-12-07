@@ -1,0 +1,11 @@
+{
+  "ident": 2954,
+  "slug": "old-work-creates-actually-timed-readiness",
+  "verdict": "Local handoff scope gains at cost of actually changed old completion time",
+  "bundle_sha256": "3f9a5b5cd2d9c1556c54a1eb3d825b4f9c212cd643af1be78003a285904c2d31",
+  "bytes": 12831,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

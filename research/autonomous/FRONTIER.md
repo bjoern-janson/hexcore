@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2953](experiments/2953-neighbor-reaction-timing-not-free-arbiter/)
+- Latest study: [2954](experiments/2954-old-work-creates-actually-timed-readiness/)
 - Latest consolidation: [295](consolidations/295.md)
-- Latest evidence SHA-256: `c74bdd49c117b6e3801445ba3950ccd30f9abcdcf87d636d61b283b3057bfc21`
+- Latest evidence SHA-256: `3f9a5b5cd2d9c1556c54a1eb3d825b4f9c212cd643af1be78003a285904c2d31`
 
-Local feedback can replace separate arbitration with genuine timely stagger, but equal readiness or late neighbor propagation revokes it.
+Retiming real older cargo can improve later local phase without more bench work, but consumes old elapsed slack/hold; ordinary scheduling accounts for the benefit.
 
-**Next study 2954:** Can already owed old work create the required physical phase separation without a new controller or extra ongoing operations? Price actual old scheduling, travel, live old deadlines and continuation.
+**Next study 2955:** Can already returned stock physically preserve arrival order through an idle interval and re-use it to serialize later load, without phase synchronization or constant work? Compare ordinary FIFO and genuine release/removal failures.
