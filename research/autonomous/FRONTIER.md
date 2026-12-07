@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2868](experiments/2868-velocity-parity-and-transfer-defeat/)
+- Latest study: [2869](experiments/2869-two-position-observation-loaded-probe/)
 - Latest consolidation: [286](consolidations/286.md)
-- Latest evidence SHA-256: `80cc6705d2b8a0236a89706fd6d3d2e1c5a822453388fe25be488d2300048a15`
+- Latest evidence SHA-256: `574a65b9749017298dbdc15156de6c36fc0f4ba85288081160229d94a2f2048f`
 
-Position encodes velocity parity exactly at this time discretization; proposed next single bit fails even originals. Held-out early wide needs three tested arithmetic bits.
+Wider known-force position pairs equal full late control; waiting costs scope and real unobserved signed old forcing cuts 46 loaded late jobs to 14.
 
-**Next study 2869:** Try a real second local position observation under paid latency and known/unknown old force rather than a calibrated velocity encoding.
+**Next study 2870:** Test fractional physical sample phase as a no-new-sensor decoding control at identical actuation time; count precision and matched held-out transfer.

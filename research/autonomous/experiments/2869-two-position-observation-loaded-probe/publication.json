@@ -1,0 +1,11 @@
+{
+  "ident": 2869,
+  "slug": "two-position-observation-loaded-probe",
+  "verdict": "Two positions plus known old forcing match delayed oracle; one real wait and hidden forcing independently defeat scope.",
+  "bundle_sha256": "574a65b9749017298dbdc15156de6c36fc0f4ba85288081160229d94a2f2048f",
+  "bytes": 10855,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
