@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2761](experiments/2761-hpp-productive-flow-turning/)
+- Latest study: [2762](experiments/2762-hpp-second-turn-and-old-return/)
 - Latest consolidation: [276](consolidations/276.md)
-- Latest evidence SHA-256: `f942eea2e3bbaa960871df6985cef5590ed625f08f7420a56cbf669cab7dbb8f`
+- Latest evidence SHA-256: `6ed144ab0bee980734cc964b01c2fe906840c2259d28c11e74edb719b0b93bc6`
 
-Useful flow left rare one-input turns under the standard HPP rule (40 of 2496), all accounted for by its conserved moving state and phase-aware route geometry.
+Same-medium HPP work composes in 24 unprotected cases, but all 40 old reference return contexts forbid a second paid turn with the current four-tick cost and window.
 
-**Next study 2762:** Price whether the two old product packets can perform more than one later useful turn while a named old detector obligation must be restored, without relying on fixed phase or extra injected support. Use an exact conventional reach/continuation control and abandon if merely ordinary paid routing.
+**Next study 2763:** Use the exact feasible second-turn paths to distinguish timing from a stronger conservation/topology obstruction: test whether parity, global momentum or an unreachable position explains the zero, before adding any reserve or transport mechanism.

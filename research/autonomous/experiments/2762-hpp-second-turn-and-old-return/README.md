@@ -1,0 +1,7 @@
+# Study 2762: A second turn does not preserve old return
+
+Carry the literal three-packet state after each of Study 2761's 40 successful turning contexts. Enumerate 56 first paths (16 with genuine choice), then reveal any of 26 second requests. One extra injection and four ticks are available. The hard old-duty control demands occupation of both original detector sites at the exact registered next return snapshot from the unperturbed flow, regardless of earlier successful receipts. It is not a continuous presence guarantee.
+
+Across 1,040 second-goal scopes, 24 are possible if nothing is owed at the old detectors. Fastest first, an ordinary joint planner and a per-goal oracle all tie. **None** also maintain the sampled old duty, even for the oracle. All 40 old trajectories had eligible reference returns. A matter-matched sham gets 56 second successes but fails to perform the first turn and is not a feasible baseline. The independent dense inverse validator agrees on full launch paths, terminal occupancies and second outputs.
+
+An earned first operation and a residual free operation do not establish compositional standby. Conservation does not preserve timed spatial distribution. This kills the tested three-/four-packet strategy subject to four-tick second service and exact old-return deadlines; it is not an impossibility for other apertures or schedules. The [standard HPP lattice-gas rule](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.13.1949) and exact search account for every outcome.

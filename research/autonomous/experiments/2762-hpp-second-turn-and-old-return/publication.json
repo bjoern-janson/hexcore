@@ -1,0 +1,11 @@
+{
+  "ident": 2762,
+  "slug": "hpp-second-turn-and-old-return",
+  "verdict": "Conserved material after productive interactions did not preserve timed old authority.",
+  "bundle_sha256": "6ed144ab0bee980734cc964b01c2fe906840c2259d28c11e74edb719b0b93bc6",
+  "bytes": 13689,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
