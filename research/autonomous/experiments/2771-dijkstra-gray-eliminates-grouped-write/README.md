@@ -1,0 +1,7 @@
+# Study 2771: Atomicity depends on which updates you allow
+
+Four bits can encode the same 2K lawful receiver states with a different conventional order. Take the first K vertices on a reflected Gray path, then return along a copy in the other layer of a four-bit cube. This standard unit-distance construction, following [Gray's original coding principle](https://patents.google.com/patent/US2632058A/en), makes every lawful transition a single bit flip. All 2,528 real updates across 632 archived ring histories preserve exact rightful ownership and service while eliminating the grouped multi-bit write. Plain binary updates need 1,264 grouped writes, and truncating a reflected ordering without closing the path still needs 200.
+
+The same encoding cannot make a new direct two-step advance or rollback one visible bit flip. The endpoints of two distinct consecutive edges have equal hypercube parity; keeping both ordinary edges forces Hamming distance exactly two, regardless of how many extra bits are available. Reversing a single original edge remains one flip. Atomicity is not intrinsic to the state variables, but does become unavoidable for that enlarged operation set under a binary flip interface.
+
+Decoder, addressed bit control, timing and physical read quality remain; no hardware implementation is claimed. Of 10,112 single-bit corruptions of recorded post-operation states, 8,640 look like some legal state and none of those preserve the original owner sequence. Removing a grouped write does not also remove the need for fault evidence.

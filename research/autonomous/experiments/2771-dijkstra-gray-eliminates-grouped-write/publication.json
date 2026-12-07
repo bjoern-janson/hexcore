@@ -1,0 +1,11 @@
+{
+  "ident": 2771,
+  "slug": "dijkstra-gray-eliminates-grouped-write",
+  "verdict": "Ordinary closed coding preserves all lawful updates with a single flip; a new direct jump revives atomicity.",
+  "bundle_sha256": "bf319a8846f194e9e6dd2e8648d0a0f734922e4f363c73f96b2ade36c71b5deb",
+  "bytes": 116442,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
