@@ -1,0 +1,11 @@
+{
+  "ident": 3315,
+  "slug": "native-local-cancellation-can-remove-need-to-know-original-pairs",
+  "verdict": "Actual pooled correction can remove the need for original pairing",
+  "bundle_sha256": "f70d0e7894f53b406334c70055eba62d733724464cbf6c26cf351d2ca01206e3",
+  "bytes": 46771,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
