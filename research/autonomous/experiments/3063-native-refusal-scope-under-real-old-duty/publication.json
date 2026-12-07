@@ -1,0 +1,11 @@
+{
+  "ident": 3063,
+  "slug": "native-refusal-scope-under-real-old-duty",
+  "verdict": "When genuine hold lasts2, stable refusal cause4 vs generic2; indefinite old duty defeats all, exact known too.",
+  "bundle_sha256": "a5da69e8feae11657ff4ef105cca8bdf500213dea1288d0be669cce9beb03413",
+  "bytes": 13430,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
