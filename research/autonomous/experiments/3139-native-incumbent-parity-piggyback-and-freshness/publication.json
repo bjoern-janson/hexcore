@@ -1,0 +1,11 @@
+{
+  "ident": 3139,
+  "slug": "native-incumbent-parity-piggyback-and-freshness",
+  "verdict": "Incumbent parity piggyback can remove dispatch, but continuous old service still depends on copy, arrival and real deadlines. Ordinary matching transport ties.",
+  "bundle_sha256": "57987aab281a5b9cd0c2c597e163255fbf132c0ab7399e29d8975446eec08111",
+  "bytes": 98674,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

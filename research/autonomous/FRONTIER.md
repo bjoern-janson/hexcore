@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3138](experiments/3138-native-parity-reader-locality-and-reversible-code/)
+- Latest study: [3139](experiments/3139-native-incumbent-parity-piggyback-and-freshness/)
 - Latest consolidation: [313](consolidations/313.md)
-- Latest evidence SHA-256: `3a2908d99eb09a57adbac6f09684f719614e9ac76d203096712b659a0e6cbd88`
+- Latest evidence SHA-256: `57987aab281a5b9cd0c2c597e163255fbf132c0ab7399e29d8975446eec08111`
 
-Ordinary reversible parity/prestate code can preserve the future only with real shared/cross access and timely service; strict independent local old reads require a third physical bit.
+Ordinary incumbent transport reduces dispatch with a real copy but fresh terminal output does not imply uninterrupted service.
 
-**Next study 3139:** Try avoiding continuous cross-read cost with a genuinely useful old carrier sending current parity under short service gaps, worsening or removing true access; compare actual one-bit cache, predictive stale pass, and ordinary sparse send.
+**Next study 3140:** Try paying genuine available incumbent-trip slack instead of an extra dispatch to carry the needed final sample. Compare matched retrospective continuous and late guarantees and frozen 32 physical profiles; check strict old dates, side-effect load and deadline 5.
