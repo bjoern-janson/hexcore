@@ -1,0 +1,2 @@
+# Study 3177 — When do comparison and physical actuation topology jointly guarantee an opaque prepared pair?
+Generalize Study 3176's three-site results. Comparison graph H and physical pair-operation graph G may differ, and unused receipts carry independent unknown binary values. Derive and verify an exact unlimited-equality-observation criterion for locating a genuinely usable equal pair. Separate the claim that every world contains a physically useful pair from whether a controller can identify one with its actual observations, and from finite-time execution.

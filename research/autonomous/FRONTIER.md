@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3176](experiments/3176-native-opaque-returned-match-sensing-versus-use/)
+- Latest study: [3177](experiments/3177-native-odd-cycle-within-real-comparison-components/)
 - Latest consolidation: [317](consolidations/317.md)
-- Latest evidence SHA-256: `c7b8fe00fb03b137251a819d039144cebf51cb715689a3725769f86fa2673307`
+- Latest evidence SHA-256: `3285408253efa3d90ea7bd9cbe40910ae0c9fda36e6e4c256d08480dbfe82e90`
 
-Nondestructive comparisons and actual pair reach give different necessary conditions for safely borrowing an unknown matched scratch pair.
+Opaque binary equality is jointly identifiable and usable iff component-internal actual executable graph is non-bipartite. Absolute values unnecessary, physical scope essential.
 
-**Next study 3177:** Generalize theorem to independently shaped binary comparison and executable-pair graphs. Verify whether odd-cycle constraints survive the real overlap of known-in-same comparison components and actuation.
+**Next study 3178:** Demand two genuinely disjoint simultaneous equal-pair uses from same persistent medium; verify vertex/triangle deletion characterization, physical stock limits and matched ordinary literal matching.

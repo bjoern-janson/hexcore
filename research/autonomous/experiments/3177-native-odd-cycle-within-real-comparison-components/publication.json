@@ -1,0 +1,11 @@
+{
+  "ident": 3177,
+  "slug": "native-odd-cycle-within-real-comparison-components",
+  "verdict": "Binary equal pair is guaranteed only when the executable graph restricted to real comparison components is non-bipartite; physically possible alone is weaker.",
+  "bundle_sha256": "3285408253efa3d90ea7bd9cbe40910ae0c9fda36e6e4c256d08480dbfe82e90",
+  "bytes": 20418,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
