@@ -1,0 +1,11 @@
+{
+  "ident": 2822,
+  "slug": "rule54-timing-gate-under-old-traffic",
+  "verdict": "Real continuing soliton traffic retained old directional service but only 36/512 timing gates; fresh conventional 512; no earned gate.",
+  "bundle_sha256": "6c799b2c3456611620a002ab47a0bf5e6a0f7680f41485f793a770c5863002bc",
+  "bytes": 18192,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
