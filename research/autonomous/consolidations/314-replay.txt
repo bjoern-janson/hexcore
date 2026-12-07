@@ -1,0 +1,11 @@
+3131 99a151769e62170636e36b0df1df75a39fb17aae 576deadline/cost arms, 24literal truth-table searches, 1792explicit successful world traces; state-aware live no-bypass witness also checked
+3132 ba4b0248d718607a079b7e981752584cfd3a4b34 352 shared-port profiles verified by decoder partitions and literal uninterrupted old pulse traces
+3133 95e3bea21b8e3f059590d4c83149aed7034c7c39 540 case/fiber arms with 31680 literal parcel timelines; ordinary atomic-delta tie and late-edit lower bound checked
+3134 ca2b45c460bf3cc7d9f68361c8f0d38899079986 798 deadline/custody arms and 5124 literal mobility/acknowledgment/observation trajectories; ordinary mobile primary exactly matches
+3135 0e37a74c15bb124f6971ffde14f1f99470dee550 240 literal operation/availability/timing profiles; joint prestate map has two images, so a reversible fixed-clean target cannot realize it
+3136 6d4596c7f574fa6cbd64ac2ea97cf8ff9d823dc8 1152 formal observation and physical port timing cases verified by independent calendar schedules; ordinary same-scope packet ties
+3137 7e1a399cfd854adb2507657ae21bbeec5f1eafd9 both [(0, 1, 2, 3)] constant-on-component maps 2
+3138 0dd090e192fc09e4f09f5ee81ccb972028077d01 27648 code/access/timing classifications verified via independent pair obligations; 3-bit physical witness for strict locality
+3139 3307bebd1df744b3479acfcb654121777264f3c1 72576 literal old-use/change/position timelines; equal physical ordinary piggyback exactly matched
+3140 124c39bb5906c324e336c6d48c190cccf3248ffb 32 matched prospective signatures, 88 paid calendar schedules independently searched over 54 literal parity histories per check
+Verified 50 pinned files; all ten independent archive replays passed.

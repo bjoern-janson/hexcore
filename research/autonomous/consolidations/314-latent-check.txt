@@ -1,0 +1,2 @@
+32 signatures, 64 primary verdicts per mode (four columns), literal temporal witness verified
+retrospective terminal/joint and prospective unchanged/retimed [28, 7, 7, 8]

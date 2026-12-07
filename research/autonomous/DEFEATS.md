@@ -937,3 +937,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Unordered untagged custody as reliable intermediate evidence (3124), ordinal FIFO as a cure for unrelated real body loss (3125).
 - Replenishment merely because old work departed (3126); finite converter as free fungibility (3127); individual versatility as concurrent capacity (3128).
 - Fixed native-first in shaped geometry (3129); physical live rollback without actual auxiliary overlap, or positive completion under deadline 3 (3130). Ordinary comparators defeat a distinct matching mechanism.
+
+## 314: simultaneous old service is not encoded by final validity
+- Adjacent undo while holding a changing live intermediate (3131); pulse reuse without native order margin or timely input (3132); late-clock freshness from a formed path alone (3133); co-migrated authority as access from old remote clients (3134).
+- Same-prestate paired output as reversible clean serial moves (3135); duplicated parity or erased receipt as original distinction, and known original as authority to overwrite a live endpoint (3136).
+- Old nonconstant physical observable unchanged for universal two-endpoint restore (3137); two exact private local parity outputs plus lossless original in the same two bits (3138).
+- Final parity replay as continuous service, and an incumbent trip as an extra physical retained copy for free (3139); costless retiming without actual slack or route (3140). Matched conventional implementations defeat distinct novelty.
