@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3223](experiments/3223-native-genuine-old-report-under-marked-or-silent-loss/)
+- Latest study: [3224](experiments/3224-native-cargo-conservation-and-correctly-marked-loss/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `73547e6e9087fd2d884bc1a77d5e04cb0111903f31479fae826697b651e68340`
+- Latest evidence SHA-256: `9e63abe56ca8873d2e4859788e9fa2a2c9b75b594094369a21c09c91b823facd`
 
-A real ternary-context report can protect the physical guard, but lost silence cannot stand in for no movement; genuine marked truth/route costs matter.
+Actual per-lane completion can make an optional missing context tag known locally. Cargo count alone needs an extra paid robust distinction; actual physical body loss still fails.
 
-**Next study 3224:** Try conservation of ordinary mandatory returned payload to supply marked/flagged evidence without a separate heartbeat. Distinguish genuine fixed stock and geometry from a hidden free extra report.
+**Next study 3225:** Test truthful but stale returning metadata against physical exclusivity, real overlap windows and finite generation tags; compare current ready authority with an authentic old return.

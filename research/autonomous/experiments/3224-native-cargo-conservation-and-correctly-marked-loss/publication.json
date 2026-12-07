@@ -1,0 +1,11 @@
+{
+  "ident": 3224,
+  "slug": "native-cargo-conservation-and-correctly-marked-loss",
+  "verdict": "True old cargo accounting can expose missing optional tag only at physically supported granularity",
+  "bundle_sha256": "9e63abe56ca8873d2e4859788e9fa2a2c9b75b594094369a21c09c91b823facd",
+  "bytes": 15662,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
