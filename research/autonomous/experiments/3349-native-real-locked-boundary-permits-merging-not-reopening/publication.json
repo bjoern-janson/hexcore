@@ -1,0 +1,11 @@
+{
+  "ident": 3349,
+  "slug": "native-real-locked-boundary-permits-merging-not-reopening",
+  "verdict": "A genuine locked switch boundary permits compaction, not future reopening",
+  "bundle_sha256": "479b89cd89042a5ddd1fd08c967c28b5920474245295d3cd9879ee0e1f8c2983",
+  "bytes": 8535,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -1,0 +1,2 @@
+# Study 3349 — Merge history only at a boundary that genuine later operations cannot cross
+Use the same persistent scoped contribution medium and tested mounting switch contract. Treat real mechanically locked switch boundaries as positive authority to merge adjacent records. Test what a same-size forecast or stale lock certificate cannot guarantee when one gate really reopens. Keep actual expected joins, unknown opening possibilities and evidence recovery separate.

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3348](experiments/3348-native-one-unknown-later-mount-switch-prices-all-epoch-evidence/)
+- Latest study: [3349](experiments/3349-native-real-locked-boundary-permits-merging-not-reopening/)
 - Latest consolidation: [334](consolidations/334.md)
-- Latest evidence SHA-256: `c81c55f873ad7ff2e31f48d21c5d9204e953ac7adc00f79872e8cf30984e3e4a`
+- Latest evidence SHA-256: `479b89cd89042a5ddd1fd08c967c28b5920474245295d3cd9879ee0e1f8c2983`
 
-Five actual signed epochs need only 21 possible total labels under a fixed mount, but 3125 if one later switch can occur at any boundary across the broad gear portfolio. The exact modulo kernel gives narrower genuine exceptions, including 64 labels at width four.
+Across 120 scopes, exact contiguous block sums preserve the actual locked portfolio. In the five-epoch broad case all-locked needs 21 labels; possible independent reopening of any one old boundary restores the full 3125-label requirement, even though no history can open all together.
 
-**Next study 3349:** Use materially unavailable switch boundaries rather than a forecast. Test when real locked boundaries allow lossless merging of adjacent epoch histories, which protected distinctions remain when reopening is possible, and how physical reading of actual new authority differs from retrieving erased evidence.
+**Next study 3350:** Freeze C335 matched latent and forward work before 3350 scores. Use original merged-block witness pairs and test whether a genuine retained local material difference can supply one actual side sum in time after the boundary reopens. Compare pinned conserved support, invisible transfer preserving total, authentic transfer record, and read/deadline costs.
