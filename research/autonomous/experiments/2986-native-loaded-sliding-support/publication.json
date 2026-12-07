@@ -1,0 +1,11 @@
+{
+  "ident": 2986,
+  "slug": "native-loaded-sliding-support",
+  "verdict": "At nominal force 678 trained vs 194 initial causal pair guarantees while still carrying old load. No novel mechanism vs ordinary spans; cuts, stress peaks or literal unloaded contract defeat.",
+  "bundle_sha256": "eeb5a6b7a788edf9172c6e14f6b51e2a3eb5f8b3148f4ef92281938eeee44045",
+  "bytes": 26226,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

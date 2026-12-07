@@ -1,0 +1,7 @@
+# Study 2986 — Old load can stay put while its trolley does useful new work
+
+With real continuous support and adequate stroke force margin, inherited compatible sliding spans increased guaranteed immediate hinge-or-payout pairs from 194 with the initial receivers alone to 678, and all-port-plus-hinge menus from 56 to 108. One prepared span covered those same 678 pairs separately but only 90 full menus. The full formed arm charged 678 installed spans across 1,052 inherited contexts. One fixed orientation provides 946 or 960 pair guarantees with equal per-span accounting but more total installed spans; two fixed directions or one separate stocked brace per context cover all 1,052 menus. No universal formed advantage was demonstrated.
+
+A slit in the actual contact interval kills the benefit without removing either endpoint. Tight force conditions defeat real sliding even when both endpoint readings pass. The unchanged product contract is a puck actually delivered at the port while old cargo remains supported; if the request specifically requires an unloaded cart, the sliding substitute solves none of the formed sliding cases. Compatibility, continuous support geometry and force margin replace the obligation to move load off the trolley. This is ordinary sliding bearing, not a new inference or a claim that the cart is simultaneously free.
+
+The independent verification covers every inherited eligible head and the exact quadratic peak. Run `sh replay.sh` (Python 3 only).
