@@ -1,0 +1,11 @@
+{
+  "ident": 2748,
+  "slug": "baba-scoped-rule-interference",
+  "verdict": "Upstream and union reference differ on safe edit reach; actual separating authority and concurrency must be paid.",
+  "bundle_sha256": "85732fdb35296ca5b4f16b1198f0ae43e0af3ac64c8811dd3395d1475be12c8b",
+  "bytes": 39668,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

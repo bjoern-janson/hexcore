@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2747](experiments/2747-baba-editable-rule-reach/)
+- Latest study: [2748](experiments/2748-baba-scoped-rule-interference/)
 - Latest consolidation: [274](consolidations/274.md)
-- Latest evidence SHA-256: `20202870a00dffe1eb15a06b6b631616dac70b325f7b3d2e38eada3f8d40db70`
+- Latest evidence SHA-256: `85732fdb35296ca5b4f16b1198f0ae43e0af3ac64c8811dd3395d1475be12c8b`
 
-Independent mutable-rule substrate exposes a real previously impossible crossing; ordinary embedded rule semantics and search account for it, with every witnessed crossing removing a global old STOP rule.
+A visibly unchanged broad phrase can lose actual coverage under upstream colored scoping; two distinct protected roles defeat serial editing, ordinary union and separately paid authority delineate the case.
 
-**Next study 2748:** Test when a paid scoped rule edit can enable selected motion while preserving actual unrelated protections; distinguish real separable roles from interpreter artifacts.
+**Next study 2749:** Test whether one real motion of a shared syntax tile can cause genuine two-rule activation while preserving both earlier protections from start to finish, against separate physical pieces and lost geometry.
