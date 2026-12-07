@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2880](experiments/2880-old-margin-vs-future-task-battery/)
+- Latest study: [2881](experiments/2881-old-work-forms-composable-crosslinks/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `c6b2a089102e8b475c2ebe71a160a138d7640b80314032dc36289e4d7a6c2a16`
+- Latest evidence SHA-256: `85d9680764c399dc2320d287214f54472f03dfbf837f51c1f4dfb7eaa6447321`
 
-Useful removal survives in limited physical queue/formed checkpoint scopes; actual reactions, occupancy, shape compatibility and future task geometry are separate costs. Old margin is not a forecast of the future portfolio.
+Two genuine old job contacts compose into 804 new cross-row timed tasks, zero without persistence; ordinary assembly and time-expanded planning fully explain.
 
-**Next study 2881:** Pivot to independently structured developmental composition. Test whether two different pieces of physical structure built by ordinary old jobs can compose into a genuinely new operation in one persistent medium, without a supplied coordinator or task-specific operation rule; compare ordinary assembly and route construction.
+**Next study 2882:** Attack supplied tab placement: let actual independently demanded earlier transfers place the two connectors and test whether roles/timing still compose without a destination-specific cue.

@@ -1,0 +1,11 @@
+{
+  "ident": 2881,
+  "slug": "old-work-forms-composable-crosslinks",
+  "verdict": "Two paid ordinary contacts support 804 new routes with live old traffic; conventional event-driven assembly and routing tie.",
+  "bundle_sha256": "85d9680764c399dc2320d287214f54472f03dfbf837f51c1f4dfb7eaa6447321",
+  "bytes": 38632,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

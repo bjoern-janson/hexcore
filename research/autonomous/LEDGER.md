@@ -3296,3 +3296,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2878 | [Old load centering under reversal](experiments/2878-prior-force-bias-and-reversal/) | Ordinary prior load helps stable and hurts reversing; live old survival is not repaired retroactively. |
 | 2879 | [Physical rail bounds inherited bias](experiments/2879-physical-rail-bounds-prior-bias/) | Symmetric installed limit improves reversing centering, not fixed zero; if common old interval absent no guarantee exists. |
 | 2880 | [Past margin versus future task calibration](experiments/2880-old-margin-vs-future-task-battery/) | On same budget the two selectors reverse rank across genuine shifted future jobs; ordinary mechanical intervals suffice. |
+| 2881 | [Separately formed cross-links compose](experiments/2881-old-work-forms-composable-crosslinks/) | Two actual earlier links yield 804 novel elapsed routes while old traffic runs; conventional assembly and routing explain. |
