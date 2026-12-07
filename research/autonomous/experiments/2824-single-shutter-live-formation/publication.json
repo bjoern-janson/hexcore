@@ -1,0 +1,11 @@
+{
+  "ident": 2824,
+  "slug": "single-shutter-live-formation",
+  "verdict": "Physical two-step shutter supports real continuing old/new jobs. Ordinary optional compound matches model; mandatory coupling is not a general replacement.",
+  "bundle_sha256": "bc6c791818689f269a163c5be704a8a2f7a79b86d92a51df220574aea6d5b62c",
+  "bytes": 16580,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

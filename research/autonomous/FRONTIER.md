@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2823](experiments/2823-common-mode-erases-rule54-signal/)
+- Latest study: [2824](experiments/2824-single-shutter-live-formation/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `750d29e8e9a3e175dbe1ecc2bbd55b01d6b7dd263f51a12db4dad3f58b41688f`
+- Latest evidence SHA-256: `bc6c791818689f269a163c5be704a8a2f7a79b86d92a51df220574aea6d5b62c`
 
-A paid Rule 54 reference canceled the wanted collision delay in both fresh and historically live tests; later decoding can separate some cases with exact known clocks but does not produce an earned operation.
+One translating shutter replaces blocker stock only under real adjacency. Optional productive coupled motion improves balanced test service; mandatory motion loses many cases and training trajectories differ.
 
-**Next study 2824:** Retire the reversible-soliton differential timing branch. Test a new actual same-medium formation architectural candidate whose subsequent useful authority is not already a deadline decoder or prelabelled capture fixture.
+**Next study 2825:** Hold pose fixed and test a physical rollback edge during the staged move. Can ordinary local contact cancel or complete it without a separate selector, while retaining live old traffic and paying real actuation and time?
