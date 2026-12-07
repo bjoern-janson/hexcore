@@ -1,0 +1,118 @@
+{
+  "retrospective": [
+    {
+      "p": 1,
+      "energy": 2,
+      "custody": "kept",
+      "product": 30,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 2,
+      "custody": "withdrawn",
+      "product": 24,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 3,
+      "custody": "kept",
+      "product": 30,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 3,
+      "custody": "withdrawn",
+      "product": 24,
+      "receipt": 24
+    },
+    {
+      "p": 2,
+      "energy": 2,
+      "custody": "kept",
+      "product": 21,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 2,
+      "custody": "withdrawn",
+      "product": 15,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 3,
+      "custody": "kept",
+      "product": 21,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 3,
+      "custody": "withdrawn",
+      "product": 15,
+      "receipt": 15
+    }
+  ],
+  "prospective": [
+    {
+      "p": 1,
+      "energy": 2,
+      "contract": "work",
+      "funded": 24,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 2,
+      "contract": "pose",
+      "funded": 24,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 3,
+      "contract": "work",
+      "funded": 24,
+      "receipt": 24
+    },
+    {
+      "p": 1,
+      "energy": 3,
+      "contract": "pose",
+      "funded": 24,
+      "receipt": 24
+    },
+    {
+      "p": 2,
+      "energy": 2,
+      "contract": "work",
+      "funded": 15,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 2,
+      "contract": "pose",
+      "funded": 15,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 3,
+      "contract": "work",
+      "funded": 15,
+      "receipt": 15
+    },
+    {
+      "p": 2,
+      "energy": 3,
+      "contract": "pose",
+      "funded": 15,
+      "receipt": 15
+    }
+  ]
+}

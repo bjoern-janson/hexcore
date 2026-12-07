@@ -1,0 +1,11 @@
+2671 9982297207f21bb1441b3fa5861e1c0588051b39 Verified 384 independent response partitions, old-safe transformations and final actual support.
+2672 cd4ed8605f909e54f7170f7a73fabe1dfaa0b84d Verified 96 scope cells via independent bitmask measurement signatures and action intersections.
+2673 f115ffaf6b123148ca7f935b83522bd98b8599eb Verified 192 scopes by independent legal force enumeration and actual observation partitions.
+2674 d06a1d1c755178807c9e29f538adba07b39c3c5c Verified 960 scopes by independent reachable real unit movements, old-service checks and observed branching.
+2675 d4609060916cf4243b917e211a9340211f6af9c1 Verified 288 scopes by reachable unit movements and independent absolute-force tests.
+2676 3a8e107d6e8b80585faec3f9f2fdb842ff40f6a2 Verified 2,304 scopes by physical word enumeration with actual time-dependent release.
+2677 64a92ddcb9edf2d706a8bd0cd86fc970961105e7 Verified 1,152 scopes via independent actual movement words and retained first-customer obligations.
+2678 e60618c97cbea3895d566e3ce88da88292ee1c68 Verified 2,592 scopes by independent live movement words and product custody branches.
+2679 9c9f37aa2ee7ef345b874d377d175e6aa4164874 Verified 1,728 scopes independently by physical motion words and actual export/retained-flange checks.
+2680 cbed5d7625eec17e863af24a52f75f7728e9c167 Verified 1,536 cells independently by movement paths and actual per-world stored-work depletion.
+Verified 10 pinned files; all ten independent archive replays passed.

@@ -1,0 +1,3 @@
+Verified 16 archival and 16 prospective verdicts by physical motion/consumption bounds.
+Archived product/receipt joint worlds: [180, 156]
+Forward funded/receipt joint worlds: [156, 156]

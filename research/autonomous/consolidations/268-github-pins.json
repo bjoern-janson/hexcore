@@ -1,0 +1,47 @@
+{
+  "commit": "dcd41ad1c2472701c2bbcbbb31ae33331ecbe1a8",
+  "tree": "033aa2a0437e7fbc8da401b92b3d7996d4ce6e",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2671-real-identifying-load/evidence.zip",
+      "git_blob_sha1": "9982297207f21bb1441b3fa5861e1c0588051b39"
+    },
+    {
+      "path": "research/autonomous/experiments/2672-real-task-sufficient-load/evidence.zip",
+      "git_blob_sha1": "cd4ed8605f909e54f7170f7a73fabe1dfaa0b84d"
+    },
+    {
+      "path": "research/autonomous/experiments/2673-real-drift-cancellation/evidence.zip",
+      "git_blob_sha1": "f115ffaf6b123148ca7f935b83522bd98b8599eb"
+    },
+    {
+      "path": "research/autonomous/experiments/2674-real-contingent-correction/evidence.zip",
+      "git_blob_sha1": "d06a1d1c755178807c9e29f538adba07b39c3c5c"
+    },
+    {
+      "path": "research/autonomous/experiments/2675-real-reversal-stock/evidence.zip",
+      "git_blob_sha1": "d4609060916cf4243b917e211a9340211f6af9c1"
+    },
+    {
+      "path": "research/autonomous/experiments/2676-inherited-return/evidence.zip",
+      "git_blob_sha1": "3a8e107d6e8b80585faec3f9f2fdb842ff40f6a2"
+    },
+    {
+      "path": "research/autonomous/experiments/2677-inherited-joint-return/evidence.zip",
+      "git_blob_sha1": "64a92ddcb9edf2d706a8bd0cd86fc970961105e7"
+    },
+    {
+      "path": "research/autonomous/experiments/2678-real-output-holder/evidence.zip",
+      "git_blob_sha1": "e60618c97cbea3895d566e3ce88da88292ee1c68"
+    },
+    {
+      "path": "research/autonomous/experiments/2679-real-detachable-holder/evidence.zip",
+      "git_blob_sha1": "9c9f37aa2ee7ef345b874d377d175e6aa4164874"
+    },
+    {
+      "path": "research/autonomous/experiments/2680-real-service-buffer/evidence.zip",
+      "git_blob_sha1": "cbed5d7625eec17e863af24a52f75f7728e9c167"
+    }
+  ]
+}
