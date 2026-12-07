@@ -486,3 +486,6 @@ Removing an explicit clock or controller is real when its exact function is redu
 
 ### A mechanism can be removed under one action set and become necessary under another
 [Consolidation 278](consolidations/278.md) eliminates grouped writes under the original 2K transitions with ordinary Gray coding, but a new direct shortcut revives atomicity. A causal old report can eliminate a separate marker or return carrier, but only where delivered output actually closes the lease envelope. Weakening ordering and custody requires a real unused-right bit or allowed transport bound; stale identity can still defeat the bit. Production and later availability remain independent.
+
+### Satisfying two phases independently does not guarantee one persistent code
+[Consolidation 279](consolidations/279.md) proves that a compelled ternary pose can create a complete nine-world union conflict between selecting a first command and retaining auditable original information afterward, despite each phase independently needing one trit. An actual funded co-motion write can recover some branches otherwise beyond the time budget. Preserve knowledge separately from executable authority, and never count the target supplied by an experiment as achieved work.

@@ -1,0 +1,11 @@
+2781 3dd446560e5a3fd07d7b876a08c20ba515225e83 Independent direct collision predicates verify all 23,328 contexts, 69,984 compatible worlds and each physically affordable control.
+2782 3d5b91f014dfbe2e1fd61c34bb8f9d669dabefea Independent entitlement and output checks verify all 18,432 cases, including exact pairs hidden by deletion.
+2783 32f8c0bd7cf21be4d69b310b9a518e8f3aebe155 Independent exact set-partition minimax checks all 16,384 encoder choices, 64 linear controls and final physically available action times.
+2784 d7df765512ea521752ccb680678cb058478f4c7e Independent contact/route partitions agree on all 256 codes, 216 scopes and literal first/second cost constraints.
+2785 96c65f506946078f63ef68580a90065955383c89 Independent contact and memory partitions verify all 2,560 mechanism/aperture/encoding combinations and measured writes.
+2786 9aefa2a5a26c348d0c7214f3a25fd9211bdbd960 Independent equivalence classes and literal route constraints validate all 19,683 ternary codes.
+2787 49e3d68c050b04fb7a0a24ab3b76c89c816726a2 Independent graph-coloring collision checks verify all 19,683 ternary encoders and actual offered menus.
+2788 0139a8ccbb86bc9bfce7cd4781fa241f8fa39bf8 Independent explicit finite branch assignment checks 768 operations and 960 menus, including all paid write alternatives.
+2789 dd3abe8a9fde6490e6fe06289a853ff6eb91ff76 Independent finite-field pair proof verifies all 20 graphs and their exact clique/color certificates.
+2790 d163fcbb9b2ba657a37865d1c1c17732826ef0d3 Independent branch-set and injective-residue replay verifies all 768 matched operations, 960 menus and physical rewrite costs.
+Verified 10 pinned files; all ten independent archive replays passed.

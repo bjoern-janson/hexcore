@@ -1,0 +1,3 @@
+0 supplied-only 168 funded motion new feasible 0
+1 supplied-only 147 funded motion new feasible 21
+All 768 frozen pairs match, with real paid movement in every newly enabled case.

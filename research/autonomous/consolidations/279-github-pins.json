@@ -1,0 +1,47 @@
+{
+  "commit": "4d82ccddf2b3c65990c94b77042475c7dae38748",
+  "tree": "54f093fb81d32c6e16c5fd93a5a58ae0864b0009",
+  "count": 10,
+  "files": [
+    {
+      "path": "research/autonomous/experiments/2781-retire-executable-copies-not-history/evidence.zip",
+      "git_blob_sha1": "3dd446560e5a3fd07d7b876a08c20ba515225e83"
+    },
+    {
+      "path": "research/autonomous/experiments/2782-inert-receipts-still-have-future-value/evidence.zip",
+      "git_blob_sha1": "3d5b91f014dfbe2e1fd61c34bb8f9d669dabefea"
+    },
+    {
+      "path": "research/autonomous/experiments/2783-archived-answer-not-actual-reach/evidence.zip",
+      "git_blob_sha1": "32f8c0bd7cf21be4d69b310b9a518e8f3aebe155"
+    },
+    {
+      "path": "research/autonomous/experiments/2784-old-pose-overwritten-by-real-action/evidence.zip",
+      "git_blob_sha1": "d7df765512ea521752ccb680678cb058478f4c7e"
+    },
+    {
+      "path": "research/autonomous/experiments/2785-real-move-retains-overwritten-pose/evidence.zip",
+      "git_blob_sha1": "96c65f506946078f63ef68580a90065955383c89"
+    },
+    {
+      "path": "research/autonomous/experiments/2786-ternary-pose-needs-complement-not-guesses/evidence.zip",
+      "git_blob_sha1": "9aefa2a5a26c348d0c7214f3a25fd9211bdbd960"
+    },
+    {
+      "path": "research/autonomous/experiments/2787-true-closure-is-not-a-prediction/evidence.zip",
+      "git_blob_sha1": "49e3d68c050b04fb7a0a24ab3b76c89c816726a2"
+    },
+    {
+      "path": "research/autonomous/experiments/2788-supplied-target-is-not-emergent-action/evidence.zip",
+      "git_blob_sha1": "0139a8ccbb86bc9bfce7cd4781fa241f8fa39bf8"
+    },
+    {
+      "path": "research/autonomous/experiments/2789-joint-coding-can-need-two-trits/evidence.zip",
+      "git_blob_sha1": "dd3abe8a9fde6490e6fe06289a853ff6eb91ff76"
+    },
+    {
+      "path": "research/autonomous/experiments/2790-motion-pays-real-receipt-write/evidence.zip",
+      "git_blob_sha1": "d163fcbb9b2ba657a37865d1c1c17732826ef0d3"
+    }
+  ]
+}
