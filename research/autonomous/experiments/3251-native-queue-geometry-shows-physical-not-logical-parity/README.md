@@ -1,0 +1,5 @@
+# Study 3251 — Queue geometry can answer the wrong occupancy question
+
+In even rings, two physical endpoint colors encode the parity of the resident span, including across wrap and when full. Raw colors alone gave no exact span decisions for the tested odd rings; one real wrap correction solved all bounded cases. This is equivalent to ordinary pointer arithmetic, not a sensor-free queue.
+
+Physical span counts retired units that still occupy space. An exact endpoint read cannot generally say whether a parked unit still represents a live commitment; actual tombstone parity supplies the missing phase. Physical packing eliminates holes, but moves live parts and must trim the endpoint. On the eight-site ring, four spare pulses made packing affordable in 1,280/4,088 snapshots; preserving the first live unit's old physical address cut this to 1,008. These totals include already-packed states. No simultaneous new arrival was admitted to the packing window. All 7,133 physical snapshots independently replayed via literal cursor ambiguity and unit slides. See FIXTURES.md and sh replay.sh.

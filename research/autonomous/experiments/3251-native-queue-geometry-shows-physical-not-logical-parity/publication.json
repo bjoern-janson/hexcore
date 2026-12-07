@@ -1,0 +1,11 @@
+{
+  "ident": 3251,
+  "slug": "native-queue-geometry-shows-physical-not-logical-parity",
+  "verdict": "Even ring endpoint geometry exposes physical span parity but not logical live parity",
+  "bundle_sha256": "44170bdd8c4b8db1911ff3ff3e0896c61c6942cccbfe68547fdcdaa6f9dbbaa2",
+  "bytes": 52021,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
