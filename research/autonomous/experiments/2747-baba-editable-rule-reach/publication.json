@@ -1,0 +1,11 @@
+{
+  "ident": 2747,
+  "slug": "baba-editable-rule-reach",
+  "verdict": "Actual rule-piece changes unlock a new real crossing, fully explained by conventional embedded game semantics and bounded search.",
+  "bundle_sha256": "20202870a00dffe1eb15a06b6b631616dac70b325f7b3d2e38eada3f8d40db70",
+  "bytes": 86880,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
