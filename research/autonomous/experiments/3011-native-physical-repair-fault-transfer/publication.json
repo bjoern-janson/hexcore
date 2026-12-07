@@ -1,0 +1,11 @@
+{
+  "ident": 3011,
+  "slug": "native-physical-repair-fault-transfer",
+  "verdict": "H6 recurring8/8 vs fixed4/8; genuine different restored fault H8 formed8/24 vs fixed12; unresolved dual faults zero.",
+  "bundle_sha256": "1c6f421f64ba149e0d1df42331f07573d7d44244ab7f4e29db59937a6e62e004",
+  "bytes": 10029,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3010](experiments/3010-native-guarded-live-reconfiguration/)
+- Latest study: [3011](experiments/3011-native-physical-repair-fault-transfer/)
 - Latest consolidation: [301](consolidations/301.md)
-- Latest evidence SHA-256: `d02ada17e406ed1b3df1b05bff0071e4d7cca431d06d294192138f4bcb7807ed`
+- Latest evidence SHA-256: `1c6f421f64ba149e0d1df42331f07573d7d44244ab7f4e29db59937a6e62e004`
 
-Useful ordinary contact can form actual operators without beating fixed stock. A real output guard can route around width if it has enough genuine aperture, synchronizes with actual actions and tracks current inputs.
+Useful previous repairs make repeated failures faster but transfer poorly to genuinely different cuts; matched fixed is stronger. Both still-open cuts defeated all checked H8 branches.
 
-**Next study 3011:** Use an independently constituted persistent sequence of actual corrective encounters. Test whether a costly real successful correction physically develops a reusable operation for a held-out later fault, versus equally equipped conventional online and fixed controls.
+**Next study 3012:** Identify what actually defeats simultaneous remaining service: topological disconnection, tight time, order/identity on linked routes, or an independently maintained old output. Test genuine interchangeable service only as a distinct contract.
