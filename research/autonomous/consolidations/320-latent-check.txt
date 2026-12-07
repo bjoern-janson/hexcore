@@ -1,0 +1,1 @@
+Independent literal truth-mask and timed prefix audit: 32 frozen matched signatures and 5 distinct discrepancy witnesses

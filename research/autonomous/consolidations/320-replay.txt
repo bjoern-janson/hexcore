@@ -1,0 +1,11 @@
+3191 4f4f29866edc805fd76c4abdc21267a893338535 20736 event and deadline outcomes independently verified; both mixed/fallback literal truth maps agree on 32 full states
+3192 8d74a0f5aaa0cda4288df05ffa86e2890636b20a integrated 32 independent offline results and eight reduced two-world causal optima verified
+3193 371a2aa351b6dc93c78a647fcddd561160d1120e 64 frozen profiles independently enumerate complete mobile travel/attaching paths, both job intervals, and each required old load tick
+3194 f7d4a63953e68a830ab041875194971c93d65260 3520 literal fixture verdicts and costs independently verified by truth-table Floyd–Warshall and full live-output checks
+3195 5f3f50402bcb5b4caebf8fc9f4a2518459e7a8f9 149072 literal cost/role cases verified using ordered physical seat identities and complete data/control truth maps
+3196 2c1fa59025b98f60f7767d8b67eb592799e38cb3 2 complete physically literal closure histogram verified
+3197 06149c94159e18c52b2f804ffefb68f482b6c3ae Verified all structural cube lower/upper certificates and 28,416 exact static timed mask queries by literal physical mask assembly
+3198 866fe4da5ad54f19c04c06407354e142383c509b Independent full GF(2) rank verifies exact minima via immediate cheaper boundary; full timed action subsets and quotient counterexamples replayed
+3199 5b2a7c4a21c620f5bd55c0d9025092c84f899688 Literal timed prefix layer audit exact for fixed and stated mobile slice: {-1: 41790, 1: 2985, 2: 2985}
+3200 0efab494956be2a4bcad3ca87715088aedc0e63a Independent literal truth-mask and timed prefix audit: 32 frozen matched signatures and 5 distinct discrepancy witnesses
+Verified 50 pinned files; all ten independent archive replays passed.

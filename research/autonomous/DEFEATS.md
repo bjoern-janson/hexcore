@@ -970,3 +970,9 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Static safe-first whitelist and truthful greedy acquisition defeated by odd subdivision unless earlier evidence or rollback is paid (3181–3185).
 - Reusing genuine old pair proofs without joint recheck defeated; whole-job commutation does not establish mid-word service (3186–3187). Same-pair equality is not a correct readiness test; original evidence relocated and still costs access (3188).
 - Extra same-arity corridors and arbitrary word length do not remove the ≤4-clean-commit no-go; true mixed authority or honest alternate physical partition must change the resource model (3189–3190).
+
+## 320: Prepared capacity is not joint access to arbitrarily legal operations
+- Reserved geometry is not continuous reserve, and a truthful old output does not install a new mixed gate (3191–3193). Better ordinary scheduling cannot avoid paying the separate motion in this fixture (3192).
+- Exact target polarity may be unnecessary given a real composable bank; changing old live scope cuts the generator set. Shared rekey cannot move a genuinely reserved sole seat for free (3194–3196).
+- Literal contact with each component is insufficient; deployed broad supports can help without reducing worst-case mounted resources (3197–3198).
+- Full old observer identity is not always necessary. Entire report classes require a shared safe word, not independent pair certificates or a binary code with no actual sensing route (3199–3200).
