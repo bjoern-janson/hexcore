@@ -1,0 +1,11 @@
+{
+  "ident": 2742,
+  "slug": "boxoban-reversibility-proxy",
+  "verdict": "Actual reversibility is weaker than cheap conventional local features for unseen later roles.",
+  "bundle_sha256": "4624074d19858ccdaff60ab61a797a079bf9c2329436f1df4398b7593ce7ee25",
+  "bytes": 68423,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
