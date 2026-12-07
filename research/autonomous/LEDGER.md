@@ -3036,3 +3036,4 @@ Known plants need ever <=1 extra berth for swap; fixed layout before allowed ori
 | 2670 | Real capability witness | Actual previous nondestructive contact can carry evidence without separate test; replaced referent defeats, no extra robust full feasibility. Ordinary ties. |
 | 2671 | Real identifying load | Exact aggregate response hides individual capability; safe isolation under real known overlap improves, physical strength not created. 384 verified. |
 | 2672 | Task-sufficient real load | Pair difference controls all trims despite hidden parts; actual stronger use cannot borrow inference. Ordinary ties, 96 exact scopes. |
+| 2673 | Real common-part drift | Bounded real drift can make 57/63 exact relations unknowable yet all 63 safely correctable. Genuine fresh repeat helps larger drift at cost. |

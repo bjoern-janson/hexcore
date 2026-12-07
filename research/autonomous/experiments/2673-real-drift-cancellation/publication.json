@@ -1,0 +1,11 @@
+{
+  "ident": 2673,
+  "slug": "real-drift-cancellation",
+  "verdict": "Knowledge of exact relation and existence of a common viable command separate.",
+  "bundle_sha256": "122b75be6c2a17a5307955c34381ee63b8e1d519d6c0280096a56a020a7d5e0a",
+  "bytes": 7836,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
