@@ -1,0 +1,11 @@
+{
+  "ident": 3305,
+  "slug": "native-new-region-information-rank-understates-raw-tap-cost",
+  "verdict": "One missing invariant bit can cost several genuinely accessible raw reads",
+  "bundle_sha256": "3da62e80c3eb16e5b9cc0944e38ddd7e11bc8c3bb1e1cda496e0b98100c3acfd",
+  "bytes": 86572,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
