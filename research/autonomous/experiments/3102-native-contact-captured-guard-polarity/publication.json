@@ -1,0 +1,11 @@
+{
+  "ident": 3102,
+  "slug": "native-contact-captured-guard-polarity",
+  "verdict": "Physical and ordinary same capture learn pose, 172 both-dependent tables against120 fixed; independent input reversal changes all named tables.",
+  "bundle_sha256": "a34402f5f5c706cf2e09c9a5fd0c2735a97783c22564768d36accb8862505517",
+  "bytes": 116239,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
