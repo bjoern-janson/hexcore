@@ -1,0 +1,3 @@
+# Study 3338 — Genuine caps narrow the old action family
+
+Across 1,356 independently verified cap/read/cut scopes, a known strict limit of one repeated contact reduced the required palette in 48 of 113 side contexts relative to the hidden-cap envelope. The hidden-cap envelope peaked at four labels, and some known caps at three; later cap disclosure or observing the actual prior run gave no tested gain. No gap between online minimum and maximum single-observation fiber occurred. The independent replay rejects unlicensed consecutive contacts and prices associated metadata. Savings come from smaller real continuation scope and are matched exactly by ordinary coloring.

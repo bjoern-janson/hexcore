@@ -1,0 +1,2 @@
+# Study 3338 — A live local contact constraint can narrow what two past starts must have stored
+Reuse the same nonresetting geared medium, start snapshots and arbitrary later request scope. Introduce only actual allowed repeated contact limits of one or two to represent an independently occupied release path. Test whether a physically restricted future saves joint retention and whether one code can safely exploit an unannounced future constraint. Ordinary confusability coloring is the comparator, not latent algorithmic novelty.

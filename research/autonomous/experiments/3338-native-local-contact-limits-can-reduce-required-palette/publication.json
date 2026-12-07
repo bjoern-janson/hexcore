@@ -1,0 +1,11 @@
+{
+  "ident": 3338,
+  "slug": "native-local-contact-limits-can-reduce-required-palette",
+  "verdict": "A real contact ceiling can lower the palette only for its actual continuation family",
+  "bundle_sha256": "4910d0c9c1f1ed9d1650bb996400b1e28f3f482b4d87a8a52a4c365fcd709435",
+  "bytes": 16738,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
