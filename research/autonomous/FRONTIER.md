@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3041](experiments/3041-native-live-buffer-built-operators/)
+- Latest study: [3042](experiments/3042-native-pooled-live-write-reserve/)
 - Latest consolidation: [304](consolidations/304.md)
-- Latest evidence SHA-256: `dfe9151eabe5d56515539c61cf45bcd4e82bfe7e52f9c0c627f1b07cee708a0e`
+- Latest evidence SHA-256: `727b40b824d2e5bb77cbe23be60aef445787dd6efc491c34fb5bf9b454e412d4`
 
-Actually evaluated old support can free a writer to build persistent logic under continued live outputs, but formed branch-typed charge loses to a fixed concentration.
+Fungible reserve can dispense with source labels and one outlet only because either writer can serve both roles in shared geometry. It cannot cover independently pledged old supply.
 
-**Next study 3042:** Eliminate unnecessary per-branch standby only through a real fungible hold path. Test conserved pooling against the same paid work, fixed and ordinary supply, independent old current obligation, and partial rather than full material compatibility.
+**Next study 3043:** Vary real pulse stock and impose a genuine writer or outlet outage after the first row is live. Test whether the second outlet becomes essential when typed material or geometric authority can change, and whether honest physical cold switching replaces dual continuously attached outlets.

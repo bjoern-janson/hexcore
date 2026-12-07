@@ -1,0 +1,11 @@
+{
+  "ident": 3042,
+  "slug": "native-pooled-live-write-reserve",
+  "verdict": "Physically fungible accumulator gives 1600 vs typed200 joint; one real outlet suffices with writable geometry, ordinary ties; protected reserve defeats.",
+  "bundle_sha256": "727b40b824d2e5bb77cbe23be60aef445787dd6efc491c34fb5bf9b454e412d4",
+  "bytes": 91949,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
