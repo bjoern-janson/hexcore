@@ -1,0 +1,11 @@
+{
+  "ident": 3211,
+  "slug": "native-incumbent-transport-forms-bounded-inner-routes",
+  "verdict": "Ordinary old trajectories can form real conducting roles but insufficient aggregate coverage",
+  "bundle_sha256": "7b578e9e98934a7b3cc7ec426d909a28459e8b70468920537dd2c1eaaaf40819",
+  "bytes": 150535,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
