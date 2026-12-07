@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2693](experiments/2693-moving-inline-support/)
+- Latest study: [2694](experiments/2694-online-vacancy/)
 - Latest consolidation: [269](consolidations/269.md)
-- Latest evidence SHA-256: `1dd4a8568923138bf3c7d2bca3b057ab0fc44df7426cc85cb882fe002178141b`
+- Latest evidence SHA-256: `d9b4c0bcecaf46574be85c4290acc6a986bea33cf4e727d554eea0d489642776`
 
-Independent old motion occasionally opens an inline route, but closes more parked successes at longer deadlines. Ordinary time-expanded routing ties.
+Immediate local and global observations tie. Genuine duration grants help in already feasible subsets only; full ungated itinerary scope is not physically robust.
 
-**Next study 2694:** Use the same held-out route model to contrast full itinerary against guaranteed nonclairvoyant policy and current physically received local reservations, with exact cost and defeated cases.
+**Next study 2695:** Replace oracle duration grants with paid temporary authority over a real old service slack window. Test simultaneous service under arrivals and whether an actual reserved gate distorts or misses old work.

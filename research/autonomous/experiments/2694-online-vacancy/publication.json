@@ -1,0 +1,11 @@
+{
+  "ident": 2694,
+  "slug": "online-vacancy",
+  "verdict": "Physical robustness defeated; true duration grants help favorable subset only",
+  "bundle_sha256": "d9b4c0bcecaf46574be85c4290acc6a986bea33cf4e727d554eea0d489642776",
+  "bytes": 41961,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
