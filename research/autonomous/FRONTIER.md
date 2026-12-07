@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3274](experiments/3274-native-tight-old-flow-fixes-cargo-direction/)
+- Latest study: [3275](experiments/3275-native-one-step-arcs-do-not-carry-custody-between-actors/)
 - Latest consolidation: [327](consolidations/327.md)
-- Latest evidence SHA-256: `1f4a32b6f4b487651367ffa8ed519c99e7bda309b9141089d6e0202312e2fa90`
+- Latest evidence SHA-256: `527ac083cebb71fafce6b900feb39c15092808c1f9cd8af40d9745e0ff6ba0dc`
 
-Under single-root old flows and edge-based compatibility, every compulsory edge has a fixed direction, so a separate co-carriage route optimizer adds no one-step reach. Independent origins and job-typed compatibility defeat broader claims.
+Arc unions predicted eventual repairs in 248 contexts no lawful handoff could serve; a real shared-stop receipt removed a separate tick in 496 cases with actual compatibility.
 
-**Next study 3275:** Test whether whose custody actually carries the part across several steps restores a need for controlled route composition; no free transfer among different legitimate old carriers.
+**Next study 3276:** Allow a lawful once-only old route reassignment without resetting current physical spare ownership. Test when actual route optimization becomes useful for multi-step custody even though old direction never needed reselecting for single steps.

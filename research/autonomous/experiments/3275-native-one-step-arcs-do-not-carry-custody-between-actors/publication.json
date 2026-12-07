@@ -1,0 +1,11 @@
+{
+  "ident": 3275,
+  "slug": "native-one-step-arcs-do-not-carry-custody-between-actors",
+  "verdict": "A concatenation of real old arcs may require an actual carrier handoff",
+  "bundle_sha256": "527ac083cebb71fafce6b900feb39c15092808c1f9cd8af40d9745e0ff6ba0dc",
+  "bytes": 31756,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
