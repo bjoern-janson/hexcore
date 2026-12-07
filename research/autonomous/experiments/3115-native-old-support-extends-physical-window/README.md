@@ -1,0 +1,5 @@
+# Study 3115 — A real spare support can substitute for some earlier information
+
+In the 18 exact cases where a true boundary cue made the only timely native action possible, an ordinary spare spur supporting the native older customer one tick **before** the new opening enables 15 guarantees without that cue. Requiring one more real tick of dispatch lead cuts that to nine. Extending an opening one tick **afterward** instead serves six at either lead setting; real downstream moves may already be too late. In the admitted cases two spurs add no guarantees beyond one, so keep the simpler actual old support.
+
+This is not moving the entire old duty after its deadline or delaying silently until a read arrives: the new read succeeds because paid ordinary support actually transports old work in the freed native tick. Isolate negative cases where dispatch or action time is truly unavailable. Scope and direct physical authority trade only within the tested envelope, and ordinary controlled diversion ties.

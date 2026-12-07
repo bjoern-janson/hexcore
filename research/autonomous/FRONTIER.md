@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3114](experiments/3114-native-ephemeral-window-and-timely-cue/)
+- Latest study: [3115](experiments/3115-native-old-support-extends-physical-window/)
 - Latest consolidation: [311](consolidations/311.md)
-- Latest evidence SHA-256: `bc370ead3ba8feb11747374b572687a7e4b5b7cbefc74ec724b79b9d58bbabe0`
+- Latest evidence SHA-256: `378c9466ec2e92567aede160dd8846c1a0b92e1dcf905b87fd48f8f8b84e2214`
 
-A timely scope cue pays precisely when only one action can meet a reliably short native window. A late true fact has no constructive force.
+Ordinary real support reroute can preserve 15 of 18 before-sensing cases with no extra diagnostic; scope and timing remain.
 
-**Next study 3115:** Try extending the native opening by preserving or rerouting actual older work, rather than adding a read or a parallel active head. Charge alternative support and timing.
+**Next study 3116:** Test whether a real diversion spare can return to readiness through its older completion so that the same part supports an independently needed second new window while the first result remains held.
