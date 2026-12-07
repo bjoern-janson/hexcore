@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2833](experiments/2833-passive-isolation-vs-old-standby/)
+- Latest study: [2834](experiments/2834-positive-transport-ready-average-bound/)
 - Latest consolidation: [283](consolidations/283.md)
-- Latest evidence SHA-256: `da684738dc9c6b231a4c4b5f0ad0ffc7382cb59a8673e4d9f436c6e21c871864`
+- Latest evidence SHA-256: `fb1a811f20411ee80c70af9299da854b65265a124977eff53b1ff3d498411491`
 
-Isolation amplifies evidence but weakens the old readiness range; ordinary row storage keeps more joint coarse guarantees. Clocked or weakly leaky alternatives relocate costs.
+A proven positive-transport inequality binds idle average regulation and retained signed contrast regardless of agreed switching. Real separate stock or signed port can escape, changing architecture cost.
 
-**Next study 2834:** Check if the same physical capacitances can regulate common mode while keeping differential historical information without a new port, and distinguish positive transport from genuine signed actuation or extra stock.
+**Next study 2835:** Attack the theorem's modeling boundary using an already permissible local productive interaction rather than an added centralized signed controller. Separate work delivered in two phases from true memory stored in another observable mode.

@@ -1,0 +1,11 @@
+{
+  "ident": 2834,
+  "slug": "positive-transport-ready-average-bound",
+  "verdict": "Proved ordinary positive transport mean-ready bounds matched contrast even under switching. Extra capacity or signed actuation changes the work model.",
+  "bundle_sha256": "fb1a811f20411ee80c70af9299da854b65265a124977eff53b1ff3d498411491",
+  "bytes": 691898,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
