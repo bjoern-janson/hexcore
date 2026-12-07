@@ -1,0 +1,11 @@
+{
+  "ident": 3269,
+  "slug": "native-fault-reserve-must-exist-on-each-obligated-cut",
+  "verdict": "Reserve must survive the worst real failure domain on each obligated cut",
+  "bundle_sha256": "528e19941792906cfb543959a80d6c04096b4ea4d1a14ab6440e4573f610442d",
+  "bytes": 53933,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
