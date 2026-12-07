@@ -1,0 +1,11 @@
+{
+  "ident": 3250,
+  "slug": "native-exact-occupancy-code-for-cut-parity",
+  "verdict": "One exact occupancy bit can recover a cut that truthful emptiness cannot",
+  "bundle_sha256": "58f18de523539bc1dcd04ecd5bbd0b5c3f93a1a5ca210937de2f2c03e55c238c",
+  "bytes": 35570,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
