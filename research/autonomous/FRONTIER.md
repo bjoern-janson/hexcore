@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2863](experiments/2863-formed-grounded-bilateral-standby/)
+- Latest study: [2864](experiments/2864-inertial-substitution-residual-motion/)
 - Latest consolidation: [286](consolidations/286.md)
-- Latest evidence SHA-256: `2527e273c6f4da85b78c863bcace7f5e9b274d44f34b45a2dbbc42966f0535e5`
+- Latest evidence SHA-256: `33fc340bb67c5b8958561411ef3104c18e8e11a28f89a1707dbe1c55cee6080d`
 
-One body acquired bilateral standby only through a second real terminal engagement; 114 matched schedules improved, and ordinary grounded clip matched all.
+Mass/clearance permit 168 transient schedules, 56 finish at rest, only 20 fully reset—all already exact static cancellations.
 
-**Next study 2864:** Attack the imposed two-sided engagement with staged local spring overlap or lawful recoil. Charge stock, real stored work and asynchronous old hold.
+**Next study 2865:** Can real subsequent old work naturally repay both impulse and first moment with no dedicated reset? Test a chronological credible load sequence, not free force cancellation.

@@ -1,0 +1,11 @@
+{
+  "ident": 2864,
+  "slug": "inertial-substitution-residual-motion",
+  "verdict": "Mass and clearance allow up to 168 transient jobs; only 20 original static cases are fully restored. Ordinary impulse/first moments explain.",
+  "bundle_sha256": "33fc340bb67c5b8958561411ef3104c18e8e11a28f89a1707dbe1c55cee6080d",
+  "bytes": 51443,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
