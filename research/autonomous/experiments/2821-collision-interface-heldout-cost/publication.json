@@ -1,0 +1,11 @@
+{
+  "ident": 2821,
+  "slug": "collision-interface-heldout-cost",
+  "verdict": "Cut sites reject false guarantees but miss optimistic costs; a single omitted portal demonstrates a phantom collision and 10 vs 12.",
+  "bundle_sha256": "7eeb509c391481442e7b41e59a176c155da4a45fd77ba2630f4015c14328785f",
+  "bytes": 13621,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
