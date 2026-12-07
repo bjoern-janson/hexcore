@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3197](experiments/3197-native-rooted-pair-cube-veto-tolerant-control/)
+- Latest study: [3198](experiments/3198-native-component-parity-quotient-for-wide-control/)
 - Latest consolidation: [319](consolidations/319.md)
-- Latest evidence SHA-256: `86175f5696e77d29e4c01080344516e4218a1ea4da0c1f0a16833d83df75599b`
+- Latest evidence SHA-256: `dabef41be1e5a85d6e0c457e49f42530090676e88ec2b956b4b45faf0405ada2`
 
-Actual pair supports change the fixed-inventory theorem: three costly singleton gates suffice with ten lower-arity cube edges, but equal total slots favor direct actors.
+Quotient parity permits some unanchored scope cases but restoring all broad gates does not reduce worst-case fixed material here. Aggregate time improves.
 
-**Next study 3198:** Restore genuine ordinary wide halfspaces and test parity quotient across unanchored pair components. Compare full exact ordinary rank and only count pair hardware actually eliminated.
+**Next study 3199:** Treat old raw scope as active but hidden until a real receipt. Compare safe causal prework, no-write rekey plus waiting, and ordinary exact scheduling under matched physical clocks.

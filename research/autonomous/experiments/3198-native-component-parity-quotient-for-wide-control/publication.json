@@ -1,0 +1,11 @@
+{
+  "ident": 3198,
+  "slug": "native-component-parity-quotient-for-wide-control",
+  "verdict": "Broad component parity recovers local cases but does not reduce robust parts",
+  "bundle_sha256": "dabef41be1e5a85d6e0c457e49f42530090676e88ec2b956b4b45faf0405ada2",
+  "bytes": 22320,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
