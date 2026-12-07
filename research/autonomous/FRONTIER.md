@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2855](experiments/2855-true-simultaneous-point-handoff/)
+- Latest study: [2856](experiments/2856-minimum-contact-subsets-interior/)
 - Latest consolidation: [285](consolidations/285.md)
-- Latest evidence SHA-256: `e0332510057e1a063e4dc473e2daa5d1b3bfecafe95451a212b3e80466473d87`
+- Latest evidence SHA-256: `d85e5d7e99579ee30fa0264dc584660e2570ecdb267942cb27557ffc8d2ecccf`
 
-All 683 apparently legal exact-cell simultaneous handoffs collide physically; a separate calibrated convoy can preserve closed not strict contact. Actual lane extreme physically defeats same-line follower.
+One fixed physical point captures all exact full-region targets in 14 of 15 cohorts; two points suffice in all. Real profiles tie endpoint vs strict, but a separate calibration proves they need not.
 
-**Next study 2856:** Measure which real subsets of the old contact region can support genuine serial microstep handoff without a continuous gap, and price whether reducing contact multiplicity reintroduces failure.
+**Next study 2857:** Use the frozen independent second board sample to test whether preplaced innermost contact gives the same strict complete portfolio without recognizing future target relevance.

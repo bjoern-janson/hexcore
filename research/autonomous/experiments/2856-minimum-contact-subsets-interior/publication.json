@@ -1,0 +1,11 @@
+{
+  "ident": 2856,
+  "slug": "minimum-contact-subsets-interior",
+  "verdict": "Fixed single 14/15 held cohorts; actual neighbor pair all; no microgap on group but nonadjacent calibration requires midpoint.",
+  "bundle_sha256": "d85e5d7e99579ee30fa0264dc584660e2570ecdb267942cb27557ffc8d2ecccf",
+  "bytes": 13088,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
