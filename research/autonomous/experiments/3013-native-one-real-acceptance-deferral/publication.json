@@ -1,0 +1,11 @@
+{
+  "ident": 3013,
+  "slug": "native-one-real-acceptance-deferral",
+  "verdict": "Three ties0\u219224 connected cases with one genuine deferral, fixed or paid movable12 at H8, no fake post-accept motion.",
+  "bundle_sha256": "5e5173006ac27aba6a871b5ce76464ea4b32d15f2e8c1c0a001eeb3e48f16dd6",
+  "bytes": 8517,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
