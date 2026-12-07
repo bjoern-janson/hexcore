@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2717](experiments/2717-aggregate-versus-origin/)
+- Latest study: [2718](experiments/2718-contingent-escrow-actual-stock/)
 - Latest consolidation: [271](consolidations/271.md)
-- Latest evidence SHA-256: `df8cd96a08e135da8bf5e3fb56c9d8e55c27281fded54fc720d077d9da6a4118`
+- Latest evidence SHA-256: `1cd7b3e88bac30b8b38dad11d22e17114d1b6159dc15ddeabbc2af495c71454d`
 
-Global pooling replaces position history for fungible operations only; batch-sensitive work needs real origin even beside a perfect receipt.
+Actual two-tick substitution preserves the first old contribution while restoring an unknowable future batch choice under real support. Old exact knowledge alone cannot.
 
-**Next study 2718:** Assess whether required flexible first work can preserve all independent future opportunities without predicting their locations, and when real reversible escrow rather than better readout is necessary.
+**Next study 2719:** Replace supplied extra substitution support with independent real co-work if possible; match ordinary overlapping jobs, genuine buffered product and invalidated old support.

@@ -1,0 +1,11 @@
+{
+  "ident": 2718,
+  "slug": "contingent-escrow-actual-stock",
+  "verdict": "Ordinary real substitution restores a future branch where proof alone fails",
+  "bundle_sha256": "1cd7b3e88bac30b8b38dad11d22e17114d1b6159dc15ddeabbc2af495c71454d",
+  "bytes": 14052,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

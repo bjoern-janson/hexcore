@@ -3133,3 +3133,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2715 | Persistent collision workload | Repeated collision readiness follows peak real reflected occupancy, not aggregate balanced work or nominal total split capacity. |
 | 2716 | Typed return memory | Actual ordered old product can carry useful types while releasing the cavity; pooled parity and separately copied information are weaker for physical use. |
 | 2717 | Aggregate versus origin | A pool serves aggregate and fungible tasks without retaining order, but an exact receipt cannot recreate batch origin or physical access. |
+| 2718 | Contingent escrow with actual stock | A real compatible substitution can recover an unknown later requested item without breaking active old service; extra authority still required. |
