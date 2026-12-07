@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3157](experiments/3157-native-earned-new-stock-while-old-remains-loaded/)
+- Latest study: [3158](experiments/3158-native-pending-material-versus-actual-availability/)
 - Latest consolidation: [315](consolidations/315.md)
-- Latest evidence SHA-256: `2876678bd8d21093339ca98f733d2282874ec4e1b47c74d24f062b2e72e1805f`
+- Latest evidence SHA-256: `c3a4cba4ee5d2c396534fa07d7f72ce472e1047b785d3f716831a8277ba2aef0`
 
-Actual surplus part returns can build independent scope; fixed stock cannot. Ordinary equal scope explains the measured growth.
+Earned pending parts help upon actual timed availability. Real route, authority and assembly separate an old finish from new capability.
 
-**Next study 3158:** Test whether an honestly pending old material release can be counted in time for a later joint request, under compulsory old work, staging geometry, true delayed arrival/cut, and released rather than merely documented stock.
+**Next study 3159:** Test whether speculative preassembly from these same earned parts spends ability to repair a real incumbent defect after later scope. Compare equal raw storage, paid disassembly, independent actual spares and exact ordinary scheduling.

@@ -1,0 +1,2 @@
+# Study 3158 — When does an earned but still occupied fragment become constructive?
+Continue the real accumulated stock medium, not an inventory abstracted from old physical custody. One currently needed old part is a possible near-term return while later two-direction demand has a real deadline. Test if pending stock can be used without violating old continuity, and if a useful independently routed return can replace a separate supply trip. Compare current stock, true arrival, false promise, and standard timed material assembly.
