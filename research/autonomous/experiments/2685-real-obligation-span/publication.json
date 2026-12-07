@@ -1,0 +1,11 @@
+{
+  "ident": 2685,
+  "slug": "real-obligation-span",
+  "verdict": "Exact continuation changes state lower bounds; retain evidence on demand when authority permits.",
+  "bundle_sha256": "cb81a3c5ea0109561bd5bb05d9f2792cca6d4c29076716ce2f709dc08e17fc7e",
+  "bytes": 10997,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

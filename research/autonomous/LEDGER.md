@@ -3100,3 +3100,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2558 | [Canonical evidence](experiments/2558-native-minimal-passing-berth/) | one berth for each known instance need not imply one reusable fixed physical placement; occurrence of common reach itself can be formed | 2558 |
 | 2683 | Actual current old projection | One genuine bit certifies allowed alteration under current recipient uncertainty without identifying it; ordinary same authority ties. |
 | 2684 | Real live invariance | Safe shared perturbations leave protected output unchanged across live scope, so cannot reveal it from that output. Independent current work sometimes does. |
+| 2685 | Real old obligation span | 15 current action states need 343 for exact two-retirement continuation without side info. True retired tags don't recover conservative span scope. |
