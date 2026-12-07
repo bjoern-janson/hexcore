@@ -1,0 +1,11 @@
+{
+  "ident": 3108,
+  "slug": "native-partial-fence-before-causal-use",
+  "verdict": "Early locally scoped native fence preserves fresh or independent work safely; actual full barrier must wait through unrelated physical acknowledgments.",
+  "bundle_sha256": "07e9277caf3175db16e9c4672dc2c2b7da030387c9cc1e1f0cf675bc52bfbdc3",
+  "bytes": 81784,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

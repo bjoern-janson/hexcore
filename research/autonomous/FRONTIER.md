@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3107](experiments/3107-native-finite-old-and-control-lane-contention/)
+- Latest study: [3108](experiments/3108-native-partial-fence-before-causal-use/)
 - Latest consolidation: [310](consolidations/310.md)
-- Latest evidence SHA-256: `9772d90f161e6407231e58c28977c66aa2d86963568541a23b632c5ea8ef328a`
+- Latest evidence SHA-256: `07e9277caf3175db16e9c4672dc2c2b7da030387c9cc1e1f0cf675bc52bfbdc3`
 
-Physical old service and invalidation can share slots only under a real ordinary queue; extra relabeling provides few timely wins.
+Ordinary genuine preinstalled scope fence can preserve unaffected paths while globally acknowledged halt loses most early availability. Not free targeting.
 
-**Next study 3108:** Try avoiding stale work by a true local launch hold until the relevant scope is safe, rather than enlarging control lanes. Price real admission delay and physically observable proof.
+**Next study 3109:** Try reducing status/fence duplication by having only one true guarded edge per actual input. Check inherited truth functions and the monotonicity obstruction, not only layout counts.

@@ -1,0 +1,5 @@
+# Study 3108 — A local fence can leave safe work live
+
+At immediate launch in the declared changed-input no-old-queue family, paced actual revocation without a launch fence gives 327 false accepts and 202 wrong denials. A full physically acknowledged family barrier eliminates the false accepts but makes 1,160 wrong denials. A truly preinstalled targeted fence also eliminates false accepts and retains the same 202 wrong denials as the no-fence arm. Blocking all marked lanes instead gives 297 wrong denials. This is safe partial operation through actual fresh or unaffected portions, not future truth prediction.
+
+The targeted arm is a stronger physically present resource, bound to the exact potentially changing scope before launch. The scope declaration supplies neither fresh values nor new actuator authority. The ordinary same-timed selective fence matches. The full barrier's return-to-root and return-to-admission paths are physically priced; extra independently usable receipt and new data-transmit capacity are disclosed. Thus the results do not imply instantaneous scoped closure comes free on an ordinary shared link.
