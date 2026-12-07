@@ -1,0 +1,11 @@
+{
+  "ident": 3084,
+  "slug": "native-formed-tie-internal-energy-projection",
+  "verdict": "Internal tie stores real work but gives zero on fixed-gap translation; priced grounding and span are separate prerequisites.",
+  "bundle_sha256": "42a2c7096f9648a32c42bf84a2c944bdab53932e87f36185ff72161123c3e02a",
+  "bytes": 34797,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3083](experiments/3083-native-shared-drive-energy-and-bridge-span/)
+- Latest study: [3084](experiments/3084-native-formed-tie-internal-energy-projection/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `55921a087cf93ddec9862fba85c66d5f1fda34aabb50065328d84a3a8d2dd86a`
+- Latest evidence SHA-256: `42a2c7096f9648a32c42bf84a2c944bdab53932e87f36185ff72161123c3e02a`
 
-Ordinary long bridge plus real earlier extra energy admits both orderings; command reduction is not energy reduction and the bridge was installed.
+Ordinary translation symmetry blocks internal elastic work on the true common displacement; ground and span are independent physical authority.
 
-**Next study 3084:** Test whether productive selective motion can form the missing real span while preserving enough of the same extra work to later drive both loads. Compare real stored spare, charge sharing and same-cost ordinary paid setup.
+**Next study 3085:** Distinguish a genuinely unobservable common move that can be eliminated from a temporarily unobserved one that an actual later reconnection can require. Compare persistent exact lazy and eager controls.
