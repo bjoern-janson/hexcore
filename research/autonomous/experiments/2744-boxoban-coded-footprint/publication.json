@@ -1,0 +1,11 @@
+{
+  "ident": 2744,
+  "slug": "boxoban-coded-footprint",
+  "verdict": "Ordinary trace-coded archival compression preserves all data at lower bit cost; selective Planner exposure leaves recovery work unchanged.",
+  "bundle_sha256": "07b273c8feac5ccc1b83f47478c572b0958c20d5a017528f4c79f0751666b5a6",
+  "bytes": 60004,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
