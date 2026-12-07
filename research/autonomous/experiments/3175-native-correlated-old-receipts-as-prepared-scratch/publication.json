@@ -1,0 +1,11 @@
+{
+  "ident": 3175,
+  "slug": "native-correlated-old-receipts-as-prepared-scratch",
+  "verdict": "Two actual same-epoch old results can lend prepared equality when permitted to borrow, without knowing either value; ordinary same material ties.",
+  "bundle_sha256": "efe8a8a956177ed89dbd492e0471b267c163a81cf1eb3e6e195b41d7afa64aef",
+  "bytes": 13534,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

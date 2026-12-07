@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3174](experiments/3174-native-minimum-scratch-under-protected-controls/)
+- Latest study: [3175](experiments/3175-native-correlated-old-receipts-as-prepared-scratch/)
 - Latest consolidation: [317](consolidations/317.md)
-- Latest evidence SHA-256: `b7a2501b9b9f295a07ec2855f65941880fcc1a4126ab6b46d0007d8aeaaad02b`
+- Latest evidence SHA-256: `efe8a8a956177ed89dbd492e0471b267c163a81cf1eb3e6e195b41d7afa64aef`
 
-One clean bit is insufficient under both live raw controls, two physically equal sites suffice without knowing their value. Real preparation/actuation authority stays priced.
+Actual guaranteed correlation can replace new initialization but requires authority to reuse genuine old carriers and common ready time.
 
-**Next study 3175:** Try deriving the same prepared equality from genuinely completed old receipts rather than initializing either bit. Test equal-by-causal-snapshot, false stale identity, active old receipt ownership and equal ordinary conservative executions.
+**Next study 3176:** Try selecting two equal out of three arbitrary genuinely owed returned bits by physically real nondestructive comparisons and returned custody. Distinguish extra observation/control from dirty unobserved impossibility.

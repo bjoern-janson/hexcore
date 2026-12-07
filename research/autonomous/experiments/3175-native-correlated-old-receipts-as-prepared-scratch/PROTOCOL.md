@@ -1,0 +1,2 @@
+# Study 3175 — Can two genuinely owed old returns provide preparation without knowing their values?
+Study 3174 needs two physically equal scratch sites, not two known bits. Reuse two independently owed real old output bodies from the same authorized source epoch as candidate scratch in the conservative medium. Test whether correlation can be an already-paid formative resource, when two equally valid old snapshots are not same-epoch, and whether physical temporary borrowing remains lawful under genuinely live old read duty.
