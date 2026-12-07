@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2824](experiments/2824-single-shutter-live-formation/)
+- Latest study: [2825](experiments/2825-mandatory-coupling-same-pose/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `bc6c791818689f269a163c5be704a8a2f7a79b86d92a51df220574aea6d5b62c`
+- Latest evidence SHA-256: `712275513bd15700451359e475a5e46d6f02f42c80257c6b313ea142feeb398e`
 
-One translating shutter replaces blocker stock only under real adjacency. Optional productive coupled motion improves balanced test service; mandatory motion loses many cases and training trajectories differ.
+From the same real pose, optional and forced compound motion give 540 versus 536, not 540 versus 324 as with their own trained poses. Tested midpoint rollback buys zero.
 
-**Next study 2825:** Hold pose fixed and test a physical rollback edge during the staged move. Can ordinary local contact cancel or complete it without a separate selector, while retaining live old traffic and paying real actuation and time?
+**Next study 2826:** Price physically obtaining useful inherited pose under mandatory training. Compare risk of merely changing present tie-breakers against actual time/work, then test both repeated and reversed next duties with identical online authority.

@@ -1,0 +1,11 @@
+{
+  "ident": 2825,
+  "slug": "mandatory-coupling-same-pose",
+  "verdict": "At same pose optional vs mandatory 540/536, instead of 540/324 after own training. Physical rollback adds zero; cross-over 224 gains and 12 losses.",
+  "bundle_sha256": "712275513bd15700451359e475a5e46d6f02f42c80257c6b313ea142feeb398e",
+  "bytes": 17590,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
