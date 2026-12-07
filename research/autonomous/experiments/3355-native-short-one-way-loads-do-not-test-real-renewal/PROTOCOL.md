@@ -1,0 +1,2 @@
+# Study 3355 — Can ongoing useful old work renew a spent action while two new duties are active?
+Make the prior rail's actual permission reusable only when truly renewed: one loaded traverse spends its own directional seat. Continue genuine old fixed scheduled work while two loaded roles are live. Test maintenance through actual old traffic rather than a timer or cost-free reset, and distinguish restorative contact from a stale but unchanged read. Exact ordinary event-driven resource scheduling is strongest control.

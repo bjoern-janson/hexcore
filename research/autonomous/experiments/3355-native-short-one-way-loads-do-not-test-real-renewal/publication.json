@@ -1,0 +1,11 @@
+{
+  "ident": 3355,
+  "slug": "native-short-one-way-loads-do-not-test-real-renewal",
+  "verdict": "Short one-way loaded jobs did not exercise the proposed ability to renew",
+  "bundle_sha256": "3f700d0934c56a130dab4feb581598b1fea6ee70c8a5b69d6b79fd8555be8148",
+  "bytes": 17965,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
