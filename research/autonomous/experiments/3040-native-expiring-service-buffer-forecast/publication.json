@@ -1,0 +1,11 @@
+{
+  "ident": 3040,
+  "slug": "native-expiring-service-buffer-forecast",
+  "verdict": "64 matched prospective cases, real 3-tick hold14 vs causal8, actual future15; all gains are within the foresight envelope.",
+  "bundle_sha256": "f0375cc0867ec2e676bd6d5e341ebe32c613780d949f77d75b1df6ca1af329a9",
+  "bytes": 11798,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

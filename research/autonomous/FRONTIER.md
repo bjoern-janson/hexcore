@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3039](experiments/3039-native-two-real-arrivals-vacancy-defeat/)
+- Latest study: [3040](experiments/3040-native-expiring-service-buffer-forecast/)
 - Latest consolidation: [303](consolidations/303.md)
-- Latest evidence SHA-256: `30c9ac1b8524f46ba474f8a1dd95c8446f7b26f2e2aa11d9d5b0a79273699084`
+- Latest evidence SHA-256: `f0375cc0867ec2e676bd6d5e341ebe32c613780d949f77d75b1df6ca1af329a9`
 
-Fresh vacancy covers current collisions, not robust reservation under delayed demand. Actual reversible overlap can salvage part of the diagnosed gap.
+An expiring true service buffer substitutes for some foresight at the cost of temporary stock and timely transfer.
 
-**Next study 3040:** Freeze matched corpus rediscovery and forward test before scoring 3040; test whether a temporary physical holding source can serve the first job while preserving all ordinary ports until later demand, then price the actual transition and expiry.
+**Next consolidation 304:** Consolidate 3031 through 3040 and compare the matched root-only-status latent archive with prospective buffering. Pin exact archive objects and rebuild navigation.
