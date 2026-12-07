@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2988](experiments/2988-native-co-laid-junction-composition/)
+- Latest study: [2989](experiments/2989-native-progressive-seam-bearing/)
 - Latest consolidation: [298](consolidations/298.md)
-- Latest evidence SHA-256: `92f9db347a805230cbe25b628a4d77a3989e82aaab9ca2e562f5f3aec2f429a1`
+- Latest evidence SHA-256: `127b63433d13630eda3a89bf71df15d586ec5dcdfc971dde68f8bcca13c85ac2`
 
-Separately rated co-laid intervals fail at shared junction preload; retuning the conventional same-stock layout to the actual held-out task beats formed stock.
+Progressive physical tapering replaces simultaneous force peak for a real set of seam strokes, but requires two shaped contacts and accurate registration. Independent timing shifts reduce and can defeat holding authority.
 
-**Next study 2989:** Can real progressive passive load transfer reduce seam peak without losing continuous older bearing or borrowing extra control time? Use hard latch and true continuous overlap bounds.
+**Next study 2990:** Distinguish whether a common physical follower actually eliminates relative registration work or only exchanges it for absolute stroke allowance and joint topology; then consolidate 2981–2990 with a frozen matched retrospective.

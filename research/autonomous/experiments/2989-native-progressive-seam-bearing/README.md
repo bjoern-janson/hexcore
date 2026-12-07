@@ -1,0 +1,5 @@
+# Study 2989 — Two passive ramps replace simultaneous peak, but not alignment
+
+On the frozen 48 preload/minimum-bearing combinations, two progressive profiles in nominal registration pass 29, compared with 7 for hard overlap and 5 for either single taper. They retain some real benefit under quarter-stroke registration mismatch: 26 with lead, 13 with lag. Ordinary passive contact arithmetic explains this. One adjusted side is not enough on this plant. No tested choice has an endpoint preload pair giving an all-load, all-registration guarantee. A favorable final reading therefore cannot certify the interval.
+
+These are load conditions before multiplying by 186 arrived heads with a real formed two-step path (294 with equal-stock fixed optimized rails), not 48 independent plants. The true two-sided profile saves a third requested operation and a dedicated detent only where a genuine shaped and aligned junction is already physically present. It adds geometry and relies on mechanical registration. Independent exact rational evaluation matches all 576 profiles and the 1,052 inherited topology heads. Run `sh replay.sh` (Python 3 only).

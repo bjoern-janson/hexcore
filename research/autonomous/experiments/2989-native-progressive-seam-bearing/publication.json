@@ -1,0 +1,11 @@
+{
+  "ident": 2989,
+  "slug": "native-progressive-seam-bearing",
+  "verdict": "Nominal 29/48 vs hard7 and mixed5. Real quarter lag cuts to 13; no one tested shape/preload pair covers all old loads/offsets.",
+  "bundle_sha256": "127b63433d13630eda3a89bf71df15d586ec5dcdfc971dde68f8bcca13c85ac2",
+  "bytes": 19561,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
