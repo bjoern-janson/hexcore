@@ -1,0 +1,11 @@
+{
+  "ident": 3249,
+  "slug": "native-more-buffering-can-hide-a-past-cut",
+  "verdict": "A larger true buffer can conceal the count needed for an earlier role",
+  "bundle_sha256": "c057d8c0da617cd4cf8665a6619cbf9e0f23e2ce856fa7d5ef6ca4cfcfe3ca7a",
+  "bytes": 30266,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3248](experiments/3248-native-completion-witness-loses-simultaneous-multiplicity/)
+- Latest study: [3249](experiments/3249-native-more-buffering-can-hide-a-past-cut/)
 - Latest consolidation: [324](consolidations/324.md)
-- Latest evidence SHA-256: `b9122846363b62766a50d93b50767f9f2e08b91924f0a9d0f1d69cdeeba59783`
+- Latest evidence SHA-256: `c057d8c0da617cd4cf8665a6619cbf9e0f23e2ce856fa7d5ef6ca4cfcfe3ca7a`
 
-True merged presence proved fewer 2,240 driven outputs than a stocked parity combiner or isolated returns (2,848 each); no-collision promise rescues only its genuine scope, not cancellation or overlap generally.
+An ordinary wider FIFO left more work representable but made its genuine occupancy flag less informative about past parity; exact one-deep occupancy recovered all 1,152 driven cuts using also departures and drop receipts.
 
-**Next study 3249:** Allow retaining old completion material before a common recorder and test capacity/deadline tradeoffs: can real serialization or collision cancellation preserve a timely parity without obstructing the old incumbents?
+**Next study 3250:** Prove and test the exact minimum authentic occupancy code for late prefix parity under the real count conservation equation. Compare width and jump assumptions, and freeze matched latent pass before scoring 3250.
