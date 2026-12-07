@@ -1,0 +1,11 @@
+{
+  "ident": 3152,
+  "slug": "native-contingent-cascade-and-old-inlet",
+  "verdict": "Physical buffer and dual mouth can improve joint use, but fixed and contingent schedules tie under only a known-time presence/absence difference.",
+  "bundle_sha256": "9e0d0f1b1e1af746216a8b07a05b202b75751c77a0d1eb9a0d240099f13d98aa",
+  "bytes": 8454,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
