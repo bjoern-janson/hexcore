@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3086](experiments/3086-native-courier-embodied-phase-and-arrival/)
+- Latest study: [3087](experiments/3087-native-safe-work-before-courier-receipt/)
 - Latest consolidation: [308](consolidations/308.md)
-- Latest evidence SHA-256: `56f411bc5f2de5d4362037694efeccb2fa0f6f3eef091a439875f0b78de3fae8`
+- Latest evidence SHA-256: `db1540c59082ec1f6ee2871e9707904a0a717ce4e19276d84610a686c62868f5`
 
-Contact side with true timing can recover embodied phase, not eliminate receipt delay or real continuation travel. Ordinary routes match.
+Ordinary causal prefix recovers 263 contracts without prediction but 23 cases require an earlier real distinction or stronger joint motion.
 
-**Next study 3087:** Try moving actual correction capacity before courier arrival while holding old services, and test whether ambivalent early motion or one real new return cue can remove round-trip latency without a hidden relevance estimator.
+**Next study 3088:** Test whether a real localized crossing observation by the already traveling ordinary courier can distinguish the needed early movement within a true propagation budget.

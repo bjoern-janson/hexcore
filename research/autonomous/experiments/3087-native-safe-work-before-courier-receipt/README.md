@@ -1,0 +1,5 @@
+# Study 3087 — Common work while the report is still in flight
+
+An ordinary causal movement prefix improves complete all-world continuation from 724 to 987 of 4,848 finite physical contracts. The immediate information ceiling covers 1,010. Thus 263 contracts gain without early target identification; 23 still require earlier distinguishing evidence or stronger physical authority under this geometry. The count is exact over the registered contracts, not statistical prevalence.
+
+In one eight-port all-phase case, wait until the last native prefix step and move a single paid hop only if the courier has not yet arrived; earlier arrivals do not get that motion. It guarantees the seven-tick deadline, whereas waiting for the actual report does not. This is a timed ordinary causal path, not a relevance estimator. In the six-port full-family case at gate0 with deadline4, a busy first tick and prefix travel up to two, even the best ordinary prefix cannot choose a safe compromise. The exact target ceiling succeeds. Moving before a message is sometimes useful but cannot be credited with information it has not received or with a movement the old confinement prohibits.

@@ -1,0 +1,11 @@
+{
+  "ident": 3087,
+  "slug": "native-safe-work-before-courier-receipt",
+  "verdict": "Ordinary paid speculative-prefix minimax routes improve 724 to 987 full guarantees; exact immediate target 1010. No true added sensor in causal arm.",
+  "bundle_sha256": "db1540c59082ec1f6ee2871e9707904a0a717ce4e19276d84610a686c62868f5",
+  "bytes": 48272,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
