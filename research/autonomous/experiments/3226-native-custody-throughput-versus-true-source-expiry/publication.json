@@ -1,0 +1,11 @@
+{
+  "ident": 3226,
+  "slug": "native-custody-throughput-versus-true-source-expiry",
+  "verdict": "Physical custody buys freshness but consumes old availability; actual expiry trades another actuator",
+  "bundle_sha256": "a680da33fa1eee6cfb274d73973f22e2185318fc974c807fd6c0c8bfd5ff4efc",
+  "bytes": 22846,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

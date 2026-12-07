@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3225](experiments/3225-native-real-stale-role-versus-current-custody/)
+- Latest study: [3226](experiments/3226-native-custody-throughput-versus-true-source-expiry/)
 - Latest consolidation: [322](consolidations/322.md)
-- Latest evidence SHA-256: `9be40a66f9c08b458504e949761df5278bb9e791430a392cdd79894e6986964a`
+- Latest evidence SHA-256: `a680da33fa1eee6cfb274d73973f22e2185318fc974c807fd6c0c8bfd5ff4efc`
 
-Actual on-time current evidence needs separation from delayed authentic old evidence; physical custody offsets tag requirements but must be priced in older service.
+Private actual custody slows old workload while committed. True optional signal extinction can save metadata labels at fixed live-body path, not physical carriers.
 
-**Next study 3226:** Measure real live old throughput with limited physically held custody slots and ordinary label reuse with true actual source-side extinction, not assumed timeouts.
+**Next study 3227:** Return to the release decision itself: test whether minimally many actual parity comparisons can encode safe shape at same clock, including expanded authentic movement and physically paid taps.

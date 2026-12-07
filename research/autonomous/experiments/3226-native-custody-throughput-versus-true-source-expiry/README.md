@@ -1,0 +1,7 @@
+# Study 3226 — Keeping returns unambiguous can slow the old work
+
+A real isolated mobile custody slot stops stale reports from being re-used. It stays occupied until the body physically returns. With jobs one tick apart, one slot meets **none** of the 243 old schedules. Two slots serve 111 and three serve 219; every physically timely report in each custody arm authenticates. Faster metadata alone can't restore the old jobs already delayed.
+
+A genuinely separate return path lets all dense old jobs finish on time, but may keep four physical bodies in flight. True two- and three-tag schemes then authenticate all timely reports in only 192 and 216 dense joint cases respectively; four tags pass all 243. An actual source mechanism that kills only expired optional reports makes **two** tags pass all 243 and still has four physical carriers in flight. Knowing the clock expired without actually removing a stale message would not do it. At wider spacing, two tags are enough even without purge. Fully timely/authenticated four-report cases are separately recorded, not confused with cases where another actual report is inherently late.
+
+These are paid custody, metadata and source-actuation choices, not ways to make waiting vanish. Exact prefix inference uses full compatible actual arrival histories, not newest-time guess. Independent literal replay verifies 4,860 actual schedules/custody and timing profiles. Results are specific to this benign return model.
