@@ -1,0 +1,5 @@
+# Study 3105 — Static tokens remove idle evaluation, not the need to refresh a changed input
+
+Unchanged input cases exactly match fresh behavior with real stationary face tokens and no repeated guard checks. After actual independent source changes, the no-update policy has 720 false accepts and 720 false rejects across 12,288 endpoint decisions. Continuing ordinary moving refresh at zero lead reduces them to 328 and 202, with 776 actual writes and 408 real refresh-body moves in the pooled changed-input fixtures. Three lead ticks reduce the remaining errors to 248 and 188, not zero; the chosen real adjacent visit schedules cannot reach every relevant physical face.
+
+Full independently fresh marking removes all errors at 1,040 actual changed-face writes. The frozen moving worker uses the same oldest native ordinary schedule and matches its ordinary event-driven equivalent exactly. Coverage, update latency, and actual storage remain costs even if idle predicate evaluation is removed. No continuous physical guard is killed by pretending a stale token is fresh.

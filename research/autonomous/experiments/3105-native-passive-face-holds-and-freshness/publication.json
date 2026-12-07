@@ -1,0 +1,11 @@
+{
+  "ident": 3105,
+  "slug": "native-passive-face-holds-and-freshness",
+  "verdict": "Passive old face tokens remove idle predicate checks; changed inputs and finite ordinary contact refresh leave stale false accepts and rejects.",
+  "bundle_sha256": "d7834d6cf382e5fd302917197835de605bbd6efcfad425f78ed4cc07ddb0b0e9",
+  "bytes": 81360,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

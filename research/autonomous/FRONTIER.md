@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3104](experiments/3104-native-guard-as-real-old-occupancy/)
+- Latest study: [3105](experiments/3105-native-passive-face-holds-and-freshness/)
 - Latest consolidation: [310](consolidations/310.md)
-- Latest evidence SHA-256: `9f0551a523b5b603e7ec5a40f4a3e9b16489f9d37acc47afad13aa2e25ddc7b1`
+- Latest evidence SHA-256: `d7834d6cf382e5fd302917197835de605bbd6efcfad425f78ed4cc07ddb0b0e9`
 
-Removing explicit gate evaluation is possible only because full old physical occupancy carries conditional force. Fewer real actors cannot reproduce it automatically.
+Ordinary dormant face markings remove idle computation under fixed input; actual changed inputs require real refresh or a paid safety interlock.
 
-**Next study 3105:** Try allowing an already productive moving actor to deposit real passive face tokens, eliminating continued staffing. Test new input changes and actual refresh time as separate residual constraints.
+**Next study 3106:** Try an actual causal invalidation wave so late uses fail shut rather than rely on stale data, with charged scope, trace and delay and independent cut controls.
