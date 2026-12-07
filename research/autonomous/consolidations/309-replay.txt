@@ -1,0 +1,11 @@
+3081 f86b0a9782ae2258e25bb1e0bec0fd31561965cf 3510 persistent old-service steps and 10584 future horizons independently reproduced with literal route enumeration and paid per-branch continuations
+3082 52444b49a0ddd94d555a7ce31a9bfbb92f68517a 4032 native horizon records and 48384 individual/contingent fields independently verified; complete ordinary mechanical controls agree
+3083 fe9e7cf69bd2d629d3ed902b4c26be6c05b10d65 7776 exact contingent verdicts and 8976 explicit timed energy paths independently validated from literal position, source and work stock transitions
+3084 edf524a33c5aafc2e837cf59e8f0268fd9328176 34560 exact translation-work identities and 8120 admissible signed capacity/cut branches verified independently
+3085 cf2b219321138dfbf46b02ec0615eda4a472b9f9 29760 exact mode cells covering 589680 weighted history verdicts checked; phase-alphabet lower bound from distinct true final destinations and literal ring reach
+3086 b25a8ff4e2b92a931b5629ad71f55cdbe3f6d4bd 145824 route, observation and timing guarantees independently checked against literal ring paths and true observation groups
+3087 c0951029a4a4314ed484a73439c4e33a8cd5ce1e 14544 exact guarantee and minimum-prefix-cost checks, plus 10474 concrete receipt continuation branches, reproduced by a forward safe-position automaton
+3088 6f8d081438811e95c52bc15fefb5a8662c95eaa4 1736 exact physical sensor and array placements, all oracle bit partitions and all normalized fixed layouts independently checked
+3089 e85dce2e5d861c7ac86f084c3c19a0237c5dcfe5 1472 exact observer/actuator controls independently checked by backward feasible-position sets on literal old-courier trajectories
+3090 7f933cdd9c805e228361bb3ff0671edad1f83e5b 138 paid preplacement contracts and all true receipt paths independently verified
+Verified 50 pinned files; all ten independent archive replays passed.

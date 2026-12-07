@@ -902,3 +902,12 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - Retire occupied old placement as free information or adaptive novelty once ordinary causal placement matches. Restriction, cut, or independent late permission rematch can defeat the real sequel (3078).
 - Retire invariant scope under arbitrary service-preserving movement. Co-motion of the relevant geometry matters. An origin receipt is not a spare output (3079).
 - Retire named old identities as a developmental requirement in these four-port pair tests; exact lawful early placement makes them unnecessary, and names cannot repair absent physical capacity (3080).
+
+## 309: ordinary motion, contact, and material account for the surviving behavior
+- Retire rigid contact as automatically accumulating adaptable authority. It lost the selective-first sequel at the same time it formed a genuine fast joint move (3081).
+- Retire powered explicit release as necessary for the tested three-tick sequel; ordinary one-way slip suffices, not free reversal or contact across slack (3082).
+- Retire "saved a command" as "saved energy," and a truthful elastic energy stock as "work available in any direction or mode" (3083–3084).
+- Retire common-mode quotient as a future absolute guarantee; external reanchoring reveals a discarded real distinction or a physically deferred trip (3085–3086).
+- Retire waiting for full identification as essential to all movement and a sensor at an informative event as adequate if its actual report is late (3087–3088).
+- Retire local sensing as uniquely necessary in the stronger actuation regime, and treating initial placement as equivalent to an extra late drive opportunity (3089–3090).
+- Retire this ring-sensing family as an independent developmental mechanism. Keep the bounded material, timing, and residual-choice results.

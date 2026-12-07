@@ -1,0 +1,207 @@
+{
+  "base": "edaaa068d68ec851987547d6cf6522ce9d101752",
+  "tree": "9b5674e4c99b8bf9abb9fa1245577e44ef611390",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3081-native-persistent-shared-drive-selective-residual/PROTOCOL.md",
+      "git_blob_sha1": "35aa6cda858de0389e3304b6ab787711adf5136c"
+    },
+    {
+      "path": "research/autonomous/experiments/3081-native-persistent-shared-drive-selective-residual/README.md",
+      "git_blob_sha1": "dc112bb7da97338095cef36aab70e9958323fc83"
+    },
+    {
+      "path": "research/autonomous/experiments/3081-native-persistent-shared-drive-selective-residual/checks.json",
+      "git_blob_sha1": "ece118fa973d74690a8f0f7b06a82e75ebd9d67e"
+    },
+    {
+      "path": "research/autonomous/experiments/3081-native-persistent-shared-drive-selective-residual/evidence.zip",
+      "git_blob_sha1": "f86b0a9782ae2258e25bb1e0bec0fd31561965cf"
+    },
+    {
+      "path": "research/autonomous/experiments/3081-native-persistent-shared-drive-selective-residual/publication.json",
+      "git_blob_sha1": "4b9ea698b87da0f1d8a1366030d037a547d69511"
+    },
+    {
+      "path": "research/autonomous/experiments/3082-native-one-way-yielding-shared-drive/PROTOCOL.md",
+      "git_blob_sha1": "c04bdb5666b8d5d900125285cb30c871fc440b59"
+    },
+    {
+      "path": "research/autonomous/experiments/3082-native-one-way-yielding-shared-drive/README.md",
+      "git_blob_sha1": "0e6bbdeac3f8aff7c1696925298bdf192ff424c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3082-native-one-way-yielding-shared-drive/checks.json",
+      "git_blob_sha1": "7efa30e7a6e04281e0e0901f126ef79cb67f8036"
+    },
+    {
+      "path": "research/autonomous/experiments/3082-native-one-way-yielding-shared-drive/evidence.zip",
+      "git_blob_sha1": "52444b49a0ddd94d555a7ce31a9bfbb92f68517a"
+    },
+    {
+      "path": "research/autonomous/experiments/3082-native-one-way-yielding-shared-drive/publication.json",
+      "git_blob_sha1": "879cb5b064f4aa1a01508b2d710a7d93be660e72"
+    },
+    {
+      "path": "research/autonomous/experiments/3083-native-shared-drive-energy-and-bridge-span/PROTOCOL.md",
+      "git_blob_sha1": "96f0add6f7fa26bf7b111c12095921bf142c4b7f"
+    },
+    {
+      "path": "research/autonomous/experiments/3083-native-shared-drive-energy-and-bridge-span/README.md",
+      "git_blob_sha1": "8b4fc85b15c8d2ed750c610103dfa95c9c7081ff"
+    },
+    {
+      "path": "research/autonomous/experiments/3083-native-shared-drive-energy-and-bridge-span/checks.json",
+      "git_blob_sha1": "02f2686e6a9fee9f0756a63908bc6f3ef40eba10"
+    },
+    {
+      "path": "research/autonomous/experiments/3083-native-shared-drive-energy-and-bridge-span/evidence.zip",
+      "git_blob_sha1": "fe9e7cf69bd2d629d3ed902b4c26be6c05b10d65"
+    },
+    {
+      "path": "research/autonomous/experiments/3083-native-shared-drive-energy-and-bridge-span/publication.json",
+      "git_blob_sha1": "b6836e0e8c1c6170f3ac855b12479ae3290dbb9b"
+    },
+    {
+      "path": "research/autonomous/experiments/3084-native-formed-tie-internal-energy-projection/PROTOCOL.md",
+      "git_blob_sha1": "d957353b8e8b1b88a6e26902080047b74babe162"
+    },
+    {
+      "path": "research/autonomous/experiments/3084-native-formed-tie-internal-energy-projection/README.md",
+      "git_blob_sha1": "53dd0a3a1a0a34612c4fa25e230e4a8a5eec1060"
+    },
+    {
+      "path": "research/autonomous/experiments/3084-native-formed-tie-internal-energy-projection/checks.json",
+      "git_blob_sha1": "12eb45ce8bbed4ed25458e9fb461b9a1f3a4c071"
+    },
+    {
+      "path": "research/autonomous/experiments/3084-native-formed-tie-internal-energy-projection/evidence.zip",
+      "git_blob_sha1": "edf524a33c5aafc2e837cf59e8f0268fd9328176"
+    },
+    {
+      "path": "research/autonomous/experiments/3084-native-formed-tie-internal-energy-projection/publication.json",
+      "git_blob_sha1": "45589946a06cd44395b77199bba015f32040b29f"
+    },
+    {
+      "path": "research/autonomous/experiments/3085-native-relative-quotient-reanchor-cost/PROTOCOL.md",
+      "git_blob_sha1": "4331f4836c1e9539ff57cff9e196d30fc7b0e248"
+    },
+    {
+      "path": "research/autonomous/experiments/3085-native-relative-quotient-reanchor-cost/README.md",
+      "git_blob_sha1": "6aeabca1ca4798e38c3ab86acc6eafec32aa3063"
+    },
+    {
+      "path": "research/autonomous/experiments/3085-native-relative-quotient-reanchor-cost/checks.json",
+      "git_blob_sha1": "8978b969e913e19019a3eedb18dc895c0d3a02e6"
+    },
+    {
+      "path": "research/autonomous/experiments/3085-native-relative-quotient-reanchor-cost/evidence.zip",
+      "git_blob_sha1": "cf2b219321138dfbf46b02ec0615eda4a472b9f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3085-native-relative-quotient-reanchor-cost/publication.json",
+      "git_blob_sha1": "1137adf123c025afb5a9d75b5331ca6cf9c06767"
+    },
+    {
+      "path": "research/autonomous/experiments/3086-native-courier-embodied-phase-and-arrival/PROTOCOL.md",
+      "git_blob_sha1": "61abae833a53330e96e3b2c1d0eedfccb8ba87e1"
+    },
+    {
+      "path": "research/autonomous/experiments/3086-native-courier-embodied-phase-and-arrival/README.md",
+      "git_blob_sha1": "c5676f4bf1e6fd7ecebc169fee81d7cf1241fe5e"
+    },
+    {
+      "path": "research/autonomous/experiments/3086-native-courier-embodied-phase-and-arrival/checks.json",
+      "git_blob_sha1": "7c728ca081b0488f190272e539b0dc6b154af746"
+    },
+    {
+      "path": "research/autonomous/experiments/3086-native-courier-embodied-phase-and-arrival/evidence.zip",
+      "git_blob_sha1": "b25a8ff4e2b92a931b5629ad71f55cdbe3f6d4bd"
+    },
+    {
+      "path": "research/autonomous/experiments/3086-native-courier-embodied-phase-and-arrival/publication.json",
+      "git_blob_sha1": "49ca185d0a96adf65141973593f78c0603368a79"
+    },
+    {
+      "path": "research/autonomous/experiments/3087-native-safe-work-before-courier-receipt/PROTOCOL.md",
+      "git_blob_sha1": "7279c2be5235f35bec99e6ab06fd3f5e8310b008"
+    },
+    {
+      "path": "research/autonomous/experiments/3087-native-safe-work-before-courier-receipt/README.md",
+      "git_blob_sha1": "97bf3e91c1971a40f740900b9ad26b58931babe9"
+    },
+    {
+      "path": "research/autonomous/experiments/3087-native-safe-work-before-courier-receipt/checks.json",
+      "git_blob_sha1": "1f61becaaa4783097c12e907e4330ea20d7726dd"
+    },
+    {
+      "path": "research/autonomous/experiments/3087-native-safe-work-before-courier-receipt/evidence.zip",
+      "git_blob_sha1": "c0951029a4a4314ed484a73439c4e33a8cd5ce1e"
+    },
+    {
+      "path": "research/autonomous/experiments/3087-native-safe-work-before-courier-receipt/publication.json",
+      "git_blob_sha1": "4285623dded94305c7e908b8f841efd4f125c636"
+    },
+    {
+      "path": "research/autonomous/experiments/3088-native-courier-crossing-sensor-propagation/PROTOCOL.md",
+      "git_blob_sha1": "143b8f7c8ffd486b1e069f1191f94232fc66d622"
+    },
+    {
+      "path": "research/autonomous/experiments/3088-native-courier-crossing-sensor-propagation/README.md",
+      "git_blob_sha1": "85396c2757993e2cefbe51ee4c49f07fc343ec8e"
+    },
+    {
+      "path": "research/autonomous/experiments/3088-native-courier-crossing-sensor-propagation/checks.json",
+      "git_blob_sha1": "73754d3a08a4d5ade05b25eff285b390589709fd"
+    },
+    {
+      "path": "research/autonomous/experiments/3088-native-courier-crossing-sensor-propagation/evidence.zip",
+      "git_blob_sha1": "6f8d081438811e95c52bc15fefb5a8662c95eaa4"
+    },
+    {
+      "path": "research/autonomous/experiments/3088-native-courier-crossing-sensor-propagation/publication.json",
+      "git_blob_sha1": "3856e90819938297a6881a6d2898874e066167df"
+    },
+    {
+      "path": "research/autonomous/experiments/3089-native-moving-local-courier-observation/PROTOCOL.md",
+      "git_blob_sha1": "71c253d2a741b6aefa647ccb1263e1784f6a5483"
+    },
+    {
+      "path": "research/autonomous/experiments/3089-native-moving-local-courier-observation/README.md",
+      "git_blob_sha1": "36912d2394273c93306fa2139f52cfc3b1086f9c"
+    },
+    {
+      "path": "research/autonomous/experiments/3089-native-moving-local-courier-observation/checks.json",
+      "git_blob_sha1": "582bfc58bdff1a81e533eb4c7e0dc41d7914e0f9"
+    },
+    {
+      "path": "research/autonomous/experiments/3089-native-moving-local-courier-observation/evidence.zip",
+      "git_blob_sha1": "e85dce2e5d861c7ac86f084c3c19a0237c5dcfe5"
+    },
+    {
+      "path": "research/autonomous/experiments/3089-native-moving-local-courier-observation/publication.json",
+      "git_blob_sha1": "015baacdba3466e5a4708be621d8e99472d3db9b"
+    },
+    {
+      "path": "research/autonomous/experiments/3090-native-paid-earlier-placement-before-reanchor/PROTOCOL.md",
+      "git_blob_sha1": "83fec33f3f8d34d4ef667e82405dfc2dfeff7be6"
+    },
+    {
+      "path": "research/autonomous/experiments/3090-native-paid-earlier-placement-before-reanchor/README.md",
+      "git_blob_sha1": "6edc096810c59feba35e4126301de38ac657f7b1"
+    },
+    {
+      "path": "research/autonomous/experiments/3090-native-paid-earlier-placement-before-reanchor/checks.json",
+      "git_blob_sha1": "7a3ddee7d581ab650d27cb7e4fac5f6e715a8076"
+    },
+    {
+      "path": "research/autonomous/experiments/3090-native-paid-earlier-placement-before-reanchor/evidence.zip",
+      "git_blob_sha1": "7f933cdd9c805e228361bb3ff0671edad1f83e5b"
+    },
+    {
+      "path": "research/autonomous/experiments/3090-native-paid-earlier-placement-before-reanchor/publication.json",
+      "git_blob_sha1": "6a25f232b4c54b81eef4fe8f40a9ae02f7270cad"
+    }
+  ],
+  "count": 50
+}
