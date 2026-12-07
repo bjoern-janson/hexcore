@@ -1,0 +1,2 @@
+# Study 3366 — Can a real tie-break be supplied only when two living roles actually look symmetric?
+Keep the verified narrow reading and relative geometry. Anonymous control failed in genuine individual cycle worlds. Distinguish external identity continuously supplied from a single genuine symmetry breaker used only at physically symmetric observations. Test native preceding action traces or existing incumbent gesture as alternatives; do not smuggle a first mover into an untouched initial state.

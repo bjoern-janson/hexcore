@@ -1,0 +1,11 @@
+{
+  "ident": 3366,
+  "slug": "native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties",
+  "verdict": "A real upcoming gesture can replace intentional role labels at actual ties",
+  "bundle_sha256": "ce3417047f814132b885181032e3c62385bdf0f8c7df6f2bfc94d0eb769a0375",
+  "bytes": 9681,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

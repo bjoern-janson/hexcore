@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3365](experiments/3365-native-cycle-contention-can-require-real-role-asymmetry/)
+- Latest study: [3366](experiments/3366-native-intentional-role-labels-can-be-replaced-by-real-gesture-at-ties/)
 - Latest consolidation: [336](consolidations/336.md)
-- Latest evidence SHA-256: `997605a4c81e895f2992fcb2e8d7144600cd0f798b14af756fc3a34c1e89265b`
+- Latest evidence SHA-256: `ce3417047f814132b885181032e3c62385bdf0f8c7df6f2bfc94d0eb769a0375`
 
-An anonymous stationary policy works on all 32 feasible line histories. On the cycle, at least 704 individual histories fail deterministic anonymous execution even with full current seat observation and privileged scheduling; pending-only loses 1152. Time labels do not fix true role-swapping symmetry.
+All 3904 feasible cycle histories complete without named roles when the true next old direction is exposed only at swapping-symmetric states. That requires 5248 narrow reads versus 19520 continuously named decisions; an undirected cue leaves 128 independently impossible.
 
-**Next study 3366:** Test whether real asymmetry needs to be reported only at actual swapping stabilizers. Compare restricted role cue, genuine old-stroke geometry at those points, and universal labels. Price exact tie-break reads and verify false anonymous versus always-named control.
+**Next study 3367:** Cross an independently constituted geometric and deadline family to test whether scoped real preview still replaces permanent role identity. Preserve actual target/path disclosure rights, record damaged scope and matched ordinary control, and do not infer generalization from a symmetric motif.
