@@ -1,0 +1,11 @@
+{
+  "ident": 2887,
+  "slug": "rank-compression-borrows-junction",
+  "verdict": "Constructive blank tail k\u22121 holds with unclaimed J; k keeps J free; genuine old J defeats shorter map.",
+  "bundle_sha256": "54e04936fe01f64f26773ecdc4f2d279a844ea864b4280f96a1069cf43df23e8",
+  "bytes": 7267,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

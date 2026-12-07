@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2886](experiments/2886-old-contractual-grace-for-space/)
+- Latest study: [2887](experiments/2887-rank-compression-borrows-junction/)
 - Latest consolidation: [288](consolidations/288.md)
-- Latest evidence SHA-256: `b3088d4583468e4976b89af956ede368e250ea4588971c2476c52fb2da297c55`
+- Latest evidence SHA-256: `54e04936fe01f64f26773ecdc4f2d279a844ea864b4280f96a1069cf43df23e8`
 
-Explicit one-tick old contractual grace recovers lost long-horizon reach but not all earlier exact times. Time substitutes for space only under real changed old requirements.
+Constructive blank cul-de-sac compression to k−1 physical slots works by borrowing the otherwise unclaimed junction, and k avoids that borrowing.
 
-**Next study 2887:** Prove/test a substrate-independent rank compression for blank single-entry tails, including exactly what old-junction occupancy defeats it.
+**Next study 2888:** Challenge the precise discarded junction premise with actual old through-traffic and exact optimized new paths rather than only testing rank-map failure.

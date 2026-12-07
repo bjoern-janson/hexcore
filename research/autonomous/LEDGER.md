@@ -3302,3 +3302,4 @@ Append-only restoration of index entries. Existing publication evidence and stud
 | 2884 | [One actual passing berth](experiments/2884-one-physical-passing-berth/) | One predeclared physical overhang exactly matches 5,832 full dual portfolios; zero loses genuine joint readiness. |
 | 2885 | [Three carriers require additional passing depth](experiments/2885-three-commitments-need-passing-depth/) | One berth loses exact time in 18/768 when a third independently owed carrier arrives; conventional joint solver exact. |
 | 2886 | [Actual old contractual grace versus a berth](experiments/2886-old-contractual-grace-for-space/) | One verified old latency grace restores reachable loss but not full-deadline profile; changed old contract explicit. |
+| 2887 | [Rank compression borrows the junction](experiments/2887-rank-compression-borrows-junction/) | Exact rank projection with k−1 uses unclaimed junction; k does not borrow it; standard elementary order mechanics. |
