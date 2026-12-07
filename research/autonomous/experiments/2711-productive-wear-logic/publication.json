@@ -1,0 +1,11 @@
+{
+  "ident": 2711,
+  "slug": "productive-wear-logic",
+  "verdict": "Scoped new composed truth tables; ordinary threshold and stock defeat distinctive claim",
+  "bundle_sha256": "254124f6995e4a6ff3389b845966870d2a797dcb615bf751ed19f6f42a6cc0ad",
+  "bytes": 21877,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
