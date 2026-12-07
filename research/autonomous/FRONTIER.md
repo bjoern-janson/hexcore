@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3326](experiments/3326-native-fresh-motion-receipt-restores-even-guard-with-real-cost/)
+- Latest study: [3327](experiments/3327-native-exact-cost-of-a-fresh-ambiguous-receipt/)
 - Latest consolidation: [332](consolidations/332.md)
-- Latest evidence SHA-256: `01cc023145fd010f5799c05d110cadd4882733eb311d110cc7086a4530143f3a`
+- Latest evidence SHA-256: `01389e753aff307c8957f51428eb36f5197519c1242b2fdb14dfa11ea75b34ac`
 
-The authentic motion receipt at unknown material location restores the even-width blind obstruction with priced contingent work; if actual material sits at a tested endpoint it matches direct sensing, while a stale receipt never improves worst-case cost in the 72 exact profiles.
+For unrestricted material and a fresh actual receipt, worst extra cost is exactly m*(w+1)+1; the guard remains unknown on the no-motion branch. A direct guard read or true staging at a contact endpoint needs only w+1. Stale silence preserves the blind obstruction.
 
-**Next study 3327:** Prove the exact cost and transfer condition of a fresh but ambiguous receipt for all widths. Prespecify returning stars and normal forms; test whether the same reach along a nonempty receipt-zero subfamily truly suffices without learning the latch. Audit reset, physical staging, and no-cutoff blind alternatives.
+**Next study 3328:** Keep the actual medium and price reuse of multiple genuine old contact phases. Can one physical accumulated motion flag support timely correction for all material origins without direct sensing, and what real coverage, retention and old-service constraints are necessary? Freeze same-authority read/cache comparators and an independent stale phase.

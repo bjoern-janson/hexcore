@@ -1,0 +1,11 @@
+{
+  "ident": 3327,
+  "slug": "native-exact-cost-of-a-fresh-ambiguous-receipt",
+  "verdict": "A nonidentifying receipt restores correction but need not make it cheap",
+  "bundle_sha256": "01389e753aff307c8957f51428eb36f5197519c1242b2fdb14dfa11ea75b34ac",
+  "bytes": 8176,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
