@@ -1,0 +1,11 @@
+{
+  "ident": 2998,
+  "slug": "native-known-side-staging-restoration",
+  "verdict": "Local root120 valid H4 but only50 restore by H4; 23 even unbounded cannot. Fixed parking loses to strong ordinary plan and paid sensing.",
+  "bundle_sha256": "7e4c46562911414987c3050e06b6d07a309bde621c19fa703ab83bbc1367cc57",
+  "bytes": 11752,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
