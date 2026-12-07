@@ -1,0 +1,11 @@
+{
+  "ident": 2784,
+  "slug": "old-pose-overwritten-by-real-action",
+  "verdict": "Real motion overwrites one implicitly stored fact; a frozen residual cannot guarantee every later query.",
+  "bundle_sha256": "1cfedc211860412d714ad45137648250772cb44238f7ef53dc1121badede0ce1",
+  "bytes": 11002,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

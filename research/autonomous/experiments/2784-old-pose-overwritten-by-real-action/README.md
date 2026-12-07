@@ -1,0 +1,7 @@
+# Study 2784: A physical pose can actually help now and be missing later
+
+A useful old shuttle delivery leaves a literal position. Along with one receipt bit, that position can encode earlier facts. A new task reveals which station must receive a stroke; the shuttle must move, respect its old pin and actually act in time. Later audit sees only the new pose and the same frozen receipt.
+
+Across 216 scopes per old endpoint contract and all 256 initial codes, the best matched coding gets 90 first tasks and 84 joint first/second tasks. Plain raw pose plus receipt ties the best. Six further otherwise successful first tasks lose the later diagnostic possibility. The same-path fixed-endpoint two-record archive recovers 90 joints in the compulsory-endpoint setting, but carries extra storage. Fixing pose to station zero for the neutral two-record control constrains its physical reach despite extra memory; it is not a global upper bound. An oracle that chooses the early code after observing the future query is only a comparison, never a feasible policy.
+
+There is an exact impossibility: each of the six pairs of different original worlds agrees on at least one of a, b and a XOR b. That command overwrites pose to the same value in the pair, so protecting every later exact query would require one frozen receipt bit to distinguish all four original worlds. Independent minimax check agrees. Its first run used the opposite convention for which logical coordinate was the least significant bit; corrected it without changing primary raw data.

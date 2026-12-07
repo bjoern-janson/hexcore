@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2783](experiments/2783-archived-answer-not-actual-reach/)
+- Latest study: [2784](experiments/2784-old-pose-overwritten-by-real-action/)
 - Latest consolidation: [278](consolidations/278.md)
-- Latest evidence SHA-256: `7cd7968c2a4149fb6248f34161ce69d052e8d80ff388195041b0b9795971e3ba`
+- Latest evidence SHA-256: `1cfedc211860412d714ad45137648250772cb44238f7ef53dc1121badede0ce1`
 
-Linear relative coding matches all nonlinear two-bit optima. It guarantees 120 audit scope successes, but travel, authority and deadlines reduce actions to 40.
+One positional and one immutable bit can serve 90 first scopes but only 84 paired scopes. No immutable one-bit receipt preserves all possible old worlds after a truly new commanded pose overwrites it.
 
-**Next study 2784:** Use an old useful delivery's actual position as both a receipt and an actuator. Test whether initial work or later audit survives using the position for motion, with matched coding, force, and an independent physical pose comparator.
+**Next study 2785:** Compare actual derivative motion rewriting one receipt bit to standard staged read-before-write. Test genuine pre-pose capture versus after-motion logging and pay for writer and grouped actuation.
