@@ -1,0 +1,11 @@
+{
+  "ident": 2826,
+  "slug": "training-trajectory-repeat-and-reverse",
+  "verdict": "Changing physically trained pose shifts 212 success capacity between repetition and reversing with the same count of joint readiness under optional training.",
+  "bundle_sha256": "3d725e008f74b075054c116106163ead15b979249e9bb22ac5d5147397c75f7e",
+  "bytes": 19072,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

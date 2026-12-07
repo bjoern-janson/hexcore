@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [2825](experiments/2825-mandatory-coupling-same-pose/)
+- Latest study: [2826](experiments/2826-training-trajectory-repeat-and-reverse/)
 - Latest consolidation: [282](consolidations/282.md)
-- Latest evidence SHA-256: `712275513bd15700451359e475a5e46d6f02f42c80257c6b313ea142feeb398e`
+- Latest evidence SHA-256: `3d725e008f74b075054c116106163ead15b979249e9bb22ac5d5147397c75f7e`
 
-From the same real pose, optional and forced compound motion give 540 versus 536, not 540 versus 324 as with their own trained poses. Tested midpoint rollback buys zero.
+Retaining the last-trained opening raises repeated performance but decreases reversal by the same amount at unchanged joint readiness; genuine endpoint changes cost work/time, not a free tie-break.
 
-**Next study 2826:** Price physically obtaining useful inherited pose under mandatory training. Compare risk of merely changing present tie-breakers against actual time/work, then test both repeated and reversed next duties with identical online authority.
+**Next study 2827:** Pivot to ordinary physical flow learning as an independent developmental substrate. Test whether actual arriving load can train a single network and remove a saved free-phase snapshot at matched ability, rather than inventing another shutter variation.
