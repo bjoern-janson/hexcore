@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3381](experiments/3381-native-old-contact-composition-requires-actual-live-read-permission/)
+- Latest study: [3382](experiments/3382-native-clean-relay-does-not-remove-live-borrowing-constraint/)
 - Latest consolidation: [338](consolidations/338.md)
-- Latest evidence SHA-256: `bf7a09cbf145982215fd3b1195d5b65a81e7cfb07add27c7cc630c63e340dbfe`
+- Latest evidence SHA-256: `6c85889f5fc06d069e4cfdaeaa8eb8541ab5266743ab52fc2f5cd5ca08b4eeee`
 
-Across 25200 unfamiliar direct-effect requests, preserving an old parity only at the end admits5208 at eight strokes, but preserving at every actual stroke admits1992. Exact live reach is a path using only couplers whose target is not in the live old read.
+In 184 exact profiles, clean relays lower ordinary gate work but no continuously inspected relay can pass the unfamiliar source effect. Periodic windows of one or two slots never suffice; a three-slot check window works at distances two and three but at distance four needs more than the tested 12 slots, if it works at all.
 
-**Next study 3382:** Price why a real path becomes a practical loaded operation. Test minimum synthesis on wider directed chains with unknown (dirty) relay states versus true reserved zero (clean) relay conditions and continuous older parity. State and verify standard conventional gate-count facts before claiming a new bound.
+**Next study 3383:** Replace the fixed periodic blackout with one real incumbent read aperture and test whether the same read window budget can carry the effect without an explicit clock or a separate scheduler. Keep clean and dirty initialization, equal maximum gap, literal old service, and an optimally scheduled conventional delay.

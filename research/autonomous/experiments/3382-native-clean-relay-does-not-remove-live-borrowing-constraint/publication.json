@@ -1,0 +1,11 @@
+{
+  "ident": 3382,
+  "slug": "native-clean-relay-does-not-remove-live-borrowing-constraint",
+  "verdict": "A clean relay does not remove a genuine live borrowing constraint",
+  "bundle_sha256": "6c85889f5fc06d069e4cfdaeaa8eb8541ab5266743ab52fc2f5cd5ca08b4eeee",
+  "bytes": 42622,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

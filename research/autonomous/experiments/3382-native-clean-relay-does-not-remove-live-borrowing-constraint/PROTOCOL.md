@@ -1,0 +1,2 @@
+# Study 3382 — A clean relay is useful only if real old service permits borrowing it
+Continue the binary directed gate medium. Price the difference between an unknown old relay, an actually zeroed but reusable relay, and that same clean relay protected by a real live read. Test whether scheduled old inspections permit piecemeal progress and what uninterrupted physical window the later interaction needs. Classical remote-CNOT constructions are the conventional baseline, not a novelty target.
