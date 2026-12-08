@@ -1,0 +1,207 @@
+{
+  "base": "8ddbb0a66f8343e6902cbf403bce0b68039192f2",
+  "tree": "8339486aa2363ec46230f8558d3290b17819a626",
+  "files": [
+    {
+      "path": "research/autonomous/experiments/3371-native-successful-trace-does-not-certify-portable-action/PROTOCOL.md",
+      "git_blob_sha1": "3619cd37cd3315663a45ff44713272ad681fbfcc"
+    },
+    {
+      "path": "research/autonomous/experiments/3371-native-successful-trace-does-not-certify-portable-action/README.md",
+      "git_blob_sha1": "db4c37409dd019a4ea5eaedfdb08ec5df0ed5b15"
+    },
+    {
+      "path": "research/autonomous/experiments/3371-native-successful-trace-does-not-certify-portable-action/checks.json",
+      "git_blob_sha1": "98f17409ecc35b2f7de57ce22e0b2ff5ab21fdda"
+    },
+    {
+      "path": "research/autonomous/experiments/3371-native-successful-trace-does-not-certify-portable-action/evidence.zip",
+      "git_blob_sha1": "807a28e56685bd003c3b09c39a70cf9014c9ba19"
+    },
+    {
+      "path": "research/autonomous/experiments/3371-native-successful-trace-does-not-certify-portable-action/publication.json",
+      "git_blob_sha1": "6e526a95cf98b735d9cba2951883fc2c68efada6"
+    },
+    {
+      "path": "research/autonomous/experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/PROTOCOL.md",
+      "git_blob_sha1": "e07ac2037865b4bb3aedbb0155fec229c312ec14"
+    },
+    {
+      "path": "research/autonomous/experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/README.md",
+      "git_blob_sha1": "bb85a63fbaafed50f0e9e7ae36021fb66871ff3e"
+    },
+    {
+      "path": "research/autonomous/experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/checks.json",
+      "git_blob_sha1": "93a857ef7c62595bbf9bdf7f2dbc6d4558ac138e"
+    },
+    {
+      "path": "research/autonomous/experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/evidence.zip",
+      "git_blob_sha1": "0d4ee2fe01c0d47dccc4bba30d3e1a61efb7ab30"
+    },
+    {
+      "path": "research/autonomous/experiments/3372-native-success-memory-loses-transfer-with-physical-persistence/publication.json",
+      "git_blob_sha1": "900ed195c9d2ff5bbd463c52340689b7447b49ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/PROTOCOL.md",
+      "git_blob_sha1": "5c2ef87e4b5de18b9ccaffb12894db518f3ea99a"
+    },
+    {
+      "path": "research/autonomous/experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/README.md",
+      "git_blob_sha1": "6e5db7894fde5becdd471964b7ffa33ba6adcb4f"
+    },
+    {
+      "path": "research/autonomous/experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/checks.json",
+      "git_blob_sha1": "e94365658ac4e9fa595fe7a300c9ffb025af0b71"
+    },
+    {
+      "path": "research/autonomous/experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/evidence.zip",
+      "git_blob_sha1": "1d0a77b2f9507662636997174ea049483e8315a0"
+    },
+    {
+      "path": "research/autonomous/experiments/3373-native-paid-renewal-grows-feasibility-not-useful-learning/publication.json",
+      "git_blob_sha1": "b3ecd9d35e8d42b767c1395c895ef22c2c11d6d6"
+    },
+    {
+      "path": "research/autonomous/experiments/3374-native-better-successful-demonstrations-only-modestly-transfer/PROTOCOL.md",
+      "git_blob_sha1": "f6c8ba4525ff9318531c2a5d7212a8a98aee41ab"
+    },
+    {
+      "path": "research/autonomous/experiments/3374-native-better-successful-demonstrations-only-modestly-transfer/README.md",
+      "git_blob_sha1": "6600b8d616e6b815caf14efc6ccff12940b6f92d"
+    },
+    {
+      "path": "research/autonomous/experiments/3374-native-better-successful-demonstrations-only-modestly-transfer/checks.json",
+      "git_blob_sha1": "bc67f2705e23f1d5c681e7f8c48b1667e927c5c7"
+    },
+    {
+      "path": "research/autonomous/experiments/3374-native-better-successful-demonstrations-only-modestly-transfer/evidence.zip",
+      "git_blob_sha1": "6f11f3c055c6aaffd4099697f6382a57f1f53fee"
+    },
+    {
+      "path": "research/autonomous/experiments/3374-native-better-successful-demonstrations-only-modestly-transfer/publication.json",
+      "git_blob_sha1": "1e59f0a27a732a4d0cc1639514b7a9e9f9f0d6d7"
+    },
+    {
+      "path": "research/autonomous/experiments/3375-native-failure-does-not-identify-a-correctable-earlier-move/PROTOCOL.md",
+      "git_blob_sha1": "b7a6769e7eeb663379205433b3f3e954da04cf0a"
+    },
+    {
+      "path": "research/autonomous/experiments/3375-native-failure-does-not-identify-a-correctable-earlier-move/README.md",
+      "git_blob_sha1": "4b096f21b29a9ceb8ce8ad145b2f5adca8d69c00"
+    },
+    {
+      "path": "research/autonomous/experiments/3375-native-failure-does-not-identify-a-correctable-earlier-move/checks.json",
+      "git_blob_sha1": "86fdfbddbffbeb7b2a24b5cac166c9bcc6c77c33"
+    },
+    {
+      "path": "research/autonomous/experiments/3375-native-failure-does-not-identify-a-correctable-earlier-move/evidence.zip",
+      "git_blob_sha1": "e260d92ac68f54189b9b099ca9497d8ed33fcb44"
+    },
+    {
+      "path": "research/autonomous/experiments/3375-native-failure-does-not-identify-a-correctable-earlier-move/publication.json",
+      "git_blob_sha1": "dd863eb932f581d2f369e618f2a0b3d431e0975b"
+    },
+    {
+      "path": "research/autonomous/experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/PROTOCOL.md",
+      "git_blob_sha1": "fb6b0b17ab99a818c55ceca909406684e177a5ef"
+    },
+    {
+      "path": "research/autonomous/experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/README.md",
+      "git_blob_sha1": "70ef5af24ac8616bb7a5505af88cdcbf6275d787"
+    },
+    {
+      "path": "research/autonomous/experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/checks.json",
+      "git_blob_sha1": "4d94fd85910a53bb71cbad670db2d7e959b95a5f"
+    },
+    {
+      "path": "research/autonomous/experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/evidence.zip",
+      "git_blob_sha1": "16eb3fff08e1a9c9b31e4915558ec2000fbe752b"
+    },
+    {
+      "path": "research/autonomous/experiments/3376-native-ongoing-wear-is-not-just-worn-initial-stock/publication.json",
+      "git_blob_sha1": "d01397dc3b7bacf87d9ec3baca722abdc796a145"
+    },
+    {
+      "path": "research/autonomous/experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/PROTOCOL.md",
+      "git_blob_sha1": "064889669035441984d1358bc23f2352f0753ba5"
+    },
+    {
+      "path": "research/autonomous/experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/README.md",
+      "git_blob_sha1": "567c62da3745b4b369938f9b7c227b9c7ac885f7"
+    },
+    {
+      "path": "research/autonomous/experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/checks.json",
+      "git_blob_sha1": "b9d81ea4399412ff64dbf1f35b040510721bd39c"
+    },
+    {
+      "path": "research/autonomous/experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/evidence.zip",
+      "git_blob_sha1": "99c9130e61854aaadfe5cd9d32800fdee81ba9bf"
+    },
+    {
+      "path": "research/autonomous/experiments/3377-native-forward-work-and-residual-reverse-are-different-resources/publication.json",
+      "git_blob_sha1": "4b36e37ff2abd8417c04864692b25077fec4f9f2"
+    },
+    {
+      "path": "research/autonomous/experiments/3378-native-after-reveal-maintenance-can-preserve-late-callback-choice/PROTOCOL.md",
+      "git_blob_sha1": "bec2c15dd5d8f517ed7c6578ac881b637d52027c"
+    },
+    {
+      "path": "research/autonomous/experiments/3378-native-after-reveal-maintenance-can-preserve-late-callback-choice/README.md",
+      "git_blob_sha1": "0967478c7b8c853d63f0a5e96c09ebff30b1f0f4"
+    },
+    {
+      "path": "research/autonomous/experiments/3378-native-after-reveal-maintenance-can-preserve-late-callback-choice/checks.json",
+      "git_blob_sha1": "4b66797761d54489fd96d58cfeaf7b997c1633e0"
+    },
+    {
+      "path": "research/autonomous/experiments/3378-native-after-reveal-maintenance-can-preserve-late-callback-choice/evidence.zip",
+      "git_blob_sha1": "b6aa5b6bc24bea8506bd50abaef839bdbd9084f0"
+    },
+    {
+      "path": "research/autonomous/experiments/3378-native-after-reveal-maintenance-can-preserve-late-callback-choice/publication.json",
+      "git_blob_sha1": "a09e95720b45ba7146de833755853988f347e213"
+    },
+    {
+      "path": "research/autonomous/experiments/3379-native-due-old-return-can-make-conditional-maintenance-unnecessary/PROTOCOL.md",
+      "git_blob_sha1": "8312a733171d139cf60455c228448a6d17e05683"
+    },
+    {
+      "path": "research/autonomous/experiments/3379-native-due-old-return-can-make-conditional-maintenance-unnecessary/README.md",
+      "git_blob_sha1": "8c66f28b9b41c56467a4522ddfbde5f0a5f83f11"
+    },
+    {
+      "path": "research/autonomous/experiments/3379-native-due-old-return-can-make-conditional-maintenance-unnecessary/checks.json",
+      "git_blob_sha1": "ab133c11e46ce0f01dfcfbb229f617882a79dca0"
+    },
+    {
+      "path": "research/autonomous/experiments/3379-native-due-old-return-can-make-conditional-maintenance-unnecessary/evidence.zip",
+      "git_blob_sha1": "b9afeb1bdd0c43a4936a0521c8449d03bd7b7b42"
+    },
+    {
+      "path": "research/autonomous/experiments/3379-native-due-old-return-can-make-conditional-maintenance-unnecessary/publication.json",
+      "git_blob_sha1": "9a45bd2e9d5d0288ce2e2d3bf69757cfb535fc5d"
+    },
+    {
+      "path": "research/autonomous/experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/PROTOCOL.md",
+      "git_blob_sha1": "ca0637ead25e457ea74907aca5af45267639d941"
+    },
+    {
+      "path": "research/autonomous/experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/README.md",
+      "git_blob_sha1": "c05d2224586bfe214d8659dad5e2595d7e8a2557"
+    },
+    {
+      "path": "research/autonomous/experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/checks.json",
+      "git_blob_sha1": "fa3a925463f3a4c6a7c361766c0869cbde0ede05"
+    },
+    {
+      "path": "research/autonomous/experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/evidence.zip",
+      "git_blob_sha1": "fc2616c538e51dc2fa44a3167608ee61dbaaa119"
+    },
+    {
+      "path": "research/autonomous/experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/publication.json",
+      "git_blob_sha1": "41b664569bfe733b5e71db4bef9b7c984124afa3"
+    }
+  ],
+  "count": 50
+}

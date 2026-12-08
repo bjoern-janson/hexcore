@@ -669,3 +669,7 @@ A physically surviving access graph can change early information requirements ev
 ### A local cue can suffice without generalizing to unfamiliar duties
 
 [Consolidation 337](consolidations/337.md) separates preview bits, true physical state, immutable rules, phase and identity. A narrow stationary table and real sparse tie cue solve a verified scope, but stronger observations are needed on actual new tasks. Waiting can be the competing affordable option even with only one physically enabled movement. Ordinary exact control explains all verified gains.
+
+### A real completed obligation can make future selection unnecessary
+
+[Consolidation 338](consolidations/338.md) separates old success, physically irreversible loss, current movement and later callback. Useful return work can restore comparable capability without early relevance selection, but deadlines, physical supports and ongoing old commitments delimit the result. Ordinary exact scheduling and ordinary trace learning remain the matched controls.

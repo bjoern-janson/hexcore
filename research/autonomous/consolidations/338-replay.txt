@@ -1,0 +1,11 @@
+3371 807a28e56685bd003c3b09c39a70cf9014c9ba19 Independent physical traces, old-orbit holdout, positive/unsafe labels and literal learned-policy replay verified.
+3372 0d4ee2fe01c0d47dccc4bba30d3e1a61efb7ab30 Independent literal persistent replay verifies every shared checkpoint and native same-state feasibility audit.
+3373 1d0a77b2f9507662636997174ea049483e8315a0 Independent literal stock, no-free-reset, equal paid strokes and matched checkpoint replay verified all renewal regimes.
+3374 6f11f3c055c6aaffd4099697f6382a57f1f53fee Independent actual trace teaching, persistent material state, and shared checkpoint transfer verify all 48 arms.
+3375 e260d92ac68f54189b9b099ca9497d8ed33fcb44 Literal independent continuation and paid go-back verification checked all archived realistic failed and successful episodes.
+3376 16eb3fff08e1a9c9b31e4915558ec2000fbe752b Literal independent exact path, paid eight-stroke pre-renewal, fixed berth and extended deadline verify all archived episodes.
+3377 99c9130e61854aaadfe5cd9d32800fdee81ba9bf Independent literal committed motion and physically available terminal callback replay verify all 9216 archived starts.
+3378 b6aa5b6bc24bea8506bd50abaef839bdbd9084f0 Independent literal terminal-state and true counterfactual callback replay verifies all archived scopes.
+3379 b9afeb1bdd0c43a4936a0521c8449d03bd7b7b42 Independent real old-trip completion, callback deadline and conditional-prefix replay verifies all six frozen cases.
+3380 fc2616c538e51dc2fa44a3167608ee61dbaaa119 Independent literal old delivery and time boundaries verify all six scopes including matching prior H=3.
+Verified 50 pinned files; all ten independent archive replays passed.

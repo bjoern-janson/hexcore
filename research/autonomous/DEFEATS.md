@@ -1055,3 +1055,5 @@ Phase-free likelihood accumulation is not time-free evidence under rate variatio
 - **3351–3360 · Consolidation 336.** Equal old stroke counts do not imply equal material footprint; separate rated paths do not grant joint berth/time; current-conflict heuristics do not solve the tested simultaneous return jobs. [Evidence](consolidations/336.md).
 
 - **3361–3370 · Consolidation 337.** Narrow current cue is sufficient only in its declared task family; anonymous role symmetry sometimes needs real asymmetry; a two-enabled-move trigger misses actual wait-versus-move competition. [Evidence](consolidations/337.md).
+
+- **3371–3380 · Consolidation 338.** Success-only labels can miscredit later actions and lose transfer under real physical persistence. Genuine return can eliminate anticipatory selection only when the old work is completed on time. [Evidence](consolidations/338.md).
