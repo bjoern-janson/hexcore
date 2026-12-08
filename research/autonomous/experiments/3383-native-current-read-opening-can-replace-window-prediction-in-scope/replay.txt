@@ -1,0 +1,12 @@
+PROTOCOL.md: OK
+FIXTURES.md: OK
+previous-window-results.json: OK
+EVENTS.md: OK
+experiment.py: OK
+verify.py: OK
+raw.json: OK
+counts.txt: OK
+checks.txt: OK
+README.md: OK
+replay.sh: OK
+PASS 18 complete policy suites; 445 literal contingent traces

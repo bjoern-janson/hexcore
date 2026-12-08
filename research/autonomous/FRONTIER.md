@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3382](experiments/3382-native-clean-relay-does-not-remove-live-borrowing-constraint/)
+- Latest study: [3383](experiments/3383-native-current-read-opening-can-replace-window-prediction-in-scope/)
 - Latest consolidation: [338](consolidations/338.md)
-- Latest evidence SHA-256: `6c85889f5fc06d069e4cfdaeaa8eb8541ab5266743ab52fc2f5cd5ca08b4eeee`
+- Latest evidence SHA-256: `71f4971639b1ef91921775d3aaca09f853ff6e0e39e9bb9fabc9e69c60545031`
 
-In 184 exact profiles, clean relays lower ordinary gate work but no continuously inspected relay can pass the unfamiliar source effect. Periodic windows of one or two slots never suffice; a three-slot check window works at distances two and three but at distance four needs more than the tested 12 slots, if it works at all.
+For 14 nonvacuous exact profile suites, a true current read opening suffices in 13 to complete every individually feasible unfamiliar call while preserving all old reads in every trace. Fixed plans and after-stroke notice succeed in none of the 14. The fully dirty three-edge case still needs more than the instantaneous cue.
 
-**Next study 3383:** Replace the fixed periodic blackout with one real incumbent read aperture and test whether the same read window budget can carry the effect without an explicit clock or a separate scheduler. Keep clean and dirty initialization, equal maximum gap, literal old service, and an optimally scheduled conventional delay.
+**Next study 3384:** Identify whether the surviving opening dependence is physical rather than informational by composing two old-formed relay calls through one real shared read aperture. Compare independent isolated and simultaneously owed calls, ordinary matched synthesis and real on-time rollback with shared versus physically independent stroke authority; stop aperture variations unless the test exposes a distinct joint-support obstruction.

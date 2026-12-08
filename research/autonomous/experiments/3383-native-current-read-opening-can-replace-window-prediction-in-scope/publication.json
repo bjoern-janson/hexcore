@@ -1,0 +1,11 @@
+{
+  "ident": 3383,
+  "slug": "native-current-read-opening-can-replace-window-prediction-in-scope",
+  "verdict": "A genuine current read opening can replace predicting its future duration in scope",
+  "bundle_sha256": "71f4971639b1ef91921775d3aaca09f853ff6e0e39e9bb9fabc9e69c60545031",
+  "bytes": 21085,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}

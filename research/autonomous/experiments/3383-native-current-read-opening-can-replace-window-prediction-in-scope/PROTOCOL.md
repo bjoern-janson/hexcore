@@ -1,0 +1,2 @@
+# Study 3383 — Does a true read opening suffice without predicting its duration?
+Use the same installed directed XOR chain and the same actual old value contract. A single genuine absence of old inspection may permit borrowing. Compare an actual current-stroke aperture, after-the-stroke notice only, and the same hardware with full aperture interval disclosed as an upper bound. Test whether a planned abort recovers ordinary old service without a separate prediction target; do not credit explicit permission signals, interval knowledge, or additional rollback authority as free.
