@@ -2,10 +2,10 @@
 
 Generated from canonical publication records and [frontier intent](FRONTIER-INTENT.json).
 
-- Latest study: [3380](experiments/3380-native-one-old-return-tick-can-remove-need-to-predict-callback/)
+- Latest study: [3381](experiments/3381-native-old-contact-composition-requires-actual-live-read-permission/)
 - Latest consolidation: [338](consolidations/338.md)
-- Latest evidence SHA-256: `4375405f9578b26effaca8f583d627981b76a11f035244c02c4c3d1c77532dab`
+- Latest evidence SHA-256: `bf7a09cbf145982215fd3b1195d5b65a81e7cfb07add27c7cc630c63e340dbfe`
 
-Fresh successful traces do not automatically confer portable policy under real wear. Genuine required work can make a choice unnecessary only when its timely physical effect arrives.
+Across 25200 unfamiliar direct-effect requests, preserving an old parity only at the end admits5208 at eight strokes, but preserving at every actual stroke admits1992. Exact live reach is a path using only couplers whose target is not in the live old read.
 
-**Next study 3381:** Change the developmental regime: test actual accepted old interaction that writes a causal constraint for unfamiliar executable work without assigned future relevance. Preserve live obligations and verified conventional identical-authority controls; avoid more deadline parameter adjustments.
+**Next study 3382:** Price why a real path becomes a practical loaded operation. Test minimum synthesis on wider directed chains with unknown (dirty) relay states versus true reserved zero (clean) relay conditions and continuous older parity. State and verify standard conventional gate-count facts before claiming a new bound.

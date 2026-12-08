@@ -1,0 +1,11 @@
+{
+  "ident": 3381,
+  "slug": "native-old-contact-composition-requires-actual-live-read-permission",
+  "verdict": "Old contacts can compose a new operation only through genuinely live-compatible relays",
+  "bundle_sha256": "bf7a09cbf145982215fd3b1195d5b65a81e7cfb07add27c7cc630c63e340dbfe",
+  "bytes": 39897,
+  "redacted": [],
+  "archive_original_byte_identical": true,
+  "replay": "fresh extraction \u203a bash replay.sh \u203a exit 0",
+  "entrypoint": "bash replay.sh"
+}
