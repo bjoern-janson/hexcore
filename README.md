@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [December 12 retrospective leads](docs/2026-12-12-RETROSPECTIVE_LEADS.md): original records and follow-up verification queue; no new result promotion.
+
 - [Constant flux and generative regeneration](docs/CONSTANT_FLUX_AND_GENERATIVE_REGENERATION.md): endogenous adaptive pressure, reconstruction and recursive-genesis thought experiment; candidate questions, not results.
 
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
