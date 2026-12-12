@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [Constant flux and generative regeneration](docs/CONSTANT_FLUX_AND_GENERATIVE_REGENERATION.md): endogenous adaptive pressure, reconstruction and recursive-genesis thought experiment; candidate questions, not results.
+
 - [How the products of interaction change later interactions](docs/DEVELOPMENT_AND_LUCK.md): developmental rules, cumulative discoveries, retention, specialization and lifetime resource accounting.
 
 - [Causal boundaries and the cost of consistency](docs/CAUSAL_BOUNDARY.md): null-cone gravity reading and exact classical boundary-information example.
