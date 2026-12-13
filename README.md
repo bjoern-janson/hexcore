@@ -8,6 +8,8 @@ The question is whether memory, computation, learning and adaptation can arise f
 
 ## Start here
 
+- [December 13 adaptive causal access](docs/2026-12-13-ADAPTIVE-CAUSAL-ACCESS.md): reported negative local-rule searches, one-bit transfer, and candidate generative objective; independent replay pending.
+
 - [December 12 retrospective leads](docs/2026-12-12-RETROSPECTIVE_LEADS.md): original records and follow-up verification queue; no new result promotion.
 
 - [Constant flux and generative regeneration](docs/CONSTANT_FLUX_AND_GENERATIVE_REGENERATION.md): endogenous adaptive pressure, reconstruction and recursive-genesis thought experiment; candidate questions, not results.
